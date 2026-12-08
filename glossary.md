@@ -229,3 +229,21 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 - **Un-Dead.** Always «ميت-حي» (sg.) and «الموتى-الأحياء» (pl.), including in Van Helsing's speech; never a different phrase in later chapters.
 - **Chapter 24–26 telegrams and memoranda.** Telegrams are short block quotes headed «برقية»; Mina's memorandum in ch. 26 keeps its lettered outline (أ، ب، س، ص، ع).
 - **End matter.** The final «Note» of ch. 27 is translated as part of the text; the publisher's advertisement that follows it in the Gutenberg file is not part of the novel and is omitted.
+
+### Dracula: additions from the ch17–22 revision
+
+| English | العربية | Notes |
+|---|---|---|
+| skeleton keys | المفاتيح العامة | ch. 19 |
+| trephine (skull) | ثقب الجمجمة | ch. 21 |
+| strait-waistcoat | سترة المجانين | one form everywhere |
+| attendant (asylum) | الممرض | not «المساعد» |
+| Death's-head Moth | فراشة رأس الموت | Latin name kept in italics (ch. 21) |
+| Eversfield Asylum | مصحة إيفرسفيلد | ch. 21 |
+| the Honourable (Arthur Holmwood) | الأونورابل | not «الشرف» |
+| Mile End / Bermondsey | ميل إند / برموندسي | as in the glossary above; ch. 20 |
+| recruiting sergeant | عريف التجنيد | ch. 22 |
+| Transylvania | ترانسيلفانيا | one spelling (not «ترانسلفانيا») |
+| Van Helsing / Godalming | فان هيلسينغ / غودالمينغ | never «هلسينغ» or «غودالمنغ» |
+| Professor | البروفيسور | not «الأستاذ» |
+| Dracula's "Un-Dead" | الموتى-الأحياء | unchanged |
