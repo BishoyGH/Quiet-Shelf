@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { books } from '../../../data/site';
 export function getStaticPaths() {
-  return books.map((b) => ({ params: { book: b.slug }, props: { b } }));
+  return books.filter((b) => b.kind === 'book').map((b) => ({ params: { book: b.slug }, props: { b } }));
 }
 const { b } = Astro.props;
 const chapters = (await getCollection('chapters'))

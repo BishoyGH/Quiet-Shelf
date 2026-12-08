@@ -1,0 +1,43 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { books, site } from '../../data/site';
+import { errorReportUrl } from '../../data/errorLink';
+export async function getStaticPaths() {
+  const all = await getCollection('stories');
+  return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { slug } = Astro.params;
+const b = books.find((x) => x.kind === 'story' && x.slug === slug)!;
+const { Content } = await render(entry);
+const url = `/stories/${slug}/`;
+---
+<Base title={`${entry.data.title} — ${b.author}`}>
+  <p class="meta"><a href="/">{site.name}</a> · {b.author} ({b.authorOriginal}) · {b.original}, {b.year}</p>
+  <h1>{entry.data.title}</h1>
+  <span class="label">{site.aiLabel}</span>
+  {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
+  <article class="prose" id="chapter"><Content /></article>
+  <p class="meta"><a href={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)}>أبلِغ عن خطأ في هذه القصة</a></p>
+  <script is:inline define:vars={{ url, title: entry.data.title }}>
+    (function () {
+      var key = 'qs-pos:' + url;
+      function save() {
+        try {
+          var max = document.documentElement.scrollHeight - innerHeight;
+          localStorage.setItem(key, String(max > 0 ? scrollY / max : 0));
+          localStorage.setItem('qs-last', JSON.stringify({ url: url, title: title }));
+        } catch (e) {}
+      }
+      var t; addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(save, 300); });
+      try {
+        var p = parseFloat(localStorage.getItem(key));
+        if (p > 0.01 && !location.hash) addEventListener('load', function () {
+          scrollTo(0, p * (document.documentElement.scrollHeight - innerHeight));
+        });
+      } catch (e) {}
+      save();
+    })();
+  </script>
+</Base>
