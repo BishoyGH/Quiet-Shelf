@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { books } from '../../../data/site';
+export function getStaticPaths() {
+  return books.map((b) => ({ params: { book: b.slug }, props: { b } }));
+}
+const { b } = Astro.props;
+const chapters = (await getCollection('chapters'))
+  .filter((c) => c.id.startsWith(b.slug + '/'))
+  .sort((x, y) => x.data.order - y.data.order);
+---
+<Base title={b.title}>
+  <h1>{b.title}</h1>
+  <p class="meta">{b.author} ({b.authorOriginal}) · {b.original}</p>
+  <p>{b.blurb}</p>
+  <span class="label">{`${'ترجمة ومراجعة بالذكاء الاصطناعي'}`}</span>
+  <ul class="list">
+    {chapters.map((c) => <li><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
+  </ul>
+</Base>

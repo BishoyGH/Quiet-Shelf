@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, books } from '../data/site';
+---
+<Base title={site.name}>
+  <h1>{site.name}</h1>
+  <p class="meta">{site.tagline}</p>
+  <ul class="list">
+    {books.map((b) => (
+      <li><a href={`/books/${b.slug}/`}>{b.title}</a> <span class="meta">— {b.author}</span></li>
+    ))}
+  </ul>
+  <p id="resume-home" class="meta"></p>
+  <script is:inline>
+    try {
+      var r = JSON.parse(localStorage.getItem('qs-last') || 'null');
+      if (r && r.url) {
+        var el = document.getElementById('resume-home');
+        el.innerHTML = 'تابع من حيث توقفت: <a></a>';
+        var a = el.querySelector('a'); a.href = r.url; a.textContent = r.title;
+      }
+    } catch (e) {}
+  </script>
+</Base>
