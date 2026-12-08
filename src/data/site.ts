@@ -33,6 +33,7 @@ export const books: Book[] = [
     blurb: 'حكاية من العلم المظلم عن طبيب إسباني غامض يحاول هزيمة الموت بالتبريد.',
   },
   {
+    kind: 'story',
     slug: 'the-picture-in-the-house',
     title: 'الصورة في البيت',
     original: 'The Picture in the House',
