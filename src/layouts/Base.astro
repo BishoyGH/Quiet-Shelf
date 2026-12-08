@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+import Controls from '../components/Controls.astro';
+import { site } from '../data/site';
+interface Props { title: string; description?: string }
+const { title, description = site.tagline } = Astro.props;
+---
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="paper">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title === site.name ? title : `${title} — ${site.name}`}</title>
+    <script is:inline>
+      // Apply saved theme/size before paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('qs-theme'), s = localStorage.getItem('qs-fs');
+        if (t) document.documentElement.dataset.theme = t;
+        if (s) document.documentElement.style.setProperty('--fs', s);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/">{site.name}</a>
+        <Controls />
+      </header>
+      <main><slot /></main>
+      <footer>
+        <p>نصوص الأعمال الأصلية من الملكية العامة. الترجمات العربية مرخّصة CC0، والشيفرة البرمجية برخصة MIT.</p>
+        <p>وجدتَ خطأً؟ <a href={`${site.repo}/issues`}>أبلِغ عنه على GitHub</a>.</p>
+      </footer>
+    </div>
+  </body>
+</html>
