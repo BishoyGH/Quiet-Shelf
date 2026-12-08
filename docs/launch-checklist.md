@@ -7,3 +7,4 @@
 - [ ] Deploy manually: `npm run build && npx wrangler deploy`
 - [ ] PWA: test install and offline on a real Android phone and an iPhone (see `docs/app-pwa-plan.md`, section 7); review the placeholder icon (`scripts/make-icons.mjs`)
 - [ ] If the site gets a custom domain instead of workers.dev, decide before launch: installed apps are tied to the origin
+- [ ] Check the genre assignments in `src/data/site.ts` (first guesses) and the placeholder app icon
