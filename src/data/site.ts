@@ -26,13 +26,4 @@ export const books: Book[] = [
     year: '1939',
     blurb: 'حكاية من العلم المظلم عن طبيب إسباني غامض يحاول هزيمة الموت بالتبريد.',
   },
-  {
-    slug: 'sample',
-    title: 'نموذج تجريبي',
-    original: 'Sample',
-    author: 'الرف الهادئ',
-    authorOriginal: 'Quiet Shelf',
-    year: '—',
-    blurb: 'عمل تجريبي لاختبار تصميم الموقع. ليس ترجمة لعمل حقيقي.',
-  },
 ];
