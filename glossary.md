@@ -111,6 +111,20 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Burger's "Lenore" | «لينور» لبورغر | the German line stays in German with an Arabic gloss |
 | crucifix / rosary | صليب / مسبحة | |
 | wolf / were-wolf / vampire | ذئب / ذئب بشري / مصاص دماء | |
+| Szgany / hetman | السزغاني / الهتمان | gipsy band and its chief (ch. 4) |
+| Romany (tongue) | لغة الروما | |
+| boyar | بويار | |
+| chapel (Carfax, castle) | مصلّى | not «كنيسة صغيرة»; church = كنيسة |
+| Carfax = "Quatre Face" | كارفاكس = «كاتر فاس» | |
+| Honfoglalas | هونفوغلالاس | Hungarian word kept transliterated, no gloss in the source |
+| Arpad / Attila | أرباد / أتيلا | |
+| Berserkers | البرسرك | |
+| Cassova / Mohács | كوسوفو / موهاش | |
+| mountain ash | الغبيراء الجبلية | |
+| Bradshaw's Guide / Whitaker's Almanac / the Law List | «دليل برادشو» / تقويم ويتاكر / قائمة المحامين | |
+| Lincoln's Inn | «لينكولنز إن» | |
+| Hampton Court | هامبتون كورت | |
+| the Pit (hell) | الهاوية | «شياطين الهاوية» |
 
 ### Dracula: style and dialect decisions
 
