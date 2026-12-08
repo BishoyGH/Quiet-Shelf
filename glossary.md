@@ -47,9 +47,18 @@ One glossary for all translations. Add every new name or invented term here with
 | Yankee | يانكي | |
 | negroes / "niggers" (old man's speech) | زنوج / زنج | the slur is rendered with الزنج in his speech only; reader note at the top of the story |
 | Injuns | الهنود الحمر | |
+| Rhine (castles) | الراين | "Picture in the House" |
+| Frankfort | فرانكفورت | |
+| Congo | الكونغو | |
+| the Revolution (American) | الثورة الأمريكية | |
+| the Bible | الكتاب المقدس | not "الإنجيل" (that is the Gospel only) |
+| Arkham stage | عربة أركام | stagecoach |
+| genealogical | الأنساب | "أبحاث الأنساب"; never "النسبية" |
 
 Forms of address and dialect handling: record decisions here (e.g. how to render rural New England speech: simple colloquial-tinged MSA, kept consistent).
 
 Decision (Cool Air): Mrs. Herrero's broken English = Levantine-tinged speech (بدّو، بيشتغل، ياخد، مليانة), with stretched vowels and third-person verbs for Muñoz; no Gulf or Egyptian forms mixed in. Narrator addresses no one directly except "you" (أنت) in the opening line.
 
 Decision (The Picture in the House): the old man's extreme Yankee dialect (haow, ye, hev, 'tis) = the same Levantine-tinged rural colloquial used in Cool Air, with an older rustic flavour (هيك، هلق، متل، بظن، شي، بدّي، عم), softened sentences and short dropped-letter forms, never Gulf or Egyptian. The narrator speaks plain MSA throughout. Italic emphasis in his speech is kept (_مشبع_، _شهوة_). No illustrations in the Gutenberg edition (#79405), so none are included.
+
+Decision (revision, The Picture in the House): in the old man's speech use تمانية/تمانين (not MSA ثمانية), هاد/هاي/هالـ (not هيدا), عالـ/بالـ contractions, and avoid MSA fillers such as قط. Narration stays plain MSA.
