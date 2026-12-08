@@ -1,12 +1,12 @@
 # Frankenstein: translation plan
 
-Source: Project Gutenberg #84, the 1818 first-edition text (Mary Shelley died 1851, public domain). The 1831 revised edition and its author's introduction are not used. Egypt Article 183 check is still pending project-wide.
+Source: Project Gutenberg #84, the **1831 revised edition** (Gutenberg's #84 is the 1831 text, not the 1818 first edition; the book was first published in 1818). Mary Shelley died 1851, public domain. This text has no Milton motto and no author's introduction. Egypt Article 183 check is still pending project-wide.
 
 Format: `kind: 'book'`, files `src/content/chapters/frankenstein/chapter-NN.md` (front matter `title`, `order`, optional `note`), served at `/books/frankenstein/chapter-NN/`. The four opening letters get their own files so the numbering stays simple.
 
 **One pull request for the whole novel** (Bishoy's rule for novels): all 28 files, the glossary section and the revision report go on one branch and one PR.
 
-Images: to be checked against the Gutenberg HTML. The 1818 edition had no illustrations (the 1831 frontispiece belongs to the other edition).
+Images: none. The Gutenberg #84 text has no illustrations, so `docs/images.md` has nothing to apply.
 
 | File | Title |
 |---|---|
@@ -19,7 +19,7 @@ Images: to be checked against the Gutenberg HTML. The 1818 edition had no illust
 Style decisions:
 - Plain, literary MSA for all three narrators (Walton, Victor, the creature); the creature's voice is as eloquent as Victor's, as in the original.
 - Walton's letters keep date line, place, salutation and signature; letters inside the story are block quotes.
-- The motto from "Paradise Lost" on the title page is kept at the top of file 01 as a block quote.
+- Verse quotations (Coleridge, Wordsworth, Shelley) are block-quote lines with the bracketed attribution kept.
 - Measurements and dates as in the source, Western digits, month names مايو، يونيو…
 - Names and terms: `glossary.md`, Frankenstein section.
 

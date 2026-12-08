@@ -63,7 +63,7 @@ Decision (The Picture in the House): the old man's extreme Yankee dialect (haow,
 
 Decision (revision, The Picture in the House): in the old man's speech use تمانية/تمانين (not MSA ثمانية), هاد/هاي/هالـ (not هيدا), عالـ/بالـ contractions, and avoid MSA fillers such as قط. Narration stays plain MSA.
 
-## Frankenstein / فرانكنشتاين (Mary Shelley, 1818; Gutenberg #84)
+## Frankenstein / فرانكنشتاين (Mary Shelley, first published 1818; Gutenberg #84 is the 1831 text)
 
 | English | العربية | Notes |
 |---|---|---|
@@ -93,3 +93,20 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | natural philosophy | الفلسفة الطبيعية | old term for physical science |
 | "Paradise Lost" / "Plutarch's Lives" / "Sorrows of Werter" | «الفردوس المفقود» / «سِيَر بلوتارخ» / «آلام فرتر» | books the creature reads |
 | Prometheus | بروميثيوس | |
+| Thonon / Lucerne / Reuss / Lausanne / Servox | تونون / لوسيرن / روس / لوزان / سيرفوكس | Swiss and Savoy places |
+| Pélissier / Arve / Arveiron / Salêve / Jura / Môle | بيليسييه / أرف / أرفيرون / سالاف / الجورا / مول | the Chamounix valley and the lake's mountains |
+| Copêt / Chêne / Montalègre / Drance | كوبيه / شين / مونتالِغر / الدرانس | around Geneva |
+| Mont Cenis / Leghorn / Lyons | مون سنيس / ليفورنو / ليون | |
+| Strasburgh / Mannheim / Mainz / Rotterdam | ستراسبورغ / مانهايم / ماينتس / روتردام | Victor and Clerval's Rhine journey |
+| Windsor / Derby / Westmorland / Edinburgh / Tay | وندسور / ديربي / وستمورلاند / إدنبرة / تاي | the English-Scottish tour |
+| Villa Lavenza / Como | فيلا لافينزا / كومو | Elizabeth's inherited property |
+| Louisa Biron / Madame Moritz / Madame Tavernier / Manon / Duvillard / Louis Manoir | لويزا بيرون / مدام موريتز / مدام تافرنييه / مانون / دوفيلار / لويس مانوار | Justine's story and the trial |
+| Miss Mansfield / John Melbourne / Daniel Nugent | الآنسة مانسفيلد / جون ملبورن / دانيال نوجنت | minor characters |
+| Pandæmonium | بانديمونيوم | Milton's capital of hell |
+| "Ruins of Empires" (Volney) | «أطلال الإمبراطوريات» | the book Felix reads to Safie |
+| Numa / Solon / Lycurgus / Romulus / Theseus | نوما / صولون / ليكورغوس / رومولوس / ثيسيوس | Plutarch's lives |
+| Hampden / Falkland / Goring / Isis / Charles I | هامبدن / فوكلاند / غورينغ / إيسيس / تشارلز الأول | Oxford excursion |
+| my cousin (Elizabeth) | ابنة عمي / ابن عمي | Victor calls Elizabeth cousin; she calls him "cousin" the same way |
+| Walton | والتون | written والتون throughout, never وولتن |
+
+Decision (Frankenstein): the text is the **1831 edition** (Gutenberg #84): Elizabeth is an Italian orphan taken in by the family, there is no Milton epigraph and no author's introduction. Verse quotations (Coleridge, Wordsworth, Shelley's "Mutability") are `>` block-quote lines with the bracketed attribution kept. The creature's own tale opens each paragraph with « and closes with » only at the end.
