@@ -149,3 +149,46 @@ Decision (Frankenstein): the text is the **1831 edition** (Gutenberg #84): Eliza
 | anagram | قلب الحروف (أناغرام) | not تصحيف |
 
 Decision (Carmilla): the text is Gutenberg #10007 (1872 novella, in the Gutenberg text: prologue plus sixteen chapters; the trailing list of other books is not translated). Files: chapter-01 = prologue, chapter-02 to chapter-17 = chapters I to XVI. Laura's narrative is first person, plain literary MSA. The General's long story (chapters XI to XIV) is a nested quotation: each paragraph opens with « and closes with » only at its end, and the Countess's words inside it are in ‹ ›. Shakespeare's lines (Merchant of Venice, chapter II) are rendered as a block quote.
+
+## Strange Case of Dr Jekyll and Mr Hyde / القضية الغريبة للدكتور جيكل والسيد هايد (R. L. Stevenson, 1886; Gutenberg #43)
+
+| English | العربية | Notes |
+|---|---|---|
+| Robert Louis Stevenson | روبرت لويس ستيفنسون | author |
+| The Strange Case of Dr. Jekyll and Mr. Hyde | القضية الغريبة للدكتور جيكل والسيد هايد | the site title in `site.ts` is «الدكتور جيكل والسيد هايد» |
+| Gabriel John Utterson | غابرييل جون أوترسون | the lawyer; G. J. Utterson; Gaunt Street = شارع غونت |
+| Richard Enfield | ريتشارد إنفيلد | Utterson's kinsman (cousin in ch. 7) |
+| Henry Jekyll ("Harry") | هنري جيكل («هاري») | M.D., D.C.L., L.L.D., F.R.S. = الحاصل على الدكتوراه في الطب والقانون المدني، وزميل الجمعية الملكية |
+| Edward Hyde | إدوارد هايد | |
+| Hastie Lanyon | هاستي لانيون | the doctor; signs «هاستي لانيون» |
+| Poole | بول | Jekyll's butler = كبير الخدم |
+| Bradshaw | برادشو | footman = الوصيف (not الخادم: that word is the general "servant") |
+| Mr. Guest | السيد غست | Utterson's head clerk = كبير الكتّاب; "a great student of handwriting" |
+| Sir Danvers Carew | السير دانفرز كارو | M.P. |
+| Inspector Newcomen | المفتش نيوكومن | of Scotland Yard = سكوتلانديارد |
+| Messrs. Maw | السادة ماو | wholesale chemists |
+| Dr. Denman | الدكتور دنمان | the surgeon who owned the house before Jekyll |
+| Dr. Fell | الدكتور فيل | "the old story of Dr. Fell" |
+| Damon and Pythias | دامون وفيثياس | |
+| Cain's heresy | مذهب قابيل | |
+| Juggernaut | جاغرناوت | transliterated, as the English |
+| Sawbones | الجرّاح | Enfield's slang for the doctor; the same man is also "الصيدلي" (apothecary) |
+| Queer Street | الشارع المريب | "the more it looks like Queer Street" |
+| Black Mail House | بيت الابتزاز | |
+| Cavendish Square | ساحة كافنديش | "that citadel of medicine" |
+| Soho | سوهو | |
+| Regent's Park | حديقة ريجنت | |
+| Portland Street | شارع بورتلاند | |
+| Coutts's | مصرف كوتس | |
+| Scotland Yard | سكوتلانديارد | |
+| Edinburgh (accent) | أدنبرية | |
+| hansom | عربة هانسوم | |
+| cabinet (Jekyll's room) | المكتب | his private room above the laboratory; never "الخزانة" |
+| laboratory / theatre / dissecting rooms | المختبر / المدرّج / غرف التشريح | "surgical theatre" = مدرّج الجراحة |
+| cheval-glass | المرآة القائمة | |
+| housekeeper (Hyde's, Soho) | مدبّرة البيت | same word as Carmilla; no governess word is used here |
+| knife-boy | غلام السكاكين | |
+| Philippi (captives of) | أسرى فيليبي | Acts 16 |
+| Babylonian finger on the wall | إصبع بابل على الجدار | |
+
+Decision (Jekyll and Hyde): the text is Gutenberg #43 (David Widger's e-text of the 1886 novella; the Gutenberg file is the standard ten-chapter text). Files: chapter-01 to chapter-10 in the order of the English headings. Narrative voice: third person for chapters 1-8 (plain literary MSA, the lawyer's quiet irony kept), first person for Lanyon's narrative (ch. 9) and Jekyll's statement (ch. 10). Letters and documents are separate paragraphs; the letter's own words open with « and close with ». Speech is in « », speech inside speech in ‹ ›, as in the other books. Hyde is "هو" throughout Jekyll's statement; in the passage where the narrator says "He, I say—I cannot say, I" the Arabic keeps هو/أنا as in the English. Servants: خادم/خدم for servants in general, كبير الخدم for the butler Poole, الوصيف for the footman, الخادمة for the maid (the witness in ch. 4 is "الخادمة" too), الطباخة for the cook.

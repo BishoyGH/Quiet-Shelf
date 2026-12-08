@@ -62,6 +62,16 @@ export const books: Book[] = [
     year: '1872',
     blurb: 'في قلعة منعزلة وسط غابات ستيريا، تنزل فتاة غامضة ضيفةً على أسرة لورا، فتنشأ بين الاثنتين صداقة غريبة، وتبدأ في الأرجاء أمراض لا يفسّرها أحد.',
   },
+  {
+    kind: 'book',
+    slug: 'jekyll-and-hyde',
+    title: 'الدكتور جيكل والسيد هايد',
+    original: 'Strange Case of Dr Jekyll and Mr Hyde',
+    author: 'روبرت لويس ستيفنسون',
+    authorOriginal: 'Robert Louis Stevenson',
+    year: '1886',
+    blurb: 'محامٍ هادئ يتتبّع صلة غامضة بين صديقه الطبيب الوجيه ورجل قصير بغيض يدوس الأطفال في ليالي لندن، فينتهي إلى سرّ مروّع في مختبر خلف باب مقفل.',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
