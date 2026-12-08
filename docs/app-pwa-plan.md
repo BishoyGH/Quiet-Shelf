@@ -1,6 +1,6 @@
 # Plan: app-like UI, better reading UX and PWA
 
-Status: proposal, nothing implemented. Written 2026-12-08.
+Status: plan approved by Bishoy 2026-12-08; nothing implemented yet. Written 2026-12-08.
 
 ## 1. Where the site is today
 
@@ -20,7 +20,7 @@ Non-goals (for now): accounts or sync across devices, push notifications, a back
 
 **Reading screen (highest value)**
 1. Slim top bar that hides on scroll down and returns on scroll up; thin reading-progress line under it.
-2. One "Aa" button opening a bottom sheet: theme swatches (radio group, replaces the `<select>`), font-size slider, line-height, text alignment (justified or start-aligned), optional "keep screen on" (Screen Wake Lock API, feature-detected). Keep the existing `qs-theme` and `qs-fs` keys so saved settings survive.
+2. One "Aa" button opening a bottom sheet: theme swatches (radio group, replaces the `<select>`), **reading font choice (Amiri default, Scheherazade New, Noto Naskh; saved as `qs-font`, applied before paint like the theme; only the selected font is downloaded and cached, others load on demand)**, font-size slider, line-height, text alignment (justified or start-aligned), optional "keep screen on" (Screen Wake Lock API, feature-detected). Keep the existing `qs-theme` and `qs-fs` keys so saved settings survive.
 3. Chapter drawer (table of contents of the current book) with read state; opens from the top bar.
 4. Large prev/next buttons at the end of a chapter, thumb-sized (at least 44 px), plus keyboard arrows on desktop. No swipe-to-turn at first: it fights with text selection and browser back gestures.
 5. Remember position per chapter as now, and show "continue" everywhere it helps. Mark a chapter read when the reader reaches about 95%.
