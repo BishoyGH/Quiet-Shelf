@@ -42,6 +42,16 @@ export const books: Book[] = [
     year: '1921',
     blurb: 'مطر غزير يدفع مسافرًا إلى بيت ريفي معزول، وكتاب قديم يفتح على صورة لا يحب أحد النظر إليها.',
   },
+  {
+    kind: 'book',
+    slug: 'dracula',
+    title: 'دراكولا',
+    original: 'Dracula',
+    author: 'برام ستوكر',
+    authorOriginal: 'Bram Stoker',
+    year: '1897',
+    blurb: 'محامٍ إنجليزي شاب يسافر إلى قلعة في جبال الكاربات ليتم صفقة عقارية، فيجد نفسه في قبضة كونت غامض. رواية رسائل ويوميات من أشهر روايات الرعب.',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

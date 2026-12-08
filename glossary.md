@@ -62,3 +62,62 @@ Decision (Cool Air): Mrs. Herrero's broken English = Levantine-tinged speech (ب
 Decision (The Picture in the House): the old man's extreme Yankee dialect (haow, ye, hev, 'tis) = the same Levantine-tinged rural colloquial used in Cool Air, with an older rustic flavour (هيك، هلق، متل، بظن، شي، بدّي، عم), softened sentences and short dropped-letter forms, never Gulf or Egyptian. The narrator speaks plain MSA throughout. Italic emphasis in his speech is kept (_مشبع_، _شهوة_). No illustrations in the Gutenberg edition (#79405), so none are included.
 
 Decision (revision, The Picture in the House): in the old man's speech use تمانية/تمانين (not MSA ثمانية), هاد/هاي/هالـ (not هيدا), عالـ/بالـ contractions, and avoid MSA fillers such as قط. Narration stays plain MSA.
+
+## Dracula / دراكولا (Bram Stoker, 1897; Gutenberg #345)
+
+| English | العربية | Notes |
+|---|---|---|
+| Bram Stoker | برام ستوكر | author |
+| Dracula / Count Dracula | دراكولا / الكونت دراكولا | |
+| Jonathan Harker | جوناثان هاركر | |
+| Mina Murray / Mina Harker | مينا موراي / مينا هاركر | |
+| Lucy Westenra | لوسي وستنرا | |
+| Dr. John Seward | الدكتور جون سيوارد | |
+| Abraham Van Helsing | أبراهام فان هيلسينغ | |
+| Quincey P. Morris | كوينسي ب. موريس | |
+| Arthur Holmwood / Lord Godalming | آرثر هولمود / اللورد غودالمينغ | |
+| R. M. Renfield | ر. م. رينفيلد | |
+| Peter Hawkins | بيتر هوكنز | Harker's employer |
+| Whitby | ويتبي | |
+| Carfax | كارفاكس | |
+| Purfleet | بيرفليت | |
+| Exeter / London / Munich / Vienna | إكستر / لندن / ميونخ / فيينا | |
+| Buda-Pesth | بودابست | Stoker's old spelling, modern name used |
+| Klausenburgh | كلاوزنبورغ | |
+| Bistritz | بيستريتز | |
+| Borgo Pass / Borgo Prund | ممر بورغو / بورغو بروند | |
+| Transylvania / Moldavia / Bukovina | ترانسيلفانيا / مولدافيا / بوكوفينا | |
+| Carpathians | جبال الكاربات | |
+| Danube | الدانوب | |
+| Golden Krone Hotel | فندق «التاج الذهبي» | Krone = crown |
+| Saxons / Wallachs / Magyars / Szekelys | السكسون / الفلاخ / المجر / السيكلي | |
+| Slovaks / "Cszeks" | السلوفاك / التشيك | Stoker's spelling "Cszeks" = Czechs |
+| Hospadars | الهوسبادار | old rulers of the principalities |
+| St. George's Day (eve) | عيد القديس جورج (عشيته) | 4–5 May |
+| Herr | السيد | "mein Herr" = «يا سيدي» |
+| paprika hendl / mamaliga / impletata | باباريكا هندل / ماماليغا / إمبليتاتا | dishes, transliterated |
+| robber steak | شواء اللصوص | |
+| Golden Mediasch | ميدياش الذهبي | wine |
+| slivovitz | السليفوفيتس | plum brandy, glossed in the text |
+| Ordog / pokol / stregoica / vrolok / vlkoslak | أوردوغ / بوكول / ستريغويكا / فرولوك / فلكوسلاك | foreign words, transliterated; the English gloss is translated |
+| Isten szek | إيستن سيك | "مقعد الله" |
+| gotza / leiter-wagon / Mittel Land | غوتزا / عربة «لايتر» / ميتل لاند | |
+| calèche | عربة الكاليش | |
+| diligence / coach | العربة العامة / العربة | stagecoach; one word, consistent |
+| Mem. | للتذكير: | Harker's memo notes |
+| Burger's "Lenore" | «لينور» لبورغر | the German line stays in German with an Arabic gloss |
+| crucifix / rosary | صليب / مسبحة | |
+| wolf / were-wolf / vampire | ذئب / ذئب بشري / مصاص دماء | |
+
+### Dracula: style and dialect decisions
+
+- **Document formats.** Each chapter title is «الفصل N: <source label>» with the label as in the contents (e.g. «يوميات جوناثان هاركر»). Inside a chapter, each dated entry opens with an italic header `_3 مايو. بيستريتز._ —`; dates use Western digits and Arabic month names (مايو، يونيو…); times are written «8:35 مساءً». A change of entry within one chapter keeps the original `* * * * *` break (`\* \* \* \* \*`). Letters are block quotes with salutation and signature kept; newspaper cuttings are block quotes headed by the paper's name in «»; telegrams in capitals become short block quotes; phonograph entries carry the label «(تسجيل على الفونوغراف)» as in the source. Shorthand/phonograph notes are kept in parentheses and italics as in the source.
+- **Narrators' voices.** Jonathan: educated, polite, slightly precise; Mina: warm, orderly; Seward: clinical, reflective; Lucy: light and affectionate. All in plain MSA; keep the diary's first-person present/past mixing as in English.
+- **Van Helsing.** His foreign-accented English (odd word order, "Ah!", "friend John", "so") is rendered in MSA with a slightly formal, unusual word order and fixed address forms «يا صديقي جون», «يا مدام مينا»; no colloquial forms for him, and no phonetic imitation.
+- **Quincey Morris.** American Texan slang is rendered in simple, lively MSA with a few light colloquial words (يا رجل، حسنًا يا سيدي) but no dialect of any Arab region; the same set of words every time.
+- **Renfield.** Plain MSA that shifts from servile politeness to ecstatic rant; no dialect.
+- **Rural/English dialect speakers** (Whitby fishermen, Mr. Swales, etc.) follow the existing rule: the Levantine-tinged rural colloquial already used in "Picture in the House"; the landlady in chapter 1 speaks plain MSA (her German is only described).
+- **Romanian/Slavic/German words** stay transliterated with the English gloss translated, never replaced.
+- **Religious items.** crucifix = صليب, rosary = مسبحة, Host = القربان, holy water = الماء المقدّس, garlic = الثوم, wild rose = الورد البري. Christian practice is described neutrally and as in the source; no added explanation.
+- **Offensive passages** (e.g. attitudes to Slovaks, Gypsies/"Szgany" and others) are translated faithfully; add a short reader note in the chapter's front matter when one occurs.
+- **Measurements** stay as in the source (feet, miles, Fahrenheit, pounds) in Arabic words or Western digits.
