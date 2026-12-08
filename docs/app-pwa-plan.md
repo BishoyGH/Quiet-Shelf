@@ -109,7 +109,7 @@ Phase 1 plus 2 deliver the PWA ask; 3 and 4 deliver the app feel. Phases 3 and 4
 
 ## 9. Open questions for Bishoy
 
-A. **Offline scope.** (1) Precache the whole library on install (simplest, about 0.7 MB now), (2) offline per book via a "save for offline" button (scales, one extra tap), or (3) both: auto-cache pages you open, plus a save-whole-book button. Recommendation: 3, with the library-wide option left off until it is small enough to not matter.
+A. **Offline scope. DECIDED 2026-12-08 by Bishoy: option 3 (auto-cache visited pages plus a save-whole-book button).** (1) Precache the whole library on install (simplest, about 0.7 MB now), (2) offline per book via a "save for offline" button (scales, one extra tap), or (3) both: auto-cache pages you open, plus a save-whole-book button. Recommendation: 3, with the library-wide option left off until it is small enough to not matter.
 B. **App icon and colours.** Draft an icon (ر on paper background, or a shelf motif) for approval, or will Bishoy supply one?
 C. **Hosting address.** The manifest and the service worker scope depend on the final URL; if a custom domain is planned instead of workers.dev, it is better to decide before launch because installed apps are tied to the origin.
 D. **Font.** Noto Naskh Arabic (neutral, close to the current stack) or Amiri (more bookish, heavier). Recommendation: Noto Naskh Arabic.
