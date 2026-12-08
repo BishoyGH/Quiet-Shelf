@@ -37,7 +37,7 @@ Non-goals (for now): accounts or sync across devices, push notifications, a back
 12. Default theme follows `prefers-color-scheme` until the reader picks one. Update `<meta name="theme-color">` when the theme changes so the status bar matches.
 
 **Typography**
-13. Self-host one Arabic text font (Noto Naskh Arabic or Amiri, both OFL) as woff2 so every phone renders the same. Subset to Arabic plus Latin plus punctuation but **keep tashkeel (U+064B to U+0652) and quotation marks**. Expect roughly 100 to 250 KB; it is precached once. Use `font-display: swap`.
+13. **Fonts (compared 2026-12-08 on a real chapter passage; recommendation: Amiri for reading, IBM Plex Sans Arabic for the interface).** Amiri has the classic printed-book look and handles tashkeel well. Scheherazade New is the runner-up for reading (very clear at large sizes). Noto Naskh is neutral but plainer; Vazirmatn, Markazi and Lateef were weaker for long text. Self-host the chosen fonts (all OFL) as woff2 so every phone renders the same. Subset to Arabic plus Latin plus punctuation but **keep tashkeel (U+064B to U+0652) and quotation marks**. Expect roughly 100 to 250 KB; it is precached once. Use `font-display: swap`.
 14. Revisit `line-height: 2.1` and `text-align: justify`: Arabic justification without kashida leaves uneven gaps on narrow screens. Default to justified only above a width threshold, or let the reader choose (item 2).
 
 **Optional later**
@@ -45,7 +45,7 @@ Non-goals (for now): accounts or sync across devices, push notifications, a back
 
 ## 3a. Categories and filters (requested 2026-12-08)
 
-Mockups of the home, filter sheet, book page and reader: `docs/mockups/all.png` (source `docs/mockups/mockup.html`). They are static illustrations, not the final design.
+Mockups: phone screens in `docs/mockups/recap.png` (home, filter sheet, book page, reader), and desktop in `docs/mockups/desktop-library.png` and `docs/mockups/desktop-reader.png` (sources: `mockup.html`, `recap.html`, `desktop.html`). On desktop the library gets a side nav, a card grid and the same filter row; the reader shows a chapter list on one side, a 640 px text column in the middle and the reading settings pinned on the other side, so nothing opens as a sheet. They are static illustrations, not the final design.
 
 - **Data**: extend `Book` in `src/data/site.ts` with `genres: string[]` (e.g. رعب، قوطي، خيال علمي، غموض، فلسفي) and keep `kind` (قصة/رواية), `author`, `year`. Genres come from one fixed list in `site.ts` so spelling stays consistent. Reading length is computed at build time from the chapter word counts (no manual field). The final genre assignments need Bishoy's approval; the mockup uses a first guess.
 - **Home**: search box (title and author, with Arabic normalisation: ignore tashkeel, unify alef/ya/ta marbuta), a row of genre chips, a second row with form chips and a "filters" button showing the active count, and a sort menu (newest, title, author, length).
@@ -124,5 +124,5 @@ Phase 1 plus 2 deliver the PWA ask; 3 and 4 deliver the app feel. Phases 3 and 4
 A. **Offline scope. DECIDED 2026-12-08 by Bishoy: option 3 (auto-cache visited pages plus a save-whole-book button).** (1) Precache the whole library on install (simplest, about 0.7 MB now), (2) offline per book via a "save for offline" button (scales, one extra tap), or (3) both: auto-cache pages you open, plus a save-whole-book button. Recommendation: 3, with the library-wide option left off until it is small enough to not matter.
 B. **App icon and colours.** Draft an icon (ر on paper background, or a shelf motif) for approval, or will Bishoy supply one?
 C. **Hosting address.** The manifest and the service worker scope depend on the final URL; if a custom domain is planned instead of workers.dev, it is better to decide before launch because installed apps are tied to the origin.
-D. **Font.** Noto Naskh Arabic (neutral, close to the current stack) or Amiri (more bookish, heavier). Recommendation: Noto Naskh Arabic.
+D. **Font.** Recommendation: Amiri for reading plus IBM Plex Sans Arabic for the interface (see item 13 and the mockups). Alternative: Scheherazade New for reading.
 E. **Scope of reader features.** Fine to skip search and swipe for now?
