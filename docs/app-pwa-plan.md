@@ -1,6 +1,6 @@
 # Plan: app-like UI, better reading UX and PWA
 
-Status: plan approved by Bishoy 2026-12-08; nothing implemented yet. Written 2026-12-08.
+Status: plan approved by Bishoy 2026-12-08; phases 1 to 5 implemented (see section 10). Only real-device tests remain. Written 2026-12-08.
 
 ## 1. Where the site is today
 
@@ -98,7 +98,7 @@ Each phase is its own PR, small enough to review on a phone, and `npm run build`
 2. **Offline reading** (DONE in the phase 2 PR): runtime cache for visited chapters, "save book for offline" buttons with progress, storage persist request, offline state indicator. Depends on decision A.
 3. **Reader UX** (DONE in the phase 3 PR): top bar auto-hide, progress line, "Aa" settings sheet, chapter drawer, new pager, read state. Fix RTL arrows here.
 4. **Library UX** (DONE in the phase 4 PR): covers, continue card, book progress, standalone-only tab bar, view transitions.
-5. **Polish and audit**: contrast, a11y pass (screen reader, keyboard), Lighthouse PWA and performance, tests on real Android and iPhone, optional search spike.
+5. **Polish and audit** (DONE in the phase 5 PR; real-device tests still to do after deploy): contrast, a11y pass (screen reader, keyboard), Lighthouse PWA and performance, tests on real Android and iPhone, optional search spike.
 
 Phase 1 plus 2 deliver the PWA ask; 3 and 4 deliver the app feel. Phases 3 and 4 can run in either order.
 
@@ -126,3 +126,12 @@ B. **App icon and colours.** Draft an icon (ر on paper background, or a shelf m
 C. **Hosting address.** The manifest and the service worker scope depend on the final URL; if a custom domain is planned instead of workers.dev, it is better to decide before launch because installed apps are tied to the origin.
 D. **Font.** Recommendation: Amiri for reading plus IBM Plex Sans Arabic for the interface (see item 13 and the mockups). Alternative: Scheherazade New for reading.
 E. **Scope of reader features.** Fine to skip search and swipe for now?
+
+## 10. Implementation notes (added after phases 1 to 5)
+
+- **Audits (2026-12-08, production build, mobile emulation)**: axe-core (WCAG 2.1 AA and best practices) reports no violations on home, book, chapter, story and offline pages in all three themes. Lighthouse: home 97 performance / 100 accessibility / 100 best practices / 100 SEO; chapter page 100 / 100 / 100 / 100.
+- **Offline behaviour verified in Chromium**: shell and visited pages work offline; saved books open offline; unsaved pages show `/offline/`; update bar and reload-on-update work; old shell caches are removed.
+- **Not verified yet (needs the deployed site and real phones)**: Android install prompt, iPhone Add to Home Screen, iOS storage eviction, the standalone-only tab bar.
+- **Deviations from the plan**: no Chrome `screenshots` in the manifest (add once real screenshots exist); no `/authors/` page (planned for about 15 authors); search spike (Pagefind) not done, the home search covers titles and authors only; swipe-to-turn pages not done, by design.
+- **Where things live**: manifest and icons in `public/`, worker in `src/sw.template.js` plus `scripts/build-sw.mjs`, install and update UI in `src/components/Pwa.astro`, reader behaviour in `ReaderUi.astro` and `SettingsSheet.astro`, library in `Library.astro`, per-work genres and cover colours in `src/data/site.ts`.
+- **Maintenance notes**: new genres go in `GENRES` in `site.ts` first. Every deploy changes the service-worker version, so readers see the update bar after each deploy. If a bad worker ever ships, publish a worker that unregisters itself (kill switch).

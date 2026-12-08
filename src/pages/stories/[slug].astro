@@ -14,7 +14,7 @@ const { Content } = await render(entry);
 const url = `/stories/${slug}/`;
 ---
 <Base title={`${entry.data.title} — ${b.author}`} reader>
-  <p class="meta"><a href="/">{site.name}</a> · {b.author} ({b.authorOriginal}) · {b.original}, {b.year}</p>
+  <p class="meta"><a href="/">{site.name}</a> · {b.author} · <bdi>{b.authorOriginal}</bdi> · <bdi>{b.original}</bdi> · {b.year}</p>
   <h1>{entry.data.title}</h1>
   <span class="label">{site.aiLabel}</span>
   {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
