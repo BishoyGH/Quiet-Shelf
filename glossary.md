@@ -201,6 +201,17 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Szgany (in ch. 27) | السزغاني | "gypsies" in the same chapters = الغجر |
 | slack tide | هدوء المدّ | fixed across ch. 23–25 |
 | "bloody" / "bloomin'" (ch. 24 sailors) | «دم» / «زهرة» | kept literal, reader note in ch. 24 |
+| Thomas Bilder / "Jamrach's" / Bersicker | توماس بيلدر / جامراخ / بيرسيكر | Zoo keeper, animal dealer, the wolf (ch. 11) |
+| Dr. Vincent / North Hospital | الدكتور فنسنت / المستشفى الشمالي | ch. 15 |
+| Dr. Patrick Hennessey | الدكتور باتريك هينيسي | Seward's locum (ch. 12) |
+| Mr. Marquand of Wholeman, Sons, Marquand & Lidderdale | السيد ماركان من «هولمان وأولاده وماركان وليدرديل» | solicitors (ch. 13) |
+| Jack Straw's Castle / the Spaniards / Kingstead | قلعة جاك سترو / الإسبانيين / كينغستيد | Hampstead places (ch. 15) |
+| chapelle ardente | مصلّى ضوء (_chapelle ardente_) | kept with the French gloss (ch. 13) |
+| "dark lantern" | فانوس معتّم | ch. 16 |
+| Indulgence (Van Helsing's) | صكّ غفران | ch. 16 |
+| missal / stake / mallet | كتاب القداس / وتد / مطرقة | ch. 16 |
+| shorthand diary / typewriter | يوميات الاختزال / آلة كاتبة | Mina, ch. 14 |
+| Whitby-style keeper dialect (ch. 11) | Levantine-tinged colloquial (هلّق، بدّك، شو، متل) | Bilder and Mrs. Bilder only; the Count's lines stay MSA |
 
 ### Dracula: style and dialect decisions
 
