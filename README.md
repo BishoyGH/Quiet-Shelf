@@ -8,3 +8,4 @@ Free Arabic translations of public-domain works, made with Claude. Astro static 
 - Names and terms: `glossary.md`
 - Licences: code MIT (`LICENSE`), translations CC0 (`LICENSE-TRANSLATIONS.md`)
 - Not deployed yet; see `docs/launch-checklist.md`
+- Images: see `docs/images.md` (small WebP in `public/images/<book>/`, `<figure>` markup with lazy loading)

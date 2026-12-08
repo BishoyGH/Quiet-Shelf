@@ -15,3 +15,5 @@ Fresh comparison against Project Gutenberg #73177, paragraph by paragraph.
 2. Temperatures are kept literal in Fahrenheit ("thirty-four or forty degrees"), as in the original.
 3. "Galens" is rendered as followers of Galen (أتباع جالينوس) per glossary; readers may not know Galen.
 4. Section 4 mentions the drugstore ice trips as "المطاعم" for "cafeterias"; "المقاصف" is an alternative.
+
+**Illustration:** the Weird Tales (Sept 1939) illustration from Gutenberg #73177 is included (converted to greyscale WebP, 89 KB). Gutenberg's transcriber note says no evidence of copyright renewal, so it is public domain in the US; the artist is not credited in the source. Part of the Article 183 check before launch.
