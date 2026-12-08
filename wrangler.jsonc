@@ -2,5 +2,6 @@
   // Static assets only: no Worker script. Deploy is manual (not wired up yet).
   "name": "quiet-shelf",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "previews": {}
 }
