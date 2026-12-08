@@ -22,12 +22,13 @@ for (const f of files.sort()) {
   if (rel(f) === '/sw.js') continue;
   hash.update(rel(f)).update(readFileSync(f));
 }
+hash.update(readFileSync('src/sw.template.js')); // a change to the worker itself also bumps the version
 const version = hash.digest('hex').slice(0, 12);
 
 const shell = ['/', '/offline/', '/manifest.webmanifest'];
 const precache = [
   ...shell,
-  ...files.map(rel).filter((u) => /^\/(fonts|icons|_astro)\//.test(u) && !u.endsWith('icon.svg')),
+  ...files.map(rel).filter((u) => /^\/(fonts|icons|_astro)\//.test(u)),
 ];
 for (const u of precache) {
   const path = u.endsWith('/') ? join(dir, u, 'index.html') : join(dir, u);

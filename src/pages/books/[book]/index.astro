@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { books } from '../../../data/site';
+import SaveBook from '../../../components/SaveBook.astro';
 export function getStaticPaths() {
   return books.filter((b) => b.kind === 'book').map((b) => ({ params: { book: b.slug }, props: { b } }));
 }
@@ -15,7 +16,8 @@ const chapters = (await getCollection('chapters'))
   <p class="meta">{b.author} ({b.authorOriginal}) · {b.original}</p>
   <p>{b.blurb}</p>
   <span class="label">{`${'ترجمة ومراجعة بالذكاء الاصطناعي'}`}</span>
+  <SaveBook urls={chapters.map((c) => `/books/${c.id}/`)} />
   <ul class="list">
-    {chapters.map((c) => <li><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
+    {chapters.map((c) => <li data-url={`/books/${c.id}/`}><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
   </ul>
 </Base>

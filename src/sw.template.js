@@ -5,6 +5,7 @@ const PRECACHE = __PRECACHE__;
 const SHELL = 'qs-shell-' + VERSION; // replaced on every deploy
 const PAGES = 'qs-pages';            // pages the reader opened; kept across deploys
 const ASSETS = 'qs-assets';          // fonts, icons, images; kept across deploys
+const BOOKS = 'qs-books';            // chapters saved with the "save book" button; kept across deploys
 
 self.addEventListener('install', (event) => {
   // Not skipWaiting(): the page decides when to switch (update bar), so text never changes mid-chapter.
@@ -48,7 +49,11 @@ async function handleNavigation(req, url) {
   try {
     // Network first with a short timeout: fresh text when online, cached copy when offline or slow.
     const res = await withTimeout(fetch(req), 4000);
-    if (res.ok) pages.put(url.pathname, res.clone());
+    if (res.ok) {
+      pages.put(url.pathname, res.clone());
+      // Keep a saved copy fresh too (translations get revised).
+      caches.open(BOOKS).then(async (b) => { if (await b.match(url.pathname)) b.put(url.pathname, res.clone()); });
+    }
     return res;
   } catch (e) {
     const hit = (await pages.match(url.pathname)) || (await caches.match(url.pathname, { ignoreSearch: true }));
@@ -59,7 +64,7 @@ async function handleNavigation(req, url) {
 }
 
 async function cacheFirst(req) {
-  const hit = await caches.match(req);
+  const hit = await caches.match(req, { ignoreVary: true }); // font requests carry Origin; the precache fetch did not
   if (hit) return hit;
   const res = await fetch(req);
   if (res.ok) (await caches.open(ASSETS)).put(req, res.clone());
