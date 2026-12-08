@@ -5,7 +5,12 @@ export const site = {
   aiLabel: 'ترجمة ومراجعة بالذكاء الاصطناعي',
 };
 
+// 'story' = single short story at /stories/<slug>/ (src/content/stories/<slug>.md)
+// 'book'  = multi-chapter work at /books/<slug>/chapter-NN/ (src/content/chapters/<slug>/)
+export type WorkKind = 'story' | 'book';
+
 export interface Book {
+  kind: WorkKind;
   slug: string;
   title: string;
   original: string;
@@ -15,9 +20,10 @@ export interface Book {
   blurb: string;
 }
 
-// Add new books here; chapters live in src/content/chapters/<slug>/.
+// Add new works here (stories and books alike).
 export const books: Book[] = [
   {
+    kind: 'story',
     slug: 'cool-air',
     title: 'الهواء البارد',
     original: 'Cool Air',
@@ -36,3 +42,6 @@ export const books: Book[] = [
     blurb: 'مطر غزير يدفع مسافرًا إلى بيت ريفي معزول، وكتاب قديم يفتح على صورة لا يحب أحد النظر إليها.',
   },
 ];
+
+export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
+  w.kind === 'story' ? `/stories/${w.slug}/` : `/books/${w.slug}/`;
