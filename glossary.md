@@ -98,7 +98,10 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | paprika hendl / mamaliga / impletata | باباريكا هندل / ماماليغا / إمبليتاتا | dishes, transliterated |
 | robber steak | شواء اللصوص | |
 | Golden Mediasch | ميدياش الذهبي | wine |
-| slivovitz | السليفوفيتس | plum brandy, glossed in the text |
+| slivovitz | السليفوفيتس | plum brandy, glossed «براندي البرقوق» (plum = برقوق, not خوخ) |
+| cat's meat (London) | طعام القطط | meat sold to feed cats; not «لحم القطط» (cats' flesh) |
+| Hotel Royale / Ordnance Survey / British Museum | فندق «روايال» / هيئة المساحة / المتحف البريطاني | |
+| post town | بلدة البريد (مقرّ البريد) | |
 | Ordog / pokol / stregoica / vrolok / vlkoslak | أوردوغ / بوكول / ستريغويكا / فرولوك / فلكوسلاك | foreign words, transliterated; the English gloss is translated |
 | Isten szek | إيستن سيك | "مقعد الله" |
 | gotza / leiter-wagon / Mittel Land | غوتزا / عربة «لايتر» / ميتل لاند | |
