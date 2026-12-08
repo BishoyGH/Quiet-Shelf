@@ -8,13 +8,15 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/check-file-count.mjs",
     "check:files": "node scripts/check-file-count.mjs",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
+    "sharp": "^0.35.6",
     "wrangler": "^4.171.1"
   },
   "engines": {
