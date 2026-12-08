@@ -2,6 +2,7 @@
 // App shell behaviour: service worker registration, "update available" bar, install card/hint.
 // Markup is hidden until the script needs it. Strings are Arabic; edit them here.
 ---
+<div id="pwa-offline" class="pwa-offline" hidden>غير متصل</div>
 <div id="pwa-update" class="pwa-bar" role="status" hidden>
   <span>تحديث جديد متاح</span>
   <button type="button" id="pwa-update-btn">تحديث الآن</button>
@@ -44,6 +45,11 @@
       });
     }).catch(() => {});
   }
+
+  // --- Offline indicator ---
+  const offlineBadge = $('pwa-offline');
+  const syncOnline = () => { offlineBadge.hidden = navigator.onLine; };
+  addEventListener('online', syncOnline); addEventListener('offline', syncOnline); syncOnline();
 
   // --- Install card (home page only, after the reader has opened something) ---
   const DISMISS_KEY = 'qs-install-dismissed';

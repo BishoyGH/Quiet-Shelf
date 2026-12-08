@@ -44,3 +44,17 @@ ul.list { list-style:none; padding:0; } ul.list li { padding:.4rem 0; border-bot
 .pwa-card button.ghost { background:transparent; color:var(--bg); border:1px solid currentColor; }
 .pwa-card button[hidden] { display:none; }
 @media (display-mode: standalone) { body { overscroll-behavior-y:none; } }
+
+/* Offline indicator and save-book (phase 2) */
+.pwa-offline { position:fixed; inset-inline-start:.75rem; top:max(.5rem, env(safe-area-inset-top)); z-index:10; background:var(--fg); color:var(--bg);
+  border-radius:1rem; padding:0 .8rem; font:500 .75rem/1.9 "Plex Arabic",system-ui,sans-serif; }
+.pwa-offline[hidden] { display:none; }
+.savebook { margin:1rem 0; font-family:"Plex Arabic",system-ui,sans-serif; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+.savebook p { flex-basis:100%; margin:0; }
+.savebook[hidden] { display:none; }
+.savebook button { background:var(--fg); color:var(--bg); border:0; border-radius:.7rem; padding:.5rem 1rem; font:inherit; font-size:.9rem; cursor:pointer; min-height:2.75rem; }
+.savebook button:disabled { opacity:.6; cursor:default; }
+.savebook button.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+.savebook button[hidden] { display:none; }
+li.saved > a::after { content:" ✓"; color:var(--muted); font-size:.8em; }
+li.unavailable { opacity:.4; }
