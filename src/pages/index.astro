@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, books } from '../data/site';
+import { site, books, workUrl } from '../data/site';
 ---
 <Base title={site.name}>
   <h1>{site.name}</h1>
   <p class="meta">{site.tagline}</p>
   <ul class="list">
     {books.map((b) => (
-      <li><a href={`/books/${b.slug}/`}>{b.title}</a> <span class="meta">— {b.author}</span></li>
+      <li><a href={workUrl(b)}>{b.title}</a> <span class="meta">— {b.author}</span></li>
     ))}
   </ul>
   <p id="resume-home" class="meta"></p>
