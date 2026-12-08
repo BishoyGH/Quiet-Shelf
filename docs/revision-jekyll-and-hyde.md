@@ -2,9 +2,9 @@
 
 Source: Project Gutenberg #43 (Robert Louis Stevenson, *The Strange Case of Dr. Jekyll and Mr. Hyde*, 1886; the Gutenberg e-text by David Widger, release date June 27, 2008, last updated May 12, 2026). Stevenson died in 1894: public domain. 10 files, one per chapter of the English text: Story of the Door; Search for Mr. Hyde; Dr. Jekyll Was Quite at Ease; The Carew Murder Case; Incident of the Letter; Incident of Dr. Lanyon; Incident at the Window; The Last Night; Dr. Lanyon's Narrative; Henry Jekyll's Full Statement of the Case.
 
-## Status: draft only, fresh-session revision NOT done
+## Status: fresh-session revision done (see the last section)
 
-**Only the drafting session's own pass is done.** The repo rule is that every work is revised by a fresh session that did not write the draft, reading the Arabic against the English. That has not happened for this work. Do not merge this pull request (and do not mark it ready) until a fresh-session revision has been done and its findings added at the bottom of this file. The coordinator will start that revision separately.
+The drafting session's own pass is described next. The fresh-session revision was done afterwards by a session that did not write the draft; its findings are in the last section of this file.
 
 ## What the drafting session checked (mechanical only)
 
@@ -36,6 +36,34 @@ The Gutenberg text has no author's introduction, dedication or Stevenson's verse
 
 ---
 
-## Fresh-session revision (to be added)
+## Fresh-session revision (done 2026-12-08, by a session that did not draft the text)
 
-_Not done yet. A separate session that did not draft this work must read all 10 files against the English and record its findings here._
+Method: all ten chapters were read paragraph by paragraph against the Gutenberg #43 English (paragraph counts re-checked: 28, 50, 17, 18, 38, 13, 14, 99, 34, 28, all matching). About 195 edits were applied on the same branch. No chapter was found summarised, and no paragraph was omitted. `npm run build` passes (62 pages, 63 files).
+
+**Omissions / mistranslations fixed**
+- Ch. 10, para 2: "I not only recognised my natural body from the mere aura..." was garbled (it said he did *not* recognise the body). Now: he realised the body was only the aura and effulgence of certain powers, and then compounded the drug.
+- Ch. 10, para 16: "projected and shared in the pleasures" had "يسقط" (falls); now "يتطلع إلى ... ويشارك فيها". Para 8: "projected" now "انبثق"; "discriminating" now "انتقائي".
+- Ch. 10, para 25: "condemnation partly in a dream" was repeated nonsensically; para 26 "virtue of the medicine" is now "مفعول الدواء" (not "فضيلة"); para 27 "callousness" is "تبلّد الروح"; "ransacked" is "قلبتُ لندن رأسًا على عقب".
+- Ch. 9: "derided your superiors" was "من أسياده" (his masters), now "ممن هم أرفع منك"; "dispensing chemist" and "version book" clarified; the P.S. line "last of Henry Jekyll" now says plainly he will not be seen again.
+- Ch. 8: "foul play" was "مكيدة" (plot), now "جريمة"; "I wish I may die if I like it" had become a death wish, now an oath; "bible-word" no longer uses الإنجيل but الكتاب المقدس (per glossary); "cheval-glass" and "the servant" checked (see below).
+- Ch. 2: "pede claudo" mangled, "Jack-in-the-Box" (was "شيطان مُعلَّب") and "Mr. Seek" (the Hyde/Seek pun) are now explained inline in the text; "devilish little" was garbled; "protégé" had been rendered "أتباعه".
+- Ch. 5: "a murderer's autograph" and "autograph" in Guest's lines were "توقيع" (signature), now "خطّ" (handwriting); the sentence on why Guest is a good judge of handwriting was scrambled and is rewritten; "carbuncles" is now ياقوت أحمر.
+- Ch. 4: "a connoisseur" was "خبيرًا كبيرًا", now "ذوّاقة للفنون"; "handbills" was "النشرات", now "المناشير"; "embattled vapours" was "المتحصّنة", now "المتحاربة".
+- Ch. 1: "high pressure of spirits" (حرارة الأرواح) now "فرط الحيوية"; the odd "ملابسة" is now "ظرف غريب".
+
+**Calqued idioms and word order**
+- "put your heart in your ears" (ch. 8) → "أرهف سمعك بكل قلبك"; "put my shoulder to the wheel" (ch. 2) → "أشمّر عن ساعدي"; "Cain's heresy" and "Queer Street" left as in the glossary; "my gentleman" (Enfield's word for Hyde, ch. 1) was "سيّدي" four times and is now "صاحبي".
+- Garbled or scrambled sentences rewritten: ch. 1 para 1 (the "silent symbols" sentence), ch. 2 paras 1, 9, 16, 37, ch. 5 paras 11 and 22, ch. 6 para 11, ch. 9 para 19, ch. 10 para 1.
+- Gender and agreement slips fixed: "وأحاطت بعينيه سواد" (ch. 3), "فقد دهشه أنانية" (ch. 5), "رنّ المطرقة" (ch. 9), "العاصف" for "tempest" (ch. 10).
+- Very long sentences were kept long on purpose, where Stevenson's are; the Arabic is now punctuated so they can be read aloud (ch. 10 paras 1, 22 to 26 were re-read in full).
+
+**Names and terms against glossary.md**
+- Servants: Poole is كبير الخدم everywhere, Bradshaw is الوصيف, the housekeeper is مدبّرة البيت, the cook is الطباخة, the knife-boy is غلام السكاكين, head clerk كبير الكتّاب. The bare word "الخادم" now appears only where the English says "the servant" for a servant in general (ch. 2 para 43; ch. 5 para 28; and nowhere in ch. 8, where the two places that said "الخادم" for Poole (paras 17 and 39) now say "كبير الخدم"). "attendants" at the inn (ch. 10) is now "العاملون", not "الخدم".
+- Lanyon's terms (ch. 9, 10): كأس مدرّجة, صبغة, قارورة, ملح بلوري, فوسفور وإيثر طيّار kept. One clash removed: "ذو صبغة حمراء" for "a reddish hue" now "ذو مسحة حمراء", so صبغة always means the tincture.
+- Names, titles and places checked against the table: no variant spellings found.
+
+**Quotation style.** One nested «...» inside a quote (ch. 1, "Black Mail House") is now ‹...›; the italic emphasis on "who" and "why" in ch. 8 (which used « ») is now _..._ italics; the single quotes in ch. 3 ("scientific heresies") are ‹...›.
+
+**Not changed, on purpose.** The long first and second paragraphs of ch. 10, the third-person to first-person shift in para 24 ("هو ... أنا"), and Poole's register (plain MSA) were read and left alone: they are faithful and read acceptably. No illustration issues (none in the edition).
+
+**Remaining judgment calls for the owner.** (1) "Mr. Seek" is explained in a parenthesis inside the text; a footnote would be neater if the site gains a notes feature. (2) "Queer Street" is rendered "الشارع المريب" per the glossary; it is a loose equivalent.
