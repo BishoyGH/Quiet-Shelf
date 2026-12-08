@@ -184,6 +184,23 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Whitby places: Esk, Kettleness, Mulgrave Woods, Robin Hood's Bay, Tate Hill Pier | إسك، كيتلنس، غابات ملغريف، خليج روبن هود، رصيف تيت هيل | transliterated or calqued |
 | Albemarle Hotel / Billington | فندق ألبيمارل / بيلينغتون | |
 | chloral | الكلورال | sedative |
+| Dardanelles / Bosphorus / Gibraltar | الدردنيل / البوسفور / جبل طارق | ch. 24–26 |
+| Doolittle's Wharf | رصيف دوليتل | London, ch. 24 |
+| Ristics | ريستيكس | agent at Varna |
+| Mackenzie & Steinkoff / Hapgood | ماكنزي وشتاينكوف / هابغود | Galatz shipping agents / London firm |
+| Captain Donelson | الربّان دونلسون | of the _Czarina Catherine_ |
+| Immanuel Hildesheim / Petrof Skinsky | عمانوئيل هيلدسهايم / بيتروف سكينسكي | Galatz, ch. 26 |
+| Adelphi Theatre | مسرح أدلفي | |
+| Rufus Smith (Lloyd's) | روفوس سميث | |
+| Charing Cross / Orient Express / "the Odessus" | تشارينغ كروس / قطار الشرق السريع / فندق «أوديسوس» | ch. 25 |
+| Judge Moneybag | القاضي «كيس النقود» | Harker's joke on bribery |
+| Nordau / Lombroso | نوردو / لومبروزو | criminologists, ch. 25 |
+| Dos pou sto / a particulari ad universale | «أعطني موضع قدم» / «من الجزئي إلى الكلي» | Latin/Greek kept with a gloss in brackets |
+| Sereth / Pruth / Bistritza (rivers), Strasba | سيريت / بروت / بيستريتزا، ستراسبا | |
+| bowie knife | سكّين البوي | Morris's weapon |
+| Szgany (in ch. 27) | السزغاني | "gypsies" in the same chapters = الغجر |
+| slack tide | هدوء المدّ | fixed across ch. 23–25 |
+| "bloody" / "bloomin'" (ch. 24 sailors) | «دم» / «زهرة» | kept literal, reader note in ch. 24 |
 
 ### Dracula: style and dialect decisions
 
