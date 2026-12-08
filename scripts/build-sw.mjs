@@ -28,7 +28,8 @@ const version = hash.digest('hex').slice(0, 12);
 const shell = ['/', '/offline/', '/manifest.webmanifest'];
 const precache = [
   ...shell,
-  ...files.map(rel).filter((u) => /^\/(fonts|icons|_astro)\//.test(u)),
+  // Optional reading fonts (Scheherazade, Naskh) are cached the first time they are chosen.
+  ...files.map(rel).filter((u) => /^\/(fonts|icons|_astro)\//.test(u) && !/^\/fonts\/(scheherazade|noto-naskh)/.test(u)),
 ];
 for (const u of precache) {
   const path = u.endsWith('/') ? join(dir, u, 'index.html') : join(dir, u);

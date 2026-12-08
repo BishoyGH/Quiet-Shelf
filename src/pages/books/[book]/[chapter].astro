@@ -9,24 +9,26 @@ export async function getStaticPaths() {
     const [book, chapter] = entry.id.split('/');
     const sib = all.filter((e) => e.id.startsWith(book + '/'));
     const i = sib.indexOf(entry);
-    return { params: { book, chapter }, props: { entry, prev: sib[i - 1], next: sib[i + 1] } };
+    return { params: { book, chapter }, props: { entry, prev: sib[i - 1], next: sib[i + 1], toc: sib.map((e) => ({ href: `/books/${e.id}/`, title: e.data.title })) } };
   });
 }
-const { entry, prev, next } = Astro.props;
+const { entry, prev, next, toc } = Astro.props;
 const { book, chapter } = Astro.params;
 const b = books.find((x) => x.kind === 'book' && x.slug === book)!;
 const { Content } = await render(entry);
 const url = `/books/${book}/${chapter}/`;
 ---
-<Base title={`${entry.data.title} — ${b.title}`}>
+<Base title={`${entry.data.title} — ${b.title}`} reader toc={toc} tocTitle={b.title} current={url}>
   <p class="meta"><a href={`/books/${book}/`}>{b.title}</a> · {b.author}</p>
   <h1>{entry.data.title}</h1>
   <span class="label">{site.aiLabel}</span>
   {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
   <article class="prose" id="chapter"><Content /></article>
-  <nav class="pager">
-    {prev ? <a href={`/books/${prev.id}/`}>← السابق</a> : <span />}
-    {next ? <a href={`/books/${next.id}/`}>التالي →</a> : <span />}
+  <nav class="pager" aria-label="التنقل بين الفصول">
+    {prev ? <a id="prev-link" rel="prev" href={`/books/${prev.id}/`}><small>→ السابق</small><span>{prev.data.title}</span></a> : <span />}
+    {next
+      ? <a id="next-link" rel="next" href={`/books/${next.id}/`}><small>التالي ←</small><span>{next.data.title}</span></a>
+      : <a href={`/books/${book}/`}><small>انتهى الكتاب</small><span>العودة إلى صفحة الكتاب</span></a>}
   </nav>
   <p class="meta"><a href={errorReportUrl(b.title, chapter!, entry.data.title)}>أبلِغ عن خطأ في هذا الفصل</a></p>
   <script is:inline define:vars={{ url, title: `${b.title} — ${entry.data.title}` }}>
