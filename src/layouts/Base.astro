@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Controls from '../components/Controls.astro';
+import Pwa from '../components/Pwa.astro';
 import { site } from '../data/site';
 interface Props { title: string; description?: string }
 const { title, description = site.tagline } = Astro.props;
@@ -9,7 +10,15 @@ const { title, description = site.tagline } = Astro.props;
 <html lang="ar" dir="rtl" data-theme="paper">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#F5EFE0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="الرف" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="description" content={description} />
     <title>{title === site.name ? title : `${title} — ${site.name}`}</title>
     <script is:inline>
@@ -17,6 +26,8 @@ const { title, description = site.tagline } = Astro.props;
       try {
         var t = localStorage.getItem('qs-theme'), s = localStorage.getItem('qs-fs');
         if (t) document.documentElement.dataset.theme = t;
+        var m = document.querySelector('meta[name=theme-color]');
+        if (m) m.content = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' }[t || 'paper'] || '#F5EFE0';
         if (s) document.documentElement.style.setProperty('--fs', s);
       } catch (e) {}
     </script>
@@ -33,5 +44,6 @@ const { title, description = site.tagline } = Astro.props;
         <p>وجدتَ خطأً؟ <a href={`${site.repo}/issues`}>أبلِغ عنه على GitHub</a>.</p>
       </footer>
     </div>
+    <Pwa />
   </body>
 </html>

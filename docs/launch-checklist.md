@@ -5,3 +5,5 @@
 - [x] Sample book removed
 - [ ] Set `site` in astro.config.mjs to the workers.dev URL
 - [ ] Deploy manually: `npm run build && npx wrangler deploy`
+- [ ] PWA: test install and offline on a real Android phone and an iPhone (see `docs/app-pwa-plan.md`, section 7); review the placeholder icon (`scripts/make-icons.mjs`)
+- [ ] If the site gets a custom domain instead of workers.dev, decide before launch: installed apps are tied to the origin

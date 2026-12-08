@@ -1,0 +1,88 @@
+---
+// App shell behaviour: service worker registration, "update available" bar, install card/hint.
+// Markup is hidden until the script needs it. Strings are Arabic; edit them here.
+---
+<div id="pwa-update" class="pwa-bar" role="status" hidden>
+  <span>تحديث جديد متاح</span>
+  <button type="button" id="pwa-update-btn">تحديث الآن</button>
+</div>
+<div id="pwa-install" class="pwa-card" hidden>
+  <p id="pwa-install-text"></p>
+  <div>
+    <button type="button" id="pwa-install-btn" hidden>تثبيت التطبيق</button>
+    <button type="button" id="pwa-install-close" class="ghost">لاحقًا</button>
+  </div>
+</div>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLElement;
+  const standalone =
+    matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true;
+
+  // --- Service worker + update bar (production only; dev has no sw.js) ---
+  if ('serviceWorker' in navigator && import.meta.env.PROD) {
+    // Reload only after the reader tapped "update" (the first install also fires controllerchange).
+    let updating = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (updating) location.reload();
+    });
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).then((reg) => {
+      const offer = (w: ServiceWorker) => {
+        $('pwa-update').hidden = false;
+        $('pwa-update-btn').onclick = () => { updating = true; w.postMessage('SKIP_WAITING'); };
+      };
+      // A worker is already waiting (the reader ignored an earlier bar): offer again.
+      if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);
+      reg.addEventListener('updatefound', () => {
+        const w = reg.installing;
+        w?.addEventListener('statechange', () => {
+          if (w.state === 'installed' && navigator.serviceWorker.controller) offer(w);
+        });
+      });
+      // Look for a new version whenever the app comes back to the foreground.
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') reg.update().catch(() => {});
+      });
+    }).catch(() => {});
+  }
+
+  // --- Install card (home page only, after the reader has opened something) ---
+  const DISMISS_KEY = 'qs-install-dismissed';
+  const DAY = 86400000;
+  function dismissed() {
+    try { return Date.now() - Number(localStorage.getItem(DISMISS_KEY) || 0) < 30 * DAY; } catch { return false; }
+  }
+  function hasRead() {
+    try { return !!localStorage.getItem('qs-last'); } catch { return false; }
+  }
+  const onHome = location.pathname === '/';
+  const ua = navigator.userAgent;
+  const iosSafari = /iphone|ipad|ipod/i.test(ua) && /safari/i.test(ua) && !/crios|fxios|edgios/i.test(ua);
+  const card = $('pwa-install');
+  const text = $('pwa-install-text');
+  function show() { card.hidden = false; }
+  $('pwa-install-close').onclick = () => {
+    card.hidden = true;
+    try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch {}
+  };
+
+  if (!standalone && onHome && hasRead() && !dismissed()) {
+    if (iosSafari) {
+      text.textContent = 'لتثبيت الرف الهادئ على آيفون: اضغط زر المشاركة في سفاري، ثم «إضافة إلى الشاشة الرئيسية».';
+      show();
+    }
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      const ev = e as any;
+      text.textContent = 'ثبّت الرف الهادئ كتطبيق لتقرأ بملء الشاشة وبدون اتصال.';
+      const btn = $('pwa-install-btn');
+      btn.hidden = false;
+      btn.onclick = async () => {
+        card.hidden = true;
+        ev.prompt();
+        await ev.userChoice.catch(() => {});
+      };
+      show();
+    });
+  }
+  window.addEventListener('appinstalled', () => { card.hidden = true; });
+</script>

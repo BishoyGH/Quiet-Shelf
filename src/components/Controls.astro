@@ -17,7 +17,11 @@
     function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
     function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
     sel.value = d.dataset.theme;
-    sel.addEventListener('change', function () { d.dataset.theme = sel.value; set('qs-theme', sel.value); });
+    var tc = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' };
+    sel.addEventListener('change', function () {
+      d.dataset.theme = sel.value; set('qs-theme', sel.value);
+      var m = document.querySelector('meta[name=theme-color]'); if (m) m.content = tc[sel.value] || tc.paper;
+    });
     var fs = parseFloat(get('qs-fs')) || 1;
     function apply() { d.style.setProperty('--fs', fs); set('qs-fs', fs); }
     document.getElementById('fs-up').onclick = function () { fs = Math.min(1.8, +(fs + 0.1).toFixed(2)); apply(); };
