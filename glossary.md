@@ -154,6 +154,36 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | "Pop" (Popular concert) | «حفلة شعبية» (بوب) | Lucy's slang |
 | dusty miller (= drowsiness) | النعاس («الطحان المغبر») | |
 | harness / double harness (Quincey's proposal) | عدّة الجرّ / مقرونين في عدّة جرّ واحدة | |
+| Un-Dead / the Un-Dead | ميت-حي / ميتة-حية / الموتى-الأحياء | one fixed rendering across the book; not «غير الميت» |
+| nosferatu | نوسفيراتو | transliterated |
+| Host (Sacred Wafer) | القربان المقدس | |
+| Indulgence | صكّ غفران | |
+| missal | كتاب القداس | |
+| Scholomance | الشولومانس | |
+| Voivode | الفويفود | |
+| wampyr / stregoica / ordog / pokol | ومبير / ستريغويكا / أوردوغ / بوكول | transliterated, gloss translated |
+| Arminius (of Buda-Pesth) | أرمينيوس | |
+| Hermanstadt | هيرمانشتات | |
+| Windham (club) | ويندهام | |
+| "bloofer lady" | «السيدة الدميلة» | children's mispronunciation of «الجميلة»; reader note in ch. 13 |
+| Hillingham | هيلينغهام | Lucy's family house |
+| Berkeley Hotel | فندق بيركلي | |
+| Jack Straw's Castle | قلعة جاك سترو | |
+| Carter Paterson | كارتر باترسون | carriers |
+| Mitchell, Sons & Candy | ميتشل وأولاده وكاندي | |
+| Count de Ville | الكونت دي فيل | the Count's alias in London |
+| Demeter | ديميتر | the ship in ch. 7 |
+| Czarina Catherine | القيصرة كاترين | the ship in ch. 24–26 |
+| Varna / Galatz / Veresti / Fundu | فارنا / غالاتس / فيريستي / فوندو | |
+| Sereth / Pruth / Bistritza | سيريت / بروت / بيستريتزا | rivers |
+| Kukri / Ghoorka knife | سكّين كوكري / السكّين الغورخية | |
+| Winchester | وينشستر | rifle, kept as the make |
+| Lloyd's | لويدز | |
+| Piccadilly / Fenchurch Street / Green Park | بيكاديلي / فنشيرش ستريت / غرين بارك | |
+| Bermondsey / Mile End / Walworth | برموندسي / ميل إند / والورث | |
+| Whitby places: Esk, Kettleness, Mulgrave Woods, Robin Hood's Bay, Tate Hill Pier | إسك، كيتلنس، غابات ملغريف، خليج روبن هود، رصيف تيت هيل | transliterated or calqued |
+| Albemarle Hotel / Billington | فندق ألبيمارل / بيلينغتون | |
+| chloral | الكلورال | sedative |
 
 ### Dracula: style and dialect decisions
 
@@ -167,3 +197,7 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 - **Religious items.** crucifix = صليب, rosary = مسبحة, Host = القربان, holy water = الماء المقدّس, garlic = الثوم, wild rose = الورد البري. Christian practice is described neutrally and as in the source; no added explanation.
 - **Offensive passages** (e.g. attitudes to Slovaks, Gypsies/"Szgany" and others) are translated faithfully; add a short reader note in the chapter's front matter when one occurs.
 - **Measurements** stay as in the source (feet, miles, Fahrenheit, pounds) in Arabic words or Western digits.
+- **Swales / Whitby / carter / Captain Donelson dialect** (chapters 5, 6, 13, 26): the same Levantine-tinged rural colloquial, lightly applied; the narrator and other characters stay in MSA. Reader notes in front matter explain phonetic jokes (ch. 13 «السيدة الدميلة», ch. 20 misspellings, ch. 26 dialect).
+- **Un-Dead.** Always «ميت-حي» (sg.) and «الموتى-الأحياء» (pl.), including in Van Helsing's speech; never a different phrase in later chapters.
+- **Chapter 24–26 telegrams and memoranda.** Telegrams are short block quotes headed «برقية»; Mina's memorandum in ch. 26 keeps its lettered outline (أ، ب، س، ص، ع).
+- **End matter.** The final «Note» of ch. 27 is translated as part of the text; the publisher's advertisement that follows it in the Gutenberg file is not part of the novel and is omitted.
