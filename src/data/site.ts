@@ -72,6 +72,16 @@ export const books: Book[] = [
     year: '1886',
     blurb: 'محامٍ هادئ يتتبّع صلة غامضة بين صديقه الطبيب الوجيه ورجل قصير بغيض يدوس الأطفال في ليالي لندن، فينتهي إلى سرّ مروّع في مختبر خلف باب مقفل.',
   },
+  {
+    kind: 'book',
+    slug: 'dorian-gray',
+    title: 'صورة دوريان غراي',
+    original: 'The Picture of Dorian Gray',
+    author: 'أوسكار وايلد',
+    authorOriginal: 'Oscar Wilde',
+    year: '1891',
+    blurb: 'شابٌّ فائق الجمال يتمنّى أن تهرم صورته بدلًا منه، فيتحقّق ما تمنّى، وفي الظلّ يبدأ وجه اللوحة يحمل كلّ ما يرتكبه صاحبها.',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
