@@ -62,3 +62,34 @@ Decision (Cool Air): Mrs. Herrero's broken English = Levantine-tinged speech (ب
 Decision (The Picture in the House): the old man's extreme Yankee dialect (haow, ye, hev, 'tis) = the same Levantine-tinged rural colloquial used in Cool Air, with an older rustic flavour (هيك، هلق، متل، بظن، شي، بدّي، عم), softened sentences and short dropped-letter forms, never Gulf or Egyptian. The narrator speaks plain MSA throughout. Italic emphasis in his speech is kept (_مشبع_، _شهوة_). No illustrations in the Gutenberg edition (#79405), so none are included.
 
 Decision (revision, The Picture in the House): in the old man's speech use تمانية/تمانين (not MSA ثمانية), هاد/هاي/هالـ (not هيدا), عالـ/بالـ contractions, and avoid MSA fillers such as قط. Narration stays plain MSA.
+
+## Frankenstein / فرانكنشتاين (Mary Shelley, 1818; Gutenberg #84)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mary Wollstonecraft Shelley | ماري وولستونكرافت شيلي | author; short form ماري شيلي |
+| Frankenstein; or, The Modern Prometheus | فرانكنشتاين، أو بروميثيوس الحديث | |
+| Victor Frankenstein | فيكتور فرانكنشتاين | |
+| Robert Walton | روبرت والتون | |
+| Margaret Saville (Mrs. Saville) | مارغريت سافيل (السيدة سافيل) | Walton's sister |
+| Elizabeth Lavenza | إليزابيث لافينزا | |
+| Henry Clerval | هنري كليرفال | |
+| Alphonse Frankenstein | ألفونس فرانكنشتاين | Victor's father |
+| Caroline Beaufort | كارولين بوفور | Victor's mother |
+| Beaufort | بوفور | |
+| William | ويليام | Victor's youngest brother |
+| Ernest | إرنست | |
+| Justine Moritz | جوستين موريتز | |
+| M. Krempe / M. Waldman | السيد كريمبه / السيد فالدمان | professors at Ingolstadt; M. = السيد |
+| De Lacey / Felix / Agatha | دي لاسي / فيليكس / أغاثا | the cottagers |
+| Safie | صافي | the Arabian girl |
+| Mr. Kirwin | السيد كيروين | Irish magistrate |
+| the creature / the monster / the daemon / the fiend / the wretch | المخلوق / المسخ / الشيطان / الشرير / البائس | keep Shelley's varying words; one Arabic word per English word |
+| Geneva / Ingolstadt / Chamounix / Montanvert / Mont Blanc | جنيف / إنغولشتات / شاموني / مونتانفير / مون بلان | |
+| Archangel / St. Petersburgh | أرخانغيلسك / سانت بطرسبرغ | |
+| Belrive / Plainpalais / Sécheron / Evian | بيلريف / بلانباليه / سيشيرون / إيفيان | |
+| Orkneys / Perth / Oxford / Matlock / Cumberland | جزر أوركني / بيرث / أكسفورد / ماتلوك / كمبرلاند | |
+| Cornelius Agrippa / Paracelsus / Albertus Magnus | كورنيليوس أغريبا / باراسيلسوس / ألبرتوس ماغنوس | |
+| natural philosophy | الفلسفة الطبيعية | old term for physical science |
+| "Paradise Lost" / "Plutarch's Lives" / "Sorrows of Werter" | «الفردوس المفقود» / «سِيَر بلوتارخ» / «آلام فرتر» | books the creature reads |
+| Prometheus | بروميثيوس | |

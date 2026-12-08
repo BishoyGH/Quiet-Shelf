@@ -42,6 +42,16 @@ export const books: Book[] = [
     year: '1921',
     blurb: 'مطر غزير يدفع مسافرًا إلى بيت ريفي معزول، وكتاب قديم يفتح على صورة لا يحب أحد النظر إليها.',
   },
+  {
+    kind: 'book',
+    slug: 'frankenstein',
+    title: 'فرانكنشتاين، أو بروميثيوس الحديث',
+    original: 'Frankenstein; or, The Modern Prometheus',
+    author: 'ماري شيلي',
+    authorOriginal: 'Mary Wollstonecraft Shelley',
+    year: '1818',
+    blurb: 'عالم شاب يبعث الحياة في جسد صنعه بيديه، ثم يهرب منه، فيطارده مخلوقه وحيدًا غاضبًا من جبال الألب إلى جليد القطب.',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
