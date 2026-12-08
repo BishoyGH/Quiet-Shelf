@@ -10,6 +10,14 @@
     "check:files": "node scripts/check-file-count.mjs",
     "preview": "astro preview"
   },
-  "dependencies": { "astro": "^7.4.14" },
-  "devDependencies": { "wrangler": "^4.171.1" }
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "wrangler": "^4.171.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
 }
