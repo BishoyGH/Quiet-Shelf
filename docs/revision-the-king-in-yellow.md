@@ -18,14 +18,24 @@ Speech in « », nested speech in ‹ ›. Verse and the play's quotations keep 
 - **Leftovers.** No stray Latin words other than the intended French; no doubled words except real repetitions.
 - **Errors fixed while drafting.** Merged paragraphs (join with a blank line), a split epigraph, typos, wrong terms (tassets/cuissard, a nested-quote slip, "female fury"), a garbled "can never be made to see" sentence, and in file 10 the jay (القيق, not الغربان), "drunk as a lord", and a garbled door-number phrase.
 
-## Not done
+## Fresh-session revision (2026-12-08)
 
-The comparison was made paragraph by paragraph as each part was written, and then with the automated checks above. A **fresh-session read** of every Arabic paragraph against the English, as done for Jekyll and Hyde and Dorian Gray (which found 195 and 400 fixes), has not been done for this book. Given the earlier books, expect a few hundred small fixes (wrong terms, agreement slips, calqued idioms) when it is.
+Every Arabic paragraph of files 2 to 11 was read against the English (Gutenberg #8492), and the dedication and Cassilda's song (file 1) were checked against the text. About 300 edits were made, mostly in files 9 and 10 (the long war and drunk-walk passages) and the shorter ones in 2 to 6. **No omissions** were found, which matches the earlier books. The paragraph counts still match.
 
-## Weak spots for that fresh session
+What kind of errors were found:
 
-1. The drunk-walk and fever passages ("The Street of Our Lady of the Fields", ch. V and VI; "Rue Barrée", ch. V): long sentences, easy to scramble.
-2. "The Repairer of Reputations": Hildred's unreliable narration, the dates and the legal wording of the Imperial Dynasty of America.
-3. The play fragments (Cassilda's song, the Mask epigraph, "Yhtill") and the names from them.
-4. Calqued idioms in the studio stories: nicknames (Kid Selby, Kidby, Kidney, Tidbits), student slang, "old tabby".
-5. Genders in the Wraith/Sylvia and Jeanne d'Ys passages, and the dual agreement.
+- **Wrong terms.** "الشيخان" for the Senators (now عضوا مجلس الشيوخ), a "destroyer" for the ship, "مصحّة المجانين" for the criminal asylum, elms rendered as sycamores, hyacinths as lavender (now ياقوتيات), pansies, the plover (الزقزاق), the skylight, hussars as "light cavalry" (now الهوسار), ambulances as "cars" (now عربات الإسعاف, since the siege is 1870), the Legation (المفوضية, not السفارة), cabbage-rose, brindle, hat-pin, milliners' boxes, silk socks (not shoes), basement, mulleins and milkweed.
+- **Cat sounds.** In "The Street of the Four Winds" the purring was written with a word for a stream's murmur (خرير); now خرخرة/تخرخر and ماءت.
+- **Garbled or reversed sentences.** The man who "slandered his wife", the "whither my weakness had sent him" clause, "pointing up" (finishing touches), the mask of self-deception that was no longer a mask, an inverted "neither … nor" in file 11, a scrambled "enabled Clifford to hold his head" sentence in the drunk walk, and a bell that "answered" the wrong way round.
+- **Calqued idioms.** "old tabby" (a meddling old gossip, now العجوزة النمّامة), "assist him with your shoe" (a kick), "all to yourself", "clean as a whistle", "Rue Barrée sat on your aspirations" (squashed them).
+- **Agreement slips.** Feminine verbs after Valentine and Rue Barrée, a dual predicate (قفازاها ممزقان), and "a hand warned him" (أنذرته يد).
+- **Style consistency.** One quotation style (comma inside « »), spaced "ـ" dashes replaced with "—", and `_x_` italics replaced with `*x*` in files 10 and 11. A mistaken global quote-comma swap in files 2 to 5 was reverted because it also hit titles in quotes.
+- **Period vocabulary.** Franco-Prussian war and Paris studio terms: the hussars, Uhlans, Mobiles (الحرس المتنقل), the Garde, tassets, rapins, massier, the Ciceri bread seller; a gloss was added for Uhlans.
+
+Names were checked against `glossary.md`. Restaurant name "Mignon's" is now one spelling (مينيون) in both files. New glossary rows were added for the Lethal Chamber, the Legation and the war terms.
+
+## Still open
+
+- The play fragments are in the author's own pseudo-archaic style; they read well, but a native reader's ear on Cassilda's song and "Yhtill" is still worth having.
+- The unreliable narration of "The Repairer of Reputations" was kept ambiguous on purpose; Hildred's dates are as in the English.
+- A third, different reader could still catch small agreement slips in the long file 10; the first fresh pass was thorough but not exhaustive on every dialogue tag.

@@ -291,3 +291,9 @@ Decision (The King in Yellow): Gutenberg #8492, the 1895 collection. One book, 1
 | massier | الماسييه | gloss on first use: كبير طلاب المرسم |
 | grisette | غريزيت | gloss on first use |
 | model (artist's) | العارض / العارضة | |
+| Lethal Chamber | غرفة القتل الرحيم | "The Repairer of Reputations" |
+| Legation (Paris, 1870) | المفوضية | "The Street of the First Shell"; not السفارة |
+| hussars / Uhlans | الهوسار / الأولان (فرسان الرماح الألمان) | gloss on first use |
+| Garde Mobile | الحرس المتنقل | |
+| Mignon's (restaurant) | مينيون | files 10 and 11 |
+| old tabby (Dr. Byram) | العجوزة النمّامة | Clifford's nickname for him |
