@@ -94,7 +94,7 @@ Mockups: phone screens in `docs/mockups/recap.png` (home, filter sheet, book pag
 
 Each phase is its own PR, small enough to review on a phone, and `npm run build` must stay green.
 
-1. **Foundations and PWA shell** (smallest useful result): icons script and icons, manifest, `theme-color`, `apple-touch-icon`, `_headers`, self-hosted font, safe-area CSS, minimal `sw.js` with shell precache and offline page, install card (Android) and iOS hint, update bar. Result: installable, opens fullscreen, shell works offline.
+1. **Foundations and PWA shell** (DONE in the phase 1 PR) (smallest useful result): icons script and icons, manifest, `theme-color`, `apple-touch-icon`, `_headers`, self-hosted font, safe-area CSS, minimal `sw.js` with shell precache and offline page, install card (Android) and iOS hint, update bar. Result: installable, opens fullscreen, shell works offline.
 2. **Offline reading**: runtime cache for visited chapters, "save book for offline" buttons with progress, storage persist request, offline state indicator. Depends on decision A.
 3. **Reader UX**: top bar auto-hide, progress line, "Aa" settings sheet, chapter drawer, new pager, read state. Fix RTL arrows here.
 4. **Library UX**: covers, continue card, book progress, standalone-only tab bar, view transitions.
