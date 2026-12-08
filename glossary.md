@@ -110,3 +110,36 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Walton | والتون | written والتون throughout, never وولتن |
 
 Decision (Frankenstein): the text is the **1831 edition** (Gutenberg #84): Elizabeth is an Italian orphan taken in by the family, there is no Milton epigraph and no author's introduction. Verse quotations (Coleridge, Wordsworth, Shelley's "Mutability") are `>` block-quote lines with the bracketed attribution kept. The creature's own tale opens each paragraph with « and closes with » only at the end.
+
+## Carmilla / كارميلا (J. Sheridan Le Fanu, 1872; Gutenberg #10007)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joseph Sheridan Le Fanu | جوزيف شريدان لو فانو | author |
+| Carmilla / Millarca / Mircalla (Marcia on the old picture) | كارميلا / ميلاركا / ميركالا (مارسيا) | anagram names; letters kept in the same order of sound |
+| Laura | لورا | the narrator |
+| Madame Perrodon | مدام بيرودون | Swiss governess (from Berne = برن) |
+| Mademoiselle De Lafontaine | الآنسة دي لافونتين | finishing governess |
+| General Spielsdorf / Bertha Rheinfeldt | الجنرال شبيلسدورف / برتا راينفلدت | the General's niece and ward |
+| Baron Vordenburg | البارون فوردنبرغ | vampire scholar |
+| Doctor Hesselius | الدكتور هيسيليوس | framing editor in the prologue |
+| Doctor Spielsberg | الدكتور شبيلسبرغ | the local physician (distinct from Spielsdorf) |
+| Count Carlsfeld / Grand Duke Charles | الكونت كارلسفلد / الدوق الأكبر شارل | the masquerade |
+| Matska | ماتسكا | Carmilla's attendant |
+| Martin | مارتن | servant who saw the figure in the lime avenue |
+| Karnstein | كارنشتاين | the extinct family, village and ruined castle |
+| Styria / Upper Styria | ستيريا / ستيريا العليا | |
+| Gratz | غراتس | spelling as in the English text (modern Graz) |
+| Dranfield / Drunstall | درانفيلد / درونشتال | village and road names |
+| Moravia / Silesia / Turkish Serbia / Poland | مورافيا / سيليزيا / صربيا التركية / بولندا | |
+| schloss | القلعة (شلوس) | first use only: "قلعة، أو «شلوس»"; afterwards القلعة or القصر |
+| oupire / vampire | الأوبير / مصّاص الدماء | the mountebank and peasants say oupire; learned characters say vampire (مصّاص دماء، fem. مصّاصة دماء) |
+| revenants | الأموات العائدون | |
+| mountebank | المشعوذ | the pedlar with the amulets |
+| magic lantern | فانوس سحري | |
+| Avernus | أفيرنوس | "descent of Avernus" |
+| Buffon | بوفون | |
+| hippogriff | الهيبوغريف | |
+| Magia Posthuma / Phlegon de Mirabilibus / etc. | kept in Latin script | titles of the Baron's books, given in Latin letters in the Arabic text |
+
+Decision (Carmilla): the text is Gutenberg #10007 (1872 novella, in the Gutenberg text: prologue plus sixteen chapters; the trailing list of other books is not translated). Files: chapter-01 = prologue, chapter-02 to chapter-17 = chapters I to XVI. Laura's narrative is first person, plain literary MSA. The General's long story (chapters XI to XIV) is a nested quotation: each paragraph opens with « and closes with » only at its end, and the Countess's words inside it are in ‹ ›. Shakespeare's lines (Merchant of Venice, chapter II) are rendered as a block quote.

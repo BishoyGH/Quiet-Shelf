@@ -52,6 +52,16 @@ export const books: Book[] = [
     year: '1818',
     blurb: 'عالم شاب يبعث الحياة في جسد صنعه بيديه، ثم يهرب منه، فيطارده مخلوقه وحيدًا غاضبًا من جبال الألب إلى جليد القطب.',
   },
+  {
+    kind: 'book',
+    slug: 'carmilla',
+    title: 'كارميلا',
+    original: 'Carmilla',
+    author: 'جوزيف شريدان لو فانو',
+    authorOriginal: 'Joseph Sheridan Le Fanu',
+    year: '1872',
+    blurb: 'في قلعة منعزلة وسط غابات ستيريا، تنزل فتاة غامضة ضيفةً على أسرة لورا، فتنشأ بين الاثنتين صداقة غريبة، وتبدأ في الأرجاء أمراض لا يفسّرها أحد.',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
