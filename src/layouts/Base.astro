@@ -63,6 +63,13 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
         <p>وجدتَ خطأً؟ <a href={`${site.repo}/issues`}>أبلِغ عنه على GitHub</a>.</p>
       </footer>
     </div>
+    {!reader && (
+      <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي">
+        <a href="/" id="tab-shelf"><span aria-hidden="true">▤</span>الرف</a>
+        <a href="/" id="tab-continue"><span aria-hidden="true">▶</span>تابع</a>
+        <button type="button" id="tab-settings"><span aria-hidden="true">Aa</span>القراءة</button>
+      </nav>
+    )}
     <SettingsSheet />
     {toc && toc.length > 0 && (
       <dialog id="toc" class="drawer" aria-label="فصول الكتاب">

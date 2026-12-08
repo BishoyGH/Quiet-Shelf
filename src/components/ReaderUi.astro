@@ -23,6 +23,14 @@ const { reader } = Astro.props;
     document.querySelectorAll('.list li[data-url]').forEach(function (li) {
       try { if (JSON.parse(localStorage.getItem('qs-read') || '{}')[li.dataset.url]) li.classList.add('read'); } catch (e) {}
     });
+    // Bottom tab bar (shown only in the installed app, by CSS)
+    var tabbar = document.getElementById('tabbar');
+    if (tabbar) {
+      document.body.classList.add('has-tabbar');
+      var shelf = document.getElementById('tab-shelf'); shelf.classList.add('on'); shelf.setAttribute('aria-current', 'page');
+      try { var last = JSON.parse(localStorage.getItem('qs-last') || 'null'); if (last && last.url) document.getElementById('tab-continue').href = last.url; } catch (e) {}
+      document.getElementById('tab-settings').addEventListener('click', function () { document.getElementById('aa-btn').click(); });
+    }
     if (!reader) return;
 
     var top = document.getElementById('top'), bar = document.getElementById('progress-bar');

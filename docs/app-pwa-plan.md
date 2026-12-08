@@ -97,7 +97,7 @@ Each phase is its own PR, small enough to review on a phone, and `npm run build`
 1. **Foundations and PWA shell** (DONE in the phase 1 PR) (smallest useful result): icons script and icons, manifest, `theme-color`, `apple-touch-icon`, `_headers`, self-hosted font, safe-area CSS, minimal `sw.js` with shell precache and offline page, install card (Android) and iOS hint, update bar. Result: installable, opens fullscreen, shell works offline.
 2. **Offline reading** (DONE in the phase 2 PR): runtime cache for visited chapters, "save book for offline" buttons with progress, storage persist request, offline state indicator. Depends on decision A.
 3. **Reader UX** (DONE in the phase 3 PR): top bar auto-hide, progress line, "Aa" settings sheet, chapter drawer, new pager, read state. Fix RTL arrows here.
-4. **Library UX**: covers, continue card, book progress, standalone-only tab bar, view transitions.
+4. **Library UX** (DONE in the phase 4 PR): covers, continue card, book progress, standalone-only tab bar, view transitions.
 5. **Polish and audit**: contrast, a11y pass (screen reader, keyboard), Lighthouse PWA and performance, tests on real Android and iPhone, optional search spike.
 
 Phase 1 plus 2 deliver the PWA ask; 3 and 4 deliver the app feel. Phases 3 and 4 can run in either order.
