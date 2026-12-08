@@ -141,5 +141,11 @@ Decision (Frankenstein): the text is the **1831 edition** (Gutenberg #84): Eliza
 | Buffon | بوفون | |
 | hippogriff | الهيبوغريف | |
 | Magia Posthuma / Phlegon de Mirabilibus / etc. | kept in Latin script | titles of the Baron's books, given in Latin letters in the Arabic text |
+| John Christofer Herenberg | جون كريستوفر هيرينبرغ | author of "Philosophicae et Christianae Cogitationes de Vampiris" |
+| nurse (Laura's infancy) / nursery maid / housekeeper | الحاضنة / الخادمة / مدبّرة البيت | fixed in the fresh-session revision; مربّية is reserved for the governesses (Perrodon, De Lafontaine) |
+| nursery | الحضانة | same word in Laura's narrative and in Carmilla's dream |
+| the lime walk / avenue | ممشى الزيزفون | |
+| ancestor (Baron Vordenburg's) | سلفي | not جدّي (grandfather) |
+| anagram | قلب الحروف (أناغرام) | not تصحيف |
 
 Decision (Carmilla): the text is Gutenberg #10007 (1872 novella, in the Gutenberg text: prologue plus sixteen chapters; the trailing list of other books is not translated). Files: chapter-01 = prologue, chapter-02 to chapter-17 = chapters I to XVI. Laura's narrative is first person, plain literary MSA. The General's long story (chapters XI to XIV) is a nested quotation: each paragraph opens with « and closes with » only at its end, and the Countess's words inside it are in ‹ ›. Shakespeare's lines (Merchant of Venice, chapter II) are rendered as a block quote.
