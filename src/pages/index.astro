@@ -1,24 +1,30 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Library from '../components/Library.astro';
 import { site, books, workUrl } from '../data/site';
+
+// Per-work data for the library: chapter URLs and a reading-time estimate from the real text.
+const chapters = await getCollection('chapters');
+const stories = await getCollection('stories');
+const words = (t: string) => (t.match(/\S+/g) || []).length;
+const WPM = 180; // quiet Arabic reading speed; only used for the length labels
+
+const works = books.map((b) => {
+  const own = b.kind === 'book'
+    ? chapters.filter((c) => c.id.startsWith(b.slug + '/')).sort((x, y) => x.data.order - y.data.order)
+    : stories.filter((s) => s.id === b.slug);
+  const w = own.reduce((n, e) => n + words(e.body ?? ''), 0);
+  return {
+    slug: b.slug, kind: b.kind, url: workUrl(b), title: b.title, author: b.author, authorOriginal: b.authorOriginal,
+    original: b.original, year: b.year, genres: b.genres, color: b.color,
+    chapters: b.kind === 'book' ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
+    minutes: Math.max(1, Math.round(w / WPM)),
+  };
+});
 ---
 <Base title={site.name}>
   <h1>{site.name}</h1>
   <p class="meta">{site.tagline}</p>
-  <ul class="list">
-    {books.map((b) => (
-      <li><a href={workUrl(b)}>{b.title}</a> <span class="meta">— {b.author}</span></li>
-    ))}
-  </ul>
-  <p id="resume-home" class="meta"></p>
-  <script is:inline>
-    try {
-      var r = JSON.parse(localStorage.getItem('qs-last') || 'null');
-      if (r && r.url) {
-        var el = document.getElementById('resume-home');
-        el.innerHTML = 'تابع من حيث توقفت: <a></a>';
-        var a = el.querySelector('a'); a.href = r.url; a.textContent = r.title;
-      }
-    } catch (e) {}
-  </script>
+  <Library works={works} />
 </Base>

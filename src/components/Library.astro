@@ -1,0 +1,265 @@
+---
+// Home page library: covers, search, genre/form chips, filter sheet (with a searchable author picker),
+// sort, continue-reading card and per-work progress. Everything is pre-rendered; the script only
+// filters, sorts and adds on-device state (progress, saved offline), so it works offline.
+import { GENRES } from '../data/site';
+interface Work {
+  slug: string; kind: 'story' | 'book'; url: string; title: string; author: string; authorOriginal: string;
+  original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number;
+}
+interface Props { works: Work[] }
+const { works } = Astro.props;
+
+const chapLabel = (n: number) => n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`;
+const hours = (m: number) => {
+  if (m < 60) return 'أقل من ساعة';
+  const h = Math.round(m / 60);
+  return h === 1 ? 'نحو ساعة' : h === 2 ? 'نحو ساعتين' : h <= 10 ? `نحو ${h} ساعات` : `نحو ${h} ساعة`;
+};
+const authors = [...new Set(works.map((w) => w.author))];
+---
+<section id="library" class="library">
+  <div id="continue" class="continue" hidden>
+    <a id="continue-link" href="/" class="cover mini"><span id="continue-cover"></span></a>
+    <div class="cbody">
+      <div class="meta">تابع القراءة</div>
+      <a id="continue-title" href="/" class="ctitle"></a>
+      <div class="meta" id="continue-sub"></div>
+      <div class="cprog"><i id="continue-bar"></i></div>
+    </div>
+  </div>
+
+  <div class="lib-search"><input type="search" id="q" placeholder="ابحث عن عنوان أو مؤلف" aria-label="ابحث عن عنوان أو مؤلف" autocomplete="off" /></div>
+
+  <div class="chips" id="genre-chips" role="group" aria-label="النوع الأدبي">
+    <button type="button" class="chip" data-all aria-pressed="true">الكل</button>
+    {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}
+  </div>
+  <div class="chips" id="form-chips" role="group" aria-label="الشكل">
+    <button type="button" class="chip" data-form="book" aria-pressed="false">رواية</button>
+    <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button>
+    <button type="button" class="chip filter-btn" id="open-filters" aria-haspopup="dialog">⚙ الفلاتر <span id="fcount"></span></button>
+  </div>
+
+  <div class="lib-bar">
+    <b id="count" role="status">{works.length} أعمال</b>
+    <label class="sortlbl">الترتيب
+      <select id="sort">
+        <option value="added">الأحدث إضافة</option>
+        <option value="title">العنوان</option>
+        <option value="author">المؤلف</option>
+        <option value="length">الأقصر أولًا</option>
+      </select>
+    </label>
+  </div>
+
+  <ul id="cards" class="cards">
+    {works.map((w) => (
+      <li class="wcard" data-slug={w.slug}>
+        <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span></a>
+        <div class="cbody">
+          <a class="ctitle" href={w.url}>{w.title}</a>
+          <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : chapLabel(w.chapters.length)} · {hours(w.minutes)}</div>
+          <div class="tags">{w.genres.map((g) => <span class="tag">{g}</span>)}</div>
+          <div class="cprog" hidden><i></i></div>
+          <div class="meta cstate"></div>
+        </div>
+      </li>
+    ))}
+  </ul>
+  <p id="empty" class="meta" hidden>لا توجد أعمال تطابق هذه الفلاتر. <button type="button" class="linkbtn" id="empty-clear">مسح الفلاتر</button></p>
+
+  <dialog id="filters" class="sheet" aria-label="الفلاتر">
+    <div class="sheet-head"><b>الفلاتر</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+    <div class="set-row"><span class="set-label">النوع الأدبي</span><div class="chips wrap" id="f-genres">
+      {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}</div></div>
+    <div class="set-row"><span class="set-label">الشكل</span><div class="chips wrap" id="f-forms">
+      <button type="button" class="chip" data-form="book" aria-pressed="false">رواية</button>
+      <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button></div></div>
+    <div class="set-row"><span class="set-label">المؤلف</span>
+      <button type="button" class="picker-btn" id="author-btn" aria-expanded="false" aria-controls="author-panel">الكل ▾</button>
+      <div id="author-panel" class="author-panel" hidden>
+        <input type="search" id="author-q" placeholder="ابحث عن مؤلف" aria-label="ابحث عن مؤلف" autocomplete="off" />
+        <ul id="author-list" class="author-list"></ul>
+      </div></div>
+    <div class="set-row"><span class="set-label">الحالة</span><div class="chips wrap" id="f-status">
+      <button type="button" class="chip" data-status="new" aria-pressed="false">لم أبدأ</button>
+      <button type="button" class="chip" data-status="reading" aria-pressed="false">أقرأ الآن</button>
+      <button type="button" class="chip" data-status="done" aria-pressed="false">أنهيته</button>
+      <button type="button" class="chip" data-status="saved" aria-pressed="false">محفوظ دون اتصال</button></div></div>
+    <div class="set-row"><span class="set-label">الطول</span><div class="chips wrap" id="f-length">
+      <button type="button" class="chip" data-length="short" aria-pressed="false">أقل من ساعة</button>
+      <button type="button" class="chip" data-length="medium" aria-pressed="false">بضع ساعات</button>
+      <button type="button" class="chip" data-length="long" aria-pressed="false">طويل</button></div></div>
+    <div class="sheet-foot"><button type="button" class="primary" id="f-show">عرض النتائج</button><button type="button" class="ghostbtn" id="f-clear">مسح</button></div>
+  </dialog>
+
+  <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
+</section>
+<script>
+  type Work = { slug: string; kind: string; url: string; title: string; author: string; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number };
+  const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
+  const works = data.works;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const lsGet = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
+
+  // ---- on-device state: read marks, positions, last chapter, saved copies ----
+  let read: Record<string, number> = {};
+  try { read = JSON.parse(lsGet('qs-read') || '{}'); } catch {}
+  const pos = (u: string) => parseFloat(lsGet('qs-pos:' + u) || '0') || 0;
+  const readCount = (w: Work) => w.chapters.filter((u) => read[u]).length;
+  const status = (w: Work) => {
+    const n = readCount(w);
+    if (n === w.chapters.length) return 'done';
+    return n > 0 || w.chapters.some((u) => pos(u) > 0.01) ? 'reading' : 'new';
+  };
+  const savedSlugs = new Set<string>();
+  async function loadSaved() {
+    if (!('caches' in window)) return;
+    for (const w of works) {
+      const hits = await Promise.all(w.chapters.map((u) => caches.match(u)));
+      if (hits.every(Boolean)) savedSlugs.add(w.slug);
+    }
+    render();
+  }
+
+  // ---- filter state (kept in the URL hash so a filtered view can be restored or shared) ----
+  const state = { q: '', genres: new Set<string>(), forms: new Set<string>(), authors: new Set<string>(), status: new Set<string>(), length: new Set<string>(), sort: 'added' };
+  function toHash() {
+    const p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    (['genres', 'forms', 'authors', 'status', 'length'] as const).forEach((k) => state[k].size && p.set(k, [...state[k]].join('|')));
+    if (state.sort !== 'added') p.set('sort', state.sort);
+    const s = p.toString();
+    history.replaceState(null, '', location.pathname + location.search + (s ? '#' + s : ''));
+  }
+  function fromHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    state.q = p.get('q') || '';
+    (['genres', 'forms', 'authors', 'status', 'length'] as const).forEach((k) => { state[k] = new Set((p.get(k) || '').split('|').filter(Boolean)); });
+    state.sort = p.get('sort') || 'added';
+  }
+
+  // Arabic-friendly matching: ignore tashkeel, tatweel and alef/ya/ta-marbuta variants.
+  const norm = (s: string) => s.toLowerCase().replace(/[ً-ٰٟـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+  const bucket = (m: number) => (m < 60 ? 'short' : m <= 240 ? 'medium' : 'long');
+
+  function matches(w: Work) {
+    if (state.q) {
+      const hay = norm([w.title, w.author, w.authorOriginal, w.original].join(' '));
+      if (!state.q.split(/\s+/).filter(Boolean).every((t) => hay.includes(norm(t)))) return false;
+    }
+    if (state.genres.size && !w.genres.some((g) => state.genres.has(g))) return false;
+    if (state.forms.size && !state.forms.has(w.kind)) return false;
+    if (state.authors.size && !state.authors.has(w.author)) return false;
+    if (state.length.size && !state.length.has(bucket(w.minutes))) return false;
+    if (state.status.size) {
+      const st = status(w);
+      const ok = [...state.status].some((s) => (s === 'saved' ? savedSlugs.has(w.slug) : s === st));
+      if (!ok) return false;
+    }
+    return true;
+  }
+  const countLabel = (n: number) => (n === 0 ? 'لا أعمال' : n === 1 ? 'عمل واحد' : n === 2 ? 'عملان' : n <= 10 ? `${n} أعمال` : `${n} عملًا`);
+  const chapLabel = (n: number) => (n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`);
+
+  const list = $('cards');
+  const items = new Map<string, HTMLElement>(works.map((w) => [w.slug, list.querySelector(`[data-slug="${w.slug}"]`) as HTMLElement]));
+  function sorted(ws: Work[]) {
+    const a = ws.slice();
+    if (state.sort === 'title') a.sort((x, y) => x.title.localeCompare(y.title, 'ar'));
+    else if (state.sort === 'author') a.sort((x, y) => x.author.localeCompare(y.author, 'ar') || x.title.localeCompare(y.title, 'ar'));
+    else if (state.sort === 'length') a.sort((x, y) => x.minutes - y.minutes);
+    else a.reverse(); // newest added first (works are listed oldest to newest in site.ts)
+    return a;
+  }
+
+  function pressed(root: ParentNode, attr: string, set: Set<string>) {
+    root.querySelectorAll<HTMLElement>(`[data-${attr}]`).forEach((b) => b.setAttribute('aria-pressed', String(set.has(b.dataset[attr]!))));
+  }
+  function render() {
+    const shown = sorted(works.filter(matches));
+    const shownSlugs = new Set(shown.map((w) => w.slug));
+    shown.forEach((w) => list.appendChild(items.get(w.slug)!));
+    works.forEach((w) => { items.get(w.slug)!.hidden = !shownSlugs.has(w.slug); });
+    $('count').textContent = countLabel(shown.length);
+    $('empty').hidden = shown.length > 0;
+    $('f-show').textContent = shown.length ? `عرض ${countLabel(shown.length)}` : 'لا نتائج';
+    // card state
+    works.forEach((w) => {
+      const li = items.get(w.slug)!, st = status(w), n = readCount(w);
+      const prog = li.querySelector<HTMLElement>('.cprog')!, txt = li.querySelector<HTMLElement>('.cstate')!;
+      const parts: string[] = [];
+      if (st === 'done') parts.push('✓ أنهيتَه');
+      else if (st === 'reading') parts.push(w.chapters.length > 1 ? `قرأتَ ${n} من ${chapLabel(w.chapters.length)}` : 'بدأتَ القراءة');
+      if (savedSlugs.has(w.slug)) parts.push('محفوظ دون اتصال');
+      txt.textContent = parts.join(' · ');
+      const frac = w.chapters.length > 1 ? n / w.chapters.length : st === 'done' ? 1 : pos(w.chapters[0]);
+      prog.hidden = st === 'new';
+      (prog.firstElementChild as HTMLElement).style.width = Math.round(frac * 100) + '%';
+    });
+    // controls
+    pressed($('genre-chips'), 'genre', state.genres); pressed($('f-genres'), 'genre', state.genres);
+    $('genre-chips').querySelector('[data-all]')!.setAttribute('aria-pressed', String(state.genres.size === 0));
+    pressed($('form-chips'), 'form', state.forms); pressed($('f-forms'), 'form', state.forms);
+    pressed($('f-status'), 'status', state.status); pressed($('f-length'), 'length', state.length);
+    const active = state.forms.size + state.authors.size + state.status.size + state.length.size + (state.genres.size ? 1 : 0);
+    $('fcount').textContent = active ? `· ${active}` : '';
+    $('author-btn').textContent = (state.authors.size ? [...state.authors].join('، ') : 'الكل') + ' ▾';
+    ($('q') as HTMLInputElement).value = state.q;
+    ($('sort') as HTMLSelectElement).value = state.sort;
+    drawAuthors();
+    toHash();
+  }
+
+  // ---- author picker: searchable, sorted by Arabic name, with work counts ----
+  function drawAuthors() {
+    const q = norm(($('author-q') as HTMLInputElement).value);
+    const ul = $('author-list'); ul.textContent = '';
+    data.authors.slice().sort((a, b) => a.localeCompare(b, 'ar')).filter((a) => !q || norm(a).includes(q)).forEach((a) => {
+      const n = works.filter((w) => w.author === a).length;
+      const li = document.createElement('li'); const lab = document.createElement('label');
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = state.authors.has(a);
+      cb.addEventListener('change', () => { cb.checked ? state.authors.add(a) : state.authors.delete(a); render(); });
+      lab.append(cb, ` ${a} `); const c = document.createElement('span'); c.className = 'meta'; c.textContent = `(${n})`; lab.append(c);
+      li.append(lab); ul.append(li);
+    });
+  }
+  $('author-btn').addEventListener('click', () => {
+    const p = $('author-panel'); p.hidden = !p.hidden; $('author-btn').setAttribute('aria-expanded', String(!p.hidden));
+  });
+  $('author-q').addEventListener('input', drawAuthors);
+
+  // ---- wiring ----
+  const toggle = (set: Set<string>, v: string) => { set.has(v) ? set.delete(v) : set.add(v); render(); };
+  document.querySelectorAll<HTMLElement>('[data-genre]').forEach((b) => b.addEventListener('click', () => toggle(state.genres, b.dataset.genre!)));
+  document.querySelectorAll<HTMLElement>('[data-form]').forEach((b) => b.addEventListener('click', () => toggle(state.forms, b.dataset.form!)));
+  document.querySelectorAll<HTMLElement>('[data-status]').forEach((b) => b.addEventListener('click', () => toggle(state.status, b.dataset.status!)));
+  document.querySelectorAll<HTMLElement>('[data-length]').forEach((b) => b.addEventListener('click', () => toggle(state.length, b.dataset.length!)));
+  $('genre-chips').querySelector('[data-all]')!.addEventListener('click', () => { state.genres.clear(); render(); });
+  $('q').addEventListener('input', (e) => { state.q = (e.target as HTMLInputElement).value.trim(); render(); });
+  $('sort').addEventListener('change', (e) => { state.sort = (e.target as HTMLSelectElement).value; render(); });
+  const clearAll = () => { state.q = ''; (['genres', 'forms', 'authors', 'status', 'length'] as const).forEach((k) => state[k].clear()); render(); };
+  $('empty-clear').addEventListener('click', clearAll); $('f-clear').addEventListener('click', clearAll);
+  const dlg = $('filters') as HTMLDialogElement;
+  $('open-filters').addEventListener('click', () => dlg.showModal());
+  $('f-show').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  dlg.querySelector('[data-close]')!.addEventListener('click', () => dlg.close());
+
+  // ---- continue-reading card ----
+  try {
+    const last = JSON.parse(lsGet('qs-last') || 'null');
+    const w = last && works.find((x) => x.chapters.includes(last.url));
+    if (w) {
+      $('continue').hidden = false;
+      ($('continue-link') as HTMLAnchorElement).href = last.url; ($('continue-link') as HTMLElement).style.setProperty('--c', w.color);
+      $('continue-cover').textContent = w.title;
+      const t = $('continue-title') as HTMLAnchorElement; t.href = last.url; t.textContent = last.title;
+      $('continue-sub').textContent = w.author;
+      $('continue-bar').style.width = Math.round((w.chapters.length > 1 ? readCount(w) / w.chapters.length : pos(w.chapters[0])) * 100) + '%';
+    }
+  } catch {}
+
+  fromHash(); render(); loadSaved();
+</script>
