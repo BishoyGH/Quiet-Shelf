@@ -192,3 +192,67 @@ Decision (Carmilla): the text is Gutenberg #10007 (1872 novella, in the Gutenber
 | Babylonian finger on the wall | إصبع بابل على الجدار | |
 
 Decision (Jekyll and Hyde): the text is Gutenberg #43 (David Widger's e-text of the 1886 novella; the Gutenberg file is the standard ten-chapter text). Files: chapter-01 to chapter-10 in the order of the English headings. Narrative voice: third person for chapters 1-8 (plain literary MSA, the lawyer's quiet irony kept), first person for Lanyon's narrative (ch. 9) and Jekyll's statement (ch. 10). Letters and documents are separate paragraphs; the letter's own words open with « and close with ». Speech is in « », speech inside speech in ‹ ›, as in the other books. Hyde is "هو" throughout Jekyll's statement; in the passage where the narrator says "He, I say—I cannot say, I" the Arabic keeps هو/أنا as in the English. Servants: خادم/خدم for servants in general, كبير الخدم for the butler Poole, الوصيف for the footman, الخادمة for the maid (the witness in ch. 4 is "الخادمة" too), الطباخة for the cook.
+
+## The Picture of Dorian Gray / صورة دوريان غراي (Oscar Wilde, 1890 magazine text, 1891 book text; Gutenberg #174)
+
+| English | العربية | Notes |
+|---|---|---|
+| Oscar Wilde | أوسكار وايلد | author |
+| The Picture of Dorian Gray | صورة دوريان غراي | |
+| Dorian Gray | دوريان غراي | |
+| Lord Henry Wotton ("Harry") | اللورد هنري ووتن («هاري») | "Harry" is هاري everywhere |
+| Basil Hallward | باسل هولوارد | the painter |
+| Sibyl Vane | سيبل فاين | |
+| James Vane | جيمس فاين | Sibyl's brother, "جيم" in speech |
+| Mrs. Vane | السيدة فاين | |
+| Mr. Isaacs | السيد إيزاكس | the theatre manager; the text calls him "the Jew". Chapter notes (ch. 5 to 8 files) say plainly that Wilde's portrayal is a prejudiced one |
+| Lady Agatha | الليدي أغاثا | Lord Henry's aunt = عمّته (عمتي/عمتك) |
+| Lord Fermor | اللورد فيرمور | Lord Henry's uncle George |
+| Lady Henry (Victoria) | الليدي هنري (فيكتوريا) | Lord Henry's wife |
+| Lord Kelso | اللورد كيلسو | Dorian's grandfather |
+| Margaret Devereux | مارغريت ديفرو | Dorian's mother |
+| Lord Radley / Lady Radley | اللورد رادلي / الليدي رادلي | Dorian's guardian |
+| Duchess of Harley | دوقة هارلي | |
+| Sir Thomas Burdon | السير توماس بوردن | |
+| Mr. Erskine of Treadley | السيد إرسكين من تريدلي | |
+| Mrs. Vandeleur | السيدة فانديلر | |
+| Lord Faudel | اللورد فاودل | |
+| Lady Brandon | الليدي براندون | |
+| Lady Gwendolen | الليدي غوندولين | Lord Henry's sister |
+| Parker | باركر | Hallward's servant = الخادم |
+| Mrs. Leaf | السيدة ليف | housekeeper = مدبّرة البيت (as in the other books) |
+| Victor | فيكتور | Dorian's French valet in ch. 8 to 11; the valet is "الخادم الخاص" in general |
+| Francis | فرنسيس | Dorian's valet from ch. 12 on |
+| Mr. Hubbard | السيد هوبارد | the frame-maker |
+| Alan Campbell | آلان كامبل | 152 Hertford Street = رقم 152 في شارع هارتفورد |
+| Adrian Singleton | أدريان سينغلتون | |
+| Darlington / George (ch. 16) | دارلينغتون / جورج | Singleton's relations |
+| Lord Staveley, Sir Henry Ashton, Duke of Berwick, Duke of Perth, Lord Gloucester | اللورد ستافلي، السير هنري أشتون، دوق بيرويك، دوق بيرث، اللورد غلوستر | |
+| Lady Narborough | الليدي ناربورو | Lord Henry's friend, ch. 15 |
+| Ernest Harrowden, Lady Ruxton, Mrs. Erlynne, Lady Alice and Mr. Chapman | إرنست هارودن، الليدي راكستون، السيدة إرلين، الليدي أليس والسيد تشابمان | guests, ch. 15 |
+| Madame de Ferrol | مدام دو فيرول | |
+| Duke and Duchess of Monmouth (Gladys) | دوق مونموث ودوقته (غلاديس) | "the little duchess" = الدوقة الصغيرة |
+| Sir Geoffrey Clouston | السير جيفري كلوستون | the duchess's brother |
+| Thornton | ثورنتون | the head-keeper = كبير الحرّاس; a keeper = حارس الصيد |
+| Hetty Merton | هيتي ميرتون | |
+| Lady Branksome, Lord Poole, Lord Grotrian | الليدي برانكسوم، اللورد بول، اللورد غروتريان | |
+| Selby Royal / Selby | سيلبي رويال / سيلبي | |
+| Mayfair | مايفير | |
+| Curzon Street | شارع كرزن | |
+| the Albany | «الألباني» | |
+| Grosvenor Square | ساحة غروسفنر | |
+| South Audley Street | شارع ساوث أودلي | |
+| Euston Road | شارع يوستن | |
+| Covent Garden | كوفنت غاردن | |
+| Prince Charming | الأمير الساحر | Sibyl's pet name for Dorian |
+| Prince Paradox | الأمير المفارقة | the duchess's name for Lord Henry |
+| the portrait | الصورة | the painting is "الصورة"; "اللوحة" is used for the canvas as an object |
+| the yellow book (À rebours, never named) | الكتاب الأصفر | |
+| the new Hedonism | مذهب جديد في المتعة | Lord Henry's idea; "مذهب المتعة" in later mentions |
+| butler / footman / coachman | كبير الخدم / الوصيف / الحوذي | as in Jekyll and Hyde |
+| brougham / hansom | عربة البروهام / عربة هانسوم | |
+| Blue Book | الكتاب الأزرق | |
+| beaters (ch. 18) | الطرّادون | |
+| strawberry leaves | أوراق الفراولة | the ducal coronet |
+
+Decision (Dorian Gray): the text is Gutenberg #174, which is the 1891 book edition: 20 chapters plus the Preface (the 1890 *Lippincott's* magazine text has 13 chapters and no Preface). Files: chapter-01 = the Preface (المقدمة) with its aphorisms; chapter-02 to chapter-21 = the English chapters I to XX (file number = chapter number + 1). Wilde's epigrams are rendered as natural Arabic sayings, not word for word. Speech is in « », nested speech in ‹ ›; verse is a `>` blockquote line by line; the French verse of Gautier (ch. 15 file) is kept in French. A chapter `note` is used where a reader would otherwise miss something (the antisemitic portrayal in the theatre chapters, borrowed Shakespeare lines, the idioms in the dialogue chapters).
