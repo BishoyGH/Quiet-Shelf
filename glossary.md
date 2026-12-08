@@ -125,6 +125,35 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Lincoln's Inn | «لينكولنز إن» | |
 | Hampton Court | هامبتون كورت | |
 | the Pit (hell) | الهاوية | «شياطين الهاوية» |
+| Esk / Kettleness / Mulgrave Woods | نهر إسك / كيتلنس / غابات ملغريف | Whitby places (ch. 6–8) |
+| East Cliff / West Cliff / the Crescent | الجرف الشرقي / الجرف الغربي / «ذا كريسنت» | |
+| Tate Hill Pier / St. Mary's Church | رصيف تيت هيل / كنيسة القديسة مريم | |
+| Robin Hood's Bay / Runswick / Staithes | خليج روبن هود / رونزويك / ستيثز | |
+| Mr. Swales | السيد سويلز | the old man on the seat; rural Levantine-tinged speech |
+| thruff-stean / tombstone | ثروف ستين («الحجارة العابرة») / شاهد القبر | local word, glossed once in ch. 7 |
+| the _Demeter_ / Varna | _ديميتر_ / فارنا | the Russian schooner |
+| schooner / searchlight / coastguard | مركب شراعي / مصباح كاشف / خفير السواحل | |
+| mate / second mate / steersman | المساعد (الأول) / المساعد الثاني / الموجّه (ملّاح الدفة) | the ship's crew in the log |
+| larboard / starboard | الميسرة / الميمنة | |
+| reef (Whitby, rocky) | حيد صخري | not «شعاب مرجانية» (coral) |
+| moors (Yorkshire) | الأراضي المرتفعة المكشوفة | not «مستنقعات» |
+| Board of Trade / Admiralty Court | مجلس التجارة / محكمة الأميرالية | |
+| Hull / Hamburg | مدينة هَل / هامبورغ | |
+| curate | القسّ المساعد | not «الخوري» |
+| chaplain | القسيس | English mission church, Buda-Pesth |
+| Hillingham | هيلينغهام | the Westenras' house |
+| Carter, Paterson & Co. / Billington & Son | «كارتر وباترسون وشركاهما» / «بيلينغتون وابنه» | |
+| King's Cross / Great Northern Railway | كينغز كروس / سكة حديد الشمال الكبرى | |
+| Great Eastern Hotel / Albemarle Hotel | فندق «غريت إيسترن» / فندق ألبيمارل | |
+| Liverpool Street | ليفربول ستريت | |
+| transfusion / defibrinate | نقل الدم / نزع الفيبرين | |
+| Gott in Himmel | «غوت إن هيمل» | German kept, as in the source |
+| zoöphagous (life-eating) maniac | مجنون «آكل الأحياء» (يلتهم الحياة) | Renfield |
+| Sister Agatha | الأخت أغاثا | |
+| "New Woman" | «المرأة الجديدة» | |
+| "Pop" (Popular concert) | «حفلة شعبية» (بوب) | Lucy's slang |
+| dusty miller (= drowsiness) | النعاس («الطحان المغبر») | |
+| harness / double harness (Quincey's proposal) | عدّة الجرّ / مقرونين في عدّة جرّ واحدة | |
 
 ### Dracula: style and dialect decisions
 
