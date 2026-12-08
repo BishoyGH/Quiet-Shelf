@@ -18,6 +18,15 @@ export interface Book {
 // Add new books here; chapters live in src/content/chapters/<slug>/.
 export const books: Book[] = [
   {
+    slug: 'cool-air',
+    title: 'الهواء البارد',
+    original: 'Cool Air',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1939',
+    blurb: 'حكاية من العلم المظلم عن طبيب إسباني غامض يحاول هزيمة الموت بالتبريد.',
+  },
+  {
     slug: 'sample',
     title: 'نموذج تجريبي',
     original: 'Sample',
