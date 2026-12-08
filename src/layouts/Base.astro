@@ -1,10 +1,19 @@
 ---
 import '../styles/global.css';
-import Controls from '../components/Controls.astro';
 import Pwa from '../components/Pwa.astro';
+import SettingsSheet from '../components/SettingsSheet.astro';
+import ReaderUi from '../components/ReaderUi.astro';
 import { site } from '../data/site';
-interface Props { title: string; description?: string }
-const { title, description = site.tagline } = Astro.props;
+export interface TocItem { href: string; title: string }
+interface Props {
+  title: string;
+  description?: string;
+  reader?: boolean;      // chapter/story page: progress line, auto-hiding bar, read state, key navigation
+  toc?: TocItem[];       // chapters of the current book (enables the chapter drawer)
+  tocTitle?: string;
+  current?: string;      // href of the current chapter
+}
+const { title, description = site.tagline, reader = false, toc, tocTitle = '', current = '' } = Astro.props;
 ---
 <!doctype html>
 <html lang="ar" dir="rtl" data-theme="paper">
@@ -22,28 +31,52 @@ const { title, description = site.tagline } = Astro.props;
     <meta name="description" content={description} />
     <title>{title === site.name ? title : `${title} — ${site.name}`}</title>
     <script is:inline>
-      // Apply saved theme/size before paint to avoid a flash.
+      // Apply saved reading settings before paint (no flash). Keys: qs-theme, qs-fs, qs-lh, qs-font, qs-align.
       try {
-        var t = localStorage.getItem('qs-theme'), s = localStorage.getItem('qs-fs');
-        if (t) document.documentElement.dataset.theme = t;
+        var d = document.documentElement, g = function (k) { return localStorage.getItem(k); };
+        var t = g('qs-theme');
+        if (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) t = 'night';
+        if (t) d.dataset.theme = t;
         var m = document.querySelector('meta[name=theme-color]');
         if (m) m.content = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' }[t || 'paper'] || '#F5EFE0';
-        if (s) document.documentElement.style.setProperty('--fs', s);
+        if (g('qs-fs')) d.style.setProperty('--fs', g('qs-fs'));
+        if (g('qs-lh')) d.style.setProperty('--lh', g('qs-lh'));
+        if (g('qs-font')) d.dataset.font = g('qs-font');
+        if (g('qs-align')) d.dataset.align = g('qs-align');
       } catch (e) {}
     </script>
   </head>
   <body>
+    <a class="skip" href="#main">انتقل إلى المحتوى</a>
     <div class="wrap">
-      <header class="top">
+      <header class="top" id="top" data-reader={reader ? '1' : undefined}>
         <a class="brand" href="/">{site.name}</a>
-        <Controls />
+        <div class="top-actions">
+          {toc && toc.length > 0 && <button type="button" id="toc-btn" aria-haspopup="dialog" aria-controls="toc">☰ الفصول</button>}
+          <button type="button" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">Aa</button>
+        </div>
+        {reader && <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>}
       </header>
-      <main><slot /></main>
+      <main id="main"><slot /></main>
       <footer>
         <p>نصوص الأعمال الأصلية من الملكية العامة. الترجمات العربية مرخّصة CC0، والشيفرة البرمجية برخصة MIT.</p>
         <p>وجدتَ خطأً؟ <a href={`${site.repo}/issues`}>أبلِغ عنه على GitHub</a>.</p>
       </footer>
     </div>
+    <SettingsSheet />
+    {toc && toc.length > 0 && (
+      <dialog id="toc" class="drawer" aria-label="فصول الكتاب">
+        <div class="sheet-head"><b>{tocTitle}</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+        <ol class="toc-list">
+          {toc.map((t) => (
+            <li data-url={t.href} class={t.href === current ? 'cur' : undefined}>
+              <a href={t.href} aria-current={t.href === current ? 'page' : undefined}>{t.title}</a>
+            </li>
+          ))}
+        </ol>
+      </dialog>
+    )}
+    <ReaderUi reader={reader} />
     <Pwa />
   </body>
 </html>

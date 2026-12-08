@@ -13,7 +13,7 @@ const b = books.find((x) => x.kind === 'story' && x.slug === slug)!;
 const { Content } = await render(entry);
 const url = `/stories/${slug}/`;
 ---
-<Base title={`${entry.data.title} — ${b.author}`}>
+<Base title={`${entry.data.title} — ${b.author}`} reader>
   <p class="meta"><a href="/">{site.name}</a> · {b.author} ({b.authorOriginal}) · {b.original}, {b.year}</p>
   <h1>{entry.data.title}</h1>
   <span class="label">{site.aiLabel}</span>
