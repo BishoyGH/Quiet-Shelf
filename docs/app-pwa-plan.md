@@ -43,6 +43,17 @@ Non-goals (for now): accounts or sync across devices, push notifications, a back
 **Optional later**
 15. Offline search. A static index such as Pagefind works offline, but Arabic needs diacritic and alef/ya/ta-marbuta normalisation and I have not verified Pagefind's Arabic support, so treat this as a spike, not a commitment.
 
+## 3a. Categories and filters (requested 2026-12-08)
+
+Mockups of the home, filter sheet, book page and reader: `docs/mockups/all.png` (source `docs/mockups/mockup.html`). They are static illustrations, not the final design.
+
+- **Data**: extend `Book` in `src/data/site.ts` with `genres: string[]` (e.g. رعب، قوطي، خيال علمي، غموض، فلسفي) and keep `kind` (قصة/رواية), `author`, `year`. Genres come from one fixed list in `site.ts` so spelling stays consistent. Reading length is computed at build time from the chapter word counts (no manual field). The final genre assignments need Bishoy's approval; the mockup uses a first guess.
+- **Home**: search box (title and author, with Arabic normalisation: ignore tashkeel, unify alef/ya/ta marbuta), a row of genre chips, a second row with form chips and a "filters" button showing the active count, and a sort menu (newest, title, author, length).
+- **Filter sheet** (bottom sheet): genre (multi-select), form, author, status (not started, reading, finished, saved offline), length bucket. Counts update live ("عرض 2 نتيجة"), with a clear button.
+- **Status filters** use data that exists only on the device (`localStorage` progress, SW cache list), so they run client-side. Everything else can be pre-rendered, so the list works without JS.
+- **Implementation**: a small vanilla script that reads a JSON blob of works embedded in the home page; no framework and no network, so filtering works offline. Filter state goes in the URL hash so a filtered view can be shared or restored.
+- **Scale**: with 6 works this is more than needed today, so build the chips and sheet in phase 4 but keep the data fields in phase 1 so new works are tagged from the start. Per-chapter filtering inside a book is not planned.
+
 ## 4. PWA design
 
 **Manifest** (`public/manifest.webmanifest`): `name` "الرف الهادئ", `short_name` "الرف", `lang: "ar"`, `dir: "rtl"`, `start_url: "/?source=pwa"`, `scope: "/"`, `display: "standalone"`, `background_color` and `theme_color` from the paper theme, `description` from `site.tagline`, a `shortcuts` entry for "continue reading", and `screenshots` (narrow, phone) so Chrome Android shows the richer install sheet. Link it and `theme-color` from `Base.astro`.
