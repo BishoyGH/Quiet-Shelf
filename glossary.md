@@ -256,3 +256,44 @@ Decision (Jekyll and Hyde): the text is Gutenberg #43 (David Widger's e-text of 
 | strawberry leaves | أوراق الفراولة | the ducal coronet |
 
 Decision (Dorian Gray): the text is Gutenberg #174, which is the 1891 book edition: 20 chapters plus the Preface (the 1890 *Lippincott's* magazine text has 13 chapters and no Preface). Files: chapter-01 = the Preface (المقدمة) with its aphorisms; chapter-02 to chapter-21 = the English chapters I to XX (file number = chapter number + 1). Wilde's epigrams are rendered as natural Arabic sayings, not word for word. Speech is in « », nested speech in ‹ ›; verse is a `>` blockquote line by line; the French verse of Gautier (ch. 15 file) is kept in French. A chapter `note` is used where a reader would otherwise miss something (the antisemitic portrayal in the theatre chapters, borrowed Shakespeare lines, the idioms in the dialogue chapters).
+
+Decision (The King in Yellow): Gutenberg #8492, the 1895 collection. One book, 11 files: `chapter-01` is the dedication and Cassilda's song (الإهداء وأغنية كاسيلدا), then one file per story in the English order (file 2 = The Repairer of Reputations … file 11 = Rue Barrée). Names below are fixed for all of them.
+
+| English | العربية | Notes |
+|---|---|---|
+| The King in Yellow | الملك في الأصفر | the forbidden play and the book |
+| Carcosa | كاركوزا | |
+| Hali | هالي | |
+| Hastur | هاستور | |
+| Yhtill | يهتيل | |
+| Aldebaran / the Hyades | الدبران / الهيادس | |
+| Alar, Demhe, Aldones, Uoht, Thale, Naotalba | ألار، ديمهي، ألدونيس، أووهت، ثالي، ناوتالبا | names from the play |
+| Cassilda / Camilla | كاسيلدا / كاميلا | |
+| the Yellow Sign | العلامة الصفراء | |
+| the Pallid Mask | القناع الشاحب | |
+| Phantom of Truth | شبح الحقيقة | |
+| Hildred Castaigne | هيلدريد كاستين | "The Repairer of Reputations" |
+| Mr. Wilde (the repairer) | السيد وايلد | |
+| Louis / Hawberk / Constance | لوي / هوبرك / كونستانس | |
+| Archer / Vance | آرتشر / فانس | |
+| Boris Yvain / Geneviève / Alec | بوريس إيفان / جنفييف / أليك | "The Mask" |
+| Jack Scott | جاك سكوت | "The Demoiselle d'Ys" |
+| Tessie / Thomas / Sylvia | تيسي / توماس / سيلفيا | "The Yellow Sign"; Thomas speaks light Levantine colloquial |
+| Jeanne d'Ys / Philip / Severn | جان إيس / فيليب / سيفرن | |
+| Sylvia Elven | سيلفيا إلفن | |
+| Trent / West / Wraith | ترنت / ويست / بريث | |
+| Valloby / Hartmann / Colette | فالوبي / هارتمان / كوليت | |
+| Hastings / Clifford / Elliott / Rowden | هاستنغز / كليفورد / إليوت / راودن | "The Street of Our Lady of the Fields" |
+| Valentine Tissot | فالنتين تيسو | |
+| Rev. Joel Byram / Miss Susie Byng / Madame Marotte | القس جويل بايرام / الآنسة سوزي بينغ / مدام ماروت | her broken English is rendered as marked Arabic with French words |
+| Selby / Rue Barrée | سيلبي / شارع بارّيه | "Rue Barrée"; the girl's nickname is kept as the street name |
+| Julian's (academy) | أكاديمية جوليان | "عند جوليان" in dialogue |
+| massier | الماسييه | gloss on first use: كبير طلاب المرسم |
+| grisette | غريزيت | gloss on first use |
+| model (artist's) | العارض / العارضة | |
+| Lethal Chamber | غرفة القتل الرحيم | "The Repairer of Reputations" |
+| Legation (Paris, 1870) | المفوضية | "The Street of the First Shell"; not السفارة |
+| hussars / Uhlans | الهوسار / الأولان (فرسان الرماح الألمان) | gloss on first use |
+| Garde Mobile | الحرس المتنقل | |
+| Mignon's (restaurant) | مينيون | files 10 and 11 |
+| old tabby (Dr. Byram) | العجوزة النمّامة | Clifford's nickname for him |

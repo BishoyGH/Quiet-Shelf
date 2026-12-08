@@ -99,6 +99,18 @@ export const books: Book[] = [
     genres: ['قوطي', 'فلسفي'],
     color: '#7a3b4a',
   },
+  {
+    kind: 'book',
+    slug: 'the-king-in-yellow',
+    title: 'الملك في الأصفر',
+    original: 'The King in Yellow',
+    author: 'روبرت و. تشامبرز',
+    authorOriginal: 'Robert W. Chambers',
+    year: '1895',
+    blurb: 'مسرحية ملعونة تدفع كل من يقرؤها إلى الجنون، وعلامة صفراء تطارد فنانين وجنودًا وعشّاقًا في باريس ونيويورك، وعشر حكايات تتسلّل منها مدينة كاركوزا وكتلة الظلّ التي تقف خلفها.',
+    genres: ['رعب', 'غموض'],
+    color: '#8a6d1f',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
