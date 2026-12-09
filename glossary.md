@@ -632,3 +632,53 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Olney Court: ساحة أولني؛ Prospect Street: شارع بروسبكت؛ Barnes Street: شارع بارنز
 - Formulae: «<bdi dir="ltr">Y'AI 'NG'NGAH…</bdi>» و«<bdi dir="ltr">OGTHROD AI'F…</bdi>» تبقى لاتينية؛ Yog-Sothoth: يوغ-سوتوث
 - Figures: أربعة رسوم في مواضعها (النبش، الضحية، الصيغتان، الحروف الصغيرة)
+
+## قطط أولثار (The Cats of Ulthar)
+
+| English | العربية | Notes |
+|---|---|---|
+| Menes | مينيس | |
+| Kranon (burgomaster) | كرانون | |
+| Nith (notary) | نيث | |
+| Atal (innkeeper's son) | أتال | |
+| Shang (blacksmith) | شانغ | |
+| Thul (stone cutter) | ثول | |
+| Zath (coroner) | زاث | |
+| Hatheg | هاثيغ | |
+| Nir | نير | |
+| Meroë | مروي | |
+| Ophir | أوفير | |
+| cotter | كوخي | |
+| burgesses | أعيان | |
+| burgomaster | عمدة البلدة | |
+
+## موسيقى إريش زان (The Music of Erich Zann)
+
+| English | العربية | Notes |
+|---|---|---|
+| Rue d'Auseil | شارع دوزاي | |
+| Erich Zann | إريش زان | |
+| Blandot | بلاندو | |
+| viol | كمان | |
+| satyr | ساتير | |
+| bacchanals | باخوسيات | |
+| Hungarian dance | رقصة مجرية | |
+| garret | العلّية | |
+| gable window | نافذة الجملون | |
+| dumb (mute) man | الأخرس | |
+| concierge | البوّاب | |
+
+## الغريب (The Outsider)
+
+| English | العربية | Notes |
+|---|---|---|
+| nepenthe | النيبنثي | gloss on first use: دواء النسيان |
+| Nephren-Ka | نفرن-كا | |
+| Hadoth | هادوث | |
+| Neb | نِب | |
+| Nitokris | نيتوكريس | |
+| the Great Pyramid | الهرم الأكبر | |
+| ghoul(s) | الغول / الغيلان | |
+| alcove | الحنية (حنايا) | |
+| eidolon | الشبح العفن النازّ | this story only |
+| trap-door | باب في الأرض | |
