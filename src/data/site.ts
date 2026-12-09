@@ -111,6 +111,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#8a6d1f',
   },
+  {
+    kind: 'book',
+    slug: 'dracula',
+    title: 'دراكولا',
+    original: 'Dracula',
+    author: 'برام ستوكر',
+    authorOriginal: 'Bram Stoker',
+    year: '1897',
+    blurb: 'محامٍ إنجليزي شاب يسافر إلى قلعة في جبال الكاربات ليتم صفقة عقارية، فيجد نفسه في قبضة كونت غامض. رواية رسائل ويوميات من أشهر روايات الرعب.',
+    genres: ['رعب', 'قوطي'],
+    color: '#5a2a30',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
