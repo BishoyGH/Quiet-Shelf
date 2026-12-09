@@ -4,7 +4,7 @@ title: "المهرجان"
 
 _بقلم هـ. ف. لافكرافت، مؤلف «داغون» و«الجرذان في الجدران» وغيرهما._
 
-> _Efficiunt daemones, ut quae non sunt, sic tamen quasi sint, conspicienda hominibus exhibeant._
+> <bdi dir="ltr"><em>Efficiunt daemones, ut quae non sunt, sic tamen quasi sint, conspicienda hominibus exhibeant.</em></bdi>
 >
 > («تفعل الشياطين فعلها حتى تُري الناسَ ما ليس موجودًا كأنه موجود.») — لاكتانتيوس
 
