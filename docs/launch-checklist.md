@@ -8,3 +8,5 @@
 - [ ] PWA: test install and offline on a real Android phone and an iPhone (see `docs/app-pwa-plan.md`, section 7); review the placeholder icon (`scripts/make-icons.mjs`)
 - [ ] If the site gets a custom domain instead of workers.dev, decide before launch: installed apps are tied to the origin
 - [ ] Check the genre assignments in `src/data/site.ts` (first guesses) and the placeholder app icon
+
+- [ ] Lovecraft batch 2 (The Festival, The Quest of Iranon, He, The Call of Cthulhu; first drafts 2026-12-09, Gutenberg #68553, #73182, #68547, #68283) still needs a fresh-session revision against the English original. Check the years in `site.ts` and the racial-language note on Cthulhu.
