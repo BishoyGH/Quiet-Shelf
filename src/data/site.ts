@@ -317,6 +317,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'vikram-and-the-vampire',
+    title: 'فيكرام ومصّاص الدماء',
+    original: 'Vikram and the Vampire',
+    author: 'ريتشارد فرانسيس برتون',
+    authorOriginal: 'Richard Francis Burton',
+    year: '1870',
+    blurb: 'ملك هندي يحمل على كتفه جثة معلّقة في شجرة، وفي الجثة روح «بيتال» تروي له في كل ليلة حكاية ثم تسأله سؤالًا لا جواب له إلا أن يتكلم فتعود إلى الشجرة. إحدى عشرة حكاية هندية من «بيتال باتشيسي»، نقلها برتون بتهكّمه ومعه هوامشه الغزيرة.',
+    genres: ['أساطير', 'رعب', 'غموض'],
+    color: '#5a3d2b',
+  },
+  {
+    kind: 'book',
     slug: 'dracula',
     title: 'دراكولا',
     original: 'Dracula',
