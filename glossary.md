@@ -682,3 +682,44 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 | alcove | الحنية (حنايا) | |
 | eidolon | الشبح العفن النازّ | this story only |
 | trap-door | باب في الأرض | |
+
+## إفادة راندولف كارتر (The Statement of Randolph Carter)
+
+| English | العربية | Notes |
+|---|---|---|
+| Harley Warren | هارلي وارين | Warren alone = وارين; differs from Warren Rice = وارن رايس |
+| Gainesville pike | طريق غينزفيل العام |  |
+| Big Cypress Swamp | مستنقع السرو الكبير |  |
+| niter | ملح البارود (النيتر) |  |
+| necrophagous | آكل الجثث / آكلة للجثث |  |
+| gelatinous | هلامي |  |
+
+## الجرذان في الجدران (The Rats in the Walls)
+
+| English | العربية | Notes |
+|---|---|---|
+| Exham Priory | دير إكسهام |  |
+| Anchester | أنشستر |  |
+| de la Poer / Delapore | دي لا بوير / ديلابور |  |
+| Walter de la Poer | والتر دي لا بوير |  |
+| Norrys | نوريس |  |
+| Thornton | ثورنتون |  |
+| Trask | تراسك |  |
+| Sir William Brinton | السير ويليام بريتون |  |
+| Cybele | سيبيل |  |
+| Magna Mater | الأم العظمى |  |
+| Atys | أتيس |  |
+| Nyarlathotep | نيارلاثوتب |  |
+| Hanwell | هانويل |  |
+| Bolton | بولتون |  |
+| Carfax | كارفاكس | existing |
+| the cat "Nigger-Man" | «الزنجي» | kept faithful; reader note at story top |
+| twilit grotto | المغارة الغسقية |  |
+| aurora | الشفق القطبي |  |
+| paris-green | أخضر باريس |  |
+| warming-pan | سخّانة السرير |  |
+| witches' sabbath | حفل ساحرات |  |
+| heptarchy | الممالك الساكسونية السبع |  |
+| tumuli | الأكوام التلّية |  |
+| Tartarus | التارتاروس |  |
+| seal ring | خاتم ختمي |  |
