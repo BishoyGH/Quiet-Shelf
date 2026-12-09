@@ -48,3 +48,6 @@ All 38 paragraphs were compared sentence by sentence with the English: nothing o
 | alcove | الحنية (ج. حنايا) |
 | eidolon | الشبح / الطيف |
 | trap-door | باب في الأرض (فتحة) |
+
+## Gutenberg source check (2026-12-09)
+Project Gutenberg has no ebook of The Outsider (no standalone edition, no Lovecraft collection or Weird Tales issue containing it; only the March to June 1923 issues of Weird Tales are there). Because the project rule allows only Gutenberg images, the Weird Tales opening illustration and its WebP file were removed. The text remains from the Wikisource transcription of the April 1926 printing.
