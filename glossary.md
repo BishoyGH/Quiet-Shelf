@@ -482,3 +482,31 @@ Decision (The King in Yellow): Gutenberg #8492, the 1895 collection. One book, 1
 | Garde Mobile | الحرس المتنقل | |
 | Mignon's (restaurant) | مينيون | files 10 and 11 |
 | old tabby (Dr. Byram) | العجوزة النمّامة | Clifford's nickname for him |
+
+## Lovecraft batch 2 / لافكرافت (The Festival, The Quest of Iranon, He, The Call of Cthulhu)
+
+| English | العربية | Notes |
+|---|---|---|
+| Kingsport | كينغزبورت | "The Festival" |
+| Yule / Yuletide | اليول | |
+| Aldebaran | الدبران | |
+| Abdul Alhazred | عبد الحزرد | author of the Necronomicon |
+| Olaus Wormius | أولاوس فورميوس | |
+| Teloth / Aira / Oonai | تيلوث / إيرا / أونَي | "Quest of Iranon" |
+| Iranon / Romnod | إيرانون / رومنود | |
+| Nithra / Kra / Zuro | نيثرا / كرا / زورو | rivers |
+| Greenwich | غرينتش | "He" |
+| Hudson | الهدسون | |
+| Cthulhu fhtagn | «كثولهو فتاغن» | chant lines are kept in Latin letters in blockquotes |
+| R'lyeh | ر'ليه | |
+| the Great Old Ones | الأولون العظام | |
+| George Gammell Angell | جورج غاميل أنجل | |
+| Henry Anthony Wilcox | هنري أنتوني ويلكوكس | |
+| John Raymond Legrasse | جون ريموند لوغراس | |
+| Gustaf Johansen | غوستاف يوهانسن | |
+| the Alert / the Emma / the Vigilant | ألرت / إيما / فيجيلانت | ships, transliterated |
+| Dunedin / Auckland / Sydney | دونيدن / أوكلاند / سيدني | |
+
+Decision (He): the old man's archaic colonial speech (sartain, larning, ye) = formal archaic Arabic with an old-fashioned flavour (سيدي، ويحك، لعمري), no dialect. Narrator speaks plain MSA.
+
+Decision (The Call of Cthulhu): offensive racial terms in the original are kept in meaning and flagged by a reader note at the top. Section headings use ## with Arabic numerals (١، ٢، ٣).
