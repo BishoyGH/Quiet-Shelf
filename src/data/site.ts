@@ -65,6 +65,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-music-of-erich-zann',
+    title: 'موسيقى إريش زان',
+    original: 'The Music of Erich Zann',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1922',
+    blurb: 'طالب فقير يسكن شارعًا شديد الانحدار لا يظهر على أي خريطة، ويصغي كل ليلة إلى عازف كمان أخرس يعزف ألحانًا لا تشبه شيئًا على الأرض.',
+    genres: ['رعب', 'قوطي'],
+    color: '#3a3f4a',
+  },
+  {
+    kind: 'story',
     slug: 'the-quest-of-iranon',
     title: 'سعي إيرانون',
     original: 'The Quest of Iranon',
