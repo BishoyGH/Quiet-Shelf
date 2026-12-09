@@ -723,3 +723,21 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 | tumuli | الأكوام التلّية |  |
 | Tartarus | التارتاروس |  |
 | seal ring | خاتم ختمي |  |
+
+## داغون (Dagon)
+
+| English | العربية | Notes |
+|---|---|---|
+| super-cargo | مشرف الشحنة |  |
+| sea-raider | سفينة ألمانية مغيرة |  |
+| monolith | نُصُب (حجري) |  |
+| Cyclopean | ضخم / عملاقي | as in the story's plain wording |
+| Stygian (deeps) | الحالكة |  |
+| hieroglyphics | الهيروغليفيات |  |
+| Polyphemus | بوليفيموس |  |
+| Piltdown Man | إنسان بلتداون |  |
+| Neanderthal Man | إنسان نياندرتال |  |
+| Bulwer | بولوير |  |
+| Poe | بو |  |
+
+Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already above.
