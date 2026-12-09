@@ -1,3 +1,4 @@
+@font-face { font-family:"QS Brackets"; font-weight:400 700; font-display:swap; unicode-range:U+0028-0029,U+005B,U+005D,U+00AB,U+00BB; src:url(/fonts/qs-brackets.woff2) format("woff2"); }
 @font-face { font-family:"Amiri"; font-weight:400; font-display:swap; src:url(/fonts/amiri-arabic-400-normal.woff2) format("woff2"); }
 @font-face { font-family:"Amiri"; font-weight:700; font-display:swap; src:url(/fonts/amiri-arabic-700-normal.woff2) format("woff2"); }
 @font-face { font-family:"Plex Arabic"; font-weight:400; font-display:swap; src:url(/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2"); }
@@ -12,7 +13,7 @@
 * { box-sizing: border-box; }
 html { font-size: calc(18px * var(--fs, 1)); }
 body { margin:0; background:var(--bg); color:var(--fg);
-  font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic","Geeza Pro",Tahoma,serif;
+  font-family:"QS Brackets","Amiri","Noto Naskh Arabic","Traditional Arabic","Geeza Pro",Tahoma,serif;
   line-height:2.1; }
 a { color:inherit; text-underline-offset:.25em; }
 .wrap { max-width:40rem; margin:0 auto; padding:max(1rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) max(4rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left)); }
@@ -38,7 +39,7 @@ ul.list { list-style:none; padding:0; } ul.list li { padding:.4rem 0; border-bot
 /* App shell: update bar and install card (src/components/Pwa.astro) */
 .pwa-bar, .pwa-card { position:fixed; inset-inline:.75rem; bottom:max(.75rem, env(safe-area-inset-bottom)); z-index:10;
   background:var(--fg); color:var(--bg); border-radius:.9rem; padding:.7rem 1rem; box-shadow:0 6px 24px #0004;
-  font-family:"Plex Arabic",system-ui,sans-serif; font-size:.9rem; line-height:1.7; max-width:38rem; margin-inline:auto; }
+  font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; font-size:.9rem; line-height:1.7; max-width:38rem; margin-inline:auto; }
 .pwa-bar[hidden], .pwa-card[hidden] { display:none; }
 .pwa-bar { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
 .pwa-card p { margin:0 0 .5rem; }
@@ -52,7 +53,7 @@ ul.list { list-style:none; padding:0; } ul.list li { padding:.4rem 0; border-bot
 .pwa-offline { position:fixed; inset-inline-start:.75rem; top:max(.5rem, env(safe-area-inset-top)); z-index:10; background:var(--fg); color:var(--bg);
   border-radius:1rem; padding:0 .8rem; font:500 .75rem/1.9 "Plex Arabic",system-ui,sans-serif; }
 .pwa-offline[hidden] { display:none; }
-.savebook { margin:1rem 0; font-family:"Plex Arabic",system-ui,sans-serif; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+.savebook { margin:1rem 0; font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
 .savebook p { flex-basis:100%; margin:0; }
 .savebook[hidden] { display:none; }
 .savebook button { background:var(--fg); color:var(--bg); border:0; border-radius:.7rem; padding:.5rem 1rem; font:inherit; font-size:.9rem; cursor:pointer; min-height:2.75rem; }
@@ -63,18 +64,18 @@ li.saved > a::after { content:" ✓"; color:var(--muted); font-size:.8em; }
 li.unavailable { opacity:.4; }
 
 /* Phase 3: reader UI */
-html[data-font="scheherazade"] body { font-family:"Scheherazade New","Amiri",serif; }
-html[data-font="naskh"] body { font-family:"Noto Naskh Arabic","Amiri",serif; }
+html[data-font="scheherazade"] body { font-family:"QS Brackets","Scheherazade New","Amiri",serif; }
+html[data-font="naskh"] body { font-family:"QS Brackets","Noto Naskh Arabic","Amiri",serif; }
 .skip { position:absolute; inset-inline-start:.5rem; top:-4rem; background:var(--fg); color:var(--bg); padding:.4rem .9rem; border-radius:.5rem; z-index:30; }
 .skip:focus { top:.5rem; }
 :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
 header.top { position:sticky; top:0; z-index:5; background:var(--bg); transition:transform .25s ease; flex-wrap:nowrap; padding-top:.35rem; margin-inline:-.25rem; padding-inline:.25rem; }
 header.top.hide { transform:translateY(-100%); }
-.top-actions { display:flex; gap:.5rem; font-family:"Plex Arabic",system-ui,sans-serif; }
+.top-actions { display:flex; gap:.5rem; font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
 .top-actions button { background:transparent; color:var(--fg); border:1px solid var(--line); border-radius:.6rem; padding:0 .8rem; min-height:2.5rem; min-width:2.5rem; font:inherit; font-size:.85rem; cursor:pointer; }
 .progress { position:absolute; inset-inline:0; bottom:-1px; height:3px; background:transparent; }
 .progress i { display:block; height:100%; width:0; background:var(--acc); }
-dialog { color:var(--fg); background:var(--card); border:0; padding:0; font-family:"Plex Arabic",system-ui,sans-serif; }
+dialog { color:var(--fg); background:var(--card); border:0; padding:0; font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
 dialog::backdrop { background:rgba(0,0,0,.45); }
 dialog.sheet { max-height:92vh; overflow:auto; margin:auto auto 0; width:min(100%,40rem); max-width:100%; border-radius:1.2rem 1.2rem 0 0; padding:1rem 1.25rem max(1.25rem, env(safe-area-inset-bottom)); box-shadow:0 -8px 30px #0003; }
 dialog.drawer { margin:0; inset-block:0; inset-inline-start:0; inset-inline-end:auto; height:100%; max-height:100%; width:min(86vw,22rem); padding:1rem 1.1rem; overflow:auto; border-radius:0; }
@@ -96,14 +97,14 @@ input[type=range] { width:100%; accent-color:var(--acc); }
 .toc-list li.read a::before, .list li.read a::before { content:"✓ "; color:var(--muted); }
 nav.pager { gap:.75rem; align-items:stretch; }
 nav.pager a { flex:1; display:flex; flex-direction:column; gap:.1rem; border:1px solid var(--line); background:var(--card); border-radius:.9rem; padding:.7rem 1rem; text-decoration:none; min-height:3.5rem; line-height:1.6; }
-nav.pager a small { color:var(--muted); font-family:"Plex Arabic",system-ui,sans-serif; font-size:.75rem; }
+nav.pager a small { color:var(--muted); font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; font-size:.75rem; }
 nav.pager a span { font-size:.95rem; }
 nav.pager span:empty, nav.pager > span { flex:1; }
 @media (prefers-reduced-motion: reduce) { header.top { transition:none; } }
 
 /* Phase 4: library */
-.library { font-family:"Plex Arabic",system-ui,sans-serif; }
-.library .ctitle, .library .cover span { font-family:"Amiri",serif; }
+.library { font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
+.library .ctitle, .library .cover span { font-family:"QS Brackets","Amiri",serif; }
 .lib-search { margin:1rem 0 .6rem; }
 .lib-search input, .author-panel input[type=search] { width:100%; font:inherit; font-size:.95rem; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:.8rem; padding:.6rem .9rem; min-height:2.75rem; }
 .chips { display:flex; gap:.5rem; overflow-x:auto; padding:.15rem 0 .45rem; scrollbar-width:none; }
@@ -137,7 +138,7 @@ nav.pager span:empty, nav.pager > span { flex:1; }
 .sheet-foot button { font:inherit; border-radius:.8rem; min-height:2.75rem; padding:0 1rem; cursor:pointer; }
 .sheet-foot .primary { flex:2; background:var(--fg); color:var(--bg); border:0; }
 .sheet-foot .ghostbtn { flex:1; background:transparent; color:var(--fg); border:1px solid var(--line); }
-.book-progress { margin:1rem 0; font-family:"Plex Arabic",system-ui,sans-serif; }
+.book-progress { margin:1rem 0; font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
 .book-progress[hidden] { display:none; }
 .book-progress a.btn { display:inline-block; background:var(--fg); color:var(--bg); border-radius:.7rem; padding:.55rem 1.1rem; text-decoration:none; font-size:.9rem; margin-top:.4rem; }
 .book-hero { display:flex; gap:1rem; align-items:flex-start; margin:1rem 0; }
@@ -147,7 +148,7 @@ nav.pager span:empty, nav.pager > span { flex:1; }
 .tabbar { display:none; }
 @media (display-mode: standalone) {
   .tabbar { display:flex; position:fixed; inset-inline:0; bottom:0; z-index:8; background:var(--card); border-top:1px solid var(--line);
-    padding-bottom:env(safe-area-inset-bottom); font-family:"Plex Arabic",system-ui,sans-serif; }
+    padding-bottom:env(safe-area-inset-bottom); font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
   .tabbar a, .tabbar button { flex:1; background:none; border:0; color:var(--muted); font:inherit; font-size:.72rem; text-align:center; padding:.5rem 0 .4rem; text-decoration:none; min-height:3.4rem; cursor:pointer; }
   .tabbar span { display:block; font-size:1.15rem; line-height:1.3; }
   .tabbar .on { color:var(--acc); font-weight:500; }
