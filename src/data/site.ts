@@ -65,6 +65,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-outsider',
+    title: 'الغريب',
+    original: 'The Outsider',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1926',
+    blurb: 'كائن عاش وحيدًا في قلعة مظلمة بين كتب عتيقة، يتسلّق برجها المهدّم ليرى النور، فيجد عالمًا لا يشبه ما ظنّه، ومرحًا ينقلب إلى ذعر حين يدخل عليه.',
+    genres: ['رعب', 'قوطي'],
+    color: '#3a3a44',
+  },
+  {
+    kind: 'story',
     slug: 'the-quest-of-iranon',
     title: 'سعي إيرانون',
     original: 'The Quest of Iranon',
