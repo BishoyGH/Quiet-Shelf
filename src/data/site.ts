@@ -23,7 +23,7 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
@@ -386,6 +386,18 @@ export const books: Book[] = [
     blurb: 'أمام محققين لا يصدّقونه، يروي راندولف كارتر ما جرى ليلةً في مقبرة عتيقة قرب مستنقع، حين نزل صديقه وارين وحده إلى قبو تحت الأرض وبقي صوته على الهاتف.',
     genres: ['رعب', 'غموض'],
     color: '#2f3a33',
+  },
+  {
+    kind: 'book',
+    slug: 'myths-of-greece-and-rome',
+    title: 'أساطير اليونان وروما',
+    original: 'Myths of Greece and Rome',
+    author: 'هـ. أ. غيربر',
+    authorOriginal: 'H. A. Guerber',
+    year: '1893',
+    blurb: 'دليل مدرسي كلاسيكي يروي أساطير اليونان وروما من نشأة الكون إلى سقوط طروادة ورحلة أينياس: الآلهة والأبطال والحوريات، ثم فصل ختامي عن تفسير الأساطير.',
+    genres: ['أساطير'],
+    color: '#2f5d7a',
   },
 ];
 
