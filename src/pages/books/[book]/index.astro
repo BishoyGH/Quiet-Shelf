@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { books } from '../../../data/site';
+import SaveBook from '../../../components/SaveBook.astro';
 export function getStaticPaths() {
   return books.filter((b) => b.kind === 'book').map((b) => ({ params: { book: b.slug }, props: { b } }));
 }
@@ -11,11 +12,49 @@ const chapters = (await getCollection('chapters'))
   .sort((x, y) => x.data.order - y.data.order);
 ---
 <Base title={b.title}>
-  <h1>{b.title}</h1>
-  <p class="meta">{b.author} ({b.authorOriginal}) · {b.original}</p>
+  <div class="book-hero">
+    <div class="cover" style={`--c:${b.color}`} aria-hidden="true"><span>{b.title}</span></div>
+    <div>
+      <h1>{b.title}</h1>
+      <p class="meta">{b.author} · {b.year}</p>
+      <p class="meta latin"><bdi>{b.authorOriginal}</bdi> · <bdi>{b.original}</bdi></p>
+      <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}</div>
+    </div>
+  </div>
   <p>{b.blurb}</p>
   <span class="label">{`${'ترجمة ومراجعة بالذكاء الاصطناعي'}`}</span>
+  <div id="book-progress" class="book-progress" hidden data-urls={JSON.stringify(chapters.map((c) => `/books/${c.id}/`))} data-titles={JSON.stringify(chapters.map((c) => c.data.title))}>
+    <div class="cprog"><i id="bp-bar"></i></div>
+    <p class="meta" id="bp-text"></p>
+    <a class="btn" id="bp-continue" href="#"></a>
+  </div>
+  <SaveBook urls={chapters.map((c) => `/books/${c.id}/`)} />
   <ul class="list">
-    {chapters.map((c) => <li><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
+    {chapters.map((c) => <li data-url={`/books/${c.id}/`}><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
   </ul>
+  <script is:inline>
+    (function () {
+      var box = document.getElementById('book-progress'); if (!box) return;
+      var urls = JSON.parse(box.dataset.urls), titles = JSON.parse(box.dataset.titles), read = {};
+      try { read = JSON.parse(localStorage.getItem('qs-read') || '{}'); } catch (e) {}
+      var n = urls.filter(function (u) { return read[u]; }).length;
+      var started = n > 0; urls.forEach(function (u) { try { if (parseFloat(localStorage.getItem('qs-pos:' + u)) > 0.01) started = true; } catch (e) {} });
+      var next = urls.findIndex(function (u) { return !read[u]; });
+      // Resume the chapter the reader was last in, if it belongs to this book; else the first unread one.
+      var last = null; try { last = JSON.parse(localStorage.getItem('qs-last') || 'null'); } catch (e) {}
+      var li = last ? urls.indexOf(last.url) : -1, idx = next;
+      if (li >= 0) {
+        if (!read[urls[li]]) idx = li;                       // still reading that chapter
+        else { var after = urls.findIndex(function (u, i) { return i > li && !read[u]; }); if (after >= 0) idx = after; }
+      }
+      box.hidden = false;
+      document.getElementById('bp-bar').style.width = Math.round(n / urls.length * 100) + '%';
+      var a = document.getElementById('bp-continue');
+      if (idx < 0) { document.getElementById('bp-text').textContent = '✓ أنهيتَ هذا الكتاب'; a.textContent = 'اقرأ من البداية'; a.href = urls[0]; }
+      else {
+        document.getElementById('bp-text').textContent = started ? 'قرأتَ ' + n + ' من ' + urls.length + ' فصلًا' : 'لم تبدأ بعد';
+        a.textContent = (started ? 'تابع: ' : 'ابدأ القراءة: ') + titles[idx]; a.href = urls[idx];
+      }
+    })();
+  </script>
 </Base>

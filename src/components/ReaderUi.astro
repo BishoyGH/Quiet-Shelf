@@ -1,0 +1,89 @@
+---
+// Behaviour shared by pages: chapter drawer; on reader pages also the progress line, auto-hiding top
+// bar, read state, arrow-key navigation and screen wake lock.
+interface Props { reader: boolean }
+const { reader } = Astro.props;
+---
+<script is:inline define:vars={{ reader }}>
+  (function () {
+    // Chapter drawer
+    var toc = document.getElementById('toc'), btn = document.getElementById('toc-btn');
+    if (toc && btn) {
+      var read = {};
+      try { read = JSON.parse(localStorage.getItem('qs-read') || '{}'); } catch (e) {}
+      toc.querySelectorAll('li[data-url]').forEach(function (li) { if (read[li.dataset.url]) li.classList.add('read'); });
+      btn.addEventListener('click', function () {
+        toc.showModal();
+        var cur = toc.querySelector('li.cur'); if (cur) cur.scrollIntoView({ block: 'center' });
+      });
+      toc.addEventListener('click', function (e) { if (e.target === toc) toc.close(); });
+      toc.querySelector('[data-close]').addEventListener('click', function () { toc.close(); });
+    }
+    // Read marks in the chapter list of a book page
+    document.querySelectorAll('.list li[data-url]').forEach(function (li) {
+      try { if (JSON.parse(localStorage.getItem('qs-read') || '{}')[li.dataset.url]) li.classList.add('read'); } catch (e) {}
+    });
+    // Bottom tab bar (shown only in the installed app, by CSS)
+    var tabbar = document.getElementById('tabbar');
+    if (tabbar) {
+      document.body.classList.add('has-tabbar');
+      var shelf = document.getElementById('tab-shelf'); shelf.classList.add('on'); shelf.setAttribute('aria-current', 'page');
+      try { var last = JSON.parse(localStorage.getItem('qs-last') || 'null'); if (last && last.url) document.getElementById('tab-continue').href = last.url; } catch (e) {}
+      document.getElementById('tab-settings').addEventListener('click', function () { document.getElementById('aa-btn').click(); });
+    }
+    if (!reader) return;
+
+    var top = document.getElementById('top'), bar = document.getElementById('progress-bar');
+    var url = location.pathname, lastY = scrollY, ticking = false, marked = false;
+
+    function ratio() {
+      var max = document.documentElement.scrollHeight - innerHeight;
+      return max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 1;
+    }
+    function markRead() {
+      if (marked) return; marked = true;
+      try {
+        var r = JSON.parse(localStorage.getItem('qs-read') || '{}'); r[url] = 1;
+        localStorage.setItem('qs-read', JSON.stringify(r));
+      } catch (e) {}
+    }
+    function update() {
+      ticking = false;
+      var p = ratio();
+      if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
+      if (p >= 0.95) markRead();
+      var y = scrollY;
+      // Hide the bar while reading down, show it when scrolling up or near the top.
+      if (y < 80 || y < lastY - 6) top.classList.remove('hide');
+      else if (y > lastY + 6) top.classList.add('hide');
+      lastY = y;
+    }
+    addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('load', update); update();
+
+    // Arrow keys (desktop): in RTL, right = previous, left = next.
+    addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (document.querySelector('dialog[open]')) return;
+      var t = e.target; if (t && /^(input|select|textarea)$/i.test(t.tagName)) return;
+      var a = e.key === 'ArrowRight' ? document.getElementById('prev-link') : e.key === 'ArrowLeft' ? document.getElementById('next-link') : null;
+      if (a) location.href = a.href;
+    });
+
+    // Keep the screen on while reading, if the reader asked for it and the browser supports it.
+    var lock = null;
+    async function wake() {
+      var on = false; try { on = localStorage.getItem('qs-wake') === '1'; } catch (e) {}
+      if (!('wakeLock' in navigator)) return;
+      try {
+        if (on && !lock && document.visibilityState === 'visible') {
+          lock = await navigator.wakeLock.request('screen');
+          lock.addEventListener('release', function () { lock = null; });
+        } else if (!on && lock) { await lock.release(); lock = null; }
+      } catch (e) {}
+    }
+    document.addEventListener('visibilitychange', wake);
+    document.addEventListener('qs-wake-change', wake);
+    wake();
+  })();
+</script>

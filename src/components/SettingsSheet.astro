@@ -1,0 +1,79 @@
+---
+// Reading settings bottom sheet (native <dialog>: focus trap and Esc for free).
+// Settings are saved in localStorage (qs-theme, qs-font, qs-fs, qs-lh, qs-align, qs-wake) and
+// applied before paint by the inline script in Base.astro.
+---
+<dialog id="settings" class="sheet" aria-label="إعدادات القراءة">
+  <div class="sheet-head"><b>إعدادات القراءة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+
+  <div class="set-row"><span class="set-label" id="lbl-theme">السمة</span>
+    <div class="swatches" role="group" aria-labelledby="lbl-theme">
+      <button type="button" class="sw" data-theme-pick="paper" aria-label="ورقي" style="background:#F5EFE0"></button>
+      <button type="button" class="sw" data-theme-pick="night" aria-label="ليلي" style="background:#1C1B19"></button>
+      <button type="button" class="sw" data-theme-pick="green" aria-label="أخضر" style="background:#E8EFE6"></button>
+    </div></div>
+
+  <div class="set-row"><span class="set-label" id="lbl-font">الخط</span>
+    <div class="seg" role="group" aria-labelledby="lbl-font">
+      <button type="button" data-font-pick="amiri" class="f-amiri">أميري</button>
+      <button type="button" data-font-pick="scheherazade" class="f-sch">شهرزاد</button>
+      <button type="button" data-font-pick="naskh" class="f-naskh">نسخ</button>
+    </div></div>
+
+  <div class="set-row"><label class="set-label" for="set-fs">حجم الخط <output id="out-fs"></output></label>
+    <input type="range" id="set-fs" min="0.8" max="1.8" step="0.1" /></div>
+
+  <div class="set-row"><label class="set-label" for="set-lh">تباعد الأسطر <output id="out-lh"></output></label>
+    <input type="range" id="set-lh" min="1.7" max="2.6" step="0.1" /></div>
+
+  <div class="set-row"><span class="set-label" id="lbl-align">المحاذاة</span>
+    <div class="seg" role="group" aria-labelledby="lbl-align">
+      <button type="button" data-align-pick="justify">ضبط</button>
+      <button type="button" data-align-pick="start">بداية السطر</button>
+    </div></div>
+
+  <div class="set-row" id="wake-row" hidden><label class="check"><input type="checkbox" id="set-wake" /> إبقاء الشاشة مضاءة أثناء القراءة</label></div>
+</dialog>
+<script>
+  const d = document.documentElement;
+  const dlg = document.getElementById('settings') as HTMLDialogElement;
+  const get = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const set = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} };
+  const TC: Record<string, string> = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' };
+
+  const fs = document.getElementById('set-fs') as HTMLInputElement;
+  const lh = document.getElementById('set-lh') as HTMLInputElement;
+  const wake = document.getElementById('set-wake') as HTMLInputElement;
+
+  function sync() {
+    document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themePick === d.dataset.theme)));
+    document.querySelectorAll<HTMLElement>('[data-font-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.fontPick === (d.dataset.font || 'amiri'))));
+    document.querySelectorAll<HTMLElement>('[data-align-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.alignPick === (d.dataset.align || 'justify'))));
+    fs.value = String(parseFloat(get('qs-fs') || '1'));
+    lh.value = String(parseFloat(get('qs-lh') || '2.1'));
+    (document.getElementById('out-fs') as HTMLElement).textContent = fs.value;
+    (document.getElementById('out-lh') as HTMLElement).textContent = lh.value;
+    wake.checked = get('qs-wake') === '1';
+  }
+  document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.addEventListener('click', () => {
+    const t = b.dataset.themePick!;
+    d.dataset.theme = t; set('qs-theme', t);
+    const m = document.querySelector<HTMLMetaElement>('meta[name=theme-color]'); if (m) m.content = TC[t];
+    sync();
+  }));
+  document.querySelectorAll<HTMLElement>('[data-font-pick]').forEach((b) => b.addEventListener('click', () => {
+    d.dataset.font = b.dataset.fontPick!; set('qs-font', b.dataset.fontPick!); sync();
+  }));
+  document.querySelectorAll<HTMLElement>('[data-align-pick]').forEach((b) => b.addEventListener('click', () => {
+    d.dataset.align = b.dataset.alignPick!; set('qs-align', b.dataset.alignPick!); sync();
+  }));
+  fs.addEventListener('input', () => { d.style.setProperty('--fs', fs.value); set('qs-fs', fs.value); sync(); });
+  lh.addEventListener('input', () => { d.style.setProperty('--lh', lh.value); set('qs-lh', lh.value); sync(); });
+  if ('wakeLock' in navigator) (document.getElementById('wake-row') as HTMLElement).hidden = false;
+  wake.addEventListener('change', () => { set('qs-wake', wake.checked ? '1' : '0'); document.dispatchEvent(new Event('qs-wake-change')); });
+
+  document.getElementById('aa-btn')?.addEventListener('click', () => { sync(); dlg.showModal(); });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  dlg.querySelector('[data-close]')?.addEventListener('click', () => dlg.close());
+  sync();
+</script>
