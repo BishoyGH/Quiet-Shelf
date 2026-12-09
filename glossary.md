@@ -741,3 +741,211 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 | Poe | بو |  |
 
 Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already above.
+
+## Myths of Greece and Rome / أساطير اليونان وروما
+
+| English | العربية | Notes |
+|---|---|---|
+| Myths of Greece and Rome | أساطير اليونان وروما | book title |
+| H. A. Guerber | هـ. أ. غيربر | author |
+| Jupiter (Zeus) | جوبيتر (زيوس) | Roman forms used as the main names in this book; Greek in brackets on first mention |
+| Juno (Hera) | جونو (هيرا) |  |
+| Minerva (Athene) | مينرفا (أثينا) |  |
+| Apollo (Phoebus) | أبولو (فيبوس) |  |
+| Diana (Artemis) | ديانا (أرتميس) |  |
+| Venus (Aphrodite) | فينوس (أفروديتي) |  |
+| Mercury (Hermes) | ميركوري (هرمس) |  |
+| Mars (Ares) | مارس (آريس) |  |
+| Vulcan (Hephæstus) | فولكان (هيفايستوس) |  |
+| Neptune (Poseidon) | نبتون (بوسيدون) |  |
+| Pluto (Hades, Aïdes) | بلوتو (هاديس) | god of the dead; the god of wealth is بلوتوس |
+| Plutus | بلوتوس | god of wealth |
+| Bacchus (Dionysus) | باخوس (ديونيسوس) |  |
+| Ceres (Demeter) | سيريس (ديميتر) |  |
+| Proserpina (Cora) | بروسربينا (كورا) |  |
+| Vesta (Hestia) | فستا (هيستيا) |  |
+| Hades (the underworld) | هاديس | the place; the god is بلوتو |
+| Cupid (Eros) | كيوبيد (إيروس) |  |
+| Psyche | بسيشي |  |
+| Cronus / Saturn | كرونوس / ساتورن |  |
+| Rhea | ريا |  |
+| Uranus | أورانوس |  |
+| Gæa | غايا |  |
+| Titans | التيتان |  |
+| Cyclopes | الكيكلوب |  |
+| Hecatoncheires (hundred-handed) | المئويّو الأيدي |  |
+| Tartarus | تارتاروس |  |
+| Olympus | جبل أولمبوس |  |
+| Areopagus | الأريوباغوس |  |
+| Epimetheus | إبيميثيوس |  |
+| Pandora | باندورا |  |
+| Deucalion | ديوكاليون |  |
+| Pyrrha | بيرها |  |
+| Cadmus | كادموس |  |
+| Europa | أوروبا |  |
+| Arachne | أراخني |  |
+| Daphne | دافني |  |
+| Hyacinthus | هياكينثوس |  |
+| Orpheus | أورفيوس |  |
+| Eurydice | يوريديس |  |
+| Phaeton | فايثون |  |
+| Hero and Leander | هيرو وليندر |  |
+| Pyramus and Thisbe | بيراموس وثيسبي |  |
+| Narcissus | نرجس |  |
+| Echo | إيكو |  |
+| Pygmalion (sculptor; also king of Tyre) | بجماليون |  |
+| Galatea | جالاتيا |  |
+| Midas | ميداس |  |
+| Ariadne | أريادني |  |
+| Alectryon | ألكتريون |  |
+| Acheron | أخيرون | river of the dead |
+| Cocytus | كوكيتوس |  |
+| Phlegethon | فليغيثون |  |
+| Styx | ستيكس |  |
+| Lethe | ليثي |  |
+| Charon | خارون |  |
+| Cerberus | كربروس |  |
+| Furies / Erinyes / Eumenides | الإرينيّات / الأومينيدات |  |
+| Fates (Parcæ) | الأقدار | Clotho كلوثو, Lachesis لاخيسيس, Atropos أتروبوس |
+| Danaides | الدانائيات |  |
+| Tantalus | تانتالوس |  |
+| Sisyphus | سيزيف |  |
+| Salmoneus | سلمونيوس |  |
+| Tityus | تيتيوس |  |
+| Ixion | إكسيون |  |
+| Muses | الربّات التسع | Clio كليو, Euterpe يوتيربي, Thalia ثاليا, Melpomene ملبومين, Terpsichore تيربسيكوري, Erato إراتو, Polyhymnia بوليهيمنيا, Calliope كاليوبي, Urania أورانيا |
+| Graces | الغراسيات |  |
+| Horæ | الهورات |  |
+| Lares and Penates | اللاريس والبيناتيس |  |
+| Vestals | الفستاليات |  |
+| Pleiades | الثريّات |  |
+| Boreas, Corus, Aquilo, Notus, Eurus, Zephyrus | بوريا، كوروس، أكويلو، نوتوس، يوروس، زفيروس | the winds |
+| Æolus | أيولوس |  |
+| Somnus, Mors, Morpheus | سومنوس، مورس، مورفيوس | Sleep, Death, god of dreams |
+| Hercules (Heracles, Alcides) | هرقل (هيراكليس، ألكيديس) |  |
+| Alcmene | ألكمين |  |
+| Chiron | شيرون | the Centaur; Centaurs = السناطرة |
+| Eurystheus | يوريستيوس |  |
+| Megara | ميغارا |  |
+| Creon | كريون |  |
+| Arete (Virtue) / Kakia (Vice) | أريتي / كاكيا | in Hercules' choice; Arete the Phæacian queen is also أريتي |
+| Nemean lion | الأسد النيمي |  |
+| Hydra of Lerna | هيدرا لِرنا |  |
+| Iolaus | إيولاوس |  |
+| Antæus | أنطايوس |  |
+| Atlas | أطلس |  |
+| Hesperides | الهسبيريدات |  |
+| Ladon | لادون |  |
+| Nereus | نيريوس |  |
+| Amazons | الأمازونات |  |
+| Hippolyte | هيبوليتي |  |
+| Admete | أدميتي |  |
+| Diomedes (king of Thrace) | ديوميديس |  |
+| Augeas | أوجياس |  |
+| Geryones | غيريونيس |  |
+| Cacus | كاكوس |  |
+| Omphale | أومفالي |  |
+| Deianeira | ديانيرا |  |
+| Nessus | نيسوس |  |
+| Lichas | لِيخاس |  |
+| Philoctetes | فيلوكتيتيس |  |
+| Acrisius | أكريسيوس |  |
+| Danae | دانائي |  |
+| Perseus | بيرسيوس |  |
+| Polydectes | بوليدكتيس |  |
+| Seriphus | سيريفوس |  |
+| Gorgons, Medusa, Stheno, Euryale | الغورغونات، ميدوسا، ستينو، يوريالي |  |
+| Grææ | الغراسيات |  |
+| Ægis | الأيجيس |  |
+| Pegasus | بيغاسوس |  |
+| Andromeda | أندروميدا |  |
+| Cassiopeia | كاسيوبيا |  |
+| Phineus | فينيوس |  |
+| Theseus | ثيسيوس |  |
+| Ægeus | إيجيوس |  |
+| Æthra | إيثرا |  |
+| Periphetes, Sinis, Sciron, Cercyon, Procrustes | بيريفيتيس، سينيس، سكيرون، كركيون، بروكروستيس |  |
+| Medea | ميديا |  |
+| Minotaur | الميناطور |  |
+| Dædalus and Icarus | ديدالوس وإيكاروس |  |
+| Talus | تالوس |  |
+| Phædra | فايدرا |  |
+| Hippolytus | هيبوليتوس |  |
+| Pirithous | بيريثوس |  |
+| Jason | ياسون |  |
+| Æson | أيسون |  |
+| Pelias | بيلياس |  |
+| Iolcus | إيولكوس |  |
+| Argo, Argonauts | أرغو، الأرغونوتيون |  |
+| Phryxus and Helle | فريكسوس وهيلي |  |
+| Colchis | كولخيس |  |
+| Æetes | أييتيس |  |
+| Absyrtus | أبسيرتوس |  |
+| Hylas | هيلاس |  |
+| Harpies | الهاربيات |  |
+| Symplegades | السيمبليغادات |  |
+| Meleager | ميلياغر |  |
+| Althæa | ألثايا |  |
+| Atalanta | أتالانتا |  |
+| Hippomenes (Milanion) | هيبومينيس (ميلانيون) |  |
+| Castor and Pollux (Dioscuri) | كاستور وبولوكس (الديوسكوري) |  |
+| Oedipus | أوديب |  |
+| Laius | لايوس |  |
+| Jocasta | جوكاستا |  |
+| Sphinx | أبو الهول |  |
+| Antigone, Ismene | أنتيغون، إسمين |  |
+| Eteocles, Polynices | إتيوكليس، بولينيكيس |  |
+| Epigoni | الإبيغونيون |  |
+| Bellerophon | بيليروفون |  |
+| Chimæra | الخيمايرا |  |
+| Hamadryad, Dryads, Naiads, Oreads | الهاماديرياد، الدرياديات، النايادات، الأوريادات |  |
+| Dryope | دريوبي |  |
+| Satyrs | الساتيرات |  |
+| Pan | بان |  |
+| Syrinx | سيرينكس |  |
+| Flora | فلورا |  |
+| Vertumnus and Pomona | فرتومنوس وبومونا |  |
+| Glaucus | غلاوكوس |  |
+| Thetis | ثيتيس |  |
+| Peleus | بيليوس |  |
+| Eris | إيريس | apple of discord = تفاحة الشقاق |
+| Paris | باريس |  |
+| Oenone | أوينوني |  |
+| Helen | هيلين |  |
+| Menelaus | مينيلاوس |  |
+| Agamemnon | أغاممنون |  |
+| Achilles | أخيل |  |
+| Hector | هكتور |  |
+| Andromache | أندروماخي |  |
+| Priam, Hecuba | بريام، هيكوبا |  |
+| Cassandra | كاساندرا |  |
+| Patroclus | باتروكلوس |  |
+| Briseis, Chryseis | بريسيس، خريسيس |  |
+| Iphigenia | إيفيجينيا |  |
+| Ulysses (Odysseus) | يوليسيس (أوديسيوس) |  |
+| Penelope, Telemachus | بنيلوبي، تيليماخوس |  |
+| Circe | كيركي |  |
+| Calypso | كاليبسو |  |
+| Polyphemus | بوليفيموس |  |
+| Charybdis, Scylla | خاريبديس، سكيلا |  |
+| Sirens | السيرينات |  |
+| Tiresias | تيريسياس |  |
+| Nausicaa | ناوسيكا |  |
+| Laocoon | لاوكون |  |
+| Orestes, Electra, Pylades | أورستيس، إلكترا، بيلاديس |  |
+| Æneas | أينياس |  |
+| Anchises | أنخيسيس |  |
+| Creusa | كرويسا |  |
+| Iulus | يولوس |  |
+| Dido | ديدو |  |
+| Turnus | تورنوس |  |
+| Latinus, Lavinia | لاتينوس، لافينيا |  |
+| Camilla | كاميلا |  |
+| Evander, Pallas | إيفاندر، بالاس |  |
+| Sibyl of Cumæ | عرّافة كوماي |  |
+| Palinurus | بالينوروس |  |
+| Romulus and Remus | رومولوس وريموس |  |
+| Euhemerus | إيهيميروس |  |
+| Max Müller | ماكس مولر | philologist |
+| "disease of language" | «مرض في اللغة» | term of the philological school |
+| solar myth | أسطورة شمسية |  |

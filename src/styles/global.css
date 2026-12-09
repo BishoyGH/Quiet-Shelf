@@ -29,6 +29,9 @@ h1 { line-height:1.5; margin:1.5rem 0 .25rem; }
 .prose figure { margin:1.5rem 0; text-align:center; }
 .prose img { max-width:100%; height:auto; border-radius:.25rem; }
 .prose figcaption { color:var(--muted); font-size:.85rem; line-height:1.8; margin-top:.5rem; }
+.prose table { display:block; overflow-x:auto; border-collapse:collapse; margin:1.2rem 0; font-size:.9rem; line-height:1.8; }
+.prose th, .prose td { border:1px solid var(--line); padding:.35rem .6rem; text-align:right; vertical-align:top; }
+.prose th { background:var(--card); }
 [data-theme="night"] .prose img { filter:brightness(.85); }
 .note { border-inline-start:3px solid var(--line); padding-inline-start:1rem; color:var(--muted); font-size:.9rem; }
 nav.pager { display:flex; justify-content:space-between; margin:2rem 0; gap:1rem; }
