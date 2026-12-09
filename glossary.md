@@ -510,3 +510,125 @@ Decision (The King in Yellow): Gutenberg #8492, the 1895 collection. One book, 1
 Decision (He): the old man's archaic colonial speech (sartain, larning, ye) = formal archaic Arabic with an old-fashioned flavour (سيدي، ويحك، لعمري), no dialect. Narrator speaks plain MSA.
 
 Decision (The Call of Cthulhu): offensive racial terms in the original are kept in meaning and flagged by a reader note at the top. Section headings use ## with Arabic numerals (١، ٢، ٣).
+
+## The Silver Key / المفتاح الفضي and The Temple / المعبد (Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Randolph Carter | راندولف كارتر | |
+| Oukranos / Thran / Kled / Narath | أوكرانوس / ثران / كليد / نارات | dream-land names |
+| Ulthar / River Skai / Ilek-Vad / the Gnorri | أولثار / نهر سكاي / إيلك-فاد / الغنوري | |
+| Benijah Corey ("Old Benijy") | بنيجا كوري («بنيجي العجوز») | his speech: Levantine-tinged rural colloquial, as in the other stories |
+| Uncle/Aunt (Christopher, Martha) | العم كريس (كريستوفر) / العمة مارثا | as the boy Randolph addresses them |
+| great-uncle / grand-uncle | أخو الجدّ | not «عمّ الجدّ» (that is a great-great-uncle); fixed in Cthulhu too |
+| Edmund Carter / Goody Fowler | إدموند كارتر / الجدّة فاولر | |
+| Parks | باركس | Carter's servant |
+| Belloy-en-Santerre | بيلوي-أون-سانتير | |
+| Elm Mountain | جبل الدردار | |
+| the Foreign Legion | الفيلق الأجنبي | |
+| Karl Heinrich, Graf von Altberg-Ehrenstein | كارل هاينريش، الكونت فون ألتبرغ-إهرنشتاين | narrator of "The Temple" |
+| U-29 / U-61 | <bdi dir="ltr">U-29</bdi> / <bdi dir="ltr">U-61</bdi> | kept Latin, wrapped in bdi |
+| Lieutenant-Commander | الرائد البحري | |
+| Klenze / Müller / Schmidt / Zimmer / Bohm / Traube / Raabe / Schneider | كلينزه / مولر / شميدت / تسيمر / بوم / تراوبه / رابه / شنايدر | |
+| the _Victory_ / the _Dacia_ | _فيكتوري_ / _داسيا_ | ships |
+| Rhinelander / Alsatian / Prussian | راينلاندي / ألزاسي / بروسي | |
+| _kultur_ | «كولتور» | |
+| Atlantis | أطلانتس | |
+
+Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped in `<bdi dir="ltr">…</bdi>` (italics inside: `<bdi dir="ltr"><em>…</em></bdi>`); quotations use «…» and nested ones “…”; parentheses are Arabic-side (…) with any Latin content inside a bdi; section breaks are `\* \* \* \* \*`.
+
+## Pickman's Model / نموذج بيكمان
+
+| English | العربية | Notes |
+|---|---|---|
+| Richard Upton Pickman | ريتشارد أبتون بيكمان | |
+| Thurber (narrator) / Eliot (listener) | ثيربر / إليوت | |
+| Dr. Reid / Joe Minot / Bosworth / Oliver | الدكتور ريد / جو مينوت / بوسوورث / أوليفر | |
+| Fuseli / Doré / Sime / Angarola / Goya | فوزيلي / دوريه / سايم / أنغارولا / غويا | painters |
+| Clark Ashton Smith | كلارك أشتون سميث | |
+| _Ghoul Feeding_ / _The Lesson_ / _Subway Accident_ | _الغول يأكل_ / _الدرس_ / _حادث المترو_ | paintings |
+| _Holmes, Lowell, and Longfellow Lie Buried in Mount Auburn_ | _هولمز ولويل ولونغفيلو مدفونون في جبل أوبرن_ | |
+| North End / Copp's Hill / Gallows Hill | الطرف الشمالي / تلّ كوب / تلّ المشنقة | Boston |
+| Marlborough Street / Back Bay / Beacon Hill / Beacon Street | شارع مارلبورو / باك باي / تلّ بيكون / شارع بيكون | |
+| Park / Battery / Boylston / Charter / Hanover / Tremont / Joy / Prince / Henchman / Greenough | شارع بارك / باتري / بويلستون / تشارتر / هانوفر / تريمونت / جوي / برنس / هنشمان / غرينو | |
+| South Station / Constitution Wharf | المحطة الجنوبية / رصيف الدستور | |
+| the elevated / the subway | القطار المرتفع / المترو | |
+| Museum of Fine Arts / Art Club | متحف الفنون الجميلة / نادي الفن | |
+| Danvers asylum | مصحّ دانفرز | |
+| Andros / Phips | أندروس / فيبس | |
+| "Magnalia" / "Wonders of the Invisible World" | «ماغنوليا كريستي أمريكانا» / «عجائب العالم الخفي» | |
+| Dagoes (Pickman's speech) | الطليان | slur softened to the nationality; reader note at the top |
+| changeling | طفل مستبدَل | |
+| privateers | قراصنة مرخَّص لهم | |
+
+## The Colour Out of Space / اللون القادم من الفضاء
+- the blasted heath — الخلاء المحروق
+- the strange days — الأيام الغريبة
+- Ammi Pierce — آمي بيرس
+- Nahum Gardner — ناحوم غاردنر
+- Nabby — نابي؛ Thaddeus — ثاديوس؛ Merwin — ميروين؛ Zenas — زيناس
+- Arkham — أركام
+- Chapman's Brook — جدول تشابمان
+- Miskatonic University — جامعة ميسكاتونيك («الكلية» في الحكي)
+- Colour names are never glossed: «لون» alone; Ammi's and Nahum's speech uses Levantine-tinged colloquial.
+
+## The Shunned House / البيت المنبوذ
+- Benefit Street — شارع بينيفِت
+- Providence — بروفيدنس
+- Elihu Whipple — إليهو ويبل
+- Harris family — آل هاريس (William, Rhoby Dexter, Mercy Dexter, Dutee, Welcome, Archer, Carrington)
+- Roulet (Etienne, Paul), Jacques Roulet of Caude — رولي، جاك رولي من كوده
+- Crookes tube — أنبوب كروكس
+- Uncle (kinship): «عمّي» as in the source; the story is 1937, published posthumously. Editor's blurb and transcriber's notes not translated.
+
+## مطارد الظلام (The Haunter of the Dark)
+- _النيكرونوميكون_، _ليبر إيفونيس_، _عبادات الغيلان_ للكونت ديرليت، _الطقوس التي لا تُسمّى_ لفون يونتس، _عن أسرار الديدان_ للودفيغ برين، _مخطوطات بناكوت_، _كتاب دزيان_: عناوين كتب منقولة صوتيًا.
+- Starry Wisdom: «حكمة النجوم»
+- Shining Trapezohedron: «المجسّم شبه المنحرف المتألق»
+- Federal Hill: «فيدرال هيل»
+- Yuggoth: «يوغوث»؛ Khem: «خِم»؛ Aklo: «أكلو»
+
+## الشيء على عتبة الباب (The Thing on the Doorstep)
+- Asenath Waite: أسينات ويت؛ Edward Pickman Derby: إدوارد بيكمان ديربي؛ Daniel Upton: دانيال أبتون («دان»)؛ Ephraim: إفرايم
+- Shoggoth: شوغوث؛ Shub-Niggurath: شوب-نيغوراث؛ «الماعز ذات الألف صغير»؛ Kamog: كاموغ
+- Hallowmass: «عيد جميع القديسين»؛ Candlemas: «عيد الشموع»؛ butler: «كبير الخدم»
+- Innsmouth: إنسماوث؛ Chesuncook: تشيسونكوك؛ Crowninshield: كراونينشيلد؛ _Book of Eibon_: _كتاب إيبون_
+- الرسالة الأخيرة في قوس blockquote؛ الغلاف الصوتي «غلوب» منقول صوتيًا.
+
+## الخوف الكامن (The Lurking Fear)
+- Tempest Mountain: جبل العاصفة؛ Martense: مارتنس؛ Lefferts Corners: لفرتس كورنرز؛ Catskills: جبال كاتسكيل
+- Jan / Gerrit Martense: يان / غيريت مارتنس؛ Arthur Munroe: آرثر مونرو؛ George Bennett: جورج بينيت؛ William Tobey: ويليام توبي؛ Jonathan Gifford: جوناثان غيفورد
+- squatters: «المتعدّون» (على الأراضي)؛ Cone Mountain: جبل المخروط؛ Maple Hill: تل القيقب
+
+## رعب دنويتش (The Dunwich Horror)
+- Dunwich: دنويتش؛ Wilbur Whateley: ويلبر ويتلي؛ Lavinia: لافينيا؛ Old Whateley: «ويتلي العجوز» / «الساحر ويتلي»؛ Sentinel Hill: تل الحارس
+- Dr. Henry Armitage: الدكتور هنري أرميتاج؛ Prof. Warren Rice: البروفيسور وارن رايس؛ Dr. Francis Morgan: الدكتور فرانسيس مورغان
+- Yog-Sothoth: يوغ-سوتوث؛ _Necronomicon_: _النيكرونوميكون_؛ _Daemonolatreia_ (Remigius): _عبادة الشياطين_؛ Miskatonic: ميسكاتونيك؛ Arkham: أركهام
+- Whippoorwills: «القبّرات الليلية» (بالعامية «القبّرات»)؛ Bishop's Brook: جدول بيشوب؛ Frye: فراي؛ Corey: كوري
+- Dialect speech (Dunwich folk): Levantine-tinged colloquial; Armitage and the narrator: plain MSA. Chant syllables kept Latin inside `<bdi dir="ltr">`.
+- Epigraph: Charles Lamb, _Witches and Other Night Fears_ — translated as a blockquote.
+
+## الظلّ فوق إنسماوث (The Shadow over Innsmouth)
+- Innsmouth: إنسماوث؛ Newburyport: نيوبرتبورت؛ Arkham: أركهام؛ Manuxet: مانوكسِت؛ Devil Reef: شعاب الشيطان؛ Gilman House: فندق غيلمان
+- Obed Marsh: أوبد مارش («الكابتن أوبد»)؛ Zadok Allen: زادوك ألن؛ Joe Sargent: جو سارجنت؛ Anna Tilton: آنا تيلتون؛ Walakea: الاكيا؛ Matt Eliot: مات إليوت
+- Esoteric Order of Dagon: «الطريقة الباطنية لداغون»؛ Dagon: داغون؛ Deep Ones: «المخلوقات العميقة»؛ Y'ha-nthlei: يها-نثلي؛ Pth'thya-l'yi: بثثيا-ليي
+- Innsmouth look: «سمت إنسماوث»؛ Kanakys: «الكاناكيون»؛ shoggoth: «شوغوث»؛ tiara: «تاج»
+- Zadok and the ticket agent speak Levantine-tinged colloquial; the narrator is plain MSA. Chant lines inside `<bdi dir="ltr">`.
+- Gutenberg text is the Weird Tales 1942 printing; blurb line and transcriber's note not translated. The cover image is skipped.
+
+## في جبال الجنون (At the Mountains of Madness)
+
+- Dyer: دايير (الراوي)؛ Danforth: دانفورث؛ Lake: ليك؛ Pabodie: بابودي؛ Gedney: جدني؛ McTighe: ماكتايغ
+- Miskatonic Antarctic Expedition: بعثة ميسكاتونيك إلى القطب الجنوبي؛ McMurdo Sound: مضيق ماكموردو؛ Victoria Land: أرض فيكتوريا
+- Old Ones / Elder Things: «الأقدمون»؛ Shoggoth: الشوغوث؛ star-headed: ذو رأس نجمي؛ Leng: لينغ؛ Kadath: كاداث
+- Pnakotic Manuscripts: مخطوطات بناكوت؛ Mi-Go: الميغو؛ Cthulhu spawn: نسل كثولهو؛ R'lyeh: ريليه؛ Valusia: فالوسيا
+- Chant: «<bdi dir="ltr">Tekeli-li!</bdi>» تبقى لاتينية؛ Yog-Sothoth: يوغ-سوتوث
+- Figures: ست رسوم من طبعة غوتنبرغ، موضوعة في مواضعها
+
+## قضية تشارلز ديكستر وورد (The Case of Charles Dexter Ward)
+- Curwen: كورْوين؛ Ward: وورد؛ Willett: ويليت؛ Waite: وايت؛ Lyman: ليمان؛ Allen: آلن
+- Providence: بروفيدنس؛ Pawtuxet: باوتكسيت؛ Orne: أورن؛ Hutchinson: هتشنسون؛ Conanicut Island: جزيرة كوناينت
+- Weeden: ويدن؛ Smith: سميث؛ Tillinghast: تيلينغهاست؛ Fenner: فينر؛ Whipple: ويبل؛ Mathewson: ماثيوسون؛ Gomes: غوميز؛ Peck: بيك؛ Hart: هارت
+- Olney Court: ساحة أولني؛ Prospect Street: شارع بروسبكت؛ Barnes Street: شارع بارنز
+- Formulae: «<bdi dir="ltr">Y'AI 'NG'NGAH…</bdi>» و«<bdi dir="ltr">OGTHROD AI'F…</bdi>» تبقى لاتينية؛ Yog-Sothoth: يوغ-سوتوث
+- Figures: أربعة رسوم في مواضعها (النبش، الضحية، الصيغتان، الحروف الصغيرة)

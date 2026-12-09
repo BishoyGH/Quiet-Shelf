@@ -9,4 +9,10 @@
 - [ ] If the site gets a custom domain instead of workers.dev, decide before launch: installed apps are tied to the origin
 - [ ] Check the genre assignments in `src/data/site.ts` (first guesses) and the placeholder app icon
 
-- [ ] Lovecraft batch 2 (The Festival, The Quest of Iranon, He, The Call of Cthulhu; first drafts 2026-12-09, Gutenberg #68553, #73182, #68547, #68283) still needs a fresh-session revision against the English original. Check the years in `site.ts` and the racial-language note on Cthulhu.
+- [x] Lovecraft batch 2 revised 2026-12-09: The Festival, The Quest of Iranon, He (`docs/revision-he.md`), The Call of Cthulhu (`docs/revision-the-call-of-cthulhu.md`, parts 2–3 only structurally checked; a line-by-line pass is still worth doing).
+- [x] Lovecraft batch 3 (Silver Key, Temple, Pickman's Model, Colour Out of Space, Shunned House) given a first review 2026-12-09, see `docs/revision-lovecraft-batch-3.md`: structure and lengths checked against the English, spot-read passages, a handful of fixes. A full line-by-line pass in a fresh session is still recommended before launch.
+- [x] The Haunter of the Dark translated in full, with its one illustration, registered and built (2026-12-09). Not yet revised against the English.
+- [x] The Thing on the Door-step, The Lurking Fear and The Dunwich Horror translated in full with illustrations, registered and built (2026-12-09). Not yet revised against the English.
+- [x] The Shadow over Innsmouth translated in full with its illustration, registered and built (2026-12-09). Not yet revised against the English.
+- [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
+- [ ] Still to translate from Gutenberg: The Horror at Red Hook. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
