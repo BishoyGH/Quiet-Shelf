@@ -985,4 +985,4 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Gandharva marriage | زواج الغاندهارفا | |
 | Mantra, Shastra, Veda | مانترا، شاسترا، فيدا | |
 | pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
-| sires-tree | شجرة الأسلاف | the tree where the corpse hangs |
+| sires-tree (Burton's spelling of the sirisa tree) | شجرة السيريس | the tree where the corpse hangs; not "ancestors" |
