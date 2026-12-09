@@ -327,6 +327,18 @@ export const books: Book[] = [
     genres: ['رعب', 'قوطي'],
     color: '#5a2a30',
   },
+  {
+    kind: 'story',
+    slug: 'the-cats-of-ulthar',
+    title: 'قطط أولثار',
+    original: 'The Cats of Ulthar',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1920',
+    blurb: 'في بلدة يحرَّم فيها قتل القطط، يفقد فتى غريب هرّه الأسود على يد كوخيٍّ عجوز وزوجته، فيرفع صلاة غريبة قبل أن تغادر قافلته.',
+    genres: ['رعب', 'غموض'],
+    color: '#3a3a30',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
