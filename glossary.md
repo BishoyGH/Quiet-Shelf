@@ -9,7 +9,7 @@ One glossary for all translations. Add every new name or invented term here with
 | Necronomicon | النيكرونوميكون | invented book |
 | Miskatonic University | جامعة ميسكاتونيك | |
 | Arkham | أركام | |
-| Innsmouth | إنزماوث | |
+| Innsmouth | إنسماوث | |
 | Providence | بروفيدنس | |
 | Doctor Muñoz | الدكتور مونيوز | "Cool Air" |
 | Doctor Torres | الدكتور توريس | "Cool Air" |
@@ -603,13 +603,13 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 ## رعب دنويتش (The Dunwich Horror)
 - Dunwich: دنويتش؛ Wilbur Whateley: ويلبر ويتلي؛ Lavinia: لافينيا؛ Old Whateley: «ويتلي العجوز» / «الساحر ويتلي»؛ Sentinel Hill: تل الحارس
 - Dr. Henry Armitage: الدكتور هنري أرميتاج؛ Prof. Warren Rice: البروفيسور وارن رايس؛ Dr. Francis Morgan: الدكتور فرانسيس مورغان
-- Yog-Sothoth: يوغ-سوتوث؛ _Necronomicon_: _النيكرونوميكون_؛ _Daemonolatreia_ (Remigius): _عبادة الشياطين_؛ Miskatonic: ميسكاتونيك؛ Arkham: أركهام
+- Yog-Sothoth: يوغ-سوتوث؛ _Necronomicon_: _النيكرونوميكون_؛ _Daemonolatreia_ (Remigius): _عبادة الشياطين_؛ Miskatonic: ميسكاتونيك؛ Arkham: أركام
 - Whippoorwills: «القبّرات الليلية» (بالعامية «القبّرات»)؛ Bishop's Brook: جدول بيشوب؛ Frye: فراي؛ Corey: كوري
 - Dialect speech (Dunwich folk): Levantine-tinged colloquial; Armitage and the narrator: plain MSA. Chant syllables kept Latin inside `<bdi dir="ltr">`.
 - Epigraph: Charles Lamb, _Witches and Other Night Fears_ — translated as a blockquote.
 
 ## الظلّ فوق إنسماوث (The Shadow over Innsmouth)
-- Innsmouth: إنسماوث؛ Newburyport: نيوبرتبورت؛ Arkham: أركهام؛ Manuxet: مانوكسِت؛ Devil Reef: شعاب الشيطان؛ Gilman House: فندق غيلمان
+- Innsmouth: إنسماوث؛ Newburyport: نيوبرتبورت؛ Arkham: أركام؛ Manuxet: مانوكسِت؛ Devil Reef: شعاب الشيطان؛ Gilman House: فندق غيلمان
 - Obed Marsh: أوبد مارش («الكابتن أوبد»)؛ Zadok Allen: زادوك ألن؛ Joe Sargent: جو سارجنت؛ Anna Tilton: آنا تيلتون؛ Walakea: الاكيا؛ Matt Eliot: مات إليوت
 - Esoteric Order of Dagon: «الطريقة الباطنية لداغون»؛ Dagon: داغون؛ Deep Ones: «المخلوقات العميقة»؛ Y'ha-nthlei: يها-نثلي؛ Pth'thya-l'yi: بثثيا-ليي
 - Innsmouth look: «سمت إنسماوث»؛ Kanakys: «الكاناكيون»؛ shoggoth: «شوغوث»؛ tiara: «تاج»
@@ -621,7 +621,7 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Dyer: دايير (الراوي)؛ Danforth: دانفورث؛ Lake: ليك؛ Pabodie: بابودي؛ Gedney: جدني؛ McTighe: ماكتايغ
 - Miskatonic Antarctic Expedition: بعثة ميسكاتونيك إلى القطب الجنوبي؛ McMurdo Sound: مضيق ماكموردو؛ Victoria Land: أرض فيكتوريا
 - Old Ones / Elder Things: «الأقدمون»؛ Shoggoth: الشوغوث؛ star-headed: ذو رأس نجمي؛ Leng: لينغ؛ Kadath: كاداث
-- Pnakotic Manuscripts: مخطوطات بناكوت؛ Mi-Go: الميغو؛ Cthulhu spawn: نسل كثولهو؛ R'lyeh: ريليه؛ Valusia: فالوسيا
+- Pnakotic Manuscripts: مخطوطات بناكوت؛ Mi-Go: الميغو؛ Cthulhu spawn: نسل كثولهو؛ R'lyeh: ر'ليه؛ Valusia: فالوسيا
 - Chant: «<bdi dir="ltr">Tekeli-li!</bdi>» تبقى لاتينية؛ Yog-Sothoth: يوغ-سوتوث
 - Figures: ست رسوم من طبعة غوتنبرغ، موضوعة في مواضعها
 
