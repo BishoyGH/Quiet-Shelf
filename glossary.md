@@ -632,3 +632,112 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Olney Court: ساحة أولني؛ Prospect Street: شارع بروسبكت؛ Barnes Street: شارع بارنز
 - Formulae: «<bdi dir="ltr">Y'AI 'NG'NGAH…</bdi>» و«<bdi dir="ltr">OGTHROD AI'F…</bdi>» تبقى لاتينية؛ Yog-Sothoth: يوغ-سوتوث
 - Figures: أربعة رسوم في مواضعها (النبش، الضحية، الصيغتان، الحروف الصغيرة)
+
+## قطط أولثار (The Cats of Ulthar)
+
+| English | العربية | Notes |
+|---|---|---|
+| Menes | مينيس | |
+| Kranon (burgomaster) | كرانون | |
+| Nith (notary) | نيث | |
+| Atal (innkeeper's son) | أتال | |
+| Shang (blacksmith) | شانغ | |
+| Thul (stone cutter) | ثول | |
+| Zath (coroner) | زاث | |
+| Hatheg | هاثيغ | |
+| Nir | نير | |
+| Meroë | مروي | |
+| Ophir | أوفير | |
+| cotter | كوخي | |
+| burgesses | أعيان | |
+| burgomaster | عمدة البلدة | |
+
+## موسيقى إريش زان (The Music of Erich Zann)
+
+| English | العربية | Notes |
+|---|---|---|
+| Rue d'Auseil | شارع دوزاي | |
+| Erich Zann | إريش زان | |
+| Blandot | بلاندو | |
+| viol | كمان | |
+| satyr | ساتير | |
+| bacchanals | باخوسيات | |
+| Hungarian dance | رقصة مجرية | |
+| garret | العلّية | |
+| gable window | نافذة الجملون | |
+| dumb (mute) man | الأخرس | |
+| concierge | البوّاب | |
+
+## الغريب (The Outsider)
+
+| English | العربية | Notes |
+|---|---|---|
+| nepenthe | النيبنثي | gloss on first use: دواء النسيان |
+| Nephren-Ka | نفرن-كا | |
+| Hadoth | هادوث | |
+| Neb | نِب | |
+| Nitokris | نيتوكريس | |
+| the Great Pyramid | الهرم الأكبر | |
+| ghoul(s) | الغول / الغيلان | |
+| alcove | الحنية (حنايا) | |
+| eidolon | الشبح العفن النازّ | this story only |
+| trap-door | باب في الأرض | |
+
+## إفادة راندولف كارتر (The Statement of Randolph Carter)
+
+| English | العربية | Notes |
+|---|---|---|
+| Harley Warren | هارلي وارين | Warren alone = وارين; differs from Warren Rice = وارن رايس |
+| Gainesville pike | طريق غينزفيل العام |  |
+| Big Cypress Swamp | مستنقع السرو الكبير |  |
+| niter | ملح البارود (النيتر) |  |
+| necrophagous | آكل الجثث / آكلة للجثث |  |
+| gelatinous | هلامي |  |
+
+## الجرذان في الجدران (The Rats in the Walls)
+
+| English | العربية | Notes |
+|---|---|---|
+| Exham Priory | دير إكسهام |  |
+| Anchester | أنشستر |  |
+| de la Poer / Delapore | دي لا بوير / ديلابور |  |
+| Walter de la Poer | والتر دي لا بوير |  |
+| Norrys | نوريس |  |
+| Thornton | ثورنتون |  |
+| Trask | تراسك |  |
+| Sir William Brinton | السير ويليام بريتون |  |
+| Cybele | سيبيل |  |
+| Magna Mater | الأم العظمى |  |
+| Atys | أتيس |  |
+| Nyarlathotep | نيارلاثوتب |  |
+| Hanwell | هانويل |  |
+| Bolton | بولتون |  |
+| Carfax | كارفاكس | existing |
+| the cat "Nigger-Man" | «الزنجي» | kept faithful; reader note at story top |
+| twilit grotto | المغارة الغسقية |  |
+| aurora | الشفق القطبي |  |
+| paris-green | أخضر باريس |  |
+| warming-pan | سخّانة السرير |  |
+| witches' sabbath | حفل ساحرات |  |
+| heptarchy | الممالك الساكسونية السبع |  |
+| tumuli | الأكوام التلّية |  |
+| Tartarus | التارتاروس |  |
+| seal ring | خاتم ختمي |  |
+
+## داغون (Dagon)
+
+| English | العربية | Notes |
+|---|---|---|
+| super-cargo | مشرف الشحنة |  |
+| sea-raider | سفينة ألمانية مغيرة |  |
+| monolith | نُصُب (حجري) |  |
+| Cyclopean | ضخم / عملاقي | as in the story's plain wording |
+| Stygian (deeps) | الحالكة |  |
+| hieroglyphics | الهيروغليفيات |  |
+| Polyphemus | بوليفيموس |  |
+| Piltdown Man | إنسان بلتداون |  |
+| Neanderthal Man | إنسان نياندرتال |  |
+| Bulwer | بولوير |  |
+| Poe | بو |  |
+
+Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already above.
