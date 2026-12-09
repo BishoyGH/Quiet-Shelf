@@ -35,4 +35,4 @@ Read the English original and the Arabic translation paragraph by paragraph and 
 - Paradise Lost -> «الفردوس المفقود»
 
 ## Source
-Weird Tales vol. 2 no. 3 (October 1923), Wikisource "Weird Tales/Volume 2/Issue 3/Dagon" (pages 24-26 of the scan). Solo Lovecraft; period magazine text, not a modern edited edition (Gutenberg has no standalone ebook). Opening illustration: the Weird Tales page-23 art (1923 US magazine, public domain), pending download.
+Weird Tales vol. 2 no. 3 (October 1923), Wikisource "Weird Tales/Volume 2/Issue 3/Dagon" (pages 24-26 of the scan). Solo Lovecraft; period magazine text, not a modern edited edition (Gutenberg has no standalone ebook). Gutenberg check (2026-12-09): no standalone ebook, not in the Lovecraft author list (ebooks 68283 ... 73243), not in 'Writings in the United Amateur' (30637), and the Weird Tales 1923 issues on Gutenberg stop at vol. 1 no. 4 (June 1923), so Oct 1923 is absent. Per the project rule that media come from Gutenberg only, the story is published WITHOUT its Weird Tales opening illustration.
