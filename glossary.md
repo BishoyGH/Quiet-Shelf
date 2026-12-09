@@ -949,3 +949,40 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Max Müller | ماكس مولر | philologist |
 | "disease of language" | «مرض في اللغة» | term of the philological school |
 | solar myth | أسطورة شمسية |  |
+
+## Vikram and the Vampire / فيكرام ومصّاص الدماء (Richard F. Burton, 1870; Isabel Burton's 1893 edition; Gutenberg #2400)
+
+| English | العربية | Notes |
+|---|---|---|
+| Vikram, Vikramaditya, Raja Vikram | فيكرام، فيكراماديتيا، الراجا فيكرام | the king; "Vikrama" in the frame verse |
+| Sakadhipati-Vikramaditya, Sakaro | ساكاديباتي-فيكراماديتيا، ساكارو | titles, "lord of the Sakas", "foe of the Sakas" |
+| Baital, Vampire | البيتال، مصّاص الدماء | Burton calls the Baital a "Vampire"; keep both |
+| Dharma Dhwaj | دارما دهواج | Vikram's son |
+| Bhartrihari (Bharatari) | بهارتاري | |
+| Shanta-Shil, Mal Deo | شانتا-شيل، مال ديو | the Jogi and his merchant disguise |
+| Jogi, Yogi | الجوغي، اليوغي | |
+| Raja, Rani | راجا، راني | |
+| Brahman, Pandit, Guru | براهمي (جمع براهمة)، بانديت، غورو | |
+| Kshatriya, Vaishya, Shudra | كشاتريا، فايشيا، شودرا | |
+| Pariah | منبوذ | the "white Pariahs" of story 11 are Burton's satire of the British |
+| Yama | ياما | god of the dead; "the Just King" |
+| Kali, Durga, Smashana-Kali | كالي، دورغا، سماشانا-كالي | |
+| Indra, Amrawati | إندرا، أمراواتي | |
+| Vishnu, Shiva, Brahma, Kama | فيشنو، شيفا، براهما، كاما | |
+| Ganga, Ganges | غانغا، الغانج | |
+| Gaur, Jayasthal | غاور، جاياستال | story 7 |
+| Vishnu Swami | فيشنو سوامي | |
+| Kanjar | الكانجار | low-caste snake-catcher |
+| Subichar, Chandraprabha | سوبيخار، تشاندرابرابها | story 8 |
+| Manaswi, Sita (his female form) | مانسوي، سيتا | |
+| Muldev, Shashi | مولديف، شاشي | |
+| Haridas, Unmadini | هاريداس، أونمادني | story 9 |
+| Mahasani, Gunakar, Devasharma | ماهاساني، غوناكار، ديفاشارما | |
+| Gunshekhar, Abhaichand | غونشيخار، أبهايشاند | story 10 |
+| Mahabul, Dharmapur | مهابول، دارمابور | story 11 |
+| Bhils | البهيل | |
+| Jains | الجاينيون | |
+| Gandharva marriage | زواج الغاندهارفا | |
+| Mantra, Shastra, Veda | مانترا، شاسترا، فيدا | |
+| pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
+| sires-tree | شجرة الأسلاف | the tree where the corpse hangs |
