@@ -1,0 +1,50 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+Quiet Shelf (الرف الهادئ): free Arabic translations of public-domain works, made with Claude. An Astro static site (RTL, installable PWA) for Cloudflare Workers static assets. Not deployed yet; see `docs/launch-checklist.md`.
+
+## Commands
+
+- `npm run dev`: local dev server
+- `npm run build`: Astro build, then generates `dist/sw.js`, then checks Cloudflare's file-count and file-size limits
+- `npm run preview`: serve the built `dist/` (needed to test the service worker)
+- `npm run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
+- `npm run icons`: regenerate `public/icons/`
+
+There are no tests or linter. `npm run build` is the verification step.
+
+## Architecture
+
+### Adding or changing a work
+
+A work exists in two places that must agree on the slug:
+
+1. Metadata in the `books` array in `src/data/site.ts`. `genres` must come from the `GENRES` list in the same file (add new genres there first).
+2. Text in Markdown:
+   - `kind: 'story'` → `src/content/stories/<slug>.md` → `/stories/<slug>/`
+   - `kind: 'book'` → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`
+
+Frontmatter schemas are in `src/content.config.ts` (chapters need `title` and `order`; `note` is an optional reader warning). The home page hides a `site.ts` entry that has no text, but the story and chapter routes assume every text file has a `site.ts` entry.
+
+### Client side
+
+No UI framework. Behaviour is plain scripts in `src/components/`, and reader state lives only in `localStorage` under `qs-*` keys (settings, per-page scroll position `qs-pos:<url>`, `qs-last`). Saved settings are applied by an inline script in `src/layouts/Base.astro` before first paint. Keep existing key names so readers' saved data survives.
+
+The scroll-position script is duplicated in `src/pages/stories/[slug].astro` and `src/pages/books/[book]/[chapter].astro`; change both together.
+
+Do not add Astro's client router: it breaks the inline scripts (page transitions use native `@view-transition`).
+
+### Service worker
+
+`src/sw.template.js` is the source; `scripts/build-sw.mjs` reads it by path (nothing imports it, so dead-code tools flag it) and fills in a content hash and precache list. Navigations are network-first; fonts, icons and images are cache-first and survive deploys. It deliberately does not call `skipWaiting()` on install, so text never changes mid-chapter; the update bar in `Pwa.astro` triggers it. The optional reading fonts (Scheherazade, Noto Naskh) are excluded from precache.
+
+`trailingSlash: 'always'` is set, so internal URLs need the trailing slash (cache keys depend on it).
+
+## Translation work
+
+- Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source in the revision report.
+- `glossary.md` fixes the Arabic form of names and terms, plus per-work decisions on dialect and forms of address. Check it before translating and add new terms to it.
+- Each translation is revised against the English in a fresh session, with a report in `docs/revision-<slug>.md`. Status per work is tracked in `docs/launch-checklist.md`.
+- Illustrations must be free of copyright and come from Gutenberg: one WebP per image, `<figure>` markup. Procedure in `docs/images.md`.
+- Translations are CC0, code is MIT.
