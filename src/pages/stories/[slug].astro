@@ -23,12 +23,15 @@ const url = `/stories/${slug}/`;
   <script is:inline define:vars={{ url, title: entry.data.title }}>
     (function () {
       var key = 'qs-pos:' + url;
+      function remember() {
+        try { localStorage.setItem('qs-last', JSON.stringify({ url: url, title: title })); } catch (e) {}
+      }
       function save() {
         try {
           var max = document.documentElement.scrollHeight - innerHeight;
           localStorage.setItem(key, String(max > 0 ? scrollY / max : 0));
-          localStorage.setItem('qs-last', JSON.stringify({ url: url, title: title }));
         } catch (e) {}
+        remember();
       }
       var t; addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(save, 300); });
       try {
@@ -37,7 +40,7 @@ const url = `/stories/${slug}/`;
           scrollTo(0, p * (document.documentElement.scrollHeight - innerHeight));
         });
       } catch (e) {}
-      save();
+      remember(); // not save(): the page is still at the top, which would erase the saved position
     })();
   </script>
 </Base>
