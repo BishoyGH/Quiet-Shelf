@@ -4,7 +4,7 @@ import Pwa from '../components/Pwa.astro';
 import SettingsSheet from '../components/SettingsSheet.astro';
 import ReaderUi from '../components/ReaderUi.astro';
 import { site } from '../data/site';
-export interface TocItem { href: string; title: string }
+interface TocItem { href: string; title: string }
 interface Props {
   title: string;
   description?: string;

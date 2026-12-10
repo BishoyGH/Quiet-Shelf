@@ -7,7 +7,7 @@ export const site = {
 
 // 'story' = single short story at /stories/<slug>/ (src/content/stories/<slug>.md)
 // 'book'  = multi-chapter work at /books/<slug>/chapter-NN/ (src/content/chapters/<slug>/)
-export type WorkKind = 'story' | 'book';
+type WorkKind = 'story' | 'book';
 
 export interface Book {
   kind: WorkKind;
