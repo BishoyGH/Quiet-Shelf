@@ -31,7 +31,11 @@ const { reader } = Astro.props;
       try { var last = JSON.parse(localStorage.getItem('qs-last') || 'null'); if (last && last.url) document.getElementById('tab-continue').href = last.url; } catch (e) {}
       document.getElementById('tab-settings').addEventListener('click', function () { document.getElementById('aa-btn').click(); });
     }
-    if (!reader) return;
+    if (!reader) {
+      // Back/forward can restore the home or book page from memory with old progress on it.
+      addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
+      return;
+    }
 
     var top = document.getElementById('top'), bar = document.getElementById('progress-bar');
     var url = location.pathname, lastY = scrollY, ticking = false, marked = false;
