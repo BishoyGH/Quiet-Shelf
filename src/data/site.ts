@@ -470,6 +470,9 @@ export const books: Book[] = [
     blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
     genres: ['فلسفي'],
     color: '#3d4a5c',
+  },
+  {
+    kind: 'story',
     slug: 'the-lady-with-the-dog',
     title: 'السيدة صاحبة الكلب',
     original: 'The Lady with the Dog',
