@@ -999,3 +999,23 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author |
+| Dmitri Dmitritch Gurov | ديمتري ديمتريتش غوروف | |
+| Anna Sergeyevna (von Diderits) | آنّا سيرغييفنا (فون ديديريتس) | |
+| Dimitri (wife's phonetic spelling) | ديميتري | the wife's pet "intellectual" form |
+| "the lower race" | «الجنس الأدنى» | Gurov's phrase for women |
+| Yalta / Oreanda / Theodosia | يالطا / أورياندا / تيودوسيا | |
+| Verney's pavilion | جناح فيرني | |
+| Pomeranian | البومرانيان | the dog |
+| Slaviansky Bazaar | البازار السلافي | Moscow hotel |
+| Petrovka | شارع بتروفكا | |
+| Old Gontcharny Street | شارع غونتشارني القديم | |
+| "The Geisha" | «الغيشا» | operetta |
+| Moscow / Petersburg / S---- | موسكو / بطرسبرغ / «س...» | |
+
+Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.

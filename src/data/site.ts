@@ -23,7 +23,7 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
@@ -422,6 +422,18 @@ export const books: Book[] = [
     blurb: 'دليل مدرسي كلاسيكي يروي أساطير اليونان وروما من نشأة الكون إلى سقوط طروادة ورحلة أينياس: الآلهة والأبطال والحوريات، ثم فصل ختامي عن تفسير الأساطير.',
     genres: ['أساطير'],
     color: '#2f5d7a',
+  },
+  {
+    kind: 'story',
+    slug: 'the-lady-with-the-dog',
+    title: 'السيدة صاحبة الكلب',
+    original: 'The Lady with the Dog',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1899',
+    blurb: 'في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.',
+    genres: ['رومانسي'],
+    color: '#3f6470',
   },
 ];
 
