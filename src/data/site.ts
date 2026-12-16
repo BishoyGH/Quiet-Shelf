@@ -23,10 +23,22 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
+  {
+    kind: 'story',
+    slug: 'the-queen-of-spades',
+    title: 'ملكة البستوني',
+    original: 'Пиковая дама / The Queen of Spades',
+    author: 'ألكسندر بوشكين',
+    authorOriginal: 'Alexander Pushkin',
+    year: '1834',
+    blurb: 'ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.',
+    genres: ['غموض'],
+    color: '#2f3a4a',
+  },
   {
     kind: 'story',
     slug: 'cool-air',
@@ -50,6 +62,30 @@ export const books: Book[] = [
     blurb: 'محقق ايرلندي في أحياء بروكلين السفلى يتعقّب عالمًا منعزلًا وعصابة غرباء، فيقوده الأثر إلى سراديب تحت الأرض لا ينبغي أن تُفتح.',
     genres: ['رعب'],
     color: '#3b2a3f',
+  },
+  {
+    kind: 'story',
+    slug: 'the-curse-of-yig',
+    title: 'لعنة ييغ',
+    original: 'The Curse of Yig',
+    author: 'زيليا براون ريد، بتنقيح هـ. ف. لافكرافت',
+    authorOriginal: 'Zealia Brown Reed, revised by H. P. Lovecraft',
+    year: '1929',
+    blurb: 'عالمة إثنولوجيا تقصد مستشفى للأمراض العقلية في أوكلاهوما بحثًا عن إله الأفاعي، فيريها الطبيب ما لا ينبغي أن يُرى ويروي لها قصة مستوطنَين قتلا أفعى صغيرة.',
+    genres: ['رعب'],
+    color: '#5a4a1f',
+  },
+  {
+    kind: 'story',
+    slug: 'the-horror-in-the-burying-ground',
+    title: 'الرعب في المقبرة',
+    original: 'The Horror in the Burying-Ground',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1937',
+    blurb: 'في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.',
+    genres: ['رعب'],
+    color: '#2f3b2c',
   },
   {
     kind: 'story',
@@ -434,6 +470,39 @@ export const books: Book[] = [
     blurb: 'دليل مدرسي كلاسيكي يروي أساطير اليونان وروما من نشأة الكون إلى سقوط طروادة ورحلة أينياس: الآلهة والأبطال والحوريات، ثم فصل ختامي عن تفسير الأساطير.',
     genres: ['أساطير'],
     color: '#2f5d7a',
+  },
+  {
+    kind: 'story',
+    slug: 'the-bet',
+    title: 'الرهان',
+    original: 'The Bet',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1889',
+    blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
+    genres: ['فلسفي'],
+    color: '#3d4a5c',
+    slug: 'the-lady-with-the-dog',
+    title: 'السيدة صاحبة الكلب',
+    original: 'The Lady with the Dog',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1899',
+    blurb: 'في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.',
+    genres: ['رومانسي'],
+    color: '#3f6470',
+  },
+  {
+    kind: 'story',
+    slug: 'the-trap',
+    title: 'الفخّ',
+    original: 'The Trap',
+    author: 'هنري س. وايتهيد وهـ. ف. لافكرافت',
+    authorOriginal: 'Henry S. Whitehead and H. P. Lovecraft',
+    year: '1932',
+    blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
+    genres: ['رعب', 'غموض'],
+    color: '#2f3a3d',
   },
 ];
 

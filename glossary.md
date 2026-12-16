@@ -1027,3 +1027,99 @@ Register: fluent modern standard Arabic; dialogue in plain standard Arabic, no d
 | Union workhouses / Treadmill / Poor Law | ملاجئ الاتحاد / آلة المداس / قانون الفقراء | |
 | smoking bishop | البشب المتصاعد بخارها | mulled wine drink, transliterated |
 | blindman's-buff | الأعمى المتخبّط | |
+
+## The Queen of Spades / ملكة البستوني (Pushkin)
+
+Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
+
+| English | العربية | Notes |
+|---|---|---|
+| Alexander Pushkin | ألكسندر بوشكين | |
+| Hermann | هرمان | German-Russian engineer officer |
+| Tomsky (Paul) | تومسكي (بول) | |
+| Naroumoff | ناروموف | |
+| Sourin | سورين | |
+| Countess Anna Fedorovna | الكونتيسة آنا فيدوروفنا | |
+| Lizaveta Ivanovna / Lizanka | ليزافيتا إيفانوفنا / ليزانكا | the Countess's ward and companion |
+| Chekalinsky | تشيكالينسكي | banker |
+| Chaplitsky | تشابليتسكي | |
+| Count St. Germain | الكونت سان جيرمان | |
+| Richelieu / Duke of Orleans | ريشيليو / دوق أورليان | |
+| Princess Pauline | الأميرة بولين | |
+| faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
+| Oboukhoff Hospital | مستشفى أوبوخوف | |
+| _sonika_ | سونيكا | winning at once; glossed in a footnote |
+## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author |
+| Dmitri Dmitritch Gurov | ديمتري ديمتريتش غوروف | |
+| Anna Sergeyevna (von Diderits) | آنّا سيرغييفنا (فون ديديريتس) | |
+| Dimitri (wife's phonetic spelling) | ديميتري | the wife's pet "intellectual" form |
+| "the lower race" | «الجنس الأدنى» | Gurov's phrase for women |
+| Yalta / Oreanda / Theodosia | يالطا / أورياندا / تيودوسيا | |
+| Verney's pavilion | جناح فيرني | |
+| Pomeranian | البومرانيان | the dog |
+| Slaviansky Bazaar | البازار السلافي | Moscow hotel |
+| Petrovka | شارع بتروفكا | |
+| Old Gontcharny Street | شارع غونتشارني القديم | |
+| "The Geisha" | «الغيشا» | operetta |
+| Moscow / Petersburg / S---- | موسكو / بطرسبرغ / «س...» | |
+
+Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.
+
+
+## The Curse of Yig / لعنة ييغ (Zealia Brown Reed, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Yig | ييغ | snake-god |
+| Quetzalcoatl / Kukulcan | كيتسالكواتل / كوكولكان | |
+| Walker / Audrey Davis | ووكر / أودري ديفيس | their speech: light Levantine-rural colloquial, as for Old Benijy |
+| Dr. McNeill | الدكتور ماكنيل | |
+| Joe / Sally Compton | جو / سالي كومبتون | "Grandma Compton" = الجدّة كومبتون |
+| Lafayette Smith | لافاييت سميث | fiddler |
+| Wichita / Pawnee / Caddo / Kickapoo / Creek | الويتشيتا / البوني / الكادو / الكيكابو / الكريك | |
+| Tirawa | تيراوا | |
+| Gray Eagle | النسر الرمادي | |
+| Guthrie / Binger / El Reno / Okmulgee | غوثري / بينغر / إل رينو / أوكموليجي | |
+
+## The Horror in the Burying-Ground / الرعب في المقبرة (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Stillwater / Swamp Hollow / Rutland | ستيلووتر / سوامب هولو / رتلاند | |
+| Sophie / Tom Sprague | صوفي / توم سبراغ | |
+| Henry Thorndike | هنري ثورندايك | undertaker |
+| Johnny Dow | جوني دو | "crazy Johnny" = جوني المجنون |
+| Doctor Pratt | الدكتور برات | |
+| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: rural colloquial |
+| Steve (Stephen) / Emily Barbour | ستيف (ستيفن) / إميلي باربور | |
+| Deacon Leavitt / Elder (Rev.) Silas Atwood | الشماس ليفيت / الأخ (القس) سيلاس أتوود | |
+## The Trap / الفخّ (Whitehead and Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry S. Whitehead | هنري س. وايتهيد | co-author |
+| Gerald Canevin | كانفين | narrator, Mr. Canevin = السيد كانفين |
+| Browne | براون | headmaster |
+| Robert Grandison | روبرت غرانديسون | |
+| Axel Holm | أكسل هولم | Danish glass-blower and sorcerer |
+| Herr Thiele | السيد تيله | |
+| Loki's Glass | مرآة لوكي | |
+| Santa Cruz / St. Thomas / Virgin Islands | سانتا كروز / سانت توماس / جزر العذراء | |
+| Copenhagen mirror | مرآة كوبنهاغن | |
+| Call-over | النداء | school assembly |
+| Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
+| Bokhara rug | سجادة بخارى | |
+| Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
