@@ -1034,6 +1034,120 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Moreau Horrors | أهوال مورو | the pamphlet; the half-remembered "Moreau Hollows" = أغوار مورو |
 | Huxley / Royal College of Science | هكسلي / الكلية الملكية للعلوم | |
 
+## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
+- Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
+- Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
+- Kamenny, Aptekarsky, Krestovsky Islands — كامِنّي، أبتيكارسكي، كريستوفسكي؛ Pargolovo — بارغولوفو؛ Pavlovsk — بافلوفسك؛ Kolomna — كولومنا
+- dreamer — الحالم؛ type (as in «a type») — نمط؛ white night — ليلة بيضاء
+- The Barber of Seville — حلاق إشبيلية؛ Rosina — روزينا؛ Walter Scott — والتر سكوت؛ Pushkin — بوشكين؛ Zhukovsky — جوكوفسكي
+- Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
+- Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
+
+## The Overcoat (Gogol, Claud Field's translation "The Mantle")
+
+| English | العربية | Notes |
+|---|---|---|
+| Nikolai Gogol | نيقولاي غوغول | author |
+| Akaki Akakievitch Bashmatchkin | أكاكي أكاكيفيتش باشماتشكين | |
+| Petrovitch | بتروفيتش | the tailor |
+| St Petersburg | سان بطرسبرغ | |
+| titular councillor | مستشار فخري | rank; "state-councillor" = مستشار الدولة |
+| chancellery | ديوان | |
+| Isprawnik | إسبرافنيك (مأمور شرطة ريفي) | |
+| mantle / cloak / overcoat | المعطف | title is المعطف; Field's "cowl" = برنس |
+| important personage / "Superintendent" (the high official) | الشخصية الكبيرة / المشرف | Field's English is inconsistent; kept as in the source |
+| district Superintendent (first official Akaki visits) | مشرف الحي | |
+| Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
+| Nevski Prospect | شارع نيفسكي | |
+| rouble / kopeck | روبل / كوبيك | |
+## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
+
+| English | العربية | Notes |
+|---|---|---|
+| Etienne-Laurent de Marigny | إتيان-لوران دي مارينيي | Creole executor, New Orleans |
+| Ernest K. Aspinwall | إرنست ك. أسبنوول | Chicago lawyer, cousin |
+| Ward Phillips | وارد فيليبس | old mystic of Providence (a Lovecraft self-portrait) |
+| Swami Chandraputra | السوامي شاندراپوترا | |
+| Harley Warren | هارلي وارن | |
+| 'Umr at-Tawil, the Prolonged of Life | عُمر الطويل، «مديد العمر» | the Guide, "Most Ancient One" = الأقدم |
+| Yog-Sothoth | يوغ-سوثوث | |
+| Zkauba / Yaddith / Dholes / Nhing / Buo | زكوبا / ياديث / الدول / نهينغ / بوو | |
+| Kythamil / Stronti / Mthura / Kath / Nython | كيثاميل / سترونتي / مثورا / كاث / نيثون | |
+| Tsathoggua / Hyperborea / Tsath-yo | تساثوغوا / هايبوربوريا / تساث-يو | |
+| Naacal / R'lyehian | الناكالية / الريليهية | |
+| Irem / Shaddad | إرم / شدّاد | |
+| Ultimate Gate / First Gate | بوابة النهاية / البوابة الأولى | |
+
+Decision: the slur Aspinwall uses is rendered «الأسود اللعين» / «أيها الأسود», with a reader note at the top; "Hindoo" = الهندي.
+## The Queen of Spades / ملكة البستوني (Pushkin)
+
+Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
+
+| English | العربية | Notes |
+|---|---|---|
+| Alexander Pushkin | ألكسندر بوشكين | |
+| Hermann | هرمان | German-Russian engineer officer |
+| Tomsky (Paul) | تومسكي (بول) | |
+| Naroumoff | ناروموف | |
+| Sourin | سورين | |
+| Countess Anna Fedorovna | الكونتيسة آنا فيدوروفنا | |
+| Lizaveta Ivanovna / Lizanka | ليزافيتا إيفانوفنا / ليزانكا | the Countess's ward and companion |
+| Chekalinsky | تشيكالينسكي | banker |
+| Chaplitsky | تشابليتسكي | |
+| Count St. Germain | الكونت سان جيرمان | |
+| Richelieu / Duke of Orleans | ريشيليو / دوق أورليان | |
+| Princess Pauline | الأميرة بولين | |
+| faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
+| Oboukhoff Hospital | مستشفى أوبوخوف | |
+| _sonika_ | سونيكا | winning at once; glossed in a footnote |
+## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author |
+| Dmitri Dmitritch Gurov | ديمتري ديمتريتش غوروف | |
+| Anna Sergeyevna (von Diderits) | آنّا سيرغييفنا (فون ديديريتس) | |
+| Dimitri (wife's phonetic spelling) | ديميتري | the wife's pet "intellectual" form |
+| "the lower race" | «الجنس الأدنى» | Gurov's phrase for women |
+| Yalta / Oreanda / Theodosia | يالطا / أورياندا / تيودوسيا | |
+| Verney's pavilion | جناح فيرني | |
+| Pomeranian | البومرانيان | the dog |
+| Slaviansky Bazaar | البازار السلافي | Moscow hotel |
+| Petrovka | شارع بتروفكا | |
+| Old Gontcharny Street | شارع غونتشارني القديم | |
+| "The Geisha" | «الغيشا» | operetta |
+| Moscow / Petersburg / S---- | موسكو / بطرسبرغ / «س...» | |
+
+Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.
+
+
+## The Curse of Yig / لعنة ييغ (Zealia Brown Reed, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Yig | ييغ | snake-god |
+| Quetzalcoatl / Kukulcan | كيتسالكواتل / كوكولكان | |
+| Walker / Audrey Davis | ووكر / أودري ديفيس | their speech: light Levantine-rural colloquial, as for Old Benijy |
+| Dr. McNeill | الدكتور ماكنيل | |
+| Joe / Sally Compton | جو / سالي كومبتون | "Grandma Compton" = الجدّة كومبتون |
+| Lafayette Smith | لافاييت سميث | fiddler |
+| Wichita / Pawnee / Caddo / Kickapoo / Creek | الويتشيتا / البوني / الكادو / الكيكابو / الكريك | |
+| Tirawa | تيراوا | |
+| Gray Eagle | النسر الرمادي | |
+| Guthrie / Binger / El Reno / Okmulgee | غوثري / بينغر / إل رينو / أوكموليجي | |
+
+## The Horror in the Burying-Ground / الرعب في المقبرة (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Stillwater / Swamp Hollow / Rutland | ستيلووتر / سوامب هولو / رتلاند | |
+| Sophie / Tom Sprague | صوفي / توم سبراغ | |
+| Henry Thorndike | هنري ثورندايك | undertaker |
+| Johnny Dow | جوني دو | "crazy Johnny" = جوني المجنون |
+| Doctor Pratt | الدكتور برات | |
+| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: rural colloquial |
+| Steve (Stephen) / Emily Barbour | ستيف (ستيفن) / إميلي باربور | |
+| Deacon Leavitt / Elder (Rev.) Silas Atwood | الشماس ليفيت / الأخ (القس) سيلاس أتوود | |
 ## The Trap / الفخّ (Whitehead and Lovecraft)
 
 | English | العربية | Notes |
@@ -1051,3 +1165,12 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
 | Bokhara rug | سجادة بخارى | |
 | Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
