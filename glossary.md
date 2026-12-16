@@ -1034,6 +1034,46 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Moreau Horrors | أهوال مورو | the pamphlet; the half-remembered "Moreau Hollows" = أغوار مورو |
 | Huxley / Royal College of Science | هكسلي / الكلية الملكية للعلوم | |
 
+## Medusa's Coil / لفائف ميدوسا (Zealia Bishop, revised by Lovecraft; Gutenberg #70899)
+
+| English | العربية | Notes |
+|---|---|---|
+| Zealia B. Bishop | زيليا ب. بيشوب | credited first; Lovecraft's revision credited second |
+| Antoine de Russy | أنطوان دي روسي | old planter, speaks cultivated MSA |
+| Denis de Russy | دنيس دي روسي | his son ("Denny" = دني) |
+| Marceline Bedard / Tanit-Isis | مارسلين بيدار / تانيت-إيزيس | |
+| Frank Marsh | فرانك مارش | painter |
+| Riverside / Cape Girardeau | ريفرسايد / كيب جيراردو | Missouri |
+| Sophonisba ("Aunt Sophy") | صوفونيسبا («العمة صوفي») | her pidgin = Levantine-tinged rural colloquial, as the farmer's speech |
+| Scipio / Sarah / Delilah / Mary / McCabe | سكيبيو / سارة / دليلة / ماري / ماكيب | |
+| Marquis de Chameaux | الماركيز دي شامو | |
+| Zimbabwe / Hoggar / Rl'yeh / Yuggoth / Kadath | زيمبابوي / الهقّار / رليه / يوغوث / كاداث | |
+| Medusa's coil | لفائف ميدوسا | not «ملفوف» (cabbage) |
+| niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
+
+
+
+## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
+
+| English | العربية | Notes |
+|---|---|---|
+| Leo Tolstoy | ليف تولستوي | author |
+| Ivan Ilyitch Golovin ("Jean", "Vanya") | إيفان إيليتش غولوفين («جان» من زوجته، «فانيا» طفلًا) | |
+| Praskovya Fyodorovna | براسكوفيا فيودوروفنا | wife |
+| Pyotr Ivanovitch | بيوتر إيفانوفيتش | colleague; the footman Pyotr = بيوتر |
+| Fyodor Vassilievitch | فيودور فاسيليفيتش | |
+| Shebek / Shvarts | شيبك / شفارتس | |
+| Gerasim | غراسيم | peasant servant, the one honest person |
+| Liza / Lizanka | ليزا / ليزانكا | daughter |
+| Volodya (Vladimir Ivanovitch) | فولوديا (فلاديمير إيفانوفيتش) | son |
+| Petrishtchev (Fyodor Dmitryevitch) | بتريشتشيف (فيودور ديمتريفيتش) | daughter's suitor |
+| Caius (Kiseveter's logic) | كايوس (منطق كيزفيتر) | the syllogism |
+| "screw" (card game) | «الفينت» | Russian vint; glossed once as a card game; whist = الويست |
+| school of jurisprudence | مدرسة الحقوق | |
+| examining magistrate | قاضي التحقيق | |
+| It (death, ch. 6) | _ذلك_ | italic, capital "It" in Garnett |
+| "forgive"/"forgo" slip (ch. 12) | «اغفري» / «اغفلي» | Arabic near-rhyme for the Russian slip |
+
 ## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
 - Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
 - Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
