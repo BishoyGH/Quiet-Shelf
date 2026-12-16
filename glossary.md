@@ -1014,3 +1014,16 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Tirawa | تيراوا | |
 | Gray Eagle | النسر الرمادي | |
 | Guthrie / Binger / El Reno / Okmulgee | غوثري / بينغر / إل رينو / أوكموليجي | |
+
+## The Horror in the Burying-Ground / الرعب في المقبرة (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Stillwater / Swamp Hollow / Rutland | ستيلووتر / سوامب هولو / رتلاند | |
+| Sophie / Tom Sprague | صوفي / توم سبراغ | |
+| Henry Thorndike | هنري ثورندايك | undertaker |
+| Johnny Dow | جوني دو | "crazy Johnny" = جوني المجنون |
+| Doctor Pratt | الدكتور برات | |
+| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: rural colloquial |
+| Steve (Stephen) / Emily Barbour | ستيف (ستيفن) / إميلي باربور | |
+| Deacon Leavitt / Elder (Rev.) Silas Atwood | الشماس ليفيت / الأخ (القس) سيلاس أتوود | |

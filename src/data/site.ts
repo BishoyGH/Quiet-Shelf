@@ -65,6 +65,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-horror-in-the-burying-ground',
+    title: 'الرعب في المقبرة',
+    original: 'The Horror in the Burying-Ground',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1937',
+    blurb: 'في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.',
+    genres: ['رعب'],
+    color: '#2f3b2c',
+  },
+  {
+    kind: 'story',
     slug: 'the-picture-in-the-house',
     title: 'الصورة في البيت',
     original: 'The Picture in the House',
