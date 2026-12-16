@@ -1028,6 +1028,42 @@ Register: fluent modern standard Arabic; dialogue in plain standard Arabic, no d
 | smoking bishop | البشب المتصاعد بخارها | mulled wine drink, transliterated |
 | blindman's-buff | الأعمى المتخبّط | |
 
+## The Overcoat (Gogol, Claud Field's translation "The Mantle")
+
+| English | العربية | Notes |
+|---|---|---|
+| Nikolai Gogol | نيقولاي غوغول | author |
+| Akaki Akakievitch Bashmatchkin | أكاكي أكاكيفيتش باشماتشكين | |
+| Petrovitch | بتروفيتش | the tailor |
+| St Petersburg | سان بطرسبرغ | |
+| titular councillor | مستشار فخري | rank; "state-councillor" = مستشار الدولة |
+| chancellery | ديوان | |
+| Isprawnik | إسبرافنيك (مأمور شرطة ريفي) | |
+| mantle / cloak / overcoat | المعطف | title is المعطف; Field's "cowl" = برنس |
+| important personage / "Superintendent" (the high official) | الشخصية الكبيرة / المشرف | Field's English is inconsistent; kept as in the source |
+| district Superintendent (first official Akaki visits) | مشرف الحي | |
+| Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
+| Nevski Prospect | شارع نيفسكي | |
+| rouble / kopeck | روبل / كوبيك | |
+## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
+
+| English | العربية | Notes |
+|---|---|---|
+| Etienne-Laurent de Marigny | إتيان-لوران دي مارينيي | Creole executor, New Orleans |
+| Ernest K. Aspinwall | إرنست ك. أسبنوول | Chicago lawyer, cousin |
+| Ward Phillips | وارد فيليبس | old mystic of Providence (a Lovecraft self-portrait) |
+| Swami Chandraputra | السوامي شاندراپوترا | |
+| Harley Warren | هارلي وارن | |
+| 'Umr at-Tawil, the Prolonged of Life | عُمر الطويل، «مديد العمر» | the Guide, "Most Ancient One" = الأقدم |
+| Yog-Sothoth | يوغ-سوثوث | |
+| Zkauba / Yaddith / Dholes / Nhing / Buo | زكوبا / ياديث / الدول / نهينغ / بوو | |
+| Kythamil / Stronti / Mthura / Kath / Nython | كيثاميل / سترونتي / مثورا / كاث / نيثون | |
+| Tsathoggua / Hyperborea / Tsath-yo | تساثوغوا / هايبوربوريا / تساث-يو | |
+| Naacal / R'lyehian | الناكالية / الريليهية | |
+| Irem / Shaddad | إرم / شدّاد | |
+| Ultimate Gate / First Gate | بوابة النهاية / البوابة الأولى | |
+
+Decision: the slur Aspinwall uses is rendered «الأسود اللعين» / «أيها الأسود», with a reader note at the top; "Hindoo" = الهندي.
 ## The Queen of Spades / ملكة البستوني (Pushkin)
 
 Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
