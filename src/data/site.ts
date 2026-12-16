@@ -23,10 +23,22 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
+  {
+    kind: 'story',
+    slug: 'the-queen-of-spades',
+    title: 'ملكة البستوني',
+    original: 'Пиковая дама / The Queen of Spades',
+    author: 'ألكسندر بوشكين',
+    authorOriginal: 'Alexander Pushkin',
+    year: '1834',
+    blurb: 'ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.',
+    genres: ['غموض'],
+    color: '#2f3a4a',
+  },
   {
     kind: 'story',
     slug: 'cool-air',
@@ -170,6 +182,18 @@ export const books: Book[] = [
     blurb: 'راندولف كارتر، الذي فقد في الثلاثين مفتاح بوابة الأحلام، يجد في الخمسين صندوقًا عتيقًا فيه مفتاح فضي، فيعود به إلى تلال أركام وإلى طفولته.',
     genres: ['فلسفي', 'غموض'],
     color: '#4a4a52',
+  },
+  {
+    kind: 'story',
+    slug: 'through-the-gates-of-the-silver-key',
+    title: 'عبر بوابات المفتاح الفضي',
+    original: 'Through the Gates of the Silver Key',
+    author: 'هـ. ف. لافكرافت وإ. هوفمان برايس',
+    authorOriginal: 'H. P. Lovecraft and E. Hoffmann Price',
+    year: '1934',
+    blurb: 'في بيت بنيو أورلينز يجتمع أربعة رجال لقسمة تركة راندولف كارتر المفقود، فيروي سوامي غريب كيف عبر كارتر بالمفتاح الفضي بوابات الزمن إلى الهاوية الأخيرة، وما صار إليه بعدها.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#3a3f55',
   },
   {
     kind: 'story',
@@ -449,15 +473,24 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
-    slug: 'medusas-coil',
-    title: 'لفائف ميدوسا',
-    original: "Medusa's Coil",
-    author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
-    authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
-    year: '1939',
-    blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
-    genres: ['رعب'],
-    color: '#3a2a2a',
+    slug: 'the-bet',
+    title: 'الرهان',
+    original: 'The Bet',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1889',
+    blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
+    genres: ['فلسفي'],
+    color: '#3d4a5c',
+    slug: 'the-lady-with-the-dog',
+    title: 'السيدة صاحبة الكلب',
+    original: 'The Lady with the Dog',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1899',
+    blurb: 'في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.',
+    genres: ['رومانسي'],
+    color: '#3f6470',
   },
   {
     kind: 'story',
@@ -470,6 +503,18 @@ export const books: Book[] = [
     blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
     genres: ['رعب', 'غموض'],
     color: '#2f3a3d',
+  },
+  {
+    kind: 'story',
+    slug: 'medusas-coil',
+    title: 'لفائف ميدوسا',
+    original: "Medusa's Coil",
+    author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
+    authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
+    year: '1939',
+    blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
+    genres: ['رعب'],
+    color: '#3a2a2a',
   },
 ];
 

@@ -1018,6 +1018,66 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
 
 
+## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
+
+| English | العربية | Notes |
+|---|---|---|
+| Etienne-Laurent de Marigny | إتيان-لوران دي مارينيي | Creole executor, New Orleans |
+| Ernest K. Aspinwall | إرنست ك. أسبنوول | Chicago lawyer, cousin |
+| Ward Phillips | وارد فيليبس | old mystic of Providence (a Lovecraft self-portrait) |
+| Swami Chandraputra | السوامي شاندراپوترا | |
+| Harley Warren | هارلي وارن | |
+| 'Umr at-Tawil, the Prolonged of Life | عُمر الطويل، «مديد العمر» | the Guide, "Most Ancient One" = الأقدم |
+| Yog-Sothoth | يوغ-سوثوث | |
+| Zkauba / Yaddith / Dholes / Nhing / Buo | زكوبا / ياديث / الدول / نهينغ / بوو | |
+| Kythamil / Stronti / Mthura / Kath / Nython | كيثاميل / سترونتي / مثورا / كاث / نيثون | |
+| Tsathoggua / Hyperborea / Tsath-yo | تساثوغوا / هايبوربوريا / تساث-يو | |
+| Naacal / R'lyehian | الناكالية / الريليهية | |
+| Irem / Shaddad | إرم / شدّاد | |
+| Ultimate Gate / First Gate | بوابة النهاية / البوابة الأولى | |
+
+Decision: the slur Aspinwall uses is rendered «الأسود اللعين» / «أيها الأسود», with a reader note at the top; "Hindoo" = الهندي.
+## The Queen of Spades / ملكة البستوني (Pushkin)
+
+Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
+
+| English | العربية | Notes |
+|---|---|---|
+| Alexander Pushkin | ألكسندر بوشكين | |
+| Hermann | هرمان | German-Russian engineer officer |
+| Tomsky (Paul) | تومسكي (بول) | |
+| Naroumoff | ناروموف | |
+| Sourin | سورين | |
+| Countess Anna Fedorovna | الكونتيسة آنا فيدوروفنا | |
+| Lizaveta Ivanovna / Lizanka | ليزافيتا إيفانوفنا / ليزانكا | the Countess's ward and companion |
+| Chekalinsky | تشيكالينسكي | banker |
+| Chaplitsky | تشابليتسكي | |
+| Count St. Germain | الكونت سان جيرمان | |
+| Richelieu / Duke of Orleans | ريشيليو / دوق أورليان | |
+| Princess Pauline | الأميرة بولين | |
+| faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
+| Oboukhoff Hospital | مستشفى أوبوخوف | |
+| _sonika_ | سونيكا | winning at once; glossed in a footnote |
+## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author |
+| Dmitri Dmitritch Gurov | ديمتري ديمتريتش غوروف | |
+| Anna Sergeyevna (von Diderits) | آنّا سيرغييفنا (فون ديديريتس) | |
+| Dimitri (wife's phonetic spelling) | ديميتري | the wife's pet "intellectual" form |
+| "the lower race" | «الجنس الأدنى» | Gurov's phrase for women |
+| Yalta / Oreanda / Theodosia | يالطا / أورياندا / تيودوسيا | |
+| Verney's pavilion | جناح فيرني | |
+| Pomeranian | البومرانيان | the dog |
+| Slaviansky Bazaar | البازار السلافي | Moscow hotel |
+| Petrovka | شارع بتروفكا | |
+| Old Gontcharny Street | شارع غونتشارني القديم | |
+| "The Geisha" | «الغيشا» | operetta |
+| Moscow / Petersburg / S---- | موسكو / بطرسبرغ / «س...» | |
+
+Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.
+
 
 ## The Curse of Yig / لعنة ييغ (Zealia Brown Reed, revised by Lovecraft)
 
@@ -1063,3 +1123,12 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
 | Bokhara rug | سجادة بخارى | |
 | Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
