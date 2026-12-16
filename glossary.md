@@ -1009,3 +1009,68 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 - Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
 - Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
 
+## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author |
+| Dmitri Dmitritch Gurov | ديمتري ديمتريتش غوروف | |
+| Anna Sergeyevna (von Diderits) | آنّا سيرغييفنا (فون ديديريتس) | |
+| Dimitri (wife's phonetic spelling) | ديميتري | the wife's pet "intellectual" form |
+| "the lower race" | «الجنس الأدنى» | Gurov's phrase for women |
+| Yalta / Oreanda / Theodosia | يالطا / أورياندا / تيودوسيا | |
+| Verney's pavilion | جناح فيرني | |
+| Pomeranian | البومرانيان | the dog |
+| Slaviansky Bazaar | البازار السلافي | Moscow hotel |
+| Petrovka | شارع بتروفكا | |
+| Old Gontcharny Street | شارع غونتشارني القديم | |
+| "The Geisha" | «الغيشا» | operetta |
+| Moscow / Petersburg / S---- | موسكو / بطرسبرغ / «س...» | |
+
+Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.
+
+
+## The Curse of Yig / لعنة ييغ (Zealia Brown Reed, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Yig | ييغ | snake-god |
+| Quetzalcoatl / Kukulcan | كيتسالكواتل / كوكولكان | |
+| Walker / Audrey Davis | ووكر / أودري ديفيس | their speech: light Levantine-rural colloquial, as for Old Benijy |
+| Dr. McNeill | الدكتور ماكنيل | |
+| Joe / Sally Compton | جو / سالي كومبتون | "Grandma Compton" = الجدّة كومبتون |
+| Lafayette Smith | لافاييت سميث | fiddler |
+| Wichita / Pawnee / Caddo / Kickapoo / Creek | الويتشيتا / البوني / الكادو / الكيكابو / الكريك | |
+| Tirawa | تيراوا | |
+| Gray Eagle | النسر الرمادي | |
+| Guthrie / Binger / El Reno / Okmulgee | غوثري / بينغر / إل رينو / أوكموليجي | |
+
+## The Horror in the Burying-Ground / الرعب في المقبرة (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Stillwater / Swamp Hollow / Rutland | ستيلووتر / سوامب هولو / رتلاند | |
+| Sophie / Tom Sprague | صوفي / توم سبراغ | |
+| Henry Thorndike | هنري ثورندايك | undertaker |
+| Johnny Dow | جوني دو | "crazy Johnny" = جوني المجنون |
+| Doctor Pratt | الدكتور برات | |
+| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: rural colloquial |
+| Steve (Stephen) / Emily Barbour | ستيف (ستيفن) / إميلي باربور | |
+| Deacon Leavitt / Elder (Rev.) Silas Atwood | الشماس ليفيت / الأخ (القس) سيلاس أتوود | |
+## The Trap / الفخّ (Whitehead and Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry S. Whitehead | هنري س. وايتهيد | co-author |
+| Gerald Canevin | كانفين | narrator, Mr. Canevin = السيد كانفين |
+| Browne | براون | headmaster |
+| Robert Grandison | روبرت غرانديسون | |
+| Axel Holm | أكسل هولم | Danish glass-blower and sorcerer |
+| Herr Thiele | السيد تيله | |
+| Loki's Glass | مرآة لوكي | |
+| Santa Cruz / St. Thomas / Virgin Islands | سانتا كروز / سانت توماس / جزر العذراء | |
+| Copenhagen mirror | مرآة كوبنهاغن | |
+| Call-over | النداء | school assembly |
+| Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
+| Bokhara rug | سجادة بخارى | |
+| Sandwich glass | زجاج ساندويتش | |

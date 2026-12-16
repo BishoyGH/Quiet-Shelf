@@ -17,3 +17,9 @@
 - [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
 - [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
 - [ ] White Nights (Dostoevsky, Garnett translation, Gutenberg #36034) translated 2026-12-16, not yet revised against the English (`docs/revision-white-nights.md`).
+- [x] The Lady with the Dog (Chekhov, Garnett #13415) translated in full, registered (2026-12-16). Not yet revised against the English, see `docs/revision-the-lady-with-the-dog.md`.
+
+
+- [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.
+- [x] The Horror in the Burying-Ground (Hazel Heald, revised by Lovecraft; Gutenberg #76113) translated 2026-12-16, not yet revised against the English. One illustration skipped.
+- [x] The Trap (Whitehead and Lovecraft) translated 2026-12-16 (Gutenberg #73243), not yet revised against the English.
