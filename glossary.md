@@ -1017,6 +1017,25 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
 | Nevski Prospect | شارع نيفسكي | |
 | rouble / kopeck | روبل / كوبيك | |
+## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
+
+| English | العربية | Notes |
+|---|---|---|
+| Etienne-Laurent de Marigny | إتيان-لوران دي مارينيي | Creole executor, New Orleans |
+| Ernest K. Aspinwall | إرنست ك. أسبنوول | Chicago lawyer, cousin |
+| Ward Phillips | وارد فيليبس | old mystic of Providence (a Lovecraft self-portrait) |
+| Swami Chandraputra | السوامي شاندراپوترا | |
+| Harley Warren | هارلي وارن | |
+| 'Umr at-Tawil, the Prolonged of Life | عُمر الطويل، «مديد العمر» | the Guide, "Most Ancient One" = الأقدم |
+| Yog-Sothoth | يوغ-سوثوث | |
+| Zkauba / Yaddith / Dholes / Nhing / Buo | زكوبا / ياديث / الدول / نهينغ / بوو | |
+| Kythamil / Stronti / Mthura / Kath / Nython | كيثاميل / سترونتي / مثورا / كاث / نيثون | |
+| Tsathoggua / Hyperborea / Tsath-yo | تساثوغوا / هايبوربوريا / تساث-يو | |
+| Naacal / R'lyehian | الناكالية / الريليهية | |
+| Irem / Shaddad | إرم / شدّاد | |
+| Ultimate Gate / First Gate | بوابة النهاية / البوابة الأولى | |
+
+Decision: the slur Aspinwall uses is rendered «الأسود اللعين» / «أيها الأسود», with a reader note at the top; "Hindoo" = الهندي.
 ## The Queen of Spades / ملكة البستوني (Pushkin)
 
 Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
@@ -1103,3 +1122,12 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
 | Bokhara rug | سجادة بخارى | |
 | Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
