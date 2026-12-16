@@ -1021,3 +1021,20 @@ Work-specific decisions: Russian names follow the Russian pronunciation with pat
 | faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
 | Oboukhoff Hospital | مستشفى أوبوخوف | |
 | _sonika_ | سونيكا | winning at once; glossed in a footnote |
+## The Trap / الفخّ (Whitehead and Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry S. Whitehead | هنري س. وايتهيد | co-author |
+| Gerald Canevin | كانفين | narrator, Mr. Canevin = السيد كانفين |
+| Browne | براون | headmaster |
+| Robert Grandison | روبرت غرانديسون | |
+| Axel Holm | أكسل هولم | Danish glass-blower and sorcerer |
+| Herr Thiele | السيد تيله | |
+| Loki's Glass | مرآة لوكي | |
+| Santa Cruz / St. Thomas / Virgin Islands | سانتا كروز / سانت توماس / جزر العذراء | |
+| Copenhagen mirror | مرآة كوبنهاغن | |
+| Call-over | النداء | school assembly |
+| Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
+| Bokhara rug | سجادة بخارى | |
+| Sandwich glass | زجاج ساندويتش | |
