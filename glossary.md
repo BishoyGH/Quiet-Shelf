@@ -1028,6 +1028,25 @@ Register: fluent modern standard Arabic; dialogue in plain standard Arabic, no d
 | smoking bishop | البشب المتصاعد بخارها | mulled wine drink, transliterated |
 | blindman's-buff | الأعمى المتخبّط | |
 
+## Medusa's Coil / لفائف ميدوسا (Zealia Bishop, revised by Lovecraft; Gutenberg #70899)
+
+| English | العربية | Notes |
+|---|---|---|
+| Zealia B. Bishop | زيليا ب. بيشوب | credited first; Lovecraft's revision credited second |
+| Antoine de Russy | أنطوان دي روسي | old planter, speaks cultivated MSA |
+| Denis de Russy | دنيس دي روسي | his son ("Denny" = دني) |
+| Marceline Bedard / Tanit-Isis | مارسلين بيدار / تانيت-إيزيس | |
+| Frank Marsh | فرانك مارش | painter |
+| Riverside / Cape Girardeau | ريفرسايد / كيب جيراردو | Missouri |
+| Sophonisba ("Aunt Sophy") | صوفونيسبا («العمة صوفي») | her pidgin = Levantine-tinged rural colloquial, as the farmer's speech |
+| Scipio / Sarah / Delilah / Mary / McCabe | سكيبيو / سارة / دليلة / ماري / ماكيب | |
+| Marquis de Chameaux | الماركيز دي شامو | |
+| Zimbabwe / Hoggar / Rl'yeh / Yuggoth / Kadath | زيمبابوي / الهقّار / رليه / يوغوث / كاداث | |
+| Medusa's coil | لفائف ميدوسا | not «ملفوف» (cabbage) |
+| niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
+
+
+
 ## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
 
 | English | العربية | Notes |
