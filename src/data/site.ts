@@ -473,6 +473,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-overcoat',
+    title: 'المعطف',
+    original: 'The Overcoat (The Mantle)',
+    author: 'نيقولاي غوغول',
+    authorOriginal: 'Nikolai Gogol',
+    year: '1842',
+    blurb: 'موظف نسّاخ فقير في سان بطرسبرغ يدّخر كوبيكًا فوق كوبيك ليشتري معطفًا جديدًا، فيصير المعطف كل دنياه، ثم يضيع منه في ليلة واحدة.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#4a5560',
+  },
+  {
+    kind: 'story',
     slug: 'the-bet',
     title: 'الرهان',
     original: 'The Bet',
@@ -482,6 +494,9 @@ export const books: Book[] = [
     blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
     genres: ['فلسفي'],
     color: '#3d4a5c',
+  },
+  {
+    kind: 'story',
     slug: 'the-lady-with-the-dog',
     title: 'السيدة صاحبة الكلب',
     original: 'The Lady with the Dog',

@@ -1000,6 +1000,23 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
 
+## The Overcoat (Gogol, Claud Field's translation "The Mantle")
+
+| English | العربية | Notes |
+|---|---|---|
+| Nikolai Gogol | نيقولاي غوغول | author |
+| Akaki Akakievitch Bashmatchkin | أكاكي أكاكيفيتش باشماتشكين | |
+| Petrovitch | بتروفيتش | the tailor |
+| St Petersburg | سان بطرسبرغ | |
+| titular councillor | مستشار فخري | rank; "state-councillor" = مستشار الدولة |
+| chancellery | ديوان | |
+| Isprawnik | إسبرافنيك (مأمور شرطة ريفي) | |
+| mantle / cloak / overcoat | المعطف | title is المعطف; Field's "cowl" = برنس |
+| important personage / "Superintendent" (the high official) | الشخصية الكبيرة / المشرف | Field's English is inconsistent; kept as in the source |
+| district Superintendent (first official Akaki visits) | مشرف الحي | |
+| Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
+| Nevski Prospect | شارع نيفسكي | |
+| rouble / kopeck | روبل / كوبيك | |
 ## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
 
 | English | العربية | Notes |
