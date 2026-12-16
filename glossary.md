@@ -1086,3 +1086,12 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
 | Bokhara rug | سجادة بخارى | |
 | Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
