@@ -1313,3 +1313,17 @@ Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are
 | Tchern / Tula | تشيرن / تولا | |
 
 Decision: boys address each other by first names; plain MSA narration with simple speech for dialogue; author's footnotes inline as [ملاحظة المؤلف: …].
+## كم من الأرض يحتاج الإنسان؟ / How Much Land Does a Man Need? (Tolstoy, 1886; Aylmer Maude, Gutenberg #6157)
+
+| English | العربية | Notes |
+|---|---|---|
+| Pahom | باخوم | peasant |
+| Simon | سيمون | neighbour accused of the theft |
+| Bashkirs | البشكير | |
+| kumiss | الكُمِيس | fermented mare's milk |
+| shikhan | شيخان | Bashkir word for the hillock |
+| Commune | الجماعة | village commune; its elder = كبير القرية |
+| the Evil One / the Devil | الشرير / الشيطان | |
+| acre / mile / yard | فدّان / ميل / ياردة | Maude's round figures kept |
+| rouble | روبل | |
+| Volga / Samara | الفولغا / سامارا | |

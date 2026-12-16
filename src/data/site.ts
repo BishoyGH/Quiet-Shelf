@@ -633,6 +633,18 @@ export const books: Book[] = [
     genres: ['أساطير', 'غموض'],
     color: '#3f5a45',
   },
+  {
+    kind: 'story',
+    slug: 'how-much-land-does-a-man-need',
+    title: 'كم من الأرض يحتاج الإنسان؟',
+    original: 'Много ли человеку земли нужно / How Much Land Does a Man Need?',
+    author: 'ليف تولستوي',
+    authorOriginal: 'Leo Tolstoy',
+    year: '1886',
+    blurb: 'فلاح يقول إنه لو ملك أرضًا وافرة لما خشي الشيطان نفسه، فيظلّ يطلب أرضًا أوسع حتى يعرض عليه البشكير في السهوب كل ما يطوف به في يوم واحد.',
+    genres: ['فلسفي'],
+    color: '#6b5a2e',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
