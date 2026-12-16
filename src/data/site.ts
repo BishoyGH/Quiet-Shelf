@@ -428,6 +428,18 @@ export const books: Book[] = [
     color: '#5a2a30',
   },
   {
+    kind: 'book',
+    slug: 'the-phantom-of-the-opera',
+    title: 'شبح الأوبرا',
+    original: 'The Phantom of the Opera',
+    author: 'غاستون لورو',
+    authorOriginal: 'Gaston Leroux',
+    year: '1910',
+    blurb: 'شبح يسكن أقبية أوبرا باريس ويفرض إرادته على المديرين، ويحب مغنية شابة فيعلّمها الغناء من وراء الجدران. وحين يظهر في حياتها خطيبها الفيكونت، يتحول هذا الحب إلى مطاردة في متاهة تحت الأرض.',
+    genres: ['رعب', 'قوطي', 'غموض'],
+    color: '#3a2438',
+  },
+  {
     kind: 'story',
     slug: 'the-cats-of-ulthar',
     title: 'قطط أولثار',
