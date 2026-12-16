@@ -485,6 +485,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'white-nights',
+    title: 'الليالي البيضاء',
+    original: 'White Nights',
+    author: 'فيودور دوستويفسكي',
+    authorOriginal: 'Fyodor Dostoevsky',
+    year: '1848',
+    blurb: 'حالم وحيد في بطرسبرغ يلتقي على ضفة قناة بفتاة تبكي، وتجمعهما أربع ليالٍ بيضاء من الحكايا والآمال، قبل أن يعود إلى غرفته وحده.',
+    genres: ['رومانسي'],
+    color: '#2b3a55',
+  },
+  {
+    kind: 'story',
     slug: 'the-overcoat',
     title: 'المعطف',
     original: 'The Overcoat (The Mantle)',
