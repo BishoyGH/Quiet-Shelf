@@ -635,6 +635,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'bezhin-meadow',
+    title: 'مرج بيجين',
+    original: 'Byezhin Prairie (Bezhin Meadow)',
+    author: 'إيفان تورغينيف',
+    authorOriginal: 'Ivan Turgenev',
+    year: '1851',
+    blurb: 'صيّاد يضلّ طريقه في ليلة تموز، فيبيت قرب نارَي صبيةٍ يرعون الخيل في المرج، ويصغي إلى حكاياتهم عن عفاريت الطاحونة والروسالكات والموتى والعلامات.',
+    genres: ['أساطير', 'غموض'],
+    color: '#3f5a45',
+  },
+  {
+    kind: 'story',
     slug: 'how-much-land-does-a-man-need',
     title: 'كم من الأرض يحتاج الإنسان؟',
     original: 'Много ли человеку земли нужно / How Much Land Does a Man Need?',
