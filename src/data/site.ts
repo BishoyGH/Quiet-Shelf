@@ -16,6 +16,7 @@ export interface Book {
   original: string;
   author: string;
   authorOriginal: string;
+  authors?: string[]; // each credited author (incl. reviser) as a separate filter entry; defaults to [author]
   year: string;
   blurb: string;
   genres: string[];   // from GENRES below
@@ -23,10 +24,22 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
+  {
+    kind: 'story',
+    slug: 'the-queen-of-spades',
+    title: 'ملكة البستوني',
+    original: 'Пиковая дама / The Queen of Spades',
+    author: 'ألكسندر بوشكين',
+    authorOriginal: 'Alexander Pushkin',
+    year: '1834',
+    blurb: 'ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.',
+    genres: ['غموض'],
+    color: '#2f3a4a',
+  },
   {
     kind: 'story',
     slug: 'cool-air',
@@ -50,6 +63,32 @@ export const books: Book[] = [
     blurb: 'محقق ايرلندي في أحياء بروكلين السفلى يتعقّب عالمًا منعزلًا وعصابة غرباء، فيقوده الأثر إلى سراديب تحت الأرض لا ينبغي أن تُفتح.',
     genres: ['رعب'],
     color: '#3b2a3f',
+  },
+  {
+    kind: 'story',
+    slug: 'the-curse-of-yig',
+    title: 'لعنة ييغ',
+    original: 'The Curse of Yig',
+    author: 'زيليا براون ريد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['زيليا براون ريد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Zealia Brown Reed, revised by H. P. Lovecraft',
+    year: '1929',
+    blurb: 'عالمة إثنولوجيا تقصد مستشفى للأمراض العقلية في أوكلاهوما بحثًا عن إله الأفاعي، فيريها الطبيب ما لا ينبغي أن يُرى ويروي لها قصة مستوطنَين قتلا أفعى صغيرة.',
+    genres: ['رعب'],
+    color: '#5a4a1f',
+  },
+  {
+    kind: 'story',
+    slug: 'the-horror-in-the-burying-ground',
+    title: 'الرعب في المقبرة',
+    original: 'The Horror in the Burying-Ground',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['هيزل هيلد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1937',
+    blurb: 'في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.',
+    genres: ['رعب'],
+    color: '#2f3b2c',
   },
   {
     kind: 'story',
@@ -146,6 +185,19 @@ export const books: Book[] = [
     blurb: 'راندولف كارتر، الذي فقد في الثلاثين مفتاح بوابة الأحلام، يجد في الخمسين صندوقًا عتيقًا فيه مفتاح فضي، فيعود به إلى تلال أركام وإلى طفولته.',
     genres: ['فلسفي', 'غموض'],
     color: '#4a4a52',
+  },
+  {
+    kind: 'story',
+    slug: 'through-the-gates-of-the-silver-key',
+    title: 'عبر بوابات المفتاح الفضي',
+    original: 'Through the Gates of the Silver Key',
+    author: 'هـ. ف. لافكرافت وإ. هوفمان برايس',
+    authors: ['هـ. ف. لافكرافت', 'إ. هوفمان برايس'],
+    authorOriginal: 'H. P. Lovecraft and E. Hoffmann Price',
+    year: '1934',
+    blurb: 'في بيت بنيو أورلينز يجتمع أربعة رجال لقسمة تركة راندولف كارتر المفقود، فيروي سوامي غريب كيف عبر كارتر بالمفتاح الفضي بوابات الزمن إلى الهاوية الأخيرة، وما صار إليه بعدها.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#3a3f55',
   },
   {
     kind: 'story',
@@ -317,6 +369,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'the-island-of-doctor-moreau',
+    title: 'جزيرة الدكتور مورو',
+    original: 'The Island of Doctor Moreau',
+    author: 'هـ. ج. ويلز',
+    authorOriginal: 'H. G. Wells',
+    year: '1896',
+    blurb: 'ناجٍ من غرق سفينة تلتقطه سفينة شراعية وتلقي به على جزيرة معزولة، حيث يشرّح عالم منفيّ الحيوانات أحياءً ليصنع منها بشرًا، فيكتشف الغريب ما تخفيه الأسوار والأوكار.',
+    genres: ['خيال علمي', 'رعب'],
+    color: '#2f4f3a',
+  },
+  {
+    kind: 'book',
     slug: 'the-king-in-yellow',
     title: 'الملك في الأصفر',
     original: 'The King in Yellow',
@@ -326,6 +390,18 @@ export const books: Book[] = [
     blurb: 'مسرحية ملعونة تدفع كل من يقرؤها إلى الجنون، وعلامة صفراء تطارد فنانين وجنودًا وعشّاقًا في باريس ونيويورك، وعشر حكايات تتسلّل منها مدينة كاركوزا وكتلة الظلّ التي تقف خلفها.',
     genres: ['رعب', 'غموض'],
     color: '#8a6d1f',
+  },
+  {
+    kind: 'book',
+    slug: 'a-christmas-carol',
+    title: 'ترنيمة عيد الميلاد',
+    original: 'A Christmas Carol in Prose; Being a Ghost Story of Christmas',
+    author: 'تشارلز ديكنز',
+    authorOriginal: 'Charles Dickens',
+    year: '1843',
+    blurb: 'في عشية الميلاد يزور شبحُ شريكه الميت العجوزَ البخيل إبنيزر سكروج ويُنذره بثلاثة أرواح: ماضٍ يوجعه، وحاضرٍ يُريه ما فاته، ومستقبلٍ يُريه قبره.',
+    genres: ['قوطي', 'فلسفي'],
+    color: '#5a3a3a',
   },
   {
     kind: 'book',
@@ -423,7 +499,119 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'book',
+    slug: 'the-turn-of-the-screw',
+    title: 'دورة اللولب',
+    original: 'The Turn of the Screw',
+    author: 'هنري جيمس',
+    authorOriginal: 'Henry James',
+    year: '1898',
+    blurb: 'مربية شابة تتسلّم رعاية طفلين يتيمين في بيت ريفي معزول اسمه بلاي، فتبدأ ترى رجلًا وامرأة لا ينبغي أن يكونا هناك، وتقتنع أنهما يطمعان في روحي الطفلين.',
+    genres: ['رعب', 'قوطي', 'غموض'],
+    color: '#3a4a52',
+  },
+  {
+    kind: 'story',
+    slug: 'the-death-of-ivan-ilyich',
+    title: 'موت إيفان إيليتش',
+    original: 'The Death of Ivan Ilyitch',
+    author: 'ليف تولستوي',
+    authorOriginal: 'Leo Tolstoy',
+    year: '1886',
+    blurb: 'قاضٍ ناجح مرتّب الحياة يسقط عن سلّم وهو يعلّق ستائر بيته الجديد، فيبدأ ألم خفيّ في جنبه يلتهم أيامه. وفي شهوره الأخيرة، بين أطباء يكذبون وأسرة تتظاهر وخادم فلاحي بسيط يصدقه القول، يُجبر على أن يسأل: هل كانت حياته كلها على غير ما ينبغي؟',
+    genres: ['فلسفي'],
+    color: '#4a4a52',
+  },
+  {
+    kind: 'story',
+    slug: 'white-nights',
+    title: 'الليالي البيضاء',
+    original: 'White Nights',
+    author: 'فيودور دوستويفسكي',
+    authorOriginal: 'Fyodor Dostoevsky',
+    year: '1848',
+    blurb: 'حالم وحيد في بطرسبرغ يلتقي على ضفة قناة بفتاة تبكي، وتجمعهما أربع ليالٍ بيضاء من الحكايا والآمال، قبل أن يعود إلى غرفته وحده.',
+    genres: ['رومانسي'],
+    color: '#2b3a55',
+  },
+  {
+    kind: 'story',
+    slug: 'the-overcoat',
+    title: 'المعطف',
+    original: 'The Overcoat (The Mantle)',
+    author: 'نيقولاي غوغول',
+    authorOriginal: 'Nikolai Gogol',
+    year: '1842',
+    blurb: 'موظف نسّاخ فقير في سان بطرسبرغ يدّخر كوبيكًا فوق كوبيك ليشتري معطفًا جديدًا، فيصير المعطف كل دنياه، ثم يضيع منه في ليلة واحدة.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#4a5560',
+  },
+  {
+    kind: 'story',
+    slug: 'the-bet',
+    title: 'الرهان',
+    original: 'The Bet',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1889',
+    blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
+    genres: ['فلسفي'],
+    color: '#3d4a5c',
+  },
+  {
+    kind: 'story',
+    slug: 'the-lady-with-the-dog',
+    title: 'السيدة صاحبة الكلب',
+    original: 'The Lady with the Dog',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1899',
+    blurb: 'في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.',
+    genres: ['رومانسي'],
+    color: '#3f6470',
+  },
+  {
+    kind: 'story',
+    slug: 'the-trap',
+    title: 'الفخّ',
+    original: 'The Trap',
+    author: 'هنري س. وايتهيد وهـ. ف. لافكرافت',
+    authors: ['هنري س. وايتهيد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Henry S. Whitehead and H. P. Lovecraft',
+    year: '1932',
+    blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
+    genres: ['رعب', 'غموض'],
+    color: '#2f3a3d',
+  },
+  {
+    kind: 'story',
+    slug: 'the-yellow-wallpaper',
+    title: 'ورق الجدران الأصفر',
+    original: 'The Yellow Wallpaper',
+    author: 'شارلوت بركنز غيلمان',
+    authorOriginal: 'Charlotte Perkins Gilman',
+    year: '1892',
+    blurb: 'امرأة أمرها زوجها الطبيب بالراحة التامة في غرفة أطفال قديمة، فتبدأ ترى امرأة تزحف خلف نقش ورق الجدران الأصفر.',
+    genres: ['رعب', 'قوطي'],
+    color: '#8a7a1f',
+  },
+  {
+    kind: 'story',
+    slug: 'medusas-coil',
+    title: 'لفائف ميدوسا',
+    original: "Medusa's Coil",
+    author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
+    authors: ['زيليا براون ريد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
+    year: '1939',
+    blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
+    genres: ['رعب'],
+    color: '#3a2a2a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
   w.kind === 'story' ? `/stories/${w.slug}/` : `/books/${w.slug}/`;
+
+export const authorsOf = (b: Book): string[] => b.authors ?? [b.author];
