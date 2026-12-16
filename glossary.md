@@ -1296,3 +1296,18 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Rosy hours of Mazenderan | ساعات مازندران الوردية | |
 
 Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are chapters I-XXVI, and 28 is the epilogue. The Gutenberg text ends with a bonus article, "The Paris Opera House", which is not part of the novel and is not translated. Dialogue is in «...» and the Persian's narrative is in the first person. Three illustration captions (chapters XIII, XX and XXII) are left out because no images were added. Register: formal literary Modern Standard Arabic.
+
+## كم من الأرض يحتاج الإنسان؟ / How Much Land Does a Man Need? (Tolstoy, 1886; Aylmer Maude, Gutenberg #6157)
+
+| English | العربية | Notes |
+|---|---|---|
+| Pahom | باخوم | peasant |
+| Simon | سيمون | neighbour accused of the theft |
+| Bashkirs | البشكير | |
+| kumiss | الكُمِيس | fermented mare's milk |
+| shikhan | شيخان | Bashkir word for the hillock |
+| Commune | الجماعة | village commune; its elder = كبير القرية |
+| the Evil One / the Devil | الشرير / الشيطان | |
+| acre / mile / yard | فدّان / ميل / ياردة | Maude's round figures kept |
+| rouble | روبل | |
+| Volga / Samara | الفولغا / سامارا | |
