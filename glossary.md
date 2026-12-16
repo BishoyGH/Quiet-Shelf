@@ -999,3 +999,8 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |

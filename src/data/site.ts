@@ -423,6 +423,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-bet',
+    title: 'الرهان',
+    original: 'The Bet',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1889',
+    blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
+    genres: ['فلسفي'],
+    color: '#3d4a5c',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
