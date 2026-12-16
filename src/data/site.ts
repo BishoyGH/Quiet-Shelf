@@ -53,6 +53,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-curse-of-yig',
+    title: 'لعنة ييغ',
+    original: 'The Curse of Yig',
+    author: 'زيليا براون ريد، بتنقيح هـ. ف. لافكرافت',
+    authorOriginal: 'Zealia Brown Reed, revised by H. P. Lovecraft',
+    year: '1929',
+    blurb: 'عالمة إثنولوجيا تقصد مستشفى للأمراض العقلية في أوكلاهوما بحثًا عن إله الأفاعي، فيريها الطبيب ما لا ينبغي أن يُرى ويروي لها قصة مستوطنَين قتلا أفعى صغيرة.',
+    genres: ['رعب'],
+    color: '#5a4a1f',
+  },
+  {
+    kind: 'story',
     slug: 'the-picture-in-the-house',
     title: 'الصورة في البيت',
     original: 'The Picture in the House',
