@@ -1017,3 +1017,21 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Medusa's coil | لفائف ميدوسا | not «ملفوف» (cabbage) |
 | niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
 
+
+## The Trap / الفخّ (Whitehead and Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry S. Whitehead | هنري س. وايتهيد | co-author |
+| Gerald Canevin | كانفين | narrator, Mr. Canevin = السيد كانفين |
+| Browne | براون | headmaster |
+| Robert Grandison | روبرت غرانديسون | |
+| Axel Holm | أكسل هولم | Danish glass-blower and sorcerer |
+| Herr Thiele | السيد تيله | |
+| Loki's Glass | مرآة لوكي | |
+| Santa Cruz / St. Thomas / Virgin Islands | سانتا كروز / سانت توماس / جزر العذراء | |
+| Copenhagen mirror | مرآة كوبنهاغن | |
+| Call-over | النداء | school assembly |
+| Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
+| Bokhara rug | سجادة بخارى | |
+| Sandwich glass | زجاج ساندويتش | |

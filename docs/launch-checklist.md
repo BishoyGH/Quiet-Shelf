@@ -17,3 +17,4 @@
 - [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
 - [x] Medusa's Coil translated 2026-12-16 (Gutenberg #70899, Weird Tales Jan 1939), not yet revised against the English.
 - [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
+- [x] The Trap (Whitehead and Lovecraft) translated 2026-12-16 (Gutenberg #73243), not yet revised against the English.
