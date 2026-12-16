@@ -1265,3 +1265,34 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Constance Garnett | كونستانس غارنيت | English translator used as source |
 | Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
 | the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
+
+## The Phantom of the Opera / شبح الأوبرا (Gaston Leroux, 1910; Gutenberg #175)
+
+| English | العربية | Notes |
+|---|---|---|
+| Erik, the Opera ghost, O. G. | إريك، شبح الأوبرا، ش. أ. | "O. G." = Opera Ghost, rendered ش. أ. |
+| Christine Daaé | كريستين دآيه | |
+| Raoul de Chagny, Vicomte | راؤول دو شانيي، الفيكونت | |
+| Count Philippe | الكونت فيليب | |
+| Carlotta, Sorelli, Jammes, Meg Giry, Mme Giry | كارلوتا، سوريلي، جامّ، ميغ جيري، السيدة جيري | |
+| Joseph Buquet, Pampin | جوزيف بوكيه، بامبان | |
+| Debienne, Poligny | ديبيين، بوليني | the old managers |
+| Firmin Richard, Armand Moncharmin | فيرمان ريشار، أرمان مونشارمان | the new managers |
+| Rémy, Mercier, Gabriel, Mifroid, Mauclair, Lachenel | ريمي، مرسييه، غابرييل، ميفروا، موكلير، لاشينيل | |
+| the Persian, daroga, Darius | الفارسي، الدروغا، داريوس | daroga = chief of police (author's footnote) |
+| Mamma Valérius | الأم فاليريوس | |
+| M. Faure (examining magistrate) | السيد فور | |
+| Angel of Music | ملاك الموسيقى | |
+| Box Five | المقصورة الخامسة | |
+| memorandum-book | دفتر الشروط | |
+| trap-door lover | عاشق الباب المسحور | |
+| door-shutters | مغلقو الأبواب | |
+| Punjab lasso | حبل البنجاب | |
+| Communists' road / dungeon | طريق الكومونيين / زنزانة الكومونيين | |
+| house on the lake | البيت الذي على البحيرة | |
+| torture-chamber | غرفة التعذيب | |
+| scorpion / grasshopper | العقرب / الجندب | |
+| "co-ack" (Carlotta's croak) | قِعق | |
+| Rosy hours of Mazenderan | ساعات مازندران الوردية | |
+
+Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are chapters I-XXVI, and 28 is the epilogue. The Gutenberg text ends with a bonus article, "The Paris Opera House", which is not part of the novel and is not translated. Dialogue is in «...» and the Persian's narrative is in the first person. Three illustration captions (chapters XIII, XX and XXII) are left out because no images were added. Register: formal literary Modern Standard Arabic.
