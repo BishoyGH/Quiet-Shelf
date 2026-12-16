@@ -185,6 +185,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'through-the-gates-of-the-silver-key',
+    title: 'عبر بوابات المفتاح الفضي',
+    original: 'Through the Gates of the Silver Key',
+    author: 'هـ. ف. لافكرافت وإ. هوفمان برايس',
+    authorOriginal: 'H. P. Lovecraft and E. Hoffmann Price',
+    year: '1934',
+    blurb: 'في بيت بنيو أورلينز يجتمع أربعة رجال لقسمة تركة راندولف كارتر المفقود، فيروي سوامي غريب كيف عبر كارتر بالمفتاح الفضي بوابات الزمن إلى الهاوية الأخيرة، وما صار إليه بعدها.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#3a3f55',
+  },
+  {
+    kind: 'story',
     slug: 'pickmans-model',
     title: 'نموذج بيكمان',
     original: "Pickman's Model",
