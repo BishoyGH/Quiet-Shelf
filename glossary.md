@@ -999,3 +999,26 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+## The Turn of the Screw / دورة اللولب (Henry James, 1898; Gutenberg #209)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry James | هنري جيمس | author |
+| The Turn of the Screw | دورة اللولب | "another turn of the screw" = «دورة أخرى من دورات اللولب» in the prologue and chapter XXII |
+| Bly | بلاي | the country house, Essex |
+| Harley Street | شارع هارلي | the uncle's London house |
+| Miles | مايلز | the boy |
+| Flora | فلورا | the girl |
+| Mrs. Grose | السيدة غروز | housekeeper; cannot read; plain, homely speech |
+| Peter Quint | بيتر كوينت | the dead valet |
+| Miss Jessel | الآنسة جيسل | the dead former governess |
+| Douglas / Griffin | دوغلاس / غريفين | frame narrator's circle (Mrs. Griffin = السيدة غريفين) |
+| Luke | لوقا | the servant who might have taken the letter |
+| governess | المربية | the narrator is never named; she speaks of herself in the feminine |
+| Trinity | كلية ترنيتي | Douglas's college |
+| Sea of Azof | بحر آزوف | Flora's game on the lake |
+| Fielding's *Amelia* | «أميليا» لفيلدنغ | |
+| Udolpho (mystery of) | أودولفو | Radcliffe's *Mysteries of Udolpho* |
+
+Decision (The Turn of the Screw): plain literary MSA throughout; Mrs. Grose and the children use light colloquial-tinged simplicity but no dialect. The governess's long, hedged Jamesian sentences are kept long where they can be followed in Arabic and split only when the grammar would otherwise lose the reader. Miles's "my dear" = «يا عزيزتي» (he says it to a woman).

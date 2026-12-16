@@ -423,6 +423,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'book',
+    slug: 'the-turn-of-the-screw',
+    title: 'دورة اللولب',
+    original: 'The Turn of the Screw',
+    author: 'هنري جيمس',
+    authorOriginal: 'Henry James',
+    year: '1898',
+    blurb: 'مربية شابة تتسلّم رعاية طفلين يتيمين في بيت ريفي معزول اسمه بلاي، فتبدأ ترى رجلًا وامرأة لا ينبغي أن يكونا هناك، وتقتنع أنهما يطمعان في روحي الطفلين.',
+    genres: ['رعب', 'قوطي', 'غموض'],
+    color: '#3a4a52',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
