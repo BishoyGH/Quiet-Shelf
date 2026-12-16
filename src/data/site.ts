@@ -41,6 +41,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-horror-at-red-hook',
+    title: 'الرعب في ريد هوك',
+    original: 'The Horror at Red Hook',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1927',
+    blurb: 'محقق ايرلندي في أحياء بروكلين السفلى يتعقّب عالمًا منعزلًا وعصابة غرباء، فيقوده الأثر إلى سراديب تحت الأرض لا ينبغي أن تُفتح.',
+    genres: ['رعب'],
+    color: '#3b2a3f',
+  },
+  {
+    kind: 'story',
     slug: 'the-picture-in-the-house',
     title: 'الصورة في البيت',
     original: 'The Picture in the House',

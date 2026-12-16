@@ -986,3 +986,16 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Mantra, Shastra, Veda | مانترا، شاسترا، فيدا | |
 | pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
 | sires-tree (Burton's spelling of the sirisa tree) | شجرة السيريس | the tree where the corpse hangs; not "ancestors" |
+
+## The Horror at Red Hook / الرعب في ريد هوك (Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Thomas F. Malone | توماس ف. مالون | |
+| Robert Suydam | روبرت سويدام | |
+| Cornelia Gerritsen | كورنيليا غيريتسن | |
+| Red Hook / Flatbush / Parker Place | ريد هوك / فلاتبوش / باركر بلايس | |
+| Pascoag / Chepachet / Woonsocket | باسكواغ / تشيباتشيت / وونسوكيت | Rhode Island |
+| Yezidees | اليزيديون | |
+| Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
+| Cunarder | باخرة كونارد | |
