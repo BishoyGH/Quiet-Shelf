@@ -621,6 +621,18 @@ export const books: Book[] = [
     genres: ['رعب'],
     color: '#3a2a2a',
   },
+  {
+    kind: 'story',
+    slug: 'bezhin-meadow',
+    title: 'مرج بيجين',
+    original: 'Byezhin Prairie (Bezhin Meadow)',
+    author: 'إيفان تورغينيف',
+    authorOriginal: 'Ivan Turgenev',
+    year: '1851',
+    blurb: 'صيّاد يضلّ طريقه في ليلة تموز، فيبيت قرب نارَي صبيةٍ يرعون الخيل في المرج، ويصغي إلى حكاياتهم عن عفاريت الطاحونة والروسالكات والموتى والعلامات.',
+    genres: ['أساطير', 'غموض'],
+    color: '#3f5a45',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

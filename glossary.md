@@ -1296,3 +1296,20 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Rosy hours of Mazenderan | ساعات مازندران الوردية | |
 
 Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are chapters I-XXVI, and 28 is the epilogue. The Gutenberg text ends with a bonus article, "The Paris Opera House", which is not part of the novel and is not translated. Dialogue is in «...» and the Persian's narrative is in the first person. Three illustration captions (chapters XIII, XX and XXII) are left out because no images were added. Register: formal literary Modern Standard Arabic.
+
+## Bezhin Meadow / مرج بيجين (Turgenev, 1851; Garnett, "Byezhin Prairie", Gutenberg #8597)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Turgenev | إيفان تورغينيف | author |
+| Byezhin Prairie / Bezhin Meadow | مرج بيجين | title |
+| Fedya / Pavlusha (Pavel) / Ilyusha / Kostya / Vanya | فيديا / بافلوشا (بافل) / إليوشا / كوستيا / فانيا | the five boys |
+| Dianka | ديانكا | narrator's dog |
+| domovoy | الدوموفوي | house spirit, kept transliterated |
+| russalka | روسالكا (ج. روسالكات) | |
+| wood-spirit / water-spirit | عفريت الغابة / عفريت الماء | leshy / vodyanoy |
+| Trishka | تريشكا | Antichrist figure (author's note kept) |
+| Gavrila / Yermil / Trofimitch / Ulyana / Akim / Akulina / Vasya / Feklista | غافريلا / يرميل / تروفيمتش / أوليانا / أكيم / أكولينا / فاسيا / فيكليستا | |
+| Tchern / Tula | تشيرن / تولا | |
+
+Decision: boys address each other by first names; plain MSA narration with simple speech for dialogue; author's footnotes inline as [ملاحظة المؤلف: …].
