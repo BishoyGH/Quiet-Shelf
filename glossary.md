@@ -1023,6 +1023,59 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 
 Decision (The Turn of the Screw): plain literary MSA throughout; Mrs. Grose and the children use light colloquial-tinged simplicity but no dialect. The governess's long, hedged Jamesian sentences are kept long where they can be followed in Arabic and split only when the grammar would otherwise lose the reader. Miles's "my dear" = «يا عزيزتي» (he says it to a woman).
 
+## The Island of Doctor Moreau / جزيرة الدكتور مورو (H. G. Wells, 1896; Gutenberg #159)
+
+Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Introduction (مقدمة), file N = chapter N-1.
+
+| English | العربية | Notes |
+|---|---|---|
+| H. G. Wells | هـ. ج. ويلز | author |
+| The Island of Doctor Moreau | جزيرة الدكتور مورو | |
+| Edward Prendick | إدوارد بريندك | narrator; Charles Edward Prendick signs the Introduction as his nephew |
+| Doctor Moreau | الدكتور مورو | |
+| Montgomery | مونتغمري | |
+| M'ling | إم'لينغ | Montgomery's attendant; says «يا سيّد» for "sair" |
+| Lady Vain | «ليدي فين» | ship; ships' names in guillemets |
+| Ipecacuanha | «إيبيكاكوانا» | schooner |
+| Captain Davies | القبطان ديفيز | |
+| Helmar / Constans | هلمار / كونستانس | |
+| Callao / Arica / Apia / Bayna | كاياو / أريكا / أبيا / بايْنا | |
+| Noble's Isle | جزيرة نوبل | |
+| H.M.S. Scorpion / H.M. gunboat Myrtle | السفينة الملكية «سكوربيون» / الزورقة الحربية الملكية «ميرتل» | |
+| Beast Folk / Beast People / Beast Men | أهل البهائم / الناس البهائم / رجال البهائم | |
+| the Law | الشريعة | "Not to go on all-fours; that is the Law. Are we not Men?" = «ألّا تمشي على أربع؛ هذه هي الشريعة. ألسنا بشرًا؟» |
+| Sayer of the Law | مُنشِد الشريعة | |
+| House of Pain | بيت الألم | |
+| five-man | إنسان بخمس (أصابع) | the Ape-man's phrase |
+| Other with the Whip / Third with a Whip | الآخر ذو السوط / الثالث ذو السوط | |
+| Ape-man, Leopard-man, Dog-man, Hyena-swine, Satyr, Swine-men, Wolf-women, Bull-men, Saint-Bernard-man | رجل القرد، رجل الفهد، رجل الكلب، الضبع-الخنزير، الساتير، رجال الخنازير، النساء الذئاب، الرجال الثيران، رجل سان برنار | |
+| little pink sloth-creature | المخلوق الوردي الصغير الشبيه بالكسلان | |
+| Kanakas | الكاناكا | Pacific islander labourers |
+| Big Thinks / Little Thinks | التفكيرات الكبيرة / التفكيرات الصغيرة | Ape-man's coinage |
+| puma | البوما | |
+| Bank Holiday | عطلة المصارف | ch. XIX title and Montgomery's line |
+| Moreau Horrors | أهوال مورو | the pamphlet; the half-remembered "Moreau Hollows" = أغوار مورو |
+| Huxley / Royal College of Science | هكسلي / الكلية الملكية للعلوم | |
+
+## Medusa's Coil / لفائف ميدوسا (Zealia Bishop, revised by Lovecraft; Gutenberg #70899)
+
+| English | العربية | Notes |
+|---|---|---|
+| Zealia B. Bishop | زيليا ب. بيشوب | credited first; Lovecraft's revision credited second |
+| Antoine de Russy | أنطوان دي روسي | old planter, speaks cultivated MSA |
+| Denis de Russy | دنيس دي روسي | his son ("Denny" = دني) |
+| Marceline Bedard / Tanit-Isis | مارسلين بيدار / تانيت-إيزيس | |
+| Frank Marsh | فرانك مارش | painter |
+| Riverside / Cape Girardeau | ريفرسايد / كيب جيراردو | Missouri |
+| Sophonisba ("Aunt Sophy") | صوفونيسبا («العمة صوفي») | her pidgin = Levantine-tinged rural colloquial, as the farmer's speech |
+| Scipio / Sarah / Delilah / Mary / McCabe | سكيبيو / سارة / دليلة / ماري / ماكيب | |
+| Marquis de Chameaux | الماركيز دي شامو | |
+| Zimbabwe / Hoggar / Rl'yeh / Yuggoth / Kadath | زيمبابوي / الهقّار / رليه / يوغوث / كاداث | |
+| Medusa's coil | لفائف ميدوسا | not «ملفوف» (cabbage) |
+| niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
+
+
+
 ## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
 
 | English | العربية | Notes |

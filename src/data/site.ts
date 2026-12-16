@@ -365,6 +365,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'the-island-of-doctor-moreau',
+    title: 'جزيرة الدكتور مورو',
+    original: 'The Island of Doctor Moreau',
+    author: 'هـ. ج. ويلز',
+    authorOriginal: 'H. G. Wells',
+    year: '1896',
+    blurb: 'ناجٍ من غرق سفينة تلتقطه سفينة شراعية وتلقي به على جزيرة معزولة، حيث يشرّح عالم منفيّ الحيوانات أحياءً ليصنع منها بشرًا، فيكتشف الغريب ما تخفيه الأسوار والأوكار.',
+    genres: ['خيال علمي', 'رعب'],
+    color: '#2f4f3a',
+  },
+  {
+    kind: 'book',
     slug: 'the-king-in-yellow',
     title: 'الملك في الأصفر',
     original: 'The King in Yellow',
@@ -554,6 +566,18 @@ export const books: Book[] = [
     blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
     genres: ['رعب', 'غموض'],
     color: '#2f3a3d',
+  },
+  {
+    kind: 'story',
+    slug: 'medusas-coil',
+    title: 'لفائف ميدوسا',
+    original: "Medusa's Coil",
+    author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
+    authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
+    year: '1939',
+    blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
+    genres: ['رعب'],
+    color: '#3a2a2a',
   },
 ];
 

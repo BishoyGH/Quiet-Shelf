@@ -15,8 +15,11 @@
 - [x] The Thing on the Door-step, The Lurking Fear and The Dunwich Horror translated in full with illustrations, registered and built (2026-12-09). Not yet revised against the English.
 - [x] The Shadow over Innsmouth translated in full with its illustration, registered and built (2026-12-09). Not yet revised against the English.
 - [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
+- [x] Medusa's Coil translated 2026-12-16 (Gutenberg #70899, Weird Tales Jan 1939), not yet revised against the English.
 - [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
 - [x] The Turn of the Screw (Gutenberg #209) translated 2026-12-16: prologue plus 24 chapters, registered and built. Not yet revised against the English (see `docs/revision-the-turn-of-the-screw.md`).
+
+- [ ] The Island of Doctor Moreau (Wells, Gutenberg #159): drafted 2026-12-16, fresh-session revision still owed (see `docs/revision-the-island-of-doctor-moreau.md`).
 - [x] The Death of Ivan Ilyich translated 2026-12-16 (Gutenberg #79990), not yet revised against the English.
 - [ ] White Nights (Dostoevsky, Garnett translation, Gutenberg #36034) translated 2026-12-16, not yet revised against the English (`docs/revision-white-nights.md`).
 - [x] The Overcoat (Gogol, Field's "The Mantle", Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-overcoat.md`).
