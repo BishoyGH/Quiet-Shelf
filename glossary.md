@@ -1023,6 +1023,27 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 
 Decision (The Turn of the Screw): plain literary MSA throughout; Mrs. Grose and the children use light colloquial-tinged simplicity but no dialect. The governess's long, hedged Jamesian sentences are kept long where they can be followed in Arabic and split only when the grammar would otherwise lose the reader. Miles's "my dear" = «يا عزيزتي» (he says it to a woman).
 
+## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
+
+| English | العربية | Notes |
+|---|---|---|
+| Leo Tolstoy | ليف تولستوي | author |
+| Ivan Ilyitch Golovin ("Jean", "Vanya") | إيفان إيليتش غولوفين («جان» من زوجته، «فانيا» طفلًا) | |
+| Praskovya Fyodorovna | براسكوفيا فيودوروفنا | wife |
+| Pyotr Ivanovitch | بيوتر إيفانوفيتش | colleague; the footman Pyotr = بيوتر |
+| Fyodor Vassilievitch | فيودور فاسيليفيتش | |
+| Shebek / Shvarts | شيبك / شفارتس | |
+| Gerasim | غراسيم | peasant servant, the one honest person |
+| Liza / Lizanka | ليزا / ليزانكا | daughter |
+| Volodya (Vladimir Ivanovitch) | فولوديا (فلاديمير إيفانوفيتش) | son |
+| Petrishtchev (Fyodor Dmitryevitch) | بتريشتشيف (فيودور ديمتريفيتش) | daughter's suitor |
+| Caius (Kiseveter's logic) | كايوس (منطق كيزفيتر) | the syllogism |
+| "screw" (card game) | «الفينت» | Russian vint; glossed once as a card game; whist = الويست |
+| school of jurisprudence | مدرسة الحقوق | |
+| examining magistrate | قاضي التحقيق | |
+| It (death, ch. 6) | _ذلك_ | italic, capital "It" in Garnett |
+| "forgive"/"forgo" slip (ch. 12) | «اغفري» / «اغفلي» | Arabic near-rhyme for the Russian slip |
+
 ## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
 - Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
 - Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
