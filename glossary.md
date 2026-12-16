@@ -1009,6 +1009,27 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 - Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
 - Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
 
+## The Queen of Spades / ملكة البستوني (Pushkin)
+
+Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
+
+| English | العربية | Notes |
+|---|---|---|
+| Alexander Pushkin | ألكسندر بوشكين | |
+| Hermann | هرمان | German-Russian engineer officer |
+| Tomsky (Paul) | تومسكي (بول) | |
+| Naroumoff | ناروموف | |
+| Sourin | سورين | |
+| Countess Anna Fedorovna | الكونتيسة آنا فيدوروفنا | |
+| Lizaveta Ivanovna / Lizanka | ليزافيتا إيفانوفنا / ليزانكا | the Countess's ward and companion |
+| Chekalinsky | تشيكالينسكي | banker |
+| Chaplitsky | تشابليتسكي | |
+| Count St. Germain | الكونت سان جيرمان | |
+| Richelieu / Duke of Orleans | ريشيليو / دوق أورليان | |
+| Princess Pauline | الأميرة بولين | |
+| faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
+| Oboukhoff Hospital | مستشفى أوبوخوف | |
+| _sonika_ | سونيكا | winning at once; glossed in a footnote |
 ## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
 
 | English | العربية | Notes |
@@ -1074,3 +1095,12 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 | Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
 | Bokhara rug | سجادة بخارى | |
 | Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
+| Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
+| Constance Garnett | كونستانس غارنيت | English translator used as source |
+| Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
+| the banker / the young lawyer | المصرفي / المحامي الشاب (ثم «السجين») | "The Bet"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter |
