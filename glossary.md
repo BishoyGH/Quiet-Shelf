@@ -999,3 +999,23 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
+
+| English | العربية | Notes |
+|---|---|---|
+| Etienne-Laurent de Marigny | إتيان-لوران دي مارينيي | Creole executor, New Orleans |
+| Ernest K. Aspinwall | إرنست ك. أسبنوول | Chicago lawyer, cousin |
+| Ward Phillips | وارد فيليبس | old mystic of Providence (a Lovecraft self-portrait) |
+| Swami Chandraputra | السوامي شاندراپوترا | |
+| Harley Warren | هارلي وارن | |
+| 'Umr at-Tawil, the Prolonged of Life | عُمر الطويل، «مديد العمر» | the Guide, "Most Ancient One" = الأقدم |
+| Yog-Sothoth | يوغ-سوثوث | |
+| Zkauba / Yaddith / Dholes / Nhing / Buo | زكوبا / ياديث / الدول / نهينغ / بوو | |
+| Kythamil / Stronti / Mthura / Kath / Nython | كيثاميل / سترونتي / مثورا / كاث / نيثون | |
+| Tsathoggua / Hyperborea / Tsath-yo | تساثوغوا / هايبوربوريا / تساث-يو | |
+| Naacal / R'lyehian | الناكالية / الريليهية | |
+| Irem / Shaddad | إرم / شدّاد | |
+| Ultimate Gate / First Gate | بوابة النهاية / البوابة الأولى | |
+
+Decision: the slur Aspinwall uses is rendered «الأسود اللعين» / «أيها الأسود», with a reader note at the top; "Hindoo" = الهندي.
