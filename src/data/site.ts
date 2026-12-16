@@ -423,6 +423,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'story',
+    slug: 'medusas-coil',
+    title: 'لفائف ميدوسا',
+    original: "Medusa's Coil",
+    author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
+    authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
+    year: '1939',
+    blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
+    genres: ['رعب'],
+    color: '#3a2a2a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
