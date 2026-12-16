@@ -519,6 +519,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#2f3a3d',
   },
+  {
+    kind: 'story',
+    slug: 'the-yellow-wallpaper',
+    title: 'ورق الجدران الأصفر',
+    original: 'The Yellow Wallpaper',
+    author: 'شارلوت بركنز غيلمان',
+    authorOriginal: 'Charlotte Perkins Gilman',
+    year: '1892',
+    blurb: 'امرأة أمرها زوجها الطبيب بالراحة التامة في غرفة أطفال قديمة، فتبدأ ترى امرأة تزحف خلف نقش ورق الجدران الأصفر.',
+    genres: ['رعب', 'قوطي'],
+    color: '#8a7a1f',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
