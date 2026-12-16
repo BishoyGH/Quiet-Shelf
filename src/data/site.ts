@@ -561,6 +561,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-nose',
+    title: 'الأنف',
+    original: 'The Nose',
+    author: 'نيقولاي غوغول',
+    authorOriginal: 'Nikolai Gogol',
+    year: '1836',
+    blurb: 'يستيقظ موظف متعجرف في سان بطرسبرغ فلا يجد أنفه في وجهه، ثم يراه يتجول في المدينة بزيّ مستشار دولة وأرفع منه رتبة.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#5b4a52',
+  },
+  {
+    kind: 'story',
     slug: 'the-bet',
     title: 'الرهان',
     original: 'The Bet',
