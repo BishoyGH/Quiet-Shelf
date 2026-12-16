@@ -23,7 +23,7 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
@@ -422,6 +422,18 @@ export const books: Book[] = [
     blurb: 'دليل مدرسي كلاسيكي يروي أساطير اليونان وروما من نشأة الكون إلى سقوط طروادة ورحلة أينياس: الآلهة والأبطال والحوريات، ثم فصل ختامي عن تفسير الأساطير.',
     genres: ['أساطير'],
     color: '#2f5d7a',
+  },
+  {
+    kind: 'story',
+    slug: 'white-nights',
+    title: 'الليالي البيضاء',
+    original: 'White Nights',
+    author: 'فيودور دوستويفسكي',
+    authorOriginal: 'Fyodor Dostoevsky',
+    year: '1848',
+    blurb: 'حالم وحيد في بطرسبرغ يلتقي على ضفة قناة بفتاة تبكي، وتجمعهما أربع ليالٍ بيضاء من الحكايا والآمال، قبل أن يعود إلى غرفته وحده.',
+    genres: ['رومانسي'],
+    color: '#2b3a55',
   },
 ];
 
