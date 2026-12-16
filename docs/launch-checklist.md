@@ -16,3 +16,4 @@
 - [x] The Shadow over Innsmouth translated in full with its illustration, registered and built (2026-12-09). Not yet revised against the English.
 - [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
 - [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
+- [ ] The Island of Doctor Moreau (Wells, Gutenberg #159): drafted 2026-12-16, fresh-session revision still owed (see `docs/revision-the-island-of-doctor-moreau.md`).

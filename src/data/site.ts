@@ -317,6 +317,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'the-island-of-doctor-moreau',
+    title: 'جزيرة الدكتور مورو',
+    original: 'The Island of Doctor Moreau',
+    author: 'هـ. ج. ويلز',
+    authorOriginal: 'H. G. Wells',
+    year: '1896',
+    blurb: 'ناجٍ من غرق سفينة تلتقطه سفينة شراعية وتلقي به على جزيرة معزولة، حيث يشرّح عالم منفيّ الحيوانات أحياءً ليصنع منها بشرًا، فيكتشف الغريب ما تخفيه الأسوار والأوكار.',
+    genres: ['خيال علمي', 'رعب'],
+    color: '#2f4f3a',
+  },
+  {
+    kind: 'book',
     slug: 'the-king-in-yellow',
     title: 'الملك في الأصفر',
     original: 'The King in Yellow',
