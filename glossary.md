@@ -1000,6 +1000,28 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
 
+## The Trap / الفخّ (Whitehead and Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Henry S. Whitehead | هنري س. وايتهيد | co-author |
+| Gerald Canevin | كانفين | narrator, Mr. Canevin = السيد كانفين |
+| Browne | براون | headmaster |
+| Robert Grandison | روبرت غرانديسون | |
+| Axel Holm | أكسل هولم | Danish glass-blower and sorcerer |
+| Herr Thiele | السيد تيله | |
+| Loki's Glass | مرآة لوكي | |
+| Santa Cruz / St. Thomas / Virgin Islands | سانتا كروز / سانت توماس / جزر العذراء | |
+| Copenhagen mirror | مرآة كوبنهاغن | |
+| Call-over | النداء | school assembly |
+| Stamford / Greenwich | ستامفورد / غرينتش | Connecticut |
+| Bokhara rug | سجادة بخارى | |
+| Sandwich glass | زجاج ساندويتش | |
+
+## The Bet / الرهان (Chekhov)
+
+| English | العربية | Notes |
+|---|---|---|
 | Anton Chekhov | أنطون تشيخوف | author of "The Bet" |
 | Constance Garnett | كونستانس غارنيت | English translator used as source |
 | Elburz / Mont Blanc | إلبروز / مونبلان | "The Bet" |
