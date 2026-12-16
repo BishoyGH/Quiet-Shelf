@@ -999,3 +999,24 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
+
+| English | العربية | Notes |
+|---|---|---|
+| Leo Tolstoy | ليف تولستوي | author |
+| Ivan Ilyitch Golovin ("Jean", "Vanya") | إيفان إيليتش غولوفين («جان» من زوجته، «فانيا» طفلًا) | |
+| Praskovya Fyodorovna | براسكوفيا فيودوروفنا | wife |
+| Pyotr Ivanovitch | بيوتر إيفانوفيتش | colleague; the footman Pyotr = بيوتر |
+| Fyodor Vassilievitch | فيودور فاسيليفيتش | |
+| Shebek / Shvarts | شيبك / شفارتس | |
+| Gerasim | غراسيم | peasant servant, the one honest person |
+| Liza / Lizanka | ليزا / ليزانكا | daughter |
+| Volodya (Vladimir Ivanovitch) | فولوديا (فلاديمير إيفانوفيتش) | son |
+| Petrishtchev (Fyodor Dmitryevitch) | بتريشتشيف (فيودور ديمتريفيتش) | daughter's suitor |
+| Caius (Kiseveter's logic) | كايوس (منطق كيزفيتر) | the syllogism |
+| "screw" (card game) | «الفينت» | Russian vint; glossed once as a card game; whist = الويست |
+| school of jurisprudence | مدرسة الحقوق | |
+| examining magistrate | قاضي التحقيق | |
+| It (death, ch. 6) | _ذلك_ | italic, capital "It" in Garnett |
+| "forgive"/"forgo" slip (ch. 12) | «اغفري» / «اغفلي» | Arabic near-rhyme for the Russian slip |

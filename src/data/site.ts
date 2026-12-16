@@ -423,6 +423,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-death-of-ivan-ilyich',
+    title: 'موت إيفان إيليتش',
+    original: 'The Death of Ivan Ilyitch',
+    author: 'ليف تولستوي',
+    authorOriginal: 'Leo Tolstoy',
+    year: '1886',
+    blurb: 'قاضٍ ناجح مرتّب الحياة يسقط عن سلّم وهو يعلّق ستائر بيته الجديد، فيبدأ ألم خفيّ في جنبه يلتهم أيامه. وفي شهوره الأخيرة، بين أطباء يكذبون وأسرة تتظاهر وخادم فلاحي بسيط يصدقه القول، يُجبر على أن يسأل: هل كانت حياته كلها على غير ما ينبغي؟',
+    genres: ['فلسفي'],
+    color: '#4a4a52',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
