@@ -18,3 +18,4 @@
 - [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
 - [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.
 - [x] The Horror in the Burying-Ground (Hazel Heald, revised by Lovecraft; Gutenberg #76113) translated 2026-12-16, not yet revised against the English. One illustration skipped.
+- [x] The Trap (Whitehead and Lovecraft) translated 2026-12-16 (Gutenberg #73243), not yet revised against the English.

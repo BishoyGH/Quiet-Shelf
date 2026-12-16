@@ -447,6 +447,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-trap',
+    title: 'الفخّ',
+    original: 'The Trap',
+    author: 'هنري س. وايتهيد وهـ. ف. لافكرافت',
+    authorOriginal: 'Henry S. Whitehead and H. P. Lovecraft',
+    year: '1932',
+    blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
+    genres: ['رعب', 'غموض'],
+    color: '#2f3a3d',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
