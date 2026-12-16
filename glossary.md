@@ -1151,6 +1151,23 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
 | Nevski Prospect | شارع نيفسكي | |
 | rouble / kopeck | روبل / كوبيك | |
+## The Nose / الأنف (Gogol, Claud Field's translation, Gutenberg #36238)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Jakovlevitch | إيفان ياكوفليفيتش | the barber |
+| Prasskovna Ossipovna | براسكوفيا أوسيبوفنا | his wife |
+| Kovaloff (Platon) | كوفاليوف (بلاتون) | "committee-man" = عضو اللجنة, calls himself "Major" = الرائد |
+| state-councillor / Privy Councillor | مستشار دولة / مستشار سرّي | the nose's rank |
+| Madame Podtotchina (Alexandra) | السيدة بودتوتشينا (ألكسندرا) | colonel's wife |
+| Madame Tchektyriev | السيدة تشختيريف | |
+| Iarygin / Potantchikoff | ياريغين / بوتانتشيكوف | |
+| Ascension Avenue / Isaac Bridge | شارع الصعود / جسر إسحاق | |
+| Neffsky Avenue | شارع نيفسكي | as in other works |
+| Sadovaia / Koniouchennaia / Tauris Gardens | ساداوايا / كونيوشنايا / حدائق تافريدا | |
+| Northern Bee | «النحلة الشمالية» | newspaper |
+| droshky | درشكي | |
+
 ## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
 
 | English | العربية | Notes |
