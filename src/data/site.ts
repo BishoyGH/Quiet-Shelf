@@ -389,6 +389,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'a-christmas-carol',
+    title: 'ترنيمة عيد الميلاد',
+    original: 'A Christmas Carol in Prose; Being a Ghost Story of Christmas',
+    author: 'تشارلز ديكنز',
+    authorOriginal: 'Charles Dickens',
+    year: '1843',
+    blurb: 'في عشية الميلاد يزور شبحُ شريكه الميت العجوزَ البخيل إبنيزر سكروج ويُنذره بثلاثة أرواح: ماضٍ يوجعه، وحاضرٍ يُريه ما فاته، ومستقبلٍ يُريه قبره.',
+    genres: ['قوطي', 'فلسفي'],
+    color: '#5a3a3a',
+  },
+  {
+    kind: 'book',
     slug: 'vikram-and-the-vampire',
     title: 'فيكرام ومصّاص الدماء',
     original: 'Vikram and the Vampire',
