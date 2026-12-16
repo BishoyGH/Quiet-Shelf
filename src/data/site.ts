@@ -16,6 +16,7 @@ export interface Book {
   original: string;
   author: string;
   authorOriginal: string;
+  authors?: string[]; // each credited author (incl. reviser) as a separate filter entry; defaults to [author]
   year: string;
   blurb: string;
   genres: string[];   // from GENRES below
@@ -69,6 +70,7 @@ export const books: Book[] = [
     title: 'لعنة ييغ',
     original: 'The Curse of Yig',
     author: 'زيليا براون ريد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['زيليا براون ريد', 'هـ. ف. لافكرافت'],
     authorOriginal: 'Zealia Brown Reed, revised by H. P. Lovecraft',
     year: '1929',
     blurb: 'عالمة إثنولوجيا تقصد مستشفى للأمراض العقلية في أوكلاهوما بحثًا عن إله الأفاعي، فيريها الطبيب ما لا ينبغي أن يُرى ويروي لها قصة مستوطنَين قتلا أفعى صغيرة.',
@@ -81,6 +83,7 @@ export const books: Book[] = [
     title: 'الرعب في المقبرة',
     original: 'The Horror in the Burying-Ground',
     author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['هيزل هيلد', 'هـ. ف. لافكرافت'],
     authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
     year: '1937',
     blurb: 'في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.',
@@ -189,6 +192,7 @@ export const books: Book[] = [
     title: 'عبر بوابات المفتاح الفضي',
     original: 'Through the Gates of the Silver Key',
     author: 'هـ. ف. لافكرافت وإ. هوفمان برايس',
+    authors: ['هـ. ف. لافكرافت', 'إ. هوفمان برايس'],
     authorOriginal: 'H. P. Lovecraft and E. Hoffmann Price',
     year: '1934',
     blurb: 'في بيت بنيو أورلينز يجتمع أربعة رجال لقسمة تركة راندولف كارتر المفقود، فيروي سوامي غريب كيف عبر كارتر بالمفتاح الفضي بوابات الزمن إلى الهاوية الأخيرة، وما صار إليه بعدها.',
@@ -573,6 +577,7 @@ export const books: Book[] = [
     title: 'الفخّ',
     original: 'The Trap',
     author: 'هنري س. وايتهيد وهـ. ف. لافكرافت',
+    authors: ['هنري س. وايتهيد', 'هـ. ف. لافكرافت'],
     authorOriginal: 'Henry S. Whitehead and H. P. Lovecraft',
     year: '1932',
     blurb: 'يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.',
@@ -597,6 +602,7 @@ export const books: Book[] = [
     title: 'لفائف ميدوسا',
     original: "Medusa's Coil",
     author: 'زيليا ب. بيشوب وهـ. ف. لافكرافت',
+    authors: ['زيليا براون ريد', 'هـ. ف. لافكرافت'],
     authorOriginal: 'Zealia B. Bishop and H. P. Lovecraft',
     year: '1939',
     blurb: 'مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.',
@@ -607,3 +613,5 @@ export const books: Book[] = [
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
   w.kind === 'story' ? `/stories/${w.slug}/` : `/books/${w.slug}/`;
+
+export const authorsOf = (b: Book): string[] => b.authors ?? [b.author];

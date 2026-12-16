@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Library from '../components/Library.astro';
-import { site, books, workUrl } from '../data/site';
+import { site, books, workUrl, authorsOf } from '../data/site';
 
 // Per-work data for the library: chapter URLs and a reading-time estimate from the real text.
 const chapters = await getCollection('chapters');
@@ -20,7 +20,7 @@ const works = books.filter(hasText).map((b) => {
     : stories.filter((s) => s.id === b.slug);
   const w = own.reduce((n, e) => n + words(e.body ?? ''), 0);
   return {
-    slug: b.slug, kind: b.kind, url: workUrl(b), title: b.title, author: b.author, authorOriginal: b.authorOriginal,
+    slug: b.slug, kind: b.kind, url: workUrl(b), title: b.title, author: b.author, authors: authorsOf(b), authorOriginal: b.authorOriginal,
     original: b.original, year: b.year, genres: b.genres, color: b.color,
     chapters: b.kind === 'book' ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
     minutes: Math.max(1, Math.round(w / WPM)),
