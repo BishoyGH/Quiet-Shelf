@@ -423,6 +423,18 @@ export const books: Book[] = [
     genres: ['أساطير'],
     color: '#2f5d7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-overcoat',
+    title: 'المعطف',
+    original: 'The Overcoat (The Mantle)',
+    author: 'نيقولاي غوغول',
+    authorOriginal: 'Nikolai Gogol',
+    year: '1842',
+    blurb: 'موظف نسّاخ فقير في سان بطرسبرغ يدّخر كوبيكًا فوق كوبيك ليشتري معطفًا جديدًا، فيصير المعطف كل دنياه، ثم يضيع منه في ليلة واحدة.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#4a5560',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
