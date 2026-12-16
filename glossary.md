@@ -1018,6 +1018,33 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | niggers / darkies / negroes | الزنج / السود / الزنوج | reader note at story top |
 
 
+
+## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
+- Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
+- Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
+- Kamenny, Aptekarsky, Krestovsky Islands — كامِنّي، أبتيكارسكي، كريستوفسكي؛ Pargolovo — بارغولوفو؛ Pavlovsk — بافلوفسك؛ Kolomna — كولومنا
+- dreamer — الحالم؛ type (as in «a type») — نمط؛ white night — ليلة بيضاء
+- The Barber of Seville — حلاق إشبيلية؛ Rosina — روزينا؛ Walter Scott — والتر سكوت؛ Pushkin — بوشكين؛ Zhukovsky — جوكوفسكي
+- Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
+- Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
+
+## The Overcoat (Gogol, Claud Field's translation "The Mantle")
+
+| English | العربية | Notes |
+|---|---|---|
+| Nikolai Gogol | نيقولاي غوغول | author |
+| Akaki Akakievitch Bashmatchkin | أكاكي أكاكيفيتش باشماتشكين | |
+| Petrovitch | بتروفيتش | the tailor |
+| St Petersburg | سان بطرسبرغ | |
+| titular councillor | مستشار فخري | rank; "state-councillor" = مستشار الدولة |
+| chancellery | ديوان | |
+| Isprawnik | إسبرافنيك (مأمور شرطة ريفي) | |
+| mantle / cloak / overcoat | المعطف | title is المعطف; Field's "cowl" = برنس |
+| important personage / "Superintendent" (the high official) | الشخصية الكبيرة / المشرف | Field's English is inconsistent; kept as in the source |
+| district Superintendent (first official Akaki visits) | مشرف الحي | |
+| Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
+| Nevski Prospect | شارع نيفسكي | |
+| rouble / kopeck | روبل / كوبيك | |
 ## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
 
 | English | العربية | Notes |
