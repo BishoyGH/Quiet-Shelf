@@ -1000,6 +1000,15 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
 
+## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
+- Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
+- Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
+- Kamenny, Aptekarsky, Krestovsky Islands — كامِنّي، أبتيكارسكي، كريستوفسكي؛ Pargolovo — بارغولوفو؛ Pavlovsk — بافلوفسك؛ Kolomna — كولومنا
+- dreamer — الحالم؛ type (as in «a type») — نمط؛ white night — ليلة بيضاء
+- The Barber of Seville — حلاق إشبيلية؛ Rosina — روزينا؛ Walter Scott — والتر سكوت؛ Pushkin — بوشكين؛ Zhukovsky — جوكوفسكي
+- Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
+- Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
+
 ## The Overcoat (Gogol, Claud Field's translation "The Mantle")
 
 | English | العربية | Notes |
