@@ -1000,6 +1000,27 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
 
+## The Queen of Spades / ملكة البستوني (Pushkin)
+
+Work-specific decisions: Russian names follow the Russian pronunciation with patronymics kept; the English translator's "Naroumoff"-style spellings are not used.
+
+| English | العربية | Notes |
+|---|---|---|
+| Alexander Pushkin | ألكسندر بوشكين | |
+| Hermann | هرمان | German-Russian engineer officer |
+| Tomsky (Paul) | تومسكي (بول) | |
+| Naroumoff | ناروموف | |
+| Sourin | سورين | |
+| Countess Anna Fedorovna | الكونتيسة آنا فيدوروفنا | |
+| Lizaveta Ivanovna / Lizanka | ليزافيتا إيفانوفنا / ليزانكا | the Countess's ward and companion |
+| Chekalinsky | تشيكالينسكي | banker |
+| Chaplitsky | تشابليتسكي | |
+| Count St. Germain | الكونت سان جيرمان | |
+| Richelieu / Duke of Orleans | ريشيليو / دوق أورليان | |
+| Princess Pauline | الأميرة بولين | |
+| faro / punt | الفارو / يراهن | card game; "ace" = آص, "queen of spades" = ملكة البستوني |
+| Oboukhoff Hospital | مستشفى أوبوخوف | |
+| _sonika_ | سونيكا | winning at once; glossed in a footnote |
 ## The Lady with the Dog / السيدة صاحبة الكلب (Chekhov, 1899; Garnett translation, Gutenberg #13415)
 
 | English | العربية | Notes |

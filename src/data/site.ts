@@ -29,6 +29,18 @@ export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', '�
 export const books: Book[] = [
   {
     kind: 'story',
+    slug: 'the-queen-of-spades',
+    title: 'ملكة البستوني',
+    original: 'Пиковая дама / The Queen of Spades',
+    author: 'ألكسندر بوشكين',
+    authorOriginal: 'Alexander Pushkin',
+    year: '1834',
+    blurb: 'ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.',
+    genres: ['غموض'],
+    color: '#2f3a4a',
+  },
+  {
+    kind: 'story',
     slug: 'cool-air',
     title: 'الهواء البارد',
     original: 'Cool Air',
