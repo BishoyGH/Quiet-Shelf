@@ -999,3 +999,31 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Yezidees | اليزيديون | |
 | Lilith / Gorge-Mormo | ليليث / غورغو ومورمو | Greek incantation in blockquote |
 | Cunarder | باخرة كونارد | |
+
+## A Christmas Carol / ترنيمة عيد الميلاد (Dickens, 1843; Gutenberg #46)
+
+Register: fluent modern standard Arabic; dialogue in plain standard Arabic, no dialect. "Stave" = فصل (the author's "staves" are rendered as chapters; chapter 1 is the preface).
+
+| English | العربية | Notes |
+|---|---|---|
+| Ebenezer Scrooge | إبنيزر سكروج | |
+| Jacob Marley | جاكوب مارلي | |
+| Bob Cratchit | بوب كراتشت | the clerk |
+| Mrs. Cratchit | السيدة كراتشت | |
+| Tiny Tim | تيني تيم | |
+| Peter / Martha / Belinda Cratchit | بطرس / مارتا / بيليندا | |
+| Fred (nephew) | فريد | |
+| Fezziwig / Dick Wilkins | فيزيويغ / ديك ويلكنز | |
+| Belle | بيل | |
+| Fan | فان | Scrooge's sister |
+| Topper | توبر | |
+| Old Joe / Mrs. Dilber | جو العجوز / السيدة ديلبر | |
+| Humbug | هراء | Scrooge's word; "Bah!" = «تفو!» |
+| Ghost of Christmas Past / Present / Yet To Come | شبح عيد الميلاد الماضي / الحاضر / الآتي | |
+| counting-house | مكتب الحسابات | |
+| the Tank (clerk's cell) | الصهريج | |
+| Camden Town / Cornhill | كامدن تاون / كورنهيل | |
+| Mansion House / Lord Mayor | قصر المنشن / عمدة لندن | |
+| Union workhouses / Treadmill / Poor Law | ملاجئ الاتحاد / آلة المداس / قانون الفقراء | |
+| smoking bishop | البشب المتصاعد بخارها | mulled wine drink, transliterated |
+| blindman's-buff | الأعمى المتخبّط | |
