@@ -23,10 +23,22 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
+  {
+    kind: 'story',
+    slug: 'the-queen-of-spades',
+    title: 'ملكة البستوني',
+    original: 'Пиковая дама / The Queen of Spades',
+    author: 'ألكسندر بوشكين',
+    authorOriginal: 'Alexander Pushkin',
+    year: '1834',
+    blurb: 'ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.',
+    genres: ['غموض'],
+    color: '#2f3a4a',
+  },
   {
     kind: 'story',
     slug: 'cool-air',
@@ -458,6 +470,15 @@ export const books: Book[] = [
     blurb: 'مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.',
     genres: ['فلسفي'],
     color: '#3d4a5c',
+    slug: 'the-lady-with-the-dog',
+    title: 'السيدة صاحبة الكلب',
+    original: 'The Lady with the Dog',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1899',
+    blurb: 'في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.',
+    genres: ['رومانسي'],
+    color: '#3f6470',
   },
   {
     kind: 'story',
