@@ -1028,6 +1028,36 @@ Register: fluent modern standard Arabic; dialogue in plain standard Arabic, no d
 | smoking bishop | البشب المتصاعد بخارها | mulled wine drink, transliterated |
 | blindman's-buff | الأعمى المتخبّط | |
 
+## The Death of Ivan Ilyich / موت إيفان إيليتش (Leo Tolstoy, 1886; Gutenberg #79990, Garnett 1915)
+
+| English | العربية | Notes |
+|---|---|---|
+| Leo Tolstoy | ليف تولستوي | author |
+| Ivan Ilyitch Golovin ("Jean", "Vanya") | إيفان إيليتش غولوفين («جان» من زوجته، «فانيا» طفلًا) | |
+| Praskovya Fyodorovna | براسكوفيا فيودوروفنا | wife |
+| Pyotr Ivanovitch | بيوتر إيفانوفيتش | colleague; the footman Pyotr = بيوتر |
+| Fyodor Vassilievitch | فيودور فاسيليفيتش | |
+| Shebek / Shvarts | شيبك / شفارتس | |
+| Gerasim | غراسيم | peasant servant, the one honest person |
+| Liza / Lizanka | ليزا / ليزانكا | daughter |
+| Volodya (Vladimir Ivanovitch) | فولوديا (فلاديمير إيفانوفيتش) | son |
+| Petrishtchev (Fyodor Dmitryevitch) | بتريشتشيف (فيودور ديمتريفيتش) | daughter's suitor |
+| Caius (Kiseveter's logic) | كايوس (منطق كيزفيتر) | the syllogism |
+| "screw" (card game) | «الفينت» | Russian vint; glossed once as a card game; whist = الويست |
+| school of jurisprudence | مدرسة الحقوق | |
+| examining magistrate | قاضي التحقيق | |
+| It (death, ch. 6) | _ذلك_ | italic, capital "It" in Garnett |
+| "forgive"/"forgo" slip (ch. 12) | «اغفري» / «اغفلي» | Arabic near-rhyme for the Russian slip |
+
+## الليالي البيضاء / White Nights (Dostoevsky, 1848; Garnett translation, Gutenberg #36034)
+- Fyodor Dostoevsky — فيودور دوستويفسكي؛ Petersburg — بطرسبرغ؛ Nevsky — شارع نيفسكي؛ Fontanka — فونتانكا؛ Neva — نيفا
+- Nastenka — ناستنكا؛ Matrona — ماترونا؛ Fyokla/Fekla — فيكلا (فيوكلا في موضع واحد كما في الأصل)؛ Mashenka — ماشنكا؛ Pskov — بسكوف
+- Kamenny, Aptekarsky, Krestovsky Islands — كامِنّي، أبتيكارسكي، كريستوفسكي؛ Pargolovo — بارغولوفو؛ Pavlovsk — بافلوفسك؛ Kolomna — كولومنا
+- dreamer — الحالم؛ type (as in «a type») — نمط؛ white night — ليلة بيضاء
+- The Barber of Seville — حلاق إشبيلية؛ Rosina — روزينا؛ Walter Scott — والتر سكوت؛ Pushkin — بوشكين؛ Zhukovsky — جوكوفسكي
+- Form of address: standard Arabic, no dialect; both speakers use second-person singular (أنتَ/أنتِ by gender). «Dear Sir» in the letter — «سيدي العزيز».
+- Headings: «الليلة الأولى…الرابعة» and «الصباح» as ##; «قصة ناستنكا» as ###. Letters and the last paragraph keep the source's breaks.
+
 ## The Overcoat (Gogol, Claud Field's translation "The Mantle")
 
 | English | العربية | Notes |
