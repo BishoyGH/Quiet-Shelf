@@ -849,6 +849,18 @@ export const books: Book[] = [
     genres: ['غموض', 'فلسفي'],
     color: '#3a5a6a',
   },
+  {
+    kind: 'story',
+    slug: 'hypnos',
+    title: 'هيبنوس',
+    original: 'Hypnos',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1923',
+    blurb: 'نحّات يلتقي رجلًا غامضًا في محطة قطار، فيغوصان معًا بالعقاقير في أحلام ما وراء الأحلام، حتى يجتازا حاجزًا لا يُجتاز ويطاردهما شيء في السماء.',
+    genres: ['رعب', 'غموض'],
+    color: '#3a2f4a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
