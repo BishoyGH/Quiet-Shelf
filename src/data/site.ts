@@ -597,6 +597,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-tomb',
+    title: 'المقبرة',
+    original: 'The Tomb',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1922',
+    blurb: 'من محبسه في مصحّة المجانين يروي جيرفاس دادلي كيف قضى شبابه حالمًا أمام مقبرة مهجورة في الوادي، وماذا سمع ورأى حين فتح بابها أخيرًا.',
+    genres: ['رعب', 'قوطي'],
+    color: '#2c3a2e',
+  },
+  {
+    kind: 'story',
     slug: 'the-rats-in-the-walls',
     title: 'الجرذان في الجدران',
     original: 'The Rats in the Walls',
