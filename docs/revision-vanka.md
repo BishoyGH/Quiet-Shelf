@@ -1,0 +1,8 @@
+# Revision report: فانكا (Vanka)
+
+**Source:** Constance Garnett's English translation, Project Gutenberg #13417. Translated from the English, not the Russian.
+
+**Status:** first draft, written in one session (2026-12-17). A fresh-session revision against the English is still owed (see launch checklist).
+
+**Notes for the reviewer**
+- Check "Eel" (الأنقليس), "sheat-fish" (سلّور), "grouse and woodcocks" (دجاج الرمث وطيور الود) against a zoological dictionary; "goes out with the star" (Christmas carolling) rendered literally.

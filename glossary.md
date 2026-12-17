@@ -2033,3 +2033,76 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Yukth | يوكث | supreme lord of science |
 | the round red god | الإله الأحمر المستدير | |
 | worm or centipede | دودة أو أم أربع وأربعين | "ذو الأرجل الأربعين" for the creature as a person |
+
+## Chekhov, six short stories, batch 3 (Garnett translation; Gutenberg #1732, #13417, #1944, #13413, #1883)
+
+Decision (all six): plain literary MSA, same conventions as the other Chekhov entries: first name + patronymic in address, «» for speech, “ ” for speech nested inside it. Garnett's "little mother" (Dymov to his wife) = «يا عزيزتي». "Ikon" = «أيقونة».
+
+### Misery / الكرب (1886)
+
+| English | العربية | Notes |
+|---|---|---|
+| Iona Potapov | إيونا بوتابوف | cab driver |
+| Kuzma Ionitch | كوزما إيونيتش | the dead son |
+| Anisya | أنيسيا | daughter |
+| Vyborgskaya; Police Bridge | فيبورغسكايا؛ جسر الشرطة | |
+| sledge | مزلجة | |
+
+### Vanka / فانكا (1886)
+
+| English | العربية | Notes |
+|---|---|---|
+| Vanka (Ivan) Zhukov | فانكا (إيفان) جوكوف | |
+| Alyahin | ألياهين | shoemaker |
+| Konstantin Makaritch | كونستانتين ماكاريتش | grandfather |
+| Zhivarev | جيفاريف | the family he guards |
+| Kashtanka, Eel | كاشتانكا، الأنقليس | dogs |
+| Olga Ignatyevna | أولغا إغناتيفنا | |
+| Pelageya | بيلاغيا | Vanka's mother |
+
+### The Huntsman / الصيّاد (1885)
+
+| English | العربية | Notes |
+|---|---|---|
+| Yegor Vlassitch | يغور فلاسيتش | |
+| Pelagea | بيلاغيا | his wife |
+| Count Sergey Paylovitch | الكونت سيرغي بافلوفيتش | |
+| Dmitry Ivanitch | دميتري إيفانيتش | |
+| Akulina | أكولينا | |
+| Boltovo | بولتوفو | |
+
+### A Trifle from Life / تفصيل صغير من الحياة (1886)
+
+| English | العربية | Notes |
+|---|---|---|
+| Nikolay Ilyitch Belyaev | نيكولاي إيليتش بيلياييف | |
+| Olga Ivanovna Irnin | أولغا إيفانوفنا إيرنين | |
+| Alyosha, Sonia | أليوشا، سونيا | children |
+| Apfel Restaurant | مطعم «أبفل» | |
+
+### The Lottery Ticket / ورقة اليانصيب (1887)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Dmitritch | إيفان ديمتريتش | |
+| Masha | ماشا | wife |
+| _vint_ | «فينت» | card game |
+| St. Martin's summer | صيف القديس مارتن | Indian summer |
+
+### The Grasshopper / اليعسوب (1892)
+
+Title: Garnett's "grasshopper" (Russian *poprygunya*, a fidgety, flighty person) = «اليعسوب»; alternatives «الجندب» are literal, revisit in revision.
+
+| English | العربية | Notes |
+|---|---|---|
+| Olga Ivanovna | أولغا إيفانوفنا | |
+| Osip Stepanitch Dymov | أوسيب ستيبانيتش ديموف | doctor |
+| Ryabovsky | ريابوفسكي | painter |
+| Korostelev | كوروستيليف | |
+| Shrek | شريك | consulting doctor; sound-play in ch. VIII rendered with nonsense rhyme |
+| Tchikeldyeev | تشيكيلدييف | telegraph clerk |
+| Polyenov | بولينوف | painter |
+| Mazini | مازيني | tenor, as Garnett |
+| Barnay | بارناي | actor |
+| Kineshmo | كينيشما | Volga town |
+| Trinity week | أسبوع العنصرة | |
