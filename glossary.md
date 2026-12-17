@@ -1729,6 +1729,20 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Hooper's Pond | بركة هوبر | |
 | Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
 
+## Winged Death / الموت المجنّح (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Orange Hotel / Bloemfontein | فندق أورانج / بلومفونتين | |
+| Thomas Slauenwite | توماس سلاوينوايت | narrator of the journal |
+| Henry Sargent Moore | هنري سارجنت مور | |
+| Cornelius Van Keulen | كورنيليوس فان كيولن | |
+| Mevana / Batta / Gamba / Gobo | مفانا / باتا / غامبا / غوبو | |
+| M'gonga / Ukala / Lake Mlolo | مغونغا / أوكالا / بحيرة ملولو | |
+| Glossina palpalis / tsetse | غلوسينا بالباليس / التسي تسي | |
+| tryparsamide | التريبارساميد | |
+| Tsadogwa / Clulu | تسادوغوا / كلولو | |
+| Nevil Wayland-Hall | نيفيل وايلاند-هول | false name |
 
 ## The Nameless City / المدينة التي لا اسم لها (Lovecraft; Wikisource, Weird Tales Nov 1938 reprint)
 
