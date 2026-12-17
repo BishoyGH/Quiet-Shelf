@@ -1151,6 +1151,20 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
 | Nevski Prospect | شارع نيفسكي | |
 | rouble / kopeck | روبل / كوبيك | |
+## Diary of a Madman / مذكرات مجنون (Gogol, Claud Field's "Memoirs of a Madman", Gutenberg #36238)
+
+| English | العربية | Notes |
+|---|---|---|
+| Poprishchin (Axanti / Aksenty Ivanovitch) | أكسنتي إيفانوفيتش بوبريشتشين | titular councillor = مستشار شرفي |
+| Mawra | ماورا | servant, a Finnish woman |
+| Meggy / Fidel | ميغي / فيديل | the dogs; Polkan = بولكان, Treasure = تريزور |
+| Sophie | صوفي | the director's daughter |
+| Teploff | تيبلوف | gentleman of the Household/chamberlain = حاجب البلاط |
+| Sverkoff | سفيركوف | |
+| Bean / Citizen / Carpenter Street, Cuckoo Bridge | شارع الفول / شارع المواطن / شارع النجّار / جسر الوقواق | |
+| Ferdinand VIII | فرديناند الثامن | |
+| Polignac | بوليناك | |
+
 ## The Nose / الأنف (Gogol, Claud Field's translation, Gutenberg #36238)
 
 | English | العربية | Notes |
