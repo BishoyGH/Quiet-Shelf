@@ -1145,6 +1145,9 @@ export const books: Book[] = [
     blurb: 'متنزّه يعثر في تلال أوريغون المحروقة على شجرة غريبة تُرسل إليه رؤى المعابد ذات الشموس الثلاث، وتُظهر صورها ثلاثة ظلال لكل شيء.',
     genres: ['رعب', 'خيال علمي'],
     color: '#2f3a2a',
+  },
+  {
+    kind: 'story',
     slug: 'winged-death',
     title: 'الموت المجنّح',
     original: 'Winged Death',
