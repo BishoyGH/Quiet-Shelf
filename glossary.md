@@ -1514,3 +1514,11 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | verst / sazheen / desyatin | فرست / ساجين / ديسياتين | |
 | St. Nicholas | القدّيس نيقولاوس | |
 
+
+## ما يجلبه القمر (What the Moon Brings)
+
+| English | العربية | Notes |
+|---|---|---|
+| condor | كندور | |
+| lotos (lotus) | لوتس | |
+| eikon | تمثال | |
