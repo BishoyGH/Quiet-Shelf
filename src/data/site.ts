@@ -549,6 +549,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'facts-concerning-the-late-arthur-jermyn',
+    title: 'حقائق تتعلق بالمرحوم آرثر جيرمين وأسرته',
+    original: 'Facts Concerning the Late Arthur Jermyn and His Family',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1921',
+    blurb: 'سليل أسرة غريبة الملامح يحرق نفسه في المستنقع بعد أن يفتح صندوقًا جاءه من أفريقيا، وتروي القصة ما سبقه من أجداده الذين طاردهم الجنون جيلًا بعد جيل.',
+    genres: ['رعب', 'غموض'],
+    color: '#3b3a2c',
+  },
+  {
+    kind: 'story',
     slug: 'the-rats-in-the-walls',
     title: 'الجرذان في الجدران',
     original: 'The Rats in the Walls',

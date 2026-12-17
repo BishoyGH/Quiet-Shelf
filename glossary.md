@@ -1611,3 +1611,20 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
 | cubit / stadia | ذراع / غلوة | |
 | chrysolite | زبرجد | |
+
+## حقائق تتعلق بالمرحوم آرثر جيرمين (Facts Concerning the Late Arthur Jermyn and His Family)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jermyn | جيرمين |  |
+| Sir Wade / Philip / Robert / Nevil / Alfred / Arthur | السير ويد / فيليب / روبرت / نيفل / ألفرد / آرثر |  |
+| Samuel Seaton | صموئيل سيتون |  |
+| Mwanu | مواني |  |
+| M. Verhaeren | السيد فيرهارن |  |
+| Soames | سومز | butler |
+| Onga / Kaliri / N'bangus | الأونغا / الكاليري / النبانغو |  |
+| Brightholme | برايتهولم |  |
+| Knight's Head | رأس الفارس | inn |
+| Huntingdon | هنتنغدون |  |
+| the Stuffed Goddess | الإلهة المحشوّة |  |
+| Royal Anthropological Institute | المعهد الملكي للأنثروبولوجيا |  |
