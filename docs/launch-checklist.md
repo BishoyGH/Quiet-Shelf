@@ -38,3 +38,4 @@
 
 - [x] Poe tales (Gutenberg #2148): The Tell-Tale Heart, The Fall of the House of Usher, The Cask of Amontillado, The Black Cat, The Masque of the Red Death, The Pit and the Pendulum. Translated 2026-12-17, not yet revised against the English, see `docs/revision-poe-tales.md`.
 - [ ] The Invisible Man (Wells, Gutenberg #5230): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-invisible-man.md`).
+- [ ] Ward No. 6 (Chekhov, Garnett via Gutenberg #13409): drafted 2026-12-17 as a single story file (19 sections), fresh-session revision still owed (see `docs/revision-ward-no-6.md`).

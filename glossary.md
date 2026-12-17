@@ -1419,3 +1419,24 @@ Decision: boys address each other by first names; plain MSA narration with simpl
 
 Decision (The Invisible Man): file N is chapter N of the English text (28 chapters), file 29 is the Epilogue. Dialect speech (Hall, Wadgers, Marvel, the mariner) is rendered as plain, slightly clipped Modern Standard Arabic, not as a regional dialect. Dialogue in «...». Chapter titles are translated; inn names are translated (see above).
 
+
+## Ward No. 6 / العنبر رقم ٦ (Chekhov, 1892; Garnett translation, Gutenberg #13409)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ward No. 6 | العنبر رقم ٦ | the lodge for the insane; "lodge" = الجناح |
+| Andrey Yefimitch Ragin | أندريه يفيميتش راغين | the doctor |
+| Ivan Dmitritch Gromov ("Vanya") | إيفان ديمتريتش غروموف («فانيا») | patient with persecution mania |
+| Mihail Averyanitch | ميخائيل أفيريانيتش | the postmaster |
+| Yevgeny Fyodoritch Hobotov | يفغيني فيودوريتش خوبوتوف | the young doctor |
+| Sergey Sergeyitch | سيرغي سيرغيتش | the medical assistant |
+| Nikita / Moiseika / Daryushka | نيكيتا / مويسيكا / داريوشكا | porter / the Jewish patient / the doctor's cook |
+| Semyon Lazaritch | سيميون لازاريتش | the barber |
+| Masha | ماشا | the superintendent's daughter |
+| Zemstvo | الزيمستفو | district council, left transliterated |
+| Stanislav order / "Polar Star" | وسام ستانيسلاف / «النجم القطبي» | the ex-sorter's delusion |
+| Tyestov's / Iversky Madonna | مطعم تيستوف / العذراء الإيبيرية | Moscow |
+| Marcus Aurelius / Diogenes / the Stoics | ماركوس أوريليوس / ديوجين / الرواقيون | |
+| Pirogov / Pasteur / Koch | بيروغوف / باستور / كوخ | |
+
+Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا صاحب الفخامة»; Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
