@@ -1,9 +1,13 @@
-# Revision: The Challenge from Beyond (Lovecraft's section)
+# Revision: The Challenge from Beyond (all five sections)
 
-Status: drafted 2026-12-17. **A fresh-session revision against the English is still owed.**
+Status: all five sections translated 2026-12-17 as a five-chapter novel (`src/content/chapters/the-challenge-from-beyond/`); chapter 3 (Lovecraft) was drafted earlier and revised against the English in this pass. **A fresh-session revision of chapters 1, 2, 4 and 5 is still owed.**
 
-Scope: only Lovecraft's section (third of five) of the 1935 *Fantasy Magazine* round-robin story is translated. The sections by C. L. Moore, A. Merritt, R. E. Howard and F. B. Long are not translated, so the story file opens with a note summarising what comes before. The other four authors' sections would need their own rights check (Merritt d. 1943, Howard d. 1936, Moore d. 1987, Long d. 1994; Wikisource marks the whole as US public domain).
+Source: Wikisource ("The Challenge from Beyond (Moore, Merritt, Lovecraft, Howard, and Long)"), fetched as raw wikitext. The page says the source document is unknown, so this is not a verified period printing. Published in *Fantasy Magazine*, September 1935.
 
-Source: Wikisource ("The Challenge from Beyond (Moore, Merritt, Lovecraft, Howard, and Long)"); its page says the source document is unknown, so this is not a verified period printing.
+Rights: the page carries the `PD-US-no-renewal` tag (1935, not renewed). Not independently checked against the Copyright Office records.
 
-Weak spots: the Eltdown Shards exposition (cosmology and mind-exchange terms); the description of the worm-being at the end (check the rendering of "worm or centipede" (دودة عملاقة أو أم أربع وأربعين)).
+Sections: 1 C. L. Moore, 2 A. Merritt, 3 H. P. Lovecraft, 4 R. E. Howard, 5 F. B. Long. The Moore/Merritt boundary falls mid-paragraph in the Wikisource text ("... a challenge that would not let him sleep." / "He lay there, it seemed to him, for hours."); the Arabic splits at the same sentence.
+
+Chapter 3 changes in this pass: "ما قبل العصر الكربوني"; "مصنوعة" for "artificiality"; "القس" for Reverend; "وعمّرت" for "peopled"; the "only bad result" sentence recast; "وأبقت"; "إراديًّا"; "دهرًا"; several smoothing fixes.
+
+Weak spots: the Eltdown Shards exposition; "worm or centipede" (rendered "دودة عملاقة أو أم أربع وأربعين"); Howard's chapter uses the creature's name forms Tothe/Yukth/Yekub, transliterated as توته/يوكث/يكوب; the Howard section has a few ambiguous sentences about Campbell's "implanted" memories; Wikisource text has a few typos ("heiroglyphed") that were read as intended.

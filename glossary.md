@@ -2020,3 +2020,16 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Buddai | بوداي | |
 | Yiang-Li / Tsan-Chan / Nug-Soth / Khephnes | يانغ-لي / تسان-تشان / نوغ-سوث / خفنيس | |
 | S'gg'ha | س'غ'غا | |
+
+## The Challenge from Beyond / التحدّي من وراء الكون (Moore, Merritt, Lovecraft, Howard, Long, 1935)
+
+| English | العربية | Notes |
+|---|---|---|
+| George Campbell | جورج كامبل | geologist protagonist |
+| Eltdown Shards | شظايا إلتدون | |
+| Rev. Arthur Brooke Winters-Hall | القس آرثر بروك وينترز-هول | later "الدكتور وينترز-هول" |
+| Yekub | يكوب | the worm planet |
+| Tothe | توته | the worm whose body Campbell takes |
+| Yukth | يوكث | supreme lord of science |
+| the round red god | الإله الأحمر المستدير | |
+| worm or centipede | دودة أو أم أربع وأربعين | "ذو الأرجل الأربعين" for the creature as a person |
