@@ -82,6 +82,12 @@ dialog { color:var(--fg); background:var(--card); border:0; padding:0; font-fami
 dialog::backdrop { background:rgba(0,0,0,.45); }
 dialog.sheet { max-height:92vh; overflow:auto; margin:auto auto 0; width:min(100%,40rem); max-width:100%; border-radius:1.2rem 1.2rem 0 0; padding:1rem 1.25rem max(1.25rem, env(safe-area-inset-bottom)); box-shadow:0 -8px 30px #0003; }
 dialog.drawer { margin:0; inset-block:0; inset-inline-start:0; inset-inline-end:auto; height:100%; max-height:100%; width:min(86vw,22rem); padding:1rem 1.1rem; overflow:auto; border-radius:0; }
+/* Themed thin scrollbar for the filter sheet/sidebar and author list */
+dialog#filters, .author-list { scrollbar-width:thin; scrollbar-color:var(--line) transparent; }
+dialog#filters::-webkit-scrollbar, .author-list::-webkit-scrollbar { width:.5rem; }
+dialog#filters::-webkit-scrollbar-track, .author-list::-webkit-scrollbar-track { background:transparent; }
+dialog#filters::-webkit-scrollbar-thumb, .author-list::-webkit-scrollbar-thumb { background:var(--line); border-radius:999px; border:2px solid transparent; background-clip:padding-box; }
+dialog#filters::-webkit-scrollbar-thumb:hover, .author-list::-webkit-scrollbar-thumb:hover { background:var(--ctl); background-clip:padding-box; }
 .sheet-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:.75rem; font-size:1.05rem; }
 .sheet-head .close { background:none; border:0; color:var(--fg); font-size:1.6rem; line-height:1; min-width:2.5rem; min-height:2.5rem; cursor:pointer; }
 .set-row { margin:.9rem 0; font-size:.9rem; }
@@ -229,7 +235,7 @@ nav.pager a:hover { border-color:var(--acc); box-shadow:var(--shadow); }
   .library > dialog#filters { grid-column:1; grid-row:1 / span 8; position:sticky; top:1rem; }
   .library .cards { grid-template-columns:repeat(auto-fill, minmax(21rem, 1fr)); }
   /* Filters become a persistent sidebar; the sheet chrome is not needed */
-  dialog#filters, dialog#filters:not([open]) { display:block; position:sticky; width:auto; max-width:none; max-height:calc(100vh - 2rem); margin:0; border:1px solid var(--line); border-radius:1rem; background:var(--card); color:var(--fg); box-shadow:none; }
+  dialog#filters, dialog#filters:not([open]) { display:block; position:sticky; width:auto; max-width:none; max-height:calc(100vh - 2rem); margin:0; border:1px solid var(--line); border-radius:1rem; background:var(--card); color:var(--fg); box-shadow:none; scrollbar-gutter:stable; }
   dialog#filters .close, #open-filters, #sort-btn, #f-show { display:none; }
   dialog#filters::backdrop { display:none; }
   #form-chips, #genre-chips { display:none; }
