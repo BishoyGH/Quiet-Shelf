@@ -30,6 +30,18 @@ export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', '�
 export const books: Book[] = [
   {
     kind: 'story',
+    slug: 'the-monkeys-paw',
+    title: 'كفّ القرد',
+    original: "The Monkey's Paw",
+    author: 'و. و. جيكوبز',
+    authorOriginal: 'W. W. Jacobs',
+    year: '1902',
+    blurb: 'يُهدي جندي متقاعد صديقه كفّ قرد مجفَّفة تمنح صاحبها ثلاث أمنيات، ويحذّره من أن القدر لا يُخدع. فتتحقق الأمنية الأولى بثمن فادح، وتدفع الأم المفجوعة زوجها إلى الثانية.',
+    genres: ['رعب', 'غموض'],
+    color: '#4a3a2a',
+  },
+  {
+    kind: 'story',
     slug: 'the-queen-of-spades',
     title: 'ملكة البستوني',
     original: 'Пиковая дама / The Queen of Spades',
