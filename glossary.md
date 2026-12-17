@@ -1670,3 +1670,16 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | straitjacket | قميص المجانين |  |
 | brother of light | أخو النور |  |
 | rustic speech | Levantine-rural colloquial | only in Slater's quoted shouts |
+
+## البيت العالي الغريب في الضباب (The Strange High House in the Mist)
+
+| English | العربية | Notes |
+|---|---|---|
+| Thomas Olney | توماس أولني | |
+| Terrible Old Man | الرجل العجوز المخيف | |
+| Granny Orne | الجدة أورن | |
+| Father Neptune / The Causeway | الأب نبتون / الطريق المرصوف | rock formations |
+| Nodens | نودنس | Lord of the Great Abyss: سيد الهاوية العظمى |
+| Narragansett Bay / Bristol Highlands | خليج نارغانست / بريستول هايتس | |
+| Hooper's Pond | بركة هوبر | |
+| Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |

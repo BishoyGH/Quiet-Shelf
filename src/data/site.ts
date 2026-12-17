@@ -969,6 +969,18 @@ export const books: Book[] = [
     genres: ['رعب', 'أساطير'],
     color: '#3a3a5a',
   },
+  {
+    kind: 'story',
+    slug: 'the-strange-high-house-in-the-mist',
+    title: 'البيت العالي الغريب في الضباب',
+    original: 'The Strange High House in the Mist',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1931',
+    blurb: 'فيلسوف صيفي يتسلق الجرف الذي يعلو كينغزبورت ليزور البيت الغامض المعلّق في السماء، فلا يعود منه كما صعد.',
+    genres: ['غموض', 'أساطير'],
+    color: '#5a6a7a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
