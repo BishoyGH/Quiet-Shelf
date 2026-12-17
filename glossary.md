@@ -1905,3 +1905,11 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Huitzilopotchli / Mictlanteuctli | هويتزيلوبوتشتلي / ميكتلانتيكوتلي | |
 | Quetzalcoatl | كيتسالكواتل | |
 | «Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl» | «كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل» | chant, transliterated as in the story |
+## الأحلام في بيت الساحرة (The Dreams in the Witch House; Wikisource, Weird Tales July 1933)
+- Walter Gilman: والتر غيلمان؛ Frank Elwood: فرانك إلوود؛ Keziah Mason: كيزيا مايسون؛ Brown Jenkin: براون جنكين؛ Nahab: ناهب؛ the Black Man: «الرجل الأسود»
+- Joe Mazurewicz: جو مازوريفيتش؛ Dombrowski: دومبروفسكي؛ Paul Choynski: بول تشوينسكي؛ Desrochers: ديروشيه؛ Dr. Malkowski: الدكتور مالكوفسكي؛ Father Iwanicki: الأب إيفانيكي؛ St. Stanislaus': كنيسة القدّيس ستانيسلاف
+- Anastasia Wolejko / Ladislas: أناستازيا فوليكو / لاديسلاس؛ Mary Czanek: ماري تشانيك؛ Pete Stowacki: بيت ستوفاتسكي
+- Professor Upham: الأستاذ أوفام؛ Professor Ellery: الأستاذ إيلري؛ Dr. Waldron: الدكتور والدرون؛ Judge Hathorne: القاضي هاثورن
+- Walpurgis Night: ليلة والبورغيس؛ May Eve: ليلة أيار؛ Hallowmass: عيد جميع القدّيسين؛ Witch-House: بيت الساحرة؛ Azathoth: آزاثوث؛ Shub-Niggurath: شوب-نيغوراث
+- Meadow Hill: تلّة المرج؛ Hangman's Brook: جدول المشنقة؛ Orne's Gangway: ممرّ أورن؛ Court of Oyer and Terminer: محكمة التحقيق والفصل؛ Haverhill: هافرهيل
+- _Unaussprechlichen Kulten_ (von Junzt): «الطقوس اللامسمّاة»؛ Hydra / Argo Navis: الشجاع / السفينة
