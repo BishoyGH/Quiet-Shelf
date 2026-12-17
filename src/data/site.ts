@@ -1023,6 +1023,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-dreams-in-the-witch-house',
+    title: 'الأحلام في بيت الساحرة',
+    original: 'The Dreams in the Witch House',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1933',
+    blurb: 'طالب رياضيات في أركام يسكن حجرة ساحرة قديمة في عليّة ذات زوايا غريبة، فتأخذه أحلام الحمّى عبر أبعاد مجهولة إلى عجوز وكائن فروي صغير وليلة والبورغيس.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#3b2a4a',
+  },
+  {
+    kind: 'story',
     slug: 'the-white-ship',
     title: 'السفينة البيضاء',
     original: 'The White Ship',
