@@ -573,6 +573,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-signal-man',
+    title: 'عامل الإشارة',
+    original: 'The Signal-Man',
+    author: 'تشارلز ديكنز',
+    authorOriginal: 'Charles Dickens',
+    year: '1866',
+    blurb: 'عند فم نفق موحش على خط للسكك الحديدية، يحدّث عامل إشارة زائرًا عن شبح يظهر قبل كل كارثة ويصيح: «في الأسفل! انتبه!»',
+    genres: ['رعب', 'غموض'],
+    color: '#3f4a52',
+  },
+  {
+    kind: 'story',
     slug: 'the-nose',
     title: 'الأنف',
     original: 'The Nose',

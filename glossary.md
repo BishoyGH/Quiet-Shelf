@@ -1419,3 +1419,16 @@ Decision: boys address each other by first names; plain MSA narration with simpl
 
 Decision (The Invisible Man): file N is chapter N of the English text (28 chapters), file 29 is the Epilogue. Dialect speech (Hall, Wadgers, Marvel, the mariner) is rendered as plain, slightly clipped Modern Standard Arabic, not as a regional dialect. Dialogue in «...». Chapter titles are translated; inn names are translated (see above).
 
+
+## The Signal-Man / عامل الإشارة (Dickens, 1866; Gutenberg #1289, "Three Ghost Stories", 1894 Chapman and Hall text)
+
+| English | Arabic | Note |
+|---|---|---|
+| signal-man | عامل الإشارة | |
+| the Line | الخط | railway line |
+| Danger-light | ضوء الخطر | |
+| the cutting | الخندق | |
+| the Appearance / spectre | الشبح | |
+| "Halloa! Below there!" | «هيه! في الأسفل!» | |
+
+Decision: the narrator is a man; the signal-man addresses him «يا سيدي». Dialogue in «...». The illustration marker in the source is omitted.
