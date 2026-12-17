@@ -1151,6 +1151,20 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
 | Nevski Prospect | شارع نيفسكي | |
 | rouble / kopeck | روبل / كوبيك | |
+## Diary of a Madman / مذكرات مجنون (Gogol, Claud Field's "Memoirs of a Madman", Gutenberg #36238)
+
+| English | العربية | Notes |
+|---|---|---|
+| Poprishchin (Axanti / Aksenty Ivanovitch) | أكسنتي إيفانوفيتش بوبريشتشين | titular councillor = مستشار شرفي |
+| Mawra | ماورا | servant, a Finnish woman |
+| Meggy / Fidel | ميغي / فيديل | the dogs; Polkan = بولكان, Treasure = تريزور |
+| Sophie | صوفي | the director's daughter |
+| Teploff | تيبلوف | gentleman of the Household/chamberlain = حاجب البلاط |
+| Sverkoff | سفيركوف | |
+| Bean / Citizen / Carpenter Street, Cuckoo Bridge | شارع الفول / شارع المواطن / شارع النجّار / جسر الوقواق | |
+| Ferdinand VIII | فرديناند الثامن | |
+| Polignac | بوليناك | |
+
 ## The Nose / الأنف (Gogol, Claud Field's translation, Gutenberg #36238)
 
 | English | العربية | Notes |
@@ -1440,3 +1454,63 @@ Decision (The Invisible Man): file N is chapter N of the English text (28 chapte
 | Pirogov / Pasteur / Koch | بيروغوف / باستور / كوخ | |
 
 Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا صاحب الفخامة»; Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
+
+## The Legend of Sleepy Hollow / أسطورة سليبي هولو (Washington Irving, 1820; Gutenberg #41)
+
+| English | Arabic | Note |
+|---|---|---|
+| Sleepy Hollow | سليبي هولو | explained once as «الجوف النعسان» |
+| Tarry Town / Tappan Zee | تاري تاون / تابان زي | |
+| Ichabod Crane | إيكابود كرين | |
+| Katrina Van Tassel / Baltus (Balt) | كاترينا فان تاسل / بالتوس (بالت) | |
+| Brom Bones (Abraham Van Brunt) | بروم بونز | «بروم العظام» glossed once |
+| Hans Van Ripper | هانز فان ريبر | |
+| Gunpowder / Daredevil | بارود / المتهور | horses |
+| Headless Horseman / Galloping Hessian | الفارس بلا رأس / الهسّي الراكض | |
+| Major André | الرائد أندريه | |
+| Cotton Mather | كوتون ماذر | |
+| Diedrich Knickerbocker | ديدريش نيكربوكر | |
+## كفّ القرد / The Monkey's Paw (W. W. Jacobs, 1902; Gutenberg #12122)
+
+| English | Arabic | Note |
+|---|---|---|
+| Mr. / Mrs. White, Herbert White | السيد وايت، السيدة وايت، هربرت | |
+| Sergeant-Major Morris | الرقيب الأول موريس | |
+| Laburnam Villa | فيلا لابورنوم | |
+| "Maw and Meggins" | «ماو وميغنز» | Herbert's firm |
+| fakir | فقير هندي / الزاهد | |
+| talisman / paw | التميمة / الكفّ | |
+
+Decision: plain MSA, dialogue in «...»; the three sections are headed ١ ٢ ٣.
+## The Signal-Man / عامل الإشارة (Dickens, 1866; Gutenberg #1289, "Three Ghost Stories", 1894 Chapman and Hall text)
+
+| English | Arabic | Note |
+|---|---|---|
+| signal-man | عامل الإشارة | |
+| the Line | الخط | railway line |
+| Danger-light | ضوء الخطر | |
+| the cutting | الخندق | |
+| the Appearance / spectre | الشبح | |
+| "Halloa! Below there!" | «هيه! في الأسفل!» | |
+
+Decision: the narrator is a man; the signal-man addresses him «يا سيدي». Dialogue in «...». The illustration marker in the source is omitted.
+
+## السيّد والخادم / Master and Man (Tolstoy, 1895; Louise and Aylmer Maude, Gutenberg #986)
+
+| English | العربية | Notes |
+|---|---|---|
+| Vasili Andreevich Brekhunov | فاسيلي أندريفيتش بريخونوف | merchant; also أندريفيتش |
+| Nikita (Stepanych) | نيكيتا (ستيبانيتش) | labourer |
+| Martha | مارفا | Nikita's wife |
+| Mukhorty | موخورتي | the stallion |
+| Petrushka | بتروشكا | |
+| Isay | إيساي | horse-thief |
+| Taras | تاراس | the old host at Grishkino |
+| Grishkino / Goryachkin | غريشكينو / غوريتشكين | |
+| Karamyshevo / Molchanovka | كاراميشيفو / مولتشانوفكا | |
+| The Crosses (Kresty) | الصلبان | Vasili's village |
+| Paulson's primer | كتاب بولسون التعليمي | |
+| Second Guild merchant | تاجر من الدرجة الثانية | |
+| verst / sazheen / desyatin | فرست / ساجين / ديسياتين | |
+| St. Nicholas | القدّيس نيقولاوس | |
+
