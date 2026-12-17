@@ -27,6 +27,7 @@
 - [x] The Overcoat (Gogol, Field's "The Mantle", Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-overcoat.md`).
 - [x] The Nose (Gogol, Field, Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-nose.md`).
 - [x] Diary of a Madman (Gogol, Field's "Memoirs of a Madman", Gutenberg #36238) translated 2026-12-17, not yet revised against the English (`docs/revision-diary-of-a-madman.md`).
+- [x] The Signal-Man (Dickens, Gutenberg #1289) translated 2026-12-17, not yet revised against the English (`docs/revision-the-signal-man.md`).
 - [x] The Bet (Chekhov, Garnett via Gutenberg #1732) translated 2026-12-16, registered and built. Not yet revised against the English.
 - [x] Bezhin Meadow (Turgenev, Garnett "Byezhin Prairie" via Gutenberg #8597) translated 2026-12-16, registered and built. Not yet revised against the English.
 - [x] How Much Land Does a Man Need? (Tolstoy, Maude via Gutenberg #6157) translated 2026-12-16, registered. Not yet revised against the English.
@@ -39,3 +40,4 @@
 
 - [x] Poe tales (Gutenberg #2148): The Tell-Tale Heart, The Fall of the House of Usher, The Cask of Amontillado, The Black Cat, The Masque of the Red Death, The Pit and the Pendulum. Translated 2026-12-17, not yet revised against the English, see `docs/revision-poe-tales.md`.
 - [ ] The Invisible Man (Wells, Gutenberg #5230): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-invisible-man.md`).
+- [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).
