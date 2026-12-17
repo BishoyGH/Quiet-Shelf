@@ -1534,6 +1534,12 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | St. Nicholas | القدّيس نيقولاوس | |
 
 
+## الهامس في الظلام (The Whisperer in Darkness, Lovecraft, 1931)
+- Wilmarth: ويلمارث؛ Henry Wentworth Akeley: هنري وينتورث أكلي؛ Noyes: نويز؛ Walter Brown: والتر براون؛ Townshend: تاونزند؛ Brattleboro: براتلبورو؛ Dark Mountain: الجبل المظلم؛ Round Hill: التل المستدير
+- Outer Ones / Outside Beings: «الخارجيون»؛ Mi-Go: المي-غو؛ Yuggoth: يوغوث؛ Pluto: بلوتو؛ Shub-Niggurath: شوب-نيغوراث؛ Nyarlathotep: نيارلاثوتب؛ Tsathoggua: تساثوغوا؛ Hounds of Tindalos: كلاب تيندالوس
+- K'n-yan / Yoth / N'kai: ك'ن-يان / يوث / ن'كاي؛ Klarkash-Ton: كلاركاش-تون
+- Source: Wikisource transcription of Weird Tales, August 1931 (not on Gutenberg; PD, no renewal). Letters and telegrams are blockquotes. The telegram signed «AKELY» keeps the Latin misspelling in `<bdi dir="ltr">`.
+- Akeley's typed letters (ch. 5) and the "Akeley" of ch. 7 speak in a formal, slightly stiff register on purpose.
 ## ما يجلبه القمر (What the Moon Brings)
 
 | English | العربية | Notes |
@@ -1602,6 +1608,21 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
 
+## Lovecraft collaborations, batch A (Green Meadow, Crawling Chaos, Poetry and the Gods, Two Black Bottles)
+
+| English | العربية | Notes |
+|---|---|---|
+| Winifred V. Jackson | وينيفريد ف. جاكسون | co-credit on Green Meadow / Crawling Chaos; "Anna Helen Crofts" is her pen name on Poetry and the Gods |
+| Wilfred Blanch Talman | ويلفريد بلانش تالمان | co-author of Two Black Bottles |
+| Potowonket | بوتونكيت | Green Meadow frame |
+| Stethelos | ستيثيلوس | |
+| Teloe / Cytharion / Arinurian streams | تيلوي / سيثاريون / جداول أرينوريا | Crawling Chaos |
+| Marcia | مارسيا | Poetry and the Gods |
+| Daalbergen / Ramapo Mountains | دالبيرغن / جبال رامابو | |
+| Dominie Vanderhoof | القس فاندرهوف | Johannes Vanderhoof; narrator Hoffman = هوفمان |
+| Abel Foster | آبل فوستر | sexton |
+| Dominie Guilliam Slott | القس غيّوم سلوت | |
+| Mark Haines | مارك هينز | grocer; rustic speech = light Levantine-rural colloquial |
 ## The Man of Stone / رجل الحجر (Hazel Heald, revised by Lovecraft)
 
 | English | العربية | Notes |
@@ -1722,3 +1743,30 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | tryparsamide | التريبارساميد | |
 | Tsadogwa / Clulu | تسادوغوا / كلولو | |
 | Nevil Wayland-Hall | نيفيل وايلاند-هول | false name |
+
+## The Nameless City / المدينة التي لا اسم لها (Lovecraft; Wikisource, Weird Tales Nov 1938 reprint)
+
+| English | العربية | Notes |
+|---|---|---|
+| Memnon | ممنون | the singing statue |
+| Meroë | مروي | |
+| Chaldea | كلدان | |
+| Gauthier de Metz, "Image du Monde" | غوتييه دو ميتز، «صورة العالم» | |
+| Afrasiab / the Oxus | أفراسياب / جيحون | |
+| Lord Dunsany / Thomas Moore | اللورد دانساني / توماس مور | |
+| Abaddon | أبدّون | |
+| Alhazred's couplet | ليس بميتٍ ما استطاع أن يرقد إلى الأبد، / وفي الدهور الغريبة قد يموت الموت نفسه. | blockquote |
+## المقبرة (The Tomb)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jervas Dudley / Jervas Hyde | جيرفاس دادلي / جيرفاس هايد |  |
+| the Hydes | آل هايد |  |
+| Sir Geoffrey Hyde | السير جيفري هايد |  |
+| Squire Brewster | السيد برو ستر |  |
+| Goodman Simpson | المعلّم سيمبسون |  |
+| Hiram | هيرام |  |
+| Palinurus | بالينوروس |  |
+| Chesterfield / Rochester / Gay / Prior | تشسترفيلد / روتشستر / غاي / برايور |  |
+| Anacreon | أناكريون |  |
+| Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
