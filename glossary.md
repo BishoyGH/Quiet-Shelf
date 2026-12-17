@@ -1388,3 +1388,34 @@ Decision: boys address each other by first names; plain MSA narration with simpl
 | Ægipans | الإيجيبان | as in Medusa's Coil |
 | Ashley Street / Paul Street | شارع آشلي / شارع بول | |
 | Latin inscriptions | kept in Latin, Arabic gloss in parentheses | |
+
+## The Invisible Man / الرجل الخفي (H. G. Wells, 1897; Gutenberg #5230)
+
+| English | العربية | Notes |
+|---|---|---|
+| The Invisible Man | الرجل الخفي | |
+| Griffin | غريفين | |
+| Dr. Kemp | الدكتور كمب | |
+| Colonel Adye | الكولونيل أدي | |
+| Iping | إيبينغ | |
+| Mrs. Hall, Mr. Hall (Janny, George) | السيدة هول، السيد هول (جيني، جورج) | |
+| Millie | ميلّي | |
+| Teddy Henfrey | تيدي هنفري | |
+| Mr. Cuss | السيد كَس | |
+| Rev. Bunting | القسّ بانتنغ | |
+| Mr. Huxter, Sandy Wadgers, Fearenside | هاكستر، ساندي واجرز، فيرنسايد | |
+| Jaffers (constable) | جافرز | |
+| Thomas Marvel | توماس مارفل | |
+| Mr. Heelas, Wicksteed | هيلاس، ويكستيد | |
+| Bramblehurst / Port Stowe / Port Burdock | برامبلهيرست / بورت ستو / بورت بردوك | |
+| "Coach and Horses" | «العربة والجياد» | inn |
+| "Jolly Cricketers" | «لاعبو الكريكيت المرحون» | inn |
+| Omniums (the Emporium) | «أومنيومز» / المتجر الكبير | |
+| Great Portland Street, Oxford Street | شارع غريت بورتلاند، شارع أكسفورد | |
+| bandages / swathings | العصابات / اللفائف | |
+| Reign of Terror | عهد الرعب | |
+| refractive index | معامل الانكسار | |
+| tapetum | الطبقة العاكسة | |
+
+Decision (The Invisible Man): file N is chapter N of the English text (28 chapters), file 29 is the Epilogue. Dialect speech (Hall, Wadgers, Marvel, the mariner) is rendered as plain, slightly clipped Modern Standard Arabic, not as a regional dialect. Dialogue in «...». Chapter titles are translated; inn names are translated (see above).
+
