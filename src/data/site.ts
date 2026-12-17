@@ -525,6 +525,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'polaris',
+    title: 'النجم القطبي',
+    original: 'Polaris',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1920',
+    blurb: 'رجل يرى كل ليلة في حلمه مدينة رخامية تحت نجم لا يغيب، ويُكلَّف فيها بحراسة برجها من عدوّ زاحف، ثم يشكّ أيّ العالمين هو الحلم.',
+    genres: ['رعب', 'غموض'],
+    color: '#2a3447',
+  },
+  {
+    kind: 'story',
     slug: 'the-rats-in-the-walls',
     title: 'الجرذان في الجدران',
     original: 'The Rats in the Walls',
