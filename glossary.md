@@ -1590,6 +1590,14 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
 
+## نيارلاثوتب (Nyarlathotep, the prose poem)
+
+| English | العربية | Notes |
+|---|---|---|
+| Nyarlathotep | نيارلاثوتب | as in Rats in the Walls |
+| fellahin | الفلاحون |  |
+| crawling chaos | الفوضى الزاحفة |  |
+
 ## اللعنة التي حلّت بسارناث (The Doom That Came to Sarnath)
 
 | English | العربية | Notes |
