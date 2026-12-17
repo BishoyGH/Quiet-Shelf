@@ -1793,6 +1793,44 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Anacreon | أناكريون |  |
 | Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
 
+
+## Herbert West—Reanimator / هربرت ويست، مُعيد الحياة (Lovecraft; Wikisource, Home Brew 1922)
+
+| English | العربية | Notes |
+|---|---|---|
+| Herbert West | هربرت ويست | |
+| Dr. Allan Halsey | الدكتور ألان هالسي | dean |
+| Haeckel | هيكل | |
+| Christchurch Cemetery / potter's field | مقبرة كرايستشيرش / مقبرة الفقراء | |
+| Chapman farmhouse / Meadow Hill | بيت تشابمان الريفي / تلّ المرج | |
+| Sumner's Pond | بركة سمنر | |
+| Sefton Asylum | مصحة سيفتون | |
+| Bolton / Bolton Worsted Mills | بولتون / مصانع بولتون للصوف الممشَّط | |
+| Pond Street / Crane Street | شارع بوند / شارع كرين | |
+| Kid O'Brien / Buck Robinson | كيد أوبراين / باك روبنسون | prizefighters |
+| Robert Leavitt | روبرت ليفيت | |
+| St. Eloi | سانت إلوي | |
+| Major Sir Eric Moreland Clapham-Lee, D.S.O. | الرائد السير إريك مورلاند كلافام-لي | |
+| Lieut. Ronald Hill | الملازم رونالد هيل | |
+| Eblis | إبليس | "halls of Eblis" |
+| Elagabalus | إيلاغابالوس | |
+| Averills | آل أفريل | tomb |
+| Commercial House | «كومرشال هاوس» | bar |
+| "the negro" | الزنجي | offensive term; reader note on the story |
+## Out of the Aeons / من أعماق الدهور (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Cabot Museum of Archaeology | متحف كابوت للآثار | Boston |
+| Richard H. Johnson | ريتشارد هـ. جونسون | curator, narrator |
+| Wentworth Moore / William Minot | ونتورث مور / ويليام مينو | |
+| Weatherbee / Eridanus | ويذربي / إريدانوس | captain / ship |
+| von Junzt, Nameless Cults (Black Book) | فون يونتس، «الطوائف المجهولة» («الكتاب الأسود») | |
+| Mu / Naacal / K'naa / Yaddith-Gho | مو / الناكالية / كنا / يادّيث-غو | |
+| Ghatanothoa | غاتانوثوا | |
+| T'yog / Imash-Mo / King Thabon | تيوغ / إيماش-مو / الملك ثابون | |
+| Nagob | ناغوب | |
+| Etienne-Laurent de Marigny | إتيان-لوران دو مارينيي | |
 ## Lovecraft collaborations, batch B (Sorcery of Aphlar, Four O'Clock, Till A' the Seas, Tree on the Hill)
 
 | English | العربية | Notes |
@@ -1851,3 +1889,55 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 - Ermengarde: إرمنغارد؛ Hiram Stubbs: هايرام ستَبز؛ Jack Manly: جاك مانلي
 - Alfred Trever: ألفريد تريفر؛ Galpin: غالبين؛ Sheehan: سيهان
 - Abdul Reis el Drogman: عبد الريس الدرغمان؛ Khephren: خفرع؛ Nitokris: نيتوكريس
+
+## Lovecraft collaborations, batch C (Disinterment, Loved Dead, Ghost-Eater)
+
+| English | العربية | Notes |
+|---|---|---|
+| C. M. Eddy Jr. | سي. إم. إيدي الابن | author of Loved Dead / Ghost-Eater, revised by Lovecraft |
+| Marshall Andrews / Simes | مارشال أندروز / سيمز | Disinterment (the narrator is unnamed) |
+| Hampdon | هامبدون | town in The Disinterment (cf. Hampden in Tree on the Hill) |
+| Fenham / Bayboro / Gresham | فنهام / بايبورو / غريشام | Loved Dead |
+| Mayfair / Glendale / Potowisset | ميفير / غلينديل / بوتوويسيت | Ghost-Eater (Maine) |
+| Vasili Oukranikov | فاسيلي أوكرانيكوف | the werewolf |
+| Count Feodor Tehernevsky | الكونت فيودور تشيرنيفسكي | |
+## The Electric Executioner / المُعدِم الكهربائي (Adolphe de Castro, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Adolphe de Castro | أدولف دي كاسترو | co-author |
+| Tlaxcala Mining Company | شركة تلاشكالا للتعدين | |
+| Arthur Feldon / McComb / Jackson | آرثر فيلدون / ماكوم / جاكسون | |
+| Querétaro / Torreón / El Paso | كيريتارو / توريون / إل باسو | |
+| Sierra de Malinche | سييرا مالينتشي | |
+| Huitzilopotchli / Mictlanteuctli | هويتزيلوبوتشتلي / ميكتلانتيكوتلي | |
+| Quetzalcoatl | كيتسالكواتل | |
+| «Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl» | «كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل» | chant, transliterated as in the story |
+## الأحلام في بيت الساحرة (The Dreams in the Witch House; Wikisource, Weird Tales July 1933)
+- Walter Gilman: والتر غيلمان؛ Frank Elwood: فرانك إلوود؛ Keziah Mason: كيزيا مايسون؛ Brown Jenkin: براون جنكين؛ Nahab: ناهب؛ the Black Man: «الرجل الأسود»
+- Joe Mazurewicz: جو مازوريفيتش؛ Dombrowski: دومبروفسكي؛ Paul Choynski: بول تشوينسكي؛ Desrochers: ديروشيه؛ Dr. Malkowski: الدكتور مالكوفسكي؛ Father Iwanicki: الأب إيفانيكي؛ St. Stanislaus': كنيسة القدّيس ستانيسلاف
+- Anastasia Wolejko / Ladislas: أناستازيا فوليكو / لاديسلاس؛ Mary Czanek: ماري تشانيك؛ Pete Stowacki: بيت ستوفاتسكي
+- Professor Upham: الأستاذ أوفام؛ Professor Ellery: الأستاذ إيلري؛ Dr. Waldron: الدكتور والدرون؛ Judge Hathorne: القاضي هاثورن
+- Walpurgis Night: ليلة والبورغيس؛ May Eve: ليلة أيار؛ Hallowmass: عيد جميع القدّيسين؛ Witch-House: بيت الساحرة؛ Azathoth: آزاثوث؛ Shub-Niggurath: شوب-نيغوراث
+- Meadow Hill: تلّة المرج؛ Hangman's Brook: جدول المشنقة؛ Orne's Gangway: ممرّ أورن؛ Court of Oyer and Terminer: محكمة التحقيق والفصل؛ Haverhill: هافرهيل
+- _Unaussprechlichen Kulten_ (von Junzt): «الطقوس اللامسمّاة»؛ Hydra / Argo Navis: الشجاع / السفينة
+
+## الظل الخارج من الزمن (The Shadow Out of Time, Lovecraft, 1936; text from hplovecraft.com)
+
+| English | Arabic | Note |
+|---|---|---|
+| Nathaniel Wingate Peaslee / Wingate | ناثانيال وينغيت بيزلي / وينغيت | |
+| Haverhill / Crane Street / Boardman Street | هافرهيل / شارع كرين / شارع بوردمان | |
+| Alice Keezar | أليس كيزار | |
+| the Great Race (of Yith) | الجنس العظيم (ييث) | the cone-shaped beings |
+| Eltdown Shards | شظايا إلتداون | |
+| the Elder Things (polypous) | الغابرون | not الأقدمون, which is the star-headed Old Ones of Mountains of Madness |
+| the Old Ones (star-headed) | الأقدمون | as in Mountains of Madness |
+| Pnakotic Manuscripts | المخطوطات البناكوتية | |
+| Cultes des Goules / De Vermis Mysteriis / Unaussprechlichen Kulten | طقوس الغيلان / أسرار الدود / عن الطقوس التي لا تُذكر | titles rendered |
+| Pilbarra / Perth / Great Sandy Desert | بيلبارا / برث / صحراء الرمال الكبرى | |
+| Mackenzie / Boyle / Tupper | ماكنزي / بويل / تبّر | |
+| Dyer / Freeborn / Ashley | دايير / فريبورن / آشلي | |
+| Buddai | بوداي | |
+| Yiang-Li / Tsan-Chan / Nug-Soth / Khephnes | يانغ-لي / تسان-تشان / نوغ-سوث / خفنيس | |
+| S'gg'ha | س'غ'غا | |
