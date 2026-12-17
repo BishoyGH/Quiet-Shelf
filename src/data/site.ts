@@ -1304,6 +1304,19 @@ export const books: Book[] = [
     genres: ['أساطير', 'غموض'],
     color: '#34405e',
   },
+  {
+    kind: 'story',
+    slug: 'the-electric-executioner',
+    title: 'المُعدِم الكهربائي',
+    original: 'The Electric Executioner',
+    author: 'أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت',
+    authors: ['أدولف دي كاسترو', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Adolphe de Castro, revised by H. P. Lovecraft',
+    year: '1930',
+    blurb: 'مدقّق حسابات يطارد موظفًا هاربًا في المكسيك عام ١٨٨٩، فيجد نفسه ليلة كاملة في مقصورة قطار مع مخترع مجنون يريد أن يجرّب عليه كرسيه الكهربائي.',
+    genres: ['رعب'],
+    color: '#4a3f2a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

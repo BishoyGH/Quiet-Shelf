@@ -1857,3 +1857,16 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Marblehead / Providence / Newport / Concord / Portsmouth / Gloucester / Truro | ماربلهد / بروفيدنس / نيوبورت / كونكورد / بورتسموث / غلوستر / ترورو | |
 | Richard Upton Pickman (as ghoul) | ريتشارد أبتون بيكمان | the ghoul = الغول |
 | Nodens | نودنس | aligned with The Strange High House; Pan ch. 8 uses نودنز |
+
+## The Electric Executioner / المُعدِم الكهربائي (Adolphe de Castro, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Adolphe de Castro | أدولف دي كاسترو | co-author |
+| Tlaxcala Mining Company | شركة تلاشكالا للتعدين | |
+| Arthur Feldon / McComb / Jackson | آرثر فيلدون / ماكوم / جاكسون | |
+| Querétaro / Torreón / El Paso | كيريتارو / توريون / إل باسو | |
+| Sierra de Malinche | سييرا مالينتشي | |
+| Huitzilopotchli / Mictlanteuctli | هويتزيلوبوتشتلي / ميكتلانتيكوتلي | |
+| Quetzalcoatl | كيتسالكواتل | |
+| «Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl» | «كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل» | chant, transliterated as in the story |
