@@ -1151,6 +1151,23 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Katinka Bridge / Obuchoff Bridge | جسر كالينكين / جسر أوبوخوف | |
 | Nevski Prospect | شارع نيفسكي | |
 | rouble / kopeck | روبل / كوبيك | |
+## The Nose / الأنف (Gogol, Claud Field's translation, Gutenberg #36238)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Jakovlevitch | إيفان ياكوفليفيتش | the barber |
+| Prasskovna Ossipovna | براسكوفيا أوسيبوفنا | his wife |
+| Kovaloff (Platon) | كوفاليوف (بلاتون) | "committee-man" = عضو اللجنة, calls himself "Major" = الرائد |
+| state-councillor / Privy Councillor | مستشار دولة / مستشار سرّي | the nose's rank |
+| Madame Podtotchina (Alexandra) | السيدة بودتوتشينا (ألكسندرا) | colonel's wife |
+| Madame Tchektyriev | السيدة تشختيريف | |
+| Iarygin / Potantchikoff | ياريغين / بوتانتشيكوف | |
+| Ascension Avenue / Isaac Bridge | شارع الصعود / جسر إسحاق | |
+| Neffsky Avenue | شارع نيفسكي | as in other works |
+| Sadovaia / Koniouchennaia / Tauris Gardens | ساداوايا / كونيوشنايا / حدائق تافريدا | |
+| Northern Bee | «النحلة الشمالية» | newspaper |
+| droshky | درشكي | |
+
 ## Through the Gates of the Silver Key / عبر بوابات المفتاح الفضي (Lovecraft & Price)
 
 | English | العربية | Notes |
@@ -1314,3 +1331,60 @@ Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are
 | Toledo | طليطلة | |
 
 Decision (Poe): source is Gutenberg #2148 (Works of Poe, vol. 2), stories only; the Silence fable that follows Usher in that text is not translated. Dialogue in «...». Verse is `>` block-quote lines.
+## Bezhin Meadow / مرج بيجين (Turgenev, 1851; Garnett, "Byezhin Prairie", Gutenberg #8597)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Turgenev | إيفان تورغينيف | author |
+| Byezhin Prairie / Bezhin Meadow | مرج بيجين | title |
+| Fedya / Pavlusha (Pavel) / Ilyusha / Kostya / Vanya | فيديا / بافلوشا (بافل) / إليوشا / كوستيا / فانيا | the five boys |
+| Dianka | ديانكا | narrator's dog |
+| domovoy | الدوموفوي | house spirit, kept transliterated |
+| russalka | روسالكا (ج. روسالكات) | |
+| wood-spirit / water-spirit | عفريت الغابة / عفريت الماء | leshy / vodyanoy |
+| Trishka | تريشكا | Antichrist figure (author's note kept) |
+| Gavrila / Yermil / Trofimitch / Ulyana / Akim / Akulina / Vasya / Feklista | غافريلا / يرميل / تروفيمتش / أوليانا / أكيم / أكولينا / فاسيا / فيكليستا | |
+| Tchern / Tula | تشيرن / تولا | |
+
+Decision: boys address each other by first names; plain MSA narration with simple speech for dialogue; author's footnotes inline as [ملاحظة المؤلف: …].
+## كم من الأرض يحتاج الإنسان؟ / How Much Land Does a Man Need? (Tolstoy, 1886; Aylmer Maude, Gutenberg #6157)
+
+| English | العربية | Notes |
+|---|---|---|
+| Pahom | باخوم | peasant |
+| Simon | سيمون | neighbour accused of the theft |
+| Bashkirs | البشكير | |
+| kumiss | الكُمِيس | fermented mare's milk |
+| shikhan | شيخان | Bashkir word for the hillock |
+| Commune | الجماعة | village commune; its elder = كبير القرية |
+| the Evil One / the Devil | الشرير / الشيطان | |
+| acre / mile / yard | فدّان / ميل / ياردة | Maude's round figures kept |
+| rouble | روبل | |
+| Volga / Samara | الفولغا / سامارا | |
+
+## The Great God Pan / الإله العظيم بان (Arthur Machen, 1894; Gutenberg #389)
+
+| English | العربية | Notes |
+|---|---|---|
+| Pan | بان | |
+| Dr. Raymond | الدكتور رايموند | |
+| Clarke | كلارك | "Memoirs to prove the Existence of the Devil" = «مذكرات لإثبات وجود الشيطان» |
+| Mary | ماري | |
+| Helen Vaughan / Helen V. | هيلين فون | also Mrs. Herbert (السيدة هربرت), Mrs. Beaumont (السيدة بومونت), Miss Raymond (الآنسة رايموند) |
+| Charles Herbert | تشارلز هربرت | |
+| Villiers | فيليرز | |
+| Austin | أوستن | |
+| Dr. Phillips | الدكتور فيليبس | |
+| Rachel M. | رايتشل م. | |
+| Trevor W. | تريفور و. | |
+| Arthur Meyrick | آرثر ميريك | painter |
+| Lord Argentine (Charles Aubernon) | اللورد أرجنتين (تشارلز أوبرنون) | |
+| Lord Swanleigh, Collier-Stuart, Herries, Crashaw | اللورد سوانلي، كولير-ستيوارت، هيريس، كراشو | the suicides |
+| Dr. Matheson | الدكتور ماثيسون | |
+| Dr. Harding | الدكتور هاردينغ | Buenos Ayres |
+| Caermaen | كايرمان | |
+| Nodens | نودنز | "God of the Deeps" = إله الأعماق |
+| Flavius Senilis | فلافيوس سينيليس | |
+| Ægipans | الإيجيبان | as in Medusa's Coil |
+| Ashley Street / Paul Street | شارع آشلي / شارع بول | |
+| Latin inscriptions | kept in Latin, Arabic gloss in parentheses | |

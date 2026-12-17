@@ -1,7 +1,7 @@
 # Before launch
 - [ ] Confirm whether Egypt's Article 183 licence applies
 - [ ] Choose CC0 or CC BY for translations and update footer + LICENSE-TRANSLATIONS.md
-- [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`; The Phantom of the Opera: drafted 2026-12-16, mechanical checks only, fresh-session revision owed, see `docs/revision-the-phantom-of-the-opera.md`)
+- [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`; The Phantom of the Opera: drafted 2026-12-16, mechanical checks only, fresh-session revision owed, see `docs/revision-the-phantom-of-the-opera.md`; The Great God Pan: drafted 2026-12-17, fresh-session revision owed, see `docs/revision-the-great-god-pan.md`)
 - [x] Sample book removed
 - [ ] Set `site` in astro.config.mjs to the workers.dev URL
 - [ ] Deploy manually: `npm run build && npx wrangler deploy`
@@ -25,7 +25,10 @@
 - [x] The Death of Ivan Ilyich translated 2026-12-16 (Gutenberg #79990), not yet revised against the English.
 - [ ] White Nights (Dostoevsky, Garnett translation, Gutenberg #36034) translated 2026-12-16, not yet revised against the English (`docs/revision-white-nights.md`).
 - [x] The Overcoat (Gogol, Field's "The Mantle", Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-overcoat.md`).
+- [x] The Nose (Gogol, Field, Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-nose.md`).
 - [x] The Bet (Chekhov, Garnett via Gutenberg #1732) translated 2026-12-16, registered and built. Not yet revised against the English.
+- [x] Bezhin Meadow (Turgenev, Garnett "Byezhin Prairie" via Gutenberg #8597) translated 2026-12-16, registered and built. Not yet revised against the English.
+- [x] How Much Land Does a Man Need? (Tolstoy, Maude via Gutenberg #6157) translated 2026-12-16, registered. Not yet revised against the English.
 - [x] The Lady with the Dog (Chekhov, Garnett #13415) translated in full, registered (2026-12-16). Not yet revised against the English, see `docs/revision-the-lady-with-the-dog.md`.
 
 
