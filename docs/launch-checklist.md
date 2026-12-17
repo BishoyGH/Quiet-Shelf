@@ -52,3 +52,4 @@
 - [ ] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-unnamable.md`).
 - [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
 - [ ] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-nameless-city.md`).
+- [ ] Herbert West—Reanimator (Lovecraft, Wikisource Home Brew 1922, six parts): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-herbert-west-reanimator.md`).
