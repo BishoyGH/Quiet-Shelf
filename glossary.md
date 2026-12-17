@@ -1534,3 +1534,13 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Sona-Nyl | سونا-نيل | |
 | Tharp | ثارب | |
 | Cathuria / Narg / Dorieb / Camorin | كاثوريا / نارغ / دوريب / كامورين | |
+
+## هيبنوس (Hypnos)
+
+| English | العربية | Notes |
+|---|---|---|
+| Hypnos | هيبنوس | god of sleep; the signature ΥΠΝΟΣ kept in Greek letters |
+| Corona Borealis | الإكليل الشمالي | |
+| Pentelicus | بنتيليكوس | marble |
+| Kent | كنت | |
+| memory-face | وجه الذاكرة | |
