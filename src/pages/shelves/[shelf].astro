@@ -1,0 +1,62 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getShelves } from '../../data/works';
+import { hoursLabel, chapLabel, formLabel } from '../../data/labels';
+export async function getStaticPaths() {
+  const list = await getShelves();
+  return list.map((x) => ({ params: { shelf: x.shelf.slug }, props: x }));
+}
+const { shelf, works, minutes } = Astro.props;
+---
+<Base title={shelf.title} description={shelf.blurb}>
+  <p class="meta"><a href="/shelves/">← الأرفف</a></p>
+  <h1>{shelf.title}</h1>
+  <p>{shelf.blurb}</p>
+  <p class="meta">{works.length} عملًا · {hoursLabel(minutes)}</p>
+  <div id="shelf-progress" class="book-progress" hidden data-chapters={JSON.stringify(works.map((w) => w.chapters))} data-urls={JSON.stringify(works.map((w) => w.url))} data-titles={JSON.stringify(works.map((w) => w.title))}>
+    <div class="cprog"><i id="sp-bar"></i></div>
+    <p class="meta" id="sp-text"></p>
+    <a class="btn" id="sp-continue" href="#"></a>
+  </div>
+  <ul class="cards">
+    {works.map((w) => (
+      <li class="wcard" data-chapters={JSON.stringify(w.chapters)}>
+        <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span><em>{w.author}</em></a>
+        <div class="cbody">
+          <a class="ctitle" href={w.url}>{w.title}</a>
+          <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : formLabel[w.kind] + ' · ' + chapLabel(w.chapters.length)} · {hoursLabel(w.minutes)}</div>
+          <div class="tags">{w.genres.map((g) => <span class="tag">{g}</span>)}</div>
+          <div class="meta cstate"></div>
+        </div>
+      </li>
+    ))}
+  </ul>
+  <script is:inline>
+    (function () {
+      var read = {}; try { read = JSON.parse(localStorage.getItem('qs-read') || '{}'); } catch (e) {}
+      var box = document.getElementById('shelf-progress');
+      var chs = JSON.parse(box.dataset.chapters), urls = JSON.parse(box.dataset.urls), titles = JSON.parse(box.dataset.titles);
+      var done = chs.map(function (c) { return c.every(function (u) { return read[u]; }); });
+      var started = chs.map(function (c) { return c.some(function (u) { try { return read[u] || parseFloat(localStorage.getItem('qs-pos:' + u)) > 0.01; } catch (e) { return false; } }); });
+      document.querySelectorAll('.wcard').forEach(function (li, i) {
+        if (done[i]) li.querySelector('.cstate').textContent = '✓ أنهيتَه';
+        else if (started[i]) li.querySelector('.cstate').textContent = 'بدأتَ القراءة';
+      });
+      var n = done.filter(Boolean).length, any = n > 0 || started.some(Boolean);
+      var next = done.indexOf(false);
+      // Resume the work the reader was last in, if it is on this shelf and unfinished.
+      var last = null; try { last = JSON.parse(localStorage.getItem('qs-last') || 'null'); } catch (e) {}
+      var li = last ? chs.findIndex(function (c) { return c.indexOf(last.url) >= 0; }) : -1;
+      var idx = next, href = next >= 0 ? urls[next] : '';
+      if (li >= 0 && !done[li]) { idx = li; href = last.url; }
+      box.hidden = false;
+      document.getElementById('sp-bar').style.width = Math.round(n / urls.length * 100) + '%';
+      var a = document.getElementById('sp-continue');
+      if (idx < 0) { document.getElementById('sp-text').textContent = '✓ أنهيتَ هذا الرف'; a.textContent = 'اقرأ من البداية'; a.href = urls[0]; }
+      else {
+        document.getElementById('sp-text').textContent = any ? 'أنهيتَ ' + n + ' من ' + urls.length + ' أعمال' : 'لم تبدأ بعد';
+        a.textContent = (any ? 'تابع: ' : 'ابدأ بـ ') + titles[idx]; a.href = href;
+      }
+    })();
+  </script>
+</Base>

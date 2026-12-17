@@ -27,6 +27,8 @@ A work exists in two places that must agree on the slug:
 
 A work's added date (library sort) is derived at build time from the first git commit of its text files (`src/data/added.ts`); there is no field to maintain. Needs full git history on the build host.
 
+Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
+
 Frontmatter schemas are in `src/content.config.ts` (chapters need `title` and `order`; `note` is an optional reader warning). The home page hides a `site.ts` entry that has no text, but the story and chapter routes assume every text file has a `site.ts` entry.
 
 ### Client side

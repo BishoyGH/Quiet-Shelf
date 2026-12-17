@@ -1718,3 +1718,46 @@ export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
 export const isMultiChapter = (w: { kind: WorkKind }) => w.kind !== 'story';
 
 export const authorsOf = (b: Book): string[] => b.authors ?? [b.author];
+
+// ---- Shelves: curated collections of works. Membership is computed from `match`, so a new
+// translation joins a shelf automatically (by author or genre). `slugs` hand-picks extra works.
+// Not to be confused with kind: 'collection' (a single work that is a story collection).
+export interface Shelf {
+  slug: string;
+  title: string;
+  blurb: string;
+  color: string;
+  match: { authors?: string[]; genres?: string[]; slugs?: string[] };
+}
+
+export const shelves: Shelf[] = [
+  {
+    slug: 'lovecraft',
+    title: 'عالم لافكرافت',
+    blurb: 'قصص الرعب الكوني لهـ. ف. لافكرافت، وما كتبه بالتعاون مع غيره أو نقّحه لهم.',
+    color: '#2f3a35',
+    match: { authors: ['هـ. ف. لافكرافت'] },
+  },
+  {
+    slug: 'russian-literature',
+    title: 'الأدب الروسي',
+    blurb: 'قصص وروايات قصيرة لتشيخوف وتولستوي وغوغول وتورغينيف ودوستويفسكي وبوشكين.',
+    color: '#4a3a2a',
+    match: { authors: ['أنطون تشيخوف', 'ليف تولستوي', 'نيقولاي غوغول', 'إيفان تورغينيف', 'فيودور دوستويفسكي', 'ألكسندر بوشكين'] },
+  },
+  {
+    slug: 'gothic-horror',
+    title: 'الرعب القوطي',
+    blurb: 'قلاع وأشباح ومصاصو دماء وأسرار قديمة، من كلاسيكيات الأدب القوطي.',
+    color: '#3a2f4a',
+    match: { genres: ['قوطي'] },
+  },
+];
+
+export const inShelf = (s: Shelf, b: Book): boolean =>
+  !!s.match.slugs?.includes(b.slug) ||
+  !!s.match.authors?.some((a) => authorsOf(b).includes(a)) ||
+  !!s.match.genres?.some((g) => b.genres.includes(g));
+
+export const worksOf = (s: Shelf): Book[] => books.filter((b) => inShelf(s, b));
+export const shelvesOf = (b: Book): Shelf[] => shelves.filter((s) => inShelf(s, b));

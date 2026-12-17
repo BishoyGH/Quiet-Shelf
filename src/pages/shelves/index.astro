@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getShelves } from '../../data/works';
+import { hoursLabel } from '../../data/labels';
+const list = await getShelves();
+---
+<Base title="الأرفف" description="مجموعات منتقاة من الأعمال: حسب المؤلف أو الأدب أو النوع.">
+  <h1>الأرفف</h1>
+  <p class="meta">مجموعات منتقاة من أعمال المكتبة. تُضاف إليها الأعمال الجديدة تلقائيًّا.</p>
+  <ul class="shelf-grid">
+    {list.map(({ shelf, works, minutes }) => (
+      <li>
+        <a class="shelf-card" href={`/shelves/${shelf.slug}/`} style={`--c:${shelf.color}`}>
+          <span class="mosaic" aria-hidden="true">{works.slice(0, 4).map((w) => <i style={`background:${w.color}`}></i>)}</span>
+          <b>{shelf.title}</b>
+          <span class="meta">{shelf.blurb}</span>
+          <span class="meta">{works.length} عملًا · {hoursLabel(minutes)}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

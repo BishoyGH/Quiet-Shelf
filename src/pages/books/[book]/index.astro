@@ -1,12 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { books, isMultiChapter } from '../../../data/site';
+import { books, isMultiChapter, shelvesOf, worksOf } from '../../../data/site';
 import SaveBook from '../../../components/SaveBook.astro';
 export function getStaticPaths() {
   return books.filter((b) => isMultiChapter(b)).map((b) => ({ params: { book: b.slug }, props: { b } }));
 }
 const { b } = Astro.props;
+const myShelves = shelvesOf(b).filter((s) => worksOf(s).length >= 2);
 const chapters = (await getCollection('chapters'))
   .filter((c) => c.id.startsWith(b.slug + '/'))
   .sort((x, y) => x.data.order - y.data.order);
@@ -18,7 +19,7 @@ const chapters = (await getCollection('chapters'))
       <h1>{b.title}</h1>
       <p class="meta">{b.author} · {b.year}</p>
       <p class="meta latin"><bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi></p>
-      <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}</div>
+      <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}{myShelves.map((s) => <a class="tag shelf-tag" href={`/shelves/${s.slug}/`}>{s.title}</a>)}</div>
     </div>
   </div>
   <p>{b.blurb}</p>
