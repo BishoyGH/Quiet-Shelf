@@ -1683,3 +1683,18 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Narragansett Bay / Bristol Highlands | خليج نارغانست / بريستول هايتس | |
 | Hooper's Pond | بركة هوبر | |
 | Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
+
+## المقبرة (The Tomb)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jervas Dudley / Jervas Hyde | جيرفاس دادلي / جيرفاس هايد |  |
+| the Hydes | آل هايد |  |
+| Sir Geoffrey Hyde | السير جيفري هايد |  |
+| Squire Brewster | السيد برو ستر |  |
+| Goodman Simpson | المعلّم سيمبسون |  |
+| Hiram | هيرام |  |
+| Palinurus | بالينوروس |  |
+| Chesterfield / Rochester / Gay / Prior | تشسترفيلد / روتشستر / غاي / برايور |  |
+| Anacreon | أناكريون |  |
+| Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
