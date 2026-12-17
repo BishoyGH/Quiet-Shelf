@@ -957,6 +957,9 @@ export const books: Book[] = [
     blurb: 'صديقان يتتبعان في جبال أديروندك تمثالين غريبين لكلب ورجل، فيجدان في كوخ مهجور يوميات ساحر غيور اختار لخصومه أبشع أنواع التحجّر.',
     genres: ['رعب'],
     color: '#4a4a46',
+  },
+  {
+    kind: 'story',
     slug: 'the-doom-that-came-to-sarnath',
     title: 'اللعنة التي حلّت بسارناث',
     original: 'The Doom That Came to Sarnath',
