@@ -381,6 +381,18 @@ export const books: Book[] = [
   },
   {
     kind: 'book',
+    slug: 'the-invisible-man',
+    title: 'الرجل الخفي',
+    original: 'The Invisible Man',
+    author: 'هـ. ج. ويلز',
+    authorOriginal: 'H. G. Wells',
+    year: '1897',
+    blurb: 'غريب ملفوف بالعصابات ونظارة زرقاء يصل إلى قرية إيبينغ في عاصفة ثلج، ويخفي تحت لفائفه سرًّا لا يخطر ببال أحد؛ ثم تتحول عزلة عالم غاضب إلى مطاردة تمتد من القرية إلى المدينة.',
+    genres: ['خيال علمي', 'رعب'],
+    color: '#3a4a5c',
+  },
+  {
+    kind: 'book',
     slug: 'the-king-in-yellow',
     title: 'الملك في الأصفر',
     original: 'The King in Yellow',
