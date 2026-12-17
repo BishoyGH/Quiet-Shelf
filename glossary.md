@@ -2129,6 +2129,19 @@ Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «�
 | Karen | كارين | The Red Shoes |
 | Cupid | كيوبيد | |
 
+## في جدران إيريكس (In the Walls of Eryx; Sterling & Lovecraft)
+| English | Arabic | Notes |
+|---|---|---|
+| Venus Crystal Co., Terra Nova | شركة بلّور الزهرة، تيرا نوفا | |
+| man-lizards | السحالي البشرية | |
+| Eryx / Erycinian Highland | إيريكس / المرتفع الإيريكسي | |
+| mirage-plant | نبتة السراب | |
+| record scroll | لفافة التسجيل | |
+| chlorate cubes | مكعبات الكلورات | |
+| akmans, skorahs, tukahs, ugrats, darohs | الأكمان، السكوراه، التوكاه، الأغرات، الداروه | |
+| farnoth-flies, sificlighs, efjeh-weeds | ذباب الفارنوث، السيفيكلي، أعشاب الإفجه | |
+| Stanfield, Dwight, Miller, Anderson | ستانفيلد، دوايت، ميلر، أندرسن | Markheim ماركهايم، Matsugawa ماتسوغاوا |
+
 ## المحيط الليلي / The Night Ocean (R. H. Barlow with Lovecraft, 1936; Wikisource)
 - Ellston Beach: شاطئ إلستون؛ Western Union: ويسترن يونيون؛ night ocean: المحيط الليلي؛ Phoebus: فيبوس.
 - Narrator: first-person painter (a mural design in a contest); prose is lyrical, long sentences kept.

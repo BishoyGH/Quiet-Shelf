@@ -70,3 +70,4 @@
 - [ ] The Dreams in the Witch House (Lovecraft, Wikisource Weird Tales 1933): drafted 2026-12-17 as a single story file (106 paragraphs), fresh-session revision still owed (see `docs/revision-the-dreams-in-the-witch-house.md`).
 - [ ] The Diary of Alonzo Typer (Lumley and Lovecraft; Weird Tales via Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-diary-of-alonzo-typer.md`).
 - [ ] Andersen's Fairy Tales (18 tales, 18 chapters; Gutenberg #1597, Paull 1872): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-andersens-fairy-tales.md`).
+- [ ] In the Walls of Eryx (Sterling and Lovecraft; Wikisource Weird Tales 1939): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-walls-of-eryx.md`).
