@@ -46,3 +46,4 @@
 - [ ] The Legend of Sleepy Hollow (Irving, Gutenberg #41): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-legend-of-sleepy-hollow.md`).
 - [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).
 - [ ] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-vault.md`).
+- [ ] Lovecraft collaborations batch A (The Green Meadow, The Crawling Chaos, Poetry and the Gods, Two Black Bottles; Wikisource period printings): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-a.md`).

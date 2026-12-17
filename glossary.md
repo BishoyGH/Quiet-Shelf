@@ -1589,3 +1589,19 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
+
+## Lovecraft collaborations, batch A (Green Meadow, Crawling Chaos, Poetry and the Gods, Two Black Bottles)
+
+| English | العربية | Notes |
+|---|---|---|
+| Winifred V. Jackson | وينيفريد ف. جاكسون | co-credit on Green Meadow / Crawling Chaos; "Anna Helen Crofts" is her pen name on Poetry and the Gods |
+| Wilfred Blanch Talman | ويلفريد بلانش تالمان | co-author of Two Black Bottles |
+| Potowonket | بوتونكيت | Green Meadow frame |
+| Stethelos | ستيثيلوس | |
+| Teloe / Cytharion / Arinurian streams | تيلوي / سيثاريون / جداول أرينوريا | Crawling Chaos |
+| Marcia | مارسيا | Poetry and the Gods |
+| Daalbergen / Ramapo Mountains | دالبيرغن / جبال رامابو | |
+| Dominie Vanderhoof | القس فاندرهوف | Johannes Vanderhoof; narrator Hoffman = هوفمان |
+| Abel Foster | آبل فوستر | sexton |
+| Dominie Guilliam Slott | القس غيّوم سلوت | |
+| Mark Haines | مارك هينز | grocer; rustic speech = light Levantine-rural colloquial |
