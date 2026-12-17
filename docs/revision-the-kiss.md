@@ -1,0 +1,11 @@
+# Revision report: القبلة (The Kiss)
+
+**Source:** Constance Garnett's English translation, Project Gutenberg #13413 ("The Party and Other Stories"). Translated from the English, not the Russian.
+
+**Status:** first draft, written in one session. A fresh-session revision against the English is still owed (see launch checklist).
+
+**Notes for the reviewer**
+- Check military terms (قاذف قنابل for "bombardier", المصدّ for "buffer", حصانا العمود for "shaft-horses").
+- "Setter" is rendered «الصائد»; "Rabbek, Grabbek, Labbek" is kept as wordplay.
+- Garnett's "Salrnanov" is kept as سالمانوف.
+- No illustrations in the source.

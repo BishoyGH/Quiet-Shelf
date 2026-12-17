@@ -1261,6 +1261,68 @@ Work-specific decisions: Russian names follow the Russian pronunciation with pat
 
 Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by first name + patronymic (ديمتري ديمتريتش); Anna calls Gurov by that form, he calls her آنّا. Four numbered sections (## ١–٤), as in the English.
 
+## Chekhov, six more stories (Garnett translation; Gutenberg #13416, #13413, #1883, #1944)
+
+Decision (all six): plain literary MSA, same conventions as the other Chekhov entries: first name + patronymic in address, «» for speech, “ ” for speech nested inside it. "Little Russians" = الروس الصغار (as Garnett). "Vyestnik Evropi" = «رسول أوروبا».
+
+### The Darling / الحبيبة (1898)
+
+| English | العربية | Notes |
+|---|---|---|
+| Olenka (Olga Semyonovna Plemyanniakov) | أولينكا (أولغا سيميونوفنا بليمانيكوف) | "the darling" = «الحبيبة», exclamation «يا حبيبتي!» |
+| Kukin / Ivan Petrovitch ("Vanitchka", "Vanka") | كوكين / إيفان بتروفيتش («فانيتشكا»، «فانكا») | theatre manager |
+| Vassily Andreitch Pustovalov ("Vassitchka") | فاسيلي أندريتش بوستوفالوف («فاسيتشكا») | timber merchant's manager |
+| Smirnin, Vladimir Platonitch ("Voloditchka") | سميرنين، فلاديمير بلاتونيتش («فولوديتشكا») | army vet |
+| Sasha / Sashenka | ساشا / ساشنكا | the vet's son |
+| Mavra / Briska | مافرا / بريسكا | cook / cat |
+| Tivoli | تيفولي | open-air theatre |
+| Mogilev district | منطقة موغيليف | |
+
+### The Kiss / القبلة (1887)
+
+| English | العربية | Notes |
+|---|---|---|
+| Myestetchki | ميستيتشكي | village |
+| Lieutenant-General von Rabbek | الفريق فون رابيك | "Rabbek, Grabbek, Labbek" kept as wordplay |
+| Ryabovitch | ريابوفيتش | |
+| Lobytko ("the setter") | لوبيتكو («الصائد») | |
+| Merzlyakov | ميرزلياكوف | |
+| Lebedetsky | ليبيديتسكي | battery commander |
+| Alexandra Yevgrafovna | ألكسندرا يفغرافوفنا | |
+| Madame Lopuhov / Vahter / Salrnanov | مدام لوبوخوف / فاختر / سالمانوف | |
+| Magar (the ass) | ماغار | |
+| Empress Eugénie | الإمبراطورة أوجيني | |
+| Plevna / Kovno | بليفنا / كوفنو | |
+| bombardier | قاذف قنابل | |
+
+### The Man in a Case / الرجل في الغلاف (1898), Gooseberries / عنب الثعلب (1898), About Love / عن الحب (1898)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Ivanovitch Tchimsha-Himalaisky | إيفان إيفانيتش تشيمشا-هيمالايسكي | vet; narrator of Gooseberries |
+| Burkin | بوركين | schoolmaster |
+| Mironositskoe / Sofino | ميرونوسيتسكوي / صوفينو | |
+| Prokofy / Mavra / Afanasy | بروكوفي / مافرا / أفاناسي | |
+| Byelikov | بيليكوف | "the man in a case"; case = غلاف |
+| Kovalenko, Mihail Savvitch ("Mihalik") / Varinka (Varvara Savvishna) | كوفالينكو، ميخائيل سافيتش («ميخاليك») / فارينكا (فارفارا سافيشنا) | |
+| "Anthropos!" | «أنثروبوس!» | |
+| _kabak_ / _shinki_ | كاباك / شينكي | Little Russian words, glossed in the text |
+| Nikolay Ivanovitch / Tchumbaroklov Waste, alias Himalaiskoe | نيكولاي إيفانيتش / أرض تشومباروكلوف الخراب، المسمّاة هيمالايسكوي | brother |
+| kantonist | كانتونيست | |
+| gooseberries | عنب الثعلب | |
+| Alehin, Pavel Konstantinovitch | أليخين، بافل كونستانتينوفيتش | |
+| Pelagea / Nikanor ("the Snout") | بيلاجيا / نيكانور («الخَطْم») | |
+| Luganovitch (Dmitry) / Anna Alexyevna | لوغانوفيتش (ديمتري) / آنّا أليكسييفنا | |
+
+### The Student / الطالب (1894)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ivan Velikopolsky | إيفان فيليكوبولسكي | |
+| Vasilisa / Lukerya | فاسيليسا / لوكيريا | the widows |
+| Twelve Gospels | الأناجيل الاثني عشر | Good Friday reading |
+| Rurik | روريك | |
+
 
 ## The Curse of Yig / لعنة ييغ (Zealia Brown Reed, revised by Lovecraft)
 
