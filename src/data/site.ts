@@ -1698,6 +1698,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#2a3a2f',
   },
+  {
+    kind: 'collection',
+    slug: 'andersens-fairy-tales',
+    title: 'حكايات أندرسن',
+    original: "Andersen's Fairy Tales",
+    author: 'هانس كريستيان أندرسن',
+    authorOriginal: 'H. C. Andersen',
+    year: '1872',
+    blurb: 'ثماني عشرة حكاية خيالية، من «ملكة الثلج» و«الحذاء الأحمر» إلى «بائعة الكبريت الصغيرة»، بقلم أشهر حكّائي الدنمارك.',
+    genres: ['حكايات شعبية', 'خيال'],
+    color: '#2f4150',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

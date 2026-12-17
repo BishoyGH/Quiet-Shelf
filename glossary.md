@@ -2106,3 +2106,25 @@ Title: Garnett's "grasshopper" (Russian *poprygunya*, a fidgety, flighty person)
 | Barnay | بارناي | actor |
 | Kineshmo | كينيشما | Volga town |
 | Trinity week | أسبوع العنصرة | |
+
+## Andersen's Fairy Tales / حكايات أندرسن (H. C. Andersen; Paull translation, 1872; Gutenberg #1597)
+
+Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «حضرتك», with a footnote. "Leap-Frog" is a toy and a contest of jumpers: rendered «ضفدع قفّاز» / «سباق القفز».
+
+| English | العربية | Notes |
+|---|---|---|
+| Kay, Gerda | كاي، غيردا | The Snow Queen |
+| The Snow Queen | ملكة الثلج | |
+| Councillor Knap | المستشار كناب | Shoes of Fortune |
+| Shoes of Fortune / galoshes | حذاء الحظ / كالوشات | |
+| Care | الهمّ | personified |
+| East Street | شارع الشرق | Copenhagen |
+| Frederickshafen, Fredericksburg | فريدريكسهافن، فريدريكسبرغ | |
+| Dryad | حورية الشجر | |
+| pewter soldier | جندي القصدير | |
+| Peter Schlemihl | بيتر شليميل | |
+| Tuk, Augusta | توك، أوغوستا | |
+| Kjoge, Prastoe, Soroe, Roeskilde, Corsor, Bordingborg | كيوغه، براستو، سورو، روسكيلده، كورسور، بوردينغبورغ | |
+| King Hroar, King Waldemar | الملك هرّوار، الملك فالدمار | |
+| Karen | كارين | The Red Shoes |
+| Cupid | كيوبيد | |
