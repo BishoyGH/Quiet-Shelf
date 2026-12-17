@@ -1623,3 +1623,15 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
 | cubit / stadia | ذراع / غلوة | |
 | chrysolite | زبرجد | |
+
+
+## The Hound / الكلب (Lovecraft; Wikisource, Weird Tales Feb 1924)
+
+| English | العربية | Notes |
+|---|---|---|
+| St. John | سانت جون | narrator's companion |
+| Baudelaire / Huysmans | بودلير / هويسمانس | |
+| Leng | لينغ | with Necronomicon entries |
+| the jade amulet | تعويذة اليشم | winged hound figure |
+| Victoria Embankment | رصيف فيكتوريا | London |
+| decadents / symbolists / pre-Raphaelites | المنحلّون / الرمزيون / ما قبل الرفائيلية | |

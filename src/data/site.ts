@@ -152,6 +152,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-hound',
+    title: 'الكلب',
+    original: 'The Hound',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1924',
+    blurb: 'صديقان ضجرا من الحياة ينبشان القبور لإشباع ولعهما بالرعب، فتتبعهما من مقبرة هولندية تعويذة مسروقة وعواء كلب لا يراه أحد.',
+    genres: ['رعب', 'قوطي'],
+    color: '#2f3a2c',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',

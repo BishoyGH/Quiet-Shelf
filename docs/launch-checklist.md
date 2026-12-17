@@ -47,3 +47,4 @@
 - [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).
 - [ ] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-vault.md`).
 - [ ] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-unnamable.md`).
+- [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
