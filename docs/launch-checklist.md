@@ -1,7 +1,7 @@
 # Before launch
 - [ ] Confirm whether Egypt's Article 183 licence applies
 - [ ] Choose CC0 or CC BY for translations and update footer + LICENSE-TRANSLATIONS.md
-- [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`)
+- [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`; The Phantom of the Opera: drafted 2026-12-16, mechanical checks only, fresh-session revision owed, see `docs/revision-the-phantom-of-the-opera.md`; The Great God Pan: drafted 2026-12-17, fresh-session revision owed, see `docs/revision-the-great-god-pan.md`)
 - [x] Sample book removed
 - [ ] Set `site` in astro.config.mjs to the workers.dev URL
 - [ ] Deploy manually: `npm run build && npx wrangler deploy`
@@ -15,4 +15,33 @@
 - [x] The Thing on the Door-step, The Lurking Fear and The Dunwich Horror translated in full with illustrations, registered and built (2026-12-09). Not yet revised against the English.
 - [x] The Shadow over Innsmouth translated in full with its illustration, registered and built (2026-12-09). Not yet revised against the English.
 - [x] At the Mountains of Madness translated in full (12 parts, six illustrations), registered and built (2026-12-09). Not yet revised against the English.
-- [ ] Still to translate from Gutenberg: The Horror at Red Hook. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
+- [x] Medusa's Coil translated 2026-12-16 (Gutenberg #70899, Weird Tales Jan 1939), not yet revised against the English.
+- [x] The Horror at Red Hook translated 2026-12-16 (Gutenberg #72966), not yet revised against the English. (The Case of Charles Dexter Ward is translated; revision pass still pending.)
+- [x] The Turn of the Screw (Gutenberg #209) translated 2026-12-16: prologue plus 24 chapters, registered and built. Not yet revised against the English (see `docs/revision-the-turn-of-the-screw.md`).
+
+
+- [x] A Christmas Carol translated 2026-12-16 (Gutenberg #46, 1843 text; preface + five staves = 6 chapter files), not yet revised against the English. Leech illustrations not added.
+- [ ] The Island of Doctor Moreau (Wells, Gutenberg #159): drafted 2026-12-16, fresh-session revision still owed (see `docs/revision-the-island-of-doctor-moreau.md`).
+- [x] The Death of Ivan Ilyich translated 2026-12-16 (Gutenberg #79990), not yet revised against the English.
+- [ ] White Nights (Dostoevsky, Garnett translation, Gutenberg #36034) translated 2026-12-16, not yet revised against the English (`docs/revision-white-nights.md`).
+- [x] The Overcoat (Gogol, Field's "The Mantle", Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-overcoat.md`).
+- [x] The Nose (Gogol, Field, Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-nose.md`).
+- [x] Diary of a Madman (Gogol, Field's "Memoirs of a Madman", Gutenberg #36238) translated 2026-12-17, not yet revised against the English (`docs/revision-diary-of-a-madman.md`).
+- [x] The Signal-Man (Dickens, Gutenberg #1289) translated 2026-12-17, not yet revised against the English (`docs/revision-the-signal-man.md`).
+- [x] The Bet (Chekhov, Garnett via Gutenberg #1732) translated 2026-12-16, registered and built. Not yet revised against the English.
+- [x] Bezhin Meadow (Turgenev, Garnett "Byezhin Prairie" via Gutenberg #8597) translated 2026-12-16, registered and built. Not yet revised against the English.
+- [x] Master and Man (Tolstoy, Maude via Gutenberg #986) translated 2026-12-17, not yet revised against the English (`docs/revision-master-and-man.md`).
+- [x] How Much Land Does a Man Need? (Tolstoy, Maude via Gutenberg #6157) translated 2026-12-16, registered. Not yet revised against the English.
+- [x] The Lady with the Dog (Chekhov, Garnett #13415) translated in full, registered (2026-12-16). Not yet revised against the English, see `docs/revision-the-lady-with-the-dog.md`.
+
+
+- [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.
+- [x] The Horror in the Burying-Ground (Hazel Heald, revised by Lovecraft; Gutenberg #76113) translated 2026-12-16, not yet revised against the English. One illustration skipped.
+- [x] The Trap (Whitehead and Lovecraft) translated 2026-12-16 (Gutenberg #73243), not yet revised against the English.
+
+- [x] Poe tales (Gutenberg #2148): The Tell-Tale Heart, The Fall of the House of Usher, The Cask of Amontillado, The Black Cat, The Masque of the Red Death, The Pit and the Pendulum. Translated 2026-12-17, not yet revised against the English, see `docs/revision-poe-tales.md`.
+- [ ] The Invisible Man (Wells, Gutenberg #5230): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-invisible-man.md`).
+- [ ] Ward No. 6 (Chekhov, Garnett via Gutenberg #13409): drafted 2026-12-17 as a single story file (19 sections), fresh-session revision still owed (see `docs/revision-ward-no-6.md`).
+
+- [ ] The Legend of Sleepy Hollow (Irving, Gutenberg #41): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-legend-of-sleepy-hollow.md`).
+- [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).

@@ -4,7 +4,7 @@
 // filters, sorts and adds on-device state (progress, saved offline), so it works offline.
 import { GENRES } from '../data/site';
 interface Work {
-  slug: string; kind: 'story' | 'book'; url: string; title: string; author: string; authorOriginal: string;
+  slug: string; kind: 'story' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
   original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number;
 }
 interface Props { works: Work[] }
@@ -16,7 +16,7 @@ const hours = (m: number) => {
   const h = Math.round(m / 60);
   return h === 1 ? 'نحو ساعة' : h === 2 ? 'نحو ساعتين' : h <= 10 ? `نحو ${h} ساعات` : `نحو ${h} ساعة`;
 };
-const authors = [...new Set(works.map((w) => w.author))];
+const authors = [...new Set(works.flatMap((w) => w.authors))];
 ---
 <section id="library" class="library">
   <div id="continue" class="continue" hidden>
@@ -97,7 +97,7 @@ const authors = [...new Set(works.map((w) => w.author))];
   <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
 </section>
 <script>
-  type Work = { slug: string; kind: string; url: string; title: string; author: string; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number };
+  type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
   const works = data.works;
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -151,7 +151,7 @@ const authors = [...new Set(works.map((w) => w.author))];
     }
     if (state.genres.size && !w.genres.some((g) => state.genres.has(g))) return false;
     if (state.forms.size && !state.forms.has(w.kind)) return false;
-    if (state.authors.size && !state.authors.has(w.author)) return false;
+    if (state.authors.size && !w.authors.some((a) => state.authors.has(a))) return false;
     if (state.length.size && !state.length.has(bucket(w.minutes))) return false;
     if (state.status.size) {
       const st = status(w);
@@ -217,7 +217,7 @@ const authors = [...new Set(works.map((w) => w.author))];
     const q = norm(($('author-q') as HTMLInputElement).value);
     const ul = $('author-list'); ul.textContent = '';
     data.authors.slice().sort((a, b) => a.localeCompare(b, 'ar')).filter((a) => !q || norm(a).includes(q)).forEach((a) => {
-      const n = works.filter((w) => w.author === a).length;
+      const n = works.filter((w) => w.authors.includes(a)).length;
       const li = document.createElement('li'); const lab = document.createElement('label');
       const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = state.authors.has(a);
       cb.addEventListener('change', () => { cb.checked ? state.authors.add(a) : state.authors.delete(a); render(); });
