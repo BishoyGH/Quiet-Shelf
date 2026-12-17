@@ -1729,6 +1729,33 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Hooper's Pond | بركة هوبر | |
 | Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
 
+## Winged Death / الموت المجنّح (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Orange Hotel / Bloemfontein | فندق أورانج / بلومفونتين | |
+| Thomas Slauenwite | توماس سلاوينوايت | narrator of the journal |
+| Henry Sargent Moore | هنري سارجنت مور | |
+| Cornelius Van Keulen | كورنيليوس فان كيولن | |
+| Mevana / Batta / Gamba / Gobo | مفانا / باتا / غامبا / غوبو | |
+| M'gonga / Ukala / Lake Mlolo | مغونغا / أوكالا / بحيرة ملولو | |
+| Glossina palpalis / tsetse | غلوسينا بالباليس / التسي تسي | |
+| tryparsamide | التريبارساميد | |
+| Tsadogwa / Clulu | تسادوغوا / كلولو | |
+| Nevil Wayland-Hall | نيفيل وايلاند-هول | false name |
+
+## The Nameless City / المدينة التي لا اسم لها (Lovecraft; Wikisource, Weird Tales Nov 1938 reprint)
+
+| English | العربية | Notes |
+|---|---|---|
+| Memnon | ممنون | the singing statue |
+| Meroë | مروي | |
+| Chaldea | كلدان | |
+| Gauthier de Metz, "Image du Monde" | غوتييه دو ميتز، «صورة العالم» | |
+| Afrasiab / the Oxus | أفراسياب / جيحون | |
+| Lord Dunsany / Thomas Moore | اللورد دانساني / توماس مور | |
+| Abaddon | أبدّون | |
+| Alhazred's couplet | ليس بميتٍ ما استطاع أن يرقد إلى الأبد، / وفي الدهور الغريبة قد يموت الموت نفسه. | blockquote |
 ## المقبرة (The Tomb)
 
 | English | العربية | Notes |
@@ -1758,3 +1785,39 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Hampden / Hell's Acres | هامبدن / أكرات الجحيم | |
 | Chronicle of Nath / Rudolf Yergler | تاريخ ناث / رودولف يرغلر | |
 | Year of the Black Goat | عام التيس الأسود | |
+## سعي كاداث المجهولة في عالم الأحلام (The Dream-Quest of Unknown Kadath; Wikisource, Arkham House 1943 printing)
+
+Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس، نغرانك، سيرنيريا، نودنس).
+
+| English | العربية | Notes |
+|---|---|---|
+| Nasht / Kaman-Thah | ناشت / كامان-ثاه | priests of the cavern of flame |
+| Zoogs | الزوغ | |
+| Pnakotic Manuscripts / Seven Cryptical Books of Hsan | المخطوطات البناكوتية / أسفار هسان السبعة الغامضة | |
+| Olathoe / Lomar / the Gnophkehs | أولاثوي / لومار / النوفكيه | |
+| Hatheg / Nir / Ulthar / Lerion | هاثيغ / نير / أولثار / ليريون | |
+| Dylath-Leen / Parg / Baharna | دايلاث-لين / بارغ / باهارنا | |
+| Oriab / Yath / Thon and Thal / Zar | أورياب / ياث / ثون وثال / زار | |
+| Zak / Thalarion / Lathi / Xura / Sona-Nyl / Cathuria | زاك / ثالاريون / لاثي / زورا / سونا-نيل / كاثوريا | |
+| Basalt Pillars of the West | أعمدة البازلت في الغرب | |
+| Snireth-Ko | سنيرث-كو | |
+| moon-things / moon-beasts / toad-things | أشياء الضفادع / وحوش القمر | the toad-like lunar masters; their slaves: العبيد شبه البشر («almost-humans») |
+| the black galleys | السفن السود | |
+| night-gaunts | الهزيلون الليليون | |
+| magah birds / voonith / buopoths | طيور الماغا / الفونيث / البوبوث | |
+| Throk / Pnoth / dholes | ثروك / بنوث / الدول | |
+| Gugs / ghasts / Zin / Koth | الغُغ / الغاست / زين / كوث | |
+| Sarkomand / diarite lions | سركوماند / أسود الديروت | |
+| Kiran / Hlanith / Aran | كيران / هلانيث / أران | |
+| Inquanok / Urg / Selarn / lygath | إنكوانوك / أورغ / سيلارن / ليغاث | |
+| the Veiled King | الملك المحجَّب | |
+| Shantak-birds | طيور الشانتاك | |
+| Thorabonian | الثورابوني | |
+| Zenig of Aphorat | زينيغ من أفورات | |
+| Ired-Naa / Yogash | إيريد-نا / يوغاش | |
+| S'ngac | سنغاك | the violet gas |
+| Vega / Antares | النسر الواقع / قلب العقرب | |
+| Beacon Hill / the Common / State House | تل بيكن / كومون بوسطن / دار الولاية | |
+| Marblehead / Providence / Newport / Concord / Portsmouth / Gloucester / Truro | ماربلهد / بروفيدنس / نيوبورت / كونكورد / بورتسموث / غلوستر / ترورو | |
+| Richard Upton Pickman (as ghoul) | ريتشارد أبتون بيكمان | the ghoul = الغول |
+| Nodens | نودنس | aligned with The Strange High House; Pan ch. 8 uses نودنز |
