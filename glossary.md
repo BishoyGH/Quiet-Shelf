@@ -1882,6 +1882,17 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Richard Upton Pickman (as ghoul) | ريتشارد أبتون بيكمان | the ghoul = الغول |
 | Nodens | نودنس | aligned with The Strange High House; Pan ch. 8 uses نودنز |
 
+## Lovecraft collaborations, batch C (Disinterment, Loved Dead, Ghost-Eater)
+
+| English | العربية | Notes |
+|---|---|---|
+| C. M. Eddy Jr. | سي. إم. إيدي الابن | author of Loved Dead / Ghost-Eater, revised by Lovecraft |
+| Marshall Andrews / Simes | مارشال أندروز / سيمز | Disinterment (the narrator is unnamed) |
+| Hampdon | هامبدون | town in The Disinterment (cf. Hampden in Tree on the Hill) |
+| Fenham / Bayboro / Gresham | فنهام / بايبورو / غريشام | Loved Dead |
+| Mayfair / Glendale / Potowisset | ميفير / غلينديل / بوتوويسيت | Ghost-Eater (Maine) |
+| Vasili Oukranikov | فاسيلي أوكرانيكوف | the werewolf |
+| Count Feodor Tehernevsky | الكونت فيودور تشيرنيفسكي | |
 ## The Electric Executioner / المُعدِم الكهربائي (Adolphe de Castro, revised by Lovecraft)
 
 | English | العربية | Notes |
