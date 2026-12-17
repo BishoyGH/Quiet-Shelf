@@ -1589,3 +1589,17 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
+
+## The Man of Stone / رجل الحجر (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ben Hayden / Jack | بن هايدن / جاك | narrator = Jack |
+| Henry Jackson | هنري جاكسون | |
+| Arthur Wheeler | آرثر ويلر | sculptor |
+| Mountain Top | ماونتن توب | village |
+| Daniel Morris ("Mad Dan") / Rose | دانيال موريس («دان المجنون») / روز | |
+| Sam Poole | سام بول | his speech: light Levantine-rural colloquial |
+| Van Kauran | فان كوران | |
+| Book of Eibon | كتاب إيبون | |
+| Tsathoggua / Yoth | تساثوغوا / يوث | |

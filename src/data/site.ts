@@ -897,6 +897,19 @@ export const books: Book[] = [
     genres: ['فلسفي', 'غموض'],
     color: '#4a6a7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-man-of-stone',
+    title: 'رجل الحجر',
+    original: 'The Man of Stone',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['هيزل هيلد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1932',
+    blurb: 'صديقان يتتبعان في جبال أديروندك تمثالين غريبين لكلب ورجل، فيجدان في كوخ مهجور يوميات ساحر غيور اختار لخصومه أبشع أنواع التحجّر.',
+    genres: ['رعب'],
+    color: '#4a4a46',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
