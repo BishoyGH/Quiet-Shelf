@@ -909,6 +909,18 @@ export const books: Book[] = [
     genres: ['فلسفي', 'غموض'],
     color: '#4a6a7a',
   },
+  {
+    kind: 'story',
+    slug: 'the-doom-that-came-to-sarnath',
+    title: 'اللعنة التي حلّت بسارناث',
+    original: 'The Doom That Came to Sarnath',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1920',
+    blurb: 'مدينة سارناث العظيمة التي بناها البشر على بحيرة ساكنة بعد أن أبادوا سكان مدينة إيب الغريبة، تحتفل بذكرى الإبادة ألف سنة حتى تحلّ بها اللعنة.',
+    genres: ['رعب', 'أساطير'],
+    color: '#2f4a3a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
