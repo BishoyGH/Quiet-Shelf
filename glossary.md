@@ -1905,6 +1905,10 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Huitzilopotchli / Mictlanteuctli | هويتزيلوبوتشتلي / ميكتلانتيكوتلي | |
 | Quetzalcoatl | كيتسالكواتل | |
 | «Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl» | «كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل» | chant, transliterated as in the story |
+
+## The Last Test / الاختبار الأخير
+- ألفريد سكايلر كلارندون، جورجينا، جيمس دالتون، سوراما، سان كوينتن، ويلفريد جونز، مارغريتا، ديك، تسانبو، ماكنيل، ميلر
+- Black fever: الحمى السوداء
 ## الأحلام في بيت الساحرة (The Dreams in the Witch House; Wikisource, Weird Tales July 1933)
 - Walter Gilman: والتر غيلمان؛ Frank Elwood: فرانك إلوود؛ Keziah Mason: كيزيا مايسون؛ Brown Jenkin: براون جنكين؛ Nahab: ناهب؛ the Black Man: «الرجل الأسود»
 - Joe Mazurewicz: جو مازوريفيتش؛ Dombrowski: دومبروفسكي؛ Paul Choynski: بول تشوينسكي؛ Desrochers: ديروشيه؛ Dr. Malkowski: الدكتور مالكوفسكي؛ Father Iwanicki: الأب إيفانيكي؛ St. Stanislaus': كنيسة القدّيس ستانيسلاف
