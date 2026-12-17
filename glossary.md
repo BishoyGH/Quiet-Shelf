@@ -1729,6 +1729,19 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Hooper's Pond | بركة هوبر | |
 | Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
 
+
+## The Nameless City / المدينة التي لا اسم لها (Lovecraft; Wikisource, Weird Tales Nov 1938 reprint)
+
+| English | العربية | Notes |
+|---|---|---|
+| Memnon | ممنون | the singing statue |
+| Meroë | مروي | |
+| Chaldea | كلدان | |
+| Gauthier de Metz, "Image du Monde" | غوتييه دو ميتز، «صورة العالم» | |
+| Afrasiab / the Oxus | أفراسياب / جيحون | |
+| Lord Dunsany / Thomas Moore | اللورد دانساني / توماس مور | |
+| Abaddon | أبدّون | |
+| Alhazred's couplet | ليس بميتٍ ما استطاع أن يرقد إلى الأبد، / وفي الدهور الغريبة قد يموت الموت نفسه. | blockquote |
 ## المقبرة (The Tomb)
 
 | English | العربية | Notes |
