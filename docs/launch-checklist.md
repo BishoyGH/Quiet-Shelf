@@ -32,3 +32,5 @@
 - [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.
 - [x] The Horror in the Burying-Ground (Hazel Heald, revised by Lovecraft; Gutenberg #76113) translated 2026-12-16, not yet revised against the English. One illustration skipped.
 - [x] The Trap (Whitehead and Lovecraft) translated 2026-12-16 (Gutenberg #73243), not yet revised against the English.
+
+- [x] Poe tales (Gutenberg #2148): The Tell-Tale Heart, The Fall of the House of Usher, The Cask of Amontillado, The Black Cat, The Masque of the Red Death, The Pit and the Pendulum. Translated 2026-12-17, not yet revised against the English, see `docs/revision-poe-tales.md`.
