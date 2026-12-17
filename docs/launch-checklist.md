@@ -1,8 +1,8 @@
 # Before launch
 - [ ] Confirm whether Egypt's Article 183 licence applies
 - [ ] Choose CC0 or CC BY for translations and update footer + LICENSE-TRANSLATIONS.md
-- [ ] Alice's Adventures in Wonderland (Gutenberg #11) drafted 2026-12-17, fresh-session revision and Tenniel illustrations still owed (`docs/revision-alices-adventures-in-wonderland.md`)
-- [ ] Through the Looking-Glass (Gutenberg #12) drafted 2026-12-17, fresh-session revision and Tenniel illustrations still owed (`docs/revision-through-the-looking-glass.md`)
+- [ ] Alice's Adventures in Wonderland (Gutenberg #11) drafted 2026-12-17, Tenniel illustrations added, mechanical checks done, fresh-session revision still owed (`docs/revision-alices-adventures-in-wonderland.md`)
+- [ ] Through the Looking-Glass (Gutenberg #12) drafted 2026-12-17, Tenniel illustrations added (from Wikisource/Commons, not Gutenberg), fresh-session revision still owed (`docs/revision-through-the-looking-glass.md`)
 - [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`; The Phantom of the Opera: drafted 2026-12-16, mechanical checks only, fresh-session revision owed, see `docs/revision-the-phantom-of-the-opera.md`; The Great God Pan: drafted 2026-12-17, fresh-session revision owed, see `docs/revision-the-great-god-pan.md`)
 - [x] Sample book removed
 - [ ] Set `site` in astro.config.mjs to the workers.dev URL

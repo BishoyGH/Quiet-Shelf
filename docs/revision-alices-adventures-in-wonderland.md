@@ -2,7 +2,9 @@
 
 **Source:** Project Gutenberg #11 (Macmillan 1865 text). 12 chapters, one file each (`chapter-01.md` to `chapter-12.md`).
 
-**Status:** drafted 2026-12-17 in one session. Fresh-session revision against the English is still owed. Not yet checked: paragraph-by-paragraph completeness. The Tenniel illustrations are not added yet (public domain, Gutenberg; procedure in `docs/images.md`).
+**Status:** drafted 2026-12-17. Mechanical checks done 2026-12-17: paragraph counts per chapter agree with the English (differences come from poems, set as one block, and the chapter title line); no untranslated English left except the French line in ch. 2. A paragraph-by-paragraph revision in a fresh session is still owed.
+
+**Illustrations:** 25 John Tenniel plates (1865, artist died 1914, public domain). The standard Gutenberg #11 has none, so they come from the Tenniel-illustrated German edition on Gutenberg, #19778 (same plates, no text in the images). Originals are not committed; to rebuild, download the plates from that ebook into `image-src/alices-adventures-in-wonderland/illus-NN.png` in the order they appear in the chapters (map: 01 White Rabbit, 02 Drink Me, 03-04 pool, 05 Dodo, 06-08 ch. 4, 09 Caterpillar, 10-11 Father William, 12-14 ch. 6, 15-16 tea party, 17-18 ch. 8, 19-20 ch. 9, 21 quadrille, 22 trial frontispiece, 23 herald, 24-25 ch. 12). Only about half of Tenniel's 42 plates are used.
 
 **Decisions on wordplay (for the reviser)**
 - Verse parodies are re-made as rhymed Arabic (crocodile, Father William, the Duchess's lullaby, "Twinkle, little bat", the Lobster Quadrille, "Beautiful Soup", the Knave's tarts). The Mouse's "tail" poem is not shaped like a tail. The trial verses (ch. 12) keep the sense, with little rhyme, because the King's reading depends on the exact phrases.

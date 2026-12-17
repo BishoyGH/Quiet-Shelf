@@ -1874,6 +1874,13 @@ export const shelves: Shelf[] = [
     color: '#3a2f4a',
     match: { genres: ['قوطي'] },
   },
+  {
+    slug: 'alice',
+    title: 'عالم أليس',
+    blurb: 'رحلتا أليس لويس كارول: إلى بلاد العجائب عبر جحر أرنب، وإلى ما وراء المرآة عبر لوحة شطرنج، بريشة جون تينيل.',
+    color: '#3a4a5c',
+    match: { authors: ['لويس كارول'] },
+  },
 ];
 
 export const inShelf = (s: Shelf, b: Book): boolean =>
