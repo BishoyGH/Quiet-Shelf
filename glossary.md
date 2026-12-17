@@ -1743,3 +1743,18 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Chesterfield / Rochester / Gay / Prior | تشسترفيلد / روتشستر / غاي / برايور |  |
 | Anacreon | أناكريون |  |
 | Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
+
+## Lovecraft collaborations, batch B (Sorcery of Aphlar, Four O'Clock, Till A' the Seas, Tree on the Hill)
+
+| English | العربية | Notes |
+|---|---|---|
+| Duane W. Rimel | دوِين و. ريمل | co-author (Aphlar, Tree on the Hill) |
+| R. H. Barlow | روبرت هـ. بارلو | co-author of Till A' the Seas |
+| Sonia H. Greene | سونيا ه. غرين | author of Four O'Clock; Lovecraft's wife |
+| Aphlar / Bel-haz-en / Oll / Azlakka | أفلار / بيل-هاز-إن / أُول / أزلاكا | Sorcery of Aphlar |
+| Ull / Mladdna | أُلّ / ملدنا | Till A' the Seas |
+| Dath / Niyara / Yuanario | داث / نيارا / يوانّاريو | |
+| Constantine Theunis / "Single" | قسطنطين ثيونيس / سنغل | Tree on the Hill; narrator is addressed as Single |
+| Hampden / Hell's Acres | هامبدن / أكرات الجحيم | |
+| Chronicle of Nath / Rudolf Yergler | تاريخ ناث / رودولف يرغلر | |
+| Year of the Black Goat | عام التيس الأسود | |
