@@ -6,8 +6,13 @@
 <dialog id="settings" class="sheet" aria-label="إعدادات القراءة">
   <div class="sheet-head"><b>إعدادات القراءة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
 
+  <div class="set-preview" aria-hidden="true">
+    <p>في المساء الهادئ، جلس القارئ قرب النافذة، وفتح كتابًا قديمًا، ونسي أن الوقت يمضي حتى بدأت الأضواء تضيء في الشارع.</p>
+  </div>
+
   <div class="set-row"><span class="set-label" id="lbl-theme">السمة</span>
     <div class="swatches" role="group" aria-labelledby="lbl-theme">
+      <button type="button" class="sw sw-auto" data-theme-pick="auto" aria-label="تلقائي (يتبع النظام)" style="background:linear-gradient(105deg,#F5EFE0 50%,#1C1B19 50%)"></button>
       <button type="button" class="sw" data-theme-pick="paper" aria-label="ورقي" style="background:#F5EFE0"></button>
       <button type="button" class="sw" data-theme-pick="night" aria-label="ليلي" style="background:#1C1B19"></button>
       <button type="button" class="sw" data-theme-pick="green" aria-label="أخضر" style="background:#E8EFE6"></button>
@@ -46,7 +51,7 @@
   const wake = document.getElementById('set-wake') as HTMLInputElement;
 
   function sync() {
-    document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themePick === d.dataset.theme)));
+    document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themePick === (d.dataset.themePref || 'auto'))));
     document.querySelectorAll<HTMLElement>('[data-font-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.fontPick === (d.dataset.font || 'amiri'))));
     document.querySelectorAll<HTMLElement>('[data-align-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.alignPick === (d.dataset.align || 'justify'))));
     fs.value = String(parseFloat(get('qs-fs') || '1'));
@@ -57,8 +62,9 @@
   }
   document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.addEventListener('click', () => {
     const t = b.dataset.themePick!;
-    d.dataset.theme = t; set('qs-theme', t);
-    const m = document.querySelector<HTMLMetaElement>('meta[name=theme-color]'); if (m) m.content = TC[t];
+    const shown = t === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'paper') : t;
+    d.dataset.theme = shown; d.dataset.themePref = t; set('qs-theme', t);
+    const m = document.querySelector<HTMLMetaElement>('meta[name=theme-color]'); if (m) m.content = TC[shown];
     sync();
   }));
   document.querySelectorAll<HTMLElement>('[data-font-pick]').forEach((b) => b.addEventListener('click', () => {

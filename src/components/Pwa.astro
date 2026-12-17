@@ -4,8 +4,10 @@
 ---
 <div id="pwa-offline" class="pwa-offline" hidden>غير متصل</div>
 <div id="pwa-update" class="pwa-bar" role="status" hidden>
-  <span>تحديث جديد متاح</span>
+  <span class="ico" aria-hidden="true">↻</span>
+  <span class="msg">تحديث جديد متاح</span>
   <button type="button" id="pwa-update-btn">تحديث الآن</button>
+  <button type="button" id="pwa-update-close" class="x" aria-label="إغلاق">×</button>
 </div>
 <div id="pwa-install" class="pwa-card" hidden>
   <p id="pwa-install-text"></p>
@@ -30,6 +32,7 @@
       const offer = (w: ServiceWorker) => {
         $('pwa-update').hidden = false;
         $('pwa-update-btn').onclick = () => { updating = true; w.postMessage('SKIP_WAITING'); };
+        $('pwa-update-close').onclick = () => { $('pwa-update').hidden = true; };
       };
       // A worker is already waiting (the reader ignored an earlier bar): offer again.
       if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);

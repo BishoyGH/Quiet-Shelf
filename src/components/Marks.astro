@@ -1,0 +1,167 @@
+---
+// Bookmarks and highlights, kept only on this device in localStorage under `qs-marks`:
+//   { [pageUrl]: { title, items: [{ id, type: 'bm'|'hl', p, t, s?, e?, x? }] } }
+// p = paragraph index inside #chapter, t = start of that paragraph (to find it again if the text
+// is revised), s/e/x = highlight start, end and the highlighted text (verified before drawing).
+interface Props { reader: boolean }
+const { reader } = Astro.props;
+---
+{reader && (
+  <>
+    <div id="mark-bar" class="mark-bar" hidden role="toolbar" aria-label="علامات">
+      <button type="button" data-act="hl">تظليل</button>
+      <button type="button" data-act="bm">علامة</button>
+      <button type="button" data-act="rm" hidden>إزالة</button>
+    </div>
+    <dialog id="marks" class="sheet" aria-label="علاماتي">
+      <div class="sheet-head"><b>علاماتي في هذه الصفحة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+      <button type="button" class="chip" id="mark-here">＋ علامة عند موضع القراءة</button>
+      <ul id="marks-list" class="marks-list"></ul>
+      <p id="marks-empty" class="meta">لا علامات بعد. حدّد نصًّا لتظليله أو لحفظ علامة.</p>
+    </dialog>
+  </>
+)}
+{!reader && (
+  <section id="all-marks" class="all-marks" hidden aria-label="علاماتي">
+    <h2>علاماتي</h2>
+    <ul id="all-marks-list" class="marks-list"></ul>
+    <p id="all-marks-empty" class="meta" hidden>لا علامات بعد. حدّد نصًّا أثناء القراءة لتظليله أو لحفظ علامة.</p>
+  </section>
+)}
+<script is:inline define:vars={{ reader }}>
+(function () {
+  var KEY = 'qs-marks';
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(m) { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
+  function renderList(ul, rows) {
+    ul.textContent = '';
+    rows.forEach(function (r) {
+      var li = el('li'), a = el('a'), q = el('span', 'mk-t', r.item.type === 'hl' ? r.item.x : r.item.t);
+      a.href = r.url + '#m=' + r.item.p; a.append(el('small', 'meta', (r.item.type === 'hl' ? 'تظليل' : 'علامة') + (r.title ? ' · ' + r.title : '')), q);
+      li.append(a); ul.append(li);
+    });
+  }
+
+  if (!reader) {
+    var box = document.getElementById('all-marks'), slot = document.getElementById('marks-slot');
+    function showAll() {
+      var all = load(), rows = [];
+      Object.keys(all).forEach(function (u) { (all[u].items || []).forEach(function (i) { rows.push({ url: u, title: all[u].title, item: i }); }); });
+      if (!box) return;
+      var wanted = location.hash === '#all-marks';
+      if (slot) slot.append(box);
+      box.hidden = !(rows.length || wanted);
+      document.getElementById('all-marks-empty').hidden = rows.length > 0;
+      if (rows.length) renderList(document.getElementById('all-marks-list'), rows.slice(-20).reverse());
+      if (wanted && !box.hidden) box.scrollIntoView({ block: 'start' });
+    }
+    showAll(); addEventListener('hashchange', showAll);
+    return;
+  }
+
+  var url = location.pathname, art = document.getElementById('chapter');
+  if (!art) return;
+  var pageTitle = document.title.split(' — ')[0];
+  function paras() { return Array.prototype.slice.call(art.querySelectorAll('p')); }
+  function page() { var m = load(); return { all: m, cur: m[url] || { title: pageTitle, items: [] } }; }
+  function commit(p) { p.cur.title = pageTitle; p.cur.items.length ? (p.all[url] = p.cur) : delete p.all[url]; save(p.all); }
+  function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
+
+  // Find a paragraph again by index, falling back to its saved opening text.
+  function findPara(item) {
+    var ps = paras(), t = item.t || '';
+    if (ps[item.p] && (!t || ps[item.p].textContent.indexOf(t) === 0)) return ps[item.p];
+    for (var i = 0; i < ps.length; i++) if (t && ps[i].textContent.indexOf(t) === 0) return ps[i];
+    return null;
+  }
+  function wrap(p, s, e, id) {
+    var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), pos = 0, n, segs = [];
+    while ((n = w.nextNode())) {
+      var len = n.nodeValue.length, a = Math.max(s, pos), b = Math.min(e, pos + len);
+      if (a < b) segs.push([n, a - pos, b - pos]);
+      pos += len;
+    }
+    segs.forEach(function (g) {
+      var r = document.createRange(); r.setStart(g[0], g[1]); r.setEnd(g[0], g[2]);
+      var m = document.createElement('mark'); m.className = 'hl'; m.dataset.id = id; r.surroundContents(m);
+    });
+  }
+  function draw() {
+    art.querySelectorAll('mark.hl').forEach(function (m) { var p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
+    page().cur.items.forEach(function (it) {
+      if (it.type !== 'hl') return;
+      var p = findPara(it); if (p && p.textContent.slice(it.s, it.e) === it.x) wrap(p, it.s, it.e, it.id);
+    });
+    art.querySelectorAll('p.bm').forEach(function (p) { p.classList.remove('bm'); });
+    page().cur.items.forEach(function (it) { if (it.type === 'bm') { var p = findPara(it); if (p) p.classList.add('bm'); } });
+  }
+
+  // Floating toolbar
+  var bar = document.getElementById('mark-bar'), cur = null, hit = null;
+  function hide() { bar.hidden = true; cur = null; hit = null; }
+  function show(rect, removing) {
+    bar.querySelector('[data-act=rm]').hidden = !removing;
+    bar.querySelector('[data-act=hl]').hidden = removing; bar.querySelector('[data-act=bm]').hidden = removing;
+    bar.hidden = false;
+    var w = bar.offsetWidth, x = Math.min(innerWidth - w - 8, Math.max(8, rect.left + rect.width / 2 - w / 2));
+    bar.style.left = x + 'px'; bar.style.top = Math.min(innerHeight - 56, rect.bottom + 10) + 'px';
+  }
+  document.addEventListener('selectionchange', function () {
+    var sel = getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) { if (!hit) hide(); return; }
+    var r = sel.getRangeAt(0), p = r.startContainer.parentElement && r.startContainer.parentElement.closest('p');
+    if (!p || !art.contains(p) || !p.contains(r.endContainer)) { hide(); return; }
+    var pre = document.createRange(); pre.selectNodeContents(p); pre.setEnd(r.startContainer, r.startOffset);
+    var s = pre.toString().length, x = r.toString();
+    if (!x.trim()) { hide(); return; }
+    hit = null; cur = { p: paras().indexOf(p), s: s, e: s + x.length, x: x, t: p.textContent.slice(0, 40) };
+    show(r.getBoundingClientRect(), false);
+  });
+  art.addEventListener('click', function (e) {
+    var m = e.target.closest && e.target.closest('mark.hl'); if (!m || !getSelection().isCollapsed) return;
+    cur = null; hit = m.dataset.id; show(m.getBoundingClientRect(), true);
+  });
+  bar.addEventListener('mousedown', function (e) { e.preventDefault(); }); // keep the selection while tapping
+  bar.addEventListener('click', function (e) {
+    var act = e.target.dataset && e.target.dataset.act; if (!act) return;
+    var p = page();
+    if (act === 'rm' && hit) p.cur.items = p.cur.items.filter(function (i) { return i.id !== hit; });
+    else if (cur && act === 'hl') p.cur.items.push({ id: uid(), type: 'hl', p: cur.p, t: cur.t, s: cur.s, e: cur.e, x: cur.x });
+    else if (cur && act === 'bm') p.cur.items.push({ id: uid(), type: 'bm', p: cur.p, t: cur.t });
+    commit(p); getSelection().removeAllRanges(); hide(); draw(); list();
+  });
+
+  // "علاماتي" sheet
+  var dlg = document.getElementById('marks'), ul = document.getElementById('marks-list'), empty = document.getElementById('marks-empty');
+  function list() {
+    var items = page().cur.items; ul.textContent = ''; empty.hidden = items.length > 0;
+    items.forEach(function (it) {
+      var li = el('li'), a = el('a'), del = el('button', 'linkbtn', 'حذف');
+      a.href = '#m=' + it.p; a.append(el('small', 'meta', it.type === 'hl' ? 'تظليل' : 'علامة'), el('span', 'mk-t', it.type === 'hl' ? it.x : it.t));
+      a.addEventListener('click', function () { dlg.close(); });
+      del.type = 'button'; del.setAttribute('aria-label', 'حذف'); del.addEventListener('click', function () {
+        var p = page(); p.cur.items = p.cur.items.filter(function (i) { return i.id !== it.id; }); commit(p); draw(); list();
+      });
+      li.append(a, del); ul.append(li);
+    });
+  }
+  var open = document.getElementById('marks-btn');
+  if (open) open.addEventListener('click', function () { list(); dlg.showModal(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.querySelector('[data-close]').addEventListener('click', function () { dlg.close(); });
+  document.getElementById('mark-here').addEventListener('click', function () {
+    var ps = paras(), idx = 0;
+    for (var i = 0; i < ps.length; i++) { if (ps[i].getBoundingClientRect().bottom > 70) { idx = i; break; } }
+    var p = page(); p.cur.items.push({ id: uid(), type: 'bm', p: idx, t: ps[idx] ? ps[idx].textContent.slice(0, 40) : '' });
+    commit(p); draw(); list();
+  });
+
+  // Jump to a mark from the home page or the list (#m=<paragraph index>)
+  function jump() {
+    var m = /^#m=(\d+)$/.exec(location.hash); if (!m) return;
+    var p = paras()[+m[1]]; if (p) { p.scrollIntoView({ block: 'center' }); p.classList.add('flash'); setTimeout(function () { p.classList.remove('flash'); }, 1600); }
+  }
+  draw(); addEventListener('load', jump); addEventListener('hashchange', jump);
+})();
+</script>

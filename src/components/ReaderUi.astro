@@ -27,7 +27,14 @@ const { reader } = Astro.props;
     var tabbar = document.getElementById('tabbar');
     if (tabbar) {
       document.body.classList.add('has-tabbar');
-      var shelf = document.getElementById('tab-shelf'); shelf.classList.add('on'); shelf.setAttribute('aria-current', 'page');
+      var shelf = document.getElementById('tab-shelf'), marksTab = document.getElementById('tab-marks');
+      function tabs() {
+        var m = location.hash === '#all-marks';
+        shelf.classList.toggle('on', !m); marksTab.classList.toggle('on', m);
+        if (m) { shelf.removeAttribute('aria-current'); marksTab.setAttribute('aria-current', 'page'); }
+        else { marksTab.removeAttribute('aria-current'); shelf.setAttribute('aria-current', 'page'); }
+      }
+      tabs(); addEventListener('hashchange', tabs);
       try { var last = JSON.parse(localStorage.getItem('qs-last') || 'null'); if (last && last.url) document.getElementById('tab-continue').href = last.url; } catch (e) {}
       document.getElementById('tab-settings').addEventListener('click', function () { document.getElementById('aa-btn').click(); });
     }

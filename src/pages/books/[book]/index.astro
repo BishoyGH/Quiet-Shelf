@@ -17,7 +17,7 @@ const chapters = (await getCollection('chapters'))
     <div>
       <h1>{b.title}</h1>
       <p class="meta">{b.author} · {b.year}</p>
-      <p class="meta latin"><bdi>{b.authorOriginal}</bdi> · <bdi>{b.original}</bdi></p>
+      <p class="meta latin"><bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi></p>
       <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}</div>
     </div>
   </div>

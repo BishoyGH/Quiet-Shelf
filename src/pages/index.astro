@@ -28,7 +28,15 @@ const works = books.filter(hasText).map((b) => {
 });
 ---
 <Base title={site.name}>
-  <h1>{site.name}</h1>
-  <p class="meta">{site.tagline}</p>
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="hero-shelf" viewBox="0 0 120 40" width="120" height="40" aria-hidden="true">
+      <g fill="currentColor"><rect x="6" y="8" width="9" height="28" rx="1.5"/><rect x="18" y="14" width="8" height="22" rx="1.5" opacity=".7"/><rect x="29" y="5" width="10" height="31" rx="1.5" opacity=".9"/><rect x="42" y="12" width="8" height="24" rx="1.5" opacity=".6"/><rect x="53" y="9" width="9" height="27" rx="1.5" opacity=".8"/><path d="M66 36l3-26 8 1.5-3 26z" opacity=".7"/><rect x="82" y="11" width="9" height="25" rx="1.5"/><rect x="94" y="6" width="8" height="30" rx="1.5" opacity=".75"/></g>
+      <rect x="2" y="36" width="116" height="2.5" rx="1.2" fill="currentColor"/>
+    </svg>
+    <h1 id="hero-title">{site.name}</h1>
+    <p class="hero-tag">{site.tagline}</p>
+    <p class="hero-stats">{works.length} عملًا · {new Set(works.flatMap((w) => w.authors)).size} مؤلفًا · مجانًا للجميع</p>
+  </section>
   <Library works={works} />
+  <div id="marks-slot"></div>
 </Base>

@@ -33,6 +33,7 @@
 - [x] Master and Man (Tolstoy, Maude via Gutenberg #986) translated 2026-12-17, not yet revised against the English (`docs/revision-master-and-man.md`).
 - [x] How Much Land Does a Man Need? (Tolstoy, Maude via Gutenberg #6157) translated 2026-12-16, registered. Not yet revised against the English.
 - [x] The Lady with the Dog (Chekhov, Garnett #13415) translated in full, registered (2026-12-16). Not yet revised against the English, see `docs/revision-the-lady-with-the-dog.md`.
+- [ ] Chekhov, six more stories (Garnett via Gutenberg #13416, #13413, #1883, #1944): The Darling, The Kiss, The Man in a Case, Gooseberries, About Love, The Student. Drafted 2026-12-17, registered; fresh-session revision still owed (see `docs/revision-the-darling.md`, `-the-kiss.md`, `-the-man-in-a-case.md`, `-gooseberries.md`, `-about-love.md`, `-the-student.md`).
 
 
 - [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.

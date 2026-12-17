@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Pwa from '../components/Pwa.astro';
 import SettingsSheet from '../components/SettingsSheet.astro';
 import ReaderUi from '../components/ReaderUi.astro';
+import Marks from '../components/Marks.astro';
 import { site } from '../data/site';
 interface TocItem { href: string; title: string }
 interface Props {
@@ -35,10 +36,19 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
       try {
         var d = document.documentElement, g = function (k) { return localStorage.getItem(k); };
         var t = g('qs-theme');
-        if (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) t = 'night';
-        if (t) d.dataset.theme = t;
+        var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
+        // 'auto' (or nothing saved) follows the system; paper/night/green are explicit choices.
+        var auto = !t || t === 'auto';
+        var shown = auto ? (dark && dark.matches ? 'night' : 'paper') : t;
+        d.dataset.theme = shown; d.dataset.themePref = auto ? 'auto' : t;
+        var TC = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' };
         var m = document.querySelector('meta[name=theme-color]');
-        if (m) m.content = { paper: '#F5EFE0', night: '#1C1B19', green: '#E8EFE6' }[t || 'paper'] || '#F5EFE0';
+        if (m) m.content = TC[shown] || TC.paper;
+        if (auto && dark && dark.addEventListener) dark.addEventListener('change', function (e) {
+          var cur = localStorage.getItem('qs-theme');
+          if (cur && cur !== 'auto') return;
+          var n = e.matches ? 'night' : 'paper'; d.dataset.theme = n; if (m) m.content = TC[n];
+        });
         if (g('qs-fs')) d.style.setProperty('--fs', g('qs-fs'));
         if (g('qs-lh')) d.style.setProperty('--lh', g('qs-lh'));
         if (g('qs-font')) d.dataset.font = g('qs-font');
@@ -50,9 +60,10 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
     <a class="skip" href="#main">انتقل إلى المحتوى</a>
     <div class="wrap">
       <header class="top" id="top" data-reader={reader ? '1' : undefined}>
-        <a class="brand" href="/">{site.name}</a>
+        <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4h3v16H5zM10 6h3v14h-3zM15.2 5.3l2.8-.9 3.3 14.6-2.8.9z" fill="currentColor"/></svg><span>{site.name}</span></a>
         <div class="top-actions">
           {toc && toc.length > 0 && <button type="button" id="toc-btn" aria-haspopup="dialog" aria-controls="toc">☰ الفصول</button>}
+          {reader && <button type="button" id="marks-btn" aria-haspopup="dialog" aria-controls="marks" aria-label="علاماتي">علاماتي</button>}
           <button type="button" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">Aa</button>
         </div>
         {reader && <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>}
@@ -65,9 +76,10 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
     </div>
     {!reader && (
       <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي">
-        <a href="/" id="tab-shelf"><span aria-hidden="true">▤</span>الرف</a>
-        <a href="/" id="tab-continue"><span aria-hidden="true">▶</span>تابع</a>
-        <button type="button" id="tab-settings"><span aria-hidden="true">Aa</span>القراءة</button>
+        <a href="/" id="tab-shelf"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M10 6v14M14.5 5.5l4 14"/></svg></i>الرف</a>
+        <a href="/" id="tab-continue"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5zM12 6.5V19.5"/></svg></i>تابع</a>
+        <a href="/#all-marks" id="tab-marks"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg></i>علاماتي</a>
+        <button type="button" id="tab-settings"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></i>القراءة</button>
       </nav>
     )}
     <SettingsSheet />
@@ -84,6 +96,7 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
       </dialog>
     )}
     <ReaderUi reader={reader} />
+    <Marks reader={reader} />
     <Pwa />
   </body>
 </html>
