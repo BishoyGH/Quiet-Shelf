@@ -837,6 +837,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#2f3b4a',
   },
+  {
+    kind: 'story',
+    slug: 'the-white-ship',
+    title: 'السفينة البيضاء',
+    original: 'The White Ship',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1919',
+    blurb: 'حارس منارة يتبع سفينة بيضاء تأتي من الجنوب كلما اكتمل القمر، فيمرّ بأراضي الحلم والخيال والأمل، ويدفعه شوقه إلى كاثوريا الغامضة إلى ما وراء أعمدة البازلت.',
+    genres: ['غموض', 'فلسفي'],
+    color: '#3a5a6a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
