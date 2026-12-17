@@ -392,6 +392,18 @@ export const books: Book[] = [
     color: '#2c3a33',
   },
   {
+    kind: 'book',
+    slug: 'the-shadow-out-of-time',
+    title: 'الظل الخارج من الزمن',
+    original: 'The Shadow Out of Time',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1936',
+    blurb: 'أستاذ اقتصاد يفقد ذاكرته خمس سنوات ثم يعود تطارده أحلام عن مدينة حجرية ضخمة وكائنات مخروطية، وحين تكشف بعثة في صحراء أستراليا عن كتل منقوشة يكتشف أن الحلم قد لا يكون حلمًا.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#3a3326',
+  },
+  {
     kind: 'story',
     slug: 'at-the-mountains-of-madness',
     title: 'في جبال الجنون',
