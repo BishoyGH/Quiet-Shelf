@@ -140,6 +140,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-unnamable',
+    title: 'ما لا يُسمّى',
+    original: 'The Unnamable',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1925',
+    blurb: 'في مقبرة أركام العتيقة يجادل كاتبُ رعب مديرَ مدرسة متشككًا في وجود ما لا يُسمّى، ثم يقترب الليل من بيت مهجور.',
+    genres: ['رعب'],
+    color: '#34403a',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',
@@ -932,6 +944,18 @@ export const books: Book[] = [
     blurb: 'مدينة سارناث العظيمة التي بناها البشر على بحيرة ساكنة بعد أن أبادوا سكان مدينة إيب الغريبة، تحتفل بذكرى الإبادة ألف سنة حتى تحلّ بها اللعنة.',
     genres: ['رعب', 'أساطير'],
     color: '#2f4a3a',
+  },
+  {
+    kind: 'story',
+    slug: 'the-other-gods',
+    title: 'الآلهة الأخرى',
+    original: 'The Other Gods',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1933',
+    blurb: 'عالم متبحّر في أسرار الآلهة يقنع تلميذه الكاهن الشاب بتسلق جبل هاثيغ-كلا ليرى آلهة الأرض ترقص، فيرى ما هو أفظع منها.',
+    genres: ['رعب', 'أساطير'],
+    color: '#3a3a5a',
   },
 ];
 
