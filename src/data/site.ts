@@ -585,6 +585,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'diary-of-a-madman',
+    title: 'مذكرات مجنون',
+    original: 'Diary of a Madman',
+    author: 'نيقولاي غوغول',
+    authorOriginal: 'Nikolai Gogol',
+    year: '1835',
+    blurb: 'موظف صغير في بطرسبرغ يبري أقلام المدير ويحلم بابنته، ثم يسمع الكلاب تتكلم، فيكتشف في دفتر يومياته أنه ملك إسبانيا.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#4e5462',
+  },
+  {
+    kind: 'story',
     slug: 'the-bet',
     title: 'الرهان',
     original: 'The Bet',
