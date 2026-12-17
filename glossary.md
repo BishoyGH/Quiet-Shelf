@@ -2129,6 +2129,9 @@ Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «�
 | Karen | كارين | The Red Shoes |
 | Cupid | كيوبيد | |
 
+## المحيط الليلي / The Night Ocean (R. H. Barlow with Lovecraft, 1936; Wikisource)
+- Ellston Beach: شاطئ إلستون؛ Western Union: ويسترن يونيون؛ night ocean: المحيط الليلي؛ Phoebus: فيبوس.
+- Narrator: first-person painter (a mural design in a contest); prose is lyrical, long sentences kept.
 ## Alice's Adventures in Wonderland / مغامرات أليس في بلاد العجائب (Lewis Carroll, 1865; Gutenberg #11)
 
 Narration in plain Modern Standard Arabic, light and a little playful; dialogue in short natural sentences. Quotes with «». Verse parodies are re-made as rhymed Arabic (not literal); puns are re-created where Arabic allows, otherwise the sense is kept and the loss noted in `docs/revision-alices-adventures-in-wonderland.md`. Alice is addressed «أنتِ» by adults and «أنتِ» by animals alike; the Queen and Duchess use blunt imperatives.
