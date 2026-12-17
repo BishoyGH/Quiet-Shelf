@@ -873,6 +873,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#3a2f4a',
   },
+  {
+    kind: 'story',
+    slug: 'celephais',
+    title: 'سيليفايس',
+    original: 'Celephaïs',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1922',
+    blurb: 'كاتب فقير في لندن يجد في أحلامه مدينة طفولته الخيالية سيليفايس، فيحاول بالعقاقير أن يعود إليها، حتى يأتيه فرسانها ليحملوه إلى الأبد.',
+    genres: ['فلسفي', 'غموض'],
+    color: '#4a6a7a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

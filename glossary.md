@@ -1558,3 +1558,15 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Pentelicus | بنتيليكوس | marble |
 | Kent | كنت | |
 | memory-face | وجه الذاكرة | |
+
+## سيليفايس (Celephaïs)
+
+| English | العربية | Notes |
+|---|---|---|
+| Kuranes | كورانيس | |
+| Celephaïs / Ooth-Nargai | سيليفايس / أوث-نارغاي | |
+| Tanarian Hills / Mount Aran / Naraxa | تلال تانارين / جبل أران / نهر ناراكسا | |
+| Nath-Horthath / Athib | ناث-هورثاث / أثيب | |
+| Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
+| King Kynaratholis | الملك كيناراثوليس | |
+| Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
