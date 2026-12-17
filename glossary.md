@@ -1913,3 +1913,17 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 - Walpurgis Night: ليلة والبورغيس؛ May Eve: ليلة أيار؛ Hallowmass: عيد جميع القدّيسين؛ Witch-House: بيت الساحرة؛ Azathoth: آزاثوث؛ Shub-Niggurath: شوب-نيغوراث
 - Meadow Hill: تلّة المرج؛ Hangman's Brook: جدول المشنقة؛ Orne's Gangway: ممرّ أورن؛ Court of Oyer and Terminer: محكمة التحقيق والفصل؛ Haverhill: هافرهيل
 - _Unaussprechlichen Kulten_ (von Junzt): «الطقوس اللامسمّاة»؛ Hydra / Argo Navis: الشجاع / السفينة
+
+## The Diary of Alonzo Typer / يوميات ألونزو تايبر (William Lumley, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| William Lumley | ويليام لَملي | co-author |
+| Alonzo Hasbrouck Typer | ألونزو هاسبروك تايبر | |
+| van der Heyl | فان دير هايل | family; Claes / Dirck / Joris / Hendrik / Cornelis / Trintje |
+| Adriaen Sleght | أدريان سلخت | the name Typer finally remembers |
+| Chorazin / Attica | كورازين / أتيكا | |
+| Yian-Ho | يان-هو | |
+| Shamballah / Book of Dzyan | شامبالا / كتاب دزيان | |
+| De Vermis Mysteriis / Ludvig Prinn | في أسرار الديدان / لودفيغ برين | |
+| Walpurgis-Eve | ليلة والبورغيس | |
