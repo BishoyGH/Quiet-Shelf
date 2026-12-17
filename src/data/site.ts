@@ -1405,6 +1405,19 @@ export const books: Book[] = [
     genres: ['خيال علمي', 'رعب'],
     color: '#1f3a4a',
   },
+  {
+    kind: 'story',
+    slug: 'the-diary-of-alonzo-typer',
+    title: 'يوميات ألونزو تايبر',
+    original: "The Diary of Alonzo Typer",
+    author: 'ويليام لَملي وهـ. ف. لافكرافت',
+    authors: ['ويليام لَملي', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'William Lumley and H. P. Lovecraft',
+    year: '1938',
+    blurb: 'دارس الغيبيات ألونزو تايبر يقضي أسبوعين في قصر مهجور في نيويورك، وتدوّن يومياته اقتراب ليلة والبورغيس وما يكمن خلف الباب الحديدي.',
+    genres: ['رعب', 'غموض'],
+    color: '#2a3a2f',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
