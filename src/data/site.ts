@@ -1380,6 +1380,19 @@ export const books: Book[] = [
     genres: ['رعب'],
     color: '#4a3f2a',
   },
+  {
+    kind: 'story',
+    slug: 'the-challenge-from-beyond',
+    title: 'التحدّي من وراء الكون (فصل لافكرافت)',
+    original: "The Challenge from Beyond (Lovecraft's section)",
+    author: 'هـ. ف. لافكرافت (من قصة جماعية)',
+    authors: ['هـ. ف. لافكرافت'],
+    authorOriginal: 'H. P. Lovecraft (with C. L. Moore, A. Merritt, R. E. Howard and F. B. Long)',
+    year: '1935',
+    blurb: 'في فصل لافكرافت من قصة كتبها خمسة كتّاب بالتناوب، يستيقظ عقل أستاذ جيولوجيا مأسور في جسد دودة عملاقة على عالم بعيد.',
+    genres: ['خيال علمي', 'رعب'],
+    color: '#1f3a4a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
