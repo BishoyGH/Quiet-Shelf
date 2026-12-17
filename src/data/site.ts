@@ -537,6 +537,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'nyarlathotep',
+    title: 'نيارلاثوتب',
+    original: 'Nyarlathotep',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1920',
+    blurb: 'في زمن اضطراب وخوف مبهم يأتي من مصر رجل غامض يعرض على الجموع آلاته وظلاله، ويقود من يتبعه في ليلة حارّة إلى ما وراء المدينة والعالم.',
+    genres: ['رعب'],
+    color: '#33283d',
+  },
+  {
+    kind: 'story',
     slug: 'the-rats-in-the-walls',
     title: 'الجرذان في الجدران',
     original: 'The Rats in the Walls',
