@@ -1913,3 +1913,23 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 - Walpurgis Night: ليلة والبورغيس؛ May Eve: ليلة أيار؛ Hallowmass: عيد جميع القدّيسين؛ Witch-House: بيت الساحرة؛ Azathoth: آزاثوث؛ Shub-Niggurath: شوب-نيغوراث
 - Meadow Hill: تلّة المرج؛ Hangman's Brook: جدول المشنقة؛ Orne's Gangway: ممرّ أورن؛ Court of Oyer and Terminer: محكمة التحقيق والفصل؛ Haverhill: هافرهيل
 - _Unaussprechlichen Kulten_ (von Junzt): «الطقوس اللامسمّاة»؛ Hydra / Argo Navis: الشجاع / السفينة
+
+## الظل الخارج من الزمن (The Shadow Out of Time, Lovecraft, 1936; text from hplovecraft.com)
+
+| English | Arabic | Note |
+|---|---|---|
+| Nathaniel Wingate Peaslee / Wingate | ناثانيال وينغيت بيزلي / وينغيت | |
+| Haverhill / Crane Street / Boardman Street | هافرهيل / شارع كرين / شارع بوردمان | |
+| Alice Keezar | أليس كيزار | |
+| the Great Race (of Yith) | الجنس العظيم (ييث) | the cone-shaped beings |
+| Eltdown Shards | شظايا إلتداون | |
+| the Elder Things (polypous) | الغابرون | not الأقدمون, which is the star-headed Old Ones of Mountains of Madness |
+| the Old Ones (star-headed) | الأقدمون | as in Mountains of Madness |
+| Pnakotic Manuscripts | المخطوطات البناكوتية | |
+| Cultes des Goules / De Vermis Mysteriis / Unaussprechlichen Kulten | طقوس الغيلان / أسرار الدود / عن الطقوس التي لا تُذكر | titles rendered |
+| Pilbarra / Perth / Great Sandy Desert | بيلبارا / برث / صحراء الرمال الكبرى | |
+| Mackenzie / Boyle / Tupper | ماكنزي / بويل / تبّر | |
+| Dyer / Freeborn / Ashley | دايير / فريبورن / آشلي | |
+| Buddai | بوداي | |
+| Yiang-Li / Tsan-Chan / Nug-Soth / Khephnes | يانغ-لي / تسان-تشان / نوغ-سوث / خفنيس | |
+| S'gg'ha | س'غ'غا | |
