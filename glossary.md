@@ -1534,6 +1534,12 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | St. Nicholas | القدّيس نيقولاوس | |
 
 
+## الهامس في الظلام (The Whisperer in Darkness, Lovecraft, 1931)
+- Wilmarth: ويلمارث؛ Henry Wentworth Akeley: هنري وينتورث أكلي؛ Noyes: نويز؛ Walter Brown: والتر براون؛ Townshend: تاونزند؛ Brattleboro: براتلبورو؛ Dark Mountain: الجبل المظلم؛ Round Hill: التل المستدير
+- Outer Ones / Outside Beings: «الخارجيون»؛ Mi-Go: المي-غو؛ Yuggoth: يوغوث؛ Pluto: بلوتو؛ Shub-Niggurath: شوب-نيغوراث؛ Nyarlathotep: نيارلاثوتب؛ Tsathoggua: تساثوغوا؛ Hounds of Tindalos: كلاب تيندالوس
+- K'n-yan / Yoth / N'kai: ك'ن-يان / يوث / ن'كاي؛ Klarkash-Ton: كلاركاش-تون
+- Source: Wikisource transcription of Weird Tales, August 1931 (not on Gutenberg; PD, no renewal). Letters and telegrams are blockquotes. The telegram signed «AKELY» keeps the Latin misspelling in `<bdi dir="ltr">`.
+- Akeley's typed letters (ch. 5) and the "Akeley" of ch. 7 speak in a formal, slightly stiff register on purpose.
 ## ما يجلبه القمر (What the Moon Brings)
 
 | English | العربية | Notes |
@@ -1578,6 +1584,18 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Kent | كنت | |
 | memory-face | وجه الذاكرة | |
 
+
+## The Unnamable / ما لا يُسمّى (Lovecraft; Wikisource, Weird Tales July 1925)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joel Manton | جويل مانتون | |
+| Carter (narrator) | كارتر | |
+| "The Attic Window" | «نافذة العلّية» | narrator's story |
+| Whispers (magazine) | «همسات» | |
+| Meadow Hill | تلّ المرج | |
+| St. Mary's Hospital | مستشفى سانت ماري | |
+| East High School | المدرسة الثانوية الشرقية | |
 ## سيليفايس (Celephaïs)
 
 | English | العربية | Notes |
@@ -1605,3 +1623,123 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Abel Foster | آبل فوستر | sexton |
 | Dominie Guilliam Slott | القس غيّوم سلوت | |
 | Mark Haines | مارك هينز | grocer; rustic speech = light Levantine-rural colloquial |
+## The Man of Stone / رجل الحجر (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ben Hayden / Jack | بن هايدن / جاك | narrator = Jack |
+| Henry Jackson | هنري جاكسون | |
+| Arthur Wheeler | آرثر ويلر | sculptor |
+| Mountain Top | ماونتن توب | village |
+| Daniel Morris ("Mad Dan") / Rose | دانيال موريس («دان المجنون») / روز | |
+| Sam Poole | سام بول | his speech: light Levantine-rural colloquial |
+| Van Kauran | فان كوران | |
+| Book of Eibon | كتاب إيبون | |
+| Tsathoggua / Yoth | تساثوغوا / يوث | |
+## نيارلاثوتب (Nyarlathotep, the prose poem)
+
+| English | العربية | Notes |
+|---|---|---|
+| Nyarlathotep | نيارلاثوتب | as in Rats in the Walls |
+| fellahin | الفلاحون |  |
+| crawling chaos | الفوضى الزاحفة |  |
+
+## اللعنة التي حلّت بسارناث (The Doom That Came to Sarnath)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mnar / Sarnath / Ib | مْنار / سارناث / إيب | |
+| Kadatheron / Ilarnek / Thraa / river Ai | كاداثيرون / إيلارنك / ثرا / نهر آي | |
+| Bokrug | بوكروغ | the water-lizard: السحلية المائية |
+| Taran-Ish / Gnai-Kah / Nargis-Hei / Zokkar | تاران-إيش / غناي-كاه / نارجيس-هاي / زوكار | |
+| Zo-Kalar / Tamash / Lobon | زو-كالار / تاماش / لوبون | |
+| Akurion / Rokol / Pnoth / Mtal | أكوريون / روكول / بنوث / متال | |
+| Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
+| cubit / stadia | ذراع / غلوة | |
+| chrysolite | زبرجد | |
+
+
+## The Hound / الكلب (Lovecraft; Wikisource, Weird Tales Feb 1924)
+
+| English | العربية | Notes |
+|---|---|---|
+| St. John | سانت جون | narrator's companion |
+| Baudelaire / Huysmans | بودلير / هويسمانس | |
+| Leng | لينغ | with Necronomicon entries |
+| the jade amulet | تعويذة اليشم | winged hound figure |
+| Victoria Embankment | رصيف فيكتوريا | London |
+| decadents / symbolists / pre-Raphaelites | المنحلّون / الرمزيون / ما قبل الرفائيلية | |
+## حقائق تتعلق بالمرحوم آرثر جيرمين (Facts Concerning the Late Arthur Jermyn and His Family)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jermyn | جيرمين |  |
+| Sir Wade / Philip / Robert / Nevil / Alfred / Arthur | السير ويد / فيليب / روبرت / نيفل / ألفرد / آرثر |  |
+| Samuel Seaton | صموئيل سيتون |  |
+| Mwanu | مواني |  |
+| M. Verhaeren | السيد فيرهارن |  |
+| Soames | سومز | butler |
+| Onga / Kaliri / N'bangus | الأونغا / الكاليري / النبانغو |  |
+| Brightholme | برايتهولم |  |
+| Knight's Head | رأس الفارس | inn |
+| Huntingdon | هنتنغدون |  |
+| the Stuffed Goddess | الإلهة المحشوّة |  |
+| Royal Anthropological Institute | المعهد الملكي للأنثروبولوجيا |  |
+
+## الآلهة الأخرى (The Other Gods)
+
+| English | العربية | Notes |
+|---|---|---|
+| Barzai the Wise | برزاي الحكيم | |
+| Hatheg-Kla | هاثيغ-كلا | |
+| Ngranek / Thurai / Lerion | نغرانك / ثوراي / ليريون | |
+| Sansu | سانسو | |
+| St. John's Eve | ليلة القديس يوحنا | |
+| landgrave | أمير | |
+| the other gods | الآلهة الأخرى | |
+
+## ما وراء جدار النوم (Beyond the Wall of Sleep)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joe Slater / Slaader | جو سلاتر / سلادر |  |
+| Peter Slader | بيتر سلادر |  |
+| Catskill | كاتسكيل |  |
+| Doctor Barnard / Fenton | الدكتور بارنارد / فنتون |  |
+| Algol, the Demon-Star | الغول، نجم الشيطان |  |
+| Tsan Chan | تسان تشان |  |
+| Nova Persei | نوفا برسيوس |  |
+| Garrett P. Serviss | غاريت ب. سيرفيس |  |
+| Capella / Arcturus / Orion's Sword | العيّوق / السماك الرامح / سيف الجوزاء |  |
+| white trash | الرعاع البيض | the narrator's wording |
+| straitjacket | قميص المجانين |  |
+| brother of light | أخو النور |  |
+| rustic speech | Levantine-rural colloquial | only in Slater's quoted shouts |
+
+## البيت العالي الغريب في الضباب (The Strange High House in the Mist)
+
+| English | العربية | Notes |
+|---|---|---|
+| Thomas Olney | توماس أولني | |
+| Terrible Old Man | الرجل العجوز المخيف | |
+| Granny Orne | الجدة أورن | |
+| Father Neptune / The Causeway | الأب نبتون / الطريق المرصوف | rock formations |
+| Nodens | نودنس | Lord of the Great Abyss: سيد الهاوية العظمى |
+| Narragansett Bay / Bristol Highlands | خليج نارغانست / بريستول هايتس | |
+| Hooper's Pond | بركة هوبر | |
+| Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
+
+## المقبرة (The Tomb)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jervas Dudley / Jervas Hyde | جيرفاس دادلي / جيرفاس هايد |  |
+| the Hydes | آل هايد |  |
+| Sir Geoffrey Hyde | السير جيفري هايد |  |
+| Squire Brewster | السيد برو ستر |  |
+| Goodman Simpson | المعلّم سيمبسون |  |
+| Hiram | هيرام |  |
+| Palinurus | بالينوروس |  |
+| Chesterfield / Rochester / Gay / Prior | تشسترفيلد / روتشستر / غاي / برايور |  |
+| Anacreon | أناكريون |  |
+| Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
