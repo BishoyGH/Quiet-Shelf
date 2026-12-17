@@ -1473,3 +1473,23 @@ Decision: plain MSA, dialogue in «...»; the three sections are headed ١ ٢ ٣
 | "Halloa! Below there!" | «هيه! في الأسفل!» | |
 
 Decision: the narrator is a man; the signal-man addresses him «يا سيدي». Dialogue in «...». The illustration marker in the source is omitted.
+
+## السيّد والخادم / Master and Man (Tolstoy, 1895; Louise and Aylmer Maude, Gutenberg #986)
+
+| English | العربية | Notes |
+|---|---|---|
+| Vasili Andreevich Brekhunov | فاسيلي أندريفيتش بريخونوف | merchant; also أندريفيتش |
+| Nikita (Stepanych) | نيكيتا (ستيبانيتش) | labourer |
+| Martha | مارفا | Nikita's wife |
+| Mukhorty | موخورتي | the stallion |
+| Petrushka | بتروشكا | |
+| Isay | إيساي | horse-thief |
+| Taras | تاراس | the old host at Grishkino |
+| Grishkino / Goryachkin | غريشكينو / غوريتشكين | |
+| Karamyshevo / Molchanovka | كاراميشيفو / مولتشانوفكا | |
+| The Crosses (Kresty) | الصلبان | Vasili's village |
+| Paulson's primer | كتاب بولسون التعليمي | |
+| Second Guild merchant | تاجر من الدرجة الثانية | |
+| verst / sazheen / desyatin | فرست / ساجين / ديسياتين | |
+| St. Nicholas | القدّيس نيقولاوس | |
+
