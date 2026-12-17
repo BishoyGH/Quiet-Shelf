@@ -2241,3 +2241,21 @@ Decision (all six): plain literary MSA, same conventions as the other Chekhov en
 | Lobster Quadrille | رقصة الكركند | |
 | Whiting | سمك اللمّاع | invented so that "does the boots and shoes" (تلمّع) keeps its pun |
 | Porpoise / purpose | الدلفين / الدليل | pun re-made |
+
+## Through the Looking-Glass / عبر المرآة (Lewis Carroll, 1871; Gutenberg #12)
+
+Same register as Alice's Adventures in Wonderland (see above). Chapter files: `chapter-01` is the dedicatory poem, `chapter-02` to `chapter-13` are chapters I to XII. The chess diagram and move list at the front are not translated. "Jabberwocky" is re-made with Arabic coinages that Humpty Dumpty's explanations in ch. 6 are rewritten to fit.
+
+| English | العربية | Notes |
+|---|---|---|
+| Looking-glass | المرآة | house: بيت المرآة |
+| Kitty (the black kitten), Snowdrop (the white one) | قطتي، ثلجة | |
+| Red Queen, White Queen, Red King, White King | الملكة الحمراء، الملكة البيضاء، الملك الأحمر، الملك الأبيض | |
+| Lily | سوسنة | White Queen's daughter |
+| Pawn, Knight, Castle, Check | البيدق، الفارس، القلعة، كِشّ | |
+| Tiger-lily, Rose, Daisy, Violet, Larkspur | زنبقة النمر، الوردة، الأقحوانة، البنفسجة، مهماز الفارس | |
+| Jabberwocky / Jabberwock / Jubjub bird / Bandersnatch | الجَبَرْوَقيّة / الجَبَرْوَق / الجُبْجُب / البَنْدَرْسْنات | |
+| brillig, slithy, toves, gyre, gimble, wabe | العَصْرُواء، اللَّزِنَة، السَّحْلَبات، يَلْوَلِبُ، يَبْرُمُ، الظِّلالة | portmanteaus explained in ch. 6 |
+| mimsy, borogoves, mome raths, outgrabe | بائِشَة، النُّفاشيف، الخُضَنِيز التائهة، تَزْعَطِسُ | |
+| vorpal, manxome, Tumtum, uffish, tulgey | الصَّرْبَت، الغَشْمَشِيّ، الدُّمْدُم، أُفْفِيّ، الدَّكِثَة | |
+| whiffling, burbled, galumphing, beamish, frabjous, chortled | يَهَفْهِفُ، يُغَرْغِرُ، يُبَخْتِزُ، بَشْرِق، فَرْبَهيج، ضَحْخَرَ | |

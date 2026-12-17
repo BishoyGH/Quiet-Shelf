@@ -1820,6 +1820,18 @@ export const books: Book[] = [
     genres: ['خيال', 'حكايات شعبية'],
     color: '#3a4a5c',
   },
+  {
+    kind: 'novel',
+    slug: 'through-the-looking-glass',
+    title: 'عبر المرآة',
+    original: 'Through the Looking-Glass, and What Alice Found There',
+    author: 'لويس كارول',
+    authorOriginal: 'Lewis Carroll',
+    year: '1871',
+    blurb: 'تعبر أليس المرآة المعلّقة فوق المدفأة، فتجد عالمًا تُلعب فيه لعبة شطرنج هائلة: أزهار تتكلم، وملكة تركض لتبقى في مكانها، وبيضة تُدعى همتي دمتي، وطريق طويل إلى المربع الثامن لتصير ملكة.',
+    genres: ['خيال', 'حكايات شعبية'],
+    color: '#5a3a3a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
