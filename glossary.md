@@ -987,6 +987,25 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
 | sires-tree (Burton's spelling of the sirisa tree) | شجرة السيريس | the tree where the corpse hangs; not "ancestors" |
 
+## النجم القطبي (Polaris)
+
+| English | العربية | Notes |
+|---|---|---|
+| Polaris / Pole Star | النجم القطبي | title and text |
+| Lomar | لومار |  |
+| Olathoe | أولاثوي |  |
+| Sarkia | سركيا |  |
+| Noton / Kadiphonek | نوتون / كاديفونيك |  |
+| Alos | ألوس |  |
+| Daikos | دايكوس |  |
+| Inutos | الإينوتو |  |
+| Zobna / Zobnarian Fathers | زوبنا / آباء زوبنا |  |
+| Gnophkehs | النوفكيه |  |
+| Pnakotic manuscripts | مخطوطات بناكوت |  |
+| Thapnen / Banof | ثابنين / بانوف |  |
+| Cassiopeia / Charles' Wain / Arcturus / Coma Berenices / Aldebaran | ذات الكرسي / العربة / السِّماك الرامح / شعر برنيس / الدبران |  |
+| Eskimos | الإسكيمو | the story's own wording |
+
 ## The Horror at Red Hook / الرعب في ريد هوك (Lovecraft)
 
 | English | العربية | Notes |
@@ -1521,3 +1540,163 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 - K'n-yan / Yoth / N'kai: ك'ن-يان / يوث / ن'كاي؛ Klarkash-Ton: كلاركاش-تون
 - Source: Wikisource transcription of Weird Tales, August 1931 (not on Gutenberg; PD, no renewal). Letters and telegrams are blockquotes. The telegram signed «AKELY» keeps the Latin misspelling in `<bdi dir="ltr">`.
 - Akeley's typed letters (ch. 5) and the "Akeley" of ch. 7 speak in a formal, slightly stiff register on purpose.
+## ما يجلبه القمر (What the Moon Brings)
+
+| English | العربية | Notes |
+|---|---|---|
+| condor | كندور | |
+| lotos (lotus) | لوتس | |
+| eikon | تمثال | |
+
+## السفينة البيضاء (The White Ship)
+
+| English | العربية | Notes |
+|---|---|---|
+| Basil Elton | باسل إلتون | |
+| North Point | الرأس الشمالي | |
+| Zar / Thalarion / Akariel / Lathi | زار / ثالاريون / أكارييل / لاثي | |
+| Xura | زورا | |
+| Sona-Nyl | سونا-نيل | |
+| Tharp | ثارب | |
+| Cathuria / Narg / Dorieb / Camorin | كاثوريا / نارغ / دوريب / كامورين | |
+
+
+## In the Vault / في القبو (Lovecraft; Wikisource, Tryout Nov 1925)
+
+| English | العربية | Notes |
+|---|---|---|
+| George Birch | جورج بيرتش | undertaker |
+| Peck Valley | وادي بيك | |
+| Dr. Davis | الدكتور ديفيس | |
+| Matthew (Matt) Fenner | ماثيو (ماث) فينر | |
+| Asaph Sawyer | آساف سوير | |
+| Darius Peck | داريوس بيك | |
+| Hannah Bixby / Judge Capwell | حنّة بيكسبي / القاضي كابويل | |
+| Armington / Edwin | أرمنغتون / إدوين | |
+| receiving tomb | مقبرة الاستقبال | vault for winter storage of bodies |
+## هيبنوس (Hypnos)
+
+| English | العربية | Notes |
+|---|---|---|
+| Hypnos | هيبنوس | god of sleep; the signature ΥΠΝΟΣ kept in Greek letters |
+| Corona Borealis | الإكليل الشمالي | |
+| Pentelicus | بنتيليكوس | marble |
+| Kent | كنت | |
+| memory-face | وجه الذاكرة | |
+
+
+## The Unnamable / ما لا يُسمّى (Lovecraft; Wikisource, Weird Tales July 1925)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joel Manton | جويل مانتون | |
+| Carter (narrator) | كارتر | |
+| "The Attic Window" | «نافذة العلّية» | narrator's story |
+| Whispers (magazine) | «همسات» | |
+| Meadow Hill | تلّ المرج | |
+| St. Mary's Hospital | مستشفى سانت ماري | |
+| East High School | المدرسة الثانوية الشرقية | |
+## سيليفايس (Celephaïs)
+
+| English | العربية | Notes |
+|---|---|---|
+| Kuranes | كورانيس | |
+| Celephaïs / Ooth-Nargai | سيليفايس / أوث-نارغاي | |
+| Tanarian Hills / Mount Aran / Naraxa | تلال تانارين / جبل أران / نهر ناراكسا | |
+| Nath-Horthath / Athib | ناث-هورثاث / أثيب | |
+| Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
+| King Kynaratholis | الملك كيناراثوليس | |
+| Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
+
+## نيارلاثوتب (Nyarlathotep, the prose poem)
+
+| English | العربية | Notes |
+|---|---|---|
+| Nyarlathotep | نيارلاثوتب | as in Rats in the Walls |
+| fellahin | الفلاحون |  |
+| crawling chaos | الفوضى الزاحفة |  |
+
+## اللعنة التي حلّت بسارناث (The Doom That Came to Sarnath)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mnar / Sarnath / Ib | مْنار / سارناث / إيب | |
+| Kadatheron / Ilarnek / Thraa / river Ai | كاداثيرون / إيلارنك / ثرا / نهر آي | |
+| Bokrug | بوكروغ | the water-lizard: السحلية المائية |
+| Taran-Ish / Gnai-Kah / Nargis-Hei / Zokkar | تاران-إيش / غناي-كاه / نارجيس-هاي / زوكار | |
+| Zo-Kalar / Tamash / Lobon | زو-كالار / تاماش / لوبون | |
+| Akurion / Rokol / Pnoth / Mtal | أكوريون / روكول / بنوث / متال | |
+| Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
+| cubit / stadia | ذراع / غلوة | |
+| chrysolite | زبرجد | |
+
+
+## The Hound / الكلب (Lovecraft; Wikisource, Weird Tales Feb 1924)
+
+| English | العربية | Notes |
+|---|---|---|
+| St. John | سانت جون | narrator's companion |
+| Baudelaire / Huysmans | بودلير / هويسمانس | |
+| Leng | لينغ | with Necronomicon entries |
+| the jade amulet | تعويذة اليشم | winged hound figure |
+| Victoria Embankment | رصيف فيكتوريا | London |
+| decadents / symbolists / pre-Raphaelites | المنحلّون / الرمزيون / ما قبل الرفائيلية | |
+## حقائق تتعلق بالمرحوم آرثر جيرمين (Facts Concerning the Late Arthur Jermyn and His Family)
+
+| English | العربية | Notes |
+|---|---|---|
+| Jermyn | جيرمين |  |
+| Sir Wade / Philip / Robert / Nevil / Alfred / Arthur | السير ويد / فيليب / روبرت / نيفل / ألفرد / آرثر |  |
+| Samuel Seaton | صموئيل سيتون |  |
+| Mwanu | مواني |  |
+| M. Verhaeren | السيد فيرهارن |  |
+| Soames | سومز | butler |
+| Onga / Kaliri / N'bangus | الأونغا / الكاليري / النبانغو |  |
+| Brightholme | برايتهولم |  |
+| Knight's Head | رأس الفارس | inn |
+| Huntingdon | هنتنغدون |  |
+| the Stuffed Goddess | الإلهة المحشوّة |  |
+| Royal Anthropological Institute | المعهد الملكي للأنثروبولوجيا |  |
+
+## الآلهة الأخرى (The Other Gods)
+
+| English | العربية | Notes |
+|---|---|---|
+| Barzai the Wise | برزاي الحكيم | |
+| Hatheg-Kla | هاثيغ-كلا | |
+| Ngranek / Thurai / Lerion | نغرانك / ثوراي / ليريون | |
+| Sansu | سانسو | |
+| St. John's Eve | ليلة القديس يوحنا | |
+| landgrave | أمير | |
+| the other gods | الآلهة الأخرى | |
+
+## ما وراء جدار النوم (Beyond the Wall of Sleep)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joe Slater / Slaader | جو سلاتر / سلادر |  |
+| Peter Slader | بيتر سلادر |  |
+| Catskill | كاتسكيل |  |
+| Doctor Barnard / Fenton | الدكتور بارنارد / فنتون |  |
+| Algol, the Demon-Star | الغول، نجم الشيطان |  |
+| Tsan Chan | تسان تشان |  |
+| Nova Persei | نوفا برسيوس |  |
+| Garrett P. Serviss | غاريت ب. سيرفيس |  |
+| Capella / Arcturus / Orion's Sword | العيّوق / السماك الرامح / سيف الجوزاء |  |
+| white trash | الرعاع البيض | the narrator's wording |
+| straitjacket | قميص المجانين |  |
+| brother of light | أخو النور |  |
+| rustic speech | Levantine-rural colloquial | only in Slater's quoted shouts |
+
+## البيت العالي الغريب في الضباب (The Strange High House in the Mist)
+
+| English | العربية | Notes |
+|---|---|---|
+| Thomas Olney | توماس أولني | |
+| Terrible Old Man | الرجل العجوز المخيف | |
+| Granny Orne | الجدة أورن | |
+| Father Neptune / The Causeway | الأب نبتون / الطريق المرصوف | rock formations |
+| Nodens | نودنس | Lord of the Great Abyss: سيد الهاوية العظمى |
+| Narragansett Bay / Bristol Highlands | خليج نارغانست / بريستول هايتس | |
+| Hooper's Pond | بركة هوبر | |
+| Belcher / Shirley / Pownall / Bernard | بلتشر / شيرلي / باونال / برنارد | colonial governors |
