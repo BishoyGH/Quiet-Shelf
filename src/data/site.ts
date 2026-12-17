@@ -825,6 +825,18 @@ export const books: Book[] = [
     genres: ['فلسفي'],
     color: '#4b5a52',
   },
+  {
+    kind: 'story',
+    slug: 'what-the-moon-brings',
+    title: 'ما يجلبه القمر',
+    original: 'What the Moon Brings',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1923',
+    blurb: 'راوٍ يكره القمر لأنه يحيل المشاهد المألوفة غريبة بشعة، فيتبع وجوه اللوتس الميتة في حديقة بلا نهاية إلى بحر لا اسم له، وتنحسر مياهه عن مدينة غارقة وعن شيء أفظع.',
+    genres: ['رعب', 'غموض'],
+    color: '#2f3b4a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
