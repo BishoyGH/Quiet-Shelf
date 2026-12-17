@@ -1317,6 +1317,19 @@ export const books: Book[] = [
     genres: ['رعب'],
     color: '#4a3f2a',
   },
+  {
+    kind: 'story',
+    slug: 'the-last-test',
+    title: 'الاختبار الأخير',
+    original: 'The Last Test',
+    author: 'أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت',
+    authors: ['أدولف دي كاسترو', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Adolphe de Castro, revised by H. P. Lovecraft',
+    year: '1928',
+    blurb: 'طبيب وعالم يُعيَّن في سجن سان كوينتن، فتنتشر حمّى سوداء في سان فرانسيسكو بين الذعر، ويقف إلى جانبه مساعد هزيل ضاحك، ويحاول الحاكم إنقاذ الطبيب وأخته.',
+    genres: ['رعب'],
+    color: '#3b3a44',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>

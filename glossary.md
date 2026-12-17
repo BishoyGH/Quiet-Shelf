@@ -1870,3 +1870,7 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Huitzilopotchli / Mictlanteuctli | هويتزيلوبوتشتلي / ميكتلانتيكوتلي | |
 | Quetzalcoatl | كيتسالكواتل | |
 | «Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl» | «كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل» | chant, transliterated as in the story |
+
+## The Last Test / الاختبار الأخير
+- ألفريد سكايلر كلارندون، جورجينا، جيمس دالتون، سوراما، سان كوينتن، ويلفريد جونز، مارغريتا، ديك، تسانبو، ماكنيل، ميلر
+- Black fever: الحمى السوداء
