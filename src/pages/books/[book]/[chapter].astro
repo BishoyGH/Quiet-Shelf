@@ -3,7 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { books, site, isMultiChapter } from '../../../data/site';
 import Finish from '../../../components/Finish.astro';
-import { readingLabel } from '../../../data/readingTime';
+import ReaderSide from '../../../components/ReaderSide.astro';
+import { readingLabel, readingMinutes } from '../../../data/readingTime';
 import { errorReportUrl } from '../../../data/errorLink';
 export async function getStaticPaths() {
   const all = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
@@ -21,6 +22,7 @@ const { Content } = await render(entry);
 const url = `/books/${book}/${chapter}/`;
 ---
 <Base title={`${entry.data.title} — ${b.title}`} reader toc={toc} tocTitle={b.title} current={url}>
+  <ReaderSide slot="aside" slug={book!} minutes={readingMinutes(entry.body)} toc={toc} current={url} backHref={`/books/${book}/`} backLabel="صفحة الكتاب" reportHref={errorReportUrl(b.title, chapter!, entry.data.title)} />
   <p class="meta"><a href={`/books/${book}/`}>{b.title}</a> · {b.author}</p>
   <h1>{entry.data.title}</h1>
   <p class="labels"><span class="label">{site.aiLabel}</span> <span class="label time">{readingLabel(entry.body)}</span></p>

@@ -19,6 +19,16 @@ const { reader } = Astro.props;
       toc.addEventListener('click', function (e) { if (e.target === toc) toc.close(); });
       toc.querySelector('[data-close]').addEventListener('click', function () { toc.close(); });
     }
+    // Side panel chapter list (desktop): read marks and current chapter in view
+    var sideToc = document.getElementById('side-toc');
+    if (sideToc) {
+      var sr = {}; try { sr = JSON.parse(localStorage.getItem('qs-read') || '{}'); } catch (e) {}
+      sideToc.querySelectorAll('li[data-url]').forEach(function (li) { if (sr[li.dataset.url]) li.classList.add('read'); });
+      var sc = sideToc.querySelector('li.cur'); if (sc) sideToc.scrollTop = Math.max(0, sc.getBoundingClientRect().top - sideToc.getBoundingClientRect().top + sideToc.scrollTop - sideToc.clientHeight / 2);
+    }
+    document.querySelectorAll('[data-side]').forEach(function (b) {
+      b.addEventListener('click', function () { var t = document.getElementById(b.dataset.side === 'aa' ? 'aa-btn' : 'marks-btn'); if (t) t.click(); });
+    });
     // Read marks in the chapter list of a book page
     document.querySelectorAll('.list li[data-url]').forEach(function (li) {
       try { if (JSON.parse(localStorage.getItem('qs-read') || '{}')[li.dataset.url]) li.classList.add('read'); } catch (e) {}
@@ -41,6 +51,8 @@ const { reader } = Astro.props;
     }
 
     var top = document.getElementById('top'), bar = document.getElementById('progress-bar');
+    var sidePct = document.getElementById('side-pct'), sideBar = document.getElementById('side-bar'), sideLeft = document.getElementById('side-left');
+    var sideMin = sidePct ? parseFloat(document.getElementById('side').dataset.minutes) || 0 : 0;
     var url = location.pathname, lastY = scrollY, ticking = false, marked = false;
 
     function ratio() {
@@ -58,6 +70,10 @@ const { reader } = Astro.props;
       ticking = false;
       var p = ratio();
       if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
+      if (sidePct) {
+        sidePct.textContent = Math.round(p * 100) + '%'; sideBar.style.width = (p * 100).toFixed(1) + '%';
+        var left = Math.ceil(sideMin * (1 - p)); sideLeft.textContent = left > 0 ? 'نحو ' + left + ' د متبقية' : 'أنهيتَ القراءة';
+      }
       if (p >= 0.95) markRead();
       var y = scrollY;
       // Hide the bar while reading down, show it when scrolling up or near the top.

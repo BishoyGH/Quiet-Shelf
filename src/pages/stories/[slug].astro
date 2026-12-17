@@ -3,7 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { books, site } from '../../data/site';
 import Finish from '../../components/Finish.astro';
-import { readingLabel } from '../../data/readingTime';
+import ReaderSide from '../../components/ReaderSide.astro';
+import { readingLabel, readingMinutes } from '../../data/readingTime';
 import { errorReportUrl } from '../../data/errorLink';
 export async function getStaticPaths() {
   const all = await getCollection('stories');
@@ -16,6 +17,7 @@ const { Content } = await render(entry);
 const url = `/stories/${slug}/`;
 ---
 <Base title={`${entry.data.title} — ${b.author}`} reader>
+  <ReaderSide slot="aside" slug={slug!} minutes={readingMinutes(entry.body)} backHref="/" backLabel="العودة إلى الرف" reportHref={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)} />
   <p class="meta"><a href="/">{site.name}</a> · {b.author} · <bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi> · {b.year}</p>
   <h1>{entry.data.title}</h1>
   <p class="labels"><span class="label">{site.aiLabel}</span> <span class="label time">{readingLabel(entry.body)}</span></p>

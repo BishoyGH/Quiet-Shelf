@@ -70,7 +70,7 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
         </div>
         {reader && <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>}
       </header>
-      <main id="main"><slot /></main>
+      <main id="main" class={reader ? 'reader-main' : undefined}><slot />{Astro.slots.has('aside') && <aside class="reader-side" aria-label="عن هذا العمل"><slot name="aside" /></aside>}</main>
       <footer>
         <p>نصوص الأعمال الأصلية من الملكية العامة. الترجمات العربية مرخّصة CC0، والشيفرة البرمجية برخصة MIT.</p>
         <p>وجدتَ خطأً؟ <a href={`${site.repo}/issues`}>أبلِغ عنه على GitHub</a>.</p>

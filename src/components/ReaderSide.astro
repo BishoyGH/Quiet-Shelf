@@ -1,0 +1,48 @@
+---
+// Desktop-only side panel for reading pages (shown at 70rem+ by CSS; hidden below).
+// Meta info, live progress (filled in by ReaderUi.astro), chapter list and quick actions.
+import { books, shelvesOf, worksOf } from '../data/site';
+interface Props {
+  slug: string;
+  minutes: number;                        // reading time of the current page
+  toc?: { href: string; title: string }[]; // chapters (books only)
+  current?: string;
+  backHref: string; backLabel: string;
+  reportHref: string;
+}
+const { slug, minutes, toc, current = '', backHref, backLabel, reportHref } = Astro.props;
+const b = books.find((x) => x.slug === slug)!;
+const shelves = shelvesOf(b).filter((s) => worksOf(s).length >= 2);
+const idx = toc ? toc.findIndex((t) => t.href === current) : -1;
+---
+<div class="side-card side-work">
+  <a class="cover" href={backHref} style={`--c:${b.color}`} tabindex="-1" aria-hidden="true"><span>{b.title}</span></a>
+  <div>
+    <b>{b.title}</b>
+    <div class="meta">{b.author} · {b.year}</div>
+    <div class="meta"><bdi lang="en">{b.original}</bdi></div>
+  </div>
+</div>
+<div class="side-card" id="side" data-minutes={minutes}>
+  <div class="side-pct"><span>التقدّم في {toc ? 'الفصل' : 'القصة'}</span><b id="side-pct">0%</b></div>
+  <div class="cprog"><i id="side-bar"></i></div>
+  <div class="meta" id="side-left">نحو {minutes} د متبقية</div>
+  {toc && idx >= 0 && <div class="meta">الفصل {idx + 1} من {toc.length}</div>}
+</div>
+{toc && (
+  <div class="side-card">
+    <ol class="side-toc" id="side-toc">
+      {toc.map((t) => <li data-url={t.href} class={t.href === current ? 'cur' : undefined}><a href={t.href} aria-current={t.href === current ? 'page' : undefined}>{t.title}</a></li>)}
+    </ol>
+  </div>
+)}
+<div class="side-card">
+  <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}{shelves.map((s) => <a class="tag shelf-tag" href={`/shelves/${s.slug}/`}>{s.title}</a>)}</div>
+  <div class="meta">{`ترجمة ومراجعة بالذكاء الاصطناعي`}</div>
+</div>
+<div class="side-actions">
+  <button type="button" data-side="aa">Aa الإعدادات</button>
+  <button type="button" data-side="marks">علاماتي</button>
+  <a href={backHref}>{backLabel}</a>
+  <a href={reportHref}>أبلِغ عن خطأ</a>
+</div>
