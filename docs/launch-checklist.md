@@ -60,3 +60,4 @@
 - [ ] Lovecraft collaborations batch C (The Disinterment, The Loved Dead, The Ghost-Eater; Weird Tales via Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-c.md`).
 - [ ] The Electric Executioner (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Adolphe de Castro and H. P. Lovecraft, 1930 printing of the 1929 story)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-electric-executioner.md`).
 - [ ] The Challenge from Beyond (Lovecraft's section only; Wikisource, source unknown): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-challenge-from-beyond.md`).
+- [ ] The Dreams in the Witch House (Lovecraft, Wikisource Weird Tales 1933): drafted 2026-12-17 as a single story file (106 paragraphs), fresh-session revision still owed (see `docs/revision-the-dreams-in-the-witch-house.md`).
