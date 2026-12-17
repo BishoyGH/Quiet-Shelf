@@ -1578,6 +1578,18 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Kent | كنت | |
 | memory-face | وجه الذاكرة | |
 
+
+## The Unnamable / ما لا يُسمّى (Lovecraft; Wikisource, Weird Tales July 1925)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joel Manton | جويل مانتون | |
+| Carter (narrator) | كارتر | |
+| "The Attic Window" | «نافذة العلّية» | narrator's story |
+| Whispers (magazine) | «همسات» | |
+| Meadow Hill | تلّ المرج | |
+| St. Mary's Hospital | مستشفى سانت ماري | |
+| East High School | المدرسة الثانوية الشرقية | |
 ## سيليفايس (Celephaïs)
 
 | English | العربية | Notes |
