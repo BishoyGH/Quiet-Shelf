@@ -1107,6 +1107,18 @@ export const books: Book[] = [
     genres: ['رعب'],
     color: '#3f4a3a',
   },
+  {
+    kind: 'story',
+    slug: 'the-dream-quest-of-unknown-kadath',
+    title: 'سعي كاداث المجهولة في عالم الأحلام',
+    original: 'The Dream-Quest of Unknown Kadath',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1927',
+    blurb: 'راندولف كارتر يحلم ثلاث مرات بمدينة غروب عجيبة ثم يُحرَم منها، فيخوض أرض الأحلام كلها من غابة الزوغ إلى القمر وهاوية الغيلان بحثًا عن كاداث المجهولة ليسأل الآلهة أن تدلّه عليها.',
+    genres: ['أساطير', 'غموض'],
+    color: '#34405e',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
