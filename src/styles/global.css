@@ -221,7 +221,9 @@ nav.pager a:hover { border-color:var(--acc); box-shadow:var(--shadow); }
 .seg-row { padding:0; gap:0; border:1px solid var(--line); border-radius:1.4rem; overflow:hidden; background:var(--card); width:fit-content; max-width:100%; }
 .seg-row .chip { border:0; border-radius:0; background:transparent; }
 .seg-row .chip + .chip { border-inline-start:1px solid var(--line); }
-.seg-row .chip.filter-btn { margin-inline-start:0; }
+.form-row { display:flex; align-items:center; gap:.5rem; }
+.form-row .seg-row { flex:0 1 auto; min-width:0; overflow-x:auto; scrollbar-width:none; }
+.form-row .chip.filter-btn { margin-inline-start:auto; }
 .seg-row .chip[aria-pressed="true"] { background:var(--fg); color:var(--bg); }
 /* One container width on every page: 56rem on tablets, 72rem on desktop (phones: 40rem) */
 @media (min-width:44rem) { .wrap { max-width:56rem; } }

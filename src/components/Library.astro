@@ -31,12 +31,14 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     <button type="button" class="chip" data-all aria-pressed="true">الكل</button>
     {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}
   </div>
+  <div class="form-row">
   <div class="chips seg-row" id="form-chips" role="group" aria-label="الشكل">
     <button type="button" class="chip" data-form="novel" aria-pressed="false">رواية</button>
     <button type="button" class="chip" data-form="collection" aria-pressed="false">مجموعة</button>
     <button type="button" class="chip" data-form="book" aria-pressed="false">كتاب</button>
     <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button>
-    <button type="button" class="chip filter-btn" id="open-filters" aria-haspopup="dialog">⚙ الفلاتر <span id="fcount"></span></button>
+  </div>
+  <button type="button" class="chip filter-btn" id="open-filters" aria-haspopup="dialog">⚙ الفلاتر <span id="fcount"></span></button>
   </div>
 
   <div class="lib-bar">
