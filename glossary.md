@@ -1793,6 +1793,20 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Anacreon | أناكريون |  |
 | Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
 
+## Out of the Aeons / من أعماق الدهور (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Cabot Museum of Archaeology | متحف كابوت للآثار | Boston |
+| Richard H. Johnson | ريتشارد هـ. جونسون | curator, narrator |
+| Wentworth Moore / William Minot | ونتورث مور / ويليام مينو | |
+| Weatherbee / Eridanus | ويذربي / إريدانوس | captain / ship |
+| von Junzt, Nameless Cults (Black Book) | فون يونتس، «الطوائف المجهولة» («الكتاب الأسود») | |
+| Mu / Naacal / K'naa / Yaddith-Gho | مو / الناكالية / كنا / يادّيث-غو | |
+| Ghatanothoa | غاتانوثوا | |
+| T'yog / Imash-Mo / King Thabon | تيوغ / إيماش-مو / الملك ثابون | |
+| Nagob | ناغوب | |
+| Etienne-Laurent de Marigny | إتيان-لوران دو مارينيي | |
 ## Lovecraft collaborations, batch B (Sorcery of Aphlar, Four O'Clock, Till A' the Seas, Tree on the Hill)
 
 | English | العربية | Notes |
