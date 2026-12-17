@@ -986,3 +986,22 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Mantra, Shastra, Veda | مانترا، شاسترا، فيدا | |
 | pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
 | sires-tree (Burton's spelling of the sirisa tree) | شجرة السيريس | the tree where the corpse hangs; not "ancestors" |
+
+## النجم القطبي (Polaris)
+
+| English | العربية | Notes |
+|---|---|---|
+| Polaris / Pole Star | النجم القطبي | title and text |
+| Lomar | لومار |  |
+| Olathoe | أولاثوي |  |
+| Sarkia | سركيا |  |
+| Noton / Kadiphonek | نوتون / كاديفونيك |  |
+| Alos | ألوس |  |
+| Daikos | دايكوس |  |
+| Inutos | الإينوتو |  |
+| Zobna / Zobnarian Fathers | زوبنا / آباء زوبنا |  |
+| Gnophkehs | النوفكيه |  |
+| Pnakotic manuscripts | مخطوطات بناكوت |  |
+| Thapnen / Banof | ثابنين / بانوف |  |
+| Cassiopeia / Charles' Wain / Arcturus / Coma Berenices / Aldebaran | ذات الكرسي / العربة / السِّماك الرامح / شعر برنيس / الدبران |  |
+| Eskimos | الإسكيمو | the story's own wording |
