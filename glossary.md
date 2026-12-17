@@ -1623,3 +1623,15 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
 | cubit / stadia | ذراع / غلوة | |
 | chrysolite | زبرجد | |
+
+## الآلهة الأخرى (The Other Gods)
+
+| English | العربية | Notes |
+|---|---|---|
+| Barzai the Wise | برزاي الحكيم | |
+| Hatheg-Kla | هاثيغ-كلا | |
+| Ngranek / Thurai / Lerion | نغرانك / ثوراي / ليريون | |
+| Sansu | سانسو | |
+| St. John's Eve | ليلة القديس يوحنا | |
+| landgrave | أمير | |
+| the other gods | الآلهة الأخرى | |

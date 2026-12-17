@@ -933,6 +933,18 @@ export const books: Book[] = [
     genres: ['رعب', 'أساطير'],
     color: '#2f4a3a',
   },
+  {
+    kind: 'story',
+    slug: 'the-other-gods',
+    title: 'الآلهة الأخرى',
+    original: 'The Other Gods',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1933',
+    blurb: 'عالم متبحّر في أسرار الآلهة يقنع تلميذه الكاهن الشاب بتسلق جبل هاثيغ-كلا ليرى آلهة الأرض ترقص، فيرى ما هو أفظع منها.',
+    genres: ['رعب', 'أساطير'],
+    color: '#3a3a5a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
