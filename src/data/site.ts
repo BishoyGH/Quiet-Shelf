@@ -176,6 +176,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'herbert-west-reanimator',
+    title: 'هربرت ويست، مُعيد الحياة',
+    original: 'Herbert West—Reanimator',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1922',
+    blurb: 'طالب طب في جامعة ميسكاتونيك يكرّس حياته لإحياء الموتى، ويجرّ رفيقه المرتعب من القبور إلى ساحات الحرب العظمى.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#2e3b34',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',
@@ -1342,6 +1354,19 @@ export const books: Book[] = [
     blurb: 'مسافر وحيد يأوي من العاصفة إلى بيت في غابة مسكونة، فيرى في ضوء القمر الكامل ما لا تحتمله العيون.',
     genres: ['رعب'],
     color: '#2f2f3f',
+  },
+  {
+    kind: 'story',
+    slug: 'the-electric-executioner',
+    title: 'المُعدِم الكهربائي',
+    original: 'The Electric Executioner',
+    author: 'أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت',
+    authors: ['أدولف دي كاسترو', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Adolphe de Castro, revised by H. P. Lovecraft',
+    year: '1930',
+    blurb: 'مدقّق حسابات يطارد موظفًا هاربًا في المكسيك عام ١٨٨٩، فيجد نفسه ليلة كاملة في مقصورة قطار مع مخترع مجنون يريد أن يجرّب عليه كرسيه الكهربائي.',
+    genres: ['رعب'],
+    color: '#4a3f2a',
   },
 ];
 
