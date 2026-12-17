@@ -53,3 +53,4 @@
 - [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
 - [ ] Winged Death (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-winged-death.md`).
 - [ ] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-nameless-city.md`).
+- [ ] The Dream-Quest of Unknown Kadath (Lovecraft; Wikisource, Arkham House 1943 printing): drafted 2026-12-17 as a single story file (254 paragraphs), fresh-session revision still owed (see `docs/revision-the-dream-quest-of-unknown-kadath.md`).

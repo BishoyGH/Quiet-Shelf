@@ -1770,3 +1770,40 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Chesterfield / Rochester / Gay / Prior | تشسترفيلد / روتشستر / غاي / برايور |  |
 | Anacreon | أناكريون |  |
 | Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
+
+## سعي كاداث المجهولة في عالم الأحلام (The Dream-Quest of Unknown Kadath; Wikisource, Arkham House 1943 printing)
+
+Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس، نغرانك، سيرنيريا، نودنس).
+
+| English | العربية | Notes |
+|---|---|---|
+| Nasht / Kaman-Thah | ناشت / كامان-ثاه | priests of the cavern of flame |
+| Zoogs | الزوغ | |
+| Pnakotic Manuscripts / Seven Cryptical Books of Hsan | المخطوطات البناكوتية / أسفار هسان السبعة الغامضة | |
+| Olathoe / Lomar / the Gnophkehs | أولاثوي / لومار / النوفكيه | |
+| Hatheg / Nir / Ulthar / Lerion | هاثيغ / نير / أولثار / ليريون | |
+| Dylath-Leen / Parg / Baharna | دايلاث-لين / بارغ / باهارنا | |
+| Oriab / Yath / Thon and Thal / Zar | أورياب / ياث / ثون وثال / زار | |
+| Zak / Thalarion / Lathi / Xura / Sona-Nyl / Cathuria | زاك / ثالاريون / لاثي / زورا / سونا-نيل / كاثوريا | |
+| Basalt Pillars of the West | أعمدة البازلت في الغرب | |
+| Snireth-Ko | سنيرث-كو | |
+| moon-things / moon-beasts / toad-things | أشياء الضفادع / وحوش القمر | the toad-like lunar masters; their slaves: العبيد شبه البشر («almost-humans») |
+| the black galleys | السفن السود | |
+| night-gaunts | الهزيلون الليليون | |
+| magah birds / voonith / buopoths | طيور الماغا / الفونيث / البوبوث | |
+| Throk / Pnoth / dholes | ثروك / بنوث / الدول | |
+| Gugs / ghasts / Zin / Koth | الغُغ / الغاست / زين / كوث | |
+| Sarkomand / diarite lions | سركوماند / أسود الديروت | |
+| Kiran / Hlanith / Aran | كيران / هلانيث / أران | |
+| Inquanok / Urg / Selarn / lygath | إنكوانوك / أورغ / سيلارن / ليغاث | |
+| the Veiled King | الملك المحجَّب | |
+| Shantak-birds | طيور الشانتاك | |
+| Thorabonian | الثورابوني | |
+| Zenig of Aphorat | زينيغ من أفورات | |
+| Ired-Naa / Yogash | إيريد-نا / يوغاش | |
+| S'ngac | سنغاك | the violet gas |
+| Vega / Antares | النسر الواقع / قلب العقرب | |
+| Beacon Hill / the Common / State House | تل بيكن / كومون بوسطن / دار الولاية | |
+| Marblehead / Providence / Newport / Concord / Portsmouth / Gloucester / Truro | ماربلهد / بروفيدنس / نيوبورت / كونكورد / بورتسموث / غلوستر / ترورو | |
+| Richard Upton Pickman (as ghoul) | ريتشارد أبتون بيكمان | the ghoul = الغول |
+| Nodens | نودنس | aligned with The Strange High House; Pan ch. 8 uses نودنز |
