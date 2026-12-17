@@ -1608,6 +1608,28 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
 
+## Lovecraft short pieces, batch A (Beast in the Cave, Alchemist, Memory, Juan Romero, Terrible Old Man, Tree, Street, Ex Oblivione, Azathoth, Moon-Bog)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mammoth Cave / Green River | كهف الماموث / نهر غرين | "The Beast in the Cave" |
+| Antoine, Comte de C——— | أنطوان، الكونت دي س——— | "The Alchemist" |
+| Pierre | بيير | old servant |
+| Michel Mauvais / Charles Le Sorcier | ميشيل موفيه («الشرّير») / شارل لو سورسييه («الساحر») | |
+| Godfrey / Henri / Robert / Louis / Armand | غودفروا / هنري / روبير / لويس / أرمان | the Comtes |
+| Nis / Than | نيس / ثَن | "Memory" |
+| Norton Mine / Cactus Mountains / Jewel Lake | منجم نورتون / جبال الصبّار / بحيرة الجوهرة | "Juan Romero" |
+| Juan Romero / Mr. Arthur | خوان روميرو / السيد آرثر | |
+| Huitzilopotchli | هويتزيلوبوتشلي | |
+| Angelo Ricci / Joe Czanek / Manuel Silva | أنجيلو ريتشي / جو تشانيك / مانويل سيلفا | "The Terrible Old Man" |
+| Water Street / Ship Street | شارع المياه / شارع السفن | Kingsport |
+| Maenalus / Kalos / Musides | مينالوس / كالوس / موسيديس | "The Tree" |
+| Tegea / Syracuse / Tyche | تيجيا / سيراكوزة / تيكي | |
+| Zakarion | زاكاريون | "Ex Oblivione" |
+| Azathoth | أزاثوث | |
+| Denys Barry / Kilderry / Ballylough | دينيس باري / كيلديري / باليلو | "The Moon-Bog" |
+| Partholan / Nemed / Tallaght / Book of Invaders | بارثولان / نيميد / تالا / كتاب الغزوات | |
+
 ## Lovecraft collaborations, batch A (Green Meadow, Crawling Chaos, Poetry and the Gods, Two Black Bottles)
 
 | English | العربية | Notes |
