@@ -1420,6 +1420,21 @@ Decision: boys address each other by first names; plain MSA narration with simpl
 Decision (The Invisible Man): file N is chapter N of the English text (28 chapters), file 29 is the Epilogue. Dialect speech (Hall, Wadgers, Marvel, the mariner) is rendered as plain, slightly clipped Modern Standard Arabic, not as a regional dialect. Dialogue in «...». Chapter titles are translated; inn names are translated (see above).
 
 
+## The Legend of Sleepy Hollow / أسطورة سليبي هولو (Washington Irving, 1820; Gutenberg #41)
+
+| English | Arabic | Note |
+|---|---|---|
+| Sleepy Hollow | سليبي هولو | explained once as «الجوف النعسان» |
+| Tarry Town / Tappan Zee | تاري تاون / تابان زي | |
+| Ichabod Crane | إيكابود كرين | |
+| Katrina Van Tassel / Baltus (Balt) | كاترينا فان تاسل / بالتوس (بالت) | |
+| Brom Bones (Abraham Van Brunt) | بروم بونز | «بروم العظام» glossed once |
+| Hans Van Ripper | هانز فان ريبر | |
+| Gunpowder / Daredevil | بارود / المتهور | horses |
+| Headless Horseman / Galloping Hessian | الفارس بلا رأس / الهسّي الراكض | |
+| Major André | الرائد أندريه | |
+| Cotton Mather | كوتون ماذر | |
+| Diedrich Knickerbocker | ديدريش نيكربوكر | |
 ## كفّ القرد / The Monkey's Paw (W. W. Jacobs, 1902; Gutenberg #12122)
 
 | English | Arabic | Note |

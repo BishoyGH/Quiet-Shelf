@@ -39,4 +39,5 @@
 
 - [x] Poe tales (Gutenberg #2148): The Tell-Tale Heart, The Fall of the House of Usher, The Cask of Amontillado, The Black Cat, The Masque of the Red Death, The Pit and the Pendulum. Translated 2026-12-17, not yet revised against the English, see `docs/revision-poe-tales.md`.
 - [ ] The Invisible Man (Wells, Gutenberg #5230): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-invisible-man.md`).
+- [ ] The Legend of Sleepy Hollow (Irving, Gutenberg #41): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-legend-of-sleepy-hollow.md`).
 - [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).
