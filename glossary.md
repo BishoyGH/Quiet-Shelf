@@ -1570,3 +1570,17 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
+
+## اللعنة التي حلّت بسارناث (The Doom That Came to Sarnath)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mnar / Sarnath / Ib | مْنار / سارناث / إيب | |
+| Kadatheron / Ilarnek / Thraa / river Ai | كاداثيرون / إيلارنك / ثرا / نهر آي | |
+| Bokrug | بوكروغ | the water-lizard: السحلية المائية |
+| Taran-Ish / Gnai-Kah / Nargis-Hei / Zokkar | تاران-إيش / غناي-كاه / نارجيس-هاي / زوكار | |
+| Zo-Kalar / Tamash / Lobon | زو-كالار / تاماش / لوبون | |
+| Akurion / Rokol / Pnoth / Mtal | أكوريون / روكول / بنوث / متال | |
+| Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
+| cubit / stadia | ذراع / غلوة | |
+| chrysolite | زبرجد | |
