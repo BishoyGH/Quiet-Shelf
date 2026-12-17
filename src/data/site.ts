@@ -30,6 +30,18 @@ export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', '�
 export const books: Book[] = [
   {
     kind: 'story',
+    slug: 'the-legend-of-sleepy-hollow',
+    title: 'أسطورة سليبي هولو',
+    original: 'The Legend of Sleepy Hollow',
+    author: 'واشنطن إرفينغ',
+    authorOriginal: 'Washington Irving',
+    year: '1820',
+    blurb: 'معلّم مدرسة ساذج يتودد إلى وريثة ثرية في وادٍ مسحور، فيطارده في ليلة مظلمة فارس بلا رأس.',
+    genres: ['رعب', 'قوطي'],
+    color: '#3a2f1e',
+  },
+  {
+    kind: 'story',
     slug: 'the-queen-of-spades',
     title: 'ملكة البستوني',
     original: 'Пиковая дама / The Queen of Spades',
