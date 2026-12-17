@@ -6,8 +6,10 @@ export const site = {
 };
 
 // 'story' = single short story at /stories/<slug>/ (src/content/stories/<slug>.md)
-// 'book'  = multi-chapter work at /books/<slug>/chapter-NN/ (src/content/chapters/<slug>/)
-type WorkKind = 'story' | 'book';
+// 'novel' = multi-chapter fiction, 'collection' = linked or framed story collection,
+// 'book' = multi-chapter non-fiction.
+//           Both live at /books/<slug>/chapter-NN/ (src/content/chapters/<slug>/); only the label differs.
+type WorkKind = 'story' | 'novel' | 'collection' | 'book';
 
 export interface Book {
   kind: WorkKind;
@@ -24,7 +26,7 @@ export interface Book {
 }
 
 // One fixed list so spelling stays consistent. Add a genre here before using it on a work.
-export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي'] as const;
+export const GENRES = ['رعب', 'قوطي', 'خيال علمي', 'غموض', 'فلسفي', 'أساطير', 'رومانسي', 'حكايات شعبية', 'خيال'] as const;
 
 // Add new works here (stories and books alike).
 export const books: Book[] = [
@@ -380,7 +382,7 @@ export const books: Book[] = [
     color: '#2f4a4a',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-whisperer-in-darkness',
     title: 'الهامس في الظلام',
     original: 'The Whisperer in Darkness',
@@ -392,7 +394,7 @@ export const books: Book[] = [
     color: '#2c3a33',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-shadow-out-of-time',
     title: 'الظل الخارج من الزمن',
     original: 'The Shadow Out of Time',
@@ -428,7 +430,7 @@ export const books: Book[] = [
     color: '#4a3a30',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'frankenstein',
     title: 'فرانكنشتاين، أو بروميثيوس الحديث',
     original: 'Frankenstein; or, The Modern Prometheus',
@@ -440,7 +442,7 @@ export const books: Book[] = [
     color: '#6b3a2e',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'carmilla',
     title: 'كارميلا',
     original: 'Carmilla',
@@ -452,7 +454,7 @@ export const books: Book[] = [
     color: '#2f4a3f',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'jekyll-and-hyde',
     title: 'الدكتور جيكل والسيد هايد',
     original: 'Strange Case of Dr Jekyll and Mr Hyde',
@@ -464,7 +466,7 @@ export const books: Book[] = [
     color: '#3d3d5c',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'dorian-gray',
     title: 'صورة دوريان غراي',
     original: 'The Picture of Dorian Gray',
@@ -476,7 +478,7 @@ export const books: Book[] = [
     color: '#7a3b4a',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-island-of-doctor-moreau',
     title: 'جزيرة الدكتور مورو',
     original: 'The Island of Doctor Moreau',
@@ -488,7 +490,7 @@ export const books: Book[] = [
     color: '#2f4f3a',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-invisible-man',
     title: 'الرجل الخفي',
     original: 'The Invisible Man',
@@ -500,7 +502,7 @@ export const books: Book[] = [
     color: '#3a4a5c',
   },
   {
-    kind: 'book',
+    kind: 'collection',
     slug: 'the-king-in-yellow',
     title: 'الملك في الأصفر',
     original: 'The King in Yellow',
@@ -508,11 +510,11 @@ export const books: Book[] = [
     authorOriginal: 'Robert W. Chambers',
     year: '1895',
     blurb: 'مسرحية ملعونة تدفع كل من يقرؤها إلى الجنون، وعلامة صفراء تطارد فنانين وجنودًا وعشّاقًا في باريس ونيويورك، وعشر حكايات تتسلّل منها مدينة كاركوزا وكتلة الظلّ التي تقف خلفها.',
-    genres: ['رعب', 'غموض'],
+    genres: ['رعب', 'غموض', 'خيال', 'رومانسي'],
     color: '#8a6d1f',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'a-christmas-carol',
     title: 'ترنيمة عيد الميلاد',
     original: 'A Christmas Carol in Prose; Being a Ghost Story of Christmas',
@@ -524,7 +526,7 @@ export const books: Book[] = [
     color: '#5a3a3a',
   },
   {
-    kind: 'book',
+    kind: 'collection',
     slug: 'vikram-and-the-vampire',
     title: 'فيكرام ومصّاص الدماء',
     original: 'Vikram and the Vampire',
@@ -532,11 +534,11 @@ export const books: Book[] = [
     authorOriginal: 'Richard Francis Burton',
     year: '1870',
     blurb: 'ملك هندي يحمل على كتفه جثة معلّقة في شجرة، وفي الجثة روح «بيتال» تروي له في كل ليلة حكاية ثم تسأله سؤالًا لا جواب له إلا أن يتكلم فتعود إلى الشجرة. إحدى عشرة حكاية هندية من «بيتال باتشيسي»، نقلها برتون بتهكّمه ومعه هوامشه الغزيرة.',
-    genres: ['أساطير', 'رعب', 'غموض'],
+    genres: ['حكايات شعبية', 'أساطير', 'غموض'],
     color: '#5a3d2b',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'dracula',
     title: 'دراكولا',
     original: 'Dracula',
@@ -548,7 +550,7 @@ export const books: Book[] = [
     color: '#5a2a30',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-phantom-of-the-opera',
     title: 'شبح الأوبرا',
     original: 'The Phantom of the Opera',
@@ -692,7 +694,7 @@ export const books: Book[] = [
     color: '#2f5d7a',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-turn-of-the-screw',
     title: 'دورة اللولب',
     original: 'The Turn of the Screw',
@@ -1070,7 +1072,7 @@ export const books: Book[] = [
     color: '#4a5560',
   },
   {
-    kind: 'book',
+    kind: 'novel',
     slug: 'the-great-god-pan',
     title: 'الإله العظيم بان',
     original: 'The Great God Pan',
@@ -1628,5 +1630,7 @@ export const books: Book[] = [
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
   w.kind === 'story' ? `/stories/${w.slug}/` : `/books/${w.slug}/`;
+
+export const isMultiChapter = (w: { kind: WorkKind }) => w.kind !== 'story';
 
 export const authorsOf = (b: Book): string[] => b.authors ?? [b.author];

@@ -1,10 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { books } from '../../../data/site';
+import { books, isMultiChapter } from '../../../data/site';
 import SaveBook from '../../../components/SaveBook.astro';
 export function getStaticPaths() {
-  return books.filter((b) => b.kind === 'book').map((b) => ({ params: { book: b.slug }, props: { b } }));
+  return books.filter((b) => isMultiChapter(b)).map((b) => ({ params: { book: b.slug }, props: { b } }));
 }
 const { b } = Astro.props;
 const chapters = (await getCollection('chapters'))

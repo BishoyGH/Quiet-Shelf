@@ -23,7 +23,7 @@ A work exists in two places that must agree on the slug:
 1. Metadata in the `books` array in `src/data/site.ts`. `genres` must come from the `GENRES` list in the same file (add new genres there first).
 2. Text in Markdown:
    - `kind: 'story'` → `src/content/stories/<slug>.md` → `/stories/<slug>/`
-   - `kind: 'book'` → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`
+   - `kind: 'novel'` (multi-chapter fiction), `kind: 'collection'` (linked or framed story collection) or `kind: 'book'` (non-fiction) → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`. All three share the same routes; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
 Frontmatter schemas are in `src/content.config.ts` (chapters need `title` and `order`; `note` is an optional reader warning). The home page hides a `site.ts` entry that has no text, but the story and chapter routes assume every text file has a `site.ts` entry.
 

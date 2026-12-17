@@ -4,12 +4,13 @@
 // filters, sorts and adds on-device state (progress, saved offline), so it works offline.
 import { GENRES } from '../data/site';
 interface Work {
-  slug: string; kind: 'story' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
+  slug: string; kind: 'story' | 'novel' | 'collection' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
   original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number;
 }
 interface Props { works: Work[] }
 const { works } = Astro.props;
 
+const formLabel: Record<string, string> = { novel: 'رواية', collection: 'مجموعة', book: 'كتاب' };
 const chapLabel = (n: number) => n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`;
 const hours = (m: number) => {
   if (m < 60) return 'أقل من ساعة';
@@ -36,7 +37,9 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}
   </div>
   <div class="chips seg-row" id="form-chips" role="group" aria-label="الشكل">
-    <button type="button" class="chip" data-form="book" aria-pressed="false">رواية</button>
+    <button type="button" class="chip" data-form="novel" aria-pressed="false">رواية</button>
+    <button type="button" class="chip" data-form="collection" aria-pressed="false">مجموعة</button>
+    <button type="button" class="chip" data-form="book" aria-pressed="false">كتاب</button>
     <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button>
     <button type="button" class="chip filter-btn" id="open-filters" aria-haspopup="dialog">⚙ الفلاتر <span id="fcount"></span></button>
   </div>
@@ -52,7 +55,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
         <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span><em>{w.author}</em></a>
         <div class="cbody">
           <a class="ctitle" href={w.url}>{w.title}</a>
-          <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : chapLabel(w.chapters.length)} · {hours(w.minutes)}</div>
+          <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : formLabel[w.kind] + ' · ' + chapLabel(w.chapters.length)} · {hours(w.minutes)}</div>
           <div class="tags">{w.genres.map((g) => <span class="tag">{g}</span>)}</div>
           <div class="cprog" hidden><i></i></div>
           <div class="meta cstate"></div>
@@ -72,7 +75,9 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     <div class="set-row"><span class="set-label">النوع الأدبي</span><div class="chips wrap" id="f-genres">
       {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}</div></div>
     <div class="set-row"><span class="set-label">الشكل</span><div class="chips wrap" id="f-forms">
-      <button type="button" class="chip" data-form="book" aria-pressed="false">رواية</button>
+      <button type="button" class="chip" data-form="novel" aria-pressed="false">رواية</button>
+      <button type="button" class="chip" data-form="collection" aria-pressed="false">مجموعة</button>
+      <button type="button" class="chip" data-form="book" aria-pressed="false">كتاب</button>
       <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button></div></div>
     <div class="set-row"><span class="set-label">المؤلف</span>
       <button type="button" class="picker-btn" id="author-btn" aria-expanded="false" aria-controls="author-panel">الكل ▾</button>

@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { books, site } from '../../../data/site';
+import { books, site, isMultiChapter } from '../../../data/site';
 import Finish from '../../../components/Finish.astro';
 import { readingLabel } from '../../../data/readingTime';
 import { errorReportUrl } from '../../../data/errorLink';
@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 }
 const { entry, prev, next, toc } = Astro.props;
 const { book, chapter } = Astro.params;
-const b = books.find((x) => x.kind === 'book' && x.slug === book)!;
+const b = books.find((x) => isMultiChapter(x) && x.slug === book)!;
 const { Content } = await render(entry);
 const url = `/books/${book}/${chapter}/`;
 ---
