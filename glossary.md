@@ -2132,3 +2132,99 @@ Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «�
 ## المحيط الليلي / The Night Ocean (R. H. Barlow with Lovecraft, 1936; Wikisource)
 - Ellston Beach: شاطئ إلستون؛ Western Union: ويسترن يونيون؛ night ocean: المحيط الليلي؛ Phoebus: فيبوس.
 - Narrator: first-person painter (a mural design in a contest); prose is lyrical, long sentences kept.
+## Alice's Adventures in Wonderland / مغامرات أليس في بلاد العجائب (Lewis Carroll, 1865; Gutenberg #11)
+
+Narration in plain Modern Standard Arabic, light and a little playful; dialogue in short natural sentences. Quotes with «». Verse parodies are re-made as rhymed Arabic (not literal); puns are re-created where Arabic allows, otherwise the sense is kept and the loss noted in `docs/revision-alices-adventures-in-wonderland.md`. Alice is addressed «أنتِ» by adults and «أنتِ» by animals alike; the Queen and Duchess use blunt imperatives.
+
+| English | العربية | Notes |
+|---|---|---|
+| Lewis Carroll | لويس كارول | author |
+| Alice | أليس | |
+| Dinah | دينا | Alice's cat |
+| White Rabbit | الأرنب الأبيض | |
+| Mouse | الفأر | male in the text |
+| Dodo | طائر الدودو | |
+| Lory | الببغاء | |
+| Eaglet | النسر الصغير | |
+| Duck | البطة | |
+| Magpie, Canary, Crab | العقعق، الكناري، السرطان | |
+| Ada, Mabel | آدا، مابل | |
+| Caucus-race | سباق الدوران | no equivalent; all run in circles |
+| William the Conqueror | وليم الفاتح | |
+| Edwin and Morcar, Stigand, Edgar Atheling | إدوين ومورْكار، ستيغاند، إدغار أثيلنغ | |
+| comfits | حلوى السكّر | |
+| thimble | كشتبان | |
+| Où est ma chatte? | أين قطّتي؟ | French kept in Latin script with the Arabic after it in the same sentence |
+
+## Chekhov, six short stories, batch 4 (Garnett translation; Gutenberg #1732, #13417, #1944)
+
+Decision (all six): plain literary MSA, same conventions as the other Chekhov entries: first name + patronymic in address, «» for speech, “ ” for speech nested inside it. Titles: "A Chameleon" = الحرباء; "A Malefactor" = الجاني; "The Schoolmistress" = المعلّمة.
+
+### The Schoolmistress / المعلّمة (1897)
+
+| English | العربية | Notes |
+|---|---|---|
+| Marya Vassilyevna | ماريا فاسيليفنا | schoolmistress; "Vassilyevna" in Semyon's address = فاسيليفنا |
+| Hanov | خانوف | landowner |
+| Semyon | سيميون | driver |
+| Bakvist | باكفيست | |
+| Zemstvo | الزيمستفو | council; kept transliterated as elsewhere |
+| Nizhneye Gorodistche; Vyazovye | نيجنيي غوروديشتشي؛ فيازوفيه | villages |
+| Ivan Ionov; Kuzma; Ivan Dementyitch | إيفان إيونوف؛ كوزما؛ إيفان ديمنتيتش | |
+
+### Sleepy / النعاس (1888)
+
+| English | العربية | Notes |
+|---|---|---|
+| Varka | فارفا | nurse-girl |
+| Yefim Stepanov; Pelageya | يفيم ستيبانوف؛ بيلاغيا | her dead father and mother |
+| Afanasy | أفاناسي | apprentice |
+
+### Oysters / المحار (1884)
+
+"Fames" kept in Latin script as in the original. Oysters = المحار.
+
+### A Chameleon / الحرباء (1884)
+
+| English | العربية | Notes |
+|---|---|---|
+| Otchumyelov | أوتشوميلوف | police superintendent |
+| Yeldyrin | يلديرين | policeman |
+| Hryukin | خريوكين | goldsmith |
+| Pitchugin | بيتشوغين | timber-yard owner |
+| General Zhigalov; Prohor | الجنرال جيغالوف؛ بروخور | cook |
+| Mitry Mitritch; Vladimir Ivanitch | ميتري ميتريتش؛ فلاديمير إيفانيتش | |
+
+### A Malefactor / الجاني (1885)
+
+| English | العربية | Notes |
+|---|---|---|
+| Denis Grigoryev | دينيس غريغورييف | peasant; his brothers Kuzma, Yegor = كوزما، يغور |
+| Ivan Semyonovitch Akinfov | إيفان سيميونوفيتش أكينفوف | watchman |
+| Mitrofan Petrov; Ignashka | ميتروفان بيتروف؛ إغناشكا | |
+| Klimovo | كليموفو | |
+
+### Agafya / أغافيا (1886)
+
+| English | العربية | Notes |
+|---|---|---|
+| Savva Stukatch (Savka) | سافا ستوكاتش (سافكا) | watchman |
+| Agafya (Agasha) | أغافيا (أغاشا) | |
+| Yakov; Darya; Kutka | يعقوب؛ داريا؛ كوتكا | husband; another woman; dog |
+| Dubovo | دوبوفو | |
+| Dormouse | الجُرَد | |
+| Mad Hatter / Hatter | صانع القبعات | |
+| March Hare | أرنب مارس | |
+| Cheshire Cat | قطّ تشيشاير | |
+| Duchess | الدوقة | |
+| Queen / King / Knave of Hearts | ملكة القلوب / ملك القلوب / ولد القلوب | |
+| Caterpillar, Pigeon | اليرقة، الحمامة | |
+| Mock Turtle | السلحفاة المزيّفة | grammatically feminine |
+| Gryphon | الغريفون | speaks light colloquial Egyptian |
+| Bill the Lizard | بيل السحلية | |
+| Mary Ann, Pat | ماري آن، بات | Pat in colloquial |
+| Treacle | الدبس | |
+| Elsie, Lacie, Tillie | إلسي، ليسي، تيلي | |
+| Lobster Quadrille | رقصة الكركند | |
+| Whiting | سمك اللمّاع | invented so that "does the boots and shoes" (تلمّع) keeps its pun |
+| Porpoise / purpose | الدلفين / الدليل | pun re-made |

@@ -1,6 +1,7 @@
 # Before launch
 - [ ] Confirm whether Egypt's Article 183 licence applies
 - [ ] Choose CC0 or CC BY for translations and update footer + LICENSE-TRANSLATIONS.md
+- [ ] Alice's Adventures in Wonderland (Gutenberg #11) drafted 2026-12-17, fresh-session revision and Tenniel illustrations still owed (`docs/revision-alices-adventures-in-wonderland.md`)
 - [ ] Every story revised in a fresh session against the English original (Jekyll and Hyde: done 2026-12-08, see `docs/revision-jekyll-and-hyde.md`; Dorian Gray: done 2026-12-08, see `docs/revision-dorian-gray.md`; The King in Yellow: done 2026-12-08, see `docs/revision-the-king-in-yellow.md`; The Phantom of the Opera: drafted 2026-12-16, mechanical checks only, fresh-session revision owed, see `docs/revision-the-phantom-of-the-opera.md`; The Great God Pan: drafted 2026-12-17, fresh-session revision owed, see `docs/revision-the-great-god-pan.md`)
 - [x] Sample book removed
 - [ ] Set `site` in astro.config.mjs to the workers.dev URL
@@ -35,6 +36,7 @@
 - [x] The Lady with the Dog (Chekhov, Garnett #13415) translated in full, registered (2026-12-16). Not yet revised against the English, see `docs/revision-the-lady-with-the-dog.md`.
 - [ ] Chekhov, six more stories (Garnett via Gutenberg #13416, #13413, #1883, #1944): The Darling, The Kiss, The Man in a Case, Gooseberries, About Love, The Student. Drafted 2026-12-17, registered; fresh-session revision still owed (see `docs/revision-the-darling.md`, `-the-kiss.md`, `-the-man-in-a-case.md`, `-gooseberries.md`, `-about-love.md`, `-the-student.md`).
 - [ ] Chekhov, six more short stories (Garnett via Gutenberg #1732, #13417, #1944, #13413, #1883): Misery, Vanka, The Huntsman, A Trifle from Life, The Lottery Ticket, The Grasshopper. Drafted 2026-12-17, registered; fresh-session revision still owed (see `docs/revision-misery.md`, `-vanka.md`, `-the-huntsman.md`, `-a-trifle-from-life.md`, `-the-lottery-ticket.md`, `-the-grasshopper.md`).
+- [ ] Chekhov, six more short stories (Garnett via Gutenberg #1732, #13417, #1944): The Schoolmistress, Sleepy, Oysters, A Chameleon, A Malefactor, Agafya. Drafted 2026-12-17, registered; fresh-session revision still owed (see `docs/revision-the-schoolmistress.md`, `-sleepy.md`, `-oysters.md`, `-a-chameleon.md`, `-a-malefactor.md`, `-agafya.md`).
 
 
 - [x] The Curse of Yig (Zealia Brown Reed, revised by Lovecraft; Gutenberg #70912) translated 2026-12-16, not yet revised against the English. The one Gutenberg illustration was skipped.
