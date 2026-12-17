@@ -1534,6 +1534,12 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | St. Nicholas | القدّيس نيقولاوس | |
 
 
+## الهامس في الظلام (The Whisperer in Darkness, Lovecraft, 1931)
+- Wilmarth: ويلمارث؛ Henry Wentworth Akeley: هنري وينتورث أكلي؛ Noyes: نويز؛ Walter Brown: والتر براون؛ Townshend: تاونزند؛ Brattleboro: براتلبورو؛ Dark Mountain: الجبل المظلم؛ Round Hill: التل المستدير
+- Outer Ones / Outside Beings: «الخارجيون»؛ Mi-Go: المي-غو؛ Yuggoth: يوغوث؛ Pluto: بلوتو؛ Shub-Niggurath: شوب-نيغوراث؛ Nyarlathotep: نيارلاثوتب؛ Tsathoggua: تساثوغوا؛ Hounds of Tindalos: كلاب تيندالوس
+- K'n-yan / Yoth / N'kai: ك'ن-يان / يوث / ن'كاي؛ Klarkash-Ton: كلاركاش-تون
+- Source: Wikisource transcription of Weird Tales, August 1931 (not on Gutenberg; PD, no renewal). Letters and telegrams are blockquotes. The telegram signed «AKELY» keeps the Latin misspelling in `<bdi dir="ltr">`.
+- Akeley's typed letters (ch. 5) and the "Akeley" of ch. 7 speak in a formal, slightly stiff register on purpose.
 ## ما يجلبه القمر (What the Moon Brings)
 
 | English | العربية | Notes |

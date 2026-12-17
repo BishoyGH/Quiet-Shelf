@@ -356,6 +356,18 @@ export const books: Book[] = [
     color: '#2f4a4a',
   },
   {
+    kind: 'book',
+    slug: 'the-whisperer-in-darkness',
+    title: 'الهامس في الظلام',
+    original: 'The Whisperer in Darkness',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1931',
+    blurb: 'بعد فيضانات فيرمونت تروج حكايات عن كائنات غريبة في الأنهار، ويراسل أستاذ أدب متشكك مزارعًا منعزلًا يزعم أنها حقيقية. ثم تأتيه رسالة مطمئنة غريبة تدعوه إلى مزرعة بين التلال.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#2c3a33',
+  },
+  {
     kind: 'story',
     slug: 'at-the-mountains-of-madness',
     title: 'في جبال الجنون',
