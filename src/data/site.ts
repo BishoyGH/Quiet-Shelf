@@ -657,6 +657,18 @@ export const books: Book[] = [
     genres: ['فلسفي'],
     color: '#6b5a2e',
   },
+  {
+    kind: 'book',
+    slug: 'the-great-god-pan',
+    title: 'الإله العظيم بان',
+    original: 'The Great God Pan',
+    author: 'آرثر ماكن',
+    authorOriginal: 'Arthur Machen',
+    year: '1894',
+    blurb: 'طبيب يجري عملية على دماغ فتاة ليريها الإله بان، فتنتهي التجربة بكارثة. وبعد سنوات تظهر في لندن امرأة فاتنة غامضة، ويموت في أثرها رجال من أرفع المجتمع بأيديهم، فيبدأ صديقان في تتبّع خيوط سرّ قديم.',
+    genres: ['رعب', 'غموض'],
+    color: '#2a3a2c',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
