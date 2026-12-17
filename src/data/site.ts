@@ -813,6 +813,18 @@ export const books: Book[] = [
     genres: ['رعب', 'غموض'],
     color: '#2a3a2c',
   },
+  {
+    kind: 'story',
+    slug: 'ward-no-6',
+    title: 'العنبر رقم ٦',
+    original: 'Палата № 6 / Ward No. 6',
+    author: 'أنطون تشيخوف',
+    authorOriginal: 'Anton Chekhov',
+    year: '1892',
+    blurb: 'طبيب مستشفى في مدينة نائية يفقد إيمانه بجدوى عمله، فيبدأ يتردد على عنبر المجانين ليحاور نزيلًا مثقفًا يعاني جنون الاضطهاد. وتجرّ هذه الصداقة الغريبة أهل المدينة إلى الشك في عقل الطبيب نفسه.',
+    genres: ['فلسفي'],
+    color: '#4b5a52',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
