@@ -26,6 +26,7 @@
 - [ ] White Nights (Dostoevsky, Garnett translation, Gutenberg #36034) translated 2026-12-16, not yet revised against the English (`docs/revision-white-nights.md`).
 - [x] The Overcoat (Gogol, Field's "The Mantle", Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-overcoat.md`).
 - [x] The Nose (Gogol, Field, Gutenberg #36238) translated 2026-12-16, not yet revised against the English (`docs/revision-the-nose.md`).
+- [x] The Signal-Man (Dickens, Gutenberg #1289) translated 2026-12-17, not yet revised against the English (`docs/revision-the-signal-man.md`).
 - [x] The Bet (Chekhov, Garnett via Gutenberg #1732) translated 2026-12-16, registered and built. Not yet revised against the English.
 - [x] Bezhin Meadow (Turgenev, Garnett "Byezhin Prairie" via Gutenberg #8597) translated 2026-12-16, registered and built. Not yet revised against the English.
 - [x] How Much Land Does a Man Need? (Tolstoy, Maude via Gutenberg #6157) translated 2026-12-16, registered. Not yet revised against the English.
