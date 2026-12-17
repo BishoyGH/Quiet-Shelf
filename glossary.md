@@ -2128,3 +2128,16 @@ Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «�
 | King Hroar, King Waldemar | الملك هرّوار، الملك فالدمار | |
 | Karen | كارين | The Red Shoes |
 | Cupid | كيوبيد | |
+
+## في جدران إيريكس (In the Walls of Eryx; Sterling & Lovecraft)
+| English | Arabic | Notes |
+|---|---|---|
+| Venus Crystal Co., Terra Nova | شركة بلّور الزهرة، تيرا نوفا | |
+| man-lizards | السحالي البشرية | |
+| Eryx / Erycinian Highland | إيريكس / المرتفع الإيريكسي | |
+| mirage-plant | نبتة السراب | |
+| record scroll | لفافة التسجيل | |
+| chlorate cubes | مكعبات الكلورات | |
+| akmans, skorahs, tukahs, ugrats, darohs | الأكمان، السكوراه، التوكاه، الأغرات، الداروه | |
+| farnoth-flies, sificlighs, efjeh-weeds | ذباب الفارنوث، السيفيكلي، أعشاب الإفجه | |
+| Stanfield, Dwight, Miller, Anderson | ستانفيلد، دوايت، ميلر، أندرسن | Markheim ماركهايم، Matsugawa ماتسوغاوا |
