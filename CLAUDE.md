@@ -25,6 +25,8 @@ A work exists in two places that must agree on the slug:
    - `kind: 'story'` → `src/content/stories/<slug>.md` → `/stories/<slug>/`
    - `kind: 'novel'` (multi-chapter fiction), `kind: 'collection'` (linked or framed story collection) or `kind: 'book'` (non-fiction) → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`. All three share the same routes; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
+A work's added date (library sort) is derived at build time from the first git commit of its text files (`src/data/added.ts`); there is no field to maintain. Needs full git history on the build host.
+
 Frontmatter schemas are in `src/content.config.ts` (chapters need `title` and `order`; `note` is an optional reader warning). The home page hides a `site.ts` entry that has no text, but the story and chapter routes assume every text file has a `site.ts` entry.
 
 ### Client side

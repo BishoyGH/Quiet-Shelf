@@ -5,7 +5,7 @@
 import { GENRES } from '../data/site';
 interface Work {
   slug: string; kind: 'story' | 'novel' | 'collection' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
-  original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number;
+  original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string;
 }
 interface Props { works: Work[] }
 const { works } = Astro.props;
@@ -71,6 +71,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
       <button type="button" class="chip" data-sort="added" aria-pressed="true">الأحدث إضافة</button>
       <button type="button" class="chip" data-sort="title" aria-pressed="false">العنوان</button>
       <button type="button" class="chip" data-sort="author" aria-pressed="false">المؤلف</button>
+      <button type="button" class="chip" data-sort="year" aria-pressed="false">الأقدم نشرًا</button>
       <button type="button" class="chip" data-sort="length" aria-pressed="false">الأقصر أولًا</button></div></div>
     <div class="set-row"><span class="set-label">النوع الأدبي</span><div class="chips wrap" id="f-genres">
       {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}</div></div>
@@ -100,7 +101,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
 </section>
 <script>
-  type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number };
+  type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
   const works = data.works;
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -166,7 +167,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   const countLabel = (n: number) => (n === 0 ? 'لا أعمال' : n === 1 ? 'عمل واحد' : n === 2 ? 'عملان' : n <= 10 ? `${n} أعمال` : `${n} عملًا`);
   const chapLabel = (n: number) => (n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`);
 
-  const SORTS: Record<string, string> = { added: 'الأحدث إضافة', title: 'العنوان', author: 'المؤلف', length: 'الأقصر أولًا' };
+  const SORTS: Record<string, string> = { added: 'الأحدث إضافة', title: 'العنوان', author: 'المؤلف', year: 'الأقدم نشرًا', length: 'الأقصر أولًا' };
   const list = $('cards');
   const items = new Map<string, HTMLElement>(works.map((w) => [w.slug, list.querySelector(`[data-slug="${w.slug}"]`) as HTMLElement]));
   function sorted(ws: Work[]) {
@@ -174,7 +175,8 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     if (state.sort === 'title') a.sort((x, y) => x.title.localeCompare(y.title, 'ar'));
     else if (state.sort === 'author') a.sort((x, y) => x.author.localeCompare(y.author, 'ar') || x.title.localeCompare(y.title, 'ar'));
     else if (state.sort === 'length') a.sort((x, y) => x.minutes - y.minutes);
-    else a.reverse(); // newest added first (works are listed oldest to newest in site.ts)
+    else if (state.sort === 'year') { const yr = (w: Work) => parseInt(w.year.match(/\d{4}/)?.[0] || '', 10) || 9999; a.sort((x, y) => yr(x) - yr(y)); }
+    else { a.reverse(); a.sort((x, y) => Date.parse(y.added) - Date.parse(x.added)); } // newest commit first; ties keep newest site.ts entry first
     return a;
   }
 

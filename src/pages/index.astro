@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Library from '../components/Library.astro';
+import { addedDate } from '../data/added';
 import { site, books, workUrl, authorsOf, isMultiChapter } from '../data/site';
 
 // Per-work data for the library: chapter URLs and a reading-time estimate from the real text.
@@ -24,6 +25,7 @@ const works = books.filter(hasText).map((b) => {
     original: b.original, year: b.year, genres: b.genres, color: b.color,
     chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
     minutes: Math.max(1, Math.round(w / WPM)),
+    added: addedDate([isMultiChapter(b) ? `src/content/chapters/${b.slug}` : `src/content/stories/${b.slug}.md`]),
   };
 });
 ---

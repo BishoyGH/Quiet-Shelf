@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/build-sw.mjs && node scripts/check-file-count.mjs",
+    "build": "node scripts/unshallow.mjs && astro build && node scripts/build-sw.mjs && node scripts/check-file-count.mjs",
     "check:files": "node scripts/check-file-count.mjs",
     "preview": "astro preview",
     "images": "node scripts/optimize-images.mjs",
