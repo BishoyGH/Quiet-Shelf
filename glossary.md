@@ -1793,6 +1793,30 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Anacreon | أناكريون |  |
 | Plutarch's Lives / Theseus | «سير» بلوتارخ / ثيسيوس |  |
 
+
+## Herbert West—Reanimator / هربرت ويست، مُعيد الحياة (Lovecraft; Wikisource, Home Brew 1922)
+
+| English | العربية | Notes |
+|---|---|---|
+| Herbert West | هربرت ويست | |
+| Dr. Allan Halsey | الدكتور ألان هالسي | dean |
+| Haeckel | هيكل | |
+| Christchurch Cemetery / potter's field | مقبرة كرايستشيرش / مقبرة الفقراء | |
+| Chapman farmhouse / Meadow Hill | بيت تشابمان الريفي / تلّ المرج | |
+| Sumner's Pond | بركة سمنر | |
+| Sefton Asylum | مصحة سيفتون | |
+| Bolton / Bolton Worsted Mills | بولتون / مصانع بولتون للصوف الممشَّط | |
+| Pond Street / Crane Street | شارع بوند / شارع كرين | |
+| Kid O'Brien / Buck Robinson | كيد أوبراين / باك روبنسون | prizefighters |
+| Robert Leavitt | روبرت ليفيت | |
+| St. Eloi | سانت إلوي | |
+| Major Sir Eric Moreland Clapham-Lee, D.S.O. | الرائد السير إريك مورلاند كلافام-لي | |
+| Lieut. Ronald Hill | الملازم رونالد هيل | |
+| Eblis | إبليس | "halls of Eblis" |
+| Elagabalus | إيلاغابالوس | |
+| Averills | آل أفريل | tomb |
+| Commercial House | «كومرشال هاوس» | bar |
+| "the negro" | الزنجي | offensive term; reader note on the story |
 ## Out of the Aeons / من أعماق الدهور (Hazel Heald, revised by Lovecraft)
 
 | English | العربية | Notes |

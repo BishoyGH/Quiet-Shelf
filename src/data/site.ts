@@ -176,6 +176,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'herbert-west-reanimator',
+    title: 'هربرت ويست، مُعيد الحياة',
+    original: 'Herbert West—Reanimator',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1922',
+    blurb: 'طالب طب في جامعة ميسكاتونيك يكرّس حياته لإحياء الموتى، ويجرّ رفيقه المرتعب من القبور إلى ساحات الحرب العظمى.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#2e3b34',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',
