@@ -128,6 +128,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'in-the-vault',
+    title: 'في القبو',
+    original: 'In the Vault',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1925',
+    blurb: 'حانوتي قرية مهمل ينحبس في مقبرة الاستقبال عشية الجمعة العظيمة، فيبني من توابيت موتاه سلّمًا للنجاة.',
+    genres: ['رعب'],
+    color: '#3a3a2e',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',

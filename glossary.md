@@ -1554,6 +1554,20 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Tharp | ثارب | |
 | Cathuria / Narg / Dorieb / Camorin | كاثوريا / نارغ / دوريب / كامورين | |
 
+
+## In the Vault / في القبو (Lovecraft; Wikisource, Tryout Nov 1925)
+
+| English | العربية | Notes |
+|---|---|---|
+| George Birch | جورج بيرتش | undertaker |
+| Peck Valley | وادي بيك | |
+| Dr. Davis | الدكتور ديفيس | |
+| Matthew (Matt) Fenner | ماثيو (ماث) فينر | |
+| Asaph Sawyer | آساف سوير | |
+| Darius Peck | داريوس بيك | |
+| Hannah Bixby / Judge Capwell | حنّة بيكسبي / القاضي كابويل | |
+| Armington / Edwin | أرمنغتون / إدوين | |
+| receiving tomb | مقبرة الاستقبال | vault for winter storage of bodies |
 ## هيبنوس (Hypnos)
 
 | English | العربية | Notes |
