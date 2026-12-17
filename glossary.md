@@ -1344,3 +1344,30 @@ Decision: boys address each other by first names; plain MSA narration with simpl
 | acre / mile / yard | فدّان / ميل / ياردة | Maude's round figures kept |
 | rouble | روبل | |
 | Volga / Samara | الفولغا / سامارا | |
+
+## The Great God Pan / الإله العظيم بان (Arthur Machen, 1894; Gutenberg #389)
+
+| English | العربية | Notes |
+|---|---|---|
+| Pan | بان | |
+| Dr. Raymond | الدكتور رايموند | |
+| Clarke | كلارك | "Memoirs to prove the Existence of the Devil" = «مذكرات لإثبات وجود الشيطان» |
+| Mary | ماري | |
+| Helen Vaughan / Helen V. | هيلين فون | also Mrs. Herbert (السيدة هربرت), Mrs. Beaumont (السيدة بومونت), Miss Raymond (الآنسة رايموند) |
+| Charles Herbert | تشارلز هربرت | |
+| Villiers | فيليرز | |
+| Austin | أوستن | |
+| Dr. Phillips | الدكتور فيليبس | |
+| Rachel M. | رايتشل م. | |
+| Trevor W. | تريفور و. | |
+| Arthur Meyrick | آرثر ميريك | painter |
+| Lord Argentine (Charles Aubernon) | اللورد أرجنتين (تشارلز أوبرنون) | |
+| Lord Swanleigh, Collier-Stuart, Herries, Crashaw | اللورد سوانلي، كولير-ستيوارت، هيريس، كراشو | the suicides |
+| Dr. Matheson | الدكتور ماثيسون | |
+| Dr. Harding | الدكتور هاردينغ | Buenos Ayres |
+| Caermaen | كايرمان | |
+| Nodens | نودنز | "God of the Deeps" = إله الأعماق |
+| Flavius Senilis | فلافيوس سينيليس | |
+| Ægipans | الإيجيبان | as in Medusa's Coil |
+| Ashley Street / Paul Street | شارع آشلي / شارع بول | |
+| Latin inscriptions | kept in Latin, Arabic gloss in parentheses | |
