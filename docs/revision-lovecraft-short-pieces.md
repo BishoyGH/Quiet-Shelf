@@ -17,3 +17,6 @@ Status: first drafts, **fresh-session revision against the English still owed** 
 - The Moon-Bog (1921)
 
 Known weak spots to check: long sentences in The Alchemist and Moon-Bog, rare words (Mammoth Cave vocabulary), names of Greek places in The Tree, and the "rhyme" of Man/Than in Memory (not reproducible in Arabic).
+
+## Batch B
+From Beyond, Old Bugs, The Descendant, The Very Old Folk, History of the Necronomicon, Ibid, Sweet Ermengarde, The Book, The Evil Clergyman, Imprisoned with the Pharaohs (ghostwritten for Houdini, credited to both). Sources: hplovecraft.com and Wikisource transcriptions of period printings. First drafts; fresh-session revision against the English is owed.
