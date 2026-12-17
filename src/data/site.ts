@@ -790,6 +790,18 @@ export const books: Book[] = [
     color: '#6b5a2e',
   },
   {
+    kind: 'story',
+    slug: 'master-and-man',
+    title: 'السيّد والخادم',
+    original: 'Хозяин и работник / Master and Man',
+    author: 'ليف تولستوي',
+    authorOriginal: 'Leo Tolstoy',
+    year: '1895',
+    blurb: 'تاجر طمّاع وأجيره الفقير يضلّان الطريق في عاصفة ثلجية وهما في طريقهما إلى صفقة غابة، وتكشف ليلة في العراء ما تساويه الحياة حقًّا.',
+    genres: ['فلسفي'],
+    color: '#4a5560',
+  },
+  {
     kind: 'book',
     slug: 'the-great-god-pan',
     title: 'الإله العظيم بان',
