@@ -1314,6 +1314,23 @@ Decision (The Lady with the Dog): plain literary MSA; Russians are addressed by 
 
 Decision (The Phantom of the Opera): chapter-01 is the prologue, files 02-27 are chapters I-XXVI, and 28 is the epilogue. The Gutenberg text ends with a bonus article, "The Paris Opera House", which is not part of the novel and is not translated. Dialogue is in «...» and the Persian's narrative is in the first person. Three illustration captions (chapters XIII, XX and XXII) are left out because no images were added. Register: formal literary Modern Standard Arabic.
 
+## Poe: Tales (القلب الواشي، سقوط بيت آشر، برميل الأمونتيّادو، القط الأسود، قناع الموت الأحمر، الحفرة والبندول)
+| Term | Arabic | Note |
+|---|---|---|
+| Edgar Allan Poe | إدغار آلان بو | |
+| Roderick / Madeline Usher | رودريك / مادلين آشر | |
+| Fortunato / Montresor / Luchesi | فورتوناتو / مونترسور / لوكيزي | |
+| Amontillado | الأمونتيّادو | |
+| Pluto | بلوتو | the cat |
+| Prince Prospero | الأمير بروسبيرو | |
+| Red Death | الموت الأحمر | |
+| The Haunted Palace | القصر المسكون | Usher's ballad, block-quote verse |
+| Mad Trist (Launcelot Canning) | الحبّ الجنوني | invented romance |
+| General Lasalle | الجنرال لاسال | |
+| Inquisition | محكمة التفتيش | |
+| Toledo | طليطلة | |
+
+Decision (Poe): source is Gutenberg #2148 (Works of Poe, vol. 2), stories only; the Silence fable that follows Usher in that text is not translated. Dialogue in «...». Verse is `>` block-quote lines.
 ## Bezhin Meadow / مرج بيجين (Turgenev, 1851; Garnett, "Byezhin Prairie", Gutenberg #8597)
 
 | English | العربية | Notes |
