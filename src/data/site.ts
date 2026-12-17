@@ -1006,6 +1006,19 @@ export const books: Book[] = [
     genres: ['غموض', 'أساطير'],
     color: '#5a6a7a',
   },
+  {
+    kind: 'story',
+    slug: 'winged-death',
+    title: 'الموت المجنّح',
+    original: 'Winged Death',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['هيزل هيلد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1932',
+    blurb: 'طبيب مهزوم في أفريقيا يهجّن ذباب النوم القاتل ليرسله إلى غريمه العالِم، فتبدأ ذبابة زرقاء الجناح بمطاردته وعدّ الأيام التنازلية على سقف غرفته.',
+    genres: ['رعب'],
+    color: '#3f4a3a',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
