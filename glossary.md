@@ -1522,3 +1522,15 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | condor | كندور | |
 | lotos (lotus) | لوتس | |
 | eikon | تمثال | |
+
+## السفينة البيضاء (The White Ship)
+
+| English | العربية | Notes |
+|---|---|---|
+| Basil Elton | باسل إلتون | |
+| North Point | الرأس الشمالي | |
+| Zar / Thalarion / Akariel / Lathi | زار / ثالاريون / أكارييل / لاثي | |
+| Xura | زورا | |
+| Sona-Nyl | سونا-نيل | |
+| Tharp | ثارب | |
+| Cathuria / Narg / Dorieb / Camorin | كاثوريا / نارغ / دوريب / كامورين | |
