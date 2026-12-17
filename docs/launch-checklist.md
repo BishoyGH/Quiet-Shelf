@@ -55,6 +55,7 @@
 - [ ] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-unnamable.md`).
 - [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
 - [ ] Lovecraft collaborations batch B (The Sorcery of Aphlar, Four O'Clock, Till A' the Seas, The Tree on the Hill; Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-b.md`).
+- [ ] The Night Ocean (R. H. Barlow with Lovecraft; Wikisource) drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-night-ocean.md`).
 - [ ] Winged Death (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-winged-death.md`).
 - [ ] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-nameless-city.md`).
 - [ ] Herbert West—Reanimator (Lovecraft, Wikisource Home Brew 1922, six parts): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-herbert-west-reanimator.md`).

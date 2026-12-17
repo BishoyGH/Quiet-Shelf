@@ -2128,3 +2128,7 @@ Forms of address: Danish *du* / *De* in "The Shadow" rendered «أنتَ» / «�
 | King Hroar, King Waldemar | الملك هرّوار، الملك فالدمار | |
 | Karen | كارين | The Red Shoes |
 | Cupid | كيوبيد | |
+
+## المحيط الليلي / The Night Ocean (R. H. Barlow with Lovecraft, 1936; Wikisource)
+- Ellston Beach: شاطئ إلستون؛ Western Union: ويسترن يونيون؛ night ocean: المحيط الليلي؛ Phoebus: فيبوس.
+- Narrator: first-person painter (a mural design in a contest); prose is lyrical, long sentences kept.
