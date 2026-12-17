@@ -987,6 +987,25 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | pitris (ancestors), manes | الأسلاف (بيتري)، أرواح الأسلاف | |
 | sires-tree (Burton's spelling of the sirisa tree) | شجرة السيريس | the tree where the corpse hangs; not "ancestors" |
 
+## النجم القطبي (Polaris)
+
+| English | العربية | Notes |
+|---|---|---|
+| Polaris / Pole Star | النجم القطبي | title and text |
+| Lomar | لومار |  |
+| Olathoe | أولاثوي |  |
+| Sarkia | سركيا |  |
+| Noton / Kadiphonek | نوتون / كاديفونيك |  |
+| Alos | ألوس |  |
+| Daikos | دايكوس |  |
+| Inutos | الإينوتو |  |
+| Zobna / Zobnarian Fathers | زوبنا / آباء زوبنا |  |
+| Gnophkehs | النوفكيه |  |
+| Pnakotic manuscripts | مخطوطات بناكوت |  |
+| Thapnen / Banof | ثابنين / بانوف |  |
+| Cassiopeia / Charles' Wain / Arcturus / Coma Berenices / Aldebaran | ذات الكرسي / العربة / السِّماك الرامح / شعر برنيس / الدبران |  |
+| Eskimos | الإسكيمو | the story's own wording |
+
 ## The Horror at Red Hook / الرعب في ريد هوك (Lovecraft)
 
 | English | العربية | Notes |
@@ -1571,3 +1590,28 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Meadow Hill | تلّ المرج | |
 | St. Mary's Hospital | مستشفى سانت ماري | |
 | East High School | المدرسة الثانوية الشرقية | |
+## سيليفايس (Celephaïs)
+
+| English | العربية | Notes |
+|---|---|---|
+| Kuranes | كورانيس | |
+| Celephaïs / Ooth-Nargai | سيليفايس / أوث-نارغاي | |
+| Tanarian Hills / Mount Aran / Naraxa | تلال تانارين / جبل أران / نهر ناراكسا | |
+| Nath-Horthath / Athib | ناث-هورثاث / أثيب | |
+| Cerenerian Sea / Serannian | بحر سيرنيريا / سيرانيان | |
+| King Kynaratholis | الملك كيناراثوليس | |
+| Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
+
+## اللعنة التي حلّت بسارناث (The Doom That Came to Sarnath)
+
+| English | العربية | Notes |
+|---|---|---|
+| Mnar / Sarnath / Ib | مْنار / سارناث / إيب | |
+| Kadatheron / Ilarnek / Thraa / river Ai | كاداثيرون / إيلارنك / ثرا / نهر آي | |
+| Bokrug | بوكروغ | the water-lizard: السحلية المائية |
+| Taran-Ish / Gnai-Kah / Nargis-Hei / Zokkar | تاران-إيش / غناي-كاه / نارجيس-هاي / زوكار | |
+| Zo-Kalar / Tamash / Lobon | زو-كالار / تاماش / لوبون | |
+| Akurion / Rokol / Pnoth / Mtal | أكوريون / روكول / بنوث / متال | |
+| Dother / Linplan / Bnazic / Sydathria | دوثر / لينبلان / بنازيك / سيداثريا | |
+| cubit / stadia | ذراع / غلوة | |
+| chrysolite | زبرجد | |
