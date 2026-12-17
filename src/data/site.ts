@@ -573,6 +573,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'beyond-the-wall-of-sleep',
+    title: 'ما وراء جدار النوم',
+    original: 'Beyond the Wall of Sleep',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1919',
+    blurb: 'طبيب شاب في مصحّة نفسية يعالج جبليًّا فقيرًا تهذي نوباته بعوالم من النور، فيصنع جهازًا للتخاطر ليصغي إلى ما يعجز لسان الرجل عن قوله.',
+    genres: ['رعب', 'خيال علمي'],
+    color: '#263a4a',
+  },
+  {
+    kind: 'story',
     slug: 'the-rats-in-the-walls',
     title: 'الجرذان في الجدران',
     original: 'The Rats in the Walls',

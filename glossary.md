@@ -1653,6 +1653,24 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | landgrave | أمير | |
 | the other gods | الآلهة الأخرى | |
 
+## ما وراء جدار النوم (Beyond the Wall of Sleep)
+
+| English | العربية | Notes |
+|---|---|---|
+| Joe Slater / Slaader | جو سلاتر / سلادر |  |
+| Peter Slader | بيتر سلادر |  |
+| Catskill | كاتسكيل |  |
+| Doctor Barnard / Fenton | الدكتور بارنارد / فنتون |  |
+| Algol, the Demon-Star | الغول، نجم الشيطان |  |
+| Tsan Chan | تسان تشان |  |
+| Nova Persei | نوفا برسيوس |  |
+| Garrett P. Serviss | غاريت ب. سيرفيس |  |
+| Capella / Arcturus / Orion's Sword | العيّوق / السماك الرامح / سيف الجوزاء |  |
+| white trash | الرعاع البيض | the narrator's wording |
+| straitjacket | قميص المجانين |  |
+| brother of light | أخو النور |  |
+| rustic speech | Levantine-rural colloquial | only in Slater's quoted shouts |
+
 ## البيت العالي الغريب في الضباب (The Strange High House in the Mist)
 
 | English | العربية | Notes |
