@@ -1843,3 +1843,11 @@ Aligned with the earlier Dreamlands entries (سيليفايس، كورانيس،
 | Marblehead / Providence / Newport / Concord / Portsmouth / Gloucester / Truro | ماربلهد / بروفيدنس / نيوبورت / كونكورد / بورتسموث / غلوستر / ترورو | |
 | Richard Upton Pickman (as ghoul) | ريتشارد أبتون بيكمان | the ghoul = الغول |
 | Nodens | نودنس | aligned with The Strange High House; Pan ch. 8 uses نودنز |
+
+## Lovecraft short pieces, batch B
+- Crawford Tillinghast: كروفورد تيلينغهاست
+- Lord Northam: لورد نورثام
+- Pompelo: بومبيلو؛ Scribonius Libo: سكريبونيوس ليبو؛ Balbutius: بالبوتيوس؛ Asellius: أسيليوس
+- Ermengarde: إرمنغارد؛ Hiram Stubbs: هايرام ستَبز؛ Jack Manly: جاك مانلي
+- Alfred Trever: ألفريد تريفر؛ Galpin: غالبين؛ Sheehan: سيهان
+- Abdul Reis el Drogman: عبد الريس الدرغمان؛ Khephren: خفرع؛ Nitokris: نيتوكريس
