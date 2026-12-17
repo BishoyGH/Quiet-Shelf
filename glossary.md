@@ -1602,6 +1602,19 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | King Kynaratholis | الملك كيناراثوليس | |
 | Trevor Towers / Innsmouth | أبراج تريفور / إنسماوث | |
 
+## The Man of Stone / رجل الحجر (Hazel Heald, revised by Lovecraft)
+
+| English | العربية | Notes |
+|---|---|---|
+| Ben Hayden / Jack | بن هايدن / جاك | narrator = Jack |
+| Henry Jackson | هنري جاكسون | |
+| Arthur Wheeler | آرثر ويلر | sculptor |
+| Mountain Top | ماونتن توب | village |
+| Daniel Morris ("Mad Dan") / Rose | دانيال موريس («دان المجنون») / روز | |
+| Sam Poole | سام بول | his speech: light Levantine-rural colloquial |
+| Van Kauran | فان كوران | |
+| Book of Eibon | كتاب إيبون | |
+| Tsathoggua / Yoth | تساثوغوا / يوث | |
 ## نيارلاثوتب (Nyarlathotep, the prose poem)
 
 | English | العربية | Notes |
@@ -1624,6 +1637,17 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | cubit / stadia | ذراع / غلوة | |
 | chrysolite | زبرجد | |
 
+
+## The Hound / الكلب (Lovecraft; Wikisource, Weird Tales Feb 1924)
+
+| English | العربية | Notes |
+|---|---|---|
+| St. John | سانت جون | narrator's companion |
+| Baudelaire / Huysmans | بودلير / هويسمانس | |
+| Leng | لينغ | with Necronomicon entries |
+| the jade amulet | تعويذة اليشم | winged hound figure |
+| Victoria Embankment | رصيف فيكتوريا | London |
+| decadents / symbolists / pre-Raphaelites | المنحلّون / الرمزيون / ما قبل الرفائيلية | |
 ## حقائق تتعلق بالمرحوم آرثر جيرمين (Facts Concerning the Late Arthur Jermyn and His Family)
 
 | English | العربية | Notes |
