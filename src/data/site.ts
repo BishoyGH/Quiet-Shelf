@@ -1107,6 +1107,19 @@ export const books: Book[] = [
     genres: ['رعب'],
     color: '#3f4a3a',
   },
+  {
+    kind: 'story',
+    slug: 'out-of-the-aeons',
+    title: 'من أعماق الدهور',
+    original: 'Out of the Aeons',
+    author: 'هيزل هيلد، بتنقيح هـ. ف. لافكرافت',
+    authors: ['هيزل هيلد', 'هـ. ف. لافكرافت'],
+    authorOriginal: 'Hazel Heald, revised by H. P. Lovecraft',
+    year: '1933',
+    blurb: 'مومياء مذعورة من جزيرة بركانية غارقة تثير ضجة في متحف بوسطن وتستنفر طوائف سرية، حتى ليلة تنفتح فيها عيناها على آخر ما رأته قبل آلاف القرون.',
+    genres: ['رعب'],
+    color: '#3a3a40',
+  },
 ];
 
 export const workUrl = (w: Pick<Book, 'kind' | 'slug'>) =>
