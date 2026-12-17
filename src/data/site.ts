@@ -164,6 +164,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-nameless-city',
+    title: 'المدينة التي لا اسم لها',
+    original: 'The Nameless City',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1921',
+    blurb: 'رحّالة يدخل مدينة صحراوية أقدم من التاريخ، وينزل في درج مظلم لا ينتهي نحو عالم ما تحت الأرض وسكانه.',
+    genres: ['رعب'],
+    color: '#4d3f28',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',

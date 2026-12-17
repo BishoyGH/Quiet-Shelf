@@ -48,3 +48,4 @@
 - [ ] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-vault.md`).
 - [ ] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-unnamable.md`).
 - [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
+- [ ] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-nameless-city.md`).
