@@ -140,6 +140,18 @@ export const books: Book[] = [
   },
   {
     kind: 'story',
+    slug: 'the-unnamable',
+    title: 'ما لا يُسمّى',
+    original: 'The Unnamable',
+    author: 'هـ. ف. لافكرافت',
+    authorOriginal: 'H. P. Lovecraft',
+    year: '1925',
+    blurb: 'في مقبرة أركام العتيقة يجادل كاتبُ رعب مديرَ مدرسة متشككًا في وجود ما لا يُسمّى، ثم يقترب الليل من بيت مهجور.',
+    genres: ['رعب'],
+    color: '#34403a',
+  },
+  {
+    kind: 'story',
     slug: 'the-festival',
     title: 'المهرجان',
     original: 'The Festival',
