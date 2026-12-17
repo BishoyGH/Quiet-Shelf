@@ -1549,3 +1549,12 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Hannah Bixby / Judge Capwell | حنّة بيكسبي / القاضي كابويل | |
 | Armington / Edwin | أرمنغتون / إدوين | |
 | receiving tomb | مقبرة الاستقبال | vault for winter storage of bodies |
+## هيبنوس (Hypnos)
+
+| English | العربية | Notes |
+|---|---|---|
+| Hypnos | هيبنوس | god of sleep; the signature ΥΠΝΟΣ kept in Greek letters |
+| Corona Borealis | الإكليل الشمالي | |
+| Pentelicus | بنتيليكوس | marble |
+| Kent | كنت | |
+| memory-face | وجه الذاكرة | |
