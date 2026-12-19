@@ -9,3 +9,7 @@ Sources (all Wikisource):
 - The Tree on the Hill (Lovecraft and Rimel, *Polaris*, Sept. 1940). Rimel died 1996; PD in the US because the copyright was not renewed. This is the one to check for rights status in other countries.
 
 Weak spots: Four O'Clock's piled-up adjectives, the Till A' the Seas history chapter (invented place names kept as transliterations), and Theunis's dialogue in The Tree on the Hill.
+
+## Revision 2026-12-19
+
+Compared with the Wikisource English in a session that did not draft it. Fixed: The Sorcery of Aphlar ("dim" papyri); Four O'Clock ("peaceful bones", "silences", "god-stricken", "gargoyle-like"); Till A' the Seas (agreement errors, a doubled word, "empty towns", "complacent"); The Tree on the Hill ("digits" had become "numbers", "ridge", "films", several agreement and wording errors). This supersedes the "still owed" status above. The source note on Till A' the Seas still applies.

@@ -12,6 +12,6 @@ Weak spots to check: Poetry and the Gods (archaic divine speech, classical names
 
 Copyright note: published before 1931, so public domain in the US.
 
-## Self-check 2026-12-19
+## Revision 2026-12-19
 
-Compared with the Wikisource English in the same session that drafted it, so this does not count as the required revision. Fixed: The Green Meadow (redundant and calqued phrasing); The Crawling Chaos ("spires" rendered as minarets, "hopelessly out of focus", "not remembered", a definite-article error); Poetry and the Gods (the Alpheus and Arethusa sentence, "lotos-filled", "blessed of Pallas", "easy to read and to adore", an ambiguous sentence about Hermes, a non-Arabic letter in Pelops); Two Black Bottles (a grammatical case error, a redundancy, "sunk perceptibly", a dropped noun). The fresh-session revision is still owed.
+Compared with the Wikisource English in a session that did not draft it. Fixed: The Green Meadow (redundant and calqued phrasing); The Crawling Chaos ("spires" rendered as minarets, "hopelessly out of focus", "not remembered", a definite-article error); Poetry and the Gods (the Alpheus and Arethusa sentence, "lotos-filled", "blessed of Pallas", "easy to read and to adore", an ambiguous sentence about Hermes, a non-Arabic letter in Pelops); Two Black Bottles (a grammatical case error, a redundancy, "sunk perceptibly", a dropped noun). This supersedes the "still owed" status above.

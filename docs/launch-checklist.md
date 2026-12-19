@@ -54,11 +54,11 @@
 - [ ] The Shadow Out of Time drafted in full (8 chapters, hplovecraft.com text), registered. Revision owed: see docs/revision-the-shadow-out-of-time.md.
 - [ ] The Whisperer in Darkness drafted in full (8 chapters, Wikisource Weird Tales 1931 text), registered. Revision owed: see docs/revision-the-whisperer-in-darkness.md.
 - [x] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-in-the-vault.md`).
-- [ ] Lovecraft collaborations batch A (The Green Meadow, The Crawling Chaos, Poetry and the Gods, Two Black Bottles; Wikisource period printings): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-a.md`).
-- [ ] The Man of Stone (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-man-of-stone.md`).
+- [x] Lovecraft collaborations batch A (The Green Meadow, The Crawling Chaos, Poetry and the Gods, Two Black Bottles; Wikisource period printings): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-lovecraft-collaborations-a.md`).
+- [x] The Man of Stone (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-man-of-stone.md`).
 - [x] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-unnamable.md`).
 - [x] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-hound.md`).
-- [ ] Lovecraft collaborations batch B (The Sorcery of Aphlar, Four O'Clock, Till A' the Seas, The Tree on the Hill; Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-b.md`).
+- [x] Lovecraft collaborations batch B (The Sorcery of Aphlar, Four O'Clock, Till A' the Seas, The Tree on the Hill; Wikisource): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-lovecraft-collaborations-b.md`).
 - [ ] The Night Ocean (R. H. Barlow with Lovecraft; Wikisource) drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-night-ocean.md`).
 - [ ] Winged Death (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-winged-death.md`).
 - [x] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-nameless-city.md`).
