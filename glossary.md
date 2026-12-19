@@ -2259,3 +2259,19 @@ Same register as Alice's Adventures in Wonderland (see above). Chapter files: `c
 | mimsy, borogoves, mome raths, outgrabe | بائِشَة، النُّفاشيف، الخُضَنِيز التائهة، تَزْعَطِسُ | |
 | vorpal, manxome, Tumtum, uffish, tulgey | الصَّرْبَت، الغَشْمَشِيّ، الدُّمْدُم، أُفْفِيّ، الدَّكِثَة | |
 | whiffling, burbled, galumphing, beamish, frabjous, chortled | يَهَفْهِفُ، يُغَرْغِرُ، يُبَخْتِزُ، بَشْرِق، فَرْبَهيج، ضَحْخَرَ | |
+
+## Lovecraft: remaining collaborations and minor pieces (2026-12-19)
+
+| English | Arabic | Note |
+| --- | --- | --- |
+| Rhan-Tegoth | ران-تيغوث | The Horror in the Museum |
+| Orabona / Rogers / Stephen Jones | أورابونا / روجرز / ستيفن جونز | |
+| Chaugnar Faugn / Gnoph-keh | تشاوغنار فاوغن / غنوف-كيه | |
+| dimensional shambler | المتسكع بين الأبعاد | |
+| Iä! chants | kept in Latin letters inside `<bdi dir="ltr">` | |
+| Martin's Beach / Wavecrest Inn | شاطئ مارتن / نزل «ويفكرست» | |
+| Van Allister / Marjorie Purdy / Prague | فان أليستر / مارجوري بوردي / براغ | Ashes |
+| Dr. Morehouse / Simeon Tanner / Fenham | الدكتور مورهاوس / سيميون تانر / فنهام | Deaf, Dumb and Blind |
+| Two-Gun Bob / Knockout Bernie | بوب ذو المسدسين / برني الضربة القاضية | parody names are translated or transliterated by sense |
+
+Style: the Johnson pastiche uses deliberately classical Arabic, since the English imitates 18th-century prose.

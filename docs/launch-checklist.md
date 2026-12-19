@@ -72,3 +72,4 @@
 - [ ] The Diary of Alonzo Typer (Lumley and Lovecraft; Weird Tales via Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-diary-of-alonzo-typer.md`).
 - [ ] Andersen's Fairy Tales (18 tales, 18 chapters; Gutenberg #1597, Paull 1872): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-andersens-fairy-tales.md`).
 - [ ] In the Walls of Eryx (Sterling and Lovecraft; Wikisource Weird Tales 1939): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-walls-of-eryx.md`).
+- [ ] Seven more Lovecraft pieces (The Horror in the Museum, The Horror at Martin's Beach, Ashes, Deaf Dumb and Blind, A Reminiscence of Dr. Samuel Johnson, The Battle That Ended the Century, Collapsing Cosmoses; Wikisource) drafted 2026-12-19, fresh-session revision still owed (see `docs/revision-lovecraft-remaining.md`).
