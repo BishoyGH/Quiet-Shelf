@@ -11,3 +11,7 @@ Drafted 2026-12-17 in one session; every paragraph translated in order, nothing 
 - Names follow the Russian pronunciation; see glossary.md. Maude's "Martha" is rendered مارفا.
 - The verse Petrushka quotes from Paulson is rendered as four free lines.
 - Maude's typo "Anereevich" read as Andreevich.
+
+## Dialect conversion 2026-12-19
+
+Nikita, the cook, Isay and the Grishkino family speak Egyptian. Vasili Andreevich, his wife and son, and the verses Petrushka recites stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.

@@ -6,3 +6,7 @@
 
 **Notes for the reviewer**
 - Check register of peasant speech against the other Chekhov entries, and that no sentence of the English is dropped.
+
+## Dialect conversion 2026-12-19
+
+Semyon and the peasants speak Egyptian; Marya Vassilyevna and Hanov stay in MSA. April is now أبريل. Only the speech was changed; this was not a new comparison of the whole text with the English.

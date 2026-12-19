@@ -6,3 +6,7 @@
 
 **Notes for the reviewer**
 - Ellipses and present tense kept as in Garnett. Check the hunchback's rudeness register and the final address to the mare.
+
+## Dialect conversion 2026-12-19
+
+Iona, the other cabmen and the hall-porter speak Egyptian. The officer and the three young men stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.

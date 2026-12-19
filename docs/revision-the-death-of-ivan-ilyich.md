@@ -7,3 +7,7 @@
 
 ## Status
 First draft only, paragraph count checked (353 English = 353 Arabic). A fresh-session revision against the English is still owed. Points to check there: Garnett's "screw" (Russian vint) rendered «الفينت»; the "It" in chapter 6 rendered _ذلك_; the forgive/forgo slip in chapter 12 («اغفري» / «اغفلي»); the Garnett inconsistency "Yegor Ivanovitch" vs "Ivan Yegorovitch" (chapter 1); Gerasim's peasant speech (kept simple, not dialectal).
+
+## Dialect conversion 2026-12-19
+
+Gerasim, Pyotr the footman and the coachman speak Egyptian. Month names are now the Egyptian ones. Only the speech was changed; this was not a new comparison of the whole text with the English.

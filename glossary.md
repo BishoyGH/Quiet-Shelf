@@ -2,7 +2,7 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
-**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision. It also supersedes "plain literary MSA" for peasants, servants and small tradesmen in the Chekhov and Tolstoy tales revised on 2026-12-19; the Chekhov and Tolstoy stories revised before that date still have them in MSA. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
+**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision. It also supersedes "plain literary MSA" and "no dialect" for peasants, servants, porters, soldiers and small tradesmen in every Chekhov and Tolstoy story (the older ones were converted on 2026-12-19). Educated speakers, merchants, officials and priests stay in MSA, and so do verse, Scripture and speech given through an interpreter. "Your honour" / "sir" from such a speaker = «يا سعادة البيه» / «يا بيه». Month names are the Egyptian ones (يناير، مايو، أغسطس…).
 
 | English | العربية | Notes |
 |---|---|---|
@@ -1536,7 +1536,7 @@ Decision (The Invisible Man): file N is chapter N of the English text (28 chapte
 | Marcus Aurelius / Diogenes / the Stoics | ماركوس أوريليوس / ديوجين / الرواقيون | |
 | Pirogov / Pasteur / Koch | بيروغوف / باستور / كوخ | |
 
-Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا صاحب الفخامة»; Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
+Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا سعادة البيه»; Nikita, Moiseika and Daryushka speak Egyptian colloquial (2026-12-19); Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
 
 ## The Legend of Sleepy Hollow / أسطورة سليبي هولو (Washington Irving, 1820; Gutenberg #41)
 

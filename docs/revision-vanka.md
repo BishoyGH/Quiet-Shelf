@@ -6,3 +6,7 @@
 
 **Notes for the reviewer**
 - Check "Eel" (الأنقليس), "sheat-fish" (سلّور), "grouse and woodcocks" (دجاج الرمث وطيور الود) against a zoological dictionary; "goes out with the star" (Christmas carolling) rendered literally.
+
+## Dialect conversion 2026-12-19
+
+Vanka's letter and the grandfather's lines are Egyptian. Only the speech was changed; this was not a new comparison of the whole text with the English.

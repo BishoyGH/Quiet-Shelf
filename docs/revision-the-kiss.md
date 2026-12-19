@@ -9,3 +9,7 @@
 - "Setter" is rendered «الصائد»; "Rabbek, Grabbek, Labbek" is kept as wordplay.
 - Garnett's "Salrnanov" is kept as سالمانوف.
 - No illustrations in the source.
+
+## Dialect conversion 2026-12-19
+
+The sergeant-major's report is Egyptian; the officers stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.

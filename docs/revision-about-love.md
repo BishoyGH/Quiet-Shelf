@@ -8,3 +8,7 @@
 - "The Snout" rendered «الخَطْم».
 - Check the closing paragraph (frame story returns to Burkin and Ivan Ivanovitch).
 - No illustrations in the source.
+
+## Dialect conversion 2026-12-19
+
+The maid's one line is Egyptian. Only the speech was changed; this was not a new comparison of the whole text with the English.

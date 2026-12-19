@@ -11,3 +11,7 @@ Drafted 2026-12-16 in one session; all paragraphs translated in order, nothing o
 ## Decisions
 - Names follow the Russian pronunciation (باخوم); see glossary.md.
 - Maude's typos in the source ("Se he went", "However'") were read as intended.
+
+## Dialect conversion 2026-12-19
+
+Pahom, his neighbours, his wife and her sister speak Egyptian. The devil, the dealer, the interpreter and the Bashkir chief stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.

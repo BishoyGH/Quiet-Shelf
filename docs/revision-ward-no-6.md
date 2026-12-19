@@ -18,3 +18,7 @@ Source: Project Gutenberg #13409 (*The Horse-Stealers and Other Stories*, tr. Co
 4. Gender and agreement slips, and accusative-in-lists errors, as found in earlier drafts.
 5. The ex-sorter's orders (Stanislav, Polar Star) and Russian ranks/offices; compare with the glossary.
 6. Moiseika is described as "the Jew" in the narrator's wording; consider a note if a reader may misread it.
+
+## Dialect conversion 2026-12-19
+
+Nikita, Moiseika and Daryushka speak Egyptian; the assistant Sergey Sergeyitch stays in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.

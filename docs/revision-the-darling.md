@@ -9,3 +9,7 @@
 - Check the telegram ("fufuneral", "immate") and the veterinary vocabulary (الحمى القلاعية، المسالخ).
 - Original has no section numbers; none added.
 - No illustrations in the source.
+
+## Dialect conversion 2026-12-19
+
+The telegram bearer's one line is Egyptian. Only the speech was changed; this was not a new comparison of the whole text with the English.

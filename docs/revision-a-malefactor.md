@@ -6,3 +6,7 @@
 
 **Notes for the reviewer**
 - Check register of peasant speech against the other Chekhov entries, and that no sentence of the English is dropped.
+
+## Dialect conversion 2026-12-19
+
+Denis speaks Egyptian; the magistrate stays in MSA. July is now يوليو. Only the speech was changed; this was not a new comparison of the whole text with the English.

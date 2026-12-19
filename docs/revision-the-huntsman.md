@@ -6,3 +6,7 @@
 
 **Notes for the reviewer**
 - Peasant-register speech rendered in plain MSA. Check "herd-girl" (راعية) and the Count's joke.
+
+## Dialect conversion 2026-12-19
+
+Yegor and Pelageya speak Egyptian throughout. Only the speech was changed; this was not a new comparison of the whole text with the English.

@@ -8,3 +8,7 @@
 - Nested speech (Burkin narrating, with quotes inside) uses «» opening each paragraph and “ ” inside; check closing marks.
 - "Case" = غلاف throughout; "kolossalische scandal" rendered «فضيحة كولوسالّيشه».
 - No illustrations in the source.
+
+## Dialect conversion 2026-12-19
+
+Afanasy's repeated sentence is Egyptian. Only the speech was changed; this was not a new comparison of the whole text with the English.
