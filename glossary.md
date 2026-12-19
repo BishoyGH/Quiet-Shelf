@@ -2,6 +2,8 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
+**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision.
+
 | English | العربية | Notes |
 |---|---|---|
 | H. P. Lovecraft | هـ. ف. لافكرافت | author |
