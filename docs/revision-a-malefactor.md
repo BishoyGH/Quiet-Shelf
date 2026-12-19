@@ -10,3 +10,7 @@
 ## Dialect conversion 2026-12-19
 
 Denis speaks Egyptian; the magistrate stays in MSA. July is now يوليو. Only the speech was changed; this was not a new comparison of the whole text with the English.
+
+## Simplified MSA 2026-12-19
+
+The whole story was rewritten in simplified MSA, compared with the English paragraph by paragraph. This replaces the dialect conversion above; Denis no longer speaks Egyptian. Corrected: the fish list had catfish and mullet where the English has pike and eel-pout (now الكراكي والبربوط).
