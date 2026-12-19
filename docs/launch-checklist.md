@@ -53,15 +53,15 @@
 - [ ] The Monkey's Paw (Jacobs, Gutenberg #12122): drafted 2026-12-17, fresh-session revision owed (see `docs/revision-the-monkeys-paw.md`).
 - [ ] The Shadow Out of Time drafted in full (8 chapters, hplovecraft.com text), registered. Revision owed: see docs/revision-the-shadow-out-of-time.md.
 - [ ] The Whisperer in Darkness drafted in full (8 chapters, Wikisource Weird Tales 1931 text), registered. Revision owed: see docs/revision-the-whisperer-in-darkness.md.
-- [ ] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-in-the-vault.md`).
+- [x] In the Vault (Lovecraft, Wikisource Tryout 1925): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-in-the-vault.md`).
 - [ ] Lovecraft collaborations batch A (The Green Meadow, The Crawling Chaos, Poetry and the Gods, Two Black Bottles; Wikisource period printings): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-a.md`).
 - [ ] The Man of Stone (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-man-of-stone.md`).
-- [ ] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-unnamable.md`).
-- [ ] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-hound.md`).
+- [x] The Unnamable (Lovecraft, Wikisource Weird Tales 1925): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-unnamable.md`).
+- [x] The Hound (Lovecraft, Wikisource Weird Tales 1924): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-hound.md`).
 - [ ] Lovecraft collaborations batch B (The Sorcery of Aphlar, Four O'Clock, Till A' the Seas, The Tree on the Hill; Wikisource): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-lovecraft-collaborations-b.md`).
 - [ ] The Night Ocean (R. H. Barlow with Lovecraft; Wikisource) drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-night-ocean.md`).
 - [ ] Winged Death (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1932)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-winged-death.md`).
-- [ ] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-the-nameless-city.md`).
+- [x] The Nameless City (Lovecraft, Wikisource Weird Tales 1938 reprint): drafted 2026-12-17, revised 2026-12-19 (see `docs/revision-the-nameless-city.md`).
 - [ ] Herbert West—Reanimator (Lovecraft, Wikisource Home Brew 1922, six parts): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-herbert-west-reanimator.md`).
 - [ ] Out of the Aeons (Lovecraft collaboration; Wikisource transcription of the Weird Tales text (Hazel Heald and H. P. Lovecraft, 1933)): drafted 2026-12-17, fresh-session revision still owed (see `docs/revision-out-of-the-aeons.md`).
 - [ ] The Dream-Quest of Unknown Kadath (Lovecraft; Wikisource, Arkham House 1943 printing): drafted 2026-12-17 as a single story file (254 paragraphs), fresh-session revision still owed (see `docs/revision-the-dream-quest-of-unknown-kadath.md`).
