@@ -2288,3 +2288,16 @@ Same register as the other Chekhov stories: MSA, dialogue with em dash and «».
 | Two-Gun Bob / Knockout Bernie | بوب ذو المسدسين / برني الضربة القاضية | parody names are translated or transliterated by sense |
 
 Style: the Johnson pastiche uses deliberately classical Arabic, since the English imitates 18th-century prose.
+
+## Tolstoy, three tales (Louise and Aylmer Maude, Gutenberg #6157): بماذا يحيا الناس / ثلاثة أسئلة / مقهى سورات
+
+| English | العربية | Notes |
+|---|---|---|
+| Simon / Matryona / Michael | سيمون / ماتريونا / ميخائيل | Simon as in How Much Land |
+| Trifonof / Fedka / Martha / Mary | تريفونوف / فيدكا / مارفا / ماريا | |
+| felt boots / sheep-skin coat / shrine / kvas | حذاء اللبّاد / معطف الفرو / المزار / الكفاس | |
+| What dwells in man / What is not given to man / What men live by | ما الذي يسكن في الإنسان / ما الذي لم يُعطَ للإنسان / بماذا يحيا الناس | |
+| hermit | الناسك | |
+| Surat / Sumatra / Meru / Deva / Ragu, Ketu | سورات / سومطرة / ميرو / ديفا / راغو وكيتو | |
+
+Decision: Bible quotations (epigraphs) follow the Van Dyck wording. Religious disputants keep their own claims and terms; the Turk's "Mohammed, God's latest prophet" is «محمد خاتم أنبياء الله», "Mohammedanism" is «الإسلام».
