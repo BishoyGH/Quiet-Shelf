@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getShelves } from '../../data/works';
-import { hoursLabel, chapLabel, formLabel } from '../../data/labels';
+import { hoursLabel, chapLabel, formLabel, countLabel } from '../../data/labels';
 export async function getStaticPaths() {
   const list = await getShelves();
   return list.map((x) => ({ params: { shelf: x.shelf.slug }, props: x }));
@@ -12,8 +12,8 @@ const { shelf, works, minutes } = Astro.props;
   <p class="meta"><a href="/shelves/">← الأرفف</a></p>
   <h1>{shelf.title}</h1>
   <p>{shelf.blurb}</p>
-  <p class="meta">{works.length} عملًا · {hoursLabel(minutes)}</p>
-  <div id="shelf-progress" class="book-progress" hidden data-chapters={JSON.stringify(works.map((w) => w.chapters))} data-urls={JSON.stringify(works.map((w) => w.url))} data-titles={JSON.stringify(works.map((w) => w.title))}>
+  <p class="meta">{countLabel(works.length)} · {hoursLabel(minutes)}</p>
+  <div id="shelf-progress" class="book-progress" hidden data-total={countLabel(works.length).replace('عملان', 'عملين')} data-chapters={JSON.stringify(works.map((w) => w.chapters))} data-urls={JSON.stringify(works.map((w) => w.url))} data-titles={JSON.stringify(works.map((w) => w.title))}>
     <div class="cprog"><i id="sp-bar"></i></div>
     <p class="meta" id="sp-text"></p>
     <a class="btn" id="sp-continue" href="#"></a>
@@ -54,7 +54,7 @@ const { shelf, works, minutes } = Astro.props;
       var a = document.getElementById('sp-continue');
       if (idx < 0) { document.getElementById('sp-text').textContent = '✓ أنهيتَ هذا الرف'; a.textContent = 'اقرأ من البداية'; a.href = urls[0]; }
       else {
-        document.getElementById('sp-text').textContent = any ? 'أنهيتَ ' + n + ' من ' + urls.length + ' أعمال' : 'لم تبدأ بعد';
+        document.getElementById('sp-text').textContent = any ? 'أنهيتَ ' + n + ' من ' + box.dataset.total : 'لم تبدأ بعد';
         a.textContent = (any ? 'تابع: ' : 'ابدأ بـ ') + titles[idx]; a.href = href;
       }
     })();

@@ -1,4 +1,5 @@
 ---
+import { countLabel } from '../../data/labels';
 import Base from '../../layouts/Base.astro';
 import { getShelves } from '../../data/works';
 import { hoursLabel } from '../../data/labels';
@@ -14,7 +15,7 @@ const list = await getShelves();
           <span class="mosaic" aria-hidden="true">{works.slice(0, 4).map((w) => <i style={`background:${w.color}`}></i>)}</span>
           <b>{shelf.title}</b>
           <span class="meta">{shelf.blurb}</span>
-          <span class="meta">{works.length} عملًا · {hoursLabel(minutes)}</span>
+          <span class="meta">{countLabel(works.length)} · {hoursLabel(minutes)}</span>
         </a>
       </li>
     ))}

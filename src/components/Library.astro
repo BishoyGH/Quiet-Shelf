@@ -3,7 +3,7 @@
 // sort, continue-reading card and per-work progress. Everything is pre-rendered; the script only
 // filters, sorts and adds on-device state (progress, saved offline), so it works offline.
 import { GENRES } from '../data/site';
-import { hoursLabel, chapLabel, formLabel } from '../data/labels';
+import { hoursLabel, chapLabel, formLabel, countLabel } from '../data/labels';
 interface Work {
   slug: string; kind: 'story' | 'novel' | 'collection' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
   original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[];
@@ -42,7 +42,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   </div>
 
   <div class="lib-bar">
-    <b id="count" role="status">{works.length} أعمال</b>
+    <b id="count" role="status">{countLabel(works.length)}</b>
     <button type="button" class="linkbtn sort-btn" id="sort-btn" aria-haspopup="dialog" aria-controls="filters"></button>
   </div>
 
@@ -100,6 +100,8 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
 </section>
 <script>
+  import { countLabel } from '../data/labels';
+
   type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[] };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
   const works = data.works;
@@ -164,7 +166,6 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     }
     return true;
   }
-  const countLabel = (n: number) => (n === 0 ? 'لا أعمال' : n === 1 ? 'عمل واحد' : n === 2 ? 'عملان' : n <= 10 ? `${n} أعمال` : `${n} عملًا`);
   const chapLabel = (n: number) => (n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`);
 
   const SORTS: Record<string, string> = { added: 'الأحدث إضافة', title: 'العنوان', author: 'المؤلف', year: 'الأقدم نشرًا', length: 'الأقصر أولًا' };

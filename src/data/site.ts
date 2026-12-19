@@ -2079,6 +2079,55 @@ export const shelves: Shelf[] = [
     color: '#3a4a5c',
     match: { authors: ['لويس كارول'] },
   },
+  {
+    slug: 'poe',
+    title: 'حكايات إدغار آلان بو',
+    blurb: 'رواة لا يُوثق بعقولهم، وسراديب وقصور متصدّعة، من أشهر قصص بو القصيرة.',
+    color: '#5a2a2a',
+    match: { authors: ['إدغار آلان بو'] },
+  },
+  {
+    slug: 'chekhov',
+    title: 'قصص تشيخوف',
+    blurb: 'لحظات صغيرة من حياة موظفين وفلاحين وأطباء وعشّاق، تقول أكثر مما يبدو.',
+    color: '#3d4a5c',
+    match: { authors: ['أنطون تشيخوف'] },
+  },
+  {
+    slug: 'dreamlands',
+    title: 'أرض الأحلام',
+    blurb: 'الوجه الحالم من لافكرافت: مدن من رخام، وسفن تبحر إلى ما وراء العالم، وحالمون لا يريدون أن يستيقظوا.',
+    color: '#34405e',
+    match: {
+      slugs: [
+        'polaris', 'the-white-ship', 'the-doom-that-came-to-sarnath', 'the-cats-of-ulthar', 'celephais',
+        'ex-oblivione', 'the-quest-of-iranon', 'azathoth', 'the-other-gods', 'hypnos',
+        'the-dream-quest-of-unknown-kadath', 'the-silver-key', 'through-the-gates-of-the-silver-key',
+        'the-strange-high-house-in-the-mist',
+      ],
+    },
+  },
+  {
+    slug: 'early-science-fiction',
+    title: 'بدايات الخيال العلمي',
+    blurb: 'علماء تجاوزوا الحدود: من مختبر فرانكنشتاين إلى جزيرة الدكتور مورو.',
+    color: '#2f4f4a',
+    match: { slugs: ['frankenstein', 'jekyll-and-hyde', 'the-island-of-doctor-moreau', 'the-invisible-man'] },
+  },
+  {
+    slug: 'tales-and-myths',
+    title: 'حكايات وأساطير',
+    blurb: 'أساطير اليونان وروما، وحكايات هندية ودنماركية، ورحلتا أليس.',
+    color: '#6a4a24',
+    match: { genres: ['حكايات شعبية'], slugs: ['myths-of-greece-and-rome'] },
+  },
+  {
+    slug: 'love-stories',
+    title: 'قصص الحب',
+    blurb: 'حب يأتي متأخرًا، أو يمرّ خطفًا، أو يغيّر حياة كاملة.',
+    color: '#6b2f45',
+    match: { genres: ['رومانسي'] },
+  },
 ];
 
 export const inShelf = (s: Shelf, b: Book): boolean =>

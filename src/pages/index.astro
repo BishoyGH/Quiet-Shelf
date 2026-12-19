@@ -1,4 +1,5 @@
 ---
+import { countLabel } from '../data/labels';
 import Base from '../layouts/Base.astro';
 import Library from '../components/Library.astro';
 import { site } from '../data/site';
@@ -16,13 +17,13 @@ const shelfTitles = Object.fromEntries(shelfList.map((x) => [x.shelf.slug, x.she
     </svg>
     <h1 id="hero-title">{site.name}</h1>
     <p class="hero-tag">{site.tagline}</p>
-    <p class="hero-stats">{works.length} عملًا · {new Set(works.flatMap((w) => w.authors)).size} مؤلفًا · مجانًا للجميع</p>
+    <p class="hero-stats">{countLabel(works.length)} · {new Set(works.flatMap((w) => w.authors)).size} مؤلفًا · مجانًا للجميع</p>
   </section>
   <section class="shelf-row" aria-label="الأرفف">
     <div class="row-head"><h2>الأرفف</h2><a href="/shelves/">عرض الكل</a></div>
     <ul class="shelf-tiles">
       {shelfList.map(({ shelf, works: ws }) => (
-        <li><a class="stile" href={`/shelves/${shelf.slug}/`} style={`--c:${shelf.color}`}><b>{shelf.title}</b><span>{ws.length} عملًا</span></a></li>
+        <li><a class="stile" href={`/shelves/${shelf.slug}/`} style={`--c:${shelf.color}`}><b>{shelf.title}</b><span>{countLabel(ws.length)}</span></a></li>
       ))}
     </ul>
   </section>
