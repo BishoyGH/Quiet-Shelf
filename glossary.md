@@ -2,7 +2,7 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
-**General dialect rule (2026-12-19, replaces the earlier Egyptian rule):** no dialect anywhere. All speech, including rural or uneducated speech, is simplified MSA (short sentences, common words). This supersedes every "Egyptian", "Levantine" or "colloquial" decision below; existing dialect passages are still being converted. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
+**General dialect rule (2026-12-19, replaces the earlier Egyptian rule):** no dialect anywhere. All speech, including rural or uneducated speech, is simplified MSA (short sentences, common words). This supersedes every "Egyptian", "Levantine" or "colloquial" decision below. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
 
 | English | العربية | Notes |
 |---|---|---|
