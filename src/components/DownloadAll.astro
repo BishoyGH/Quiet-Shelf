@@ -1,0 +1,124 @@
+---
+// "Save the whole library for offline reading", on /settings/. Logic in src/data/offline.ts.
+// qs-offline ({ images, complete }) records that the reader opted in; changes are then offered, never
+// downloaded on their own, since the reader may be on mobile data.
+---
+<section id="dl-all" class="savebook" aria-labelledby="dl-title" hidden>
+  <h2 id="dl-title">القراءة دون اتصال</h2>
+  <p class="meta">احفظ المكتبة كلها على هذا الجهاز لتقرأ أي عمل دون اتصال.</p>
+  <p><label class="check"><input type="checkbox" id="dl-images" /> مع الرسوم التوضيحية <span id="dl-images-size"></span></label></p>
+  <button type="button" id="dl-start" hidden></button>
+  <button type="button" id="dl-cancel" class="ghost" hidden>إيقاف</button>
+  <button type="button" id="dl-remove" class="ghost" hidden>إزالة كل المحفوظ</button>
+  <progress id="dl-bar" max="1" value="0" hidden></progress>
+  <p id="dl-status" class="meta" role="status"></p>
+  <p id="dl-warn" class="meta" hidden></p>
+</section>
+<script>
+  import { fetchManifest, plan, download, removeAll, savedInfo, type Manifest, type Item } from '../data/offline';
+  import { lsJson } from '../data/progress';
+
+  const KEY = 'qs-offline';
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const box = $('dl-all'), start = $<HTMLButtonElement>('dl-start'), cancel = $('dl-cancel'), remove = $('dl-remove');
+  const images = $<HTMLInputElement>('dl-images'), bar = $<HTMLProgressElement>('dl-bar');
+  const status = $('dl-status'), warn = $('dl-warn');
+  const mb = (n: number) => n < 104858 ? `${Math.ceil(n / 1024)} ك.ب` : `${(n / 1048576).toFixed(1)} م.ب`;
+  const sum = (list: Item[]) => list.reduce((n, i) => n + (i.gz ?? i.bytes), 0);
+  const optedIn = () => lsJson<{ images?: boolean; complete?: boolean } | null>(KEY, null);
+  const optIn = (complete: boolean) => {
+    try { localStorage.setItem(KEY, JSON.stringify({ images: images.checked, complete })); } catch {}
+  };
+
+  let manifest: Manifest | null = null;
+  let running: AbortController | null = null;
+
+  async function refresh(message = '') {
+    const saved = await savedInfo();
+    // has() first: open() would recreate the cache that "remove all" just deleted.
+    const any = (await caches.has('qs-books')) && (await (await caches.open('qs-books')).keys()).length > 0;
+    remove.hidden = !!running || !any;
+    cancel.hidden = !running;
+    bar.hidden = !running;
+    images.disabled = !!running;
+    if (running) { start.hidden = true; warn.hidden = true; return; }
+    const have = saved.count ? `المحفوظ: ${mb(saved.bytes)}.` : '';
+    if (!manifest) {
+      start.hidden = true;
+      status.textContent = [message, have, 'اتصل بالإنترنت للتنزيل أو للبحث عن جديد.'].filter(Boolean).join(' ');
+      return;
+    }
+    const todo = await plan(manifest, images.checked);
+    const items = [...todo.pages, ...todo.images];
+    const size = mb(sum(items));
+    $('dl-images-size').textContent = `(${mb(sum(manifest.images))})`;
+    const pending = items.length + todo.stale.length;
+    start.hidden = !pending;
+    const state = !saved.count || !optedIn() ? 'new' : optedIn()!.complete ? 'update' : 'resume';
+    const verb = { new: 'تنزيل المكتبة', update: 'تحديث المحفوظ', resume: 'إكمال التنزيل' }[state];
+    start.textContent = `⬇ ${verb} (${size})`;
+    const note = !pending ? `✓ المكتبة كلها محفوظة. ${have}`
+      : state === 'update' ? `${items.length} من الصفحات والصور جديدة أو معدَّلة. ${have}`
+      : state === 'resume' ? `بقي ${items.length} من الصفحات والصور. ${have}` : have;
+    status.textContent = [message, note].filter(Boolean).join(' ');
+    const net = (navigator as any).connection;
+    warn.hidden = !pending || !(net?.saveData || net?.type === 'cellular');
+    warn.textContent = 'تنبيه: قد تكون على بيانات الهاتف، والتنزيل يستهلك من باقتك.';
+  }
+
+  async function load() {
+    try { manifest = await fetchManifest(); } catch { manifest = null; }
+    await refresh();
+  }
+
+  start.onclick = async () => {
+    if (!manifest || running) return;
+    const withImages = images.checked;
+    const todo = await plan(manifest, withImages);
+    const need = [...todo.pages, ...todo.images].reduce((n, i) => n + i.bytes, 0);
+    try {
+      const { quota, usage } = await navigator.storage.estimate();
+      if (quota && quota - (usage ?? 0) < need &&
+        !confirm(`قد لا تكفي المساحة: يلزم نحو ${mb(need)}. هل تريد المتابعة؟`)) return;
+    } catch {}
+    optIn(false);
+    try { await navigator.storage?.persist?.(); } catch {}
+    running = new AbortController();
+    bar.value = 0;
+    status.textContent = 'جارٍ التنزيل… أبقِ التطبيق مفتوحًا.';
+    await refresh();
+    let lock: any = null;
+    try { lock = await (navigator as any).wakeLock?.request('screen'); } catch {}
+    let message = '';
+    try {
+      const { failed, full } = await download(manifest, withImages, running.signal, (done, total, bytes) => {
+        bar.value = total ? done / total : 1;
+        status.textContent = `جارٍ التنزيل… ${done} من ${total} (${mb(bytes)}). أبقِ التطبيق مفتوحًا.`;
+      });
+      if (full) message = 'امتلأت مساحة التخزين. ما حُفظ باقٍ؛ أفرغ بعض المساحة ثم أعد المحاولة.';
+      else if (running.signal.aborted) message = 'توقف التنزيل. يمكنك إكماله لاحقًا.';
+      else if (failed) message = `تعذّر تنزيل ${failed} من الملفات. جرّب مرة أخرى عند اتصال أفضل.`;
+      else optIn(true);
+    } catch {
+      message = 'تعذّر التنزيل. جرّب مرة أخرى.';
+    }
+    lock?.release().catch(() => {});
+    running = null;
+    await refresh(message);
+  };
+  cancel.onclick = () => running?.abort();
+  remove.onclick = async () => {
+    if (!confirm('إزالة كل الصفحات المحفوظة، ومنها الكتب التي حفظتها منفردة؟')) return;
+    await removeAll();
+    try { localStorage.removeItem(KEY); } catch {}
+    await refresh();
+  };
+  images.onchange = () => refresh();
+
+  if ('caches' in window && 'serviceWorker' in navigator && import.meta.env.PROD) {
+    box.hidden = false;
+    images.checked = !!optedIn()?.images;
+    addEventListener('online', () => { if (!running) load(); });
+    load();
+  }
+</script>

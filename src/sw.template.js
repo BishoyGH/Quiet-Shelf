@@ -20,10 +20,23 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('qs-shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('qs-shell-') && k !== SHELL).map(retire)))
       .then(() => self.clients.claim())
   );
 });
+
+// Saved pages still link the hashed styles and scripts of the build they came from, so keep
+// those before dropping an old shell; otherwise they open unstyled when offline.
+async function retire(name) {
+  const old = await caches.open(name);
+  const keep = await caches.open(ASSETS);
+  for (const req of await old.keys()) {
+    if (!new URL(req.url).pathname.startsWith('/_astro/')) continue;
+    const res = await old.match(req);
+    if (res) await keep.put(req, res).catch(() => {});
+  }
+  await caches.delete(name);
+}
 
 self.addEventListener('message', (event) => {
   if (event.data === 'SKIP_WAITING') self.skipWaiting();

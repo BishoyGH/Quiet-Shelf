@@ -10,6 +10,7 @@ const { urls } = Astro.props;
   <p id="sb-status" class="meta" role="status"></p>
 </div>
 <script>
+  import { savePage, runQueue } from '../data/offline';
   const box = document.getElementById('save-book') as HTMLElement | null;
   if (box && 'caches' in window) {
     const urls: string[] = JSON.parse(box.dataset.urls || '[]');
@@ -47,21 +48,11 @@ const { urls } = Astro.props;
       busy = true; btn.disabled = true;
       const cache = await caches.open(BOOKS);
       const todo = urls.filter((u) => !items.find((li) => li.dataset.url === u)?.classList.contains('saved'));
-      let done = 0, failed = 0;
+      let done = 0;
       status.textContent = `جارٍ الحفظ… 0 من ${todo.length}`;
-      const queue = todo.slice();
-      async function worker() {
-        for (let u = queue.shift(); u; u = queue.shift()) {
-          try {
-            const res = await fetch(u);
-            if (!res.ok) throw new Error(String(res.status));
-            await cache.put(u, res);
-          } catch { failed++; }
-          done++;
-          status.textContent = `جارٍ الحفظ… ${done} من ${todo.length}`;
-        }
-      }
-      await Promise.all([worker(), worker(), worker()]);
+      const { failed } = await runQueue(todo, (u) => savePage(cache, u), {
+        onStep: () => { status.textContent = `جارٍ الحفظ… ${++done} من ${todo.length}`; },
+      });
       try { await cache.put(location.pathname, await fetch(location.pathname)); } catch {}
       try { await navigator.storage?.persist?.(); } catch {}
       busy = false;

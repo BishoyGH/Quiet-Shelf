@@ -63,6 +63,9 @@ ul.list { list-style:none; padding:0; } ul.list li { padding:.4rem 0; border-bot
 .savebook button:disabled { opacity:.6; cursor:default; }
 .savebook button.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
 .savebook button[hidden] { display:none; }
+.savebook h2 { flex-basis:100%; margin:0; font-size:1.1rem; }
+.savebook progress { flex-basis:100%; accent-color:var(--acc); }
+.savebook progress[hidden], .savebook .meta[hidden] { display:none; }
 li.saved > a::after { content:" ✓"; color:var(--muted); font-size:.8em; }
 li.unavailable { opacity:.4; }
 
