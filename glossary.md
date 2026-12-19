@@ -2301,3 +2301,15 @@ Style: the Johnson pastiche uses deliberately classical Arabic, since the Englis
 | Surat / Sumatra / Meru / Deva / Ragu, Ketu | سورات / سومطرة / ميرو / ديفا / راغو وكيتو | |
 
 Decision: Bible quotations (epigraphs) follow the Van Dyck wording. Religious disputants keep their own claims and terms; the Turk's "Mohammed, God's latest prophet" is «محمد خاتم أنبياء الله», "Mohammedanism" is «الإسلام».
+
+## Mark Twain
+
+| English | العربية | Notes |
+|---|---|---|
+| Mark Twain | مارك توين | author |
+| Simon Wheeler | سايمن ويلر | "Jumping Frog"; Egyptian colloquial speech |
+| Jim Smiley | جيم سمايلي | |
+| Angel's Camp | معسكر أنجلز | |
+| Calaveras County | مقاطعة كالافيراس | |
+| Dan'l Webster | دانل وبستر | the frog |
+| Sunday-school books | كتب مدارس الأحد | |
