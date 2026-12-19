@@ -2260,6 +2260,19 @@ Same register as Alice's Adventures in Wonderland (see above). Chapter files: `c
 | vorpal, manxome, Tumtum, uffish, tulgey | الصَّرْبَت، الغَشْمَشِيّ، الدُّمْدُم، أُفْفِيّ، الدَّكِثَة | |
 | whiffling, burbled, galumphing, beamish, frabjous, chortled | يَهَفْهِفُ، يُغَرْغِرُ، يُبَخْتِزُ، بَشْرِق، فَرْبَهيج، ضَحْخَرَ | |
 
+## Chekhov, batch 5 (Garnett)
+
+Same register as the other Chekhov stories: MSA, dialogue with em dash and «».
+
+| English | العربية | Notes |
+|---|---|---|
+| Tchervyakov; Brizzhalov | تشيرفياكوف؛ بريزجالوف | The Death of a Government Clerk |
+| Porfiry, Misha, Nafanail (Nafanya), Luise | بورفيري، ميشا، نفنائيل (نفانيا)، لويزا | Fat and Thin |
+| Nadenka (Nadya) | نادنكا (ناديا) | A Joke |
+| Sasha Smirnov; Dr. Koshelkov; Uhov; Shashkin | ساشا سميرنوف؛ الدكتور كوشلكوف؛ أوخوف؛ شاشكين | A Work of Art |
+| Yakov (Bronze), Marfa, Rothschild, Shahkes, Maxim Nikolaitch | ياكوف (برونزا)، مارفا، روتشيلد، شاهكيس، مكسيم نيقولايتش | Rothschild's Fiddle |
+| Gusev; Pavel Ivanitch | غوسيف؛ بافل إيفانيتش | Gusev |
+
 ## Lovecraft: remaining collaborations and minor pieces (2026-12-19)
 
 | English | Arabic | Note |
