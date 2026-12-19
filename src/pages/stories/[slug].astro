@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { books, site } from '../../data/site';
+import SourceLink from '../../components/SourceLink.astro';
 import Finish from '../../components/Finish.astro';
 import ReaderSide from '../../components/ReaderSide.astro';
 import { readingLabel, readingMinutes } from '../../data/readingTime';
@@ -21,6 +22,7 @@ const url = `/stories/${slug}/`;
   <p class="meta"><a href="/">{site.name}</a> · {b.author} · <bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi> · {b.year}</p>
   <h1>{entry.data.title}</h1>
   <p class="labels"><span class="label">{site.aiLabel}</span> <span class="label time">{readingLabel(entry.body)}</span></p>
+  <SourceLink url={b.source} />
   {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
   <article class="prose" id="chapter"><Content /></article>
   <Finish workSlug={slug!} backHref="/" backLabel="العودة إلى الرف" last />

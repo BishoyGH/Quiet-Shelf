@@ -1,0 +1,7 @@
+---
+interface Props { url: string }
+const { url } = Astro.props;
+const host = new URL(url).hostname;
+const name = host.endsWith('gutenberg.org') ? 'Project Gutenberg' : host.endsWith('wikisource.org') ? 'Wikisource' : host.replace(/^www\./, '');
+---
+<p class="meta">النص الأصلي: <a href={url} rel="external noopener" target="_blank"><bdi lang="en">{name}</bdi></a></p>

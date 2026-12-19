@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { books, isMultiChapter, shelvesOf, worksOf } from '../../../data/site';
+import SourceLink from '../../../components/SourceLink.astro';
 import SaveBook from '../../../components/SaveBook.astro';
 export function getStaticPaths() {
   return books.filter((b) => isMultiChapter(b)).map((b) => ({ params: { book: b.slug }, props: { b } }));
@@ -19,6 +20,7 @@ const chapters = (await getCollection('chapters'))
       <h1>{b.title}</h1>
       <p class="meta">{b.author} · {b.year}</p>
       <p class="meta latin"><bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi></p>
+      <SourceLink url={b.source} />
       <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}{myShelves.map((s) => <a class="tag shelf-tag" href={`/shelves/${s.slug}/`}>{s.title}</a>)}</div>
     </div>
   </div>

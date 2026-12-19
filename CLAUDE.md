@@ -20,7 +20,7 @@ There are no tests or linter. `npm run build` is the verification step.
 
 A work exists in two places that must agree on the slug:
 
-1. Metadata in the `books` array in `src/data/site.ts`. `genres` must come from the `GENRES` list in the same file (add new genres there first).
+1. Metadata in the `books` array in `src/data/site.ts`. `genres` must come from the `GENRES` list in the same file (add new genres there first). `source` is required: the URL of the exact English text translated from, shown on the work's page.
 2. Text in Markdown:
    - `kind: 'story'` → `src/content/stories/<slug>.md` → `/stories/<slug>/`
    - `kind: 'novel'` (multi-chapter fiction), `kind: 'collection'` (linked or framed story collection) or `kind: 'book'` (non-fiction) → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`. All three share the same routes; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
