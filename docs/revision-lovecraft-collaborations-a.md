@@ -11,3 +11,7 @@ Sources (period printings via Wikisource, not modern editions):
 Weak spots to check: Poetry and the Gods (archaic divine speech, classical names), the long Crawling Chaos paragraphs, and the rustic dialogue in Two Black Bottles.
 
 Copyright note: published before 1931, so public domain in the US.
+
+## Self-check 2026-12-19
+
+Compared with the Wikisource English in the same session that drafted it, so this does not count as the required revision. Fixed: The Green Meadow (redundant and calqued phrasing); The Crawling Chaos ("spires" rendered as minarets, "hopelessly out of focus", "not remembered", a definite-article error); Poetry and the Gods (the Alpheus and Arethusa sentence, "lotos-filled", "blessed of Pallas", "easy to read and to adore", an ambiguous sentence about Hermes, a non-Arabic letter in Pelops); Two Black Bottles (a grammatical case error, a redundancy, "sunk perceptibly", a dropped noun). The fresh-session revision is still owed.
