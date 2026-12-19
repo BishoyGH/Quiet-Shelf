@@ -11,3 +11,5 @@ First draft only, paragraph count checked (353 English = 353 Arabic). A fresh-se
 ## Dialect conversion 2026-12-19
 
 Gerasim, Pyotr the footman and the coachman speak Egyptian. Month names are now the Egyptian ones. Only the speech was changed; this was not a new comparison of the whole text with the English.
+
+Reverted the same day: the project now uses MSA only, so the speech is back to its earlier MSA wording. Month-name and error fixes were kept.

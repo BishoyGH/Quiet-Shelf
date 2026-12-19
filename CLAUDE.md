@@ -49,7 +49,7 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 
 - Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source in the revision report.
 - `glossary.md` fixes the Arabic form of names and terms, plus per-work decisions on dialect and forms of address. Check it before translating and add new terms to it.
-- Rural or uneducated speech is rendered in Egyptian colloquial Arabic; narration stays in Modern Standard Arabic.
+- No dialect: all speech, including rural or uneducated speech, is simple Modern Standard Arabic (short sentences, common words). Narration is Modern Standard Arabic.
 - Each translation is revised against the English in a fresh session, with a report in `docs/revision-<slug>.md`. Status per work is tracked in `docs/launch-checklist.md`.
 - Illustrations must be free of copyright and come from Gutenberg: one WebP per image, `<figure>` markup. Procedure in `docs/images.md`.
 - Translations are CC0, code is MIT.

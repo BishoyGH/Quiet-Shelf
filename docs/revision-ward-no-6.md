@@ -22,3 +22,5 @@ Source: Project Gutenberg #13409 (*The Horse-Stealers and Other Stories*, tr. Co
 ## Dialect conversion 2026-12-19
 
 Nikita, Moiseika and Daryushka speak Egyptian; the assistant Sergey Sergeyitch stays in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.
+
+Reverted the same day: the project now uses MSA only, so the speech is back to its earlier MSA wording. Month-name and error fixes were kept.

@@ -2,7 +2,7 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
-**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision. It also supersedes "plain literary MSA" and "no dialect" for peasants, servants, porters, soldiers and small tradesmen in every Chekhov and Tolstoy story (the older ones were converted on 2026-12-19). Exception: "A Malefactor" is in simplified MSA throughout, Denis included (user decision, 2026-12-19). Educated speakers, merchants, officials and priests stay in MSA, and so do verse, Scripture and speech given through an interpreter. "Your honour" / "sir" from such a speaker = «يا سعادة البيه» / «يا بيه». Month names are the Egyptian ones (يناير، مايو، أغسطس…).
+**General dialect rule (2026-12-19, replaces the earlier Egyptian rule):** no dialect anywhere. All speech, including rural or uneducated speech, is simplified MSA (short sentences, common words). This supersedes every "Egyptian", "Levantine" or "colloquial" decision below; existing dialect passages are still being converted. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
 
 | English | العربية | Notes |
 |---|---|---|

@@ -15,3 +15,5 @@ Drafted 2026-12-16 in one session; all paragraphs translated in order, nothing o
 ## Dialect conversion 2026-12-19
 
 Pahom, his neighbours, his wife and her sister speak Egyptian. The devil, the dealer, the interpreter and the Bashkir chief stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.
+
+Reverted the same day: the project now uses MSA only, so the speech is back to its earlier MSA wording. Month-name and error fixes were kept.

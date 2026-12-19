@@ -12,3 +12,5 @@
 ## Dialect conversion 2026-12-19
 
 Vasilisa's two lines are Egyptian. The student and the Gospel quotations stay in MSA. Only the speech was changed; this was not a new comparison of the whole text with the English.
+
+Reverted the same day: the project now uses MSA only, so the speech is back to its earlier MSA wording. Month-name and error fixes were kept.
