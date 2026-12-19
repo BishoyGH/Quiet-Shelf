@@ -1,0 +1,56 @@
+---
+// Every bookmark and highlight on this device (the qs-marks format is described in Marks.astro).
+import Base from '../layouts/Base.astro';
+import { getWorks } from '../data/works';
+const pages = Object.fromEntries((await getWorks()).flatMap((w) => w.chapters.map((u) => [u, w.title])));
+---
+<Base title="علاماتي" description="العلامات والتظليلات المحفوظة على هذا الجهاز">
+  <div class="page marks-page">
+    <h1>علاماتي</h1>
+    <p id="marks-empty" class="meta" hidden>لا علامات بعد. حدّد نصًّا أثناء القراءة لتظليله أو لحفظ علامة.</p>
+    <div id="marks-groups"></div>
+  </div>
+  <script type="application/json" id="pages-data" set:html={JSON.stringify(pages)} />
+</Base>
+<script>
+  import { lsJson } from '../data/progress';
+
+  type Item = { id: string; type: 'bm' | 'hl'; p: number; t: string; x?: string };
+  type Marks = Record<string, { title: string; items: Item[] }>;
+  const pages: Record<string, string> = JSON.parse(document.getElementById('pages-data')!.textContent || '{}');
+  const root = document.getElementById('marks-groups')!;
+  const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); n.className = cls; n.textContent = text; return n; };
+
+  function draw() {
+    const all = lsJson<Marks>('qs-marks', {});
+    // One group per work (chapters of a book together); most recently added page first.
+    const groups = new Map<string, string[]>();
+    Object.keys(all).reverse().filter((u) => all[u].items?.length).forEach((u) => {
+      const name = pages[u] || all[u].title;
+      groups.set(name, [...(groups.get(name) || []), u]);
+    });
+    root.textContent = '';
+    groups.forEach((urls, name) => {
+      const ul = el('ul', 'marks-list');
+      urls.sort().forEach((url) => all[url].items.slice().sort((a, b) => a.p - b.p).forEach((it) => {
+        const li = el('li'), a = el('a') as HTMLAnchorElement, del = el('button', 'linkbtn', 'حذف') as HTMLButtonElement;
+        const kind = it.type === 'hl' ? 'تظليل' : 'علامة';
+        a.href = url + '#m=' + it.p;
+        a.append(el('small', 'meta', all[url].title && all[url].title !== name ? `${kind} · ${all[url].title}` : kind), el('span', 'mk-t', it.type === 'hl' ? it.x : it.t));
+        del.type = 'button';
+        del.addEventListener('click', () => {
+          const m = lsJson<Marks>('qs-marks', {});
+          if (!m[url]) return draw();
+          m[url].items = m[url].items.filter((i) => i.id !== it.id);
+          if (!m[url].items.length) delete m[url];
+          try { localStorage.setItem('qs-marks', JSON.stringify(m)); } catch {}
+          draw();
+        });
+        li.append(a, del); ul.append(li);
+      }));
+      root.append(el('h2', '', name), ul);
+    });
+    document.getElementById('marks-empty')!.hidden = groups.size > 0;
+  }
+  draw();
+</script>

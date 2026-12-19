@@ -153,9 +153,9 @@ nav.pager span:empty, nav.pager > span { flex:1; }
 .book-hero { display:flex; gap:1rem; align-items:flex-start; margin:1rem 0; }
 .book-hero .cover { width:6rem; height:8.6rem; font-size:.95rem; }
 .book-hero h1 { margin:0 0 .25rem; font-size:1.5rem; }
-/* Bottom tab bar: installed app only, never on reading pages */
+/* Bottom tab bar: installed app and phones, never on reading pages */
 .tabbar { display:none; }
-@media (display-mode: standalone) {
+@media (display-mode: standalone), (max-width:43.99rem) {
   .tabbar { display:flex; position:fixed; inset-inline:0; bottom:0; z-index:8; background:var(--card); border-top:1px solid var(--line);
     padding-bottom:env(safe-area-inset-bottom); font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; }
   .tabbar a, .tabbar button { flex:1; background:none; border:0; color:var(--muted); font:inherit; font-size:.72rem; text-align:center; padding:.5rem 0 .4rem; text-decoration:none; min-height:3.4rem; cursor:pointer; }
@@ -264,7 +264,7 @@ nav.pager a:hover { border-color:var(--acc); box-shadow:var(--shadow); }
 .mosaic { display:flex; gap:.25rem; margin-bottom:.4rem; } .mosaic i { flex:1; height:3rem; border-radius:.35rem; box-shadow:inset 0 0 0 1px #ffffff22; }
 a.shelf-tag { text-decoration:none; border-color:var(--acc); }
 .top-link { font-family:"QS Brackets","Plex Arabic",system-ui,sans-serif; font-size:.85rem; text-decoration:none; align-self:center; padding:0 .4rem; }
-@media (display-mode: standalone) { .top-link { display:none; } }
+@media (display-mode: standalone), (max-width:43.99rem) { .top-link { display:none; } }
 .shelf-row .shelf-tiles { margin-inline:-1.25rem; padding-inline:1.25rem; }
 @media (min-width:44rem) { .shelf-row .shelf-tiles { margin-inline:0; padding-inline:0; flex-wrap:wrap; overflow:visible; } }
 @media (min-width:44rem) { .list { columns:2; column-gap:2rem; } .list li { break-inside:avoid; } }
@@ -285,8 +285,8 @@ p.flash { animation:flash 1.6s ease; }
 .all-marks { margin-top:2rem; font-family:var(--ui); }
 .all-marks h2 { font-size:1.1rem; margin:0 0 .25rem; }
 
-/* Tab bar (installed app) and toasts */
-@media (display-mode: standalone) {
+/* Tab bar and toasts */
+@media (display-mode: standalone), (max-width:43.99rem) {
   .tabbar { background:color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter:blur(10px); }
   .tabbar a, .tabbar button { display:flex; flex-direction:column; align-items:center; gap:.15rem; font-size:.7rem; min-height:3.6rem; padding:.4rem 0; position:relative; }
   .tabbar i { display:grid; place-items:center; width:3.2rem; height:1.9rem; border-radius:1rem; transition:background var(--t), color var(--t); }
@@ -383,3 +383,10 @@ html[data-font="naskh"] .set-preview { font-family:"QS Brackets","Noto Naskh Ara
 }
 @media (min-width:44rem) { main > .cards { grid-template-columns:1fr 1fr; } }
 @media (min-width:70rem) { main > .cards { grid-template-columns:repeat(auto-fill, minmax(21rem, 1fr)); } }
+
+/* Dedicated pages: reading, bookmarks, settings */
+.top-link[aria-current] { color:var(--acc); font-weight:500; }
+.page { font-family:var(--ui); }
+.page h2 { font-size:1.1rem; margin:1.5rem 0 .6rem; }
+.settings-page, .marks-page { max-width:42rem; margin-inline:auto; }
+.settings-page .set-preview { top:3.5rem; }

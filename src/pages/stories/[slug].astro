@@ -32,6 +32,10 @@ const url = `/stories/${slug}/`;
       var key = 'qs-pos:' + url;
       function remember() {
         try { localStorage.setItem('qs-last', JSON.stringify({ url: url, title: title })); } catch (e) {}
+        try {
+          var seen = JSON.parse(localStorage.getItem('qs-seen') || '{}'); seen[url] = Date.now();
+          localStorage.setItem('qs-seen', JSON.stringify(seen));
+        } catch (e) {}
       }
       function save() {
         try {

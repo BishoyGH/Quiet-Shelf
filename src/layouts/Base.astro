@@ -14,6 +14,21 @@ interface Props {
   tocTitle?: string;
   current?: string;      // href of the current chapter
 }
+const NAV = [
+  { href: '/shelves/', label: 'الأرفف' },
+  { href: '/reading/', label: 'قراءاتي' },
+  { href: '/bookmarks/', label: 'علاماتي' },
+  { href: '/settings/', label: 'الإعدادات' },
+];
+const ICONS: Record<string, string> = {
+  '/': '<path d="M5 4v16M10 6v14M14.5 5.5l4 14"/>',
+  '/shelves/': '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+  '/reading/': '<path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5zM12 6.5V19.5"/>',
+  '/bookmarks/': '<path d="M7 4h10v16l-5-4-5 4z"/>',
+  '/settings/': '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
+};
+const path = Astro.url.pathname;
+const here = (href: string) => (href === '/' ? path === '/' : path.startsWith(href)) ? 'page' : undefined;
 const { title, description = site.tagline, reader = false, toc, tocTitle = '', current = '' } = Astro.props;
 ---
 <!doctype html>
@@ -56,17 +71,16 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
       } catch (e) {}
     </script>
   </head>
-  <body>
+  <body class={reader ? undefined : 'has-tabbar'}>
     <a class="skip" href="#main">انتقل إلى المحتوى</a>
     <div class="wrap">
       <header class="top" id="top" data-reader={reader ? '1' : undefined}>
         <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4h3v16H5zM10 6h3v14h-3zM15.2 5.3l2.8-.9 3.3 14.6-2.8.9z" fill="currentColor"/></svg><span>{site.name}</span></a>
         <div class="top-actions">
           {toc && toc.length > 0 && <button type="button" id="toc-btn" aria-haspopup="dialog" aria-controls="toc">☰ الفصول</button>}
-          {!reader && <a class="top-link" href="/shelves/">الأرفف</a>}
-          {!reader && <a class="top-link" href="/#all-marks">علاماتي</a>}
+          {!reader && NAV.map((n) => <a class="top-link" href={n.href} aria-current={here(n.href)}>{n.label}</a>)}
           {reader && <button type="button" id="marks-btn" aria-haspopup="dialog" aria-controls="marks" aria-label="علاماتي">علاماتي</button>}
-          <button type="button" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">Aa</button>
+          {reader && <button type="button" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">Aa</button>}
         </div>
         {reader && <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>}
       </header>
@@ -78,13 +92,12 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
     </div>
     {!reader && (
       <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي">
-        <a href="/" id="tab-shelf"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M10 6v14M14.5 5.5l4 14"/></svg></i>الرف</a>
-        <a href="/shelves/" id="tab-shelves"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></i>الأرفف</a>
-        <a href="/" id="tab-continue"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5zM12 6.5V19.5"/></svg></i>تابع</a>
-        <button type="button" id="tab-settings"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></i>القراءة</button>
+        {[{ href: '/', label: 'الرف' }, ...NAV].map((n) => (
+          <a href={n.href} class={here(n.href) && 'on'} aria-current={here(n.href)}><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[n.href]} /></i>{n.label}</a>
+        ))}
       </nav>
     )}
-    <SettingsSheet />
+    {reader && <SettingsSheet />}
     {toc && toc.length > 0 && (
       <dialog id="toc" class="drawer" aria-label="فصول الكتاب">
         <div class="sheet-head"><b>{tocTitle}</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
@@ -98,7 +111,7 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
       </dialog>
     )}
     <ReaderUi reader={reader} />
-    <Marks reader={reader} />
+    {reader && <Marks />}
     <Pwa />
   </body>
 </html>

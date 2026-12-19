@@ -25,7 +25,7 @@ for (const f of files.sort()) {
 hash.update(readFileSync('src/sw.template.js')); // a change to the worker itself also bumps the version
 const version = hash.digest('hex').slice(0, 12);
 
-const shell = ['/', '/offline/', '/manifest.webmanifest'];
+const shell = ['/', '/offline/', '/reading/', '/bookmarks/', '/settings/', '/manifest.webmanifest'];
 const precache = [
   ...shell,
   // Optional reading fonts (Scheherazade, Naskh) are cached the first time they are chosen.

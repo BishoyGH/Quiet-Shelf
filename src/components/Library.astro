@@ -18,7 +18,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   <div id="continue" class="continue" hidden>
     <a id="continue-link" href="/" class="cover mini"><span id="continue-cover"></span></a>
     <div class="cbody">
-      <div class="meta">تابع القراءة</div>
+      <div class="meta">تابع القراءة · <a href="/reading/">كل قراءاتي</a></div>
       <a id="continue-title" href="/" class="ctitle"></a>
       <div class="meta" id="continue-sub"></div>
       <div class="cprog"><i id="continue-bar"></i></div>
@@ -100,24 +100,18 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
 </section>
 <script>
-  import { countLabel } from '../data/labels';
+  import { countLabel, chapLabel } from '../data/labels';
+  import { lsGet, readMap, pos, countRead, workStatus, fraction } from '../data/progress';
 
   type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[] };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
   const works = data.works;
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-  const lsGet = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
 
   // ---- on-device state: read marks, positions, last chapter, saved copies ----
-  let read: Record<string, number> = {};
-  try { read = JSON.parse(lsGet('qs-read') || '{}'); } catch {}
-  const pos = (u: string) => parseFloat(lsGet('qs-pos:' + u) || '0') || 0;
-  const readCount = (w: Work) => w.chapters.filter((u) => read[u]).length;
-  const status = (w: Work) => {
-    const n = readCount(w);
-    if (n === w.chapters.length) return 'done';
-    return n > 0 || w.chapters.some((u) => pos(u) > 0.01) ? 'reading' : 'new';
-  };
+  const read = readMap();
+  const readCount = (w: Work) => countRead(w.chapters, read);
+  const status = (w: Work) => workStatus(w.chapters, read);
   const savedSlugs = new Set<string>();
   async function loadSaved() {
     if (!('caches' in window)) return;
@@ -166,7 +160,6 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     }
     return true;
   }
-  const chapLabel = (n: number) => (n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`);
 
   const SORTS: Record<string, string> = { added: 'الأحدث إضافة', title: 'العنوان', author: 'المؤلف', year: 'الأقدم نشرًا', length: 'الأقصر أولًا' };
   const list = $('cards');
@@ -201,7 +194,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
       else if (st === 'reading') parts.push(w.chapters.length > 1 ? `قرأتَ ${n} من ${chapLabel(w.chapters.length)}` : 'بدأتَ القراءة');
       if (savedSlugs.has(w.slug)) parts.push('محفوظ دون اتصال');
       txt.textContent = parts.join(' · ');
-      const frac = w.chapters.length > 1 ? n / w.chapters.length : st === 'done' ? 1 : pos(w.chapters[0]);
+      const frac = fraction(w.chapters, read);
       prog.hidden = st === 'new';
       (prog.firstElementChild as HTMLElement).style.width = Math.round(frac * 100) + '%';
     });
@@ -267,7 +260,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
       $('continue-cover').textContent = w.title;
       const t = $('continue-title') as HTMLAnchorElement; t.href = last.url; t.textContent = last.title;
       $('continue-sub').textContent = w.author;
-      $('continue-bar').style.width = Math.round((w.chapters.length > 1 ? readCount(w) / w.chapters.length : pos(w.chapters[0])) * 100) + '%';
+      $('continue-bar').style.width = Math.round(fraction(w.chapters, read) * 100) + '%';
     }
   } catch {}
 

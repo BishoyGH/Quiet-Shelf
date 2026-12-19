@@ -3,63 +3,25 @@
 //   { [pageUrl]: { title, items: [{ id, type: 'bm'|'hl', p, t, s?, e?, x? }] } }
 // p = paragraph index inside #chapter, t = start of that paragraph (to find it again if the text
 // is revised), s/e/x = highlight start, end and the highlighted text (verified before drawing).
-interface Props { reader: boolean }
-const { reader } = Astro.props;
+// Reader pages only; /bookmarks/ lists every page's marks.
 ---
-{reader && (
-  <>
-    <div id="mark-bar" class="mark-bar" hidden role="toolbar" aria-label="علامات">
-      <button type="button" data-act="hl">تظليل</button>
-      <button type="button" data-act="bm">علامة</button>
-      <button type="button" data-act="rm" hidden>إزالة</button>
-    </div>
-    <dialog id="marks" class="sheet" aria-label="علاماتي">
-      <div class="sheet-head"><b>علاماتي في هذه الصفحة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
-      <button type="button" class="chip" id="mark-here">＋ علامة عند موضع القراءة</button>
-      <ul id="marks-list" class="marks-list"></ul>
-      <p id="marks-empty" class="meta">لا علامات بعد. حدّد نصًّا لتظليله أو لحفظ علامة.</p>
-    </dialog>
-  </>
-)}
-{!reader && (
-  <section id="all-marks" class="all-marks" hidden aria-label="علاماتي">
-    <h2>علاماتي</h2>
-    <ul id="all-marks-list" class="marks-list"></ul>
-    <p id="all-marks-empty" class="meta" hidden>لا علامات بعد. حدّد نصًّا أثناء القراءة لتظليله أو لحفظ علامة.</p>
-  </section>
-)}
-<script is:inline define:vars={{ reader }}>
+<div id="mark-bar" class="mark-bar" hidden role="toolbar" aria-label="علامات">
+  <button type="button" data-act="hl">تظليل</button>
+  <button type="button" data-act="bm">علامة</button>
+  <button type="button" data-act="rm" hidden>إزالة</button>
+</div>
+<dialog id="marks" class="sheet" aria-label="علاماتي">
+  <div class="sheet-head"><b>علاماتي في هذه الصفحة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+  <button type="button" class="chip" id="mark-here">＋ علامة عند موضع القراءة</button>
+  <ul id="marks-list" class="marks-list"></ul>
+  <p id="marks-empty" class="meta">لا علامات بعد. حدّد نصًّا لتظليله أو لحفظ علامة.</p>
+</dialog>
+<script is:inline>
 (function () {
   var KEY = 'qs-marks';
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function save(m) { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
-  function renderList(ul, rows) {
-    ul.textContent = '';
-    rows.forEach(function (r) {
-      var li = el('li'), a = el('a'), q = el('span', 'mk-t', r.item.type === 'hl' ? r.item.x : r.item.t);
-      a.href = r.url + '#m=' + r.item.p; a.append(el('small', 'meta', (r.item.type === 'hl' ? 'تظليل' : 'علامة') + (r.title ? ' · ' + r.title : '')), q);
-      li.append(a); ul.append(li);
-    });
-  }
-
-  if (!reader) {
-    var box = document.getElementById('all-marks'), slot = document.getElementById('marks-slot');
-    function showAll() {
-      var all = load(), rows = [];
-      Object.keys(all).forEach(function (u) { (all[u].items || []).forEach(function (i) { rows.push({ url: u, title: all[u].title, item: i }); }); });
-      if (!box) return;
-      var wanted = location.hash === '#all-marks';
-      if (slot) slot.append(box);
-      box.hidden = !(rows.length || wanted);
-      document.getElementById('all-marks-empty').hidden = rows.length > 0;
-      if (rows.length) renderList(document.getElementById('all-marks-list'), rows.slice(-20).reverse());
-      if (wanted && !box.hidden) box.scrollIntoView({ block: 'start' });
-    }
-    showAll(); addEventListener('hashchange', showAll);
-    return;
-  }
-
   var url = location.pathname, art = document.getElementById('chapter');
   if (!art) return;
   var pageTitle = document.title.split(' — ')[0];

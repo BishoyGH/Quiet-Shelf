@@ -28,5 +28,5 @@ const shelfTitles = Object.fromEntries(shelfList.map((x) => [x.shelf.slug, x.she
     </ul>
   </section>
   <Library works={works} shelfTitles={shelfTitles} />
-  <div id="marks-slot"></div>
+  <script is:inline>if (location.hash === '#all-marks') location.replace('/bookmarks/');</script>
 </Base>

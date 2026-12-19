@@ -33,17 +33,6 @@ const { reader } = Astro.props;
     document.querySelectorAll('.list li[data-url]').forEach(function (li) {
       try { if (JSON.parse(localStorage.getItem('qs-read') || '{}')[li.dataset.url]) li.classList.add('read'); } catch (e) {}
     });
-    // Bottom tab bar (shown only in the installed app, by CSS)
-    var tabbar = document.getElementById('tabbar');
-    if (tabbar) {
-      document.body.classList.add('has-tabbar');
-      var tabHome = document.getElementById('tab-shelf'), tabShelves = document.getElementById('tab-shelves');
-      var onShelves = location.pathname.indexOf('/shelves/') === 0;
-      var cur = onShelves ? tabShelves : (location.pathname === '/' ? tabHome : null);
-      if (cur) { cur.classList.add('on'); cur.setAttribute('aria-current', 'page'); }
-      try { var last = JSON.parse(localStorage.getItem('qs-last') || 'null'); if (last && last.url) document.getElementById('tab-continue').href = last.url; } catch (e) {}
-      document.getElementById('tab-settings').addEventListener('click', function () { document.getElementById('aa-btn').click(); });
-    }
     if (!reader) {
       // Back/forward can restore the home or book page from memory with old progress on it.
       addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
