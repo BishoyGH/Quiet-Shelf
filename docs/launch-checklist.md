@@ -82,3 +82,5 @@
 - [ ] Chekhov tales batch 05 (Garnett): The Looking-Glass, Darkness, A Happy Ending, Gone Astray, An Avenger, A Pink Stocking. Drafted, registered; fresh-session revision still owed (`docs/revision-chekhov-tales-05.md`).
 - [ ] Mark Twain sketches batch 01 (Gutenberg #3189): My Watch, The Jumping Frog, Bad Little Boy, Good Little Boy, How I Edited an Agricultural Paper. Drafted, registered; fresh-session revision still owed (`docs/revision-twain-sketches-01.md`).
 - [ ] Chekhov tales batch 06 (Garnett): Old Age, The Beggar, A Story Without a Title, The First-Class Passenger, A Transgression, The Requiem. Drafted, registered; fresh-session revision still owed (`docs/revision-chekhov-tales-06.md`).
+- [ ] Mark Twain batch 02 (Gutenberg #142): A Dog's Tale, The Californian's Tale, The Five Boons of Life. Drafted, registered; fresh-session revision still owed (`docs/revision-twain-bequest-02.md`).
+- [ ] Chekhov tales batch 07 (Garnett): In Trouble, Frost, Champagne, Sorrow, Boots, The Marshal's Widow. Drafted, registered; fresh-session revision still owed (`docs/revision-chekhov-tales-07.md`).

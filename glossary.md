@@ -2315,3 +2315,14 @@ Decision: Bible quotations (epigraphs) follow the Van Dyck wording. Religious di
 | Calaveras County | مقاطعة كالافيراس | |
 | Dan'l Webster | دانل وبستر | the frog |
 | Sunday-school books | كتب مدارس الأحد | |
+
+### Twain: *The $30,000 Bequest* (#142)
+
+| English | العربية | Notes |
+|---|---|---|
+| Aileen Mavoureen | إيلين مافورنين | the dog-narrator, female |
+| the Grays / Sadie | آل غراي / سادي | |
+| Robin Adair | روبن أدير | |
+| Presbyterian | مشيخي المذهب | |
+| Stanislaus / Tuttletown | ستانيسلاوس / تَتِلتاون | |
+| Henry, Tom, Joe, Charley | هنري، توم، جو، تشارلي | miners; Egyptian colloquial |
