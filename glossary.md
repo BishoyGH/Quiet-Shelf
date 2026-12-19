@@ -2,7 +2,7 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
-**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision.
+**General dialect rule (2026-12-19):** rural or uneducated speech is Egyptian colloquial; narration stays MSA. This supersedes every "Levantine" decision below; existing Levantine passages are converted during revision. It also supersedes "plain literary MSA" for peasants, servants and small tradesmen in the Chekhov and Tolstoy tales revised on 2026-12-19; the Chekhov and Tolstoy stories revised before that date still have them in MSA. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
 
 | English | العربية | Notes |
 |---|---|---|
@@ -2274,6 +2274,9 @@ Same register as the other Chekhov stories: MSA, dialogue with em dash and «».
 | Sasha Smirnov; Dr. Koshelkov; Uhov; Shashkin | ساشا سميرنوف؛ الدكتور كوشلكوف؛ أوخوف؛ شاشكين | A Work of Art |
 | Yakov (Bronze), Marfa, Rothschild, Shahkes, Maxim Nikolaitch | ياكوف (برونزا)، مارفا، روتشيلد، شاهكيس، مكسيم نيقولايتش | Rothschild's Fiddle |
 | Gusev; Pavel Ivanitch | غوسيف؛ بافل إيفانيتش | Gusev |
+| Murkin | موركين | Boots |
+| side-whiskers | سالفان | all Chekhov tales |
+| Petersburg | بطرسبورغ | |
 
 ## Lovecraft: remaining collaborations and minor pieces (2026-12-19)
 

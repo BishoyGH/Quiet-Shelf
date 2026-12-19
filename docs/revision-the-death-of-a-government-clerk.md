@@ -6,3 +6,11 @@
 
 **Notes for the reviewer**
 - "Civilian general" → الجنرال مدنيّ; "privy councillor" → مستشار سرّي. Check the general's "Be off!" (اغرب عن وجهي) and the _Arcadia_ / _Cloches de Corneville_ names.
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Small wording fixes; nested quotation marks made consistent.

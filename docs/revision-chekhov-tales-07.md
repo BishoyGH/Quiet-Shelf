@@ -12,3 +12,13 @@
 | Sorrow | الحزن | `sorrow.md` | #1732 | 1480 |
 | Boots | الحذاءان | `boots.md` | #13412 | 1038 |
 | The Marshal's Widow | أرملة العميد | `the-marshals-widow.md` | #13412 | 1048 |
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Peasants, servants, porters and small tradesmen now speak Egyptian colloquial, per the 2026-12-19 dialect rule in `glossary.md`. Educated speakers, merchants, officials and priests stay in MSA. (Grigory in Sorrow; the hotel servant in Boots). The mayor in Frost and Avdeyev in In Trouble stay in MSA.
+- Literal calques, ambiguous or wrong words, missing tanwin and unsteady spellings corrected.
+- Boots: the hero is Murkin, موركين; the draft had مورانوف.

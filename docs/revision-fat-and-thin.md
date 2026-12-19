@@ -6,3 +6,11 @@
 
 **Notes for the reviewer**
 - Ranks: مقيِّم إداري (collegiate assessor), مستشار مدنيّ (civil councillor), مستشار سرّي (privy councillor). "Like a Chinaman" kept as in Garnett.
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Small wording fixes.

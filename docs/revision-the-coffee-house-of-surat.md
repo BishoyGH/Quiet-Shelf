@@ -8,3 +8,11 @@ Drafted 2026-12-19 in one session; every paragraph translated in order. Fresh-se
 
 ## Decisions
 - See glossary.md (Tolstoy, three tales).
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- One wording fix. The travellers are from many nations and speak MSA.

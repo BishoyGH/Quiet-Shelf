@@ -6,3 +6,11 @@
 
 **Notes for the reviewer**
 - "In the costume of Eve" → في زيّ حوّاء. "Candelabra" → شمعدان throughout.
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- The servant speaks Egyptian colloquial; one insult that was a calque reworded.

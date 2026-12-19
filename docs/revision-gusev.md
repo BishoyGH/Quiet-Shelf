@@ -6,3 +6,12 @@
 
 **Notes for the reviewer**
 - Sections ١–٥ match I–V. "Harbour pilots" (pilot fish) → مرشدي المرافئ; "Petchenyegs" → بجناك; "Sutchan" → سوتشان; "midshipman" → ضابط بحرية تحت التمرين. "Gazette" → الجريدة.
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Gusev and the other soldiers speak Egyptian colloquial; Pavel Ivanitch and the narration stay in MSA.
+- Nested quotation marks made consistent.

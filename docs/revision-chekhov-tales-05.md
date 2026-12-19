@@ -12,3 +12,13 @@
 | Gone Astray | ضلَّ الطريق | `gone-astray.md` | #13409 | 979 |
 | An Avenger | المنتقم | `an-avenger.md` | #13409 | 1216 |
 | A Pink Stocking | الجورب الوردي | `a-pink-stocking.md` | #13414 | 933 |
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Peasants, servants, porters and small tradesmen now speak Egyptian colloquial, per the 2026-12-19 dialect rule in `glossary.md`. Educated speakers, merchants, officials and priests stay in MSA. (Kirila, his father and the old man in Darkness; the matchmaker in A Happy Ending).
+- Literal calques, ambiguous or wrong words, missing tanwin and unsteady spellings corrected.
+- A Pink Stocking: "blue-stocking" now reads ذوات الجوارب الزرقاء, so the title joke works.

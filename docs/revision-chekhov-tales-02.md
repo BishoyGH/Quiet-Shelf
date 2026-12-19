@@ -12,3 +12,13 @@
 | The Orator | الخطيب | `the-orator.md` | #13412 | 909 |
 | At the Barber's | عند الحلاق | `at-the-barbers.md` | #13412 | 836 |
 | Oh! The Public | يا لهذا الجمهور! | `oh-the-public.md` | #13412 | 938 |
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- Peasants, servants, porters and small tradesmen now speak Egyptian colloquial, per the 2026-12-19 dialect rule in `glossary.md`. Educated speakers, merchants, officials and priests stay in MSA. (Makar and his customer in At the Barber's).
+- Literal calques, ambiguous or wrong words, missing tanwin and unsteady spellings corrected.
+- At the Barber's: kopecks had been written as بنس.

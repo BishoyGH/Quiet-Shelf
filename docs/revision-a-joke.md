@@ -6,3 +6,11 @@
 
 **Notes for the reviewer**
 - "Tobogganning" → التزلج (by مزلجة). "Secretary of the Nobility Wardenship" → أمين سرّ مجلس وصاية النبلاء; check.
+
+## Revision 2026-12-19
+
+Compared with the English paragraph by paragraph in a session that did not draft it; nothing was found missing. This supersedes the "still owed" status above.
+
+Findings:
+
+- "Muff" and the month name (مارس) corrected; spelling بطرسبورغ unified.
