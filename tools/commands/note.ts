@@ -1,7 +1,7 @@
 // qs note list|add
 import { parseArgs } from 'node:util';
 import { NOTE_KINDS, notes, noteWorks } from '../../src/db/schema';
-import { assertReadable, dbOption, readText, requireWork, withDb } from './shared';
+import { assertReadable, dbOption, readUtf8, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -33,7 +33,8 @@ export function note(argv: string[]): string {
       if (!kind) throw new Error(`--kind must be one of: ${NOTE_KINDS.join(', ')}`);
       if ((values.text === undefined) === (values.file === undefined))
         throw new Error('Give the note with --text or with --file.');
-      const body = values.text === undefined ? readText(values.file) : assertReadable(values.text, 'text');
+      const body =
+        values.text === undefined ? assertReadable(readUtf8(values.file), 'text') : assertReadable(values.text, 'text');
       const works = [...new Set(values.work ?? [])];
       for (const w of works) requireWork(db, w);
       const id = Bun.randomUUIDv7();

@@ -1,23 +1,26 @@
+// The catalogue in data/dump/ against the rules in site.ts.
 import { expect, test } from 'bun:test';
-import { readdirSync } from 'node:fs';
-import { books, GENRES, isMultiChapter } from '../src/data/site';
+import { readFileSync } from 'node:fs';
+import { GENRES, shelves } from '../src/data/site';
 
-const slugs = books.map((b) => b.slug);
-
-test('slugs are unique', () => {
-  expect(slugs.filter((s, i) => slugs.indexOf(s) !== i)).toEqual([]);
-});
+const works = [...new Bun.Glob('*/work.json').scanSync('data/dump/works')].map((file) =>
+  JSON.parse(readFileSync(`data/dump/works/${file}`, 'utf8')),
+);
 
 test('every work has a source link and genres from the fixed list', () => {
-  const bad = books.filter(
-    (b) => !b.source.startsWith('https://') || b.genres.some((g) => !(GENRES as readonly string[]).includes(g)),
+  const bad = works.filter(
+    (w) =>
+      !w.sources.some((r: { url: string }) => r.url.startsWith('https://')) ||
+      w.genres.some((g: { genre: string }) => !(GENRES as readonly string[]).includes(g.genre)),
   );
-  expect(bad.map((b) => b.slug)).toEqual([]);
+  expect(bad.map((w) => w.slug)).toEqual([]);
 });
 
-test('every text file has a site.ts entry of the right kind', () => {
-  const stories = readdirSync('src/content/stories').map((f) => f.replace(/\.md$/, ''));
-  const chapters = readdirSync('src/content/chapters');
-  expect(stories.filter((s) => !books.some((b) => b.slug === s && !isMultiChapter(b)))).toEqual([]);
-  expect(chapters.filter((s) => !books.some((b) => b.slug === s && isMultiChapter(b)))).toEqual([]);
+test('a story is exactly one chapter', () => {
+  expect(works.filter((w) => w.kind === 'story' && w.chapters.length > 1).map((w) => w.slug)).toEqual([]);
+});
+
+test('shelves name only works that exist', () => {
+  const slugs = new Set(works.map((w) => w.slug));
+  expect(shelves.flatMap((s) => s.match.slugs ?? []).filter((s) => !slugs.has(s))).toEqual([]);
 });
