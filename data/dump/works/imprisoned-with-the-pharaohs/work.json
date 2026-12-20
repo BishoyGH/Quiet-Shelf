@@ -1,0 +1,59 @@
+{
+  "slug": "imprisoned-with-the-pharaohs",
+  "kind": "story",
+  "title": "أسير الفراعنة",
+  "original": "Imprisoned with the Pharaohs",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "رحلة هاري هوديني في مصر تنتهي بسقوطه في سراديب تحت أبي الهول.",
+  "color": "#4a402f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هاري هوديني",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أسير الفراعنة",
+      "note": "القصة منشورة أصلًا باسم الساحر هاري هوديني، وكتبها لافكرافت له بلا اسم (عنوانها الآخر: «تحت الأهرام»). وصفُ البدو والعرب فيها بألفاظ ازدراء («القذرون» وما شابه) يعبّر عن نظرة كاتبها الغربي في أوائل القرن العشرين لا عن رأي الموقع، وقد نُقل بمعناه.",
+      "bodyHash": "038fd82e10d6b6d99188bd9439a4242de32422e0053981f27046370b05df63b1",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a74e19c9f373ab9f",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_4/Issue_2/Imprisoned_with_the_Pharaohs",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

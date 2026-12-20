@@ -1,0 +1,55 @@
+{
+  "slug": "bezhin-meadow",
+  "kind": "story",
+  "title": "مرج بيجين",
+  "original": "Byezhin Prairie (Bezhin Meadow)",
+  "byline": "إيفان تورغينيف",
+  "bylineOriginal": "Ivan Turgenev",
+  "year": "1851",
+  "blurb": "صيّاد يضلّ طريقه في ليلة تموز، فيبيت قرب نارَي صبيةٍ يرعون الخيل في المرج، ويصغي إلى حكاياتهم عن عفاريت الطاحونة والروسالكات والموتى والعلامات.",
+  "color": "#3f5a45",
+  "addedAt": "2026-12-16T21:20:07.000Z",
+  "authors": [
+    {
+      "author": "إيفان تورغينيف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "أساطير",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مرج بيجين",
+      "note": null,
+      "bodyHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8f5ae2f4b6d559f3",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8597",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

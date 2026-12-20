@@ -1,0 +1,62 @@
+{
+  "slug": "the-lurking-fear",
+  "kind": "story",
+  "title": "الخوف الكامن",
+  "original": "The Lurking Fear",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1923",
+  "blurb": "في جبال كاتسكيل قصر مهجور تحيط به تلال غريبة، وقرية سُحقت في ليلة عاصفة. راوٍ يقضي ليالي عواصف بين القصر والقبور يطارد ما يخرج مع الرعد.",
+  "color": "#4a3b2a",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الخوف الكامن",
+      "note": null,
+      "bodyHash": "13c26e9547222ad64e84dc4d128164c514c20b716968c07f879beae3d481706f",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم بالحبر: برق يشق سماء مظلمة فوق تلال ملتوية وأشجار متشابكة، وفي أسفل المشهد كتل داكنة وكائنات تزحف بين الجذور.",
+      "caption": "«كانت ظلالًا منزلقة من جنون أحمر.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "e75188649fe27df6",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/70486",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

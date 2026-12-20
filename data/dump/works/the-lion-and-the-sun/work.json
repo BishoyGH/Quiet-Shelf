@@ -1,0 +1,51 @@
+{
+  "slug": "the-lion-and-the-sun",
+  "kind": "story",
+  "title": "الأسد والشمس",
+  "original": "The Lion and the Sun",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "رئيس بلدية مولع بالأوسمة يلاطف وجيهًا فارسيًّا عابرًا طمعًا في وسام الأسد والشمس.",
+  "color": "#8c6b12",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الأسد والشمس",
+      "note": null,
+      "bodyHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "128da429320eb0a6",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

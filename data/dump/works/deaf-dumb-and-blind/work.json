@@ -1,0 +1,55 @@
+{
+  "slug": "deaf-dumb-and-blind",
+  "kind": "story",
+  "title": "أصمّ أبكم أعمى",
+  "original": "Deaf, Dumb and Blind",
+  "byline": "س. م. إدي الابن وهـ. ف. لافكرافت",
+  "bylineOriginal": "C. M. Eddy Jr. and H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "شاعر فقد سمعه وبصره ونطقه في الحرب يطبع على آلته الكاتبة وصف ما يقترب منه في بيت ملعون عند حافة المستنقع.",
+  "color": "#2a2a2e",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "س. م. إدي الابن",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أصمّ أبكم أعمى",
+      "note": null,
+      "bodyHash": "d09b820fe4bf1bc864e7869520a90768136a225c8c5e25377160f03ca8d98838",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ccdbf7ded96832c5",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_5/Issue_4/Deaf,_Dumb_and_Blind",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

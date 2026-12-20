@@ -1,0 +1,51 @@
+{
+  "slug": "three-questions",
+  "kind": "story",
+  "title": "ثلاثة أسئلة",
+  "original": "Три вопроса / Three Questions",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1903",
+  "blurb": "ملك يريد أن يعرف أنسب وقت لكل عمل، وأحقّ الناس بعنايته، وأهمّ ما ينبغي أن يفعل، فيقصد ناسكًا يعزق الأرض أمام كوخه.",
+  "color": "#3d5245",
+  "addedAt": "2026-12-19T08:36:21.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ثلاثة أسئلة",
+      "note": null,
+      "bodyHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6a4ca227db74584f",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

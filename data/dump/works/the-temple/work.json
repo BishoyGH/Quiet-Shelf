@@ -1,0 +1,62 @@
+{
+  "slug": "the-temple",
+  "kind": "story",
+  "title": "المعبد",
+  "original": "The Temple",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "ضابط غواصة ألماني متغطرس يوثّق في مخطوطة داخل زجاجة انجراف غواصته إلى قاع الأطلسي بعد إغراق سفينة شحن، ودلافين تلاحقه، وتمثالًا من العاج، ومعبدًا غارقًا يضيء في الظلام.",
+  "color": "#1f3b4a",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المعبد",
+      "note": "راوي هذه القصة ضابط ألماني متعصّب لقوميته، يشتم أعداءه وبحّارته بألفاظ مهينة. هذه الألفاظ من صنع المؤلف ليرسم بها شخصيةً مغرورة تنهار، وقد نُقلت كما هي.",
+      "bodyHash": "b4ad0bdb07bb414976097687363dbf2add59a348469f8081600abacd7586de67",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم افتتاحي من مجلة «ويرد تيلز» تحت عنوان القصة: سبّاحون شبه عراة يندفعون في الماء متجهين إلى مبنى بأعمدة في أسفل الصورة.",
+      "caption": "الرسم الافتتاحي للقصة في «ويرد تيلز»، سبتمبر 1925.",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "2f35b1dd5bbf9549",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79842",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

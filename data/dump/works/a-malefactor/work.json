@@ -1,0 +1,51 @@
+{
+  "slug": "a-malefactor",
+  "kind": "story",
+  "title": "الجاني",
+  "original": "A Malefactor",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "يُستجوب فلاح فكّ صامولة من سكة حديدية ليصنع منها ثقلًا لصنارته، ولا يفهم قط كيف يمكن لصامولة صغيرة أن تُخرج قطارًا عن القضبان.",
+  "color": "#5a5048",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الجاني",
+      "note": null,
+      "bodyHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "4b1dd9071446aed3",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1944",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

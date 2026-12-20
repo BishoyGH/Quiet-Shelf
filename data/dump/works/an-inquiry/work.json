@@ -1,0 +1,51 @@
+{
+  "slug": "an-inquiry",
+  "kind": "story",
+  "title": "استعلام",
+  "original": "An Inquiry",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "ملّاك ريفي يريد أن يستعلم عن قضيته في ديوان حكومي، والكاتب لا يراه ولا يسمعه حتى تتكلم الأوراق النقدية.",
+  "color": "#2f4f5f",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "استعلام",
+      "note": null,
+      "bodyHash": "15f96f223ad793c6f4bcc8b4374702c34f72b6841a1abfa87284ef47dc2d55e1",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ff03eeeb54be517b",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

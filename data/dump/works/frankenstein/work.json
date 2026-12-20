@@ -1,0 +1,271 @@
+{
+  "slug": "frankenstein",
+  "kind": "novel",
+  "title": "فرانكنشتاين، أو بروميثيوس الحديث",
+  "original": "Frankenstein; or, The Modern Prometheus",
+  "byline": "ماري شيلي",
+  "bylineOriginal": "Mary Wollstonecraft Shelley",
+  "year": "1818",
+  "blurb": "عالم شاب يبعث الحياة في جسد صنعه بيديه، ثم يهرب منه، فيطارده مخلوقه وحيدًا غاضبًا من جبال الألب إلى جليد القطب.",
+  "color": "#6b3a2e",
+  "addedAt": "2026-12-08T11:05:41.000Z",
+  "authors": [
+    {
+      "author": "ماري شيلي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرسالة الأولى",
+      "note": null,
+      "bodyHash": "2878f2d574e8f8643ab1f1f83a9ffa652c64d94950b22c53384c7572143f641e",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الرسالة الثانية",
+      "note": null,
+      "bodyHash": "a256f4502c5d2dc66a946e733e4d37ca358b4bba02d40d42345f315137b65497",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الرسالة الثالثة",
+      "note": null,
+      "bodyHash": "14440ff8924f1f7f2f869352567a259dbedebe30c1b04b8a098fa8523c07725c",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الرسالة الرابعة",
+      "note": null,
+      "bodyHash": "4f144bff5d82026e997fe49eafa1edd3831840910bd26ccd6f824e4444ca0515",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الأول",
+      "note": null,
+      "bodyHash": "f67c64af8812f3ab554b3c9bcd324b519f4349c1d8b9dbc7b26ba4623c63d16d",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الثاني",
+      "note": null,
+      "bodyHash": "aaf54227082640f745727c82be9967088c81d7432c2f34b50eb542b6b30591bc",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل الثالث",
+      "note": null,
+      "bodyHash": "cbba38b1db295cb985d38366442924c8c92eb35d348cccd3aa6083bbecc45886",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الرابع",
+      "note": null,
+      "bodyHash": "0e40f6219339de26f6fc96f07c61e9f4b4b24f6c7f64926ac397d5ef60c2541e",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الخامس",
+      "note": null,
+      "bodyHash": "fa892db2a9d3f0f2eb51c2496f5aaf3c6a29c5b705844d74fd35e0ddf173b0f4",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل السادس",
+      "note": null,
+      "bodyHash": "8e601ddaba50887fe98c012d30f7d4cf74fa7b69d0e4d038d80390f277d67ccc",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل السابع",
+      "note": null,
+      "bodyHash": "cdca78fa96b7d2fe5b893c2145985221cdf306571eae15b74f5a9e306bbec6e0",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الثامن",
+      "note": null,
+      "bodyHash": "e57dfd40c28fdf78fe09c735d29505c0972c553c213738fbb9664fdc5b64faf6",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل التاسع",
+      "note": null,
+      "bodyHash": "27dce9d51a5ed7b759187300e5a14dbbfe2fe4093efa6940d2438c3df3928e39",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل العاشر",
+      "note": null,
+      "bodyHash": "dbdd67c1dba54588288cf33c53edd87bfe166165bc5f8188a23af1c2083fade8",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الحادي عشر",
+      "note": null,
+      "bodyHash": "cac566a53311975e10504b0c693cedae3c10a783076b1fee384ddaeace9d45b3",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الثاني عشر",
+      "note": null,
+      "bodyHash": "e72708f7c1f1490fc283b70fb32699eaa2da0a4c1bfb8c00a38abe193a5084a2",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل الثالث عشر",
+      "note": null,
+      "bodyHash": "921699daa1863b22a50e888d3ad224d9c88f3b1e4b7569369bb007871cf4a9c6",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل الرابع عشر",
+      "note": null,
+      "bodyHash": "9a516b05cb3c39adb37e9878b4dad09d74772f18e986a21a70b485d39f23ff78",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل الخامس عشر",
+      "note": null,
+      "bodyHash": "14439874fa4c7a9713e009b6b0273eacd4b7f4f10f62b11423cf95d66ee9b13d",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل السادس عشر",
+      "note": null,
+      "bodyHash": "9b192860a59f46594613eed7ff7ed95c61b6c1b87062335358a68464e8254886",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل السابع عشر",
+      "note": null,
+      "bodyHash": "a472a9f26ea494211aee195c3ffe8284442f3e3ab94ab841b855e7f2997e80c9",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل الثامن عشر",
+      "note": null,
+      "bodyHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل التاسع عشر",
+      "note": null,
+      "bodyHash": "8cd684958fdbb21c0e8a1277df54da76bbbc89e506d76cf6c29c2a3039925175",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل العشرون",
+      "note": null,
+      "bodyHash": "4d187f10d93c31ceb542b81a7b0dfc58756b55c5ddc133dad46e97cf0afe4618",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل الحادي والعشرون",
+      "note": null,
+      "bodyHash": "44db7d9ca55d6c846bb92260cb7d7a7fe90feb4b43b46c79fb1030fa3ebda235",
+      "draftSession": null
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل الثاني والعشرون",
+      "note": null,
+      "bodyHash": "16ac42c20246d19cbee5662735848941104150d904e34fa7bd7bed70fcb327f1",
+      "draftSession": null
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل الثالث والعشرون",
+      "note": null,
+      "bodyHash": "69655d384121f5c658380beefe9dcd0ad312f8b7fa32e50052b6937b51d98e7a",
+      "draftSession": null
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "الفصل الرابع والعشرون",
+      "note": null,
+      "bodyHash": "41d0d5925bade56be515e0d947a979af3f76a9dec6af40f2e7059854478bb3d2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "1cac039159cabc0b",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/84",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

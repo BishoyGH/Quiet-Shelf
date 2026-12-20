@@ -1,0 +1,51 @@
+{
+  "slug": "a-country-cottage",
+  "kind": "story",
+  "title": "المصيف",
+  "original": "A Country Cottage",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "عروسان يتنزهان على رصيف محطة ريفية في ليلة مقمرة، حتى يصل القطار بما لم يكن في الحسبان.",
+  "color": "#3f6b45",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المصيف",
+      "note": null,
+      "bodyHash": "8d41cc8134f584a79adcd6749f702a592ea772793d1cddb63da68fc45d73193a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ec77adef7f90453d",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

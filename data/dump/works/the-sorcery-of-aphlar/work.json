@@ -1,0 +1,59 @@
+{
+  "slug": "the-sorcery-of-aphlar",
+  "kind": "story",
+  "title": "سحر أفلار",
+  "original": "The Sorcery of Aphlar",
+  "byline": "دوِين و. ريمل وهـ. ف. لافكرافت",
+  "bylineOriginal": "Duane W. Rimel and H. P. Lovecraft",
+  "year": "1934",
+  "blurb": "حكيم منفيّ من مدينة الغسق يقرأ برديات الدهور القديمة في كهف جبلي، ويجد في النهر المسموم شيئًا صغيرًا يعلّمه الاختفاء.",
+  "color": "#4a3f2a",
+  "addedAt": "2026-12-17T06:53:50.000Z",
+  "authors": [
+    {
+      "author": "دوِين و. ريمل",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "سحر أفلار",
+      "note": null,
+      "bodyHash": "724aa20b90aeb65dc6ea4500e153f2238194709627919519b4d33b5d55e4d4ef",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "55e53d387852385d",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Sorcery_of_Aphlar",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

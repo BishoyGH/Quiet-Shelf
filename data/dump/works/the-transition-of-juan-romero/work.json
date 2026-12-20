@@ -1,0 +1,55 @@
+{
+  "slug": "the-transition-of-juan-romero",
+  "kind": "story",
+  "title": "رحيل خوان روميرو",
+  "original": "The Transition of Juan Romero",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "عامل في منجم ذهب يصغي مع زميل مكسيكي إلى إيقاع غامض يصعد من هاوية جديدة انفتحت تحت الأرض، في ليلة عاصفة لا يعرف إن كانت حقيقة أم حلمًا.",
+  "color": "#5a3a2a",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رحيل خوان روميرو",
+      "note": "في القصة ألفاظ ازدراء بحق المكسيكيين والهنود الحمر على لسان الراوي بمفردات عصره، تعبّر عن زمن الكاتب لا عن رأي الموقع. نُقلت بمعناها.",
+      "bodyHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "84d6281c0b5ebc1b",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Transition_of_Juan_Romero",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

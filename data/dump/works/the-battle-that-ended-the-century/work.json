@@ -1,0 +1,55 @@
+{
+  "slug": "the-battle-that-ended-the-century",
+  "kind": "story",
+  "title": "المعركة التي ختمت القرن",
+  "original": "The Battle That Ended the Century",
+  "byline": "ر. هـ. بارلو وهـ. ف. لافكرافت",
+  "bylineOriginal": "R. H. Barlow and H. P. Lovecraft",
+  "year": "1934",
+  "blurb": "تقرير رياضي هزلي عن نزال القرن بين «بوب ذي المسدسين» و«برني الضربة القاضية»، مليء بالتلميحات إلى أصدقاء لافكرافت.",
+  "color": "#5a2f22",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "روبرت هـ. بارلو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المعركة التي ختمت القرن",
+      "note": "دعابة خاصة وزّعها كاتباها دون توقيع على أصدقائهما سنة ١٩٣٤. أسماء الشخصيات تحريف هزلي لأسماء أفراد من حلقة مراسلي لافكرافت.",
+      "bodyHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "622b982351cfdf41",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Battle_That_Ended_the_Century",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

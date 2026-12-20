@@ -1,0 +1,51 @@
+{
+  "slug": "in-the-vault",
+  "kind": "story",
+  "title": "في القبو",
+  "original": "In the Vault",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "حانوتي قرية مهمل ينحبس في مقبرة الاستقبال عشية الجمعة العظيمة، فيبني من توابيت موتاه سلّمًا للنجاة.",
+  "color": "#3a3a2e",
+  "addedAt": "2026-12-17T06:38:46.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في القبو",
+      "note": null,
+      "bodyHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "f334618e26f54ef0",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/In_the_Vault",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

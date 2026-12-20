@@ -1,0 +1,51 @@
+{
+  "slug": "the-orator",
+  "kind": "story",
+  "title": "الخطيب",
+  "original": "The Orator",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "خطيب بارع في التأبين يُستدعى على عجل، فيرثي بأحرّ العبارات رجلًا يقف حيًّا بين المشيّعين.",
+  "color": "#2d4a3a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الخطيب",
+      "note": null,
+      "bodyHash": "f702719803b6802cb0ba254dd01439fd32862e35b3120c825923bf7c9a30da7a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "2a171dd12d66db18",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

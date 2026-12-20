@@ -1,0 +1,51 @@
+{
+  "slug": "the-death-of-ivan-ilyich",
+  "kind": "story",
+  "title": "موت إيفان إيليتش",
+  "original": "The Death of Ivan Ilyitch",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1886",
+  "blurb": "قاضٍ ناجح مرتّب الحياة يسقط عن سلّم وهو يعلّق ستائر بيته الجديد، فيبدأ ألم خفيّ في جنبه يلتهم أيامه. وفي شهوره الأخيرة، بين أطباء يكذبون وأسرة تتظاهر وخادم فلاحي بسيط يصدقه القول، يُجبر على أن يسأل: هل كانت حياته كلها على غير ما ينبغي؟",
+  "color": "#4a4a52",
+  "addedAt": "2026-12-16T20:49:46.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "موت إيفان إيليتش",
+      "note": null,
+      "bodyHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0dbfae4d83ab1e71",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79990",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

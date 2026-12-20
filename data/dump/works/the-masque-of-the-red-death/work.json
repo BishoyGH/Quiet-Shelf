@@ -1,0 +1,55 @@
+{
+  "slug": "the-masque-of-the-red-death",
+  "kind": "story",
+  "title": "قناع الموت الأحمر",
+  "original": "The Masque of the Red Death",
+  "byline": "إدغار آلان بو",
+  "bylineOriginal": "Edgar Allan Poe",
+  "year": "1842",
+  "blurb": "أمير يعتزل مع أصدقائه في دير محصّن هربًا من وباء فتّاك، ويقيم حفلًا تنكريًّا في سبع قاعات ملوّنة تدقّ فيها ساعة سوداء.",
+  "color": "#6b2630",
+  "addedAt": "2026-12-17T01:45:52.000Z",
+  "authors": [
+    {
+      "author": "إدغار آلان بو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قناع الموت الأحمر",
+      "note": null,
+      "bodyHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a7af554225460fae",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

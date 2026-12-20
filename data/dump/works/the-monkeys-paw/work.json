@@ -1,0 +1,55 @@
+{
+  "slug": "the-monkeys-paw",
+  "kind": "story",
+  "title": "كفّ القرد",
+  "original": "The Monkey's Paw",
+  "byline": "و. و. جيكوبز",
+  "bylineOriginal": "W. W. Jacobs",
+  "year": "1902",
+  "blurb": "يُهدي جندي متقاعد صديقه كفّ قرد مجفَّفة تمنح صاحبها ثلاث أمنيات، ويحذّره من أن القدر لا يُخدع. فتتحقق الأمنية الأولى بثمن فادح، وتدفع الأم المفجوعة زوجها إلى الثانية.",
+  "color": "#4a3a2a",
+  "addedAt": "2026-12-17T06:16:10.000Z",
+  "authors": [
+    {
+      "author": "و. و. جيكوبز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كفّ القرد",
+      "note": null,
+      "bodyHash": "e1f50b92ae5eb20c853f44b88a107f017bd56c71ee847e0bd9ca2e756093ffcd",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "701891d547aeeb32",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/12122",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

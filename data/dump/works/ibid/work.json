@@ -1,0 +1,51 @@
+{
+  "slug": "ibid",
+  "kind": "story",
+  "title": "إيبيد",
+  "original": "Ibid",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "محاكاة ساخرة لدراسات أكاديمية عن شخصية مزعومة اسمها «إيبيد».",
+  "color": "#3a3f4a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إيبيد",
+      "note": null,
+      "bodyHash": "95b525fd333da2be84c8647c19baf888157150cccc5b9329f45b1252e058432c",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0d460d3aef1e2e90",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_O-Wash-Ta-Nong/Volume_3/Number_1/Ibid",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

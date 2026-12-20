@@ -1,0 +1,51 @@
+{
+  "slug": "gone-astray",
+  "kind": "story",
+  "title": "ضلَّ الطريق",
+  "original": "Gone Astray",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "محاميان مخموران يعودان ليلًا من المحطة، فيقتحم أحدهما نافذة كوخه، أو ما يظنه كوخه.",
+  "color": "#20303a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ضلَّ الطريق",
+      "note": null,
+      "bodyHash": "464da2a92227222ec18813577e6b92d42ca38442f1a102af3a1745a5748e0590",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "cbeaca2aec181393",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

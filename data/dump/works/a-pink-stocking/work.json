@@ -1,0 +1,55 @@
+{
+  "slug": "a-pink-stocking",
+  "kind": "story",
+  "title": "الجورب الوردي",
+  "original": "A Pink Stocking",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "زوج يضيق بأخطاء زوجته الحسناء في رسالة إلى أختها، ثم يعيد النظر في فضائل الجهل بعد غداء طيب.",
+  "color": "#a0526b",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الجورب الوردي",
+      "note": null,
+      "bodyHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a2257f6dfb5fae40",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

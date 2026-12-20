@@ -1,0 +1,51 @@
+{
+  "slug": "the-lottery-ticket",
+  "kind": "story",
+  "title": "ورقة اليانصيب",
+  "original": "The Lottery Ticket",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "يظنّ زوجان أن رقم ورقتهما ظهر في قائمة الرابحين، فيحلمان ساعة بالثروة، وتحوّل الأحلام الصغيرة كل منهما إلى عدوّ للآخر.",
+  "color": "#6a5a3a",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ورقة اليانصيب",
+      "note": null,
+      "bodyHash": "e4f246088127eaf65f1607c462f52d4e1f080f76ad7ac8852379646c7b559c1a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b6be32d6343a3806",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

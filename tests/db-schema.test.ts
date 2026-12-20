@@ -160,3 +160,16 @@ const invalid: [string, (db: ReturnType<typeof seeded>) => unknown, RegExp][] = 
 test.each(invalid)('refuses %s', (_name, write, error) => {
   expect(() => write(seeded())).toThrow(error);
 });
+
+test('notes have a known kind and link only to works that exist', () => {
+  const db = seeded();
+  const note = { id: 'n', kind: 'style' as const, origin: 'qs', text: 'x' };
+  expect(() =>
+    db
+      .insert(s.notes)
+      .values({ ...note, kind: 'memo' as never })
+      .run(),
+  ).toThrow();
+  db.insert(s.notes).values(note).run();
+  expect(() => db.insert(s.noteWorks).values({ note: 'n', work: 'none' }).run()).toThrow();
+});

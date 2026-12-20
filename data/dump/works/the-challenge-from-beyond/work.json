@@ -1,0 +1,103 @@
+{
+  "slug": "the-challenge-from-beyond",
+  "kind": "novel",
+  "title": "التحدّي من وراء الكون",
+  "original": "The Challenge from Beyond",
+  "byline": "سي. إل. مور، وأبراهام ميريت، وهـ. ف. لافكرافت، وروبرت إ. هاوارد، وفرانك بيلكناب لونغ",
+  "bylineOriginal": "C. L. Moore, A. Merritt, H. P. Lovecraft, Robert E. Howard and Frank Belknap Long",
+  "year": "1935",
+  "blurb": "قصة كتبها خمسة كتّاب بالتناوب: أستاذ جيولوجيا يعثر في غابات كندا على مكعّب بلّوري قديم، فيُسحب عقله عبر الفضاء ويستيقظ في جسد دودة عملاقة على كوكب بعيد.",
+  "color": "#1f3a4a",
+  "addedAt": "2026-12-17T08:33:55.000Z",
+  "authors": [
+    {
+      "author": "سي. إل. مور",
+      "position": 0
+    },
+    {
+      "author": "أبراهام ميريت",
+      "position": 1
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 2
+    },
+    {
+      "author": "روبرت إ. هاوارد",
+      "position": 3
+    },
+    {
+      "author": "فرانك بيلكناب لونغ",
+      "position": 4
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "سي. إل. مور",
+      "note": "«التحدّي من وراء الكون» قصة جماعية نُشرت في «فانتازي ماغازين» (سبتمبر 1935) كتبها بالتناوب خمسة كتّاب، لكل منهم فصل. والمصدر الإنجليزي منقول من ويكي مصدر دون تحديد طبعته الأصلية.",
+      "bodyHash": "ab50341e492997129f01e2a6a1d27ba09f80a4854d03950eebe7ad9cbd275f85",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "أبراهام ميريت",
+      "note": null,
+      "bodyHash": "70b6b7b1edf3131f107c97d106207ca05c6dbf176d54b1a3c83c37e6b296189b",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "هـ. ف. لافكرافت",
+      "note": null,
+      "bodyHash": "0aed28d7bdf3e966bbac2858192093e1d1482dee1be2c235ce1d0b70ec388ec2",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "روبرت إ. هاوارد",
+      "note": "تتضمن هذه الصفحات عنفًا دمويًّا.",
+      "bodyHash": "892f1b06cdf6f6f421983574284e808b9327aeb09cd309b70c93c4c2fbf32bff",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "فرانك بيلكناب لونغ",
+      "note": null,
+      "bodyHash": "7a660d40e66e4065d9f12cfad1bfed26614e03e5235780f7036c67fb516d7a88",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "2503079522139bf3",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Challenge_from_Beyond_(Moore,_Merritt,_Lovecraft,_Howard,_and_Long)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

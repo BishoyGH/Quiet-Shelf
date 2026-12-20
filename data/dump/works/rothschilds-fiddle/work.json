@@ -1,0 +1,51 @@
+{
+  "slug": "rothschilds-fiddle",
+  "kind": "story",
+  "title": "كمان روتشيلد",
+  "original": "Rothschild's Fiddle",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1894",
+  "blurb": "صانع توابيت يعدّ خسائره كل يوم، ولا يدرك ما خسره حقًا إلا حين تموت زوجته.",
+  "color": "#4a3a2c",
+  "addedAt": "2026-12-19T08:35:32.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كمان روتشيلد",
+      "note": "تتضمن القصة عبارات وصورًا نمطية مسيئة لليهود على ألسنة شخصياتها وفي السرد، كما وردت في الأصل.",
+      "bodyHash": "5c419ecfd98ebbfa704442a2cdf0a60118e3c6e3d0d1f42776081207350bbe12",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "9c010a37dba18963",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13418",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

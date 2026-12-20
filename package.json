@@ -17,6 +17,7 @@
     "check": "bun run typecheck && bun run lint && bun run test",
     "prepare": "lefthook install",
     "qs": "bun tools/qs.ts",
+    "qs:import": "bun tools/import.ts",
     "check:links": "bun scripts/check-links.ts",
     "db:generate": "bun --bun drizzle-kit generate",
     "db:migrate": "bun tools/db/migrate.ts",

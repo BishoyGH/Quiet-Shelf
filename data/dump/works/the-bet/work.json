@@ -1,0 +1,51 @@
+{
+  "slug": "the-bet",
+  "kind": "story",
+  "title": "الرهان",
+  "original": "The Bet",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1889",
+  "blurb": "مصرفي ثري يراهن شابًّا على مليونين أنه لن يحتمل السجن الانفرادي خمس عشرة سنة، وتكشف الليلة الأخيرة ما فعلته الكتب والوحدة بالرجلين.",
+  "color": "#3d4a5c",
+  "addedAt": "2026-12-16T20:47:50.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرهان",
+      "note": null,
+      "bodyHash": "fd342b648216cd9e3f19c877393174b7f7434c88202d7a6003ab9fc4bc60857a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "7b430442d802b411",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

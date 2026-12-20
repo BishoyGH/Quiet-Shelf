@@ -1,0 +1,55 @@
+{
+  "slug": "the-horror-in-the-museum",
+  "kind": "story",
+  "title": "رعب في المتحف",
+  "original": "The Horror in the Museum",
+  "byline": "هيزل هيلد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Hazel Heald, revised by H. P. Lovecraft",
+  "year": "1933",
+  "blurb": "صاحب متحف شمع في لندن يزعم أن بعض مسوخه ليست مصنوعة، فيقبل زائر متشكك تحدّي قضاء الليلة وحده بينها.",
+  "color": "#3b2326",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "هيزل هيلد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رعب في المتحف",
+      "note": "القصة منسوبة إلى هيزل هيلد، وقد كتبها لافكرافت في معظمها. فيها وصف لتعذيب حيوان وقتله.",
+      "bodyHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "79a66d74b427bd5c",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Horror_in_the_Museum",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

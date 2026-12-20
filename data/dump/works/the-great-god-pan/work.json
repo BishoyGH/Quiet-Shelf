@@ -1,0 +1,111 @@
+{
+  "slug": "the-great-god-pan",
+  "kind": "novel",
+  "title": "الإله العظيم بان",
+  "original": "The Great God Pan",
+  "byline": "آرثر ماكن",
+  "bylineOriginal": "Arthur Machen",
+  "year": "1894",
+  "blurb": "طبيب يجري عملية على دماغ فتاة ليريها الإله بان، فتنتهي التجربة بكارثة. وبعد سنوات تظهر في لندن امرأة فاتنة غامضة، ويموت في أثرها رجال من أرفع المجتمع بأيديهم، فيبدأ صديقان في تتبّع خيوط سرّ قديم.",
+  "color": "#2a3a2c",
+  "addedAt": "2026-12-17T01:41:43.000Z",
+  "authors": [
+    {
+      "author": "آرثر ماكن",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "التجربة",
+      "note": "تتضمن الرواية إيحاءات بالعنف الجنسي والانتحار والرعب النفسي، وإن لم تُصوَّر بتفصيل.",
+      "bodyHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "مذكرات السيد كلارك",
+      "note": null,
+      "bodyHash": "cda6a75a3a4473036721a55ddea7e9c087ce9436c8be99439be53b7fb073ab7b",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "مدينة البعث",
+      "note": null,
+      "bodyHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الاكتشاف في شارع بول",
+      "note": null,
+      "bodyHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "رسالة النصح",
+      "note": null,
+      "bodyHash": "3a945c762735832bd08c323320f484cb58b5110bd0ea720edf0389286adaf9c6",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "المنتحرون",
+      "note": null,
+      "bodyHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "اللقاء في سوهو",
+      "note": null,
+      "bodyHash": "fab33c52eca7f64ee28341883f8f462ae2606805d32b9b073a2ed3586e0303b7",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الشذرات",
+      "note": null,
+      "bodyHash": "139f79e4a008cdcd711dca80e3ac2c94ac657b9ecf3fac6dd539d62247db9c19",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "5bdd43d876a73d08",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/389",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "ashes",
+  "kind": "story",
+  "title": "رماد",
+  "original": "Ashes",
+  "byline": "س. م. إدي الابن وهـ. ف. لافكرافت",
+  "bylineOriginal": "C. M. Eddy Jr. and H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "مساعد كيميائي يروي لصديقه كيف اخترع أستاذه سائلًا يحيل كل شيء رمادًا، ثم كيف اختفت المرأة التي يحب.",
+  "color": "#45423e",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "س. م. إدي الابن",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رماد",
+      "note": null,
+      "bodyHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "7420a6f401e9442d",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_3/Ashes",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

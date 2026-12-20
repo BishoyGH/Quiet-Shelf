@@ -1,0 +1,62 @@
+{
+  "slug": "the-thing-on-the-doorstep",
+  "kind": "story",
+  "title": "الشيء على عتبة الباب",
+  "original": "The Thing on the Doorstep",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1937",
+  "blurb": "يتزوج إدوارد ديربي الخجول من أسينات القادمة من إنسماوث، فيبدأ صديقه الأقدم يلحظ في وجهه تعابير ليست له. وفي ليلة يرنّ الجرس على بابه بالإشارة القديمة.",
+  "color": "#3a3a2c",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشيء على عتبة الباب",
+      "note": null,
+      "bodyHash": "53d6483206b7241e1f3f1568a5e9a607939a7b59090919d4b6e7689d92d70205",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم أبيض وأسود منقّط: رجل بوجه مكتئب وشعر كثيف كالأفاعي في مقدمة الصورة، وخلفه جسد ممدود الذراع، وصف طويل من أعمدة مدببة تنحدر نحو درج، وكائنات مظلمة تتجمع عند أسفله.",
+      "caption": "«حفرة الشوغوث! نزولًا ست آلاف درجة… رجس الرجاسات.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "104fdc8ae0deae45",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73230",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

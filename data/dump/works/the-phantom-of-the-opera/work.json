@@ -1,0 +1,275 @@
+{
+  "slug": "the-phantom-of-the-opera",
+  "kind": "novel",
+  "title": "شبح الأوبرا",
+  "original": "The Phantom of the Opera",
+  "byline": "غاستون لورو",
+  "bylineOriginal": "Gaston Leroux",
+  "year": "1910",
+  "blurb": "شبح يسكن أقبية أوبرا باريس ويفرض إرادته على المديرين، ويحب مغنية شابة فيعلّمها الغناء من وراء الجدران. وحين يظهر في حياتها خطيبها الفيكونت، يتحول هذا الحب إلى مطاردة في متاهة تحت الأرض.",
+  "color": "#3a2438",
+  "addedAt": "2026-12-16T20:58:34.000Z",
+  "authors": [
+    {
+      "author": "غاستون لورو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    },
+    {
+      "genre": "غموض",
+      "position": 2
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المقدمة",
+      "note": null,
+      "bodyHash": "830326a6afab2763bc08b9f9d5deaabf81bddd7cd318e7c8481fe1dce5e84930",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول: هل هو الشبح؟",
+      "note": null,
+      "bodyHash": "6514bc52e0a0e59447c8176694608d170e4adcb70eb9d36bbbbe580361c3d66d",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني: مارغريتا الجديدة",
+      "note": null,
+      "bodyHash": "95524b064dc8daf15320de43644750e159a23acb496e75a38f6a7e33f1dc7065",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث: السبب الغامض",
+      "note": null,
+      "bodyHash": "9c2371877d1b7fca0e2af1a8171fdd93414c6d4d3fd12704544e0df95b1d77b5",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع: المقصورة الخامسة",
+      "note": null,
+      "bodyHash": "073612407f8a9c68361a1bc81a85bc87c45bb2a74414b72aea4066044e2a8643",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس: الكمان المسحور",
+      "note": null,
+      "bodyHash": "5e0055b96f5ad642c15661bdc4665068769f159c0db26ed94b4442ce4f3869dc",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السادس: زيارة إلى المقصورة الخامسة",
+      "note": null,
+      "bodyHash": "38a06b286173d2684f694660833a382582ba2fa00a3358f4c632f48422043256",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل السابع: «فاوست» وما تلاه",
+      "note": null,
+      "bodyHash": "ccb2eda7b72f96deab8eb32c1774e51a191a0c9b7c3112c9a63a6521e06e07b3",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الثامن: العربة الغامضة",
+      "note": null,
+      "bodyHash": "4433f7c705bf0d3ea1ca9a6954f0217ba728fbfa2377cf71bc72bd4ecc0f53ea",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل التاسع: في الحفلة التنكرية",
+      "note": null,
+      "bodyHash": "65ae1d43f19e3b8acf3c25f6b4f395e0113c251afb52417f15faea0429cd9116",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل العاشر: انسَ اسم صاحب الصوت",
+      "note": null,
+      "bodyHash": "2e717eb221462f139f535755bd17a130f1b522241f0039378b9e8cbe9b98a0d4",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الحادي عشر: فوق الأبواب المسحورة",
+      "note": null,
+      "bodyHash": "cd039904c0789e4e20e066defbcd8ad2cb8e63d1c1046d8f6b198f6d0e5778ff",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل الثاني عشر: قيثارة أبولو",
+      "note": null,
+      "bodyHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل الثالث عشر: الضربة القاضية لعاشق الأبواب المسحورة",
+      "note": null,
+      "bodyHash": "269cf0ce42c8717f6f02b69f3dc717cffcc74b45023795d2409c817567f3b92e",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الرابع عشر: موقف دبّوس الأمان الغريب",
+      "note": null,
+      "bodyHash": "d4800a1346cf82fbef217d31be43ff5cf930212ecc165e1a929ad95c2aadcde1",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الخامس عشر: كريستين! كريستين!",
+      "note": null,
+      "bodyHash": "459dfa7fee7ad1e689ebc12bc5ee8a6b6b3258fcdc7882b24ad4f35717899471",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل السادس عشر: اعترافات السيدة جيري المذهلة عن علاقتها الشخصية بشبح الأوبرا",
+      "note": null,
+      "bodyHash": "78072811941697eb0721b412eb51fc7c7ad1ba04a6eb51bc97290178bda122dd",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل السابع عشر: دبّوس الأمان مرة أخرى",
+      "note": null,
+      "bodyHash": "73d2974ea4154c374664d2236e9ac66c91db22136de2bfdd8c3f5e22c0f228d0",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل الثامن عشر: المفوض والفيكونت والفارسي",
+      "note": null,
+      "bodyHash": "ed9237598df6801a4c878ec6a366176c168bc8ac643f4956fe0b31f0a9fa8c82",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل التاسع عشر: الفيكونت والفارسي",
+      "note": null,
+      "bodyHash": "2a2dfa4e1da07ea081cd4485cef075427c6c105e32a533cf05fc37609bd9387e",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل العشرون: في أقبية الأوبرا",
+      "note": null,
+      "bodyHash": "c20251502c3a2f1a33c2ae8c2190c37f93b5875ca7bffc6271a5a02dcbc75ce4",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل الحادي والعشرون: مغامرات فارسي في أقبية الأوبرا",
+      "note": null,
+      "bodyHash": "b0307bfa3a2b408a6ae0e3140e5f6347c0e63c454a938fb682ed73c2453b9784",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل الثاني والعشرون: في غرفة التعذيب",
+      "note": null,
+      "bodyHash": "7034b98e42a0919a2f1a0163ee08ef3f4cc1a82780e1098d9f2a850af35a601e",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل الثالث والعشرون: يبدأ التعذيب",
+      "note": null,
+      "bodyHash": "f1baf6efe62c8ec8fa5ca01532dfc6cdc0db31af9cd78e2b3113f2393d199f2d",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل الرابع والعشرون: «براميل!... براميل!... هل من براميل للبيع؟»",
+      "note": null,
+      "bodyHash": "3ffd9d61a1ba3b90f534fda97a5db6b6c7b554c816b876b58f24f836074049fe",
+      "draftSession": null
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل الخامس والعشرون: العقرب أم الجندب؟ أيهما؟",
+      "note": null,
+      "bodyHash": "31569456c1b3cc3fe49c9064d0d6e4aa80dfec994fc272aecfdd0e182d469d22",
+      "draftSession": null
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل السادس والعشرون: نهاية قصة حب الشبح",
+      "note": null,
+      "bodyHash": "826e85f1a4d16a4d86c74238797a7e9d21ef4aa2f19c893989fa63eba4f68d7e",
+      "draftSession": null
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "خاتمة",
+      "note": null,
+      "bodyHash": "6a4a185e3b32671ce5c1613b4b8a0550911d1fd6174df64426ac53eb8e95c453",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "62909a1188ee3f63",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/175",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

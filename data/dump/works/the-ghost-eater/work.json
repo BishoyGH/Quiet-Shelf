@@ -1,0 +1,55 @@
+{
+  "slug": "the-ghost-eater",
+  "kind": "story",
+  "title": "آكل الأشباح",
+  "original": "The Ghost-Eater",
+  "byline": "سي. إم. إيدي الابن وهـ. ف. لافكرافت",
+  "bylineOriginal": "C. M. Eddy Jr. and H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "مسافر وحيد يأوي من العاصفة إلى بيت في غابة مسكونة، فيرى في ضوء القمر الكامل ما لا تحتمله العيون.",
+  "color": "#2f2f3f",
+  "addedAt": "2026-12-17T07:01:14.000Z",
+  "authors": [
+    {
+      "author": "سي. إم. إيدي الابن",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "آكل الأشباح",
+      "note": "في القصة وصف لروس ينتمون إلى «العدميين» بعبارات عصرها (1924)، وهو وصف عابر لا يمسّ مجرى الأحداث.",
+      "bodyHash": "1d6fa6aa3fd964be654e67969a4bc8c0aa2bdd2235712f29256ab7497ac8ab55",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b1ea3f8496e1515c",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_4/The_Ghost-Eater",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

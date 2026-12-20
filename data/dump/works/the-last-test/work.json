@@ -1,0 +1,55 @@
+{
+  "slug": "the-last-test",
+  "kind": "story",
+  "title": "الاختبار الأخير",
+  "original": "The Last Test",
+  "byline": "أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Adolphe de Castro, revised by H. P. Lovecraft",
+  "year": "1928",
+  "blurb": "طبيب وعالم يُعيَّن في سجن سان كوينتن، فتنتشر حمّى سوداء في سان فرانسيسكو بين الذعر، ويقف إلى جانبه مساعد هزيل ضاحك، ويحاول الحاكم إنقاذ الطبيب وأخته.",
+  "color": "#3b3a44",
+  "addedAt": "2026-12-17T07:08:05.000Z",
+  "authors": [
+    {
+      "author": "أدولف دي كاسترو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الاختبار الأخير",
+      "note": "القصة منسوبة إلى أدولف دي كاسترو، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها تجارب وحشية على الحيوان والإنسان ومشاهد موت بالحمّى، وإشارات إلى عرقيات الريف المكسيكي والتبت تعبّر عن زمن الكاتب.",
+      "bodyHash": "03ceb5b2209ee9516c130d4966b0d3ac041924db9f02c404f977a109c54e0d2a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "76c78c01a3e6efe8",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_12/Issue_5/The_Last_Test",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

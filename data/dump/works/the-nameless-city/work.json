@@ -1,0 +1,51 @@
+{
+  "slug": "the-nameless-city",
+  "kind": "story",
+  "title": "المدينة التي لا اسم لها",
+  "original": "The Nameless City",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "رحّالة يدخل مدينة صحراوية أقدم من التاريخ، وينزل في درج مظلم لا ينتهي نحو عالم ما تحت الأرض وسكانه.",
+  "color": "#4d3f28",
+  "addedAt": "2026-12-17T06:50:12.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المدينة التي لا اسم لها",
+      "note": null,
+      "bodyHash": "2899a662e07b5d85270497ec35bb358a3b9306c93ffcce8d920bd6902bd9c116",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "927cb043db2e55b2",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_32/Issue_5/The_Nameless_City",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

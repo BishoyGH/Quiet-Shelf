@@ -1,0 +1,55 @@
+{
+  "slug": "the-tree",
+  "kind": "story",
+  "title": "الشجرة",
+  "original": "The Tree",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "نحاتان يونانيان صديقان يتنافسان على تمثال لطاغية سيراكوزة، ثم تنبت من قبر أحدهما شجرة زيتون غريبة.",
+  "color": "#4a5a2f",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشجرة",
+      "note": null,
+      "bodyHash": "68549fc7a0824420f5b0fc4a935d7f23f9c905b7501889a91ec25810c2c28d33",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "d96228270b12cd09",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Tree_(Lovecraft)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "the-other-gods",
+  "kind": "story",
+  "title": "الآلهة الأخرى",
+  "original": "The Other Gods",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1933",
+  "blurb": "عالم متبحّر في أسرار الآلهة يقنع تلميذه الكاهن الشاب بتسلق جبل هاثيغ-كلا ليرى آلهة الأرض ترقص، فيرى ما هو أفظع منها.",
+  "color": "#3a3a5a",
+  "addedAt": "2026-12-17T06:41:21.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الآلهة الأخرى",
+      "note": null,
+      "bodyHash": "13f094b2851b4937fa60f26a77fc859eb72352e3085b509ce8a5c7ac25a7bf20",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "d28c41b301038983",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Other_Gods",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

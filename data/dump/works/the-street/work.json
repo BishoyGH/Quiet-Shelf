@@ -1,0 +1,55 @@
+{
+  "slug": "the-street",
+  "kind": "story",
+  "title": "الشارع",
+  "original": "The Street",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "شارع قديم في مدينة أمريكية يروي تاريخه من أيام المستوطنين الأوائل إلى ليلة انهياره، في قصة تعكس ذعر زمنها السياسي وتعصّب كاتبها.",
+  "color": "#4a2f2f",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشارع",
+      "note": "هذه القصة أقرب إلى بيان سياسي منها إلى حكاية رعب، وهي مشبعة بكراهية المهاجرين واليهود والأجانب عامةً، وبذعر عصر «الخطر الأحمر» في أمريكا عام 1920، وفيها ألفاظ ازدراء بحق هؤلاء على لسان الراوي. تعبّر عن تعصّب الكاتب في شبابه وعن زمنه لا عن رأي الموقع، وقد أقرّ الكاتب نفسه لاحقًا بسخف كثير من هذه الآراء. نُقلت بمعناها كما هي.",
+      "bodyHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "d874e59ed429e560",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Wolverine/Number_8/The_Street",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

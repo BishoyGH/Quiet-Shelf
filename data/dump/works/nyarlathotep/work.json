@@ -1,0 +1,51 @@
+{
+  "slug": "nyarlathotep",
+  "kind": "story",
+  "title": "نيارلاثوتب",
+  "original": "Nyarlathotep",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "في زمن اضطراب وخوف مبهم يأتي من مصر رجل غامض يعرض على الجموع آلاته وظلاله، ويقود من يتبعه في ليلة حارّة إلى ما وراء المدينة والعالم.",
+  "color": "#33283d",
+  "addedAt": "2026-12-17T06:40:11.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نيارلاثوتب",
+      "note": null,
+      "bodyHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "362882abe8689338",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/30637",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

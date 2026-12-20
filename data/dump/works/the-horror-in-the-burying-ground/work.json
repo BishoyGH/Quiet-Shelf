@@ -1,0 +1,55 @@
+{
+  "slug": "the-horror-in-the-burying-ground",
+  "kind": "story",
+  "title": "الرعب في المقبرة",
+  "original": "The Horror in the Burying-Ground",
+  "byline": "هيزل هيلد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Hazel Heald, revised by H. P. Lovecraft",
+  "year": "1937",
+  "blurb": "في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.",
+  "color": "#2f3b2c",
+  "addedAt": "2026-12-16T20:46:46.000Z",
+  "authors": [
+    {
+      "author": "هيزل هيلد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرعب في المقبرة",
+      "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. في حوار العجوز كالفن ويلر وفي كلام الأهالي لهجة ريفية في الأصل، نقلناها بعربية فصيحة بسيطة.",
+      "bodyHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "47029cf12ee9d3f9",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/76113",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

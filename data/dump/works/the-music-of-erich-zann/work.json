@@ -1,0 +1,55 @@
+{
+  "slug": "the-music-of-erich-zann",
+  "kind": "story",
+  "title": "موسيقى إريش زان",
+  "original": "The Music of Erich Zann",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1922",
+  "blurb": "طالب فقير يسكن شارعًا شديد الانحدار لا يظهر على أي خريطة، ويصغي كل ليلة إلى عازف كمان أخرس يعزف ألحانًا لا تشبه شيئًا على الأرض.",
+  "color": "#3a3f4a",
+  "addedAt": "2026-12-09T11:21:35.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "موسيقى إريش زان",
+      "note": null,
+      "bodyHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "cc37a0996203cc51",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_5/Issue_5/The_Music_of_Erich_Zann",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

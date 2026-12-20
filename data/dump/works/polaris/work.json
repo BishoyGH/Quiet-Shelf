@@ -1,0 +1,55 @@
+{
+  "slug": "polaris",
+  "kind": "story",
+  "title": "النجم القطبي",
+  "original": "Polaris",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "رجل يرى كل ليلة في حلمه مدينة رخامية تحت نجم لا يغيب، ويُكلَّف فيها بحراسة برجها من عدوّ زاحف، ثم يشكّ أيّ العالمين هو الحلم.",
+  "color": "#2a3447",
+  "addedAt": "2026-12-17T06:38:29.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "النجم القطبي",
+      "note": null,
+      "bodyHash": "93d6959138bef7ef81173a1c8954098585d900c157207fdc012fbdaef15088b6",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "33fd8d7ec0c496ca",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_30/Issue_6/Polaris",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "collapsing-cosmoses",
+  "kind": "story",
+  "title": "أكوان تنهار",
+  "original": "Collapsing Cosmoses",
+  "byline": "ر. هـ. بارلو وهـ. ف. لافكرافت",
+  "bylineOriginal": "R. H. Barlow and H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "أسطول مجهول يقترب من خارج الزمكان، فتهبّ الغرفة التجارية البينكونية للدفاع. محاكاة ساخرة لملاحم الفضاء.",
+  "color": "#2c2f55",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "روبرت هـ. بارلو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أكوان تنهار",
+      "note": "قطعة هزلية قصيرة غير مكتملة تسخر من قصص حروب الفضاء، تناوب الكاتبان على كتابتها.",
+      "bodyHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "9fb6832b94cb86d0",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Collapsing_Cosmoses",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

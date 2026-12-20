@@ -1,0 +1,163 @@
+{
+  "slug": "vikram-and-the-vampire",
+  "kind": "collection",
+  "title": "فيكرام ومصّاص الدماء",
+  "original": "Vikram and the Vampire",
+  "byline": "ريتشارد فرانسيس برتون",
+  "bylineOriginal": "Richard Francis Burton",
+  "year": "1870",
+  "blurb": "ملك هندي يحمل على كتفه جثة معلّقة في شجرة، وفي الجثة روح «بيتال» تروي له في كل ليلة حكاية ثم تسأله سؤالًا لا جواب له إلا أن يتكلم فتعود إلى الشجرة. إحدى عشرة حكاية هندية من «بيتال باتشيسي»، نقلها برتون بتهكّمه ومعه هوامشه الغزيرة.",
+  "color": "#5a3d2b",
+  "addedAt": "2026-12-09T19:28:54.000Z",
+  "authors": [
+    {
+      "author": "ريتشارد فرانسيس برتون",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "حكايات شعبية",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    },
+    {
+      "genre": "غموض",
+      "position": 2
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "تصدير ومقدمة الطبعة الأولى",
+      "note": null,
+      "bodyHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "المقدمة",
+      "note": "تنبيه: في هذه المقدمة وصف لعقوبات قاسية ولطقوس نُسك وتعذيب للنفس، وفيها سخرية بيرتون من الأعراف الهندية. وكلها من عبارة بيرتون ومن نظرة عصره، ولا تمثّل رأي هذه الترجمة، وقد نُقلت كما هي.",
+      "bodyHash": "ed812a159e7a0fa6a4f6648c8137fa8a1f41e9fc47dde8922aa51c7c3c655d4a",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "القصة الأولى: في رجل خدع امرأة",
+      "note": null,
+      "bodyHash": "e440e628ccaea78bab0303b4184623f195186c837dbafb71130592c37e3a75b3",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "القصة الثانية: في الدناءة النسبية للرجال والنساء",
+      "note": "تنبيه: عنوان هذه القصة وخاتمتها يقومان على أحكام بيرتون الفجّة في «دناءة» النساء والرجال النسبية، وهي من عقلية عصره ومن حوار شخصيات القصة، ولا تمثّل رأي هذه الترجمة. وقد أُبقيت كما هي.",
+      "bodyHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "القصة الثالثة: في أسرة رفيعة الهمة",
+      "note": null,
+      "bodyHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "القصة الرابعة: في امرأة قالت الصدق",
+      "note": null,
+      "bodyHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "القصة الخامسة: في اللص الذي ضحك وبكى",
+      "note": "تنبيه: في هذه القصة ذكر لحرق الأرملة نفسها مع زوجها (الساتي) وللصلب عقابًا. هما من عادات البيئة التي تصفها الحكاية ومن عبارة بيرتون، وتُنقلان للتوثيق لا للتأييد.",
+      "bodyHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "القصة السادسة: في ثلاثة رجال تنازعوا على امرأة",
+      "note": null,
+      "bodyHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "القصة السابعة: في فرط حماقة كثير من الحكماء",
+      "note": null,
+      "bodyHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "القصة الثامنة: في الحبوب السحرية، نفعها وسوء استعمالها",
+      "note": null,
+      "bodyHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "القصة التاسعة: في أن زوجة الرجل لرأسه لا لجسده",
+      "note": null,
+      "bodyHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "القصة العاشرة: في الرقة العجيبة لثلاث ملكات",
+      "note": null,
+      "bodyHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "القصة الحادية عشرة: التي أربكت الراجا فيكرام",
+      "note": "تنبيه: هذه القصة هجاء لاذع كتبه بيرتون للمجتمع البريطاني في الهند، وفيها أحكام قاسية على النساء وعلى فئات من الناس («البارية البيض» وغيرهم). وهي من عبارة بيرتون ومن نظرة عصره، ولا تمثّل رأي هذه الترجمة، وقد أُبقيت كما هي.",
+      "bodyHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الخاتمة",
+      "note": null,
+      "bodyHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "298d09da04fb5782",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2400",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

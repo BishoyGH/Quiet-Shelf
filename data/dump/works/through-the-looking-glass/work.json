@@ -1,0 +1,272 @@
+{
+  "slug": "through-the-looking-glass",
+  "kind": "novel",
+  "title": "عبر المرآة",
+  "original": "Through the Looking-Glass, and What Alice Found There",
+  "byline": "لويس كارول",
+  "bylineOriginal": "Lewis Carroll",
+  "year": "1871",
+  "blurb": "تعبر أليس المرآة المعلّقة فوق المدفأة، فتجد عالمًا تُلعب فيه لعبة شطرنج هائلة: أزهار تتكلم، وملكة تركض لتبقى في مكانها، وبيضة تُدعى همتي دمتي، وطريق طويل إلى المربع الثامن لتصير ملكة.",
+  "color": "#5a3a3a",
+  "addedAt": "2026-12-17T12:49:00.000Z",
+  "authors": [
+    {
+      "author": "لويس كارول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    },
+    {
+      "genre": "حكايات شعبية",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "هديّة حكاية خرافية",
+      "note": null,
+      "bodyHash": "ff721d7dd05971462a106fe177c1c7afa87c147c166d4bd018e6626faf9fff51",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "بيت المرآة",
+      "note": null,
+      "bodyHash": "74135e3e4f34341f3d7632d0dfbe34314e56cb517f8bf6cb0aea9a0012d0951c",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "حديقة الأزهار الحيّة",
+      "note": null,
+      "bodyHash": "2134e740e9e4f8759189fdd7f49d0974e48f8e2dfc0588d41892e5960fdbf1f7",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "حشرات المرآة",
+      "note": null,
+      "bodyHash": "277855b1ac53f82d2e1360c5e97543d9f392e432d8933c9d7e1d20b6db481149",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "تويدلدَم وتويدلدي",
+      "note": null,
+      "bodyHash": "5a0850bf44fd16b3a6696167ba4c84f6f67c3c06d678c104271dfcdd25f1971e",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "صوف وماء",
+      "note": null,
+      "bodyHash": "bf03dcda1f1fa4504dd41744fa3b559f9c9b79933acbfe5d6c4a8d5d2bd05688",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "همتي دمتي",
+      "note": null,
+      "bodyHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الأسد والوحيد القرن",
+      "note": null,
+      "bodyHash": "280e8ddb2f0e76e42e0908d42cd11ab26286ab15ea4783145abcdea2703c5f5d",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "«هذا اختراعي أنا»",
+      "note": null,
+      "bodyHash": "689511ed4c7be4a7190d62c49f10de340adf0b3719a6be10176f86e4188b115e",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الملكة أليس",
+      "note": null,
+      "bodyHash": "7bec2eda0273349eb5969aef47fd17acb7c8c9fa00a732af91f9eb8e0f2ad631",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الهزّ",
+      "note": null,
+      "bodyHash": "a68cf8a991fa54016dc7c7dbc3084e88eb3885f32e177eb43b593a5145cd20d3",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الاستيقاظ",
+      "note": null,
+      "bodyHash": "aafb5b7b13366fcd85c6d12f4ac954fb9395850cec738b0d604ede60e644774e",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "من الذي حلم بها؟",
+      "note": null,
+      "bodyHash": "00cc59070da3c8ecafe69378de4799a3de7040aad32f587618f010baf3e4ef48",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "الجَبَرْوَق ذو الأجنحة والمخالب والفارس الصغير واقف أمامه",
+      "caption": "الجَبَرْوَق",
+      "source": null
+    },
+    {
+      "file": "illus-02.webp",
+      "alt": "أليس في حديقة الأزهار الحيّة بين زنبقة النمر والأزهار",
+      "caption": "حديقة الأزهار الحيّة",
+      "source": null
+    },
+    {
+      "file": "illus-03.webp",
+      "alt": "أليس تواجه الملكة الحمراء في الغابة",
+      "caption": "أليس والملكة الحمراء",
+      "source": null
+    },
+    {
+      "file": "illus-04.webp",
+      "alt": "أليس في عربة القطار بين الراكبين والمفتّش",
+      "caption": "في القطار",
+      "source": null
+    },
+    {
+      "file": "illus-05.webp",
+      "alt": "أليس تعانق الظبي الصغير وهما تمشيان في الغابة",
+      "caption": "أليس والظبي",
+      "source": null
+    },
+    {
+      "file": "illus-06.webp",
+      "alt": "أليس أمام تويدلدَم وتويدلدي الواقفين كتفًا إلى كتف",
+      "caption": "تويدلدَم وتويدلدي",
+      "source": null
+    },
+    {
+      "file": "illus-07.webp",
+      "alt": "الفظّ والنجّار على الشاطئ",
+      "caption": "الفظّ والنجّار",
+      "source": null
+    },
+    {
+      "file": "illus-08.webp",
+      "alt": "الملك الأحمر نائم ملتفًّا تحت شجرة",
+      "caption": "الملك الأحمر نائمًا",
+      "source": null
+    },
+    {
+      "file": "illus-09.webp",
+      "alt": "أليس تسوّي شال الملكة البيضاء",
+      "caption": "أليس والملكة البيضاء",
+      "source": null
+    },
+    {
+      "file": "illus-10.webp",
+      "alt": "أليس تحيك مع الخروف العجوز في المتجر",
+      "caption": "الخروف العجوز",
+      "source": null
+    },
+    {
+      "file": "illus-11.webp",
+      "alt": "همتي دمتي جالسًا على الجدار وأليس تقف أمامه",
+      "caption": "همتي دمتي",
+      "source": null
+    },
+    {
+      "file": "illus-12.webp",
+      "alt": "همتي دمتي يُنشد وقد قفز رجل صغير فوق كرسي قربه",
+      "caption": "همتي دمتي ينشد قصيدته",
+      "source": null
+    },
+    {
+      "file": "illus-13.webp",
+      "alt": "الأسد والوحيد القرن وأليس تحمل الكعكة",
+      "caption": "«أحيوان أنتِ أم نبات أم جماد؟»",
+      "source": null
+    },
+    {
+      "file": "illus-14.webp",
+      "alt": "أليس تختبئ خلف شجرة بينما يتقاتل الفارسان",
+      "caption": "الفارسان يتقاتلان",
+      "source": null
+    },
+    {
+      "file": "illus-15.webp",
+      "alt": "الفارس الأبيض على حصانه يتحدث إلى أليس",
+      "caption": "الفارس الأبيض",
+      "source": null
+    },
+    {
+      "file": "illus-16.webp",
+      "alt": "أليس تحمل التاج الذهبي في حجرها",
+      "caption": "التاج",
+      "source": null
+    },
+    {
+      "file": "illus-17.webp",
+      "alt": "الملكتان نائمتان على كتفي أليس",
+      "caption": "الملكتان النائمتان",
+      "source": null
+    },
+    {
+      "file": "illus-18.webp",
+      "alt": "ساق الخروف على طبق الوليمة تنحني لأليس",
+      "caption": "ساق الخروف",
+      "source": null
+    },
+    {
+      "file": "illus-19.webp",
+      "alt": "الملكة السوداء الصغيرة وأليس تمسك بها",
+      "caption": "الملكة الحمراء",
+      "source": null
+    },
+    {
+      "file": "illus-20.webp",
+      "alt": "أليس تحمل القطة البيضاء وهي تكلّمها",
+      "caption": "أليس وكيتي",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "de346cebb8ef20f2",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/12",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

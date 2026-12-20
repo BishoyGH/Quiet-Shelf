@@ -1,0 +1,51 @@
+{
+  "slug": "sleepy",
+  "kind": "story",
+  "title": "النعاس",
+  "original": "Sleepy",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1888",
+  "blurb": "خادمة في الثالثة عشرة تهزّ مهد طفل يصرخ ليلًا ونهارًا ولا تنام، حتى يتحوّل النعاس في رأسها إلى فكرة واحدة.",
+  "color": "#2f4a3d",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "النعاس",
+      "note": null,
+      "bodyHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "5abbed4741b9b30d",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13417",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

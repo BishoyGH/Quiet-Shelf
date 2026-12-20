@@ -1,0 +1,51 @@
+{
+  "slug": "a-daughter-of-albion",
+  "kind": "story",
+  "title": "ابنة ألبيون",
+  "original": "A Daughter of Albion",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "ملّاك فظّ يصطاد السمك مع مربية إنجليزية يشتمها بالروسية مطمئنًا إلى أنها لا تفهم.",
+  "color": "#2f5d62",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ابنة ألبيون",
+      "note": null,
+      "bodyHash": "ab57da21544ff2cdea7674381efb7489d92e4d5ac3a84ae20964491c5ec7795f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "69e21fe0372fdb50",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

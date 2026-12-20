@@ -1,0 +1,59 @@
+{
+  "slug": "poetry-and-the-gods",
+  "kind": "story",
+  "title": "الشعر والآلهة",
+  "original": "Poetry and the Gods",
+  "byline": "آنا هيلين كروفتس (وينيفريد ف. جاكسون) وهـ. ف. لافكرافت",
+  "bylineOriginal": "Anna Helen Crofts (Winifred V. Jackson) and H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "فتاة وحيدة تقرأ قصيدة حرّة في مجلة، فيحملها هرمس في الحلم إلى بارناسوس لتسمع الآلهة تعد بعودة بان.",
+  "color": "#4a4030",
+  "addedAt": "2026-12-17T06:47:40.000Z",
+  "authors": [
+    {
+      "author": "وينيفريد ف. جاكسون",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "أساطير",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشعر والآلهة",
+      "note": null,
+      "bodyHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "4e5eb4d2a8c50c3f",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_United_Amateur/September_1920/Poetry_and_the_Gods",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

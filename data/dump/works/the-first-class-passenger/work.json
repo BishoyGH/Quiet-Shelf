@@ -1,0 +1,51 @@
+{
+  "slug": "the-first-class-passenger",
+  "kind": "story",
+  "title": "مسافر الدرجة الأولى",
+  "original": "The First-Class Passenger",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "مهندس بنى عشرات الجسور يشكو لرفيق السفر أن أحدًا لا يعرف اسمه، بينما يعرف الناس كل مغنية ومحتال.",
+  "color": "#4e2e3e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مسافر الدرجة الأولى",
+      "note": null,
+      "bodyHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "1974f68afe1b679a",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

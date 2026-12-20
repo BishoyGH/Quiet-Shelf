@@ -1,0 +1,62 @@
+{
+  "slug": "the-shadow-over-innsmouth",
+  "kind": "story",
+  "title": "الظلّ فوق إنسماوث",
+  "original": "The Shadow over Innsmouth",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1936",
+  "blurb": "شاب يتعثر بميناء متداعٍ في نيو إنجلاند يخشاه الجميع، ويسمع من سكير عجوز حكاية صفقة قديمة مع ما تحت البحر، قبل أن يحاصره أهل المدينة في فندق.",
+  "color": "#2f4a4a",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الظلّ فوق إنسماوث",
+      "note": null,
+      "bodyHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم بارز بالحبر: مخلوقان برمائيان منحنيان قرب جدار حجري على اليسار، ورجل شبه عارٍ يخطو بين أوراق كثيفة على اليمين",
+      "caption": "«ذات ليلة، في حلم مرعب، التقيت اثنين من القدماء تحت البحر في قصر مضيء متعدد الشرفات تحيط به حدائق من مرجان غريب أجرب.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "27c3a530e940b427",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73181",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

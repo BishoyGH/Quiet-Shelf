@@ -1,0 +1,55 @@
+{
+  "slug": "the-very-old-folk",
+  "kind": "story",
+  "title": "القوم القدامى جدًّا",
+  "original": "The Very Old Folk",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "رسالة من روماني في أيبيريا عن اضطراب أهل التلال وأصواتٍ تُسمع في الليل. من رسائل الأحلام.",
+  "color": "#4a4a2f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "القوم القدامى جدًّا",
+      "note": null,
+      "bodyHash": "44a6d9d9bf95f7531b66a6dc2e18bc57b91f6bfe48c3d4f2f70aee2183f803b6",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a8b8e89346793b66",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Very_Old_Folk",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

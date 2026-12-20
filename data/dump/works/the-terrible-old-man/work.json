@@ -1,0 +1,51 @@
+{
+  "slug": "the-terrible-old-man",
+  "kind": "story",
+  "title": "الشيخ المرعب",
+  "original": "The Terrible Old Man",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "ثلاثة لصوص يقصدون عجوزًا وحيدًا في كينغزبورت يظنون أنه أضعف من أن يقاوم، ويكلّم قوارير فيها رقّاصات من الرصاص.",
+  "color": "#3a3f4a",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشيخ المرعب",
+      "note": "يصف الراوي اللصوص الثلاثة بأنهم من «سلالة أجنبية جديدة متنافرة» خارج «الدائرة المسحورة» لحياة نيو إنغلند وتقاليدها. هذا تعبير عن تعصّب الكاتب لأبناء بلده الأوائل ضد المهاجرين، لا عن رأي الموقع، ونُقل بمعناه.",
+      "bodyHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "55819c5ea0cd9674",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_8/Issue_2/The_Terrible_Old_Man",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

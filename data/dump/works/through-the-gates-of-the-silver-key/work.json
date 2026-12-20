@@ -1,0 +1,59 @@
+{
+  "slug": "through-the-gates-of-the-silver-key",
+  "kind": "story",
+  "title": "عبر بوابات المفتاح الفضي",
+  "original": "Through the Gates of the Silver Key",
+  "byline": "هـ. ف. لافكرافت وإ. هوفمان برايس",
+  "bylineOriginal": "H. P. Lovecraft and E. Hoffmann Price",
+  "year": "1934",
+  "blurb": "في بيت بنيو أورلينز يجتمع أربعة رجال لقسمة تركة راندولف كارتر المفقود، فيروي سوامي غريب كيف عبر كارتر بالمفتاح الفضي بوابات الزمن إلى الهاوية الأخيرة، وما صار إليه بعدها.",
+  "color": "#3a3f55",
+  "addedAt": "2026-12-16T20:47:58.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    },
+    {
+      "author": "إ. هوفمان برايس",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عبر بوابات المفتاح الفضي",
+      "note": "في القصة أوصاف عنصرية، منها وصف خادم أسود وتعليقات على أجناس وأعراق مختلفة، وهي من تعصّب المؤلفَين لا من رأي الموقع. نُقلت بمعناها كما هي.",
+      "bodyHash": "66a435eac4b6e68ed8ad83824c7fb1763d48cb6e06669f87f7defe3bcf73f365",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "e4da9acef9e44a48",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Through_the_Gates_of_the_Silver_Key_(unknown)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

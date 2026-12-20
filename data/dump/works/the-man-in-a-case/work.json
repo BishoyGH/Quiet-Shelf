@@ -1,0 +1,51 @@
+{
+  "slug": "the-man-in-a-case",
+  "kind": "story",
+  "title": "الرجل في الغلاف",
+  "original": "The Man in a Case",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "معلّم يونانية لا يخرج إلا بحذاء مطاطي ومظلّة، ويحكم بخوفه مدينة كاملة، ثم يكاد يتزوج. الأولى من ثلاث قصص يرويها صيّادان تحت المطر.",
+  "color": "#4a5560",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرجل في الغلاف",
+      "note": null,
+      "bodyHash": "3fedf9a4cbe6a214779d016437d584933760ed31aaaf1f783fce6b62f0499180",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "362f4637da7b7291",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

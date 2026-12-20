@@ -1,0 +1,59 @@
+{
+  "slug": "the-trap",
+  "kind": "story",
+  "title": "الفخّ",
+  "original": "The Trap",
+  "byline": "هنري س. وايتهيد وهـ. ف. لافكرافت",
+  "bylineOriginal": "Henry S. Whitehead and H. P. Lovecraft",
+  "year": "1932",
+  "blurb": "يختفي تلميذ في مدرسة داخلية بعد أن تلمس إصبعه مرآة عتيقة من كوبنهاغن، ويبدأ معلّمه يتلقى في أحلامه رسائل منه من وراء الزجاج.",
+  "color": "#2f3a3d",
+  "addedAt": "2026-12-16T20:46:14.000Z",
+  "authors": [
+    {
+      "author": "هنري س. وايتهيد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفخّ",
+      "note": "في القصة وصفٌ للعبدين الأسودين بعبارة «الزنوج»، على لسان الراوي وبمفردات عصره (1932)، وهو يعامل العبودية معاملة الأمر الواقع. نُقل بمعناه كما هو.",
+      "bodyHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "3129f48ac49df3d9",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73243",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

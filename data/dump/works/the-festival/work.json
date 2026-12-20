@@ -1,0 +1,55 @@
+{
+  "slug": "the-festival",
+  "kind": "story",
+  "title": "المهرجان",
+  "original": "The Festival",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "غريب يعود في عيد الميلاد إلى بلدة ساحلية عتيقة كان أجداده منها، فيتبع موكبًا صامتًا من المقنّعين إلى كنيسة، ثم إلى ما تحت الأرض.",
+  "color": "#3b4a3a",
+  "addedAt": "2026-12-09T07:25:26.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المهرجان",
+      "note": null,
+      "bodyHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "17fe29600cf02d72",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/68553",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

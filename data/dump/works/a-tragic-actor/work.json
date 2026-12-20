@@ -1,0 +1,51 @@
+{
+  "slug": "a-tragic-actor",
+  "kind": "story",
+  "title": "ممثل المآسي",
+  "original": "A Tragic Actor",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "ابنة مفوّض الشرطة تنبهر بممثل المآسي في أول زيارة لها إلى المسرح، فتفرّ مع الفرقة.",
+  "color": "#5a1f26",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ممثل المآسي",
+      "note": null,
+      "bodyHash": "ad40ba5559aee25b5c6a3c4c5359dd46501d0581121f6d1c909e418ad1218610",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fea0e49bef5fb2b0",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

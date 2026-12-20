@@ -1,0 +1,51 @@
+{
+  "slug": "what-men-live-by",
+  "kind": "story",
+  "title": "بماذا يحيا الناس",
+  "original": "Чем люди живы / What Men Live By",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1885",
+  "blurb": "إسكافيّ فقير يجد رجلًا عاريًا يتجمد إلى جانب مزار، فيؤويه ويعلّمه حرفته، ولا يبتسم الغريب طوال ست سنين إلا ثلاث مرات.",
+  "color": "#5c3f33",
+  "addedAt": "2026-12-19T08:36:21.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "بماذا يحيا الناس",
+      "note": null,
+      "bodyHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "c595b35b16e1c06b",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

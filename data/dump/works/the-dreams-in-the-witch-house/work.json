@@ -1,0 +1,55 @@
+{
+  "slug": "the-dreams-in-the-witch-house",
+  "kind": "story",
+  "title": "الأحلام في بيت الساحرة",
+  "original": "The Dreams in the Witch House",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1933",
+  "blurb": "طالب رياضيات في أركام يسكن حجرة ساحرة قديمة في عليّة ذات زوايا غريبة، فتأخذه أحلام الحمّى عبر أبعاد مجهولة إلى عجوز وكائن فروي صغير وليلة والبورغيس.",
+  "color": "#3b2a4a",
+  "addedAt": "2026-12-17T07:02:02.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الأحلام في بيت الساحرة",
+      "note": "تحمل القصة ألفاظ عصرها في وصف بعض الشخصيات، وقد أُبقي عليها كما وردت في الأصل.",
+      "bodyHash": "7cdc990effc954271dd331ff8c3a4d911f4e019a9a834b483fdedbf3fe285e4a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "eeeb38f2ffa17447",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Dreams_in_the_Witch-House",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

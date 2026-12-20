@@ -1,0 +1,62 @@
+{
+  "slug": "the-haunter-of-the-dark",
+  "kind": "story",
+  "title": "مطارد الظلام",
+  "original": "The Haunter of the Dark",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1936",
+  "blurb": "كاتب شاب في بروفيدنس يتسلل إلى كنيسة مهجورة على التل المقابل لنافذته، فيجد فيها حجرًا غريبًا وشيئًا لا يحتمل النور. ويوميات تنتهي في ليلة عاصفة.",
+  "color": "#2a2f3d",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مطارد الظلام",
+      "note": null,
+      "bodyHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم توضيحي من مجلة «ويرد تيلز»: رجل منحنٍ فوق هيكل عظمي جالس إلى جانب جدار متهدم في غرفة قاتمة، وخلفه نقوش وتماثيل غامضة.",
+      "caption": "«كان قد جاء إلى الصرح المهجور بحثًا عن سبق صحفي.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "ed85ebdcade53b14",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73233",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

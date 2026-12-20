@@ -1,0 +1,51 @@
+{
+  "slug": "a-dogs-tale",
+  "kind": "story",
+  "title": "حكاية كلبة",
+  "original": "A Dog's Tale",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1903",
+  "blurb": "كلبة تروي حياتها في بيت عالم أحبّها، وما جرى لها ولجروها بعد أن أنقذت طفله.",
+  "color": "#5a4030",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "حكاية كلبة",
+      "note": null,
+      "bodyHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "969c67b556e97a17",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/142",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

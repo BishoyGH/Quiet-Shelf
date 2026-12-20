@@ -1,0 +1,55 @@
+{
+  "slug": "nerves",
+  "kind": "story",
+  "title": "أعصاب",
+  "original": "Nerves",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "مهندس معماري يعود من سهرة عن الأرواح، فيعجز عن النوم وحده ويلوذ بغرفة المربية الألمانية.",
+  "color": "#1f2a38",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أعصاب",
+      "note": null,
+      "bodyHash": "b4d8d8f4925977eb3f956006b77fad5514f02479454a969fcf8e420086ce375a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6eefb8b03ff16280",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "jekyll-and-hyde",
+  "kind": "novel",
+  "title": "الدكتور جيكل والسيد هايد",
+  "original": "Strange Case of Dr Jekyll and Mr Hyde",
+  "byline": "روبرت لويس ستيفنسون",
+  "bylineOriginal": "Robert Louis Stevenson",
+  "year": "1886",
+  "blurb": "محامٍ هادئ يتتبّع صلة غامضة بين صديقه الطبيب الوجيه ورجل قصير بغيض يدوس الأطفال في ليالي لندن، فينتهي إلى سرّ مروّع في مختبر خلف باب مقفل.",
+  "color": "#3d3d5c",
+  "addedAt": "2026-12-08T14:27:15.000Z",
+  "authors": [
+    {
+      "author": "روبرت لويس ستيفنسون",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قصة الباب",
+      "note": null,
+      "bodyHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "البحث عن السيد هايد",
+      "note": null,
+      "bodyHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "كان الدكتور جيكل مطمئنًّا تمامًا",
+      "note": null,
+      "bodyHash": "e8f23e9e69eb125a65e6627e9c216831929e4697600614b6f97ab16b373faa1c",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "قضية مقتل كارو",
+      "note": null,
+      "bodyHash": "e79ef93c05985481daec852063725be61b128612895cf612a71476ecf98abeda",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "حادثة الرسالة",
+      "note": null,
+      "bodyHash": "7571fd922c9bb58d70206d4823b3fdcf6b910c1ac9515856d5ceaf4521516acd",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "حادثة الدكتور لانيون",
+      "note": null,
+      "bodyHash": "0ad15163a3c44877dedf65ac01fe9a9687ddc785e15559224825022de6bea311",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "حادثة النافذة",
+      "note": null,
+      "bodyHash": "9ccaeb4499a422bb8733df5ec0253191c0b382fa20348f3647b6e7e53b289d3b",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الليلة الأخيرة",
+      "note": null,
+      "bodyHash": "e001f002f7db7ae6adc610d96e5f052fef11199f5e841dc576e93666ca67235e",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "رواية الدكتور لانيون",
+      "note": null,
+      "bodyHash": "a5d7dceb7c6caac6164797e4de8155359401abd7b3085ce3247227137292924d",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "إفادة هنري جيكل الكاملة عن القضية",
+      "note": null,
+      "bodyHash": "049923692218a484e0787d13ce5f28bb150c807b4ba1db54ffef6dabb20e41fd",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6029e680686876f5",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/43",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

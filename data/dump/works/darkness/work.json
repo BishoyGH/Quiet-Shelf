@@ -1,0 +1,51 @@
+{
+  "slug": "darkness",
+  "kind": "story",
+  "title": "ظلام",
+  "original": "Darkness",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "فلاح شاب يطرق كل باب ليخلّص أخاه السجين، وكل من يلقاه يقول إن الأمر ليس من شأنه.",
+  "color": "#2b2b2b",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ظلام",
+      "note": null,
+      "bodyHash": "1a8a71b3b4c18cb72582e82aa705d8da100198aa2e880bd413ef139596b03a48",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "f30d185ff2b41dfd",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

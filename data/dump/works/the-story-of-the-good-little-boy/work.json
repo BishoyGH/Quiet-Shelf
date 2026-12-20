@@ -1,0 +1,51 @@
+{
+  "slug": "the-story-of-the-good-little-boy",
+  "kind": "story",
+  "title": "قصة الولد الصالح",
+  "original": "The Story of the Good Little Boy",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1870",
+  "blurb": "ولد يطمح إلى أن يكون بطلًا في كتب مدارس الأحد، لكن الأمور لا تجري معه كما تقول الكتب.",
+  "color": "#2f4a5a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قصة الولد الصالح",
+      "note": null,
+      "bodyHash": "ea141fca27dcb3312067bf14e40b067132690f06ce6a76013dcd071289b7c9d3",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "168e60b150392c10",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/3189",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "pickmans-model",
+  "kind": "story",
+  "title": "نموذج بيكمان",
+  "original": "Pickman's Model",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "رجل مرتعب يروي لصديقه لماذا هجر ريتشارد بيكمان، أعظم رسّام للرعب في بوسطن، بعد أن رأى مرسمه السري في قبو عتيق في الطرف الشمالي وما وجده في جيبه صباح اليوم التالي.",
+  "color": "#4a2e2e",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نموذج بيكمان",
+      "note": "في القصة لفظ مهين للمهاجرين الإيطاليين على لسان شخصية الرسام، نُقل بما يقابله في العربية (الطليان).",
+      "bodyHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "«كان قد رسم كائنًا وحشيًا على تلك اللوحة المروّعة.» رسم توضيحي من مجلة «ويرد تيلز».",
+      "caption": "«كان قد رسم كائنًا وحشيًا على تلك اللوحة المروّعة.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "0a1c25847d252af7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79401",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

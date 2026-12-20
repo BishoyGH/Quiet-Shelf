@@ -1,0 +1,143 @@
+{
+  "slug": "the-king-in-yellow",
+  "kind": "collection",
+  "title": "الملك في الأصفر",
+  "original": "The King in Yellow",
+  "byline": "روبرت و. تشامبرز",
+  "bylineOriginal": "Robert W. Chambers",
+  "year": "1895",
+  "blurb": "مسرحية ملعونة تدفع كل من يقرؤها إلى الجنون، وعلامة صفراء تطارد فنانين وجنودًا وعشّاقًا في باريس ونيويورك، وعشر حكايات تتسلّل منها مدينة كاركوزا وكتلة الظلّ التي تقف خلفها.",
+  "color": "#8a6d1f",
+  "addedAt": "2026-12-08T20:52:58.000Z",
+  "authors": [
+    {
+      "author": "روبرت و. تشامبرز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    },
+    {
+      "genre": "خيال",
+      "position": 2
+    },
+    {
+      "genre": "رومانسي",
+      "position": 3
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الإهداء وأغنية كاسيلدا",
+      "note": null,
+      "bodyHash": "9ffc5eafc842f946b98a7deb46ea90a23f78f03d6b8d30893c8142de225ec2d1",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "مصلح السمعات",
+      "note": "تنبيه: يتخيّل الراوي في مطلع هذه القصة أمريكا سنة 1920 بوصفها «مزدهرة»، ويورد من «إنجازاتها» استبعاد اليهود وإنشاء دولة منفصلة للزنوج. وهذا من عقلية العصر ومن هذيان راوٍ مختلّ، ولا يمثّل رأي هذه الترجمة. وقد أُبقي كما ورد في الأصل.",
+      "bodyHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "القناع",
+      "note": null,
+      "bodyHash": "597b5b2b39f69a127a71ecc5980374c8c7f71dded6837f340050f4718fb4c4a1",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "في ساحة التنين",
+      "note": null,
+      "bodyHash": "b49f8f4de613255b44545ee71f4fd9d654616b81f7801c58648a696f306a03e4",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "العلامة الصفراء",
+      "note": null,
+      "bodyHash": "b88a1d0b1ea4ce5f6a2e39fb5f78b45edf88f3fcfb303ee449696551f16bdc72",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الآنسة إيس",
+      "note": null,
+      "bodyHash": "c72bae22823d72815ecdbea8eff9ea5101993c663e8b84a9901cb0bcefa7e9ae",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "فردوس الأنبياء",
+      "note": null,
+      "bodyHash": "e8580e794bb0d30ea09fc8a166b685fa34fd064e8bf358162f19ed1c608326db",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "شارع الرياح الأربع",
+      "note": null,
+      "bodyHash": "e55a9e9294f820c7d092a8e5b7fced47060e88b58cb86ec3ea757818ff6b51d1",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "شارع القذيفة الأولى",
+      "note": "تنبيه: تدور القصة في حصار باريس سنة 1870، وفيها مشاهد حرب وجوع ومعاملة قاسية لبعض الشخصيات (مثل هارتمان) وصفًا لا إقرارًا.",
+      "bodyHash": "93b7c8e96c5f2fcf82f3de201ff934a17cb566c895d97e9f3400c36ddb27644e",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "شارع سيدتنا الحقول",
+      "note": null,
+      "bodyHash": "1fac36ec9823d0192b05da6f6ce468da0c55f704c20098b36d82d336930fa6c9",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "شارع بارّيه",
+      "note": null,
+      "bodyHash": "ddd662f3ac64d5f1c9d6f29f70f063b934895b93c6c5b61b0f6818c386478b5f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "818b499d8aa2f716",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8492",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

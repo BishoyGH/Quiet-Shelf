@@ -1,0 +1,51 @@
+{
+  "slug": "how-much-land-does-a-man-need",
+  "kind": "story",
+  "title": "كم من الأرض يحتاج الإنسان؟",
+  "original": "Много ли человеку земли нужно / How Much Land Does a Man Need?",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1886",
+  "blurb": "فلاح يقول إنه لو ملك أرضًا وافرة لما خشي الشيطان نفسه، فيظلّ يطلب أرضًا أوسع حتى يعرض عليه البشكير في السهوب كل ما يطوف به في يوم واحد.",
+  "color": "#6b5a2e",
+  "addedAt": "2026-12-16T21:18:57.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كم من الأرض يحتاج الإنسان؟",
+      "note": null,
+      "bodyHash": "20d0c69770b87b45ac19a1c76568affce0cb2e2cf8dd5be0d1927c9f5f81190a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "4edc29519e3ba5e2",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "the-grasshopper",
+  "kind": "story",
+  "title": "اليعسوب",
+  "original": "The Grasshopper",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1892",
+  "blurb": "أولغا تحيط نفسها بالمشاهير وتتزوج طبيبًا بسيطًا تراه عاديًّا، وتخونه مع رسّام، ولا تدرك من كان زوجها إلا حين يحتضر.",
+  "color": "#4f6048",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "اليعسوب",
+      "note": null,
+      "bodyHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fc2907ff11d27601",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

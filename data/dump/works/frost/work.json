@@ -1,0 +1,51 @@
+{
+  "slug": "frost",
+  "kind": "story",
+  "title": "الصقيع",
+  "original": "Frost",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "في مهرجان على النهر المتجمد يشكو رئيس البلدية العجوز من البرد، ويتذكر طفولة كان الصقيع فيها عذابًا.",
+  "color": "#5d7f95",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الصقيع",
+      "note": null,
+      "bodyHash": "a6453d3bfe1d13f080d8a2fcafb8b50064bedbcef9fdbe3a28fd621386f42f0a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "207ee0b50768586d",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

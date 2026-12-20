@@ -1,0 +1,51 @@
+{
+  "slug": "old-bugs",
+  "kind": "story",
+  "title": "العجوز بَغز",
+  "original": "Old Bugs",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1959",
+  "blurb": "حكاية ساخرة قصيرة عن حانة، وسكير عجوز، وبكاء مرتجل.",
+  "color": "#4a3a2f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "العجوز بَغز",
+      "note": null,
+      "bodyHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "2154f86de0bfd487",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.hplovecraft.com/writings/texts/fiction/ob.aspx",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

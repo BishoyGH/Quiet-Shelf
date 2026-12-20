@@ -1,0 +1,215 @@
+{
+  "slug": "dorian-gray",
+  "kind": "novel",
+  "title": "صورة دوريان غراي",
+  "original": "The Picture of Dorian Gray",
+  "byline": "أوسكار وايلد",
+  "bylineOriginal": "Oscar Wilde",
+  "year": "1891",
+  "blurb": "شابٌّ فائق الجمال يتمنّى أن تهرم صورته بدلًا منه، فيتحقّق ما تمنّى، وفي الظلّ يبدأ وجه اللوحة يحمل كلّ ما يرتكبه صاحبها.",
+  "color": "#7a3b4a",
+  "addedAt": "2026-12-08T17:30:41.000Z",
+  "authors": [
+    {
+      "author": "أوسكار وايلد",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "قوطي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المقدمة",
+      "note": null,
+      "bodyHash": "3d6a68dea52757f5b8288f58dd44730dcb8c4a3a86a4ca671b92518240aaf9ce",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول",
+      "note": null,
+      "bodyHash": "771199d8c3057412dbc26198b851d519d8f15536d4a5d5b3ac9a2160e7166af3",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني",
+      "note": null,
+      "bodyHash": "857dcdca3988e97a561e1c56eb73c6f7ae0bf067d3b6db264a429a6e43126b8c",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث",
+      "note": "«البضائع الجافة» (dry goods) في الإنجليزية هي الأقمشة والمنسوجات. وجواب اللورد هنري «الروايات الأمريكية» نكتة تجعل تلك الروايات هي البضاعة الجافة، فحارت الدوقة.",
+      "bodyHash": "75ae2c9727b6a4618ab11aa61ef77002aa3d1e6290ebc7b033383b2bb74ecd39",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع",
+      "note": "تنبيه: يصف الراوي في هذا الفصل وفي الفصول التالية مدير المسرح بعبارات نمطية معادية لليهود، وهي من لغة عصر المؤلف وتحيّزاته ولا تمثّل رأي هذه الترجمة؛ وقد أُبقيت كما وردت في الأصل.",
+      "bodyHash": "dd24e73850770ecd493aafe933b9ce2ae3e8bfc39b3326466c070f07fb7380ac",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس",
+      "note": "تنبيه: ما زال مدير المسرح، السيد إيزاكس، يُذكر في هذا الفصل بعبارات نمطية من تحيّزات عصر المؤلف؛ وهي لا تمثّل رأي هذه الترجمة، وقد أُبقيت كما وردت في الأصل.",
+      "bodyHash": "aed18c67c78c8477584e6db60cc7b5a28e2640c33d65fb12ac529a5690f72868",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السادس",
+      "note": null,
+      "bodyHash": "db78c4641ff949faaaa1d2c652d564f3db34fadaec471400c8ba1af3b073698f",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل السابع",
+      "note": "تنبيه: يوصف مدير المسرح في هذا الفصل أيضًا بصفات نمطية معادية لليهود، وهي من لغة عصر المؤلف وتحيّزاته ولا تمثّل رأي هذه الترجمة، وقد أُبقيت كما وردت في الأصل. ومقتطفات «روميو وجولييت» ترجمتها هنا ترجمة حرة لخدمة السياق.",
+      "bodyHash": "b22389ae7566a9ec193d7eaaefb38a2660b1a0831bd5987f6bb0f60a6e5d3bbf",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الثامن",
+      "note": null,
+      "bodyHash": "c5385a023447f6043229290e094786c50747df84348f762e0f24d9ccde824617",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل التاسع",
+      "note": null,
+      "bodyHash": "6b11a726e29d52077fb0c78a1fa1178e383b36c2a50bbcf6c7ff601546df724d",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل العاشر",
+      "note": null,
+      "bodyHash": "37900335dd651b35b1d442bf5f52c20978f562ecbf6c9482f27a3da76f428682",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الحادي عشر",
+      "note": null,
+      "bodyHash": "03f64c0c66f643a66711e102f0b20e0b7ae4a83be17150e4c4ebd51f4b4e5c16",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل الثاني عشر",
+      "note": null,
+      "bodyHash": "50b60b1d531a69a6407284da195e84afedb20e197877b6be5f8aa3fdad4c048e",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل الثالث عشر",
+      "note": null,
+      "bodyHash": "f64e3300e6e54857fac0f20c0a246dfa1bc585822844978d432832c945cf315a",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الرابع عشر",
+      "note": "أبقى المترجم الأبيات الفرنسية لثيوفيل غوتييه بلغتها الأصلية كما أوردها وايلد، وقد وردت في ديوانه «المينا والكاميو» (Émaux et Camées).",
+      "bodyHash": "689e7372fdb4a0ef494f6772469bf8ca6478a5d5de50a46270501b71500020a8",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الخامس عشر",
+      "note": "في حديث الليدي ناربورو عبارة إنجليزية معروفة هي «رمي القبعة فوق الطواحين»، ومعناها التحرّر من القيود والتصرّف دون اكتراث. وقد أبقى المترجم الصورة وأضاف إليها ما يوضّحها. أما العبارات الفرنسية المتبادلة في العشاء (trop de zêle، fin de siècle، fin du globe) فهي ألعاب لفظية، وقد أُبقيت بلغتها الأصلية مع ما يكفي من السياق لفهمها.",
+      "bodyHash": "aae2dece7f1ed128bcba40e963b55724240ee5d3aa45353f436d1b4ebebffbd2",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل السادس عشر",
+      "note": null,
+      "bodyHash": "6f3a4e0b13a23c5a4b9d388ca7013eaa47a8128c24c3cf4b0cc322b4b1d551c8",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل السابع عشر",
+      "note": "هذا الفصل حواريّ وقائم على المفارقات اللفظية. من الإشارات الواردة فيه: «تارتوف» بطل مسرحية موليير عن الرجل المنافق، وعبارة «الفرثيّ» أي رميةُ الفرثيين الذين كانوا يطلقون سهامهم وهم يتراجعون، و«الند يلاقي الند» أي الإغريقيّ يلاقي الإغريقيّ، وهي عبارة إنجليزية عن التقاء خصمين متكافئين.",
+      "bodyHash": "1f9785c9a857bfafe744b001976f50316692cf5324000ffbfbbe0094041a8b6a",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل الثامن عشر",
+      "note": "«أوراق الفراولة» رمز تاج الدوقية في بريطانيا، إذ يزيّن إكليلُ الدوق بأوراق الفراولة. أما «الزرّ الذي على السيف» فهو الكرة الصغيرة التي توضع على رأس سيف المبارزة التدريبي لتمنع الجرح، والعبارة هنا تلميح إلى لعبة الغزل المأمونة.",
+      "bodyHash": "4d1273ec8f89d27657e3053cc7ed48c519a524f0b65abb250e2026ed257f7576",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل التاسع عشر",
+      "note": "في هذا الفصل يستشهد اللورد هنري ودوريان بمصادر أدبية: فبيرديتا وفلوريزل من «حكاية الشتاء» لشكسبير، وأوفيليا من «هاملت»، أما السطران اللذان ينسبهما دوريان إلى «هاملت» فهما، في ما يبدو، من نظم وايلد نفسه. والسؤال الذي يطرحه اللورد هنري عن «ربح العالم كله وخسارة النفس» مأخوذ من الإنجيل (متى 16: 26)، وقد أوردته الترجمة بصيغة الكتاب المقدس العربي المألوفة.",
+      "bodyHash": "ac107b5b13874967930611129656c00d1f8e323d02f392755fe0a11be1ca7ca7",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل العشرون",
+      "note": null,
+      "bodyHash": "890b2dd39f0490501432987ef0cc19fda4f79c222fda0ad83e19ae395def773c",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "eead91209910dc4f",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/174",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

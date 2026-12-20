@@ -1,0 +1,80 @@
+{
+  "slug": "the-case-of-charles-dexter-ward",
+  "kind": "story",
+  "title": "قضية تشارلز ديكستر وورد",
+  "original": "The Case of Charles Dexter Ward",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1941",
+  "blurb": "شاب من بروفيدنس ينقّب في ماضي جدٍّ أكبر ساحر، فيتغيّر عقله وجسده، ويكتشف طبيبه العائلي ما دُفن تحت المزرعة وما استُدعي من القبور.",
+  "color": "#4a3a30",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قضية تشارلز ديكستر وورد",
+      "note": null,
+      "bodyHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم بالحبر لرجال بقبعات مثلثة ومعاطف داكنة يقفون بين شواهد القبور وحول قبر مفتوح في ضباب كثيف.",
+      "caption": "«وجدوا القبر خاليًا، تمامًا كما توقعوا.»",
+      "source": null
+    },
+    {
+      "file": "illus-02.webp",
+      "alt": "رسم أسود وأبيض لامرأة ممددة على سرير وذراعاها ممدودتان ورأسها مائل إلى الخلف، وستائر النافذة تتطاير مع الريح.",
+      "caption": "«شملت حالات مصّ الدماء هذه ضحايا من كل عمر ونوع.»",
+      "source": null
+    },
+    {
+      "file": "illus-03.webp",
+      "alt": "رمزان قبّاليان متوازيان، رأس التنين وذنب التنين، تحت كل منهما سطور الصيغة بحروف لاتينية.",
+      "caption": "الصيغتان المتوازيتان: رأس التنين وذنب التنين.",
+      "source": null
+    },
+    {
+      "file": "illus-04.webp",
+      "alt": "ثلاثة أسطر بخط يدٍ قديم مدبَّب من الحروف الصغيرة، هي نص الرسالة الغامضة.",
+      "caption": "«الحروف الصغيرة المدبّبة التي كُتبت بها الرسالة.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "775837cb95b155a7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73547",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

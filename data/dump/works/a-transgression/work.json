@@ -1,0 +1,51 @@
+{
+  "slug": "a-transgression",
+  "kind": "story",
+  "title": "الخطيئة",
+  "original": "A Transgression",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "موظف يجد على عتبة بيته رضيعًا، فيحسبه ابن خادمته السابقة، ويطوف به في الليل ممزقًا بين الفضيحة وضميره.",
+  "color": "#1f3d3d",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الخطيئة",
+      "note": null,
+      "bodyHash": "e4324786b13a1447d4b7a15f6d60162ff7f424eaaf7b57c965d38cd9cd8f0314",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "77ed13b35d1624ec",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

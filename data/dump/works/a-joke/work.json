@@ -1,0 +1,51 @@
+{
+  "slug": "a-joke",
+  "kind": "story",
+  "title": "مزحة",
+  "original": "A Joke",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "على منحدر جليدي يهمس شاب لفتاة خائفة بكلمة حب تحملها الريح، فلا تدري أسمعتها منه أم من الريح.",
+  "color": "#3d5a73",
+  "addedAt": "2026-12-19T08:35:32.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مزحة",
+      "note": null,
+      "bodyHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b85386da511669b2",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

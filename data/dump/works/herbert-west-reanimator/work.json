@@ -1,0 +1,55 @@
+{
+  "slug": "herbert-west-reanimator",
+  "kind": "story",
+  "title": "هربرت ويست، مُعيد الحياة",
+  "original": "Herbert West—Reanimator",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1922",
+  "blurb": "طالب طب في جامعة ميسكاتونيك يكرّس حياته لإحياء الموتى، ويجرّ رفيقه المرتعب من القبور إلى ساحات الحرب العظمى.",
+  "color": "#2e3b34",
+  "addedAt": "2026-12-17T07:00:27.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "هربرت ويست، مُعيد الحياة",
+      "note": "في القصة لفظ مهين للسود (على لسان الراوي)، ونُقل بما يقابله في العربية (الزنوج). وهي تعبّر عن زمن المؤلف لا عن رأي الموقع.",
+      "bodyHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ad43266f9a81c983",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Herbert_West:_Reanimator",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

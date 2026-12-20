@@ -1,0 +1,55 @@
+{
+  "slug": "hypnos",
+  "kind": "story",
+  "title": "هيبنوس",
+  "original": "Hypnos",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1923",
+  "blurb": "نحّات يلتقي رجلًا غامضًا في محطة قطار، فيغوصان معًا بالعقاقير في أحلام ما وراء الأحلام، حتى يجتازا حاجزًا لا يُجتاز ويطاردهما شيء في السماء.",
+  "color": "#3a2f4a",
+  "addedAt": "2026-12-17T06:37:36.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "هيبنوس",
+      "note": null,
+      "bodyHash": "03c7805b28b5d2d6bd954794679ceb33158992c191c7878af2e784d1aa45aeba",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "f06e18ae629b7476",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.hplovecraft.com/writings/texts/fiction/hy.aspx",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

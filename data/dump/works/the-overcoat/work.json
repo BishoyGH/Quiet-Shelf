@@ -1,0 +1,55 @@
+{
+  "slug": "the-overcoat",
+  "kind": "story",
+  "title": "المعطف",
+  "original": "The Overcoat (The Mantle)",
+  "byline": "نيقولاي غوغول",
+  "bylineOriginal": "Nikolai Gogol",
+  "year": "1842",
+  "blurb": "موظف نسّاخ فقير في سان بطرسبرغ يدّخر كوبيكًا فوق كوبيك ليشتري معطفًا جديدًا، فيصير المعطف كل دنياه، ثم يضيع منه في ليلة واحدة.",
+  "color": "#4a5560",
+  "addedAt": "2026-12-16T20:48:17.000Z",
+  "authors": [
+    {
+      "author": "نيقولاي غوغول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المعطف",
+      "note": null,
+      "bodyHash": "34958034729a5ff9be957bb9e8c57ff767c425f7eb3b587d9c15a29f295e1ac5",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a0f58d7dd26ec7c5",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/36238",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

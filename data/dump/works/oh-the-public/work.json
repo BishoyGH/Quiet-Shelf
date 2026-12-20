@@ -1,0 +1,51 @@
+{
+  "slug": "oh-the-public",
+  "kind": "story",
+  "title": "يا لهذا الجمهور!",
+  "original": "Oh! The Public",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "رئيس محصّلي التذاكر يعزم على أداء واجبه بأمانة، فيوقظ راكبًا مريضًا المرة تلو المرة.",
+  "color": "#23405e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "يا لهذا الجمهور!",
+      "note": null,
+      "bodyHash": "263f5211e44ff5a477c8aa87cfbfe2c6a46ec3a6d6d72d2ad85b7b1e4099d7c8",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6bda13450027faeb",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

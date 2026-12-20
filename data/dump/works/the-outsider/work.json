@@ -1,0 +1,55 @@
+{
+  "slug": "the-outsider",
+  "kind": "story",
+  "title": "الغريب",
+  "original": "The Outsider",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1926",
+  "blurb": "كائن عاش وحيدًا في قلعة مظلمة بين كتب عتيقة، يتسلّق برجها المهدّم ليرى النور، فيجد عالمًا لا يشبه ما ظنّه، ومرحًا ينقلب إلى ذعر حين يدخل عليه.",
+  "color": "#3a3a44",
+  "addedAt": "2026-12-09T11:21:32.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الغريب",
+      "note": null,
+      "bodyHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "9af3e7368fb53495",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_7/Issue_4/The_Outsider",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "the-schoolmistress",
+  "kind": "story",
+  "title": "المعلّمة",
+  "original": "The Schoolmistress",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1897",
+  "blurb": "في طريق موحل من المدينة إلى قريتها تتخيل معلّمة أنهكها ثلاثة عشر عامًا من التعليم حياةً أخرى، حتى يمرّ قطار ويعيد إليها وجه أمها لحظة واحدة.",
+  "color": "#56604f",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المعلّمة",
+      "note": null,
+      "bodyHash": "bf2d74041cc926a7114b4a9565db0c898bada600bab2bca530fc6626aeac553c",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "bad7720a6fd2e99f",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

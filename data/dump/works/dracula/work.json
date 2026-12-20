@@ -1,0 +1,263 @@
+{
+  "slug": "dracula",
+  "kind": "novel",
+  "title": "دراكولا",
+  "original": "Dracula",
+  "byline": "برام ستوكر",
+  "bylineOriginal": "Bram Stoker",
+  "year": "1897",
+  "blurb": "محامٍ إنجليزي شاب يسافر إلى قلعة في جبال الكاربات ليتم صفقة عقارية، فيجد نفسه في قبضة كونت غامض. رواية رسائل ويوميات من أشهر روايات الرعب.",
+  "color": "#5a2a30",
+  "addedAt": "2026-12-08T10:18:42.000Z",
+  "authors": [
+    {
+      "author": "برام ستوكر",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفصل الأول: يوميات جوناثان هاركر",
+      "note": null,
+      "bodyHash": "4d169d6fa989ab6741fe99a89940baf23737415b47777dddd9d9884ad5420ee4",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الثاني: يوميات جوناثان هاركر (تابع)",
+      "note": null,
+      "bodyHash": "2c6205452e5e86329189244e8121bcf2bad2c2839f17c2ce2aec3f9c37628af4",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثالث: يوميات جوناثان هاركر (تابع)",
+      "note": null,
+      "bodyHash": "92a28fd3d60db2b05416abeae01b8ea715aa838b80cc70898a5bd85418edfadf",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الرابع: يوميات جوناثان هاركر (تابع)",
+      "note": "يصف هذا الفصل جماعة الغجر (السزغاني) بصور نمطية تعبّر عن نظرة زمن المؤلف، وقد نُقلت كما هي.",
+      "bodyHash": "ac2b6cdf6f181e7d04f57020cecdb391e1a7cb71658cff306fdb63ee1222bd3c",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الخامس: رسائل لوسي ومينا",
+      "note": "في إحدى رسائل لوسي إشارة عابرة إلى «رجل أسود» (عطيل) بعبارة تعكس نظرة زمن المؤلف، وقد نُقلت كما هي.",
+      "bodyHash": "e711542daa2b8ff86933379c82b442ab0cb7dcf71345200e678e8ffc3adb5c0a",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل السادس: يوميات مينا موراي",
+      "note": null,
+      "bodyHash": "0bf1fc189383d008a9375f7f2d9d30e37a1113d3340ed9bd1ca69a31eea421fd",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السابع: قصاصة من «الدايلي غراف»، 8 أغسطس",
+      "note": null,
+      "bodyHash": "6dc4c4b2de182fffdb4b60d4d6db25ab0edf939f05612fe249f4aa374e01aae5",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الثامن: يوميات مينا موراي",
+      "note": null,
+      "bodyHash": "73b9376f498b0b091dbafbd33273cf2e4f0bf81d024e8bd940af4994f67ced99",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل التاسع: يوميات مينا موراي",
+      "note": null,
+      "bodyHash": "e3ea3af9016932070ac23d4e63a4ed70fd8cc79429d1f0ae3cd912969826f5d2",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل العاشر: يوميات مينا موراي",
+      "note": null,
+      "bodyHash": "350d02e505c94fd40b49f427a354efa832ec6452c33e048722c31008a2cf77f2",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل 11: يوميات لوسي ويستنرا",
+      "note": null,
+      "bodyHash": "cd7ff41eb75adff931fe2bb6ca2f8467e1fb8e13873d72a73ad222fff2738762",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل 12: يوميات الدكتور سيوارد",
+      "note": null,
+      "bodyHash": "77e73cbd5b560d0fd17fd251961413aef67afdfc42630bbc740d97e204d3335a",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل 13: يوميات الدكتور سيوارد (تابع)",
+      "note": "في نهاية الفصل يقول الأطفال «السيدة الدميلة»، وهي نطق طفولي محرَّف لعبارة «السيدة الجميلة» (في الأصل الإنجليزي «bloofer lady» بدل «beautiful lady»).",
+      "bodyHash": "44a2e06cbf7ebdb25b780b19286e40fa8ea3956199c68b4b8353b6874cbac60c",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل 14: يوميات مينا هاركر",
+      "note": null,
+      "bodyHash": "a02da4c6d47a0c33024cbc659ff5155ca2de5b17743e6577ef0ea531365dfb9f",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل 15: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "bodyHash": "55302939ee8b3689d8ce4981b46b271397555596441681f253c5b26b8d8d69ec",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل 16: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "bodyHash": "14e28dd66a52868b5952b715977378cd802883c83bdf53f0366ef4ecde5dcc9a",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل 17: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "bodyHash": "ed61f405afd8558dbe2a94f7c88dcf02c7926717ae1f07890a53f1d4f3e1906e",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل 18: يوميات الدكتور سيوارد",
+      "note": null,
+      "bodyHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل 19: يوميات جوناثان هاركر",
+      "note": null,
+      "bodyHash": "9f585c2b80c280010c613d24fa72a15b8a894acb75279d41123687277607d047",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل 20: يوميات جوناثان هاركر",
+      "note": "في هذا الفصل رسالة كُتبت بإملاء عامّي خاطئ يوحي بضعف تعليم كاتبها (مثل «الدبتي» بدل «النائب»، و«كوركرن» بدل «كوركوران»). حاولنا في الترجمة أن نحاكي هذا الخطأ الإملائي حيث يقوم عليه معنى الحوار.",
+      "bodyHash": "3fecb5e5a6e1e45e37c554f474b4df403764c26e4ce1e9a8e0ddc3ee3601c355",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل 21: يوميات الدكتور سيوارد",
+      "note": null,
+      "bodyHash": "726dd086952afc5641fac9970a83e808d3f603325e44153ba3eaaba03035c9fa",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل 22: يوميات جوناثان هاركر",
+      "note": null,
+      "bodyHash": "eff067601f0717a062caca322dae6c3fde89b0742a19b4b58d7a1ad854b7b21c",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل 23: يوميات الدكتور سيوارد",
+      "note": null,
+      "bodyHash": "99e284b9663b5856dd148221ae5663cf53ee4e6128ec0f417fcd8906274c6612",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل 24: يوميات الدكتور سيوارد الفونوغرافية بصوت فان هيلسينغ",
+      "note": "في كلام العمّال والربّان في هذا الفصل «الدم» و«الزهرة» تحوير لشتيمتين إنكليزيتين عامّيتين (bloody وbloomin')، وقد أبقيناهما كما وردتا لتبقى نكتة الرواية.",
+      "bodyHash": "e4556b136ad1d5bf8bfa70ed06a60a28476d31a83c5c4d139cdae669e7f097c5",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل 25: يوميات الدكتور سيوارد",
+      "note": null,
+      "bodyHash": "28754506e376149bfa9f0e41154aa7c00c3037359c0b4d459def228c178bb106",
+      "draftSession": null
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل 26: يوميات الدكتور سيوارد",
+      "note": "في هذا الفصل يتكلّم الربّان دونلسون بلهجة اسكتلندية ثقيلة في الأصل، ونقلنا كلامه بعربية فصيحة بسيطة. وفيه أيضًا وصف للتاجر هيلدسهايم بصورة نمطية معادية لليهود، وهي من تحيّزات الكاتب وعصره، نقلناها كما وردت دون موافقة عليها.",
+      "bodyHash": "19d680f3da5f54c2f7055db7fb11d0a193c292d9908cc5e67698e471e2990f7c",
+      "draftSession": null
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل 27: يوميات مينا هاركر",
+      "note": null,
+      "bodyHash": "fce2fa2f429028cd467a7b0ada1e728ed0ee26a8f814a3bd215c092c4df9f8d3",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8b873b09f8c9ea40",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/345",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}
