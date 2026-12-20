@@ -15,7 +15,8 @@
     "lint": "biome check",
     "test": "bun test",
     "check": "bun run typecheck && bun run lint && bun run test",
-    "prepare": "lefthook install"
+    "prepare": "lefthook install",
+    "check:links": "bun scripts/check-links.ts"
   },
   "dependencies": {
     "astro": "^7.4.14"
