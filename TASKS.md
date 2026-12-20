@@ -181,7 +181,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 ## P1 Tooling base
 
-- [ ] **P1.1 Switch to Bun.** Add `bun.lock` and `packageManager`; remove `package-lock.json`, `.nvmrc` and the `engines.node` entry; convert `scripts/*.mjs` to TypeScript; set the Cloudflare build command to Bun; update `CLAUDE.md` and `README.md`.
+- [x] **P1.1 Switch to Bun.** Add `bun.lock` and `packageManager`; remove `package-lock.json`, `.nvmrc` and the `engines.node` entry; convert `scripts/*.mjs` to TypeScript; set the Cloudflare build command to Bun; update `CLAUDE.md` and `README.md`.
   - Needs: nothing
   - Done when: `bun install` and `bun run build` work on a clean clone, and the built HTML is identical to the npm build.
 - [ ] **P1.2 Types, formatting and tests.** Add `astro check`, Biome for TypeScript, JavaScript, JSON and CSS, and `bun test`. Formatting must not touch translation text.
