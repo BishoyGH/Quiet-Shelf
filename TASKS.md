@@ -212,7 +212,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P2.4 Database commands.** Add `db:generate`, `db:migrate`, `db:reset` (delete, migrate, restore from the dump), `db:studio` and `db:check` (integrity, foreign keys, hashes).
   - Needs: P2.3
   - Done when: a new clone reaches a working database in Studio with one documented command.
-- [ ] **P2.5 Editing commands.** `qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`. Each write is one transaction and updates the hash.
+- [x] **P2.5 Editing commands.** `qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`. Each write is one transaction and updates the hash.
   - Needs: P2.3
   - Done when: every command has a test, including Arabic text piped in on Windows.
 - [ ] **P2.6 Comparison page.** A development-only page, `/dev/compare/<slug>/<n>/`, shows Arabic, original and relay side by side by paragraph, with findings and check results.

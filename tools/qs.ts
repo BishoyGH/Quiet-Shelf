@@ -2,6 +2,9 @@
 import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
+import { chapter } from './commands/chapter';
+import { glossary } from './commands/glossary';
+import { work } from './commands/work';
 import { difference, dump, restore } from './db/dump';
 
 import { DB, DUMP } from './db/paths';
@@ -9,9 +12,23 @@ import { DB, DUMP } from './db/paths';
 const USAGE = `Usage: bun run qs <command>
   dump [--check] [--if-present]   write the database to ${DUMP}/, or only compare the two
   restore [--force]               rebuild the database from ${DUMP}/
-Options for every command: --db <file> (default ${DB}), --dir <folder> (default ${DUMP})`;
+  work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
+                                  --color [--author]... [--genre]... [--source --source-role --source-language]
+  chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
+  glossary find <text> | add      [--english --arabic --original-form --notes --work]
+Options for every command: --db <file> (default ${DB}); dump and restore also take
+ --dir <folder> (default ${DUMP})`;
+
+const COMMANDS: Record<string, (argv: string[]) => string> = { work, chapter, glossary };
 
 function main(argv: string[]) {
+  const run = COMMANDS[argv[0] ?? ''];
+  if (run) {
+    const out = run(argv.slice(1));
+    // A chapter comes out exactly as stored, so that get and put round-trip.
+    process.stdout.write(argv[0] === 'chapter' && argv[1] === 'get' ? out : `${out}\n`);
+    return;
+  }
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,

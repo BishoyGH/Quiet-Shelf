@@ -1,0 +1,149 @@
+// qs work add|set|show
+import { parseArgs } from 'node:util';
+import { and, eq } from 'drizzle-orm';
+import { GENRES, WORK_KINDS, type WorkKind } from '../../src/data/site';
+import type { Db } from '../../src/db/client';
+import * as s from '../../src/db/schema';
+import { assertArabic, assertReadable, dbOption, requireWork, withDb } from './shared';
+
+// Option name → column, all required by `add`.
+const FIELDS = {
+  kind: 'kind',
+  title: 'title',
+  original: 'original',
+  byline: 'byline',
+  'byline-original': 'bylineOriginal',
+  year: 'year',
+  blurb: 'blurb',
+  color: 'color',
+} as const;
+
+const text = { type: 'string' } as const;
+const list = { type: 'string', multiple: true } as const;
+
+export function work(argv: string[]): string {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: {
+      ...dbOption,
+      kind: text,
+      title: text,
+      original: text,
+      byline: text,
+      'byline-original': text,
+      year: text,
+      blurb: text,
+      color: text,
+      'added-at': text,
+      author: list,
+      genre: list,
+      source: text,
+      'source-role': text,
+      'source-language': text,
+    },
+  });
+  const [action, slug] = positionals;
+
+  const given: Partial<Record<(typeof FIELDS)[keyof typeof FIELDS], string>> = {};
+  for (const [option, column] of Object.entries(FIELDS)) {
+    const value = values[option as keyof typeof FIELDS];
+    const assert = ['title', 'byline', 'blurb'].includes(option) ? assertArabic : assertReadable;
+    if (value !== undefined) given[column] = assert(value, option);
+  }
+  if (given.kind && !(WORK_KINDS as readonly string[]).includes(given.kind))
+    throw new Error(`--kind must be one of: ${WORK_KINDS.join(', ')}`);
+  const unknown = values.genre?.filter((g) => !(GENRES as readonly string[]).includes(g));
+  if (unknown?.length)
+    throw new Error(`Unknown genre: ${unknown.join(', ')}. Add it to GENRES in src/data/site.ts first.`);
+
+  // Replaces the whole list when one is given.
+  const setLists = (db: Db, slug: string) => {
+    if (values.author) {
+      db.delete(s.workAuthors).where(eq(s.workAuthors.work, slug)).run();
+      values.author.forEach((name, position) => {
+        db.insert(s.authors)
+          .values({ name: assertReadable(name, 'author') })
+          .onConflictDoNothing()
+          .run();
+        db.insert(s.workAuthors).values({ work: slug, author: name, position }).run();
+      });
+    }
+    if (values.genre) {
+      db.delete(s.workGenres).where(eq(s.workGenres.work, slug)).run();
+      values.genre.forEach((genre, position) => {
+        const order = (GENRES as readonly string[]).indexOf(genre);
+        db.insert(s.genres).values({ name: genre, position: order }).onConflictDoNothing().run();
+        db.insert(s.workGenres).values({ work: slug, genre, position }).run();
+      });
+    }
+    if (values.source) {
+      const role = values['source-role'] ?? 'original';
+      if (role !== 'original' && role !== 'relay') throw new Error('--source-role must be original or relay');
+      const same = and(eq(s.sources.work, slug), eq(s.sources.role, role));
+      const old = db.select().from(s.sources).where(same).get();
+      const language = values['source-language'] ?? old?.language;
+      if (!language) throw new Error('A new source needs --source-language (for example en or ru).');
+      if (!old)
+        db.insert(s.sources).values({ id: Bun.randomUUIDv7(), work: slug, role, language, url: values.source }).run();
+      // A new address means the recorded hash no longer describes the text.
+      else
+        db.update(s.sources)
+          .set({ url: values.source, language, textHash: old.url === values.source ? old.textHash : null })
+          .where(same)
+          .run();
+    }
+  };
+
+  return withDb(values.db, (db) => {
+    if (action === 'add') {
+      if (!slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug))
+        throw new Error('Give a slug of lowercase letters, digits and hyphens.');
+      const missing = Object.entries(FIELDS).filter(([, column]) => !given[column]);
+      if (missing.length) throw new Error(`Missing: ${missing.map(([option]) => `--${option}`).join(' ')}`);
+      db.$client.transaction(() => {
+        db.insert(s.works)
+          .values({
+            ...(given as Required<typeof given> & { kind: WorkKind }),
+            slug,
+            addedAt: values['added-at'] ?? new Date().toISOString(),
+          })
+          .run();
+        values.author ??= [given.byline!];
+        setLists(db, slug);
+      })();
+      return `Added ${slug}.`;
+    }
+    if (action === 'set') {
+      const found = requireWork(db, slug);
+      db.$client.transaction(() => {
+        const changes = {
+          ...(given as Partial<typeof found>),
+          ...(values['added-at'] && { addedAt: values['added-at'] }),
+        };
+        if (Object.keys(changes).length) db.update(s.works).set(changes).where(eq(s.works.slug, found.slug)).run();
+        setLists(db, found.slug);
+      })();
+      return `Saved ${found.slug}.`;
+    }
+    if (action === 'show') {
+      const found = requireWork(db, slug);
+      const own = <T extends { work: string; position?: number }>(rows: T[]) =>
+        rows.filter((r) => r.work === found.slug).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
+      const show = {
+        ...found,
+        authors: own(db.select().from(s.workAuthors).all()).map((r) => r.author),
+        genres: own(db.select().from(s.workGenres).all()).map((r) => r.genre),
+        sources: db.select().from(s.sources).where(eq(s.sources.work, found.slug)).all(),
+        chapters: own(db.select().from(s.chapters).all()).map(({ number, position, title, bodyHash }) => ({
+          number,
+          position,
+          title,
+          bodyHash,
+        })),
+      };
+      return JSON.stringify(show, null, 2);
+    }
+    throw new Error('Use: qs work add|set|show <slug>');
+  });
+}
