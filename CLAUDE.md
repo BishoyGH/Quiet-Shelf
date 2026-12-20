@@ -17,6 +17,18 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 
 Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
 
+## Database (being introduced, P2 and P3 in `TASKS.md`)
+
+Until P3 is done, the site is still built from `src/data/site.ts` and the Markdown files; add and change works there. The database will take over as the source of truth.
+
+`data/quiet-shelf.sqlite` is git-ignored and rebuilt from the text dump in `data/dump/`, which is committed. The schema is in `src/db/schema.ts`.
+
+- `bun run db:studio`: view it in Drizzle Studio (builds it first if missing)
+- `bun run qs dump`: write database changes to `data/dump/`; the pre-commit hook refuses a commit while they differ
+- `bun run db:reset`: rebuild it from the dump, for example after a pull (`--force` discards undumped changes)
+- `bun run db:check`: integrity, foreign keys and chapter hashes
+- `bun run db:generate`, then `bun run db:migrate`: after changing the schema
+
 ## Architecture
 
 ### Adding or changing a work

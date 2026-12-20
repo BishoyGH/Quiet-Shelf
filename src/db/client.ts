@@ -30,6 +30,17 @@ export function closeDb(db: Db) {
   db.$client.close(true);
 }
 
-export function migrateDb(db: Db) {
-  migrate(db, { migrationsFolder: join(import.meta.dir, 'migrations') });
+// Foreign keys are off while migrating: a migration that rebuilds a table drops the old one,
+// and the PRAGMA it contains for this has no effect inside Drizzle's transaction.
+// The check for orphans comes after the commit, so for a database worth keeping use migrateFile
+// (tools/db/migrate.ts), which works on a copy.
+export function migrateDb(db: Db, migrationsFolder = join(import.meta.dir, 'migrations')) {
+  db.$client.run('PRAGMA foreign_keys = OFF');
+  try {
+    migrate(db, { migrationsFolder });
+    const orphans = db.$client.query('PRAGMA foreign_key_check').all();
+    if (orphans.length) throw new Error(`The migration left ${orphans.length} rows pointing to nothing.`);
+  } finally {
+    db.$client.run('PRAGMA foreign_keys = ON');
+  }
 }
