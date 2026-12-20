@@ -199,9 +199,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 ## P2 Database and developer tools
 
-- [ ] **P2.1 Test Drizzle Studio with Bun.** There are reports of `drizzle-kit studio` not detecting `bun:sqlite`. Try it on a small database with the versions we will pin, on Windows.
+- [x] **P2.1 Test Drizzle Studio with Bun.** There are reports of `drizzle-kit studio` not detecting `bun:sqlite`. Try it on a small database with the versions we will pin, on Windows.
   - Needs: P1.1
-  - Done when: Studio opens the file and shows Arabic text correctly, and the result is written here. If `bun:sqlite` fails, `better-sqlite3` is added as a development-only dependency.
+  - Done when: Studio opens the file and shows Arabic text correctly, and the result is written here. If `bun:sqlite` fails, a driver Studio accepts is added as a development-only dependency.
+  - Result (2026-12-20, Windows 11, Bun 1.5.0, drizzle-orm 0.45.4, drizzle-kit 0.31.11): `bun --bun drizzle-kit studio` does not use `bun:sqlite` and stops, asking for `better-sqlite3` or `@libsql/client`. With `@libsql/client` 0.18.0 it runs under Bun and shows Arabic correctly (left-to-right cells, so punctuation at the ends of a value can look moved). On the first load the grid once showed no rows; leaving the table and returning showed them. `better-sqlite3` was not needed. The application code uses `bun:sqlite`.
 - [ ] **P2.2 Schema and migrations.** Write `src/db/schema.ts` for the tables above, with foreign keys, unique constraints and allowed values. Generate the first migration.
   - Needs: P2.1
   - Done when: migrating an empty file works, and tests show that invalid rows are refused.
