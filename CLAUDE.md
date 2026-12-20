@@ -17,11 +17,11 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 
 Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
 
-## Database (being introduced, P2 and P3 in `TASKS.md`)
+## Database
 
-Until P3.2 is done, the site is still built from `src/data/site.ts` and the Markdown files; add and change works there, and terms in `glossary.md`. `data/dump/` is a snapshot of them that `bun run qs:import` rewrites (commit the texts first), replacing what the database holds. The database will take over as the source of truth.
+The database is the source of truth: the site is built from it (`src/loaders/sqlite.ts`). The `books` array, `src/content/` and `glossary.md` are leftovers until P3.3 deletes them: editing the first two changes nothing on the site, and `bun run qs:import` would overwrite the database with them, so do not run it. `glossary.md` is still the file to read and add terms to (also add them with `qs glossary add`).
 
-`data/quiet-shelf.sqlite` is git-ignored and rebuilt from the text dump in `data/dump/`, which is committed. The schema is in `src/db/schema.ts`.
+`data/quiet-shelf.sqlite` is git-ignored and rebuilt from the text dump in `data/dump/`, which is committed. `bun run dev`, `build` and `check` rebuild it from the dump first, unless it holds undumped changes, which are then built as they are. The schema is in `src/db/schema.ts`.
 
 - `bun run db:studio`: view it in Drizzle Studio (builds it first if missing)
 - `bun run qs dump`: write database changes to `data/dump/`; the pre-commit hook refuses a commit while they differ
@@ -34,18 +34,17 @@ Until P3.2 is done, the site is still built from `src/data/site.ts` and the Mark
 
 ### Adding or changing a work
 
-A work exists in two places that must agree on the slug:
+A work is a row in the database with its authors, genres, sources and chapters. Add or change it with `qs`, then `bun run qs dump` and commit `data/dump/`.
 
-1. Metadata in the `books` array in `src/data/site.ts`. `genres` must come from the `GENRES` list in the same file (add new genres there first). `source` is required: the URL of the exact English text translated from, shown on the work's page.
-2. Text in Markdown:
-   - `kind: 'story'` → `src/content/stories/<slug>.md` → `/stories/<slug>/`
-   - `kind: 'novel'` (multi-chapter fiction), `kind: 'collection'` (linked or framed story collection) or `kind: 'book'` (non-fiction) → `src/content/chapters/<slug>/chapter-NN.md` → `/books/<slug>/chapter-NN/`. All three share the same routes; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
+- `qs work add <slug>` and `work set`: metadata. Genres must come from `GENRES` in `src/data/site.ts` (add new genres there first). A source is required: `--source` is the URL of the exact English text translated from, shown on the work's page (`--source-role relay` if it was translated through another language).
+- `qs chapter put <slug> <n> --file <file> --title <title>`: text. A story is chapter 1.
+- `kind: 'story'` is served at `/stories/<slug>/`. `kind: 'novel'` (multi-chapter fiction), `'collection'` (linked or framed story collection) and `'book'` (non-fiction) are served at `/books/<slug>/chapter-NN/`; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
-A work's added date (library sort) is derived at build time from the first git commit of its text files (`src/data/added.ts`); there is no field to maintain. Needs full git history on the build host.
+The library's added date is the work's `added_at`, set by `work add`. Pages get the works from `getBooks()` in `src/data/catalogue.ts`, in catalogue order (`position`).
 
 Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
 
-Frontmatter schemas are in `src/content.config.ts` (chapters need `title` and `order`; `note` is an optional reader warning). The home page hides a `site.ts` entry that has no text, but the story and chapter routes assume every text file has a `site.ts` entry.
+Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). The home page hides a work that has no chapters.
 
 ### Client side
 

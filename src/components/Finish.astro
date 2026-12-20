@@ -2,10 +2,12 @@
 // End-of-chapter card: next chapter (primary), way back, and, at the end of a work,
 // two suggestions that share a genre or author. Suggestions skip works without text.
 import { getCollection } from 'astro:content';
-import { books, workUrl, authorsOf, isMultiChapter } from '../data/site';
+import { getBooks } from '../data/catalogue';
+import { workUrl, authorsOf, isMultiChapter } from '../data/site';
 interface Props { workSlug: string; nextHref?: string; nextTitle?: string; backHref: string; backLabel: string; last: boolean }
 const { workSlug, nextHref, nextTitle, backHref, backLabel, last } = Astro.props;
-let picks: (typeof books)[number][] = [];
+const books = await getBooks();
+let picks: typeof books = [];
 if (last) {
   const chapters = await getCollection('chapters');
   const stories = await getCollection('stories');

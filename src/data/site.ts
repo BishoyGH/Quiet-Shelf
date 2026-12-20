@@ -3107,5 +3107,5 @@ export const inShelf = (s: Shelf, b: Book): boolean =>
   !!s.match.authors?.some((a) => authorsOf(b).includes(a)) ||
   !!s.match.genres?.some((g) => b.genres.includes(g));
 
-export const worksOf = (s: Shelf): Book[] => books.filter((b) => inShelf(s, b));
+export const worksOf = <T extends Book>(s: Shelf, list: T[]): T[] => list.filter((b) => inShelf(s, b));
 export const shelvesOf = (b: Book): Shelf[] => shelves.filter((s) => inShelf(s, b));

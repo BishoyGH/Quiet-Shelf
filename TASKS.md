@@ -225,7 +225,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P3.1 Import script.** `tools/import.ts` reads `src/data/site.ts`, `src/content/**`, `glossary.md` and the revision reports. `added_at` comes from the first git commit of each text, as `src/data/added.ts` does now. Old reports become evidence, not approvals: they are kept as `report` notes, and their open points as `open-point` notes for the reviewer to turn into findings (a finding needs a review record, which does not exist yet). The glossary's prose decisions become `style` notes.
   - Needs: P2.3
   - Done when: 215 works and 536 text files are imported, running it again gives the same result, and anything it could not read is listed.
-- [ ] **P3.2 Build the site from the database.** An Astro content loader, `src/loaders/sqlite.ts`, replaces the Markdown collections. First rerun `bun run qs:import`, to pick up text changed since P3.1.
+- [x] **P3.2 Build the site from the database.** An Astro content loader, `src/loaders/sqlite.ts`, replaces the Markdown collections. First rerun `bun run qs:import`, to pick up text changed since P3.1.
   - Needs: P3.1
   - Done when: the HTML of every page matches the Markdown build, apart from differences listed in the pull request. Page hashes in the offline manifest must match too, or readers would be offered the whole library again.
 - [ ] **P3.3 Remove the old sources.** Delete `src/content/`, the `books` array, `src/data/added.ts`, the unshallow script, `glossary.md` and the imported reports. Update `CLAUDE.md`.

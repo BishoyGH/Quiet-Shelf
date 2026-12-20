@@ -1,24 +1,44 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { WORK_KINDS } from './data/site';
+import { textLoader, workLoader } from './loaders/sqlite';
 
-// Multi-chapter works only. One Markdown file per chapter: src/content/chapters/<book>/chapter-01.md
+// All three are read from the database (see src/loaders/sqlite.ts).
+const text = {
+  title: z.string(),
+  note: z.string().optional(), // short reader note (e.g. offensive passages)
+};
+
+// Multi-chapter works only, served at /books/<slug>/chapter-NN/
 const chapters = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/chapters' }),
-  schema: z.object({
-    title: z.string(),
-    order: z.number(),
-    note: z.string().optional(), // short reader note (e.g. offensive passages)
-  }),
+  loader: textLoader('chapters'),
+  schema: z.object({ ...text, order: z.number() }),
 });
 
-// Single short stories: src/content/stories/<slug>.md, served at /stories/<slug>/
+// Single short stories, served at /stories/<slug>/
 const stories = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/stories' }),
+  loader: textLoader('stories'),
+  schema: z.object(text),
+});
+
+const works = defineCollection({
+  loader: workLoader(),
   schema: z.object({
+    position: z.number(),
+    kind: z.enum(WORK_KINDS),
+    slug: z.string(),
     title: z.string(),
-    note: z.string().optional(),
+    original: z.string(),
+    author: z.string(),
+    authorOriginal: z.string(),
+    authors: z.array(z.string()),
+    year: z.string(),
+    source: z.string(),
+    blurb: z.string(),
+    genres: z.array(z.string()),
+    color: z.string(),
+    addedAt: z.string(),
   }),
 });
 
-export const collections = { chapters, stories };
+export const collections = { chapters, stories, works };

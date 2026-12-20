@@ -80,7 +80,7 @@ export function build(added: (path: string) => string = addedDates()) {
   const authors = new Set<string>();
   const slugs = new Set(books.map((b) => b.slug));
 
-  for (const b of books) {
+  for (const [position, b] of books.entries()) {
     const work = b.slug;
     const multi = isMultiChapter(b);
     const dir = multi ? `src/content/chapters/${work}` : 'src/content/stories';
@@ -105,6 +105,7 @@ export function build(added: (path: string) => string = addedDates()) {
       year: b.year,
       blurb: b.blurb,
       color: b.color,
+      position,
       addedAt: added(multi ? dir : `${dir}/${work}.md`),
     });
     authorsOf(b).forEach((author, position) => {

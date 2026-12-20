@@ -14,6 +14,7 @@ const work = {
   blurb: 'نبذة',
   color: '#000000',
   addedAt: '2026-12-01T00:00:00.000Z',
+  position: 0,
 };
 const chapter = { work: 'w', number: 1, position: 1, title: 'عنوان', body: 'نص', bodyHash: hash };
 const review = {

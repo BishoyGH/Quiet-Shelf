@@ -1,7 +1,8 @@
 ---
 // Desktop-only side panel for reading pages (shown at 70rem+ by CSS; hidden below).
 // Meta info, live progress (filled in by ReaderUi.astro), chapter list and quick actions.
-import { books, shelvesOf, worksOf } from '../data/site';
+import { getBooks } from '../data/catalogue';
+import { shelvesOf, worksOf } from '../data/site';
 interface Props {
   slug: string;
   minutes: number;                        // reading time of the current page
@@ -11,8 +12,9 @@ interface Props {
   reportHref: string;
 }
 const { slug, minutes, toc, current = '', backHref, backLabel, reportHref } = Astro.props;
+const books = await getBooks();
 const b = books.find((x) => x.slug === slug)!;
-const shelves = shelvesOf(b).filter((s) => worksOf(s).length >= 2);
+const shelves = shelvesOf(b).filter((s) => worksOf(s, books).length >= 2);
 const idx = toc ? toc.findIndex((t) => t.href === current) : -1;
 ---
 <div class="side-card side-work">

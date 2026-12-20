@@ -52,3 +52,11 @@ test('work add and set refuse bad input and write nothing', () => {
   expect(show().title).toBe('قطط');
   expect(box.qs(['work', 'show', 'x']).code).toBe(1);
 });
+
+test('a new work goes to the end of the catalogue', () => {
+  const add = (slug: string) => box.qs(addCats.map((a) => (a === 'the-cats-of-ulthar' ? slug : a)));
+  expect(add('later-one').err).toBe('');
+  expect(add('later-two').err).toBe('');
+  const position = (slug: string) => JSON.parse(box.qs(['work', 'show', slug]).out).position;
+  expect(position('later-two')).toBe(position('later-one') + 1);
+});

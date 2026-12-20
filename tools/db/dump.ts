@@ -158,7 +158,7 @@ export function dump(db: Db, dir: string, dbPath?: string): string[] {
 }
 
 // True when the database holds changes that neither the last dump nor the files have.
-function hasUnsavedChanges(dbPath: string, dir: string): boolean {
+export function hasUnsavedChanges(dbPath: string, dir: string): boolean {
   if (!existsSync(dbPath)) return false;
   const db = openDb(dbPath);
   try {

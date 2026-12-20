@@ -137,6 +137,17 @@ export function work(argv: string[]): string {
             ...(given as Required<typeof given> & { kind: WorkKind }),
             slug,
             addedAt: values['added-at'] ?? new Date().toISOString(),
+            // New works go to the end of the catalogue.
+            position:
+              1 +
+              Math.max(
+                -1,
+                ...db
+                  .select()
+                  .from(s.works)
+                  .all()
+                  .map((w) => w.position),
+              ),
           })
           .run();
         values.author ??= [given.byline!];
