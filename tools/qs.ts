@@ -10,7 +10,7 @@ import { difference, dump, restore } from './db/dump';
 import { DB, DUMP } from './db/paths';
 
 const USAGE = `Usage: bun run qs <command>
-  dump [--check] [--if-present]   write the database to ${DUMP}/, or only compare the two
+  dump [--check] [--if-present] [--staged]   write the database to ${DUMP}/, or only compare the two
   restore [--force]               rebuild the database from ${DUMP}/
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language]
@@ -20,6 +20,23 @@ Options for every command: --db <file> (default ${DB}); dump and restore also ta
  --dir <folder> (default ${DUMP})`;
 
 const COMMANDS: Record<string, (argv: string[]) => string> = { work, chapter, glossary };
+
+// The commit takes what is staged, so a dump that was written but not added would be left behind.
+function assertStaged(dir: string) {
+  const git = Bun.spawnSync([
+    'git',
+    'ls-files',
+    '--modified',
+    '--deleted',
+    '--others',
+    '--exclude-standard',
+    '--',
+    dir,
+  ]);
+  if (git.exitCode !== 0) throw new Error(git.stderr.toString());
+  const left = git.stdout.toString().trim();
+  if (left) throw new Error(`Not staged, run \`git add ${dir}\`:\n${left}`);
+}
 
 function main(argv: string[]) {
   const run = COMMANDS[argv[0] ?? ''];
@@ -38,6 +55,7 @@ function main(argv: string[]) {
       check: { type: 'boolean' },
       force: { type: 'boolean' },
       'if-present': { type: 'boolean' },
+      staged: { type: 'boolean' },
     },
   });
   const [command] = positionals;
@@ -46,6 +64,7 @@ function main(argv: string[]) {
     restore(values.db, values.dir, { force: values.force });
     console.log(`Restored ${values.db} from ${values.dir}/.`);
   } else if (command === 'dump') {
+    if (values.staged) assertStaged(values.dir);
     if (!existsSync(values.db)) {
       if (values['if-present']) return;
       throw new Error(`No database at ${values.db}. Run \`bun run qs restore\` first.`);

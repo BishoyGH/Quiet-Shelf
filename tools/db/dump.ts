@@ -113,6 +113,25 @@ export function difference(db: Db, dir: string): string[] {
 
 // A digest of the database as it was when it last agreed with the dump, kept beside it.
 const marker = (dbPath: string) => `${dbPath}.synced`;
+// The digest reads the tables as they are, not through schema.ts, so that it still works on a
+// database that is older than the latest migration.
+function contents(db: Db): string {
+  const query = (sql: string) => db.$client.query(sql).all() as Row[];
+  const tables = query(
+    "select name from sqlite_master where type = 'table' and name not like 'sqlite~_%' escape '~' and name <> '__drizzle_migrations' order by name",
+  );
+  const all = tables.map(({ name }) => [
+    name,
+    query(`select * from "${name}"`)
+      .map((r) => JSON.stringify(r))
+      .sort(),
+  ]);
+  return createHash('sha256').update(JSON.stringify(all)).digest('hex');
+}
+export const isSynced = (db: Db, dbPath: string) =>
+  existsSync(marker(dbPath)) && readFileSync(marker(dbPath), 'utf8') === contents(db);
+export const markSynced = (db: Db, dbPath: string) => writeFileSync(marker(dbPath), contents(db));
+
 const digest = (files: Map<string, string>) =>
   createHash('sha256')
     .update(JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : 1))))
@@ -132,7 +151,7 @@ export function dump(db: Db, dir: string, dbPath?: string): string[] {
       writeFileSync(full, content);
     }
   }
-  if (dbPath) writeFileSync(marker(dbPath), digest(files));
+  if (dbPath) markSynced(db, dbPath);
   return changed;
 }
 
@@ -141,9 +160,8 @@ function hasUnsavedChanges(dbPath: string, dir: string): boolean {
   if (!existsSync(dbPath)) return false;
   const db = openDb(dbPath);
   try {
-    const now = digest(render(db, { verify: false }));
-    if (existsSync(marker(dbPath)) && readFileSync(marker(dbPath), 'utf8') === now) return false;
-    return now !== digest(readDump(dir));
+    if (isSynced(db, dbPath)) return false;
+    return digest(render(db, { verify: false })) !== digest(readDump(dir));
   } catch {
     return true; // unreadable, so assume there is something to lose
   } finally {
@@ -202,18 +220,18 @@ export function restore(dbPath: string, dir: string, { force = false } = {}) {
   rmSync(next, { force: true });
   const files = readDump(dir);
   const db = openDb(next);
-  let digestNow: string;
   try {
     migrateDb(db);
     load(db, files);
-    digestNow = digest(render(db));
+    render(db); // refuses a dump whose hashes do not agree
   } catch (e) {
     closeDb(db);
     rmSync(next, { force: true });
     throw e;
   }
+  markSynced(db, next);
   closeDb(db);
   rmSync(dbPath, { force: true });
   renameSync(next, dbPath);
-  writeFileSync(marker(dbPath), digestNow);
+  renameSync(marker(next), marker(dbPath));
 }
