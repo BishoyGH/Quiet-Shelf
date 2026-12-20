@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { closeDb, migrateDb, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
-import { difference, dump, readDump, restore } from '../tools/db/dump';
+import { difference, dump, markSynced, readDump, restore } from '../tools/db/dump';
 import { hashText } from '../tools/db/hash';
 
 const root = mkdtempSync(join(tmpdir(), 'qs-dump-'));
@@ -134,4 +134,14 @@ test('a chapter file that does not match its hash is refused, and the database i
   const kept = openDb(dbPath);
   expect(kept.select().from(s.works).all()).toHaveLength(1);
   closeDb(kept);
+});
+
+test('an untouched database older than the schema can still be restored', () => {
+  const { db, dbPath, dir } = sample('older');
+  dump(db, dir, dbPath);
+  // As if a later migration had added this column: the database does not have it yet.
+  db.$client.run('alter table works drop column blurb');
+  markSynced(db, dbPath);
+  closeDb(db);
+  restore(dbPath, dir);
 });
