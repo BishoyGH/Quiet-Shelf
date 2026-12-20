@@ -193,7 +193,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P1.4 CI.** A GitHub Actions workflow runs the checks, tests, build, file limits and an internal link check, with full git history.
   - Needs: P1.2
   - Done when: a pull request with a type error or a broken internal link fails.
-- [ ] **P1.5 Review rules on GitHub.** Add a pull request template with separate checklists for code and text. Protect `main` so that CI must pass; today it is not protected.
+- [x] **P1.5 Review rules on GitHub.** Add a pull request template with separate checklists for code and text. Protect `main` so that CI must pass; today it is not protected.
   - Needs: P1.4
   - Done when: a direct push to `main` and a merge with failing CI are both refused.
 
