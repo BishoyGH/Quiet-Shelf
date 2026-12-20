@@ -2,7 +2,7 @@
 
 One glossary for all translations. Add every new name or invented term here with its fixed Arabic form.
 
-**General dialect rule (2026-12-19, replaces the earlier Egyptian rule):** no dialect anywhere. All speech, including rural or uneducated speech, is simplified MSA (short sentences, common words). This supersedes every "Egyptian", "Levantine" or "colloquial" decision below. Month names are the Egyptian ones (يناير، مايو، أغسطس…).
+**General dialect rule:** no dialect anywhere. All speech, including rural, uneducated, child and foreign-accented speech, is simple Modern Standard Arabic (short sentences, common words). Month names are the Egyptian ones (يناير، مايو، أغسطس…).
 
 | English | العربية | Notes |
 |---|---|---|
@@ -15,7 +15,7 @@ One glossary for all translations. Add every new name or invented term here with
 | Providence | بروفيدنس | |
 | Doctor Muñoz | الدكتور مونيوز | "Cool Air" |
 | Doctor Torres | الدكتور توريس | "Cool Air" |
-| Mrs. Herrero | السيدة هيريرو | landlady; her broken English is rendered as simple colloquial-tinged speech with stretched vowels |
+| Mrs. Herrero | السيدة هيريرو | landlady; her broken English is rendered as simple broken MSA with stretched vowels |
 | Esteban | إستيبان | landlady's son |
 | Galen / "Galens" | جالينوس / أتباع جالينوس | old-fashioned physicians |
 | sal-ammoniac | ملح النشادر | |
@@ -57,13 +57,11 @@ One glossary for all translations. Add every new name or invented term here with
 | Arkham stage | عربة أركام | stagecoach |
 | genealogical | الأنساب | "أبحاث الأنساب"; never "النسبية" |
 
-Forms of address and dialect handling: record decisions here (e.g. how to render rural New England speech: simple colloquial-tinged MSA, kept consistent).
+Forms of address and speech handling: record decisions here.
 
-Decision (Cool Air): Mrs. Herrero's broken English = Levantine-tinged speech (بدّو، بيشتغل، ياخد، مليانة), with stretched vowels and third-person verbs for Muñoz; no Gulf or Egyptian forms mixed in. Narrator addresses no one directly except "you" (أنت) in the opening line.
+Decision (Cool Air): Mrs. Herrero's broken English = broken MSA with stretched vowels and third-person verbs for Muñoz. Narrator addresses no one directly except "you" (أنت) in the opening line.
 
-Decision (The Picture in the House): the old man's extreme Yankee dialect (haow, ye, hev, 'tis) = the same Levantine-tinged rural colloquial used in Cool Air, with an older rustic flavour (هيك، هلق، متل، بظن، شي، بدّي، عم), softened sentences and short dropped-letter forms, never Gulf or Egyptian. The narrator speaks plain MSA throughout. Italic emphasis in his speech is kept (_مشبع_، _شهوة_). No illustrations in the Gutenberg edition (#79405), so none are included.
-
-Decision (revision, The Picture in the House): in the old man's speech use تمانية/تمانين (not MSA ثمانية), هاد/هاي/هالـ (not هيدا), عالـ/بالـ contractions, and avoid MSA fillers such as قط. Narration stays plain MSA.
+Decision (The Picture in the House): the old man's extreme Yankee dialect (haow, ye, hev, 'tis) = simple MSA with an old-fashioned flavour and softened, short sentences. The narrator speaks plain MSA throughout. Italic emphasis in his speech is kept (_مشبع_، _شهوة_). No illustrations in the Gutenberg edition (#79405), so none are included.
 
 ## Dracula / دراكولا (Bram Stoker, 1897; Gutenberg #345)
 
@@ -131,7 +129,7 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | East Cliff / West Cliff / the Crescent | الجرف الشرقي / الجرف الغربي / «ذا كريسنت» | |
 | Tate Hill Pier / St. Mary's Church | رصيف تيت هيل / كنيسة القديسة مريم | |
 | Robin Hood's Bay / Runswick / Staithes | خليج روبن هود / رونزويك / ستيثز | |
-| Mr. Swales | السيد سويلز | the old man on the seat; rural Levantine-tinged speech |
+| Mr. Swales | السيد سويلز | the old man on the seat; rural speech, in simple MSA |
 | thruff-stean / tombstone | ثروف ستين («الحجارة العابرة») / شاهد القبر | local word, glossed once in ch. 7 |
 | the _Demeter_ / Varna | _ديميتر_ / فارنا | the Russian schooner |
 | schooner / searchlight / coastguard | مركب شراعي / مصباح كاشف / خفير السواحل | |
@@ -213,21 +211,21 @@ Decision (revision, The Picture in the House): in the old man's speech use تم�
 | Indulgence (Van Helsing's) | صكّ غفران | ch. 16 |
 | missal / stake / mallet | كتاب القداس / وتد / مطرقة | ch. 16 |
 | shorthand diary / typewriter | يوميات الاختزال / آلة كاتبة | Mina, ch. 14 |
-| Whitby-style keeper dialect (ch. 11) | Levantine-tinged colloquial (هلّق، بدّك، شو، متل) | Bilder and Mrs. Bilder only; the Count's lines stay MSA |
+| Keeper dialect (ch. 11) | simple Modern Standard Arabic | Bilder and Mrs. Bilder |
 
 ### Dracula: style and dialect decisions
 
 - **Document formats.** Each chapter title is «الفصل N: <source label>» with the label as in the contents (e.g. «يوميات جوناثان هاركر»). Inside a chapter, each dated entry opens with an italic header `_3 مايو. بيستريتز._ —`; dates use Western digits and Arabic month names (مايو، يونيو…); times are written «8:35 مساءً». A change of entry within one chapter keeps the original `* * * * *` break (`\* \* \* \* \*`). Letters are block quotes with salutation and signature kept; newspaper cuttings are block quotes headed by the paper's name in «»; telegrams in capitals become short block quotes; phonograph entries carry the label «(تسجيل على الفونوغراف)» as in the source. Shorthand/phonograph notes are kept in parentheses and italics as in the source.
 - **Narrators' voices.** Jonathan: educated, polite, slightly precise; Mina: warm, orderly; Seward: clinical, reflective; Lucy: light and affectionate. All in plain MSA; keep the diary's first-person present/past mixing as in English.
 - **Van Helsing.** His foreign-accented English (odd word order, "Ah!", "friend John", "so") is rendered in MSA with a slightly formal, unusual word order and fixed address forms «يا صديقي جون», «يا مدام مينا»; no colloquial forms for him, and no phonetic imitation.
-- **Quincey Morris.** American Texan slang is rendered in simple, lively MSA with a few light colloquial words (يا رجل، حسنًا يا سيدي) but no dialect of any Arab region; the same set of words every time.
+- **Quincey Morris.** American Texan slang is rendered in simple, lively MSA with a few informal expressions (يا رجل، حسنًا يا سيدي) but no dialect; the same set of words every time.
 - **Renfield.** Plain MSA that shifts from servile politeness to ecstatic rant; no dialect.
-- **Rural/English dialect speakers** (Whitby fishermen, Mr. Swales, etc.) follow the existing rule: the Levantine-tinged rural colloquial already used in "Picture in the House"; the landlady in chapter 1 speaks plain MSA (her German is only described).
+- **Rural/English dialect speakers** (Whitby fishermen, Mr. Swales, etc.) speak simple MSA; the landlady in chapter 1 speaks plain MSA (her German is only described).
 - **Romanian/Slavic/German words** stay transliterated with the English gloss translated, never replaced.
 - **Religious items.** crucifix = صليب, rosary = مسبحة, Host = القربان, holy water = الماء المقدّس, garlic = الثوم, wild rose = الورد البري. Christian practice is described neutrally and as in the source; no added explanation.
 - **Offensive passages** (e.g. attitudes to Slovaks, Gypsies/"Szgany" and others) are translated faithfully; add a short reader note in the chapter's front matter when one occurs.
 - **Measurements** stay as in the source (feet, miles, Fahrenheit, pounds) in Arabic words or Western digits.
-- **Swales / Whitby / carter / Captain Donelson dialect** (chapters 5, 6, 13, 26): the same Levantine-tinged rural colloquial, lightly applied; the narrator and other characters stay in MSA. Reader notes in front matter explain phonetic jokes (ch. 13 «السيدة الدميلة», ch. 20 misspellings, ch. 26 dialect).
+- **Swales / Whitby / carter / Captain Donelson dialect** (chapters 5, 6, 13, 26): simple MSA, with short sentences and common words. Reader notes in front matter explain phonetic jokes (ch. 13 «السيدة الدميلة», ch. 20 misspellings, ch. 26 dialect).
 - **Un-Dead.** Always «ميت-حي» (sg.) and «الموتى-الأحياء» (pl.), including in Van Helsing's speech; never a different phrase in later chapters.
 - **Chapter 24–26 telegrams and memoranda.** Telegrams are short block quotes headed «برقية»; Mina's memorandum in ch. 26 keeps its lettered outline (أ، ب، س، ص، ع).
 - **End matter.** The final «Note» of ch. 27 is translated as part of the text; the publisher's advertisement that follows it in the Gutenberg file is not part of the novel and is omitted.
@@ -465,7 +463,7 @@ Decision (The King in Yellow): Gutenberg #8492, the 1895 collection. One book, 1
 | Archer / Vance | آرتشر / فانس | |
 | Boris Yvain / Geneviève / Alec | بوريس إيفان / جنفييف / أليك | "The Mask" |
 | Jack Scott | جاك سكوت | "The Demoiselle d'Ys" |
-| Tessie / Thomas / Sylvia | تيسي / توماس / سيلفيا | "The Yellow Sign"; Thomas speaks light Levantine colloquial |
+| Tessie / Thomas / Sylvia | تيسي / توماس / سيلفيا | "The Yellow Sign"; Thomas speaks simple MSA |
 | Jeanne d'Ys / Philip / Severn | جان إيس / فيليب / سيفرن | |
 | Sylvia Elven | سيلفيا إلفن | |
 | Trent / West / Wraith | ترنت / ويست / بريث | |
@@ -520,7 +518,7 @@ Decision (The Call of Cthulhu): offensive racial terms in the original are kept 
 | Randolph Carter | راندولف كارتر | |
 | Oukranos / Thran / Kled / Narath | أوكرانوس / ثران / كليد / نارات | dream-land names |
 | Ulthar / River Skai / Ilek-Vad / the Gnorri | أولثار / نهر سكاي / إيلك-فاد / الغنوري | |
-| Benijah Corey ("Old Benijy") | بنيجا كوري («بنيجي العجوز») | his speech: Levantine-tinged rural colloquial, as in the other stories |
+| Benijah Corey ("Old Benijy") | بنيجا كوري («بنيجي العجوز») | his speech: simple MSA |
 | Uncle/Aunt (Christopher, Martha) | العم كريس (كريستوفر) / العمة مارثا | as the boy Randolph addresses them |
 | great-uncle / grand-uncle | أخو الجدّ | not «عمّ الجدّ» (that is a great-great-uncle); fixed in Cthulhu too |
 | Edmund Carter / Goody Fowler | إدموند كارتر / الجدّة فاولر | |
@@ -572,7 +570,7 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Arkham — أركام
 - Chapman's Brook — جدول تشابمان
 - Miskatonic University — جامعة ميسكاتونيك («الكلية» في الحكي)
-- Colour names are never glossed: «لون» alone; Ammi's and Nahum's speech uses Levantine-tinged colloquial.
+- Colour names are never glossed: «لون» alone; Ammi's and Nahum's speech is simple MSA.
 
 ## The Shunned House / البيت المنبوذ
 - Benefit Street — شارع بينيفِت
@@ -606,8 +604,8 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Dunwich: دنويتش؛ Wilbur Whateley: ويلبر ويتلي؛ Lavinia: لافينيا؛ Old Whateley: «ويتلي العجوز» / «الساحر ويتلي»؛ Sentinel Hill: تل الحارس
 - Dr. Henry Armitage: الدكتور هنري أرميتاج؛ Prof. Warren Rice: البروفيسور وارن رايس؛ Dr. Francis Morgan: الدكتور فرانسيس مورغان
 - Yog-Sothoth: يوغ-سوتوث؛ _Necronomicon_: _النيكرونوميكون_؛ _Daemonolatreia_ (Remigius): _عبادة الشياطين_؛ Miskatonic: ميسكاتونيك؛ Arkham: أركام
-- Whippoorwills: «القبّرات الليلية» (بالعامية «القبّرات»)؛ Bishop's Brook: جدول بيشوب؛ Frye: فراي؛ Corey: كوري
-- Dialect speech (Dunwich folk): Levantine-tinged colloquial; Armitage and the narrator: plain MSA. Chant syllables kept Latin inside `<bdi dir="ltr">`.
+- Whippoorwills: «القبّرات الليلية» (مختصرة «القبّرات»)؛ Bishop's Brook: جدول بيشوب؛ Frye: فراي؛ Corey: كوري
+- Dialect speech (Dunwich folk): simple MSA; Armitage and the narrator: plain MSA. Chant syllables kept Latin inside `<bdi dir="ltr">`.
 - Epigraph: Charles Lamb, _Witches and Other Night Fears_ — translated as a blockquote.
 
 ## الظلّ فوق إنسماوث (The Shadow over Innsmouth)
@@ -615,7 +613,7 @@ Conventions (RTL): Latin words and numeric ranges inside Arabic text are wrapped
 - Obed Marsh: أوبد مارش («الكابتن أوبد»)؛ Zadok Allen: زادوك ألن؛ Joe Sargent: جو سارجنت؛ Anna Tilton: آنا تيلتون؛ Walakea: الاكيا؛ Matt Eliot: مات إليوت
 - Esoteric Order of Dagon: «الطريقة الباطنية لداغون»؛ Dagon: داغون؛ Deep Ones: «المخلوقات العميقة»؛ Y'ha-nthlei: يها-نثلي؛ Pth'thya-l'yi: بثثيا-ليي
 - Innsmouth look: «سمت إنسماوث»؛ Kanakys: «الكاناكيون»؛ shoggoth: «شوغوث»؛ tiara: «تاج»
-- Zadok and the ticket agent speak Levantine-tinged colloquial; the narrator is plain MSA. Chant lines inside `<bdi dir="ltr">`.
+- Zadok and the ticket agent speak simple MSA; the narrator is plain MSA. Chant lines inside `<bdi dir="ltr">`.
 - Gutenberg text is the Weird Tales 1942 printing; blurb line and transcriber's note not translated. The cover image is skipped.
 
 ## في جبال الجنون (At the Mountains of Madness)
@@ -1042,7 +1040,7 @@ Dagon = داغون، garret = العلّية، Doré، Paradise Lost: already ab
 | Fielding's *Amelia* | «أميليا» لفيلدنغ | |
 | Udolpho (mystery of) | أودولفو | Radcliffe's *Mysteries of Udolpho* |
 
-Decision (The Turn of the Screw): plain literary MSA throughout; Mrs. Grose and the children use light colloquial-tinged simplicity but no dialect. The governess's long, hedged Jamesian sentences are kept long where they can be followed in Arabic and split only when the grammar would otherwise lose the reader. Miles's "my dear" = «يا عزيزتي» (he says it to a woman).
+Decision (The Turn of the Screw): plain literary MSA throughout; Mrs. Grose and the children use simpler wording, with no dialect. The governess's long, hedged Jamesian sentences are kept long where they can be followed in Arabic and split only when the grammar would otherwise lose the reader. Miles's "my dear" = «يا عزيزتي» (he says it to a woman).
 
 ## A Christmas Carol / ترنيمة عيد الميلاد (Dickens, 1843; Gutenberg #46)
 
@@ -1116,7 +1114,7 @@ Register: literary formal Arabic throughout, no dialect. Files: chapter-01 = Int
 | Marceline Bedard / Tanit-Isis | مارسلين بيدار / تانيت-إيزيس | |
 | Frank Marsh | فرانك مارش | painter |
 | Riverside / Cape Girardeau | ريفرسايد / كيب جيراردو | Missouri |
-| Sophonisba ("Aunt Sophy") | صوفونيسبا («العمة صوفي») | her pidgin = Levantine-tinged rural colloquial, as the farmer's speech |
+| Sophonisba ("Aunt Sophy") | صوفونيسبا («العمة صوفي») | her pidgin = broken, simple MSA, as the farmer's speech |
 | Scipio / Sarah / Delilah / Mary / McCabe | سكيبيو / سارة / دليلة / ماري / ماكيب | |
 | Marquis de Chameaux | الماركيز دي شامو | |
 | Zimbabwe / Hoggar / Rl'yeh / Yuggoth / Kadath | زيمبابوي / الهقّار / رليه / يوغوث / كاداث | |
@@ -1332,7 +1330,7 @@ Decision (all six): plain literary MSA, same conventions as the other Chekhov en
 |---|---|---|
 | Yig | ييغ | snake-god |
 | Quetzalcoatl / Kukulcan | كيتسالكواتل / كوكولكان | |
-| Walker / Audrey Davis | ووكر / أودري ديفيس | their speech: light Levantine-rural colloquial, as for Old Benijy |
+| Walker / Audrey Davis | ووكر / أودري ديفيس | their speech: simple MSA, as for Old Benijy |
 | Dr. McNeill | الدكتور ماكنيل | |
 | Joe / Sally Compton | جو / سالي كومبتون | "Grandma Compton" = الجدّة كومبتون |
 | Lafayette Smith | لافاييت سميث | fiddler |
@@ -1350,7 +1348,7 @@ Decision (all six): plain literary MSA, same conventions as the other Chekhov en
 | Henry Thorndike | هنري ثورندايك | undertaker |
 | Johnny Dow | جوني دو | "crazy Johnny" = جوني المجنون |
 | Doctor Pratt | الدكتور برات | |
-| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: rural colloquial |
+| Calvin Wheeler / Fred Peck | كالفن ويلر / فريد بيك | narrators; Calvin's speech: simple MSA |
 | Steve (Stephen) / Emily Barbour | ستيف (ستيفن) / إميلي باربور | |
 | Deacon Leavitt / Elder (Rev.) Silas Atwood | الشماس ليفيت / الأخ (القس) سيلاس أتوود | |
 ## The Trap / الفخّ (Whitehead and Lovecraft)
@@ -1536,7 +1534,7 @@ Decision (The Invisible Man): file N is chapter N of the English text (28 chapte
 | Marcus Aurelius / Diogenes / the Stoics | ماركوس أوريليوس / ديوجين / الرواقيون | |
 | Pirogov / Pasteur / Koch | بيروغوف / باستور / كوخ | |
 
-Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا سعادة البيه»; Nikita, Moiseika and Daryushka speak Egyptian colloquial (2026-12-19); Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
+Decision (Ward No. 6): plain literary MSA; Russians addressed by first name + patronymic; "your honour" (to Andrey Yefimitch, by Nikita) = «يا سعادة البيه»; Nikita, Moiseika and Daryushka speak simple MSA; Nikita and Ivan use the familiar tone to each other. Nineteen sections (## ١–١٩), as in the English. Moiseika is "اليهودي مويسيكا" as in the source.
 
 ## The Legend of Sleepy Hollow / أسطورة سليبي هولو (Washington Irving, 1820; Gutenberg #41)
 
@@ -1708,7 +1706,7 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Dominie Vanderhoof | القس فاندرهوف | Johannes Vanderhoof; narrator Hoffman = هوفمان |
 | Abel Foster | آبل فوستر | sexton |
 | Dominie Guilliam Slott | القس غيّوم سلوت | |
-| Mark Haines | مارك هينز | grocer; rustic speech = light Levantine-rural colloquial |
+| Mark Haines | مارك هينز | grocer; rustic speech = simple MSA |
 ## The Man of Stone / رجل الحجر (Hazel Heald, revised by Lovecraft)
 
 | English | العربية | Notes |
@@ -1718,7 +1716,7 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | Arthur Wheeler | آرثر ويلر | sculptor |
 | Mountain Top | ماونتن توب | village |
 | Daniel Morris ("Mad Dan") / Rose | دانيال موريس («دان المجنون») / روز | |
-| Sam Poole | سام بول | his speech: light Levantine-rural colloquial |
+| Sam Poole | سام بول | his speech: simple MSA |
 | Van Kauran | فان كوران | |
 | Book of Eibon | كتاب إيبون | |
 | Tsathoggua / Yoth | تساثوغوا / يوث | |
@@ -1800,7 +1798,7 @@ Decision: the narrator is a man; the signal-man addresses him «يا سيدي».
 | white trash | الرعاع البيض | the narrator's wording |
 | straitjacket | قميص المجانين |  |
 | brother of light | أخو النور |  |
-| rustic speech | Levantine-rural colloquial | only in Slater's quoted shouts |
+| rustic speech | simple Modern Standard Arabic | only in Slater's quoted shouts |
 
 ## البيت العالي الغريب في الضباب (The Strange High House in the Mist)
 
@@ -2235,9 +2233,9 @@ Decision (all six): plain literary MSA, same conventions as the other Chekhov en
 | Queen / King / Knave of Hearts | ملكة القلوب / ملك القلوب / ولد القلوب | |
 | Caterpillar, Pigeon | اليرقة، الحمامة | |
 | Mock Turtle | السلحفاة المزيّفة | grammatically feminine |
-| Gryphon | الغريفون | speaks light colloquial Egyptian |
+| Gryphon | الغريفون | speaks simple MSA |
 | Bill the Lizard | بيل السحلية | |
-| Mary Ann, Pat | ماري آن، بات | Pat in colloquial |
+| Mary Ann, Pat | ماري آن، بات | Pat in simple MSA |
 | Treacle | الدبس | |
 | Elsie, Lacie, Tillie | إلسي، ليسي، تيلي | |
 | Lobster Quadrille | رقصة الكركند | |
@@ -2312,7 +2310,7 @@ Decision: Bible quotations (epigraphs) follow the Van Dyck wording. Religious di
 | English | العربية | Notes |
 |---|---|---|
 | Mark Twain | مارك توين | author |
-| Simon Wheeler | سايمن ويلر | "Jumping Frog"; Egyptian colloquial speech |
+| Simon Wheeler | سايمن ويلر | "Jumping Frog"; simple MSA speech |
 | Jim Smiley | جيم سمايلي | |
 | Angel's Camp | معسكر أنجلز | |
 | Calaveras County | مقاطعة كالافيراس | |
@@ -2328,4 +2326,4 @@ Decision: Bible quotations (epigraphs) follow the Van Dyck wording. Religious di
 | Robin Adair | روبن أدير | |
 | Presbyterian | مشيخي المذهب | |
 | Stanislaus / Tuttletown | ستانيسلاوس / تَتِلتاون | |
-| Henry, Tom, Joe, Charley | هنري، توم، جو، تشارلي | miners; Egyptian colloquial |
+| Henry, Tom, Joe, Charley | هنري، توم، جو، تشارلي | miners; simple MSA |

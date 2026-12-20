@@ -241,7 +241,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [ ] **P4.3 Automatic checks.** Build `qs check <slug>` and `qs check --all` for the table below. Each check has a version and is tested with text that should pass and text that should fail.
   - Needs: P4.2
   - Done when: all checks run on the whole catalogue, and results are stored by text hash.
-- [ ] **P4.4 Clean the glossary.** About 35 lines still mention Egyptian, colloquial or dialect speech, which the current rule replaces. Rewrite or delete them.
+- [x] **P4.4 Clean the glossary.** About 35 lines still mention Egyptian, colloquial or dialect speech, which the current rule replaces. Rewrite or delete them.
   - Needs: nothing
   - Done when: no line contradicts the MSA rule.
 - [ ] **P4.5 Original-language names.** Add the Russian, Danish or French form of each name in the 84 works, and correct Arabic forms that follow the English spelling instead of the original sound.
