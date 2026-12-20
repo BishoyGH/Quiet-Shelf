@@ -17,11 +17,12 @@ export function chapter(argv: string[]): string {
   const number = Number(n);
   if ((action !== 'get' && action !== 'put') || !Number.isInteger(number) || number < 1)
     throw new Error('Use: qs chapter get|put <slug> <number>');
+  if (values.position !== undefined && !/^[1-9]\d*$/.test(values.position))
+    throw new Error('--position must be a whole number from 1.');
   const position = values.position === undefined ? undefined : Number(values.position);
-  if (position !== undefined && !Number.isInteger(position)) throw new Error('--position must be a whole number.');
   const title = values.title === undefined ? undefined : assertReadable(values.title, 'title');
   // --note "" removes the note.
-  const note = values.note === undefined ? undefined : assertReadable(values.note, 'note') || null;
+  const note = values.note === undefined ? undefined : values.note === '' ? null : assertReadable(values.note, 'note');
 
   return withDb(values.db, (db) => {
     const work = requireWork(db, slug);

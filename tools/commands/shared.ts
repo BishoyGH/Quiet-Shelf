@@ -26,18 +26,20 @@ export function requireWork(db: Db, slug: string | undefined) {
 
 // Text that went through the wrong encoding: replacement characters, Arabic turned into
 // question marks (Windows PowerShell pipes), or UTF-8 read as a one-byte code page.
-export function assertReadable(text: string, what: string): string {
+const FILE_HINT = 'Put the text in a UTF-8 file and pass it with --file.';
+const VALUE_HINT = 'Pass it from a shell that sends UTF-8, such as Git Bash or PowerShell 7.';
+
+export function assertReadable(text: string, what: string, hint = VALUE_HINT): string {
+  if (!text.trim()) throw new Error(`The ${what} is empty.`);
   if (/\uFFFD|\?{3,}|[ØÙ][\u0080-\u00BF\u0152-\u2122]/.test(text))
-    throw new Error(
-      `The ${what} looks damaged by a wrong encoding. Put the text in a UTF-8 file and pass it with --file.`,
-    );
+    throw new Error(`The ${what} looks damaged by a wrong encoding. ${hint}`);
   return text;
 }
 
 // For fields that are Arabic: a short damaged value ("??") has no Arabic letter left.
-export function assertArabic(text: string, what: string): string {
-  if (!/\p{Script=Arabic}/u.test(assertReadable(text, what)))
-    throw new Error(`The ${what} has no Arabic letters. If it was piped or typed, use a UTF-8 file with --file.`);
+export function assertArabic(text: string, what: string, hint = VALUE_HINT): string {
+  if (!/\p{Script=Arabic}/u.test(assertReadable(text, what, hint)))
+    throw new Error(`The ${what} has no Arabic letters. ${hint}`);
   return text;
 }
 
@@ -52,5 +54,5 @@ export function readText(file: string | undefined): string {
     throw new Error('The text is not UTF-8. Save it as UTF-8 and pass it with --file.');
   }
   if (!text.trim()) throw new Error('The text is empty.');
-  return assertArabic(normalise(text), 'text');
+  return assertArabic(normalise(text), 'text', FILE_HINT);
 }

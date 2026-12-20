@@ -21,6 +21,29 @@ const FIELDS = {
 const text = { type: 'string' } as const;
 const list = { type: 'string', multiple: true } as const;
 
+// Keeps the positions in the genres table equal to the order of GENRES, adding the wanted ones.
+// Positions are unique, so the old ones are first moved out of the way.
+function syncGenres(db: Db, wanted: string[]) {
+  const order: readonly string[] = GENRES;
+  const known = db
+    .select()
+    .from(s.genres)
+    .all()
+    .map((g) => g.name);
+  const place = (name: string, position: number) =>
+    db
+      .insert(s.genres)
+      .values({ name, position })
+      .onConflictDoUpdate({ target: s.genres.name, set: { position } })
+      .run();
+  known.forEach((name, i) => {
+    place(name, -1 - i);
+  });
+  [...new Set([...known, ...wanted])].forEach((name, i) => {
+    place(name, order.includes(name) ? order.indexOf(name) : order.length + i);
+  });
+}
+
 export function work(argv: string[]): string {
   const { values, positionals } = parseArgs({
     args: argv,
@@ -57,6 +80,10 @@ export function work(argv: string[]): string {
   if (unknown?.length)
     throw new Error(`Unknown genre: ${unknown.join(', ')}. Add it to GENRES in src/data/site.ts first.`);
 
+  if (values['added-at'] !== undefined) assertReadable(values['added-at'], 'added-at date');
+  if (values.source !== undefined) assertReadable(values.source, 'source');
+  const sourceChange = [values.source, values['source-role'], values['source-language']].some((v) => v !== undefined);
+
   // Replaces the whole list when one is given.
   const setLists = (db: Db, slug: string) => {
     if (values.author) {
@@ -71,25 +98,28 @@ export function work(argv: string[]): string {
     }
     if (values.genre) {
       db.delete(s.workGenres).where(eq(s.workGenres.work, slug)).run();
+      syncGenres(db, values.genre);
       values.genre.forEach((genre, position) => {
-        const order = (GENRES as readonly string[]).indexOf(genre);
-        db.insert(s.genres).values({ name: genre, position: order }).onConflictDoNothing().run();
         db.insert(s.workGenres).values({ work: slug, genre, position }).run();
       });
     }
-    if (values.source) {
+    if (sourceChange) {
       const role = values['source-role'] ?? 'original';
       if (role !== 'original' && role !== 'relay') throw new Error('--source-role must be original or relay');
       const same = and(eq(s.sources.work, slug), eq(s.sources.role, role));
       const old = db.select().from(s.sources).where(same).get();
-      const language = values['source-language'] ?? old?.language;
+      const url = values.source ?? old?.url;
+      if (!url) throw new Error(`There is no ${role} source yet: give its address with --source.`);
+      if (values.source === undefined && values['source-language'] === undefined)
+        throw new Error('--source-role says which source to change: add --source or --source-language.');
+      const given = values['source-language'];
+      const language = given === undefined ? old?.language : assertReadable(given, 'source language');
       if (!language) throw new Error('A new source needs --source-language (for example en or ru).');
-      if (!old)
-        db.insert(s.sources).values({ id: Bun.randomUUIDv7(), work: slug, role, language, url: values.source }).run();
+      if (!old) db.insert(s.sources).values({ id: Bun.randomUUIDv7(), work: slug, role, language, url }).run();
       // A new address means the recorded hash no longer describes the text.
       else
         db.update(s.sources)
-          .set({ url: values.source, language, textHash: old.url === values.source ? old.textHash : null })
+          .set({ url, language, textHash: old.url === url ? old.textHash : null })
           .where(same)
           .run();
     }

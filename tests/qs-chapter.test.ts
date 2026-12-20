@@ -34,6 +34,12 @@ test('damaged or empty input is refused and the chapter is kept', () => {
   expect(get()).toBe('نص جديد\n');
 });
 
+test('an empty title or position is refused', () => {
+  expect(box.qs([...put, '--title', ''], body).err).toContain('empty');
+  for (const bad of ['', '0', '1.5']) expect(box.qs([...put, '--position', bad], body).err).toContain('--position');
+  expect(get()).toBe('نص جديد\n');
+});
+
 test('a new chapter needs a title', () => {
   expect(box.qs(['chapter', 'put', 'the-cats-of-ulthar', '2'], body).err).toContain('--title');
 });

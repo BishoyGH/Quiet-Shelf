@@ -1,4 +1,6 @@
 import { afterAll, expect, test } from 'bun:test';
+import { join } from 'node:path';
+import { closeDb, openDb } from '../src/db/client';
 import { addCats, sandbox } from './helpers/qs';
 
 const box = sandbox();
@@ -18,6 +20,29 @@ test('work set changes only what is given', () => {
   expect(box.qs(['work', 'set', 'the-cats-of-ulthar', '--title', 'قطط', '--genre', 'خيال']).code).toBe(0);
   const work = show();
   expect([work.title, work.year, work.genres]).toEqual(['قطط', '1920', ['خيال']]);
+});
+
+test('a source can be changed without repeating its address', () => {
+  expect(box.qs(['work', 'set', 'the-cats-of-ulthar', '--source-language', 'ru']).code).toBe(0);
+  expect([show().sources[0].language, show().sources[0].url]).toEqual(['ru', 'https://example.org/cats']);
+  const relay = box.qs(['work', 'set', 'the-cats-of-ulthar', '--source-role', 'relay', '--source-language', 'en']);
+  expect(relay.err).toContain('--source');
+});
+
+test('genres take the order of GENRES even if the table has another', () => {
+  const db = openDb(join(box.dir, 'test.sqlite'));
+  // As after a reorder of GENRES: another genre sits where this one belongs.
+  db.$client.run('delete from work_genres');
+  db.$client.run('delete from genres');
+  db.$client.run("insert into genres (name, position) values ('خيال', 0)");
+  closeDb(db);
+  expect(box.qs(['work', 'set', 'the-cats-of-ulthar', '--genre', 'رعب']).err).toBe('');
+  expect(show().genres).toEqual(['رعب']);
+});
+
+test('empty values are refused', () => {
+  for (const option of ['--year', '--original', '--color', '--source'])
+    expect(box.qs(['work', 'set', 'the-cats-of-ulthar', option, '']).err).toContain('empty');
 });
 
 test('work add and set refuse bad input and write nothing', () => {
