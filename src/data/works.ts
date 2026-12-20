@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import { addedDate } from './added';
-import { books, workUrl, authorsOf, isMultiChapter, shelves, shelvesOf, worksOf, type Shelf } from './site';
+import { authorsOf, books, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
 
 // Per-work data shared by the home library and the shelf pages: chapter URLs, reading time
 // from the real text, shelf membership. Entries whose text is not on this branch are skipped.

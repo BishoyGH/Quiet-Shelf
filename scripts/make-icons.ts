@@ -1,8 +1,9 @@
 // Generates the app icons (public/icons/*) from one drawn SVG: a small shelf of books.
 // No fonts are needed, so the result is identical on every machine. Run: bun run icons
 // Change the colours or shapes below, then re-run and commit the PNGs.
-import sharp from 'sharp';
+
 import { mkdirSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
 
 const BG = '#F5EFE0'; // paper theme background
 const SHELF = '#3B3328'; // paper theme text colour

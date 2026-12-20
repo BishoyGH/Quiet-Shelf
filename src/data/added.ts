@@ -10,7 +10,7 @@ export function addedDate(paths: string[]): string {
       .map((s) => s.trim())
       .filter(Boolean)
       .map((s) => Date.parse(s))
-      .filter((n) => !isNaN(n));
+      .filter((n) => !Number.isNaN(n));
     if (times.length) return new Date(Math.min(...times)).toISOString();
   } catch {}
   return new Date().toISOString();

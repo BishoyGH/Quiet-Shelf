@@ -1509,7 +1509,6 @@ p.flash {
   line-height: 1.7;
 }
 .marks-list .mk-t {
-  display: block;
   font-family: "QS Brackets", "Amiri", serif;
   overflow: hidden;
   display: -webkit-box;

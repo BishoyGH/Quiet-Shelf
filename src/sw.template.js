@@ -71,7 +71,7 @@ async function handleNavigation(req, url) {
       });
     }
     return res;
-  } catch (e) {
+  } catch {
     const hit = (await pages.match(url.pathname)) || (await caches.match(url.pathname, { ignoreSearch: true }));
     if (hit) return hit;
     const off = await caches.match('/offline/');

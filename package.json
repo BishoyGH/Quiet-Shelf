@@ -10,14 +10,21 @@
     "check:files": "bun scripts/check-file-count.ts",
     "preview": "bun --bun astro preview",
     "images": "bun scripts/optimize-images.ts",
-    "icons": "bun scripts/make-icons.ts"
+    "icons": "bun scripts/make-icons.ts",
+    "typecheck": "bun --bun astro check",
+    "lint": "biome check",
+    "test": "bun test",
+    "check": "bun run typecheck && bun run lint && bun run test"
   },
   "dependencies": {
     "astro": "^7.4.14"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "^2.6.11",
     "@types/bun": "^1.5.0",
     "sharp": "^0.35.6",
+    "typescript": "^6",
     "wrangler": "^4.171.1"
   },
   "packageManager": "bun@1.5.0"

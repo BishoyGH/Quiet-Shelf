@@ -1,6 +1,6 @@
 // Warns when the build output nears Cloudflare's static-assets limits
 // (20,000 files per version, 25 MiB per file). Warns at 15,000 files; fails at 20,000.
-import { readdirSync, statSync, existsSync } from 'node:fs';
+import { existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const WARN = 15000,

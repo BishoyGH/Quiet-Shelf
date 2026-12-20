@@ -14,7 +14,9 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
 - `bun run icons`: regenerate `public/icons/`
 
-There are no tests or linter. `bun run build` is the verification step.
+- `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
+
+Verify changes with `bun run check` and `bun run build`.
 
 ## Architecture
 

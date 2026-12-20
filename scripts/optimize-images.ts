@@ -5,9 +5,10 @@
 // For each image it tries lossless, near-lossless and a lossy quality sweep, keeps the
 // smallest result whose PSNR vs the resized reference is >= MIN_PSNR, and prints the
 // <img> snippet with real width/height.
-import sharp from 'sharp';
-import { readdir, mkdir, stat, writeFile } from 'node:fs/promises';
+
+import { mkdir, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import sharp, { type WebpOptions } from 'sharp';
 
 const SRC = 'image-src',
   OUT = 'public/images';
@@ -43,7 +44,7 @@ for (const book of await readdir(SRC).catch(() => [])) {
     const ref = await base().raw().toBuffer({ resolveWithObject: true });
     const { width, height } = ref.info;
 
-    const tries = [{ label: 'lossless', o: { lossless: true } }];
+    const tries: { label: string; o: WebpOptions }[] = [{ label: 'lossless', o: { lossless: true } }];
     for (const q of [100, 90, 80, 70, 60])
       tries.push({ label: `near-lossless ${q}`, o: { lossless: true, nearLossless: true, quality: q } });
     for (let q = 80; q >= 20; q -= 5) tries.push({ label: `lossy q${q}`, o: { quality: q } });

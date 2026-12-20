@@ -2,9 +2,10 @@
 // of the whole build (so every deploy gets a new shell cache and readers see the update bar).
 // Also writes dist/offline-manifest.json, the list the "download the library" button works from.
 // Fails if a precached URL does not exist in dist/.
-import { readdirSync, statSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+
 import { createHash } from 'node:crypto';
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
 const dir = process.argv[2] ?? 'dist';
