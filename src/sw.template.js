@@ -3,25 +3,26 @@
 const VERSION = '__VERSION__';
 const PRECACHE = __PRECACHE__;
 const SHELL = 'qs-shell-' + VERSION; // replaced on every deploy
-const PAGES = 'qs-pages';            // pages the reader opened; kept across deploys
-const ASSETS = 'qs-assets';          // fonts, icons, images; kept across deploys
-const BOOKS = 'qs-books';            // chapters saved with the "save book" button; kept across deploys
+const PAGES = 'qs-pages'; // pages the reader opened; kept across deploys
+const ASSETS = 'qs-assets'; // fonts, icons, images; kept across deploys
+const BOOKS = 'qs-books'; // chapters saved with the "save book" button; kept across deploys
 
 self.addEventListener('install', (event) => {
   // Not skipWaiting(): the page decides when to switch (update bar), so text never changes mid-chapter.
   event.waitUntil(
     caches.open(SHELL).then((c) =>
       // One failing URL must not break the whole install.
-      Promise.all(PRECACHE.map((u) => c.add(u).catch(() => {})))
-    )
+      Promise.all(PRECACHE.map((u) => c.add(u).catch(() => {}))),
+    ),
   );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys()
+    caches
+      .keys()
       .then((keys) => Promise.all(keys.filter((k) => k.startsWith('qs-shell-') && k !== SHELL).map(retire)))
-      .then(() => self.clients.claim())
+      .then(() => self.clients.claim()),
   );
 });
 
@@ -65,7 +66,9 @@ async function handleNavigation(req, url) {
     if (res.ok) {
       pages.put(url.pathname, res.clone());
       // Keep a saved copy fresh too (translations get revised).
-      caches.open(BOOKS).then(async (b) => { if (await b.match(url.pathname)) b.put(url.pathname, res.clone()); });
+      caches.open(BOOKS).then(async (b) => {
+        if (await b.match(url.pathname)) b.put(url.pathname, res.clone());
+      });
     }
     return res;
   } catch (e) {
@@ -87,6 +90,15 @@ async function cacheFirst(req) {
 function withTimeout(p, ms) {
   return new Promise((resolve, reject) => {
     const t = setTimeout(() => reject(new Error('timeout')), ms);
-    p.then((r) => { clearTimeout(t); resolve(r); }, (e) => { clearTimeout(t); reject(e); });
+    p.then(
+      (r) => {
+        clearTimeout(t);
+        resolve(r);
+      },
+      (e) => {
+        clearTimeout(t);
+        reject(e);
+      },
+    );
   });
 }

@@ -5,7 +5,12 @@ import { execFileSync } from 'node:child_process';
 export function addedDate(paths: string[]): string {
   try {
     const out = execFileSync('git', ['log', '--diff-filter=A', '--format=%aI', '--', ...paths], { encoding: 'utf8' });
-    const times = out.split('\n').map((s) => s.trim()).filter(Boolean).map((s) => Date.parse(s)).filter((n) => !isNaN(n));
+    const times = out
+      .split('\n')
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .map((s) => Date.parse(s))
+      .filter((n) => !isNaN(n));
     if (times.length) return new Date(Math.min(...times)).toISOString();
   } catch {}
   return new Date().toISOString();

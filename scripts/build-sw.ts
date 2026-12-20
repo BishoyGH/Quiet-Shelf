@@ -8,7 +8,10 @@ import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 
 const dir = process.argv[2] ?? 'dist';
-if (!existsSync(dir)) { console.error(`No ${dir}/ folder; run the build first.`); process.exit(1); }
+if (!existsSync(dir)) {
+  console.error(`No ${dir}/ folder; run the build first.`);
+  process.exit(1);
+}
 
 const files: string[] = [];
 (function walk(d: string) {
@@ -31,11 +34,16 @@ const shell = ['/', '/offline/', '/reading/', '/bookmarks/', '/settings/', '/man
 const precache = [
   ...shell,
   // Optional reading fonts (Scheherazade, Naskh) are cached the first time they are chosen.
-  ...files.map(rel).filter((u) => /^\/(fonts|icons|_astro)\//.test(u) && !/^\/fonts\/(scheherazade|noto-naskh)/.test(u)),
+  ...files
+    .map(rel)
+    .filter((u) => /^\/(fonts|icons|_astro)\//.test(u) && !/^\/fonts\/(scheherazade|noto-naskh)/.test(u)),
 ];
 for (const u of precache) {
   const path = u.endsWith('/') ? join(dir, u, 'index.html') : join(dir, u);
-  if (!existsSync(path)) { console.error(`Precache URL missing from ${dir}/: ${u}`); process.exit(1); }
+  if (!existsSync(path)) {
+    console.error(`Precache URL missing from ${dir}/: ${u}`);
+    process.exit(1);
+  }
 }
 
 // Every page and illustration with a content hash, so a reader only fetches what changed.

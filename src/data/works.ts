@@ -19,8 +19,17 @@ export async function getWorks() {
       : stories.filter((s) => s.id === b.slug);
     const w = own.reduce((n, e) => n + words(e.body ?? ''), 0);
     return {
-      slug: b.slug, kind: b.kind, url: workUrl(b), title: b.title, author: b.author, authors: authorsOf(b), authorOriginal: b.authorOriginal,
-      original: b.original, year: b.year, genres: b.genres, color: b.color,
+      slug: b.slug,
+      kind: b.kind,
+      url: workUrl(b),
+      title: b.title,
+      author: b.author,
+      authors: authorsOf(b),
+      authorOriginal: b.authorOriginal,
+      original: b.original,
+      year: b.year,
+      genres: b.genres,
+      color: b.color,
       shelves: shelvesOf(b).map((s) => s.slug),
       chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
       minutes: Math.max(1, Math.round(w / WPM)),
