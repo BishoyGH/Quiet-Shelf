@@ -23,3 +23,9 @@ jobs:
       - run: bun run check
       - run: bun run build # includes the file-count and file-size limits
       - run: bun run check:links
+      - name: Dump round trip # restore then dump must change no file
+        run: |
+          bun run qs restore
+          bun run qs dump
+          git status --porcelain data/dump
+          test -z "$(git status --porcelain data/dump)"

@@ -206,7 +206,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P2.2 Schema and migrations.** Write `src/db/schema.ts` for the tables above, with foreign keys, unique constraints and allowed values. Generate the first migration.
   - Needs: P2.1
   - Done when: migrating an empty file works, and tests show that invalid rows are refused.
-- [ ] **P2.3 Dump and restore.** Add the `qs` command-line tool (`tools/qs.ts`) with `qs dump` and `qs restore`. The dump refuses a chapter whose stored hash does not match its text, so an edit made directly in Studio cannot slip through.
+- [x] **P2.3 Dump and restore.** Add the `qs` command-line tool (`tools/qs.ts`) with `qs dump` and `qs restore`. The dump refuses a chapter whose stored hash does not match its text, so an edit made directly in Studio cannot slip through.
   - Needs: P2.2
   - Done when: restore followed by dump changes no file, and this runs in CI and the pre-commit hook.
 - [ ] **P2.4 Database commands.** Add `db:generate`, `db:migrate`, `db:reset` (delete, migrate, restore from the dump), `db:studio` and `db:check` (integrity, foreign keys, hashes).

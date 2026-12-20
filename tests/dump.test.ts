@@ -1,0 +1,147 @@
+import { afterAll, expect, test } from 'bun:test';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { closeDb, migrateDb, openDb } from '../src/db/client';
+import * as s from '../src/db/schema';
+import { difference, dump, markSynced, readDump, restore } from '../tools/db/dump';
+import { hashText } from '../tools/db/hash';
+
+const root = mkdtempSync(join(tmpdir(), 'qs-dump-'));
+afterAll(() => rmSync(root, { recursive: true, force: true }));
+
+const body = '> «قطط أولثار»\n\nيُقال إن في أولثار… ١٢٣\n';
+
+// A database with a row in every table.
+function sample(name: string) {
+  const dbPath = join(root, `${name}.sqlite`);
+  const dir = join(root, name);
+  const db = openDb(dbPath);
+  migrateDb(db);
+  const h = hashText(body);
+  const work = 'the-cats-of-ulthar';
+  const at = { work, chapter: 1 };
+  db.insert(s.authors).values({ name: 'هـ. ف. لافكرافت' }).run();
+  db.insert(s.genres).values({ name: 'رعب', position: 0 }).run();
+  db.insert(s.shelves)
+    .values({ slug: 'l', position: 0, title: 'رف', blurb: 'نبذة', color: '#000', match: { genres: ['رعب'] } })
+    .run();
+  db.insert(s.works)
+    .values({
+      slug: work,
+      kind: 'story',
+      title: 'قطط أولثار',
+      original: 'The Cats of Ulthar',
+      byline: 'هـ. ف. لافكرافت',
+      bylineOriginal: 'H. P. Lovecraft',
+      year: '1920',
+      blurb: 'نبذة',
+      color: '#111111',
+      addedAt: '2026-12-01T00:00:00.000Z',
+    })
+    .run();
+  db.insert(s.workAuthors).values({ work, author: 'هـ. ف. لافكرافت', position: 0 }).run();
+  db.insert(s.workGenres).values({ work, genre: 'رعب', position: 0 }).run();
+  db.insert(s.chapters).values({ work, number: 1, position: 1, title: 'قطط', body, bodyHash: h }).run();
+  db.insert(s.images).values({ work, file: 'a.webp', alt: 'قط' }).run();
+  db.insert(s.glossary).values({ id: 'g', english: 'Ulthar', arabic: 'أولثار', work }).run();
+  db.insert(s.sources).values({ id: 'o', work, role: 'original', language: 'en', url: 'https://x' }).run();
+  db.insert(s.alignments)
+    .values({
+      ...at,
+      id: 'a',
+      sourceId: 'o',
+      chapterHash: h,
+      sourceHash: h,
+      arabicParagraphs: [1],
+      sourceParagraphs: [1, 2],
+    })
+    .run();
+  db.insert(s.checks)
+    .values({ ...at, chapterHash: h, name: 'dialect', version: 1, result: 'pass' })
+    .run();
+  db.insert(s.reviews)
+    .values({
+      ...at,
+      id: 'r',
+      stage: 'review',
+      session: 's',
+      model: 'm',
+      sourceHash: h,
+      textHashBefore: h,
+      scores: { msa: 5 },
+      startedAt: 'now',
+    })
+    .run();
+  db.insert(s.findings).values({ id: 'f', review: 'r', category: 'name', severity: 'minor', status: 'fixed' }).run();
+  db.insert(s.bibleQuotes)
+    .values({ ...at, id: 'b', reference: 'يوحنا ٣: ١٦', text: 'نص' })
+    .run();
+  db.insert(s.allowlist).values({ id: 'x', check: 'dialect', value: 'مش', reason: 'اسم' }).run();
+  return { db, dbPath, dir };
+}
+
+test('dump, restore and dump again give the same files', () => {
+  const { db, dbPath, dir } = sample('round');
+  dump(db, dir, dbPath);
+  const first = readDump(dir);
+  expect(first.get('works/the-cats-of-ulthar/chapter-01.md')).toBe(body);
+  closeDb(db);
+
+  const copy = join(root, 'copy.sqlite');
+  restore(copy, dir);
+  const restored = openDb(copy);
+  expect(difference(restored, dir)).toEqual([]);
+  expect(dump(restored, dir)).toEqual([]);
+  expect(readDump(dir)).toEqual(first);
+  closeDb(restored);
+});
+
+test('dump refuses a chapter edited without its hash', () => {
+  const { db, dir } = sample('edited');
+  db.update(s.chapters).set({ body: 'نص آخر' }).run();
+  expect(() => dump(db, dir)).toThrow(/the-cats-of-ulthar chapter 1/);
+  closeDb(db);
+});
+
+test('restore refuses to lose changes that were never dumped', () => {
+  const { db, dbPath, dir } = sample('unsaved');
+  dump(db, dir, dbPath);
+  db.update(s.works).set({ title: 'عنوان جديد' }).run();
+  closeDb(db);
+  expect(() => restore(dbPath, dir)).toThrow(/never dumped/);
+  restore(dbPath, dir, { force: true });
+});
+
+test('restore takes newer files over an unchanged database', () => {
+  const { db, dbPath, dir } = sample('pulled');
+  dump(db, dir, dbPath);
+  closeDb(db);
+  const file = join(dir, 'authors.json');
+  writeFileSync(file, readFileSync(file, 'utf8').replace('[', '[\n  { "name": "مؤلف" },'));
+  restore(dbPath, dir);
+  const after = openDb(dbPath);
+  expect(after.select().from(s.authors).all()).toHaveLength(2);
+  closeDb(after);
+});
+
+test('a chapter file that does not match its hash is refused, and the database is kept', () => {
+  const { db, dbPath, dir } = sample('broken');
+  dump(db, dir, dbPath);
+  closeDb(db);
+  writeFileSync(join(dir, 'works/the-cats-of-ulthar/chapter-01.md'), 'نص آخر');
+  expect(() => restore(dbPath, dir)).toThrow(/does not match/);
+  const kept = openDb(dbPath);
+  expect(kept.select().from(s.works).all()).toHaveLength(1);
+  closeDb(kept);
+});
+
+test('an untouched database older than the schema can still be restored', () => {
+  const { db, dbPath, dir } = sample('older');
+  dump(db, dir, dbPath);
+  // As if a later migration had added this column: the database does not have it yet.
+  db.$client.run('alter table works drop column blurb');
+  markSynced(db, dbPath);
+  closeDb(db);
+  restore(dbPath, dir);
+});

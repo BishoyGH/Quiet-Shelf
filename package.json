@@ -16,6 +16,7 @@
     "test": "bun test",
     "check": "bun run typecheck && bun run lint && bun run test",
     "prepare": "lefthook install",
+    "qs": "bun tools/qs.ts",
     "check:links": "bun scripts/check-links.ts"
   },
   "dependencies": {
