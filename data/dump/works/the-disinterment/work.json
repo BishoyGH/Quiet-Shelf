@@ -1,0 +1,55 @@
+{
+  "slug": "the-disinterment",
+  "kind": "story",
+  "title": "نبش القبر",
+  "original": "The Disinterment",
+  "byline": "دوِين و. ريمل وهـ. ف. لافكرافت",
+  "bylineOriginal": "Duane W. Rimel and H. P. Lovecraft",
+  "year": "1937",
+  "blurb": "رجل مصاب بالجذام يقبل أن يُدفن حيًّا بعقار هايتي ليبعثه صديقه الجرّاح، فيستيقظ في جسد لا يعرفه.",
+  "color": "#3a2f2f",
+  "addedAt": "2026-12-17T07:01:14.000Z",
+  "authors": [
+    {
+      "author": "دوِين و. ريمل",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نبش القبر",
+      "note": null,
+      "bodyHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "64e27af74271146b",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_29/Issue_1/The_Disinterment",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "the-huntsman",
+  "kind": "story",
+  "title": "الصيّاد",
+  "original": "The Huntsman",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "في ظهيرة حارّة تلقى فلاحة زوجها الصيّاد الذي زُوّج بها وهو سكران، فتسأله أن يعود إليها، ويشرح لها لماذا لن يفعل.",
+  "color": "#5c5a3e",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الصيّاد",
+      "note": null,
+      "bodyHash": "652d90f5917e2143e7c3bb01abde427df0ca377325619274664eb21fcbf7cddb",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "4db25323620ad89e",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1944",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

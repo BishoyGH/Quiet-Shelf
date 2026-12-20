@@ -1,0 +1,51 @@
+{
+  "slug": "a-reminiscence-of-dr-samuel-johnson",
+  "kind": "story",
+  "title": "ذكرى من أيام الدكتور صموئيل جونسون",
+  "original": "A Reminiscence of Dr. Samuel Johnson",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1917",
+  "blurb": "رجل يزعم أنه في الثامنة والعشرين بعد المئتين يستعيد صحبته للدكتور جونسون وناديه الأدبي، في محاكاة ساخرة لنثر القرن الثامن عشر.",
+  "color": "#5a4628",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ذكرى من أيام الدكتور صموئيل جونسون",
+      "note": "محاكاة ساخرة لأسلوب القرن الثامن عشر، كتبها لافكرافت باسم مستعار، ويزعم راويها أنه بلغ السابعة والعشرين بعد المئتين.",
+      "bodyHash": "862407b5b25dc0b509172e2d078e9de793379c524b9e094fc2419caa5c04748e",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "676688df7cd961db",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_United_Amateur/November_1917/A_Reminiscence_of_Dr._Samuel_Johnson",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

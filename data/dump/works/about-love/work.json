@@ -1,0 +1,51 @@
+{
+  "slug": "about-love",
+  "kind": "story",
+  "title": "عن الحب",
+  "original": "About Love",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "يحكي مالك أرض كيف أحبّ سنوات طويلة زوجة صديقه، ولم يعترف لها إلا في مقصورة قطار يوم الفراق. الثالثة من ثلاث قصص.",
+  "color": "#5a4f62",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عن الحب",
+      "note": null,
+      "bodyHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0a6dd42de71e16fd",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

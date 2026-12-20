@@ -1,0 +1,55 @@
+{
+  "slug": "history-of-the-necronomicon",
+  "kind": "story",
+  "title": "تاريخ النيكرونوميكون",
+  "original": "History of the Necronomicon",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "سيرة متخيَّلة للكتاب الملعون ومؤلفه الحزرد المجنون وترجماته ونسخه.",
+  "color": "#3f2f2f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "تاريخ النيكرونوميكون",
+      "note": null,
+      "bodyHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fa3a57d82e818b54",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/History_of_the_Necronomicon",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

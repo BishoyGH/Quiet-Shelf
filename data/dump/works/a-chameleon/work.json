@@ -1,0 +1,51 @@
+{
+  "slug": "a-chameleon",
+  "kind": "story",
+  "title": "الحرباء",
+  "original": "A Chameleon",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1884",
+  "blurb": "يحكم مفوّض شرطة في قضية كلب عضّ صائغًا، ويغيّر حكمه مع كل تلميحة عن صاحب الكلب، كما تغيّر الحرباء لونها.",
+  "color": "#6a6a3a",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الحرباء",
+      "note": null,
+      "bodyHash": "d30b71a1794ea2b9a003db8075fcc204881d53052a8d86b4d617fd4d4ce4f0c2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "c6bb49c410ce41e8",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13417",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

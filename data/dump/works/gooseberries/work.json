@@ -1,0 +1,51 @@
+{
+  "slug": "gooseberries",
+  "kind": "story",
+  "title": "عنب الثعلب",
+  "original": "Gooseberries",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "يروي طبيب بيطري كيف حقّق أخوه حلمه بضيعة صغيرة وعنب ثعلب، وكيف جعلته سعادة الأخ الراضية لا يطيق سلام الأحياء الهانئين. الثانية من ثلاث قصص.",
+  "color": "#5f6a4a",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عنب الثعلب",
+      "note": null,
+      "bodyHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b716940ef18b4863",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "the-queen-of-spades",
+  "kind": "story",
+  "title": "ملكة البستوني",
+  "original": "Пиковая дама / The Queen of Spades",
+  "byline": "ألكسندر بوشكين",
+  "bylineOriginal": "Alexander Pushkin",
+  "year": "1834",
+  "blurb": "ضابط مهندس مقتصد يسمع عن سرّ ثلاث أوراق رابحة تملكه كونتيسة عجوز في بطرسبورغ، فيقتحم غرفتها ليلًا طامعًا في الثروة.",
+  "color": "#2f3a4a",
+  "addedAt": "2026-12-16T20:47:39.000Z",
+  "authors": [
+    {
+      "author": "ألكسندر بوشكين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ملكة البستوني",
+      "note": null,
+      "bodyHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "e012bd23f2f2a159",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/55219",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

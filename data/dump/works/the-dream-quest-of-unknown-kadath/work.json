@@ -1,0 +1,55 @@
+{
+  "slug": "the-dream-quest-of-unknown-kadath",
+  "kind": "story",
+  "title": "سعي كاداث المجهولة في عالم الأحلام",
+  "original": "The Dream-Quest of Unknown Kadath",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "راندولف كارتر يحلم ثلاث مرات بمدينة غروب عجيبة ثم يُحرَم منها، فيخوض أرض الأحلام كلها من غابة الزوغ إلى القمر وهاوية الغيلان بحثًا عن كاداث المجهولة ليسأل الآلهة أن تدلّه عليها.",
+  "color": "#34405e",
+  "addedAt": "2026-12-17T06:53:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "أساطير",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "سعي كاداث المجهولة في عالم الأحلام",
+      "note": "في القصة أوصاف عنصرية لـ«الرجال السود» في بارغ وللعبيد وللتجار «الداكنين»، وهي من تعصّب المؤلف وعصره لا من رأي هذه الترجمة. وفيها كذلك مشاهد عنف وتعذيب.",
+      "bodyHash": "3855f7a0f90c30ca2511b7105385d2c8c498edefc2e515fc9f032a0f8805ed78",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "3432fb2b058eff81",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Dream-Quest_of_Unknown_Kadath",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

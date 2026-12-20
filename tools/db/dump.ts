@@ -23,6 +23,8 @@ const SHARED = [
   ['shelves', s.shelves, ['position']],
   ['glossary', s.glossary, ['id']],
   ['allowlist', s.allowlist, ['id']],
+  ['notes', s.notes, ['id']],
+  ['note_works', s.noteWorks, ['note', 'work']],
 ] as const;
 
 // Lists inside each work.json, with their row order. The `work` column is left out of the file.

@@ -1,0 +1,51 @@
+{
+  "slug": "the-unnamable",
+  "kind": "story",
+  "title": "ما لا يُسمّى",
+  "original": "The Unnamable",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "في مقبرة أركام العتيقة يجادل كاتبُ رعب مديرَ مدرسة متشككًا في وجود ما لا يُسمّى، ثم يقترب الليل من بيت مهجور.",
+  "color": "#34403a",
+  "addedAt": "2026-12-17T06:41:04.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ما لا يُسمّى",
+      "note": null,
+      "bodyHash": "d665566ad87e9ddbd37f6f9753e8a435dcb0ccbaf67fd560033f16672b08881a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "5459a6e37685dc20",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_6/Issue_1/The_Unnamable",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

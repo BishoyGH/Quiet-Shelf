@@ -4,6 +4,7 @@ import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
 import { chapter } from './commands/chapter';
 import { glossary } from './commands/glossary';
+import { note } from './commands/note';
 import { work } from './commands/work';
 import { difference, dump, restore } from './db/dump';
 
@@ -16,10 +17,11 @@ const USAGE = `Usage: bun run qs <command>
                                   --color [--author]... [--genre]... [--source --source-role --source-language]
   chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
+  note list [<slug>] | add        --kind (--text | --file) [--heading] [--work]...
 Options for every command: --db <file> (default ${DB}); dump and restore also take
  --dir <folder> (default ${DUMP})`;
 
-const COMMANDS: Record<string, (argv: string[]) => string> = { work, chapter, glossary };
+const COMMANDS: Record<string, (argv: string[]) => string> = { work, chapter, glossary, note };
 
 // The commit takes what is staged, so a dump that was written but not added would be left behind.
 function assertStaged(dir: string) {

@@ -1,0 +1,51 @@
+{
+  "slug": "ward-no-6",
+  "kind": "story",
+  "title": "العنبر رقم ٦",
+  "original": "Палата № 6 / Ward No. 6",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1892",
+  "blurb": "طبيب مستشفى في مدينة نائية يفقد إيمانه بجدوى عمله، فيبدأ يتردد على عنبر المجانين ليحاور نزيلًا مثقفًا يعاني جنون الاضطهاد. وتجرّ هذه الصداقة الغريبة أهل المدينة إلى الشك في عقل الطبيب نفسه.",
+  "color": "#4b5a52",
+  "addedAt": "2026-12-17T06:23:14.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "العنبر رقم ٦",
+      "note": null,
+      "bodyHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "9c094bea87eab5a4",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

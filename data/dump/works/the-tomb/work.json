@@ -1,0 +1,55 @@
+{
+  "slug": "the-tomb",
+  "kind": "story",
+  "title": "المقبرة",
+  "original": "The Tomb",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1922",
+  "blurb": "من محبسه في مصحّة المجانين يروي جيرفاس دادلي كيف قضى شبابه حالمًا أمام مقبرة مهجورة في الوادي، وماذا سمع ورأى حين فتح بابها أخيرًا.",
+  "color": "#2c3a2e",
+  "addedAt": "2026-12-17T06:46:49.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المقبرة",
+      "note": null,
+      "bodyHash": "55a4db709c349e8f34743936875a7ae378077a034d1e22931935a2d45b2399f3",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6da7140b09d83454",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_7/Issue_1/The_Tomb",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

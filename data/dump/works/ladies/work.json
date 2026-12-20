@@ -1,0 +1,51 @@
+{
+  "slug": "ladies",
+  "kind": "story",
+  "title": "السيدات",
+  "original": "Ladies",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "مدير مدارس يفاخر بأنه لا يمنح الوظائف بالوساطة، ثم تنهال عليه وساطات السيدات من كل جانب.",
+  "color": "#7a2f3b",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السيدات",
+      "note": null,
+      "bodyHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "c00f3d43c6c17253",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

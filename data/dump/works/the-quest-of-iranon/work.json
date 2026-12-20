@@ -1,0 +1,62 @@
+{
+  "slug": "the-quest-of-iranon",
+  "kind": "story",
+  "title": "سعي إيرانون",
+  "original": "The Quest of Iranon",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1935",
+  "blurb": "مغنٍّ شاب مكلّل بالكرم يجوب المدن بحثًا عن إيرا، مدينة الرخام والزبرجد التي يذكر أنه كان أميرها، وعن أناس يفهمون أغانيه.",
+  "color": "#4a4a6a",
+  "addedAt": "2026-12-09T07:25:26.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "سعي إيرانون",
+      "note": null,
+      "bodyHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "«وراء تلال كارثيان تقع أونَي، مدينة العيدان والرقص.» رسم توضيحي بريشة فيرجل فينلي، «ويرد تيلز».",
+      "caption": "«وراء تلال كارثيان تقع أونَي، مدينة العيدان والرقص.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "18de494ef80c6659",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73182",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

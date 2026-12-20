@@ -1,0 +1,51 @@
+{
+  "slug": "the-album",
+  "kind": "story",
+  "title": "الألبوم",
+  "original": "The Album",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1884",
+  "blurb": "موظفون يهدون رئيسهم ألبومًا بصورهم في حفل مؤثر، فما مصير الصور حين يصل الألبوم إلى البيت؟",
+  "color": "#5b4632",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الألبوم",
+      "note": null,
+      "bodyHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "eb309cfcdf6c6a27",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

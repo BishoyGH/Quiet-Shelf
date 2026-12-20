@@ -1,0 +1,55 @@
+{
+  "slug": "the-hound",
+  "kind": "story",
+  "title": "الكلب",
+  "original": "The Hound",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "صديقان ضجرا من الحياة ينبشان القبور لإشباع ولعهما بالرعب، فتتبعهما من مقبرة هولندية تعويذة مسروقة وعواء كلب لا يراه أحد.",
+  "color": "#2f3a2c",
+  "addedAt": "2026-12-17T06:46:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكلب",
+      "note": null,
+      "bodyHash": "3edb4c38c3a2f5bda76dfaf470f5f2d524052243654c8e0b0d8c32de520da510",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "3afcdbcfa32447b5",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_2/The_Hound",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

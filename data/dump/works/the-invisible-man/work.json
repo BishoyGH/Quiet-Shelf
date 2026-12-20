@@ -1,0 +1,279 @@
+{
+  "slug": "the-invisible-man",
+  "kind": "novel",
+  "title": "الرجل الخفي",
+  "original": "The Invisible Man",
+  "byline": "هـ. ج. ويلز",
+  "bylineOriginal": "H. G. Wells",
+  "year": "1897",
+  "blurb": "غريب ملفوف بالعصابات ونظارة زرقاء يصل إلى قرية إيبينغ في عاصفة ثلج، ويخفي تحت لفائفه سرًّا لا يخطر ببال أحد؛ ثم تتحول عزلة عالم غاضب إلى مطاردة تمتد من القرية إلى المدينة.",
+  "color": "#3a4a5c",
+  "addedAt": "2026-12-17T01:53:40.000Z",
+  "authors": [
+    {
+      "author": "هـ. ج. ويلز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "وصول الغريب",
+      "note": null,
+      "bodyHash": "fa9c9e5fc6abbb224eaf963acab9fcc5372b8786216daca3e2df3e48a4512d31",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "أول انطباعات السيد تيدي هنفري",
+      "note": null,
+      "bodyHash": "7d03dea904efba4ba9e690ced24f70a6f9514b429f3c5ad58bb3e4eb8fdf3c75",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الزجاجات الألف وواحدة",
+      "note": null,
+      "bodyHash": "90f767287c4987431551b66e3f07916b1e1ac0ac9c2c2401a1856f6253cbbddc",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "السيد كَس يحاور الغريب",
+      "note": null,
+      "bodyHash": "0ace1d488ccbe4dacb4dec49f06807ff8d93725faa2698130225ce52cfcf331a",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "السطو على بيت القسّ",
+      "note": null,
+      "bodyHash": "c3ab92395f73e1b83bdd62ca3eb70e2f7230e2e021c41283b22fb018ee13fe2a",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الأثاث الذي جنّ",
+      "note": null,
+      "bodyHash": "308302482fe7a3448b8cceb83c33d237d831497c6d4c068405b715c0e2384599",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "كشف الغريب عن نفسه",
+      "note": null,
+      "bodyHash": "b7c6d3cd3e7f49014213791d2191a25cb5d30eb8a29a8fd212eec5f3eb730a44",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "في العبور",
+      "note": null,
+      "bodyHash": "9a03e1dcfcb7d8b087063c5e853276898757e59c9c54fca205bc403cbf21ac04",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "السيد توماس مارفل",
+      "note": null,
+      "bodyHash": "905c1792d1271861120dc83eb060e80953ee14d1104821ed7d89a2fbfe89ca2b",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "زيارة السيد مارفل إلى إيبينغ",
+      "note": null,
+      "bodyHash": "0fc61b4256da318c74f83a708e66b6081c334412410939483734c93c03df14e9",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "في «العربة والجياد»",
+      "note": null,
+      "bodyHash": "fc9bdecfdcb168de9f45c57938f512fbf1c74a4a5166466f2937695cc8868801",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الرجل الخفي يفقد أعصابه",
+      "note": null,
+      "bodyHash": "22a8da65f34ba78252680c2eac09190a4bf14da3adddc7dd5ee9cba2c57fa55d",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "السيد مارفل يناقش استقالته",
+      "note": null,
+      "bodyHash": "a31a42050d0f1189a8ca2e134f279f25f347f4a080215fac3caf791ade88c24b",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "في بورت ستو",
+      "note": null,
+      "bodyHash": "47588b561bc62a77ec9c9ab8cb73084f25ece328f1fb8dd2c3ecd53ea525e2a3",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الرجل الذي كان يجري",
+      "note": null,
+      "bodyHash": "c94925723cc641dc404ef35c240bf632931ca86ce2ac20a8f31e2e7c0771ce94",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "في «لاعبي الكريكيت المرحين»",
+      "note": null,
+      "bodyHash": "835af05f6c5271848d14b8804579a7c09789415394dc3eb4302657a93568768c",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "زائر الدكتور كمب",
+      "note": null,
+      "bodyHash": "1333c9b2f63a1b2b5a001093a4a87708ee757f2b5dab7ad2f1a4f56e8d14e646",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الرجل الخفي ينام",
+      "note": null,
+      "bodyHash": "32a45fe3ccc2160d8acefc6f3bace1f0bf72bbab97d314c246ace3194eca0881",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "بعض المبادئ الأولى",
+      "note": null,
+      "bodyHash": "df6645f56ac0f1398a33269f019d523a2baebd93ac8c407d1603a5a08c3e7a65",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "في البيت بشارع غريت بورتلاند",
+      "note": null,
+      "bodyHash": "67f98e1c16dfd13ac9bce6c9b9d2d9f79f2366b70bac0c9209ec398f307f736b",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "في شارع أكسفورد",
+      "note": null,
+      "bodyHash": "63cf5ff0373a55d774cc68a4876e2f16faa8290364f52e37d5f0652b91a2ebfa",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "في المتجر الكبير",
+      "note": null,
+      "bodyHash": "e652100e9fc868bc4f649849fe6c674f43b394019c3136693f14e685d1b245d2",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "في دروري لين",
+      "note": null,
+      "bodyHash": "fe0bd33855da05cc5163203f06af5c24be9c9cec1e15aec6f62d52864e3c8a4f",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الخطة التي فشلت",
+      "note": null,
+      "bodyHash": "db8ecd36b22a1eb5b6b4f98aff72615e1944f6f497c438d65781ded8bc161067",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "مطاردة الرجل الخفي",
+      "note": null,
+      "bodyHash": "8e7b32feae32fa4d8573c53c9ffcdc817559e218962125f9bdc47d912d81942c",
+      "draftSession": null
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "مقتل ويكستيد",
+      "note": null,
+      "bodyHash": "800181db2fb68fcafd2a51c630c2490829cc3552edf2309ad2cf07a1d9c06da4",
+      "draftSession": null
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "حصار بيت كمب",
+      "note": null,
+      "bodyHash": "f98e98a5096b8e6e1de059b5fbd1f32fd17c510e0b492b6d555deba19cfdc26a",
+      "draftSession": null
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "الصياد المطارد",
+      "note": null,
+      "bodyHash": "6b4033ab3db882cdb037c67d1d2cb10161fbc4446c1365ffea0a4be1ef321c1b",
+      "draftSession": null
+    },
+    {
+      "number": 29,
+      "position": 29,
+      "title": "الخاتمة",
+      "note": null,
+      "bodyHash": "87a221c1ac99326de3e705983619fba4de7533f35b5cbaf4a7b1282470ac9525",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "52edb69a9b61df99",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/5230",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

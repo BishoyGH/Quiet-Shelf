@@ -1,0 +1,59 @@
+{
+  "slug": "till-a-the-seas",
+  "kind": "story",
+  "title": "حتى تجفّ البحار",
+  "original": "Till A' the Seas",
+  "byline": "روبرت هـ. بارلو وهـ. ف. لافكرافت",
+  "bylineOriginal": "R. H. Barlow and H. P. Lovecraft",
+  "year": "1935",
+  "blurb": "في آخر العالم حين تجفّ البحار وتحرق الشمس الأرض، يخرج فتى وحيد يبحث عن بقية البشر وراء الجبال.",
+  "color": "#5a4a2a",
+  "addedAt": "2026-12-17T06:53:50.000Z",
+  "authors": [
+    {
+      "author": "روبرت هـ. بارلو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "حتى تجفّ البحار",
+      "note": "عنوان القصة من بيت لروبرت بيرنز في «وردتي الحمراء»: «حتى تجفّ البحار كلها يا حبيبتي». والمصدر الإنجليزي منقول من ويكي مصدر دون تحديد طبعته الأصلية.",
+      "bodyHash": "dde7235bdaf6c456ae2db8c433662cadda6b3659af09c019fcfda9c149f70f87",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "00b821d1761491ec",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Till_A%27_the_Seas",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

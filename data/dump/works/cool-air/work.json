@@ -1,0 +1,62 @@
+{
+  "slug": "cool-air",
+  "kind": "story",
+  "title": "الهواء البارد",
+  "original": "Cool Air",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "حكاية من العلم المظلم عن طبيب إسباني غامض يحاول هزيمة الموت بالتبريد.",
+  "color": "#5c4a1e",
+  "addedAt": "2026-12-08T09:04:12.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الهواء البارد",
+      "note": null,
+      "bodyHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "«خرج متحسسًا طريقه ووجهه مضمّد بإحكام، ولم أرَ عينيه بعد ذلك أبدًا.» رسم توضيحي من نشر القصة في مجلة «ويرد تيلز»، سبتمبر 1939.",
+      "caption": "«خرج متحسسًا طريقه ووجهه مضمّد بإحكام، ولم أرَ عينيه بعد ذلك أبدًا.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "72295c65c9c7d731",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73177",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

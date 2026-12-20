@@ -1,0 +1,51 @@
+{
+  "slug": "malingerers",
+  "kind": "story",
+  "title": "المتمارضون",
+  "original": "Malingerers",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "أرملة جنرال تعالج الفلاحين بالطب التجانسي، وهم يبالغون في حمد شفائهم قبل أن يبسطوا حاجاتهم.",
+  "color": "#4b5a3a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المتمارضون",
+      "note": null,
+      "bodyHash": "8f4ce64ca7f6036c3da50e97abb7f6edc0a839cde20095f06f2a7d1c730de0e6",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "59fb80aa0c6a43f8",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

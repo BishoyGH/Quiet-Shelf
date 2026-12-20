@@ -1,0 +1,55 @@
+{
+  "slug": "the-book",
+  "kind": "story",
+  "title": "الكتاب",
+  "original": "The Book",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "مخطوطة ممزقة عن كتاب قديم عُثر عليه في دكان عتيق وما كشفه لقارئه. نص غير مكتمل.",
+  "color": "#2f3a3a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكتاب",
+      "note": null,
+      "bodyHash": "1747d05fbca4aa710e17ad3e1a9dc8c885632e371fdeb9acd987525c38eb6abd",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fdc3be43e49f400a",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Book_(Lovecraft)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

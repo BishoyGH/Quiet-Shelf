@@ -1,0 +1,51 @@
+{
+  "slug": "the-lady-with-the-dog",
+  "kind": "story",
+  "title": "السيدة صاحبة الكلب",
+  "original": "The Lady with the Dog",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1899",
+  "blurb": "في يالطا يتعرّف موسكوفيّ متزوج، اعتاد المغامرات العابرة، إلى سيدة شابة تتمشى بكلبها، فتتحول نزوة الصيف إلى حبّ سرّي يغيّر حياتهما.",
+  "color": "#3f6470",
+  "addedAt": "2026-12-16T20:47:16.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السيدة صاحبة الكلب",
+      "note": null,
+      "bodyHash": "1c1250bf7c1129bc747171c46113f4287ed2a89ecb1d285f6c5ad529ab87af6f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ab836692fdf51265",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13415",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

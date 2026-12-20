@@ -1,0 +1,55 @@
+{
+  "slug": "the-curse-of-yig",
+  "kind": "story",
+  "title": "لعنة ييغ",
+  "original": "The Curse of Yig",
+  "byline": "زيليا براون ريد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Zealia Brown Reed, revised by H. P. Lovecraft",
+  "year": "1929",
+  "blurb": "عالمة إثنولوجيا تقصد مستشفى للأمراض العقلية في أوكلاهوما بحثًا عن إله الأفاعي، فيريها الطبيب ما لا ينبغي أن يُرى ويروي لها قصة مستوطنَين قتلا أفعى صغيرة.",
+  "color": "#5a4a1f",
+  "addedAt": "2026-12-16T20:46:46.000Z",
+  "authors": [
+    {
+      "author": "زيليا براون ريد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "لعنة ييغ",
+      "note": "القصة منسوبة إلى زيليا براون ريد (بيشوب)، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها ألفاظ وأوصاف عنصرية بحق الهنود الحمر، تعبّر عن زمن الكاتبة لا عن رأي الموقع، ونُقلت بمعناها.",
+      "bodyHash": "0b66fc091f5589446491b4c771f8b75e9d4824507b59c091aecf1c5e60cee515",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "646cabc500d2b4df",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/70912",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

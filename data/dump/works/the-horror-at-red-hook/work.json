@@ -1,0 +1,51 @@
+{
+  "slug": "the-horror-at-red-hook",
+  "kind": "story",
+  "title": "الرعب في ريد هوك",
+  "original": "The Horror at Red Hook",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "محقق ايرلندي في أحياء بروكلين السفلى يتعقّب عالمًا منعزلًا وعصابة غرباء، فيقوده الأثر إلى سراديب تحت الأرض لا ينبغي أن تُفتح.",
+  "color": "#3b2a3f",
+  "addedAt": "2026-12-16T15:52:23.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرعب في ريد هوك",
+      "note": "في القصة أوصاف عنصرية للمهاجرين وأحياء المدينة وسكانها (الأكراد والسوريين والزنوج والآسيويين وغيرهم)، تعبّر عن تعصّب المؤلف لا عن رأي الموقع. نُقلت بمعناها كما هي.",
+      "bodyHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "826bd655a2e74f3e",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/72966",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

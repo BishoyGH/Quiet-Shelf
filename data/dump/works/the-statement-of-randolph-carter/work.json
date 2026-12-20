@@ -1,0 +1,55 @@
+{
+  "slug": "the-statement-of-randolph-carter",
+  "kind": "story",
+  "title": "إفادة راندولف كارتر",
+  "original": "The Statement of Randolph Carter",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "أمام محققين لا يصدّقونه، يروي راندولف كارتر ما جرى ليلةً في مقبرة عتيقة قرب مستنقع، حين نزل صديقه وارين وحده إلى قبو تحت الأرض وبقي صوته على الهاتف.",
+  "color": "#2f3a33",
+  "addedAt": "2026-12-09T11:22:31.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إفادة راندولف كارتر",
+      "note": null,
+      "bodyHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b1db450624536922",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_5/Issue_2/The_Statement_of_Randolph_Carter",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

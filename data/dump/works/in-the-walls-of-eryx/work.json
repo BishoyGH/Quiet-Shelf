@@ -1,0 +1,59 @@
+{
+  "slug": "in-the-walls-of-eryx",
+  "kind": "story",
+  "title": "في جدران إيريكس",
+  "original": "In the Walls of Eryx",
+  "byline": "كينيث ستيرلنغ وهـ. ف. لافكرافت",
+  "bylineOriginal": "Kenneth Sterling and H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "منقّب عن البلّور على الزهرة يصطدم بجدار لا يُرى في سهل موحل، ويكتشف أنه داخل متاهة نُصبت لأمثاله.",
+  "color": "#3a3a1f",
+  "addedAt": "2026-12-17T11:51:10.000Z",
+  "authors": [
+    {
+      "author": "كينيث ستيرلنغ",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في جدران إيريكس",
+      "note": "تصف القصة سكان الزهرة الأصليين، وتصف الراوي مستعمِرًا، بعبارات استعلائية عنيفة من عصر النص (1936). نُقلت بمعناها، وفي القصة نفسها مفارقة على الراوي.",
+      "bodyHash": "ca8a83add1bccffd581cb8d5c2e61c6cf59570c19030fa8a39e38616f6cea27f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "de640b5e34e269ca",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/In_the_Walls_of_Eryx",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

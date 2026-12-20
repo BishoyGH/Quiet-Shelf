@@ -1,0 +1,111 @@
+{
+  "slug": "the-shadow-out-of-time",
+  "kind": "novel",
+  "title": "الظل الخارج من الزمن",
+  "original": "The Shadow Out of Time",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1936",
+  "blurb": "أستاذ اقتصاد يفقد ذاكرته خمس سنوات ثم يعود تطارده أحلام عن مدينة حجرية ضخمة وكائنات مخروطية، وحين تكشف بعثة في صحراء أستراليا عن كتل منقوشة يكتشف أن الحلم قد لا يكون حلمًا.",
+  "color": "#3a3326",
+  "addedAt": "2026-12-17T07:05:24.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفصل الأول",
+      "note": null,
+      "bodyHash": "225767f912ab4ff680e681cfcab0df1ace13d6c70e4118a4b507ada37f9542ca",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الثاني",
+      "note": null,
+      "bodyHash": "0bab1ed97e0a33b22667f32dc5e8f3bbedeb48281acf85abb9503b9553b07583",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثالث",
+      "note": null,
+      "bodyHash": "ac1e0647c484148931cf593933bbc68a79c1c478adef2813316fb268365382b2",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الرابع",
+      "note": null,
+      "bodyHash": "447b83052be72c4d8e29f04a062a1d5f7a030f369bed2289bf3f8636c58b2921",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الخامس",
+      "note": null,
+      "bodyHash": "502e8bb1cb039e37e0834ffd4b1a66f67c040c9897a51da4aa3f061f983d4a63",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل السادس",
+      "note": null,
+      "bodyHash": "72e89108baf53f881ae43de3723f21d5059f0be3faeb6f1ead4391b2dacabdc8",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السابع",
+      "note": null,
+      "bodyHash": "bd0d3f8b039aaf304a950f25026a8c8169399796aad390e4518b99f131329b8d",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الثامن",
+      "note": null,
+      "bodyHash": "e011e9878638703d9f05dcf3b5c8fb3a40ebf5d7f2288865c5c9c3303d26e80a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "44345b5a499f6fcf",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

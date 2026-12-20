@@ -1,0 +1,55 @@
+{
+  "slug": "the-yellow-wallpaper",
+  "kind": "story",
+  "title": "ورق الجدران الأصفر",
+  "original": "The Yellow Wallpaper",
+  "byline": "شارلوت بركنز غيلمان",
+  "bylineOriginal": "Charlotte Perkins Gilman",
+  "year": "1892",
+  "blurb": "امرأة أمرها زوجها الطبيب بالراحة التامة في غرفة أطفال قديمة، فتبدأ ترى امرأة تزحف خلف نقش ورق الجدران الأصفر.",
+  "color": "#7d6e1c",
+  "addedAt": "2026-12-16T20:52:45.000Z",
+  "authors": [
+    {
+      "author": "شارلوت بركنز غيلمان",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ورق الجدران الأصفر",
+      "note": "تدور القصة حول انهيار امرأة نفسيًا وحول «علاج الراحة» القسري الذي يفرضه عليها زوجها الطبيب. فيها وصف للهلوسة والعزلة والذهان.",
+      "bodyHash": "bb427ebabc423547b5dbecead5888e2f18c6b2d18aba0868853a1edfba744e24",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "d8e2ad8c33d66d82",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1952",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

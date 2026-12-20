@@ -1,0 +1,51 @@
+{
+  "slug": "hush",
+  "kind": "story",
+  "title": "صمتًا!",
+  "original": "Hush!",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "صحفي من الدرجة الرابعة يعود ليلًا ليكتب، فيصير البيت كله رهن طقوس عبقريته وعذابها المصطنع.",
+  "color": "#33415c",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صمتًا!",
+      "note": null,
+      "bodyHash": "6f5c0a04bd7c65abd07b3c5fc65b8afe689a7da7bb80a87774eb1f37ef61f7cc",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "578f8726b380bf32",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

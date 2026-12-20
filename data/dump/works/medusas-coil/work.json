@@ -1,0 +1,62 @@
+{
+  "slug": "medusas-coil",
+  "kind": "story",
+  "title": "لفائف ميدوسا",
+  "original": "Medusa's Coil",
+  "byline": "زيليا ب. بيشوب وهـ. ف. لافكرافت",
+  "bylineOriginal": "Zealia B. Bishop and H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.",
+  "color": "#3a2a2a",
+  "addedAt": "2026-12-16T16:13:10.000Z",
+  "authors": [
+    {
+      "author": "زيليا براون ريد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "لفائف ميدوسا",
+      "note": "في القصة ألفاظ وأوصاف عنصرية بحق السود وأصحاب الأصول الأفريقية (منها لفظة «الزنج» على لسان الشخصيات)، وخاتمتها قائمة على فكرة «النسب الملوَّث»، وهي تعبّر عن تعصّب المؤلفين لا عن رأي الموقع. نُقلت بمعناها كما هي.",
+      "bodyHash": "c524f55c9917028fe744a904372a152d9bc85a564f92af64efb733c0f02ddac6",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم توضيحي من نشر القصة في مجلة «ويرد تيلز»، يناير 1939: لفائف شعر سوداء تلتف حول جسد.",
+      "caption": "«رأيتُ تلك اللفائف الوحشية تشتدّ، ورأيتُ فرانك المسكين يُسحق حتى الموت أمام عينيّ.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "18031746c1b746bd",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/70899",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

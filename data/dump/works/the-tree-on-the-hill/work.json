@@ -1,0 +1,59 @@
+{
+  "slug": "the-tree-on-the-hill",
+  "kind": "story",
+  "title": "الشجرة على التلّ",
+  "original": "The Tree on the Hill",
+  "byline": "دوِين و. ريمل وهـ. ف. لافكرافت",
+  "bylineOriginal": "Duane W. Rimel and H. P. Lovecraft",
+  "year": "1940",
+  "blurb": "متنزّه يعثر في تلال أوريغون المحروقة على شجرة غريبة تُرسل إليه رؤى المعابد ذات الشموس الثلاث، وتُظهر صورها ثلاثة ظلال لكل شيء.",
+  "color": "#2f3a2a",
+  "addedAt": "2026-12-17T06:53:50.000Z",
+  "authors": [
+    {
+      "author": "دوِين و. ريمل",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الشجرة على التلّ",
+      "note": "في الأصل الإنجليزي ذِكرٌ عابر لقبائل «الهنود» الأمريكيين (النَّزبِرس) بعبارات عصر النص (1934). نُقل بمعناه كما هو.",
+      "bodyHash": "888c2d0a281ce1019032c5f43c66ad7eb484ed727593e024bfe7a86d2b6c0baf",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "be3b1f0afc69349d",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Tree_on_the_Hill",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

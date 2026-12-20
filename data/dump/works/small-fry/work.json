@@ -1,0 +1,55 @@
+{
+  "slug": "small-fry",
+  "kind": "story",
+  "title": "صغار الموظفين",
+  "original": "Small Fry",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "كاتب صغير مناوب في ليلة عيد الفصح يحلم بحياة أخرى، ولا يجد من ينفّس فيه غيظه إلا صرصارًا.",
+  "color": "#3a3f52",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صغار الموظفين",
+      "note": null,
+      "bodyHash": "c1e8ae612437f43e28f65f6448cfbe59ec168656e7b5177c1bb8b66f3b2302a8",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a272e7eca2196f65",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "the-turn-of-the-screw",
+  "kind": "novel",
+  "title": "دورة اللولب",
+  "original": "The Turn of the Screw",
+  "byline": "هنري جيمس",
+  "bylineOriginal": "Henry James",
+  "year": "1898",
+  "blurb": "مربية شابة تتسلّم رعاية طفلين يتيمين في بيت ريفي معزول اسمه بلاي، فتبدأ ترى رجلًا وامرأة لا ينبغي أن يكونا هناك، وتقتنع أنهما يطمعان في روحي الطفلين.",
+  "color": "#3a4a52",
+  "addedAt": "2026-12-16T20:52:18.000Z",
+  "authors": [
+    {
+      "author": "هنري جيمس",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    },
+    {
+      "genre": "غموض",
+      "position": 2
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المقدّمة",
+      "note": null,
+      "bodyHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول",
+      "note": null,
+      "bodyHash": "a5bcac9505b335f6c0662652625d01ef2c3aa62e3b9cf38109e99b4464b336e0",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني",
+      "note": null,
+      "bodyHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث",
+      "note": null,
+      "bodyHash": "7fe4ed6e3d437d4b8060769c68c1d04e2dee03df02504c5bc60c9a35158c3f98",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع",
+      "note": null,
+      "bodyHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس",
+      "note": null,
+      "bodyHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السادس",
+      "note": null,
+      "bodyHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل السابع",
+      "note": null,
+      "bodyHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الثامن",
+      "note": null,
+      "bodyHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل التاسع",
+      "note": null,
+      "bodyHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل العاشر",
+      "note": null,
+      "bodyHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الحادي عشر",
+      "note": null,
+      "bodyHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل الثاني عشر",
+      "note": null,
+      "bodyHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل الثالث عشر",
+      "note": null,
+      "bodyHash": "df0eeef1678a3162a67dc29f90af2ccbeb29be60ed5fec6b7373937fa56683c2",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الرابع عشر",
+      "note": null,
+      "bodyHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الخامس عشر",
+      "note": null,
+      "bodyHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل السادس عشر",
+      "note": null,
+      "bodyHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل السابع عشر",
+      "note": null,
+      "bodyHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل الثامن عشر",
+      "note": null,
+      "bodyHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل التاسع عشر",
+      "note": null,
+      "bodyHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل العشرون",
+      "note": null,
+      "bodyHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل الحادي والعشرون",
+      "note": null,
+      "bodyHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل الثاني والعشرون",
+      "note": null,
+      "bodyHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل الثالث والعشرون",
+      "note": null,
+      "bodyHash": "5d509512ba1e0e26208b4d9cf416f3b84b4b62c274c6e298c5b363136a1631cb",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل الرابع والعشرون",
+      "note": null,
+      "bodyHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a002300e460ea104",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/209",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

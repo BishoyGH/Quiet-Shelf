@@ -1,0 +1,231 @@
+{
+  "slug": "the-island-of-doctor-moreau",
+  "kind": "novel",
+  "title": "جزيرة الدكتور مورو",
+  "original": "The Island of Doctor Moreau",
+  "byline": "هـ. ج. ويلز",
+  "bylineOriginal": "H. G. Wells",
+  "year": "1896",
+  "blurb": "ناجٍ من غرق سفينة تلتقطه سفينة شراعية وتلقي به على جزيرة معزولة، حيث يشرّح عالم منفيّ الحيوانات أحياءً ليصنع منها بشرًا، فيكتشف الغريب ما تخفيه الأسوار والأوكار.",
+  "color": "#2f4f3a",
+  "addedAt": "2026-12-16T20:51:25.000Z",
+  "authors": [
+    {
+      "author": "هـ. ج. ويلز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مقدّمة",
+      "note": null,
+      "bodyHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "في زورق «ليدي فين» الصغير",
+      "note": null,
+      "bodyHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الرجل الذي لا وجهة له",
+      "note": null,
+      "bodyHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الوجه الغريب",
+      "note": null,
+      "bodyHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "عند حاجز السفينة",
+      "note": null,
+      "bodyHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الرجل الذي لم يكن له مكان يذهب إليه",
+      "note": null,
+      "bodyHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الملّاحون ذوو الهيئة الشريرة",
+      "note": null,
+      "bodyHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الباب الموصد",
+      "note": null,
+      "bodyHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "صراخ البوما",
+      "note": null,
+      "bodyHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الشيء في الغابة",
+      "note": null,
+      "bodyHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "صراخ الإنسان",
+      "note": null,
+      "bodyHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "مطاردة الرجل",
+      "note": null,
+      "bodyHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "مُنشِدو الشريعة",
+      "note": null,
+      "bodyHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "مفاوضة",
+      "note": null,
+      "bodyHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الدكتور مورو يشرح",
+      "note": null,
+      "bodyHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "في شأن أهل البهائم",
+      "note": null,
+      "bodyHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "كيف ذاق أهل البهائم الدم",
+      "note": null,
+      "bodyHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "كارثة",
+      "note": null,
+      "bodyHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "العثور على مورو",
+      "note": null,
+      "bodyHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "«عطلة المصارف» عند مونتغمري",
+      "note": null,
+      "bodyHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "وحيدًا مع أهل البهائم",
+      "note": null,
+      "bodyHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "ارتداد أهل البهائم",
+      "note": null,
+      "bodyHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الرجل وحيدًا",
+      "note": null,
+      "bodyHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "52359ae3c6a3c62f",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/159",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

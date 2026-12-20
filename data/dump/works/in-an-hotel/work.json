@@ -1,0 +1,51 @@
+{
+  "slug": "in-an-hotel",
+  "kind": "story",
+  "title": "في الفندق",
+  "original": "In an Hotel",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "زوجة عقيد تثور على جار بذيء اللسان وتطالب بطرده، حتى تعلم أنه شاب وسيم أعزب.",
+  "color": "#4f4a2a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في الفندق",
+      "note": null,
+      "bodyHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b71d1e7ee2424452",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

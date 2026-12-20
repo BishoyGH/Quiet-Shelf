@@ -1,0 +1,55 @@
+{
+  "slug": "the-descendant",
+  "kind": "story",
+  "title": "السليل",
+  "original": "The Descendant",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "قارئ منعزل في لندن يغوص في كتب محرَّمة، فتلاحقه من ماضي أسرته قوة لا ترحم. نص غير مكتمل.",
+  "color": "#33303f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السليل",
+      "note": "قطعة غير مكتملة، وتوجد فيها إشارة عابرة إلى صاحب دكان يهودي بأوصاف نمطية معادية لليهود، تعبّر عن زمن الكاتب لا عن رأي الموقع. نُقلت بمعناها.",
+      "bodyHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0f3610be5240ea5a",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Descendant_(Lovecraft)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

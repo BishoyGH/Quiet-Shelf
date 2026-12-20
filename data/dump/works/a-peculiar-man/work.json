@@ -1,0 +1,51 @@
+{
+  "slug": "a-peculiar-man",
+  "kind": "story",
+  "title": "رجل غريب الأطوار",
+  "original": "A Peculiar Man",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "رجل شديد الإنصاف والدقة يساوم قابلةً على أجرها قبل أن يصحبها إلى زوجته التي جاءها المخاض.",
+  "color": "#48392e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رجل غريب الأطوار",
+      "note": null,
+      "bodyHash": "cb7e7e290f735328ee015099b9756244405188de123014cdeb24c6fbb860c338",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a9949104c0cb8fe0",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "the-coffee-house-of-surat",
+  "kind": "story",
+  "title": "مقهى سورات",
+  "original": "Суратская кофейная / The Coffee-House of Surat",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1893",
+  "blurb": "في مقهى بميناء هندي يتنازع رجال من أديان شتى أيّهم يعرف الإله الحق، حتى يروي رجل صيني صامت حكاية عن الشمس.",
+  "color": "#6a4a24",
+  "addedAt": "2026-12-19T08:36:21.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مقهى سورات",
+      "note": null,
+      "bodyHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "7c7c6ce6d5ba17da",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

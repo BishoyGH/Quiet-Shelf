@@ -1,0 +1,55 @@
+{
+  "slug": "the-cask-of-amontillado",
+  "kind": "story",
+  "title": "برميل الأمونتيّادو",
+  "original": "The Cask of Amontillado",
+  "byline": "إدغار آلان بو",
+  "bylineOriginal": "Edgar Allan Poe",
+  "year": "1846",
+  "blurb": "في ليلة كرنفال يستدرج رجلٌ خصمه المخمور إلى سراديب أسرته بحجة تذوّق نبيذ نادر، لينتقم منه.",
+  "color": "#4a3a2e",
+  "addedAt": "2026-12-17T01:45:52.000Z",
+  "authors": [
+    {
+      "author": "إدغار آلان بو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "برميل الأمونتيّادو",
+      "note": null,
+      "bodyHash": "118895b30527a039bab9786051a59ee879a48c1b763209a0c54e1ed0a4665532",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8d60a7eb5b5c9142",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

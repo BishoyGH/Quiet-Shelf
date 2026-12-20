@@ -1,0 +1,51 @@
+{
+  "slug": "sweet-ermengarde",
+  "kind": "story",
+  "title": "إرمنغارد الحلوة",
+  "original": "Sweet Ermengarde",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1943",
+  "blurb": "محاكاة ساخرة للرواية الميلودرامية عن فتاة ريفية وحبٍّ ومكائد.",
+  "color": "#4a2f3a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إرمنغارد الحلوة",
+      "note": "محاكاة ساخرة هزلية للمسرحيات الميلودرامية الشعبية، كتبها لافكرافت للتسلية نحو عام 1920، وقد نُشرت بعد وفاته. تدور نكاتها حول حظر الخمر في أمريكا (التعديل الثامن عشر) وأمور عصرها، وفيها مزحة عابرة عن اسم يهودي. نُقلت بروح الدعابة نفسها.",
+      "bodyHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "d90487625c33f281",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Sweet_Ermengarde_(Beyond_the_Wall_of_Sleep)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

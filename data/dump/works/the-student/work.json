@@ -1,0 +1,51 @@
+{
+  "slug": "the-student",
+  "kind": "story",
+  "title": "الطالب",
+  "original": "The Student",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1894",
+  "blurb": "في مساء بارد من الجمعة العظيمة يروي طالب لاهوت لأرملتين قرب نار قصة إنكار بطرس، فتبكيان، ويكتشف أن الماضي والحاضر سلسلة واحدة.",
+  "color": "#4e5a6b",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الطالب",
+      "note": null,
+      "bodyHash": "37d589d0e87924d553146c009af0f2dd70d1fc033ade383b10550735c736dc13",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fbe817d95eacaffb",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1944",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

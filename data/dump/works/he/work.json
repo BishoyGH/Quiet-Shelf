@@ -1,0 +1,62 @@
+{
+  "slug": "he",
+  "kind": "story",
+  "title": "هو",
+  "original": "He",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1926",
+  "blurb": "شاعر يائس في نيويورك يلتقي ليلًا رجلًا غامضًا بثياب القرن الثامن عشر، فيقوده إلى بيت قديم ويعده برؤية أزمنة أخرى من نافذته.",
+  "color": "#2e3b4a",
+  "addedAt": "2026-12-09T07:25:26.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "هو",
+      "note": null,
+      "bodyHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "«العجوز يخمش ويبصق عليّ عبر الهواء العفن، وينبح في حلقه كلمات وهو يترنح متشبثًا بالستارة الصفراء.» رسم توضيحي من مجلة «ويرد تيلز» بريشة ج. أ. أوليك.",
+      "caption": "«العجوز يخمش ويبصق عليّ عبر الهواء العفن، وينبح في حلقه كلمات وهو يترنح متشبثًا بالستارة الصفراء.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "91fff51010b0f8ef",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/68547",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

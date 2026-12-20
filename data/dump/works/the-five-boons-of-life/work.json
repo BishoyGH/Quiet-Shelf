@@ -1,0 +1,51 @@
+{
+  "slug": "the-five-boons-of-life",
+  "kind": "story",
+  "title": "نِعَم الحياة الخمس",
+  "original": "The Five Boons of Life",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1902",
+  "blurb": "جنية تعرض على فتى خمس هدايا، ليست بينها إلا واحدة ذات قيمة.",
+  "color": "#3a3a5a",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نِعَم الحياة الخمس",
+      "note": null,
+      "bodyHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "91dbc0be93e242f3",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/142",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

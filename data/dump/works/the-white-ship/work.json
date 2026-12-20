@@ -1,0 +1,55 @@
+{
+  "slug": "the-white-ship",
+  "kind": "story",
+  "title": "السفينة البيضاء",
+  "original": "The White Ship",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "حارس منارة يتبع سفينة بيضاء تأتي من الجنوب كلما اكتمل القمر، فيمرّ بأراضي الحلم والخيال والأمل، ويدفعه شوقه إلى كاثوريا الغامضة إلى ما وراء أعمدة البازلت.",
+  "color": "#3a5a6a",
+  "addedAt": "2026-12-17T06:36:10.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السفينة البيضاء",
+      "note": null,
+      "bodyHash": "76aff4506bdc697893cf37d2e5d0722aae10158fad96aba8e99f5526e7a4afa9",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "927c5f0c03eb53e7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/30637",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

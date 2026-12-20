@@ -1,0 +1,55 @@
+{
+  "slug": "what-the-moon-brings",
+  "kind": "story",
+  "title": "ما يجلبه القمر",
+  "original": "What the Moon Brings",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1923",
+  "blurb": "راوٍ يكره القمر لأنه يحيل المشاهد المألوفة غريبة بشعة، فيتبع وجوه اللوتس الميتة في حديقة بلا نهاية إلى بحر لا اسم له، وتنحسر مياهه عن مدينة غارقة وعن شيء أفظع.",
+  "color": "#2f3b4a",
+  "addedAt": "2026-12-17T06:34:50.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ما يجلبه القمر",
+      "note": null,
+      "bodyHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "96b8d4813ff1b06b",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.hplovecraft.com/writings/texts/fiction/wmb.aspx",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

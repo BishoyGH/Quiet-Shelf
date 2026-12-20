@@ -1,0 +1,51 @@
+{
+  "slug": "master-and-man",
+  "kind": "story",
+  "title": "السيّد والخادم",
+  "original": "Хозяин и работник / Master and Man",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1895",
+  "blurb": "تاجر طمّاع وأجيره الفقير يضلّان الطريق في عاصفة ثلجية وهما في طريقهما إلى صفقة غابة، وتكشف ليلة في العراء ما تساويه الحياة حقًّا.",
+  "color": "#4a5560",
+  "addedAt": "2026-12-17T06:20:04.000Z",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السيّد والخادم",
+      "note": null,
+      "bodyHash": "6ee47c6ad22c30944ef8dfa42f3ad999a72d0c076a16abcedc7943efd0800079",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0756fa12b9d4d517",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/986",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

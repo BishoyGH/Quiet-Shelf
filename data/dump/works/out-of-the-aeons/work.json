@@ -1,0 +1,55 @@
+{
+  "slug": "out-of-the-aeons",
+  "kind": "story",
+  "title": "من أعماق الدهور",
+  "original": "Out of the Aeons",
+  "byline": "هيزل هيلد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Hazel Heald, revised by H. P. Lovecraft",
+  "year": "1933",
+  "blurb": "مومياء مذعورة من جزيرة بركانية غارقة تثير ضجة في متحف بوسطن وتستنفر طوائف سرية، حتى ليلة تنفتح فيها عيناها على آخر ما رأته قبل آلاف القرون.",
+  "color": "#3a3a40",
+  "addedAt": "2026-12-17T06:54:57.000Z",
+  "authors": [
+    {
+      "author": "هيزل هيلد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "من أعماق الدهور",
+      "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها تعميمات عن «الأجانب» وأتباع الطوائف من شعوب آسيا والمحيط الهادئ تعبّر عن زمن الكاتبة وعن نظرة الراوي لا عن رأي الموقع.",
+      "bodyHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "325d60e19086e08e",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Out_of_the_Aeons",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

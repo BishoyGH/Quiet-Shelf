@@ -1,0 +1,55 @@
+{
+  "slug": "the-signal-man",
+  "kind": "story",
+  "title": "عامل الإشارة",
+  "original": "The Signal-Man",
+  "byline": "تشارلز ديكنز",
+  "bylineOriginal": "Charles Dickens",
+  "year": "1866",
+  "blurb": "عند فم نفق موحش على خط للسكك الحديدية، يحدّث عامل إشارة زائرًا عن شبح يظهر قبل كل كارثة ويصيح: «في الأسفل! انتبه!»",
+  "color": "#3f4a52",
+  "addedAt": "2026-12-17T06:14:13.000Z",
+  "authors": [
+    {
+      "author": "تشارلز ديكنز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عامل الإشارة",
+      "note": null,
+      "bodyHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ad5e5a6da79d25d3",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1289",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

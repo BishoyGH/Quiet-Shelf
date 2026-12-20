@@ -1,0 +1,51 @@
+{
+  "slug": "oysters",
+  "kind": "story",
+  "title": "المحار",
+  "original": "Oysters",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1884",
+  "blurb": "يقف صبيّ جائع مع أبيه المتسوّل أمام مطعم في موسكو، ويقرأ على لافتة كلمة لا يعرفها، فيتخيّل شيئًا يأكله ولو كان مقزّزًا.",
+  "color": "#4a5a66",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المحار",
+      "note": null,
+      "bodyHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "2699a6878cc60c01",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13417",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

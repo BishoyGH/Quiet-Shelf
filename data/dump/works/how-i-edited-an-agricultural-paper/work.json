@@ -1,0 +1,51 @@
+{
+  "slug": "how-i-edited-an-agricultural-paper",
+  "kind": "story",
+  "title": "كيف رأستُ تحرير صحيفة زراعية",
+  "original": "How I Edited an Agricultural Paper",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1870",
+  "blurb": "رئيس تحرير مؤقت لا يعرف من الزراعة شيئًا، فتروج الصحيفة رواجًا لم تعرفه من قبل.",
+  "color": "#4a5a2a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كيف رأستُ تحرير صحيفة زراعية",
+      "note": null,
+      "bodyHash": "973d0ff91b1c8b3c8fc1ab04e93ac1e7b3a211bc93af34ed47316b43517f0901",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "7a78eee2831d8b6a",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/3189",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

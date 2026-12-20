@@ -1,0 +1,55 @@
+{
+  "slug": "memory",
+  "kind": "story",
+  "title": "الذاكرة",
+  "original": "Memory",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "حوار قصير بين عفريت وادٍ مهجور وجنيّ القمر عن بناة الأطلال الذين نسيهم الزمان.",
+  "color": "#2f4a3f",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الذاكرة",
+      "note": null,
+      "bodyHash": "e48899d1d3188fa9b9a46e1727e32c8b15275dfc862eddf9d5760338fcae2dc7",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "535cd4552727b2b1",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Memory_(Lovecraft)",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

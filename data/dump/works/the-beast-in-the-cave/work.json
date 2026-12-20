@@ -1,0 +1,55 @@
+{
+  "slug": "the-beast-in-the-cave",
+  "kind": "story",
+  "title": "الوحش في الكهف",
+  "original": "The Beast in the Cave",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1918",
+  "blurb": "سائح يضلّ طريقه في كهف الماموث ويسمع في الظلام وقع خطى تقترب، ويقتل المخلوق الذي يطارده قبل أن يكتشف ما كان.",
+  "color": "#3a3a34",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الوحش في الكهف",
+      "note": null,
+      "bodyHash": "e2e5f8de72b8f6549bb18a7291a7a4824729eac691dae56610c707d267b6151a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a5b1b046cffaacd1",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Beast_in_the_Cave",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

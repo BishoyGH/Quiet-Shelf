@@ -1,0 +1,55 @@
+{
+  "slug": "the-californians-tale",
+  "kind": "story",
+  "title": "حكاية الكاليفورني",
+  "original": "The Californian's Tale",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1893",
+  "blurb": "منقّب عن الذهب ينزل ضيفًا على رجل ينتظر عودة زوجته الشابة يوم السبت.",
+  "color": "#6a4a24",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    },
+    {
+      "genre": "رومانسي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "حكاية الكاليفورني",
+      "note": null,
+      "bodyHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "152170068b219bac",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/142",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

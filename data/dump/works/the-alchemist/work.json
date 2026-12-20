@@ -1,0 +1,55 @@
+{
+  "slug": "the-alchemist",
+  "kind": "story",
+  "title": "الكيميائي",
+  "original": "The Alchemist",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1916",
+  "blurb": "آخر كونتات سلالة عريقة يعيش في قصر متداعٍ تحت لعنة قديمة تقتل ورثته قبل بلوغهم الثالثة والثلاثين، ويبحث عن سرّها في أقبية القصر.",
+  "color": "#4a3a2f",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكيميائي",
+      "note": null,
+      "bodyHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "70a381cf156c4928",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_United_Amateur/November_1916/The_Alchemist",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

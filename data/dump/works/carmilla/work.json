@@ -1,0 +1,183 @@
+{
+  "slug": "carmilla",
+  "kind": "novel",
+  "title": "كارميلا",
+  "original": "Carmilla",
+  "byline": "جوزيف شريدان لو فانو",
+  "bylineOriginal": "Joseph Sheridan Le Fanu",
+  "year": "1872",
+  "blurb": "في قلعة منعزلة وسط غابات ستيريا، تنزل فتاة غامضة ضيفةً على أسرة لورا، فتنشأ بين الاثنتين صداقة غريبة، وتبدأ في الأرجاء أمراض لا يفسّرها أحد.",
+  "color": "#2f4a3f",
+  "addedAt": "2026-12-08T13:29:25.000Z",
+  "authors": [
+    {
+      "author": "جوزيف شريدان لو فانو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "التمهيد",
+      "note": null,
+      "bodyHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول: فزعٌ مبكّر",
+      "note": null,
+      "bodyHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني: ضيفة",
+      "note": null,
+      "bodyHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث: نتبادل الأخبار",
+      "note": null,
+      "bodyHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع: عاداتها — نزهة على الأقدام",
+      "note": null,
+      "bodyHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس: شبه عجيب",
+      "note": null,
+      "bodyHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السادس: كرب غريب جدًا",
+      "note": null,
+      "bodyHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل السابع: الهبوط",
+      "note": null,
+      "bodyHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الثامن: البحث",
+      "note": null,
+      "bodyHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل التاسع: الطبيب",
+      "note": null,
+      "bodyHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل العاشر: الثكل",
+      "note": null,
+      "bodyHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الحادي عشر: الحكاية",
+      "note": null,
+      "bodyHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل الثاني عشر: التماس",
+      "note": null,
+      "bodyHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل الثالث عشر: الحطّاب",
+      "note": null,
+      "bodyHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الرابع عشر: اللقاء",
+      "note": null,
+      "bodyHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الخامس عشر: المحنة والإعدام",
+      "note": null,
+      "bodyHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل السادس عشر: الخاتمة",
+      "note": null,
+      "bodyHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "98f69f8a3f348f46",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/10007",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

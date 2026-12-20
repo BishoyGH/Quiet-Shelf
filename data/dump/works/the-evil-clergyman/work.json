@@ -1,0 +1,51 @@
+{
+  "slug": "the-evil-clergyman",
+  "kind": "story",
+  "title": "رجل الدين الشرير",
+  "original": "The Evil Clergyman",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "حلم يرويه لافكرافت في رسالة عن عِلِّيّة وكاهن شرير وتبادل غريب للأجساد.",
+  "color": "#2f2f3a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رجل الدين الشرير",
+      "note": null,
+      "bodyHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "cd102088bd0ddeb7",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Evil_Clergyman",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

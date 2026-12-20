@@ -1,0 +1,55 @@
+{
+  "slug": "a-happy-ending",
+  "kind": "story",
+  "title": "خاتمة سعيدة",
+  "original": "A Happy Ending",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "كبير حراس القطار يستدعي خاطبة لتبحث له عن عروس رصينة، وينتهي اللقاء على غير ما بدأ.",
+  "color": "#8e4a4a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    },
+    {
+      "genre": "رومانسي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "خاتمة سعيدة",
+      "note": null,
+      "bodyHash": "8c77089a7c25c78525b3ddb81bac2c5f236404a0eb397b7ba3583d2be5d82885",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8490099d8fa710ae",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

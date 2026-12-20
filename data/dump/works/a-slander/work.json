@@ -1,0 +1,51 @@
+{
+  "slug": "a-slander",
+  "kind": "story",
+  "title": "إشاعة",
+  "original": "A Slander",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "معلم خط يسارع إلى تكذيب إشاعة لم تنتشر بعد، فلا يبقى في المدينة من لم يسمع بها.",
+  "color": "#5c4a1e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إشاعة",
+      "note": null,
+      "bodyHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6e7909df37708b0c",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

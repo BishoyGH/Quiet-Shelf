@@ -1,0 +1,55 @@
+{
+  "slug": "the-cats-of-ulthar",
+  "kind": "story",
+  "title": "قطط أولثار",
+  "original": "The Cats of Ulthar",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "في بلدة يحرَّم فيها قتل القطط، يفقد فتى غريب هرّه الأسود على يد كوخيٍّ عجوز وزوجته، فيرفع صلاة غريبة قبل أن تغادر قافلته.",
+  "color": "#3a3a30",
+  "addedAt": "2026-12-09T11:18:26.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قطط أولثار",
+      "note": null,
+      "bodyHash": "b1ff8525a55e4e2baa652c3ee821adf5b7a89b80549f714c6f713181c47447a9",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8e0df47e091147f9",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_7/Issue_2/The_Cats_of_Ulthar",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

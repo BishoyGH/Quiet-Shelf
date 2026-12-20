@@ -1,0 +1,51 @@
+{
+  "slug": "the-marshals-widow",
+  "kind": "story",
+  "title": "أرملة العميد",
+  "original": "The Marshal's Widow",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "أرملة تقيم وليمة سنوية لذكرى زوجها وقد أقسمت ألا يُقدَّم فيها خمر، والمدعوون يتدبرون أمرهم.",
+  "color": "#2f3b2c",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أرملة العميد",
+      "note": null,
+      "bodyHash": "dea7fd6e4049a461b7bac6b17bfa4226fe2212e3f547e7538999463322f2688e",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8026276ab767f472",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

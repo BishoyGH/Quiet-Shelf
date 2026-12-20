@@ -1,0 +1,51 @@
+{
+  "slug": "the-jumping-frog",
+  "kind": "story",
+  "title": "الضفدع القافز الشهير في مقاطعة كالافيراس",
+  "original": "The Notorious Jumping Frog of Calaveras County",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1865",
+  "blurb": "عجوز ثرثار يروي حكاية مقامر يراهن على أي شيء، حتى على ضفدع درّبه على القفز.",
+  "color": "#3f5a2a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الضفدع القافز الشهير في مقاطعة كالافيراس",
+      "note": null,
+      "bodyHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "01ebc427017ecb13",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/3189",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

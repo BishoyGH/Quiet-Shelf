@@ -1,0 +1,294 @@
+{
+  "slug": "alices-adventures-in-wonderland",
+  "kind": "novel",
+  "title": "مغامرات أليس في بلاد العجائب",
+  "original": "Alice's Adventures in Wonderland",
+  "byline": "لويس كارول",
+  "bylineOriginal": "Lewis Carroll",
+  "year": "1865",
+  "blurb": "تتبع طفلة أرنبًا أبيض يحمل ساعة إلى جُحر عميق، فتجد نفسها في عالم تتبدّل فيه الأحجام والمنطق، وتلتقي صانع قبعات مجنونًا وقطًّا يختفي وملكة لا تكفّ عن الأمر بقطع الرؤوس.",
+  "color": "#3a4a5c",
+  "addedAt": "2026-12-17T11:44:57.000Z",
+  "authors": [
+    {
+      "author": "لويس كارول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    },
+    {
+      "genre": "حكايات شعبية",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السقوط في جُحر الأرنب",
+      "note": null,
+      "bodyHash": "4636517c97a4e59d723149be2f103a2369111399fa7e95ea1c8fe74050123ff0",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "بِركة الدموع",
+      "note": null,
+      "bodyHash": "d72876932e97a6b69241be72cfab03995e97ce58bc74c00cb00f3fd86bce8a9d",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "سباق الدوران وحكاية طويلة الذيل",
+      "note": null,
+      "bodyHash": "3fe5d185409f42e1ff1a92d437df389ba0fc4e17c55424bbdbde60d05aa25224",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الأرنب يُرسل بيل الصغير",
+      "note": null,
+      "bodyHash": "994fe6472a6ec5322cb388b146e7844545e46405e8f427c65eda19648f01d77d",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "نصيحة من يرقة",
+      "note": null,
+      "bodyHash": "abfa8bf96a9da040e45c84c35ec9539c52603fdea75a399a52834d450ab96974",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "خنزير وفلفل",
+      "note": null,
+      "bodyHash": "38ba600c4fbee8cdfd14f61f4b9b658ef708aab1bcde8c72cf5985fe68eff35e",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "حفلة شاي مجنونة",
+      "note": null,
+      "bodyHash": "c70776c32f143aac427ca5fbdc7a9ee07188817b86e77d3ba6271a40dcf2e41f",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "ساحة الكروكيه عند الملكة",
+      "note": null,
+      "bodyHash": "3ab0e75d628271a12dbc3785c8036c81c668da4695033b33d894c64005501d71",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "حكاية السلحفاة المزيّفة",
+      "note": null,
+      "bodyHash": "bccccb18dd99498dec1f31a2aa453d441d769f1a8f3c0838c3b1a7347f44bd4f",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "رقصة الكركند",
+      "note": null,
+      "bodyHash": "664841eb6ccdb59b6c9371f847662e03558bd2f898dee9330629c2b42a91e49e",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "من سرق الفطائر؟",
+      "note": null,
+      "bodyHash": "6142c87c3471d14286774bb7bccad2282d3fad9e76e9f6d0636ddcc6e9d34f94",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "شهادة أليس",
+      "note": null,
+      "bodyHash": "5a4036979c32d52983c4d8de879dfcf4112265301d91b94e21f05df750af966a",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "الأرنب الأبيض بسترته ومظلته وساعة جيبه",
+      "caption": "الأرنب الأبيض",
+      "source": null
+    },
+    {
+      "file": "illus-02.webp",
+      "alt": "أليس واقفة تحمل زجاجة صغيرة بجانب الطاولة",
+      "caption": "«اشربيني»",
+      "source": null
+    },
+    {
+      "file": "illus-03.webp",
+      "alt": "أليس تسبح في بركة الدموع",
+      "caption": "أليس في بركة الدموع",
+      "source": null
+    },
+    {
+      "file": "illus-04.webp",
+      "alt": "أليس والفأر يسبحان جنبًا إلى جنب",
+      "caption": "أليس والفأر",
+      "source": null
+    },
+    {
+      "file": "illus-05.webp",
+      "alt": "الدودو يقدّم الكشتبان لأليس وسط الطيور والحيوانات",
+      "caption": "الدودو يقدّم الكشتبان",
+      "source": null
+    },
+    {
+      "file": "illus-06.webp",
+      "alt": "أليس العملاقة ممدّدة داخل بيت الأرنب وذراعها خارج النافذة",
+      "caption": "أليس عالقة في بيت الأرنب",
+      "source": null
+    },
+    {
+      "file": "illus-07.webp",
+      "alt": "السحلية بيل تُقذَف من المدخنة",
+      "caption": "بيل الصغير",
+      "source": null
+    },
+    {
+      "file": "illus-08.webp",
+      "alt": "جرو ضخم يحدّق في أليس الصغيرة وسط الأشواك",
+      "caption": "الجرو الضخم",
+      "source": null
+    },
+    {
+      "file": "illus-09.webp",
+      "alt": "اليرقة على الفطر تدخّن النرجيلة",
+      "caption": "اليرقة",
+      "source": null
+    },
+    {
+      "file": "illus-10.webp",
+      "alt": "العجوز يقف على رأسه بينما يراقبه ابنه",
+      "caption": "«ومع ذلك تقفُ على رأسك أبدًا»",
+      "source": null
+    },
+    {
+      "file": "illus-11.webp",
+      "alt": "العجوز يوازن أنقليسًا على طرف أنفه",
+      "caption": "«ومع ذلك وازنتَ أنقليسًا على طرف أنفك»",
+      "source": null
+    },
+    {
+      "file": "illus-12.webp",
+      "alt": "الخادم السمكة يسلّم رسالة كبيرة إلى الخادم الضفدع",
+      "caption": "الخادمان",
+      "source": null
+    },
+    {
+      "file": "illus-13.webp",
+      "alt": "مطبخ الدوقة: الدوقة والطبّاخة والرضيع والقط",
+      "caption": "المطبخ",
+      "source": null
+    },
+    {
+      "file": "illus-14.webp",
+      "alt": "قط تشيشاير على غصن شجرة وأليس تنظر إليه",
+      "caption": "قط تشيشاير",
+      "source": null
+    },
+    {
+      "file": "illus-15.webp",
+      "alt": "حفلة الشاي: صانع القبعات وأرنب آذار والزَّبّاب وأليس",
+      "caption": "حفلة الشاي المجنونة",
+      "source": null
+    },
+    {
+      "file": "illus-16.webp",
+      "alt": "صانع القبعات وأرنب آذار يحشران الزَّبّاب في إبريق الشاي",
+      "caption": "الزَّبّاب في إبريق الشاي",
+      "source": null
+    },
+    {
+      "file": "illus-17.webp",
+      "alt": "ثلاثة جنود من أوراق اللعب يدهنون الورود الأبيض بالأحمر",
+      "caption": "البستانيون",
+      "source": null
+    },
+    {
+      "file": "illus-18.webp",
+      "alt": "موكب الملك والملكة وأوراق اللعب",
+      "caption": "موكب الملكة",
+      "source": null
+    },
+    {
+      "file": "illus-19.webp",
+      "alt": "الدوقة تمسك بذراع أليس",
+      "caption": "الدوقة وأليس",
+      "source": null
+    },
+    {
+      "file": "illus-20.webp",
+      "alt": "الغريفون نائم",
+      "caption": "الغريفون",
+      "source": null
+    },
+    {
+      "file": "illus-21.webp",
+      "alt": "السلحفاة المزيّفة والغريفون يرقصان وأليس بينهما",
+      "caption": "رقصة الكركند",
+      "source": null
+    },
+    {
+      "file": "illus-22.webp",
+      "alt": "المحاكمة: الملك والملكة على العرش وأمامهما صحن الفطائر",
+      "caption": "قاعة المحاكمة",
+      "source": null
+    },
+    {
+      "file": "illus-23.webp",
+      "alt": "الأرنب الأبيض ينفخ في البوق ويحمل لفافة",
+      "caption": "الأرنب الأبيض منادي المحكمة",
+      "source": null
+    },
+    {
+      "file": "illus-24.webp",
+      "alt": "أليس تقلب منصة المحلّفين",
+      "caption": "أليس تقلب منصة المحلّفين",
+      "source": null
+    },
+    {
+      "file": "illus-25.webp",
+      "alt": "أوراق اللعب تطير في الهواء نحو أليس",
+      "caption": "«ما أنتم إلا مجموعة أوراق!»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "61941fbddcd8a49f",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "the-horror-at-martins-beach",
+  "kind": "story",
+  "title": "رعب شاطئ مارتن",
+  "original": "The Horror at Martin's Beach",
+  "byline": "سونيا هـ. غرين وهـ. ف. لافكرافت",
+  "bylineOriginal": "Sonia H. Greene and H. P. Lovecraft",
+  "year": "1923",
+  "blurb": "صيّادون يقتلون وحشًا بحريًا رضيعًا ويعرضونه على المصطافين، وبعد أسابيع تأتي صرخة استغاثة من البحر ويمسك الحبل بمن يشدّه.",
+  "color": "#20343c",
+  "addedAt": "2026-12-19T08:34:54.000Z",
+  "authors": [
+    {
+      "author": "سونيا هـ. غرين",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رعب شاطئ مارتن",
+      "note": null,
+      "bodyHash": "43c0cb9e8273613bc9cfc18f9647d62469dc09ac7631683eb24e421b0e02a0f8",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ae53b61aeaa24383",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_2/Issue_4/The_Invisible_Monster",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

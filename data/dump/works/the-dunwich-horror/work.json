@@ -1,0 +1,62 @@
+{
+  "slug": "the-dunwich-horror",
+  "kind": "story",
+  "title": "رعب دنويتش",
+  "original": "The Dunwich Horror",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1929",
+  "blurb": "في قرية جبلية منعزلة بماساتشوستس يولد طفل لا يشبه البشر وينمو في شهور. وحين تُنبش يومياته يدرك أمين مكتبة عجوز ما الذي يُستدعى من وراء الفضاء.",
+  "color": "#3b4a2f",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "رعب دنويتش",
+      "note": null,
+      "bodyHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم بالحبر لكتلة ضخمة من الوجوه والعيون المتلوّية على منحدر التل، وفوقها على القمة هيئتان بشريتان صغيرتان",
+      "caption": "«آه، آه، يا إلهي العظيم… ذلك… ذلك.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "34e612d17d38decd",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/50133",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

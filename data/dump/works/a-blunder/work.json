@@ -1,0 +1,51 @@
+{
+  "slug": "a-blunder",
+  "kind": "story",
+  "title": "غلطة",
+  "original": "A Blunder",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "أبوان يتنصتان وراء الباب ليُطبقا على معلم الخط بأيقونة البركة قبل أن يفلت من الزواج بابنتهما.",
+  "color": "#6d3b4f",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "غلطة",
+      "note": null,
+      "bodyHash": "e9ae86679be32cb8dabeedee849106f7a76072870bf4cd217633c8734d51385b",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "11ca26452c78d4c4",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

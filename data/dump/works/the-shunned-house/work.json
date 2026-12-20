@@ -1,0 +1,68 @@
+{
+  "slug": "the-shunned-house",
+  "kind": "story",
+  "title": "البيت المنبوذ",
+  "original": "The Shunned House",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1937",
+  "blurb": "في بروفيدنس بيت قديم يموت فيه ساكنوه جيلًا بعد جيل. راوٍ وعمّه الطبيب يتتبعان سجلات الأسرة وأرض البيت ويقضيان ليلة في قبوه ليعرفا ما يكمن تحته.",
+  "color": "#2f4a3f",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "البيت المنبوذ",
+      "note": null,
+      "bodyHash": "b8c16b666e354bd009e74755f85f865229a1a274b62870e93d2675ab719314b3",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "رسم توضيحي من المجلة: في إطار مستطيل يظهر البيت العتيق المكسوّ بالقرميد الخشبي ليلًا، وعند باب قبوه الآجري على الرصيف شخص ينعكس عليه الضوء؛ وتحت الإطار جذور متشابكة وكائن شاحب منحنٍ بين العشب.",
+      "caption": "«ذلك الباب المروّع في شارع بينيفِت الذي كنت قد تركته مواربًا.»",
+      "source": null
+    },
+    {
+      "file": "illus-02.webp",
+      "alt": "رسم ختامي من المجلة: رجل ملتحف بعباءة ذات قلنسوة يقرأ في كتاب كبير مفتوح، وبجانبه شمعة يتصاعد منها دخان.",
+      "caption": null,
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "26e1e728b63207d6",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/31469",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

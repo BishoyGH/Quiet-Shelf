@@ -1,0 +1,55 @@
+{
+  "slug": "ex-oblivione",
+  "kind": "story",
+  "title": "من النسيان",
+  "original": "Ex Oblivione",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "حالم هرب من الحياة إلى وادٍ ذهبي في الأحلام، فأخذ عقارًا ليعبر البوابة البرونزية التي لا عودة منها.",
+  "color": "#3f3a2f",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "من النسيان",
+      "note": null,
+      "bodyHash": "be8730c786cbdc3d50c84d337afbe4be1531c72f49d65d72e8569449f03deb7f",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "9be0d48a5450af00",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_United_Amateur/March_1921/Ex_Oblivione",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

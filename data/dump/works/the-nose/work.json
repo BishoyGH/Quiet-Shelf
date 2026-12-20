@@ -1,0 +1,55 @@
+{
+  "slug": "the-nose",
+  "kind": "story",
+  "title": "الأنف",
+  "original": "The Nose",
+  "byline": "نيقولاي غوغول",
+  "bylineOriginal": "Nikolai Gogol",
+  "year": "1836",
+  "blurb": "يستيقظ موظف متعجرف في سان بطرسبرغ فلا يجد أنفه في وجهه، ثم يراه يتجول في المدينة بزيّ مستشار دولة وأرفع منه رتبة.",
+  "color": "#5b4a52",
+  "addedAt": "2026-12-16T21:19:47.000Z",
+  "authors": [
+    {
+      "author": "نيقولاي غوغول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الأنف",
+      "note": null,
+      "bodyHash": "ed3ec7710b0751ed0abf481761222a009d618250468f3cb21710309389dfd1db",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "f69a4e463f76cd55",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/36238",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

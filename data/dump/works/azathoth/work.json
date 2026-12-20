@@ -1,0 +1,55 @@
+{
+  "slug": "azathoth",
+  "kind": "story",
+  "title": "أزاثوث",
+  "original": "Azathoth",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1922",
+  "blurb": "شذرة عن رجل في مدينة رمادية يسافر بخياله خارج الحياة إلى فضاءات هربت إليها أحلام العالم.",
+  "color": "#2f2f4a",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أزاثوث",
+      "note": null,
+      "bodyHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "00adada9e5f99447",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Azathoth",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

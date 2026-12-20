@@ -1,0 +1,95 @@
+{
+  "slug": "a-christmas-carol",
+  "kind": "novel",
+  "title": "ترنيمة عيد الميلاد",
+  "original": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "byline": "تشارلز ديكنز",
+  "bylineOriginal": "Charles Dickens",
+  "year": "1843",
+  "blurb": "في عشية الميلاد يزور شبحُ شريكه الميت العجوزَ البخيل إبنيزر سكروج ويُنذره بثلاثة أرواح: ماضٍ يوجعه، وحاضرٍ يُريه ما فاته، ومستقبلٍ يُريه قبره.",
+  "color": "#5a3a3a",
+  "addedAt": "2026-12-16T20:51:49.000Z",
+  "authors": [
+    {
+      "author": "تشارلز ديكنز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "قوطي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كلمة المؤلف",
+      "note": null,
+      "bodyHash": "d0d254bec6aacb0b83be54ae66633e165372818f01b11fe0650fd15f30206ac7",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول: شبح مارلي",
+      "note": null,
+      "bodyHash": "0e4827e74c4fd8bb4e2c36de0af0f5cfe3fc9aabb5d4a6b6846c1e5d4020c7d9",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني: أول الأرواح الثلاثة",
+      "note": null,
+      "bodyHash": "768b83dfa63987144e17f45e47c34dfc83af8a3fe4674bceb7fdbf87063ba216",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث: ثاني الأرواح الثلاثة",
+      "note": null,
+      "bodyHash": "a1de3c1cdc3c40270235cc2f01df622232edc9cee507770378338c3857a1d468",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع: آخر الأرواح",
+      "note": null,
+      "bodyHash": "f927c97e97f58ac0880b2856425afeb8cb38b89fc371586eb1e402fea8f44fd9",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس: الخاتمة",
+      "note": null,
+      "bodyHash": "f1fe7d5ee5993c36da07bdc6455761fc36ff4ee115442e95b095a1e51fa3fbf3",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "12cd1ef6fc860b58",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

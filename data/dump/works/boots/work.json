@@ -1,0 +1,51 @@
+{
+  "slug": "boots",
+  "kind": "story",
+  "title": "الحذاءان",
+  "original": "Boots",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "ضابط أوتار البيانو يصحو فلا يجد حذاءيه، ويقوده البحث عنهما إلى كواليس المسرح وورطة مع ممثل غيور.",
+  "color": "#5b3a22",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الحذاءان",
+      "note": null,
+      "bodyHash": "d9cf785af5904078d74c4003033535f6d6a5a70cc9f3846cba03a6b15a0c1e53",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "80e792f676364cf1",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

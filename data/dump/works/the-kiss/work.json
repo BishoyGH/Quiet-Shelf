@@ -1,0 +1,51 @@
+{
+  "slug": "the-kiss",
+  "kind": "story",
+  "title": "القبلة",
+  "original": "The Kiss",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "ضابط مدفعية خجول يُدعى مع رفاقه إلى سهرة عند فريق متقاعد، وفي غرفة مظلمة تقبّله امرأة مجهولة ظنّته غيره، فتملأ القبلة أشهر أحلامه.",
+  "color": "#5b6b5a",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "القبلة",
+      "note": null,
+      "bodyHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8a494b5430ba1be9",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13413",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

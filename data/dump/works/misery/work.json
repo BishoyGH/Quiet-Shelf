@@ -1,0 +1,51 @@
+{
+  "slug": "misery",
+  "kind": "story",
+  "title": "الكرب",
+  "original": "Misery",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "سائق مزلجة في بطرسبورغ مات ابنه هذا الأسبوع، ويبحث في ليلة ثلجية عن إنسان واحد يصغي إليه، فلا يجد إلا فرسه.",
+  "color": "#3d4a5c",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكرب",
+      "note": null,
+      "bodyHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "6403a7ebe0cfa3e5",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

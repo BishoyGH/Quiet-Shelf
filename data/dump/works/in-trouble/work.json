@@ -1,0 +1,51 @@
+{
+  "slug": "in-trouble",
+  "kind": "story",
+  "title": "في ورطة",
+  "original": "In Trouble",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "تاجر كان يوقّع على حسابات المصرف دون أن يقرأها، حتى أفلس المصرف وطالته التهمة.",
+  "color": "#4a3b2a",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في ورطة",
+      "note": null,
+      "bodyHash": "b5a68d63680b6eb137ad365c67341e195d5f9696538aeef54056c59ba70ff3a8",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b95989a669276e67",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

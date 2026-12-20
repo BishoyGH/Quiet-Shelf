@@ -1,0 +1,55 @@
+{
+  "slug": "the-darling",
+  "kind": "story",
+  "title": "الحبيبة",
+  "original": "The Darling",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "أولينكا امرأة لا تعيش إلا بالحب، فتتبنّى آراء من تحبّ كلمةً كلمة: مدير مسرح، ثم تاجر خشب، ثم طبيب بيطري، ثم صبيّ صغير، وإذا غاب الحبيب لم يبقَ في رأسها شيء.",
+  "color": "#6b5a4e",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الحبيبة",
+      "note": null,
+      "bodyHash": "c7adc0778bdbbdc996e19131dd485767c7d92ef31c799e8c6f7a732d86d4c1d7",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "302c9a608e86042b",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13416",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

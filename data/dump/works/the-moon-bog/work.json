@@ -1,0 +1,55 @@
+{
+  "slug": "the-moon-bog",
+  "kind": "story",
+  "title": "مستنقع القمر",
+  "original": "The Moon-Bog",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "أمريكي ثري يعود إلى قلعة أجداده في أيرلندا ويقرر تجفيف مستنقع قديم رغم تحذيرات الفلاحين، فتوقظ الليلة التالية ما كان نائمًا تحته.",
+  "color": "#2f4a4a",
+  "addedAt": "2026-12-17T06:54:01.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مستنقع القمر",
+      "note": null,
+      "bodyHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "29bc93bc663ce527",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_7/Issue_6/The_Moon-Bog",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

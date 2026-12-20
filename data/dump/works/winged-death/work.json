@@ -1,0 +1,55 @@
+{
+  "slug": "winged-death",
+  "kind": "story",
+  "title": "الموت المجنّح",
+  "original": "Winged Death",
+  "byline": "هيزل هيلد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Hazel Heald, revised by H. P. Lovecraft",
+  "year": "1932",
+  "blurb": "طبيب مهزوم في أفريقيا يهجّن ذباب النوم القاتل ليرسله إلى غريمه العالِم، فتبدأ ذبابة زرقاء الجناح بمطاردته وعدّ الأيام التنازلية على سقف غرفته.",
+  "color": "#3f4a3a",
+  "addedAt": "2026-12-17T06:50:29.000Z",
+  "authors": [
+    {
+      "author": "هيزل هيلد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الموت المجنّح",
+      "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها ألفاظ عنصرية بحق الأفارقة على لسان الراوي المجرم، تعبّر عن زمن الكاتبة وعن نظرته هو لا عن رأي الموقع، ونُقلت بمعناها.",
+      "bodyHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "601a534e01de74f6",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Winged_Death",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

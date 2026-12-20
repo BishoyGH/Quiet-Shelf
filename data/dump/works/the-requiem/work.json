@@ -1,0 +1,51 @@
+{
+  "slug": "the-requiem",
+  "kind": "story",
+  "title": "صلاة الراحة",
+  "original": "The Requiem",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "صاحب دكان يطلب الصلاة على روح ابنته الممثلة، ويصفها في ورقته بلفظ يصعق القسيس.",
+  "color": "#2e2a4a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صلاة الراحة",
+      "note": null,
+      "bodyHash": "16f4e293b2b239b886bb6f7e8cd238a20d47f4907a8883f415818218783e1331",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "ec7341c56883b781",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

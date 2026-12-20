@@ -1,0 +1,51 @@
+{
+  "slug": "fat-and-thin",
+  "kind": "story",
+  "title": "السمين والنحيف",
+  "original": "Fat and Thin",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "صديقا طفولة يلتقيان في محطة قطار بفرح صادق، إلى أن يعرف أحدهما رتبة الآخر.",
+  "color": "#6b4f3a",
+  "addedAt": "2026-12-19T08:35:32.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السمين والنحيف",
+      "note": null,
+      "bodyHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "e296c484d9c578ed",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

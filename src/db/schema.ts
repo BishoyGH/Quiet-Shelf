@@ -32,6 +32,7 @@ export const CATEGORIES = [
   'readability',
   'bug',
 ] as const;
+export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
 
 // CHECK constraints: a text `enum` only narrows the TypeScript type, SQLite would take anything.
@@ -291,4 +292,30 @@ export const allowlist = sqliteTable(
     reason: text('reason').notNull(),
   },
   (t) => [check('allowlist_reason', sql`length(trim(${t.reason})) > 0`)],
+);
+
+// Free text carried over from Markdown: old revision reports, their open points, and the
+// glossary's prose decisions. None of it approves anything.
+export const notes = sqliteTable(
+  'notes',
+  {
+    id: id(),
+    kind: text('kind', { enum: NOTE_KINDS }).notNull(),
+    origin: text('origin').notNull(), // the file it came from, or 'qs'
+    heading: text('heading'),
+    text: text('text').notNull(),
+  },
+  (t) => [check('notes_kind', oneOf(t.kind, NOTE_KINDS))],
+);
+
+// A note with no row here applies everywhere.
+export const noteWorks = sqliteTable(
+  'note_works',
+  {
+    note: text('note')
+      .notNull()
+      .references(() => notes.id),
+    work: workRef(),
+  },
+  (t) => [primaryKey({ columns: [t.note, t.work] })],
 );

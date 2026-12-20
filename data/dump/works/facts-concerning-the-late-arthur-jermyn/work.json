@@ -1,0 +1,55 @@
+{
+  "slug": "facts-concerning-the-late-arthur-jermyn",
+  "kind": "story",
+  "title": "حقائق تتعلق بالمرحوم آرثر جيرمين وأسرته",
+  "original": "Facts Concerning the Late Arthur Jermyn and His Family",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "سليل أسرة غريبة الملامح يحرق نفسه في المستنقع بعد أن يفتح صندوقًا جاءه من أفريقيا، وتروي القصة ما سبقه من أجداده الذين طاردهم الجنون جيلًا بعد جيل.",
+  "color": "#3b3a2c",
+  "addedAt": "2026-12-17T06:42:23.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "حقائق تتعلق بالمرحوم آرثر جيرمين وأسرته",
+      "note": "تحمل القصة ألفاظ عصرها وتصوّراته العنصرية عن أفريقيا وأهلها، وقد أُبقي عليها كما وردت في الأصل.",
+      "bodyHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "5bd079b38ba928f4",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_25/Issue_5/Arthur_Jermyn",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

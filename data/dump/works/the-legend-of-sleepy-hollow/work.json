@@ -1,0 +1,55 @@
+{
+  "slug": "the-legend-of-sleepy-hollow",
+  "kind": "story",
+  "title": "أسطورة سليبي هولو",
+  "original": "The Legend of Sleepy Hollow",
+  "byline": "واشنطن إرفينغ",
+  "bylineOriginal": "Washington Irving",
+  "year": "1820",
+  "blurb": "معلّم مدرسة ساذج يتودد إلى وريثة ثرية في وادٍ مسحور، فيطارده في ليلة مظلمة فارس بلا رأس.",
+  "color": "#3a2f1e",
+  "addedAt": "2026-12-17T06:16:58.000Z",
+  "authors": [
+    {
+      "author": "واشنطن إرفينغ",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أسطورة سليبي هولو",
+      "note": "تصف القصة، بلغة زمنها (1820)، بعض الشخصيات السوداء بعبارات نمطية متعالية. وهي من وضع الكاتب وعصره.",
+      "bodyHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a42550ffeac09ad9",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/41",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

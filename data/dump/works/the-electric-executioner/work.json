@@ -1,0 +1,55 @@
+{
+  "slug": "the-electric-executioner",
+  "kind": "story",
+  "title": "المُعدِم الكهربائي",
+  "original": "The Electric Executioner",
+  "byline": "أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Adolphe de Castro, revised by H. P. Lovecraft",
+  "year": "1930",
+  "blurb": "مدقّق حسابات يطارد موظفًا هاربًا في المكسيك عام ١٨٨٩، فيجد نفسه ليلة كاملة في مقصورة قطار مع مخترع مجنون يريد أن يجرّب عليه كرسيه الكهربائي.",
+  "color": "#4a3f2a",
+  "addedAt": "2026-12-17T06:58:34.000Z",
+  "authors": [
+    {
+      "author": "أدولف دي كاسترو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المُعدِم الكهربائي",
+      "note": "القصة منسوبة إلى أدولف دي كاسترو، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها ألفاظ ازدراء بحق المكسيكيين والهنود على لسان شخصياتها، تعبّر عن زمن الكاتب وعن هذيان رجل مختل لا عن رأي الموقع، ونُقلت بمعناها.",
+      "bodyHash": "c686562f2b43b5fda22eb4fe7c4add74ac9bf3c126725abc0a6dc6bf88f431ff",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "0dffaa28e50f5d58",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Electric_Executioner",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

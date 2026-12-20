@@ -1,0 +1,704 @@
+{
+  "slug": "myths-of-greece-and-rome",
+  "kind": "book",
+  "title": "أساطير اليونان وروما",
+  "original": "Myths of Greece and Rome",
+  "byline": "هـ. أ. غيربر",
+  "bylineOriginal": "H. A. Guerber",
+  "year": "1893",
+  "blurb": "دليل مدرسي كلاسيكي يروي أساطير اليونان وروما من نشأة الكون إلى سقوط طروادة ورحلة أينياس: الآلهة والأبطال والحوريات، ثم فصل ختامي عن تفسير الأساطير.",
+  "color": "#2f5d7a",
+  "addedAt": "2026-12-09T17:35:57.000Z",
+  "authors": [
+    {
+      "author": "هـ. أ. غيربر",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "أساطير",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفصل الأول: بدء كل شيء",
+      "note": null,
+      "bodyHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
+      "draftSession": null
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الثاني: جوبيتر",
+      "note": null,
+      "bodyHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
+      "draftSession": null
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثالث: جونو",
+      "note": null,
+      "bodyHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
+      "draftSession": null
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الرابع: مينرفا",
+      "note": null,
+      "bodyHash": "c86b10f6a8a972bde6bd92afc822facefc0025d202855c0376aae969b9b25c85",
+      "draftSession": null
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الخامس: أبولو",
+      "note": null,
+      "bodyHash": "dd8c8e4408f5ebd57786ea95e0550017c0135dbf954a92d4216b6f816043a2d2",
+      "draftSession": null
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل السادس: ديانا",
+      "note": null,
+      "bodyHash": "f4d26154bf72af902d0a645ff1fe20200470596e27574531f7af84cce47a680c",
+      "draftSession": null
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السابع: فينوس",
+      "note": null,
+      "bodyHash": "1bfa90cf6dc1ecf92b2c44507dcfcdc1ef6da40ab5ea736032fd489522ba5fa3",
+      "draftSession": null
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الثامن: ميركوري",
+      "note": null,
+      "bodyHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
+      "draftSession": null
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل التاسع: مارس",
+      "note": null,
+      "bodyHash": "406d7b4c8a4b24e55962dad359378edd43f4314ca1957fa2de0a4a8cfdc3f833",
+      "draftSession": null
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل العاشر: فولكان",
+      "note": null,
+      "bodyHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
+      "draftSession": null
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل الحادي عشر: نبتون",
+      "note": null,
+      "bodyHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
+      "draftSession": null
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الثاني عشر: بلوتو",
+      "note": null,
+      "bodyHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
+      "draftSession": null
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل الثالث عشر: باخوس",
+      "note": null,
+      "bodyHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
+      "draftSession": null
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل الرابع عشر: سيريس وبروسربينا",
+      "note": null,
+      "bodyHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
+      "draftSession": null
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الخامس عشر: فستا",
+      "note": null,
+      "bodyHash": "8f78b99ca6a7a5440feffa8fc739ef5b9a223fa0dbfdfbbb76c76706fab1999e",
+      "draftSession": null
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل السادس عشر: يانوس",
+      "note": null,
+      "bodyHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
+      "draftSession": null
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل السابع عشر: سومنوس ومورس",
+      "note": null,
+      "bodyHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
+      "draftSession": null
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل الثامن عشر: أيولوس",
+      "note": null,
+      "bodyHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
+      "draftSession": null
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل التاسع عشر: هرقل",
+      "note": null,
+      "bodyHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
+      "draftSession": null
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل العشرون: بيرسيوس",
+      "note": null,
+      "bodyHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
+      "draftSession": null
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل الحادي والعشرون: ثيسيوس",
+      "note": null,
+      "bodyHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
+      "draftSession": null
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل الثاني والعشرون: ياسون",
+      "note": null,
+      "bodyHash": "b059f8c8a6db0ba552f513d275911d6df75f64c32ee4c6b4bf7159e2dc8a8330",
+      "draftSession": null
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل الثالث والعشرون: صيد كاليدون",
+      "note": null,
+      "bodyHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
+      "draftSession": null
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل الرابع والعشرون: أوديب",
+      "note": null,
+      "bodyHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
+      "draftSession": null
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل الخامس والعشرون: بيليروفون",
+      "note": null,
+      "bodyHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
+      "draftSession": null
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل السادس والعشرون: الآلهة الصغرى",
+      "note": null,
+      "bodyHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
+      "draftSession": null
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل السابع والعشرون: حرب طروادة",
+      "note": null,
+      "bodyHash": "37cc27bc867b644170e8166906e55b58931674e5c72803f04e6ebcda12d2413e",
+      "draftSession": null
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "الفصل الثامن والعشرون: مغامرات يوليسيس",
+      "note": null,
+      "bodyHash": "4e77c7346222e0ac64323c88a7dc2f95658c6b53c120837c4f9a178ff6e72e4e",
+      "draftSession": null
+    },
+    {
+      "number": 29,
+      "position": 29,
+      "title": "الفصل التاسع والعشرون: مغامرات أينياس",
+      "note": null,
+      "bodyHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
+      "draftSession": null
+    },
+    {
+      "number": 30,
+      "position": 30,
+      "title": "الفصل الثلاثون: تحليل الأساطير",
+      "note": null,
+      "bodyHash": "f4e2e3caa1924cebe7cca64904a35bd08fd65e5200f31676760f78dd6b68f9c0",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "إيروس (كيوبيد)",
+      "caption": "إيروس (كيوبيد) — مارتن",
+      "source": null
+    },
+    {
+      "file": "illus-02.webp",
+      "alt": "نافورة سيبيل (ريا)",
+      "caption": "نافورة سيبيل (ريا) — مدريد",
+      "source": null
+    },
+    {
+      "file": "illus-03.webp",
+      "alt": "مينرفا وبروميثيوس",
+      "caption": "مينرفا وبروميثيوس — ثورفالدسن (كوبنهاغن)",
+      "source": null
+    },
+    {
+      "file": "illus-04.webp",
+      "alt": "باندورا",
+      "caption": "باندورا — سيشل",
+      "source": null
+    },
+    {
+      "file": "illus-05.webp",
+      "alt": "الأمل",
+      "caption": "الأمل — ثورفالدسن",
+      "source": null
+    },
+    {
+      "file": "illus-06.webp",
+      "alt": "جوبيتر الأولمبي",
+      "caption": "جوبيتر الأولمبي — فلاكسمان",
+      "source": null
+    },
+    {
+      "file": "illus-07.webp",
+      "alt": "غانيميد والنسر",
+      "caption": "غانيميد والنسر — (المتحف الوطني، نابولي)",
+      "source": null
+    },
+    {
+      "file": "illus-08.webp",
+      "alt": "اختطاف أوروبا",
+      "caption": "اختطاف أوروبا — ألباني (قصر أوفيتسي، فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-09.webp",
+      "alt": "يونو",
+      "caption": "يونو — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-10.webp",
+      "alt": "إيريس",
+      "caption": "إيريس — تيتو كونتي",
+      "source": null
+    },
+    {
+      "file": "illus-11.webp",
+      "alt": "مينرفا",
+      "caption": "مينرفا — (المتحف الوطني، نابولي)",
+      "source": null
+    },
+    {
+      "file": "illus-12.webp",
+      "alt": "أبولو بلفيدير",
+      "caption": "أبولو بلفيدير — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-13.webp",
+      "alt": "أبولو ودافني",
+      "caption": "أبولو ودافني — برنيني (فيلا بورغيزي، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-14.webp",
+      "alt": "أورفيوس ويوريديس",
+      "caption": "أورفيوس ويوريديس — بايشلاغ",
+      "source": null
+    },
+    {
+      "file": "illus-15.webp",
+      "alt": "ثور فارنيزي",
+      "caption": "ثور فارنيزي — (المتحف الوطني، نابولي)",
+      "source": null
+    },
+    {
+      "file": "illus-16.webp",
+      "alt": "الفجر (أورورا)",
+      "caption": "الفجر (أورورا) — غيدو ريني (قصر روسبيليوزي، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-17.webp",
+      "alt": "أبولو وربّات الفنون",
+      "caption": "أبولو وربّات الفنون — منغس",
+      "source": null
+    },
+    {
+      "file": "illus-18.webp",
+      "alt": "ديانا فرساي",
+      "caption": "ديانا فرساي — (اللوفر، باريس)",
+      "source": null
+    },
+    {
+      "file": "illus-19.webp",
+      "alt": "نيوبي",
+      "caption": "نيوبي — (قصر أوفيتسي، فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-20.webp",
+      "alt": "فينوس دي ميلو",
+      "caption": "فينوس دي ميلو — (اللوفر، باريس)",
+      "source": null
+    },
+    {
+      "file": "illus-21.webp",
+      "alt": "الساعة الرابعة من الليل",
+      "caption": "الساعة الرابعة من الليل — رافائيل",
+      "source": null
+    },
+    {
+      "file": "illus-22.webp",
+      "alt": "الحب النائم",
+      "caption": "الحب النائم — بيرو",
+      "source": null
+    },
+    {
+      "file": "illus-23.webp",
+      "alt": "هيرو وليندر",
+      "caption": "هيرو وليندر — بودنهاوزن",
+      "source": null
+    },
+    {
+      "file": "illus-24.webp",
+      "alt": "كيوبيد يوقظ سايكي",
+      "caption": "كيوبيد يوقظ سايكي — توما",
+      "source": null
+    },
+    {
+      "file": "illus-25.webp",
+      "alt": "خارون وسايكي",
+      "caption": "خارون وسايكي — نايده",
+      "source": null
+    },
+    {
+      "file": "illus-26.webp",
+      "alt": "ميركوري الطائر",
+      "caption": "ميركوري الطائر — بولونيا (المتحف الوطني، فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-27.webp",
+      "alt": "فينوس دي ميلو ومارس",
+      "caption": "فينوس دي ميلو ومارس",
+      "source": null
+    },
+    {
+      "file": "illus-28.webp",
+      "alt": "مِصهر فولكان",
+      "caption": "مِصهر فولكان — فيلاسكيث (المتحف، مدريد)",
+      "source": null
+    },
+    {
+      "file": "illus-29.webp",
+      "alt": "نافورة نبتون",
+      "caption": "نافورة نبتون — بولونيا (بولونيا)",
+      "source": null
+    },
+    {
+      "file": "illus-30.webp",
+      "alt": "أبو النيل",
+      "caption": "أبو النيل — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-31.webp",
+      "alt": "ربّات الانتقام",
+      "caption": "ربّات الانتقام — بيرن جونز (دراسة لمسرحية «قناع كيوبيد»)",
+      "source": null
+    },
+    {
+      "file": "illus-32.webp",
+      "alt": "الأقدار الثلاث",
+      "caption": "الأقدار الثلاث — توما",
+      "source": null
+    },
+    {
+      "file": "illus-33.webp",
+      "alt": "باخوس",
+      "caption": "باخوس — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-34.webp",
+      "alt": "زواج باخوس وأريادني",
+      "caption": "زواج باخوس وأريادني — تينتوريتو (قصر الدوج، البندقية)",
+      "source": null
+    },
+    {
+      "file": "illus-35.webp",
+      "alt": "اختطاف بروسربينا",
+      "caption": "اختطاف بروسربينا — شوبيلت",
+      "source": null
+    },
+    {
+      "file": "illus-36.webp",
+      "alt": "سيريس",
+      "caption": "سيريس — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-37.webp",
+      "alt": "حورية",
+      "caption": "حورية — كراي",
+      "source": null
+    },
+    {
+      "file": "illus-38.webp",
+      "alt": "مدرسة العذارى الفستاليات",
+      "caption": "مدرسة العذارى الفستاليات — لو رو",
+      "source": null
+    },
+    {
+      "file": "illus-39.webp",
+      "alt": "العذراء الفستالية توكيا",
+      "caption": "العذراء الفستالية توكيا — لو رو",
+      "source": null
+    },
+    {
+      "file": "illus-40.webp",
+      "alt": "عبقري الموت",
+      "caption": "عبقري الموت — كانوفا (ضريح كليمان الثالث عشر، كنيسة القديس بطرس، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-41.webp",
+      "alt": "هرقل طفلًا",
+      "caption": "هرقل طفلًا — (اللوفر، باريس)",
+      "source": null
+    },
+    {
+      "file": "illus-42.webp",
+      "alt": "هرقل والقنطور",
+      "caption": "هرقل والقنطور — بولونيا (فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-43.webp",
+      "alt": "أمازونية على صهوة جوادها في طريقها إلى الصيد",
+      "caption": "أمازونية على صهوة جوادها في طريقها إلى الصيد — ثورفالدسن (كوبنهاغن)",
+      "source": null
+    },
+    {
+      "file": "illus-44.webp",
+      "alt": "هرقل عند قدمي أومفالي",
+      "caption": "هرقل عند قدمي أومفالي — غلير",
+      "source": null
+    },
+    {
+      "file": "illus-45.webp",
+      "alt": "فورتونا",
+      "caption": "فورتونا — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-46.webp",
+      "alt": "هرقل فارنيزي",
+      "caption": "هرقل فارنيزي — (المتحف الوطني، نابولي)",
+      "source": null
+    },
+    {
+      "file": "illus-47.webp",
+      "alt": "برسيوس",
+      "caption": "برسيوس — تشيليني (لوجيا دي لانزي، فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-48.webp",
+      "alt": "برسيوس وأندروميدا",
+      "caption": "برسيوس وأندروميدا — كوابيل",
+      "source": null
+    },
+    {
+      "file": "illus-49.webp",
+      "alt": "ديدالوس وإيكاروس",
+      "caption": "ديدالوس وإيكاروس — فيان",
+      "source": null
+    },
+    {
+      "file": "illus-50.webp",
+      "alt": "أريادني",
+      "caption": "أريادني — راي",
+      "source": null
+    },
+    {
+      "file": "illus-51.webp",
+      "alt": "ثيسيوس",
+      "caption": "ثيسيوس — كانوفا (فولكسغارتن، فيينا)",
+      "source": null
+    },
+    {
+      "file": "illus-52.webp",
+      "alt": "ياسون والتنين",
+      "caption": "ياسون والتنين — سلفاتور روزا",
+      "source": null
+    },
+    {
+      "file": "illus-53.webp",
+      "alt": "ميديا",
+      "caption": "ميديا — سيشل",
+      "source": null
+    },
+    {
+      "file": "illus-54.webp",
+      "alt": "سباق أطلنطة",
+      "caption": "سباق أطلنطة — بوينتر",
+      "source": null
+    },
+    {
+      "file": "illus-55.webp",
+      "alt": "أوديب وأبو الهول",
+      "caption": "أوديب وأبو الهول — أنغر (اللوفر، باريس)",
+      "source": null
+    },
+    {
+      "file": "illus-56.webp",
+      "alt": "أنتيغونه وإسمينه",
+      "caption": "أنتيغونه وإسمينه — تيشندورف",
+      "source": null
+    },
+    {
+      "file": "illus-57.webp",
+      "alt": "الكيميرا",
+      "caption": "الكيميرا — (المتحف المصري، فلورنسا)",
+      "source": null
+    },
+    {
+      "file": "illus-58.webp",
+      "alt": "«فرصة مواتية»",
+      "caption": "«فرصة مواتية» — توما (فيرتومنوس وبومونا)",
+      "source": null
+    },
+    {
+      "file": "illus-59.webp",
+      "alt": "باريس",
+      "caption": "باريس — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-60.webp",
+      "alt": "اختطاف هيلين",
+      "caption": "اختطاف هيلين — دويتش",
+      "source": null
+    },
+    {
+      "file": "illus-61.webp",
+      "alt": "وداع هكتور وأندروماخي",
+      "caption": "وداع هكتور وأندروماخي — مينيان",
+      "source": null
+    },
+    {
+      "file": "illus-62.webp",
+      "alt": "ثيتيس تحمل درع أخيل",
+      "caption": "ثيتيس تحمل درع أخيل — جيرار",
+      "source": null
+    },
+    {
+      "file": "illus-63.webp",
+      "alt": "لاوكون",
+      "caption": "لاوكون — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-64.webp",
+      "alt": "انتصار غالاتيا",
+      "caption": "انتصار غالاتيا — رافائيل",
+      "source": null
+    },
+    {
+      "file": "illus-65.webp",
+      "alt": "أكيس وغالاتيا (المساء)",
+      "caption": "أكيس وغالاتيا (المساء) — كلود لوران (سانت بطرسبرغ)",
+      "source": null
+    },
+    {
+      "file": "illus-66.webp",
+      "alt": "سيرسي ورفاق أوليس",
+      "caption": "سيرسي ورفاق أوليس — ريفيير",
+      "source": null
+    },
+    {
+      "file": "illus-67.webp",
+      "alt": "حورية البحر (سيرين)",
+      "caption": "حورية البحر (سيرين) — (متحف الأكروبوليس، أثينا)",
+      "source": null
+    },
+    {
+      "file": "illus-68.webp",
+      "alt": "بينيلوب",
+      "caption": "بينيلوب — (الفاتيكان، روما)",
+      "source": null
+    },
+    {
+      "file": "illus-69.webp",
+      "alt": "أينياس في بلاط ديدو",
+      "caption": "أينياس في بلاط ديدو — غيران",
+      "source": null
+    },
+    {
+      "file": "illus-70.webp",
+      "alt": "العرّافة الكومية",
+      "caption": "العرّافة الكومية — دومينيكينو (معرض بورغيزي، روما)",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "5c57e9668474d0f6",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/39250",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

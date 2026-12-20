@@ -1,0 +1,51 @@
+{
+  "slug": "a-tripping-tongue",
+  "kind": "story",
+  "title": "لسان زلّ",
+  "original": "A Tripping Tongue",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "زوجة عائدة من يالطا تحكي لزوجها عن فضائح صديقتها مع الأدلّاء التتر، ولسانها يفضحها كلمة بعد كلمة.",
+  "color": "#7b3f61",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "لسان زلّ",
+      "note": null,
+      "bodyHash": "0ed87d7b5ac6dd3d15564c5a572ecf7cd65a4bf66436594c1e6f5b039e946097",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "b3f3496d742c46c6",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

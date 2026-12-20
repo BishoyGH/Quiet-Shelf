@@ -1,1 +1,146 @@
-[]
+[
+  {
+    "slug": "lovecraft",
+    "position": 0,
+    "title": "عالم لافكرافت",
+    "blurb": "قصص الرعب الكوني لهـ. ف. لافكرافت، وما كتبه بالتعاون مع غيره أو نقّحه لهم.",
+    "color": "#2f3a35",
+    "match": {
+      "authors": [
+        "هـ. ف. لافكرافت"
+      ]
+    }
+  },
+  {
+    "slug": "russian-literature",
+    "position": 1,
+    "title": "الأدب الروسي",
+    "blurb": "قصص وروايات قصيرة لتشيخوف وتولستوي وغوغول وتورغينيف ودوستويفسكي وبوشكين.",
+    "color": "#4a3a2a",
+    "match": {
+      "authors": [
+        "أنطون تشيخوف",
+        "ليف تولستوي",
+        "نيقولاي غوغول",
+        "إيفان تورغينيف",
+        "فيودور دوستويفسكي",
+        "ألكسندر بوشكين"
+      ]
+    }
+  },
+  {
+    "slug": "gothic-horror",
+    "position": 2,
+    "title": "الرعب القوطي",
+    "blurb": "قلاع وأشباح ومصاصو دماء وأسرار قديمة، من كلاسيكيات الأدب القوطي.",
+    "color": "#3a2f4a",
+    "match": {
+      "genres": [
+        "قوطي"
+      ]
+    }
+  },
+  {
+    "slug": "alice",
+    "position": 3,
+    "title": "عالم أليس",
+    "blurb": "رحلتا أليس لويس كارول: إلى بلاد العجائب عبر جحر أرنب، وإلى ما وراء المرآة عبر لوحة شطرنج، بريشة جون تينيل.",
+    "color": "#3a4a5c",
+    "match": {
+      "authors": [
+        "لويس كارول"
+      ]
+    }
+  },
+  {
+    "slug": "poe",
+    "position": 4,
+    "title": "حكايات إدغار آلان بو",
+    "blurb": "رواة لا يُوثق بعقولهم، وسراديب وقصور متصدّعة، من أشهر قصص بو القصيرة.",
+    "color": "#5a2a2a",
+    "match": {
+      "authors": [
+        "إدغار آلان بو"
+      ]
+    }
+  },
+  {
+    "slug": "chekhov",
+    "position": 5,
+    "title": "قصص تشيخوف",
+    "blurb": "لحظات صغيرة من حياة موظفين وفلاحين وأطباء وعشّاق، تقول أكثر مما يبدو.",
+    "color": "#3d4a5c",
+    "match": {
+      "authors": [
+        "أنطون تشيخوف"
+      ]
+    }
+  },
+  {
+    "slug": "dreamlands",
+    "position": 6,
+    "title": "أرض الأحلام",
+    "blurb": "الوجه الحالم من لافكرافت: مدن من رخام، وسفن تبحر إلى ما وراء العالم، وحالمون لا يريدون أن يستيقظوا.",
+    "color": "#34405e",
+    "match": {
+      "slugs": [
+        "polaris",
+        "the-white-ship",
+        "the-doom-that-came-to-sarnath",
+        "the-cats-of-ulthar",
+        "celephais",
+        "ex-oblivione",
+        "the-quest-of-iranon",
+        "azathoth",
+        "the-other-gods",
+        "hypnos",
+        "the-dream-quest-of-unknown-kadath",
+        "the-silver-key",
+        "through-the-gates-of-the-silver-key",
+        "the-strange-high-house-in-the-mist"
+      ]
+    }
+  },
+  {
+    "slug": "early-science-fiction",
+    "position": 7,
+    "title": "بدايات الخيال العلمي",
+    "blurb": "علماء تجاوزوا الحدود: من مختبر فرانكنشتاين إلى جزيرة الدكتور مورو.",
+    "color": "#2f4f4a",
+    "match": {
+      "slugs": [
+        "frankenstein",
+        "jekyll-and-hyde",
+        "the-island-of-doctor-moreau",
+        "the-invisible-man"
+      ]
+    }
+  },
+  {
+    "slug": "tales-and-myths",
+    "position": 8,
+    "title": "حكايات وأساطير",
+    "blurb": "أساطير اليونان وروما، وحكايات هندية ودنماركية، ورحلتا أليس.",
+    "color": "#6a4a24",
+    "match": {
+      "genres": [
+        "حكايات شعبية"
+      ],
+      "slugs": [
+        "myths-of-greece-and-rome"
+      ]
+    }
+  },
+  {
+    "slug": "love-stories",
+    "position": 9,
+    "title": "قصص الحب",
+    "blurb": "حب يأتي متأخرًا، أو يمرّ خطفًا، أو يغيّر حياة كاملة.",
+    "color": "#6b2f45",
+    "match": {
+      "genres": [
+        "رومانسي"
+      ]
+    }
+  }
+]

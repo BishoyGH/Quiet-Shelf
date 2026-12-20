@@ -1,0 +1,59 @@
+{
+  "slug": "the-crawling-chaos",
+  "kind": "story",
+  "title": "الفوضى الزاحفة",
+  "original": "The Crawling Chaos",
+  "byline": "هـ. ف. لافكرافت ووينيفريد ف. جاكسون",
+  "bylineOriginal": "H. P. Lovecraft and Winifred V. Jackson",
+  "year": "1921",
+  "blurb": "هذيان أفيون يحمل راويه إلى منزل على حافة جرف تأكله أمواج سوداء، ثم إلى رؤيا لنهاية الأرض.",
+  "color": "#3a2f4a",
+  "addedAt": "2026-12-17T06:47:40.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    },
+    {
+      "author": "وينيفريد ف. جاكسون",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفوضى الزاحفة",
+      "note": null,
+      "bodyHash": "3913c7666df947cd073021162d071a769ac213abb444c48705363b972af71bf1",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "1462cff0923713f9",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Crawling_Chaos",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

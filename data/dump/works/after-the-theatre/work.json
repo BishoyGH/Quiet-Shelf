@@ -1,0 +1,51 @@
+{
+  "slug": "after-the-theatre",
+  "kind": "story",
+  "title": "بعد المسرح",
+  "original": "After the Theatre",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1892",
+  "blurb": "فتاة في السادسة عشرة تعود من أوبرا «أونيغين» فتكتب رسائل حب كتاتيانا، حتى يغمرها فرح لا تعرف سببه.",
+  "color": "#6e3350",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "بعد المسرح",
+      "note": null,
+      "bodyHash": "ecaf134b4dbff4c5d1704c03d0cdd46c52511b89e29f590e24d3de677ad9b8d3",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "158c4be80631cd6e",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

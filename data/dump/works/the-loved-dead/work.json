@@ -1,0 +1,55 @@
+{
+  "slug": "the-loved-dead",
+  "kind": "story",
+  "title": "الموتى المحبوبون",
+  "original": "The Loved Dead",
+  "byline": "سي. إم. إيدي الابن وهـ. ف. لافكرافت",
+  "bylineOriginal": "C. M. Eddy Jr. and H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "اعتراف رجل لا تدبّ فيه الحياة إلا بقرب الموتى، يكتبه في مقبرة قبل أن تدركه كلاب المطاردين.",
+  "color": "#1f1f2a",
+  "addedAt": "2026-12-17T07:01:14.000Z",
+  "authors": [
+    {
+      "author": "سي. إم. إيدي الابن",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الموتى المحبوبون",
+      "note": "قصة مظلمة جدًّا على لسان قاتل متسلسل مهووس بالجثث، وفيها وصف مزعج لانجذابه إليها ولجرائمه، من غير مشاهد تفصيلية. وقد أثارت ضجة عند نشرها في «ويرد تيلز» عام 1924.",
+      "bodyHash": "40c18872a4da532e783f6dc73c4ad1f9e0a00609a90fadc2e5b7ba72b57fb60b",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "e07973ef9e7b3b4a",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_4/Issue_2/The_Loved_Dead",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

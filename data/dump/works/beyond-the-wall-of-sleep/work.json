@@ -1,0 +1,55 @@
+{
+  "slug": "beyond-the-wall-of-sleep",
+  "kind": "story",
+  "title": "ما وراء جدار النوم",
+  "original": "Beyond the Wall of Sleep",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "طبيب شاب في مصحّة نفسية يعالج جبليًّا فقيرًا تهذي نوباته بعوالم من النور، فيصنع جهازًا للتخاطر ليصغي إلى ما يعجز لسان الرجل عن قوله.",
+  "color": "#263a4a",
+  "addedAt": "2026-12-17T06:44:36.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ما وراء جدار النوم",
+      "note": "تحمل القصة تعبيرات عصرها الاستعلائية عن سكان الجبال الفقراء، وقد أُبقي عليها كما وردت في الأصل.",
+      "bodyHash": "bc53de709d7b52faae5b5d321d3fac657428d92873d711d4504209c498df9f11",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "1b0e9fd4db06e7f3",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_31/Issue_3/Beyond_the_Wall_of_Sleep",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

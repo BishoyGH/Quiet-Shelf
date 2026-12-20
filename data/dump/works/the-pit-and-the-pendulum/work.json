@@ -1,0 +1,55 @@
+{
+  "slug": "the-pit-and-the-pendulum",
+  "kind": "story",
+  "title": "الحفرة والبندول",
+  "original": "The Pit and the Pendulum",
+  "byline": "إدغار آلان بو",
+  "bylineOriginal": "Edgar Allan Poe",
+  "year": "1842",
+  "blurb": "سجين محكوم عليه من محكمة التفتيش في طليطلة يستيقظ في زنزانة مظلمة تتربص به فيها حفرة وبندول ذو نصل.",
+  "color": "#2e3a33",
+  "addedAt": "2026-12-17T01:45:52.000Z",
+  "authors": [
+    {
+      "author": "إدغار آلان بو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الحفرة والبندول",
+      "note": null,
+      "bodyHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "3799f97b183079cb",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

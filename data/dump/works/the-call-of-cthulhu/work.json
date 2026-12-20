@@ -1,0 +1,62 @@
+{
+  "slug": "the-call-of-cthulhu",
+  "kind": "story",
+  "title": "نداء كثولهو",
+  "original": "The Call of Cthulhu",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1928",
+  "blurb": "وريث أستاذ مات في ظروف غامضة يجمع من أوراقه حلم نحّات وتمثالًا من مستنقع وخبرًا عن سفينة مهجورة، فتتصل خيوطها بكائن نائم تحت البحر.",
+  "color": "#1f4a4a",
+  "addedAt": "2026-12-09T07:25:26.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نداء كثولهو",
+      "note": null,
+      "bodyHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
+      "draftSession": null
+    }
+  ],
+  "images": [
+    {
+      "file": "illus-01.webp",
+      "alt": "«حلقة العابدين تحرّكت في عربدة لا تنتهي بين حلقة الجثث وحلقة النار.» رسم توضيحي من مجلة «ويرد تيلز».",
+      "caption": "«حلقة العابدين تحرّكت في عربدة لا تنتهي بين حلقة الجثث وحلقة النار.»",
+      "source": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "86e636706706f7dd",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/68283",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

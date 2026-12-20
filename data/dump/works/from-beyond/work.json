@@ -1,0 +1,55 @@
+{
+  "slug": "from-beyond",
+  "kind": "story",
+  "title": "من وراء",
+  "original": "From Beyond",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1934",
+  "blurb": "عالم غريب الأطوار يبتكر جهازًا يكشف الحواس الخفية ويُري صديقه ما يعبر الفضاء من حولنا في كل لحظة.",
+  "color": "#3a2f4a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "من وراء",
+      "note": null,
+      "bodyHash": "2a302d7ba8404bcd066e181bfc70c7be15b94d79d5dc8cd8cdc48cf1171c662a",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "a6e8fe6c250651a0",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_31/Issue_2/From_Beyond",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

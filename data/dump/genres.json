@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "name": "رعب",
+    "position": 0
+  },
+  {
+    "name": "قوطي",
+    "position": 1
+  },
+  {
+    "name": "خيال علمي",
+    "position": 2
+  },
+  {
+    "name": "غموض",
+    "position": 3
+  },
+  {
+    "name": "فلسفي",
+    "position": 4
+  },
+  {
+    "name": "أساطير",
+    "position": 5
+  },
+  {
+    "name": "رومانسي",
+    "position": 6
+  },
+  {
+    "name": "حكايات شعبية",
+    "position": 7
+  },
+  {
+    "name": "خيال",
+    "position": 8
+  },
+  {
+    "name": "فكاهي",
+    "position": 9
+  }
+]

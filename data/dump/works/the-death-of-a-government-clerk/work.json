@@ -1,0 +1,51 @@
+{
+  "slug": "the-death-of-a-government-clerk",
+  "kind": "story",
+  "title": "موت موظف",
+  "original": "The Death of a Government Clerk",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "يعطس موظف صغير في المسرح فيصيب رذاذه صلعة جنرال، ثم لا يكفّ عن الاعتذار حتى يقضي اعتذاره عليه.",
+  "color": "#4f3f56",
+  "addedAt": "2026-12-19T08:35:32.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "موت موظف",
+      "note": null,
+      "bodyHash": "1c6d6d07ed311f684ae4633d9cdbe81ff8bd9c4fc00f6a80a7b2ce19921029fb",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "e6999138e7f8bf91",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "diary-of-a-madman",
+  "kind": "story",
+  "title": "مذكرات مجنون",
+  "original": "Diary of a Madman",
+  "byline": "نيقولاي غوغول",
+  "bylineOriginal": "Nikolai Gogol",
+  "year": "1835",
+  "blurb": "موظف صغير في بطرسبرغ يبري أقلام المدير ويحلم بابنته، ثم يسمع الكلاب تتكلم، فيكتشف في دفتر يومياته أنه ملك إسبانيا.",
+  "color": "#4e5462",
+  "addedAt": "2026-12-17T06:16:59.000Z",
+  "authors": [
+    {
+      "author": "نيقولاي غوغول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مذكرات مجنون",
+      "note": null,
+      "bodyHash": "7599fed0c03195f5fed9c03d7016e6aa9131bc8258bb1be6ccc2bcd019a9e7ed",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "fb54f66bc667ca7a",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/36238",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

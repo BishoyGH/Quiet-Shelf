@@ -1,0 +1,51 @@
+{
+  "slug": "the-looking-glass",
+  "kind": "story",
+  "title": "المرآة",
+  "original": "The Looking-Glass",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "في ليلة رأس السنة تحدق فتاة في المرآة بحثًا عن زوج المستقبل، فترى حياتها معه كلها.",
+  "color": "#34495e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المرآة",
+      "note": null,
+      "bodyHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "551cbe526b243c66",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}

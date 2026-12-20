@@ -1,0 +1,55 @@
+{
+  "slug": "the-black-cat",
+  "kind": "story",
+  "title": "القط الأسود",
+  "original": "The Black Cat",
+  "byline": "إدغار آلان بو",
+  "bylineOriginal": "Edgar Allan Poe",
+  "year": "1843",
+  "blurb": "يروي سجين ليلته الأخيرة كيف أفسدته الخمر فأوذى قطّه الأليف وزوجته، وكيف عاد إليه ما ظنّه مدفونًا.",
+  "color": "#26262b",
+  "addedAt": "2026-12-17T01:45:52.000Z",
+  "authors": [
+    {
+      "author": "إدغار آلان بو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "القط الأسود",
+      "note": null,
+      "bodyHash": "e211d1bb77388cfabd98190eb46b1fc8b6a373b35c556b0eda80ac8cad0d9366",
+      "draftSession": null
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "id": "8c8c7c8b276934b7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "alignments": [],
+  "checks": [],
+  "reviews": [],
+  "bibleQuotes": [],
+  "findings": []
+}
