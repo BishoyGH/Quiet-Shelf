@@ -3,6 +3,7 @@
 Free Arabic translations of public-domain works, made with Claude. Astro static site for Cloudflare Workers static assets.
 
 - `bun install && bun run dev`: local site
+- `bun run db:studio`: view the catalogue database in Drizzle Studio (on a new clone, run `bun install` first; see `CLAUDE.md`)
 - `bun run build`: builds `dist/` and checks the file count (warns at 15,000; limit 20,000)
 - Short stories: `src/content/stories/<slug>.md` → `/stories/<slug>/` (`kind: 'story'` in `src/data/site.ts`)
 - Multi-chapter books: `src/content/chapters/<book>/chapter-NN.md` → `/books/<book>/chapter-NN/` (`kind: 'book'`)

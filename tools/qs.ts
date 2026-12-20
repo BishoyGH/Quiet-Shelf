@@ -4,8 +4,7 @@ import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
 import { difference, dump, restore } from './db/dump';
 
-const DB = 'data/quiet-shelf.sqlite';
-const DUMP = 'data/dump';
+import { DB, DUMP } from './db/paths';
 
 const USAGE = `Usage: bun run qs <command>
   dump [--check] [--if-present]   write the database to ${DUMP}/, or only compare the two

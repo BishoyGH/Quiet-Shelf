@@ -17,7 +17,12 @@
     "check": "bun run typecheck && bun run lint && bun run test",
     "prepare": "lefthook install",
     "qs": "bun tools/qs.ts",
-    "check:links": "bun scripts/check-links.ts"
+    "check:links": "bun scripts/check-links.ts",
+    "db:generate": "bun --bun drizzle-kit generate",
+    "db:migrate": "bun tools/db/migrate.ts",
+    "db:reset": "bun tools/qs.ts restore",
+    "db:studio": "bun tools/db/studio.ts",
+    "db:check": "bun tools/db/check.ts"
   },
   "dependencies": {
     "astro": "^7.4.14",

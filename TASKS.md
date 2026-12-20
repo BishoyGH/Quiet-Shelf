@@ -209,7 +209,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P2.3 Dump and restore.** Add the `qs` command-line tool (`tools/qs.ts`) with `qs dump` and `qs restore`. The dump refuses a chapter whose stored hash does not match its text, so an edit made directly in Studio cannot slip through.
   - Needs: P2.2
   - Done when: restore followed by dump changes no file, and this runs in CI and the pre-commit hook.
-- [ ] **P2.4 Database commands.** Add `db:generate`, `db:migrate`, `db:reset` (delete, migrate, restore from the dump), `db:studio` and `db:check` (integrity, foreign keys, hashes).
+- [x] **P2.4 Database commands.** Add `db:generate`, `db:migrate`, `db:reset` (delete, migrate, restore from the dump), `db:studio` and `db:check` (integrity, foreign keys, hashes).
   - Needs: P2.3
   - Done when: a new clone reaches a working database in Studio with one documented command.
 - [ ] **P2.5 Editing commands.** `qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`. Each write is one transaction and updates the hash.
