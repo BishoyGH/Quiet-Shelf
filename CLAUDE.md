@@ -13,7 +13,6 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run preview`: serve the built `dist/` (needed to test the service worker)
 - `bun run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
 - `bun run icons`: regenerate `public/icons/`
-
 - `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
 
 Verify changes with `bun run check` and `bun run build`.
