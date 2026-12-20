@@ -9,7 +9,8 @@ export const site = {
 // 'novel' = multi-chapter fiction, 'collection' = linked or framed story collection,
 // 'book' = multi-chapter non-fiction.
 //           Both live at /books/<slug>/chapter-NN/ (src/content/chapters/<slug>/); only the label differs.
-type WorkKind = 'story' | 'novel' | 'collection' | 'book';
+export const WORK_KINDS = ['story', 'novel', 'collection', 'book'] as const;
+export type WorkKind = (typeof WORK_KINDS)[number];
 
 export interface Book {
   kind: WorkKind;

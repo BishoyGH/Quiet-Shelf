@@ -3,3 +3,5 @@ dist
 .astro
 .wrangler
 image-src
+data/*.sqlite*
+data/sources/

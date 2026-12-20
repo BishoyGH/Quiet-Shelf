@@ -1,0 +1,294 @@
+// The database behind the catalogue. Primary keys are natural or stored text IDs, never
+// auto-increment numbers, so that a restore from data/dump/ gives back the same rows.
+// After a change here, run `bun run db:generate` and commit the new migration.
+import { type SQL, sql } from 'drizzle-orm';
+import {
+  type AnySQLiteColumn,
+  check,
+  foreignKey,
+  index,
+  integer,
+  primaryKey,
+  real,
+  sqliteTable,
+  text,
+  unique,
+} from 'drizzle-orm/sqlite-core';
+import { WORK_KINDS } from '../data/site';
+
+export const SOURCE_ROLES = ['original', 'relay'] as const;
+export const REVIEW_STAGES = ['review', 'verify', 'audit'] as const;
+export const VERDICTS = ['passed', 'failed'] as const;
+export const SEVERITIES = ['critical', 'major', 'minor'] as const;
+export const FINDING_STATUSES = ['open', 'fixed', 'rejected'] as const;
+export const CATEGORIES = [
+  'omission',
+  'addition',
+  'meaning',
+  'name',
+  'register',
+  'dialect',
+  'grammar',
+  'readability',
+  'bug',
+] as const;
+export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
+
+// CHECK constraints: a text `enum` only narrows the TypeScript type, SQLite would take anything.
+const oneOf = (col: AnySQLiteColumn, values: readonly string[]): SQL =>
+  sql`${col} in (${sql.raw(values.map((v) => `'${v}'`).join(', '))})`;
+const isHash = (col: AnySQLiteColumn): SQL => sql`length(${col}) = 64 and ${col} not glob '*[^0-9a-f]*'`;
+const id = () => text('id').notNull().primaryKey();
+
+export const authors = sqliteTable('authors', {
+  name: text('name').notNull().primaryKey(),
+});
+
+export const works = sqliteTable(
+  'works',
+  {
+    slug: text('slug').notNull().primaryKey(),
+    kind: text('kind', { enum: WORK_KINDS }).notNull(),
+    title: text('title').notNull(),
+    original: text('original').notNull(),
+    byline: text('byline').notNull(), // the credit as shown; each credited person is in work_authors
+    bylineOriginal: text('byline_original').notNull(),
+    year: text('year').notNull(),
+    blurb: text('blurb').notNull(),
+    color: text('color').notNull(),
+    addedAt: text('added_at').notNull(),
+  },
+  (t) => [check('works_kind', oneOf(t.kind, WORK_KINDS))],
+);
+
+const workRef = () =>
+  text('work')
+    .notNull()
+    .references(() => works.slug);
+
+export const workAuthors = sqliteTable(
+  'work_authors',
+  {
+    work: workRef(),
+    author: text('author')
+      .notNull()
+      .references(() => authors.name),
+    position: integer('position').notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.work, t.author] }), unique().on(t.work, t.position)],
+);
+
+export const genres = sqliteTable('genres', {
+  name: text('name').notNull().primaryKey(),
+  position: integer('position').notNull().unique(),
+});
+
+export const workGenres = sqliteTable(
+  'work_genres',
+  {
+    work: workRef(),
+    genre: text('genre')
+      .notNull()
+      .references(() => genres.name),
+    position: integer('position').notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.work, t.genre] }), unique().on(t.work, t.position)],
+);
+
+export const shelves = sqliteTable('shelves', {
+  slug: text('slug').notNull().primaryKey(),
+  position: integer('position').notNull().unique(),
+  title: text('title').notNull(),
+  blurb: text('blurb').notNull(),
+  color: text('color').notNull(),
+  match: text('match', { mode: 'json' }).$type<{ authors?: string[]; genres?: string[]; slugs?: string[] }>().notNull(),
+});
+
+// A story is a work with one chapter.
+export const chapters = sqliteTable(
+  'chapters',
+  {
+    work: workRef(),
+    number: integer('number').notNull(), // NN in chapter-NN and in the page address
+    position: integer('position').notNull(), // reading order
+    title: text('title').notNull(),
+    note: text('note'),
+    body: text('body').notNull(),
+    bodyHash: text('body_hash').notNull(),
+    draftSession: text('draft_session'),
+  },
+  (t) => [
+    primaryKey({ columns: [t.work, t.number] }),
+    unique().on(t.work, t.position),
+    check('chapters_number', sql`${t.number} > 0`),
+    check('chapters_body_hash', isHash(t.bodyHash)),
+  ],
+);
+
+export const images = sqliteTable(
+  'images',
+  {
+    work: workRef(),
+    file: text('file').notNull(),
+    alt: text('alt').notNull(),
+    caption: text('caption'),
+    source: text('source'),
+  },
+  (t) => [primaryKey({ columns: [t.work, t.file] })],
+);
+
+export const glossary = sqliteTable(
+  'glossary',
+  {
+    id: id(),
+    english: text('english').notNull(),
+    originalForm: text('original_form'),
+    arabic: text('arabic').notNull(),
+    notes: text('notes'),
+    work: text('work').references(() => works.slug), // null: applies everywhere
+  },
+  (t) => [index('glossary_english').on(t.english)],
+);
+
+export const sources = sqliteTable(
+  'sources',
+  {
+    id: id(),
+    work: workRef(),
+    role: text('role', { enum: SOURCE_ROLES }).notNull(),
+    language: text('language').notNull(),
+    url: text('url').notNull(),
+    edition: text('edition'),
+    rights: text('rights'),
+    textHash: text('text_hash'), // null until the text has been fetched
+  },
+  (t) => [
+    unique().on(t.work, t.role),
+    check('sources_role', oneOf(t.role, SOURCE_ROLES)),
+    check('sources_text_hash', isHash(t.textHash)),
+  ],
+);
+
+// Records about one chapter share these columns and this foreign key.
+const chapterColumns = () => ({ work: text('work').notNull(), chapter: integer('chapter').notNull() });
+const toChapter = (t: { work: AnySQLiteColumn; chapter: AnySQLiteColumn }) =>
+  foreignKey({ columns: [t.work, t.chapter], foreignColumns: [chapters.work, chapters.number] });
+
+export const alignments = sqliteTable(
+  'alignments',
+  {
+    id: id(),
+    ...chapterColumns(),
+    sourceId: text('source_id')
+      .notNull()
+      .references(() => sources.id),
+    chapterHash: text('chapter_hash').notNull(),
+    sourceHash: text('source_hash').notNull(),
+    arabicParagraphs: text('arabic_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
+    sourceParagraphs: text('source_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
+    reason: text('reason'),
+  },
+  (t) => [
+    toChapter(t),
+    check('alignments_chapter_hash', isHash(t.chapterHash)),
+    check('alignments_source_hash', isHash(t.sourceHash)),
+    // A paragraph with no match on the other side needs a written reason.
+    check(
+      'alignments_gap_reason',
+      sql`(json_array_length(${t.arabicParagraphs}) > 0 and json_array_length(${t.sourceParagraphs}) > 0) or length(trim(coalesce(${t.reason}, ''))) > 0`,
+    ),
+  ],
+);
+
+export const checks = sqliteTable(
+  'checks',
+  {
+    ...chapterColumns(),
+    chapterHash: text('chapter_hash').notNull(),
+    name: text('name').notNull(),
+    version: integer('version').notNull(),
+    result: text('result', { enum: CHECK_RESULTS }).notNull(),
+    details: text('details'),
+  },
+  (t) => [
+    primaryKey({ columns: [t.work, t.chapter, t.chapterHash, t.name, t.version] }),
+    toChapter(t),
+    check('checks_result', oneOf(t.result, CHECK_RESULTS)),
+    check('checks_chapter_hash', isHash(t.chapterHash)),
+  ],
+);
+
+export const reviews = sqliteTable(
+  'reviews',
+  {
+    id: id(),
+    ...chapterColumns(),
+    stage: text('stage', { enum: REVIEW_STAGES }).notNull(),
+    session: text('session').notNull(),
+    model: text('model').notNull(),
+    sourceHash: text('source_hash').notNull(),
+    textHashBefore: text('text_hash_before').notNull(),
+    textHashAfter: text('text_hash_after'), // null until the session finishes
+    coverage: real('coverage'),
+    scores: text('scores', { mode: 'json' }).$type<Record<string, number>>(),
+    verdict: text('verdict', { enum: VERDICTS }),
+    startedAt: text('started_at').notNull(),
+  },
+  (t) => [
+    toChapter(t),
+    check('reviews_stage', oneOf(t.stage, REVIEW_STAGES)),
+    check('reviews_verdict', oneOf(t.verdict, VERDICTS)),
+    check('reviews_coverage', sql`${t.coverage} between 0 and 1`),
+    check('reviews_source_hash', isHash(t.sourceHash)),
+    check('reviews_text_hash_before', isHash(t.textHashBefore)),
+    check('reviews_text_hash_after', isHash(t.textHashAfter)),
+  ],
+);
+
+export const findings = sqliteTable(
+  'findings',
+  {
+    id: id(),
+    review: text('review')
+      .notNull()
+      .references(() => reviews.id),
+    paragraph: integer('paragraph'), // null: about the chapter or work as a whole
+    sourceQuote: text('source_quote'),
+    arabicBefore: text('arabic_before'),
+    arabicAfter: text('arabic_after'),
+    category: text('category', { enum: CATEGORIES }).notNull(),
+    severity: text('severity', { enum: SEVERITIES }).notNull(),
+    status: text('status', { enum: FINDING_STATUSES }).notNull(),
+    reason: text('reason'),
+  },
+  (t) => [
+    check('findings_category', oneOf(t.category, CATEGORIES)),
+    check('findings_severity', oneOf(t.severity, SEVERITIES)),
+    check('findings_status', oneOf(t.status, FINDING_STATUSES)),
+    check('findings_rejected_reason', sql`${t.status} <> 'rejected' or length(trim(coalesce(${t.reason}, ''))) > 0`),
+  ],
+);
+
+export const bibleQuotes = sqliteTable(
+  'bible_quotes',
+  {
+    id: id(),
+    ...chapterColumns(),
+    reference: text('reference').notNull(),
+    text: text('text').notNull(),
+  },
+  (t) => [toChapter(t)],
+);
+
+export const allowlist = sqliteTable(
+  'allowlist',
+  {
+    id: id(),
+    work: text('work').references(() => works.slug), // null: applies everywhere
+    chapter: integer('chapter'),
+    check: text('check_name').notNull(),
+    value: text('value').notNull(),
+    reason: text('reason').notNull(),
+  },
+  (t) => [check('allowlist_reason', sql`length(trim(${t.reason})) > 0`)],
+);
