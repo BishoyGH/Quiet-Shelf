@@ -39,6 +39,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-c4fe-7430-857d-372311c684cb",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A8%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)/%D0%9F%D0%A1%D0%A1_1938_(%D0%A1%D0%9E)",
+      "edition": "N. V. Gogol, Complete Works (USSR Academy of Sciences, 1937–1952), vol. 3, pp. 139–174",
+      "rights": "Public domain: Gogol died in 1852. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "a0f58d7dd26ec7c5",
       "role": "relay",
       "language": "en",

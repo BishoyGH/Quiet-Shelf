@@ -14,7 +14,8 @@ const USAGE = `Usage: bun run qs <command>
   dump [--check] [--if-present] [--staged]   write the database to ${DUMP}/, or only compare the two
   restore [--force]               rebuild the database from ${DUMP}/
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
-                                  --color [--author]... [--genre]... [--source --source-role --source-language]
+                                  --color [--author]... [--genre]... [--source --source-role --source-language
+                                  --source-edition --source-rights]
   chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
   note list [<slug>] | add        --kind (--text | --file) [--heading] [--work]...

@@ -64,7 +64,7 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 
 ## Translation work
 
-- Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source on the work (`qs work set <slug> --source`).
+- Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. An original in another language may come from a later academic edition, using the author's text only. Record the source on the work (`qs work set <slug> --source`, with `--source-edition` and `--source-rights`).
 - The glossary fixes the Arabic form of names and terms, and `style` notes hold per-work decisions on voice and forms of address. Check both before translating (`qs glossary find <text> --work <slug>`, `qs note list <slug>`) and add new terms with `qs glossary add`.
 - No dialect: all speech, including rural or uneducated speech, is simple Modern Standard Arabic (short sentences, common words). Narration is Modern Standard Arabic.
 - The original language is the authority. 84 works (Russian, Danish, French) were translated through an English version; they are revised against the original, with the English only as a helper.

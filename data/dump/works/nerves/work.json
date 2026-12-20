@@ -39,6 +39,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-8f92-7711-b36a-3572f081afff",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D1%8B_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 4, pp. 12—15",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "6eefb8b03ff16280",
       "role": "relay",
       "language": "en",

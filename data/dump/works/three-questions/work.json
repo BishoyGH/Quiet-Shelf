@@ -35,6 +35,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-ce91-767c-8e1d-d0cea34996f0",
+      "role": "original",
+      "language": "ru",
+      "url": "https://tolstoy.ru/upload/iblock/77a/77ac58eb90c8028c70840390acfddcc4.pdf",
+      "edition": "L. N. Tolstoy, Complete Works in 90 volumes (Moscow: Goslitizdat), vol. 34, 1952",
+      "rights": "Public domain: Tolstoy died in 1910. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "6a4ca227db74584f",
       "role": "relay",
       "language": "en",

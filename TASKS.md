@@ -17,7 +17,7 @@ These have no unfinished dependencies, in suggested order:
 
 1. **P6.1** Remove the Egyptian dialogue still present in nine works. It is plain text editing and needs no new tooling.
 2. **P1.1** Switch to Bun.
-3. **P4.1** Find original-language texts for the 84 works translated through another language.
+3. **P4.2** Fetch the source texts and align them.
 4. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
@@ -33,6 +33,7 @@ These have no unfinished dependencies, in suggested order:
 | Bible quotations | Word for word from Van Dyck (1865), with the reference recorded. Paraphrases and allusions stay in simple MSA. |
 | Names and terms | The glossary form only. |
 | Authority | The original language wins. An English translation is only a helper. |
+| Original editions | Public-domain text is enough, including from a later academic edition (for example Chekhov 1974–83, or Dal's Andersen). Only the author's text is used, never notes, variants or commentary, and the edition is recorded. |
 | Scope of revision | All 215 works, including the 131 written in English and those already marked "revised". |
 | Review depth | A line-by-line review, then verification by a second fresh session. |
 | Publishing | Only approved chapters. A work appears when all its chapters are approved. The 84 works translated through another language wait for their original-language revision. |
@@ -82,7 +83,7 @@ Each chapter moves through these states. The state is always calculated from sto
 
 Every work has one `original` source. A work translated through another language also has a `relay` source (for example, Garnett's English for Chekhov). Each records URL, edition, language, rights note and text hash.
 
-- Use public-domain printings. Do not copy notes, introductions or commentary from modern scholarly editions.
+- Use public-domain text. It may come from a modern scholarly edition that reprints it, but do not copy that edition's notes, variants, introductions or commentary.
 - Where it is known, use the edition the translator worked from, because authors often revised their stories. Record the choice.
 - If the relay is abridged or rearranged, the missing original text has to be translated. That is a translation task, not a revision.
 
@@ -234,9 +235,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 ## P4 Sources and checks
 
-- [ ] **P4.1 Find the originals.** Find an original-language text for the 84 works in batches B10 to B16, B26 and B27: 82 Russian, one Danish, one French. Start with Wikisource and Gutenberg in each language.
+- [x] **P4.1 Find the originals.** Find an original-language text for the 84 works in batches B10 to B16, B26 and B27: 82 Russian, one Danish, one French. Start with Wikisource and Gutenberg in each language.
   - Needs: nothing
   - Done when: each work has a URL, edition and rights note, recorded on the work (`qs work set`) or in a report note. Works with no usable text are listed here for a decision.
+  - Result (2026-12-20): all 84 have one, recorded with `qs work set`; none is left for a decision. Report notes hold what revisers must know: the Chekhov edition differs from the one Garnett probably used, three Gogol translations look shorter than the Russian, and The Phantom of the Opera lacks a chapter (P4.7).
 - [ ] **P4.2 Fetch and align.** `qs source fetch` downloads, cleans and hashes a source, and keeps the text in the git-ignored `data/sources/`. `qs align` matches paragraphs and lists the gaps.
   - Needs: P3.1, P4.1
   - Done when: it works on Gutenberg and Wikisource texts in English, Russian, Danish and French, and a changed source is reported.
@@ -252,6 +254,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [ ] **P4.6 Check Bible quotations.** Record each quoted verse. The six epigraphs in "What Men Live By" were written from memory and never checked.
   - Needs: P3.1
   - Done when: every direct quotation matches Van Dyck and has its reference.
+
+- [ ] **P4.7 Translate the missing Phantom chapter.** Part one, chapter V of the French text, «Suite de "la loge no 5"», is not in the English relay or the Arabic. Translate it from the French and renumber the chapters after it.
+  - Needs: P4.1
+  - Done when: the Arabic has 27 chapters with a foreword and an epilogue, and old `/books/the-phantom-of-the-opera/chapter-NN/` addresses still lead to a chapter.
 
 | Check (P4.3) | Fails when |
 |---|---|

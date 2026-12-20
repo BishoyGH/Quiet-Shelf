@@ -39,6 +39,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-98bd-739d-a839-d9f10e6919a2",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D0%B7_%D0%B7%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%B8%D1%8F_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 6, pp. 455—458",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "3219b1a7122bfd69",
       "role": "relay",
       "language": "en",
