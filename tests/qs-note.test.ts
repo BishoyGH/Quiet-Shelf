@@ -1,7 +1,9 @@
 import { afterAll, expect, test } from 'bun:test';
+import { writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { addCats, sandbox } from './helpers/qs';
 
-const { qs, remove } = sandbox();
+const { dir, qs, remove } = sandbox();
 afterAll(remove);
 
 test('a note is listed for its work, and a note with no work everywhere', () => {
@@ -19,4 +21,10 @@ test('bad notes are refused', () => {
   expect(qs(['note', 'add', '--kind', 'style']).code).toBe(1);
   expect(qs(['note', 'add', '--kind', 'style', '--text', '???']).err).toContain('encoding');
   expect(qs(['note', 'add', '--kind', 'style', '--text', 'x', '--work', 'none']).err).toContain('No work');
+});
+
+test('a report file may be all English', () => {
+  const file = join(dir, 'report.md');
+  writeFileSync(file, '## Review\n\nNo omissions found.\n');
+  expect(qs(['note', 'add', '--kind', 'report', '--file', file]).err).toBe('');
 });

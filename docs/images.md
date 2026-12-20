@@ -2,7 +2,7 @@
 
 Rule: if the original work has illustrations, include them (small, free of copyright). Exactly **one file per image** is committed: a single compressed WebP.
 
-1. Check the illustration is public domain (Gutenberg's transcriber note, publication year, artist). Record the source in the book's revision report.
+1. Check the illustration is public domain (Gutenberg's transcriber note, publication year, artist). Record the source in a report note on the work (`qs note add --kind report`).
 2. Put the original in `image-src/<book>/illus-NN.<png|jpg|webp>`. `image-src/` is gitignored: originals are not committed and not served (keep them locally or note their source URL in the revision report).
 3. Run `bun run images`. For each source it:
    - resizes to at most 720 px wide (never enlarges), strips all metadata,

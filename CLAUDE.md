@@ -19,7 +19,7 @@ Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit h
 
 ## Database
 
-The database is the source of truth: the site is built from it (`src/loaders/sqlite.ts`). The `books` array, `src/content/` and `glossary.md` are leftovers until P3.3 deletes them: editing the first two changes nothing on the site, and `bun run qs:import` would overwrite the database with them, so do not run it. `glossary.md` is still the file to read and add terms to (also add them with `qs glossary add`).
+The database is the source of truth: the site is built from it (`src/loaders/sqlite.ts`). Works, texts, the glossary and old revision reports all live in it.
 
 `data/quiet-shelf.sqlite` is git-ignored and rebuilt from the text dump in `data/dump/`, which is committed. `bun run dev`, `build` and `check` rebuild it from the dump first, unless it holds undumped changes, which are then built as they are. The schema is in `src/db/schema.ts`.
 
@@ -44,7 +44,7 @@ The library's added date is the work's `added_at`, set by `work add`. Pages get 
 
 Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
 
-Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). The home page hides a work that has no chapters.
+Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). The home page hides a work that has no chapters. The `shelves` and `genres` tables are not read by the site; `site.ts` defines both.
 
 ### Client side
 
@@ -64,11 +64,11 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 
 ## Translation work
 
-- Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source in the revision report.
-- `glossary.md` fixes the Arabic form of names and terms, plus per-work decisions on dialect and forms of address. Check it before translating and add new terms to it.
+- Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source on the work (`qs work set <slug> --source`).
+- The glossary fixes the Arabic form of names and terms, and `style` notes hold per-work decisions on voice and forms of address. Check both before translating (`qs glossary find <text> --work <slug>`, `qs note list <slug>`) and add new terms with `qs glossary add`.
 - No dialect: all speech, including rural or uneducated speech, is simple Modern Standard Arabic (short sentences, common words). Narration is Modern Standard Arabic.
 - The original language is the authority. 84 works (Russian, Danish, French) were translated through an English version; they are revised against the original, with the English only as a helper.
-- Each translation is revised line by line in a fresh session, then verified by a second fresh session. A session never approves text it translated, revised or changed. Method, severities and bug-fix list: "Revision mechanism" in `TASKS.md`. Reports go in `docs/revision-<slug>.md`; status per work is in the backlog in `TASKS.md`.
-- Bible quotations are copied word for word from the Van Dyck translation (1865), with the reference noted in the revision report. Paraphrases stay in simple Modern Standard Arabic.
+- Each translation is revised line by line in a fresh session, then verified by a second fresh session. A session never approves text it translated, revised or changed. Method, severities and bug-fix list: "Revision mechanism" in `TASKS.md`. Reports are notes (`qs note add --kind report --work <slug> --file <file>`); status per work is in the backlog in `TASKS.md`.
+- Bible quotations are copied word for word from the Van Dyck translation (1865), with the reference noted in the report note. Paraphrases stay in simple Modern Standard Arabic.
 - Illustrations must be free of copyright and come from Gutenberg: one WebP per image, `<figure>` markup. Procedure in `docs/images.md`.
 - Translations are CC0, code is MIT.

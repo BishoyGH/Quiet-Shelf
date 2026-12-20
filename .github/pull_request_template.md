@@ -15,8 +15,8 @@ Keep the checklist that applies and delete the other.
 ## Text
 
 - [ ] Compared with the source recorded for the work
-- [ ] Revision report `docs/revision-<slug>.md` is updated, with review and verification records, or the work stays unpublished
+- [ ] A report note (`qs note add --kind report`) records the review and verification, or the work stays unpublished
 - [ ] Reviewed and verified by sessions that did not draft or change the text
 - [ ] Simple Modern Standard Arabic throughout, no dialect
-- [ ] Names and terms follow `glossary.md`; new ones are added to it
+- [ ] Names and terms follow the glossary (`qs glossary find`); new ones are added with `qs glossary add`
 - [ ] Bible quotations match Van Dyck and have their reference

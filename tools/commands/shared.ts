@@ -44,7 +44,7 @@ export function assertArabic(text: string, what: string, hint = VALUE_HINT): str
 }
 
 // A file, or standard input, as UTF-8 with LF line endings.
-export function readText(file: string | undefined): string {
+export function readUtf8(file: string | undefined): string {
   if (!file && process.stdin.isTTY) throw new Error('Pipe the text in, or pass --file <path>.');
   const bytes = readFileSync(file ?? 0);
   let text: string;
@@ -54,5 +54,8 @@ export function readText(file: string | undefined): string {
     throw new Error('The text is not UTF-8. Save it as UTF-8 and pass it with --file.');
   }
   if (!text.trim()) throw new Error('The text is empty.');
-  return assertArabic(normalise(text), 'text', FILE_HINT);
+  return normalise(text);
 }
+
+// Translation text, which has to be Arabic.
+export const readText = (file: string | undefined) => assertArabic(readUtf8(file), 'text', FILE_HINT);
