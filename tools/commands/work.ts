@@ -129,12 +129,16 @@ export function work(argv: string[]): string {
         db.insert(s.sources)
           .values({ id: Bun.randomUUIDv7(), work: slug, role, language, url, ...sourceDetails })
           .run();
-      // A new address means the recorded hash no longer describes the text.
-      else
+      else {
+        // A new address is a new text: the recorded hash, edition and rights no longer describe it.
+        const stale = old.url === url ? {} : { textHash: null, edition: null, rights: null };
+        // An option that was not given is undefined: it must not overwrite what is cleared here.
+        const details = Object.fromEntries(Object.entries(sourceDetails).filter(([, v]) => v !== undefined));
         db.update(s.sources)
-          .set({ url, language, ...sourceDetails, textHash: old.url === url ? old.textHash : null })
+          .set({ url, language, ...stale, ...details })
           .where(same)
           .run();
+      }
     }
   };
 

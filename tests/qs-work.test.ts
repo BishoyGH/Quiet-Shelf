@@ -38,6 +38,15 @@ test('a source records its edition and rights, and keeps them', () => {
   expect(set('--source-rights', '').err).toContain('empty');
 });
 
+test('a new address drops the old edition and rights', () => {
+  const set = (...args: string[]) => box.qs(['work', 'set', 'the-cats-of-ulthar', ...args]);
+  const details = () => [show().sources[0].edition, show().sources[0].rights];
+  expect(set('--source', 'https://example.org/cats-2').err).toBe('');
+  expect(details()).toEqual([null, null]);
+  expect(set('--source', 'https://example.org/cats', '--source-edition', 'Weird Tales, 1926').err).toBe('');
+  expect(details()).toEqual(['Weird Tales, 1926', null]);
+});
+
 test('genres take the order of GENRES even if the table has another', () => {
   const db = openDb(join(box.dir, 'test.sqlite'));
   // As after a reorder of GENRES: another genre sits where this one belongs.
