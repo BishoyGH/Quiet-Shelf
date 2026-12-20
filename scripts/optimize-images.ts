@@ -1,4 +1,4 @@
-// Usage: npm run images   (processes every image in image-src/<book>/)
+// Usage: bun run images   (processes every image in image-src/<book>/)
 // Source images (any format) live in image-src/<book>/illus-NN.<ext>. image-src/ is
 // gitignored: originals stay on your machine, the repo holds one file per image.
 // Output: public/images/<book>/illus-NN.webp  (exactly ONE file per image).
@@ -12,9 +12,9 @@ import path from 'node:path';
 const SRC = 'image-src', OUT = 'public/images';
 const MAX_WIDTH = 720;   // CSS shows ~600px; 720 covers 1.2x screens
 const MIN_PSNR = 28;     // dB vs the (often already lossy) source; checked by eye: q30 of a 510px halftone scan still shows all hatching
-const kb = (n) => (n / 1024).toFixed(1) + ' KB';
+const kb = (n: number) => (n / 1024).toFixed(1) + ' KB';
 
-const psnr = (a, b) => {
+const psnr = (a: Buffer, b: Buffer) => {
   let se = 0;
   for (let i = 0; i < a.length; i++) { const d = a[i] - b[i]; se += d * d; }
   return se === 0 ? Infinity : 10 * Math.log10((255 * 255) / (se / a.length));

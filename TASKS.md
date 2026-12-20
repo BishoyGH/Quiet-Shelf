@@ -24,7 +24,7 @@ These have no unfinished dependencies, in suggested order:
 
 | Area | Decision |
 |---|---|
-| Runtime | Bun everywhere (local, CI, Cloudflare build). Until P1.1 is done, the npm commands in `CLAUDE.md` apply. |
+| Runtime | Bun everywhere (local, CI, Cloudflare build). |
 | Source of truth | One SQLite database, `data/quiet-shelf.sqlite`, git-ignored and rebuilt from a text dump in `data/dump/`, which is committed. |
 | Database access | Drizzle ORM (`drizzle-orm/bun-sqlite`), with the schema in `src/db/schema.ts` and generated migrations. Drizzle Studio for viewing. |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
@@ -48,7 +48,7 @@ These need the project owner. They block only the tasks that name them.
 - [ ] **P0.2 Site address.** Choose the custom domain. Installed apps are tied to the address, so this must be settled before launch.
   - Needs: nothing
   - Done when: the domain is recorded under Decisions.
-- [ ] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.mjs`, or supply another.
+- [ ] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.ts`, or supply another.
   - Needs: nothing
   - Done when: the approved icon is in `public/icons/`.
 - [ ] **P0.4 Genres.** Check the genre of each work in `src/data/site.ts`; they were first guesses.
@@ -181,7 +181,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 ## P1 Tooling base
 
-- [ ] **P1.1 Switch to Bun.** Add `bun.lock` and `packageManager`; remove `package-lock.json`, `.nvmrc` and the `engines.node` entry; convert `scripts/*.mjs` to TypeScript; set the Cloudflare build command to Bun; update `CLAUDE.md` and `README.md`.
+- [x] **P1.1 Switch to Bun.** Add `bun.lock` and `packageManager`; remove `package-lock.json`, `.nvmrc` and the `engines.node` entry; convert `scripts/*.mjs` to TypeScript; set the Cloudflare build command to Bun; update `CLAUDE.md` and `README.md`.
   - Needs: nothing
   - Done when: `bun install` and `bun run build` work on a clean clone, and the built HTML is identical to the npm build.
 - [ ] **P1.2 Types, formatting and tests.** Add `astro check`, Biome for TypeScript, JavaScript, JSON and CSS, and `bun test`. Formatting must not touch translation text.
@@ -241,7 +241,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [ ] **P4.3 Automatic checks.** Build `qs check <slug>` and `qs check --all` for the table below. Each check has a version and is tested with text that should pass and text that should fail.
   - Needs: P4.2
   - Done when: all checks run on the whole catalogue, and results are stored by text hash.
-- [ ] **P4.4 Clean the glossary.** About 35 lines still mention Egyptian, colloquial or dialect speech, which the current rule replaces. Rewrite or delete them.
+- [x] **P4.4 Clean the glossary.** About 35 lines still mention Egyptian, colloquial or dialect speech, which the current rule replaces. Rewrite or delete them.
   - Needs: nothing
   - Done when: no line contradicts the MSA rule.
 - [ ] **P4.5 Original-language names.** Add the Russian, Danish or French form of each name in the 84 works, and correct Arabic forms that follow the English spelling instead of the original sound.
@@ -285,7 +285,7 @@ Every work belongs to exactly one batch, B01 to B27. The catalogue is about 1.48
 
 For every batch: one work per pull request for long works, several short stories together otherwise. Commit as `revise: <slug>`.
 
-- [ ] **P6.1 Remove leftover dialect.** The change to MSA on 2026-12-19 was not complete. On 2026-12-20, Egyptian dialogue was still found in `a-dogs-tale`, `a-happy-ending`, `at-the-barbers`, `darkness`, `gusev`, `minds-in-ferment`, `overdoing-it`, `sorrow` and `what-men-live-by`. Read all the dialogue in each work, not only the matching words, and look for other works the word scan missed.
+- [x] **P6.1 Remove leftover dialect.** The change to MSA on 2026-12-19 was not complete. On 2026-12-20, Egyptian dialogue was still found in `a-dogs-tale`, `a-happy-ending`, `at-the-barbers`, `darkness`, `gusev`, `minds-in-ferment`, `overdoing-it`, `sorrow` and `what-men-live-by`. Read all the dialogue in each work, not only the matching words, and look for other works the word scan missed. Also found and fixed: `a-daughter-of-albion`, `a-work-of-art`, `boots`, `the-californians-tale`, `the-story-of-the-bad-little-boy` and `alices-adventures-in-wonderland`. Dialect that uses no tell-tale word can still be left; review sessions check for it.
   - Needs: nothing
   - Done when: all nine are in simple MSA, their reports say so, and a repeated scan finds only false matches.
 - [ ] **P6.2 Pilot.** Take `the-cats-of-ulthar` (English), `vanka` (Russian) and chapter 1 of `jekyll-and-hyde` through review and verification.

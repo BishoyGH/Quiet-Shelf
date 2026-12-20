@@ -1,4 +1,4 @@
-// Service worker template. `npm run build` runs scripts/build-sw.mjs, which fills in VERSION and
+// Service worker template. `bun run build` runs scripts/build-sw.ts, which fills in VERSION and
 // PRECACHE and writes dist/sw.js. Do not edit dist/sw.js by hand.
 const VERSION = '__VERSION__';
 const PRECACHE = __PRECACHE__;

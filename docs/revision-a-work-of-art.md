@@ -14,3 +14,7 @@ Compared with the English paragraph by paragraph in a session that did not draft
 Findings:
 
 - The servant speaks Egyptian colloquial; one insult that was a calque reworded.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `a-work-of-art`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

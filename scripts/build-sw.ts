@@ -10,14 +10,14 @@ import { gzipSync } from 'node:zlib';
 const dir = process.argv[2] ?? 'dist';
 if (!existsSync(dir)) { console.error(`No ${dir}/ folder; run the build first.`); process.exit(1); }
 
-const files = [];
-(function walk(d) {
+const files: string[] = [];
+(function walk(d: string) {
   for (const n of readdirSync(d)) {
     const p = join(d, n);
     statSync(p).isDirectory() ? walk(p) : files.push(p);
   }
 })(dir);
-const rel = (p) => '/' + relative(dir, p).split('\\').join('/');
+const rel = (p: string) => '/' + relative(dir, p).split('\\').join('/');
 
 const hash = createHash('sha256');
 for (const f of files.sort()) {
@@ -40,8 +40,12 @@ for (const u of precache) {
 
 // Every page and illustration with a content hash, so a reader only fetches what changed.
 // Hashed _astro names are left out of page hashes: a style change alone should not mark all pages.
-const short = (data) => createHash('sha256').update(data).digest('hex').slice(0, 10);
-const manifest = { pages: [], images: [], assets: [] };
+const short = (data: string | Buffer) => createHash('sha256').update(data).digest('hex').slice(0, 10);
+const manifest: {
+  pages: { url: string; work: string | undefined; hash: string; bytes: number; gz: number }[];
+  images: { url: string; hash: string; bytes: number }[];
+  assets: string[];
+} = { pages: [], images: [], assets: [] };
 for (const f of files) {
   const u = rel(f);
   if (u.startsWith('/_astro/')) manifest.assets.push(u);

@@ -19,3 +19,7 @@ Findings:
 
 - Simon, Matryona, the boy, the gentleman's servant and the woman with the twins speak Egyptian colloquial. Michael, the gentleman and the narration stay in MSA.
 - The epigraphs match the sense of the English verses. Their Van Dyck wording has still not been checked against a printed Bible.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `what-men-live-by`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

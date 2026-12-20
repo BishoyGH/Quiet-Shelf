@@ -4,11 +4,11 @@ import { readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const WARN = 15000, LIMIT = 20000, MAX_BYTES = 25 * 1024 * 1024;
-const dir = process.argv[2] ?? 'dist';
+const dir: string = process.argv[2] ?? 'dist';
 if (!existsSync(dir)) { console.error(`No ${dir}/ folder; run the build first.`); process.exit(1); }
 
-let count = 0; const big = [];
-(function walk(d) {
+let count = 0; const big: string[] = [];
+(function walk(d: string) {
   for (const n of readdirSync(d)) {
     const p = join(d, n), s = statSync(p);
     if (s.isDirectory()) walk(p); else { count++; if (s.size > MAX_BYTES) big.push(p); }
