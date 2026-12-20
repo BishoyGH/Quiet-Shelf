@@ -35,6 +35,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9F%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D0%B0%D0%BC%D0%B0_(%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD)",
+      "edition": "A. S. Pushkin, Complete Works in 10 volumes (Leningrad: Nauka, 1977–1979), vol. 6, pp. 210–237",
+      "rights": "Public domain: Pushkin died in 1837. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "e012bd23f2f2a159",
       "role": "relay",
       "language": "en",

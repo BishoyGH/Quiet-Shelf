@@ -39,6 +39,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-c88d-75f2-9a00-993332a71b59",
+      "role": "original",
+      "language": "ru",
+      "url": "http://feb-web.ru/feb/gogol/texts/ps0/ps3/ps3-191-.htm",
+      "edition": "N. V. Gogol, Complete Works (USSR Academy of Sciences, 1937–1952), vol. 3 (1938)",
+      "rights": "Public domain: Gogol died in 1852. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "fb54f66bc667ca7a",
       "role": "relay",
       "language": "en",

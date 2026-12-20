@@ -35,6 +35,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A7%D0%B5%D0%BC_%D0%BB%D1%8E%D0%B4%D0%B8_%D0%B6%D0%B8%D0%B2%D1%8B_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)",
+      "edition": "L. N. Tolstoy, Collected Works in 22 volumes (Moscow: Khudozhestvennaya Literatura, 1978–1985), vol. 10",
+      "rights": "Public domain: Tolstoy died in 1910. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "c595b35b16e1c06b",
       "role": "relay",
       "language": "en",

@@ -64,6 +64,8 @@ export function work(argv: string[]): string {
       source: text,
       'source-role': text,
       'source-language': text,
+      'source-edition': text,
+      'source-rights': text,
     },
   });
   const [action, slug] = positionals;
@@ -82,7 +84,13 @@ export function work(argv: string[]): string {
 
   if (values['added-at'] !== undefined) assertReadable(values['added-at'], 'added-at date');
   if (values.source !== undefined) assertReadable(values.source, 'source');
-  const sourceChange = [values.source, values['source-role'], values['source-language']].some((v) => v !== undefined);
+  const detail = (option: 'source-edition' | 'source-rights') => {
+    const value = values[option];
+    return value === undefined ? undefined : assertReadable(value, option);
+  };
+  const sourceDetails = { edition: detail('source-edition'), rights: detail('source-rights') };
+  const sourceGiven = [values.source, values['source-language'], values['source-edition'], values['source-rights']];
+  const sourceChange = [values['source-role'], ...sourceGiven].some((v) => v !== undefined);
 
   // Replaces the whole list when one is given.
   const setLists = (db: Db, slug: string) => {
@@ -110,16 +118,21 @@ export function work(argv: string[]): string {
       const old = db.select().from(s.sources).where(same).get();
       const url = values.source ?? old?.url;
       if (!url) throw new Error(`There is no ${role} source yet: give its address with --source.`);
-      if (values.source === undefined && values['source-language'] === undefined)
-        throw new Error('--source-role says which source to change: add --source or --source-language.');
+      if (sourceGiven.every((v) => v === undefined))
+        throw new Error(
+          '--source-role says which source to change: add --source, --source-language, --source-edition or --source-rights.',
+        );
       const given = values['source-language'];
       const language = given === undefined ? old?.language : assertReadable(given, 'source language');
       if (!language) throw new Error('A new source needs --source-language (for example en or ru).');
-      if (!old) db.insert(s.sources).values({ id: Bun.randomUUIDv7(), work: slug, role, language, url }).run();
+      if (!old)
+        db.insert(s.sources)
+          .values({ id: Bun.randomUUIDv7(), work: slug, role, language, url, ...sourceDetails })
+          .run();
       // A new address means the recorded hash no longer describes the text.
       else
         db.update(s.sources)
-          .set({ url, language, textHash: old.url === url ? old.textHash : null })
+          .set({ url, language, ...sourceDetails, textHash: old.url === url ? old.textHash : null })
           .where(same)
           .run();
     }

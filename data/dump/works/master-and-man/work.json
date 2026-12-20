@@ -35,6 +35,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-c0c8-7635-8439-ff34789a248c",
+      "role": "original",
+      "language": "ru",
+      "url": "https://rvb.ru/tolstoy/01text/vol_12/01text/0292.htm",
+      "edition": "L. N. Tolstoy, Collected Works in 22 volumes (Moscow: Khudozhestvennaya Literatura, 1978–1985), vol. 12",
+      "rights": "Public domain: Tolstoy died in 1910. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "0756fa12b9d4d517",
       "role": "relay",
       "language": "en",

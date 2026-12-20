@@ -175,6 +175,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-cf85-72c4-9217-fe70af0ef0ef",
+      "role": "original",
+      "language": "da",
+      "url": "https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-root",
+      "edition": "H.C. Andersens Eventyr, critical edition from the original booklets by Erik Dal (C. A. Reitzel, 1990), vols. I–II, in Arkiv for Dansk Litteratur",
+      "rights": "Public domain: Andersen died in 1875. Text only; the edition's variants, notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "b58b9f6d2c0698eb",
       "role": "relay",
       "language": "en",

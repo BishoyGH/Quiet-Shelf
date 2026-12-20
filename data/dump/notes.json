@@ -1,5 +1,33 @@
 [
   {
+    "id": "01a2939f-d2ab-76da-be45-d9723b7ded93",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "P4.1: Chekhov, edition of the original",
+    "text": "The original source is the 1974–1983 academic edition (on Wikisource). Constance Garnett most likely translated from an earlier printing, such as the A. F. Marks collected edition, and Chekhov revised stories between printings. Where Garnett's English and the Russian differ, check for an authorial variant before counting it as a translation fault. The Wikisource pages were matched to the Arabic by opening, ending and paragraph count, not read line by line.\n"
+  },
+  {
+    "id": "01a2939f-d425-76f5-8d28-16e9c5626e45",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "P4.1: shorter than the original",
+    "text": "The Arabic is much shorter against the Russian than in the other Russian works (characters, Arabic to Russian: The Overcoat 0.64, The Nose 0.69, Diary of a Madman 0.75; typical about 0.85). Claud Field's English may be abridged. The revision should look for missing passages; anything missing is translation work, not revision.\n"
+  },
+  {
+    "id": "01a2939f-d512-73ee-a898-4902f28495ff",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "P4.1: a missing chapter",
+    "text": "The French text has 27 chapters in two parts (13 and 14), with a foreword and an epilogue. The Arabic has 26 chapters. Part one, chapter V, «Suite de \"la loge no 5\"», has no counterpart: it has to be translated from the French. The chapters after it are numbered one lower than in the French.\n"
+  },
+  {
+    "id": "01a2939f-d6a1-7737-8e32-deb4acf57922",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "P4.1: Danish text of each tale",
+    "text": "1. ثياب الإمبراطور الجديدة: https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid70012\n2. راعي الخنازير: https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid80388\n3. الأميرة الحقيقية: https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid61051\n4. حذاء الحظ: https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid83529\n5. شجرة التنّوب: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid62298\n6. ملكة الثلج: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid63421\n7. سباق القفز: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid70375\n8. شجرة البيلسان: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid82056\n9. الجرس: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid86500\n10. البيت القديم: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid78103\n11. الأسرة السعيدة: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid80092\n12. قصة أم: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid80639\n13. ياقة القميص المزيّفة: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid81336\n14. الظلّ: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid75888\n15. بائعة الكبريت الصغيرة: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid79632\n16. حلم توك الصغير: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid75136\n17. الولد الشقيّ: https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid64209\n18. الحذاء الأحمر: https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid69455\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

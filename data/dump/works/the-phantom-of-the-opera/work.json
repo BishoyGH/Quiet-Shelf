@@ -259,6 +259,15 @@
   "images": [],
   "sources": [
     {
+      "id": "01a2939f-d109-765c-8b39-077d90b85c89",
+      "role": "original",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/Le_Fant%C3%B4me_de_l%E2%80%99Op%C3%A9ra",
+      "edition": "Gaston Leroux, Le Fantôme de l'Opéra (Paris: Société d'éditions et de publication, 1926), Wikisource transcription of the scan",
+      "rights": "Public domain: Leroux died in 1927. Text only; the edition's notes and commentary are not used.",
+      "textHash": null
+    },
+    {
       "id": "62909a1188ee3f63",
       "role": "relay",
       "language": "en",

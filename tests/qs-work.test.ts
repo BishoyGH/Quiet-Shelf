@@ -29,6 +29,15 @@ test('a source can be changed without repeating its address', () => {
   expect(relay.err).toContain('--source');
 });
 
+test('a source records its edition and rights, and keeps them', () => {
+  const set = (...args: string[]) => box.qs(['work', 'set', 'the-cats-of-ulthar', ...args]);
+  expect(set('--source-edition', 'Weird Tales, 1926', '--source-rights', 'Public domain').err).toBe('');
+  expect(set('--source-language', 'en').err).toBe('');
+  const source = show().sources[0];
+  expect([source.edition, source.rights]).toEqual(['Weird Tales, 1926', 'Public domain']);
+  expect(set('--source-rights', '').err).toContain('empty');
+});
+
 test('genres take the order of GENRES even if the table has another', () => {
   const db = openDb(join(box.dir, 'test.sqlite'));
   // As after a reorder of GENRES: another genre sits where this one belongs.
