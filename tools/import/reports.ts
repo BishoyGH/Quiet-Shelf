@@ -29,6 +29,7 @@ export function openPoints(source: string) {
   let item: string[] = [];
   let plain: string[] = [];
   let listed = false;
+  let depth = 0; // heading level of the open section; a bold lead-in counts as 7
   const flushItem = () => {
     if (heading && item.length) points.push({ heading, text: item.join('\n').trim() });
     item = [];
@@ -42,10 +43,20 @@ export function openPoints(source: string) {
     listed = false;
   };
   for (const line of source.split('\n')) {
-    const title = line.match(/^#{1,6}\s+(.*)$/)?.[1] ?? line.match(/^\*\*(.+?)\*\*/)?.[1];
+    const hashes = line.match(/^(#{1,6})\s+(.*)$/);
+    const title = hashes?.[2] ?? line.match(/^\*\*(.+?)\*\*/)?.[1];
     if (title !== undefined) {
+      const level = hashes ? hashes[1]!.length : 7;
+      // A subheading or lead-in inside an open section belongs to it.
+      if (heading && level > depth) {
+        flushItem();
+        const rest = hashes ? '' : line.replace(/^\*\*.+?\*\*:?/, '').trim();
+        if (rest) plain.push(rest);
+        continue;
+      }
       close();
       if (!OPEN.test(title)) continue;
+      depth = level;
       heading = title.replace(/[.:]$/, '').trim();
       // "**Left open.** text" carries its point on the same line.
       const rest = line.startsWith('**') ? line.replace(/^\*\*.+?\*\*:?/, '').trim() : '';

@@ -51,6 +51,11 @@ test('reports give one note per section and their open points', () => {
   ]);
 });
 
+test('subheadings stay inside an open section', () => {
+  const report = '## Doubtful points\n\n### Chapter 1\n- one\n\n**Chapter 2**\n- two\n\n## Fixed\n- three\n';
+  expect(openPoints(report).map((p) => p.text)).toEqual(['one', 'two']);
+});
+
 test('backlog rows link reports to works', () => {
   const row = (slug: string) => `| \`${slug}\` | 1 | 2 | x | partial: [report](docs/revision-batch.md) |`;
   expect(backlogLinks(`${row('a')}\n${row('b')}`)).toEqual(new Map([['docs/revision-batch.md', ['a', 'b']]]));

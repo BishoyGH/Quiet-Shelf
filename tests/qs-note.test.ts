@@ -4,13 +4,14 @@ import { addCats, sandbox } from './helpers/qs';
 const { qs, remove } = sandbox();
 afterAll(remove);
 
-test('a note is listed for its work, and a style note with no work everywhere', () => {
+test('a note is listed for its work, and a note with no work everywhere', () => {
   expect(qs(addCats).code).toBe(0);
   expect(qs(['note', 'add', '--kind', 'open-point', '--text', 'سؤال', '--work', 'the-cats-of-ulthar']).code).toBe(0);
   expect(qs(['note', 'add', '--kind', 'style', '--text', 'قرار عام']).code).toBe(0);
+  expect(qs(['note', 'add', '--kind', 'report', '--text', 'تقرير عام']).code).toBe(0);
   const texts = (args: string[]) => JSON.parse(qs(['note', 'list', ...args]).out).map((n: { text: string }) => n.text);
-  expect(texts(['the-cats-of-ulthar'])).toEqual(['سؤال', 'قرار عام']);
-  expect(texts([])).toEqual(['قرار عام']);
+  expect(texts(['the-cats-of-ulthar'])).toEqual(['سؤال', 'قرار عام', 'تقرير عام']);
+  expect(texts([])).toEqual(['قرار عام', 'تقرير عام']);
 });
 
 test('bad notes are refused', () => {

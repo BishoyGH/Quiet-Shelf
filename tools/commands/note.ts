@@ -19,12 +19,12 @@ export function note(argv: string[]): string {
       const links = db.select().from(noteWorks).all();
       const linked = new Set(links.map((l) => l.note));
       const own = new Set(links.filter((l) => l.work === slug).map((l) => l.note));
-      // The work's notes and the style decisions that apply everywhere.
+      // The work's notes and the ones that apply everywhere.
       const found = db
         .select()
         .from(notes)
         .all()
-        .filter((n) => own.has(n.id) || (n.kind === 'style' && !linked.has(n.id)))
+        .filter((n) => own.has(n.id) || !linked.has(n.id))
         .sort((a, b) => (a.id < b.id ? -1 : 1));
       return JSON.stringify(found, null, 2);
     }

@@ -1,11 +1,9 @@
 // `bun run qs:import`: fills the database from site.ts, src/content/, glossary.md and the
 // revision reports, then writes data/dump/. Markdown stays the source until P3.2 (TASKS.md),
 // so it replaces what the database holds.
-import { existsSync } from 'node:fs';
 import { closeDb, type Db, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { dump, restore } from './db/dump';
-import { migrateFile } from './db/migrate';
 import { DB, DUMP } from './db/paths';
 import { build } from './import/build';
 
@@ -64,8 +62,9 @@ if (import.meta.main) {
   try {
     assertHistory();
     const { rows, problems } = build();
-    if (existsSync(DB)) migrateFile(DB);
-    else restore(DB, DUMP);
+    // Start from the dump, so that the guard in `load` sees every record it holds. This also
+    // refuses a database with changes that were never dumped.
+    restore(DB, DUMP);
     const db = openDb(DB);
     try {
       load(db, rows);
