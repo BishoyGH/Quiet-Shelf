@@ -26,6 +26,7 @@ Until P3 is done, the site is still built from `src/data/site.ts` and the Markdo
 - `bun run db:studio`: view it in Drizzle Studio (builds it first if missing)
 - `bun run qs dump`: write database changes to `data/dump/`; the pre-commit hook refuses a commit while they differ
 - `bun run db:reset`: rebuild it from the dump, for example after a pull (`--force` discards undumped changes)
+- `bun run qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`: edit it (`bun run qs` lists the options). Pass chapter text with `--file <utf-8 file>`: Windows PowerShell 5.1 pipes Arabic as question marks, which `qs` refuses
 - `bun run db:check`: integrity, foreign keys and chapter hashes
 - `bun run db:generate`, then `bun run db:migrate`: after changing the schema
 
