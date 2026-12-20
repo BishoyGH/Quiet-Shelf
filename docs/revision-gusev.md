@@ -15,3 +15,7 @@ Findings:
 
 - Gusev and the other soldiers speak Egyptian colloquial; Pavel Ivanitch and the narration stay in MSA.
 - Nested quotation marks made consistent.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `gusev`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

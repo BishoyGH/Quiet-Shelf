@@ -23,3 +23,7 @@ Findings:
 - Literal calques, ambiguous or wrong words, missing tanwin and unsteady spellings corrected.
 - A Tripping Tongue: the guide Suleiman and several jokes reworded so they read naturally.
 - A Tragic Actor needed no change.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `overdoing-it`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

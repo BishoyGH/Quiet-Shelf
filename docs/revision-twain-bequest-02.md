@@ -25,3 +25,7 @@ Findings:
 - A Dog's Tale: feminine agreement for the narrator, and a few wording fixes; Sadie speaks MSA.
 - The Californian's Tale: "veteran" means an old pioneer, not a soldier; corrected in three places. "Some few cabins" corrected.
 - The Five Boons of Life: two wording fixes.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `a-dogs-tale`, `the-californians-tale`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.
