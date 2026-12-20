@@ -190,7 +190,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P1.3 Git hooks.** Add lefthook with fast checks on staged files.
   - Needs: P1.2
   - Done when: a badly formatted file cannot be committed, and the hook takes under 5 seconds.
-- [ ] **P1.4 CI.** A GitHub Actions workflow runs the checks, tests, build, file limits and an internal link check, with full git history.
+- [x] **P1.4 CI.** A GitHub Actions workflow runs the checks, tests, build, file limits and an internal link check, with full git history.
   - Needs: P1.2
   - Done when: a pull request with a type error or a broken internal link fails.
 - [ ] **P1.5 Review rules on GitHub.** Add a pull request template with separate checklists for code and text. Protect `main` so that CI must pass; today it is not protected.
