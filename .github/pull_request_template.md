@@ -1,0 +1,22 @@
+## What and why
+
+<!-- One or two sentences. Name the task in TASKS.md, and tick it here if its "Done when" is true. -->
+
+Keep the checklist that applies and delete the other.
+
+## Code
+
+- [ ] `bun run check` and `bun run build` pass
+- [ ] The code was reviewed
+- [ ] URLs, `qs-*` localStorage keys and the offline manifest format are unchanged, or the change is explained
+- [ ] If shared page markup changed: readers with a downloaded library will be offered all of it again
+- [ ] `CLAUDE.md` is still correct
+
+## Text
+
+- [ ] Compared with the source recorded for the work
+- [ ] Revision report `docs/revision-<slug>.md` is updated, with review and verification records, or the work stays unpublished
+- [ ] Reviewed and verified by sessions that did not draft or change the text
+- [ ] Simple Modern Standard Arabic throughout, no dialect
+- [ ] Names and terms follow `glossary.md`; new ones are added to it
+- [ ] Bible quotations match Van Dyck and have their reference
