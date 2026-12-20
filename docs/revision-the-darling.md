@@ -2,7 +2,7 @@
 
 **Source:** Constance Garnett's English translation, Project Gutenberg #13416 ("The Darling and Other Stories"). Translated from the English, not the Russian.
 
-**Status:** first draft, written in one session. A fresh-session revision against the English is still owed (see launch checklist).
+**Status:** first draft, written in one session. A fresh-session revision against the English is still owed (see `TASKS.md`).
 
 **Notes for the reviewer**
 - "Darling" is rendered «الحبيبة» / «يا حبيبتي»; check it carries the nickname-and-endearment double sense.

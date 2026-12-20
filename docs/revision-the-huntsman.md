@@ -2,7 +2,7 @@
 
 **Source:** Constance Garnett's English translation, Project Gutenberg #1944. Translated from the English, not the Russian.
 
-**Status:** first draft, written in one session (2026-12-17). A fresh-session revision against the English is still owed (see launch checklist).
+**Status:** first draft, written in one session (2026-12-17). A fresh-session revision against the English is still owed (see `TASKS.md`).
 
 **Notes for the reviewer**
 - Peasant-register speech rendered in plain MSA. Check "herd-girl" (راعية) and the Count's joke.

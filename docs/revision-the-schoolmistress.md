@@ -2,7 +2,7 @@
 
 **Source:** Constance Garnett's English translation, Project Gutenberg #1732. Translated from the English, not the Russian.
 
-**Status:** first draft, written in one session (2026-12-17). A fresh-session revision against the English is still owed (see launch checklist).
+**Status:** first draft, written in one session (2026-12-17). A fresh-session revision against the English is still owed (see `TASKS.md`).
 
 **Notes for the reviewer**
 - Check register of peasant speech against the other Chekhov entries, and that no sentence of the English is dropped.

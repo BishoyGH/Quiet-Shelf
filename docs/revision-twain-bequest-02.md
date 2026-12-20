@@ -2,7 +2,7 @@
 
 **Source:** *The $30,000 Bequest, and Other Stories*, Project Gutenberg ebook #142.
 
-**Status:** first draft. A fresh-session revision against the English is still owed (see launch checklist).
+**Status:** first draft. A fresh-session revision against the English is still owed (see `TASKS.md`).
 
 | Original | العنوان | File |
 |---|---|---|
