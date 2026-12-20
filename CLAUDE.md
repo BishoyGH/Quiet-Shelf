@@ -15,7 +15,7 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run icons`: regenerate `public/icons/`
 - `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
 
-Verify changes with `bun run check` and `bun run build`.
+Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
 
 ## Architecture
 
