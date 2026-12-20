@@ -2,7 +2,7 @@
 
 **Source:** *Sketches New and Old*, Project Gutenberg ebook #3189.
 
-**Status:** first draft. A fresh-session revision against the English is still owed (see launch checklist).
+**Status:** first draft. A fresh-session revision against the English is still owed (see `TASKS.md`).
 
 | Original | العنوان | File |
 |---|---|---|

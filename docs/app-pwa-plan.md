@@ -1,5 +1,7 @@
 # Plan: app-like UI, better reading UX and PWA
 
+> Record of finished work. Everything still open (device tests, icon, screenshots, authors page, search) is in [`TASKS.md`](../TASKS.md).
+
 Status: plan approved by Bishoy 2026-12-08; phases 1 to 5 implemented (see section 10). Only real-device tests remain. Written 2026-12-08.
 
 ## 1. Where the site is today

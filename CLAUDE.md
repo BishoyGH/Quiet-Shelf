@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Quiet Shelf (الرف الهادئ): free Arabic translations of public-domain works, made with Claude. An Astro static site (RTL, installable PWA) for Cloudflare Workers static assets. Not deployed yet; see `docs/launch-checklist.md`.
+Quiet Shelf (الرف الهادئ): free Arabic translations of public-domain works, made with Claude. An Astro static site (RTL, installable PWA) for Cloudflare Workers static assets. Not deployed yet. All planned work is in `TASKS.md`: pick tasks there, tick them in the same pull request, and do not start a second plan or checklist elsewhere.
 
 ## Commands
 
@@ -52,6 +52,8 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 - Source text is Project Gutenberg where available, otherwise a period printing (e.g. Wikisource transcriptions of Weird Tales), never a modern edited edition. Record the source in the revision report.
 - `glossary.md` fixes the Arabic form of names and terms, plus per-work decisions on dialect and forms of address. Check it before translating and add new terms to it.
 - No dialect: all speech, including rural or uneducated speech, is simple Modern Standard Arabic (short sentences, common words). Narration is Modern Standard Arabic.
-- Each translation is revised against the English in a fresh session, with a report in `docs/revision-<slug>.md`. Status per work is tracked in `docs/launch-checklist.md`.
+- The original language is the authority. 84 works (Russian, Danish, French) were translated through an English version; they are revised against the original, with the English only as a helper.
+- Each translation is revised line by line in a fresh session, then verified by a second fresh session. A session never approves text it translated, revised or changed. Method, severities and bug-fix list: "Revision mechanism" in `TASKS.md`. Reports go in `docs/revision-<slug>.md`; status per work is in the backlog in `TASKS.md`.
+- Bible quotations are copied word for word from the Van Dyck translation (1865), with the reference noted in the revision report. Paraphrases stay in simple Modern Standard Arabic.
 - Illustrations must be free of copyright and come from Gutenberg: one WebP per image, `<figure>` markup. Procedure in `docs/images.md`.
 - Translations are CC0, code is MIT.
