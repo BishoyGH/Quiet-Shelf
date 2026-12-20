@@ -24,7 +24,7 @@ These have no unfinished dependencies, in suggested order:
 
 | Area | Decision |
 |---|---|
-| Runtime | Bun everywhere (local, CI, Cloudflare build). Until P1.1 is done, the npm commands in `CLAUDE.md` apply. |
+| Runtime | Bun everywhere (local, CI, Cloudflare build). |
 | Source of truth | One SQLite database, `data/quiet-shelf.sqlite`, git-ignored and rebuilt from a text dump in `data/dump/`, which is committed. |
 | Database access | Drizzle ORM (`drizzle-orm/bun-sqlite`), with the schema in `src/db/schema.ts` and generated migrations. Drizzle Studio for viewing. |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
@@ -48,7 +48,7 @@ These need the project owner. They block only the tasks that name them.
 - [ ] **P0.2 Site address.** Choose the custom domain. Installed apps are tied to the address, so this must be settled before launch.
   - Needs: nothing
   - Done when: the domain is recorded under Decisions.
-- [ ] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.mjs`, or supply another.
+- [ ] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.ts`, or supply another.
   - Needs: nothing
   - Done when: the approved icon is in `public/icons/`.
 - [ ] **P0.4 Genres.** Check the genre of each work in `src/data/site.ts`; they were first guesses.

@@ -1,5 +1,5 @@
 // Offline downloading, shared by SaveBook (one book) and DownloadAll (the whole library).
-// The library list is dist/offline-manifest.json, written by scripts/build-sw.mjs.
+// The library list is dist/offline-manifest.json, written by scripts/build-sw.ts.
 const BOOKS = 'qs-books';
 const PAGES = 'qs-pages';
 const ASSETS = 'qs-assets';

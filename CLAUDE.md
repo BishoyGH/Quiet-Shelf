@@ -6,13 +6,15 @@ Quiet Shelf (الرف الهادئ): free Arabic translations of public-domain w
 
 ## Commands
 
-- `npm run dev`: local dev server
-- `npm run build`: Astro build, then generates `dist/sw.js`, then checks Cloudflare's file-count and file-size limits
-- `npm run preview`: serve the built `dist/` (needed to test the service worker)
-- `npm run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
-- `npm run icons`: regenerate `public/icons/`
+Bun is the runtime and package manager (version in `packageManager`). Install with `bun install`.
 
-There are no tests or linter. `npm run build` is the verification step.
+- `bun run dev`: local dev server
+- `bun run build`: Astro build, then generates `dist/sw.js`, then checks Cloudflare's file-count and file-size limits
+- `bun run preview`: serve the built `dist/` (needed to test the service worker)
+- `bun run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
+- `bun run icons`: regenerate `public/icons/`
+
+There are no tests or linter. `bun run build` is the verification step.
 
 ## Architecture
 
@@ -41,9 +43,9 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 
 ### Service worker
 
-`scripts/build-sw.mjs` also writes `dist/offline-manifest.json` (page and image hashes) for the "download the library" button on `/settings/`; download logic is in `src/data/offline.ts`, shared with `SaveBook`. A change to shared page markup changes every page hash, so readers who downloaded the library are offered all of it again.
+`scripts/build-sw.ts` also writes `dist/offline-manifest.json` (page and image hashes) for the "download the library" button on `/settings/`; download logic is in `src/data/offline.ts`, shared with `SaveBook`. A change to shared page markup changes every page hash, so readers who downloaded the library are offered all of it again.
 
-`src/sw.template.js` is the source; `scripts/build-sw.mjs` reads it by path (nothing imports it, so dead-code tools flag it) and fills in a content hash and precache list. Navigations are network-first; fonts, icons and images are cache-first and survive deploys. It deliberately does not call `skipWaiting()` on install, so text never changes mid-chapter; the update bar in `Pwa.astro` triggers it. The optional reading fonts (Scheherazade, Noto Naskh) are excluded from precache.
+`src/sw.template.js` is the source; `scripts/build-sw.ts` reads it by path (nothing imports it, so dead-code tools flag it) and fills in a content hash and precache list. Navigations are network-first; fonts, icons and images are cache-first and survive deploys. It deliberately does not call `skipWaiting()` on install, so text never changes mid-chapter; the update bar in `Pwa.astro` triggers it. The optional reading fonts (Scheherazade, Noto Naskh) are excluded from precache.
 
 `trailingSlash: 'always'` is set, so internal URLs need the trailing slash (cache keys depend on it).
 
