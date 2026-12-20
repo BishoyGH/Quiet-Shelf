@@ -4,7 +4,8 @@ export const hoursLabel = (m: number) => {
   const h = Math.round(m / 60);
   return h === 1 ? 'نحو ساعة' : h === 2 ? 'نحو ساعتين' : h <= 10 ? `نحو ${h} ساعات` : `نحو ${h} ساعة`;
 };
-export const chapLabel = (n: number) => n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`;
+export const chapLabel = (n: number) =>
+  n === 1 ? 'فصل واحد' : n === 2 ? 'فصلان' : n <= 10 ? `${n} فصول` : `${n} فصلًا`;
 export const formLabel: Record<string, string> = { novel: 'رواية', collection: 'مجموعة', book: 'كتاب' };
 // 0, 1, 2, then 3-10 / 11-99 / round hundreds, judged by the last two digits from 100 up.
 export const countLabel = (n: number) => {

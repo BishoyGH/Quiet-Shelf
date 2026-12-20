@@ -9,5 +9,8 @@ try {
     git('fetch', '--unshallow', '--quiet');
   }
 } catch (e) {
-  console.warn('Could not unshallow git history; added dates may be inaccurate:', String((e as Error).message || e).split('\n')[0]);
+  console.warn(
+    'Could not unshallow git history; added dates may be inaccurate:',
+    String((e as Error).message || e).split('\n')[0],
+  );
 }

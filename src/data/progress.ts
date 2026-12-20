@@ -1,7 +1,17 @@
 // Client-side reading progress, read from the qs-* keys the reading pages write.
-export const lsGet = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
+export const lsGet = (k: string) => {
+  try {
+    return localStorage.getItem(k);
+  } catch {
+    return null;
+  }
+};
 export function lsJson<T>(k: string, fallback: T): T {
-  try { return (JSON.parse(lsGet(k) || 'null') as T) ?? fallback; } catch { return fallback; }
+  try {
+    return (JSON.parse(lsGet(k) || 'null') as T) ?? fallback;
+  } catch {
+    return fallback;
+  }
 }
 export const readMap = () => lsJson<Record<string, number>>('qs-read', {});
 export const pos = (url: string) => parseFloat(lsGet('qs-pos:' + url) || '0') || 0;

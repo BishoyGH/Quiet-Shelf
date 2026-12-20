@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import { addedDate } from './added';
-import { books, workUrl, authorsOf, isMultiChapter, shelves, shelvesOf, worksOf, type Shelf } from './site';
+import { authorsOf, books, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
 
 // Per-work data shared by the home library and the shelf pages: chapter URLs, reading time
 // from the real text, shelf membership. Entries whose text is not on this branch are skipped.
@@ -19,8 +19,17 @@ export async function getWorks() {
       : stories.filter((s) => s.id === b.slug);
     const w = own.reduce((n, e) => n + words(e.body ?? ''), 0);
     return {
-      slug: b.slug, kind: b.kind, url: workUrl(b), title: b.title, author: b.author, authors: authorsOf(b), authorOriginal: b.authorOriginal,
-      original: b.original, year: b.year, genres: b.genres, color: b.color,
+      slug: b.slug,
+      kind: b.kind,
+      url: workUrl(b),
+      title: b.title,
+      author: b.author,
+      authors: authorsOf(b),
+      authorOriginal: b.authorOriginal,
+      original: b.original,
+      year: b.year,
+      genres: b.genres,
+      color: b.color,
       shelves: shelvesOf(b).map((s) => s.slug),
       chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
       minutes: Math.max(1, Math.round(w / WPM)),
