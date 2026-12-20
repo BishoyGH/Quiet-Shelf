@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
-import { addedDate } from './added';
-import { authorsOf, books, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
+import { getBooks } from './catalogue';
+import { authorsOf, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
 
 // Per-work data shared by the home library and the shelf pages: chapter URLs, reading time
 // from the real text, shelf membership. Entries whose text is not on this branch are skipped.
@@ -8,6 +8,7 @@ const WPM = 180; // quiet Arabic reading speed; only used for the length labels
 const words = (t: string) => (t.match(/\S+/g) || []).length;
 
 export async function getWorks() {
+  const books = await getBooks();
   const chapters = await getCollection('chapters');
   const stories = await getCollection('stories');
   const hasText = (b: (typeof books)[number]) =>
@@ -33,7 +34,7 @@ export async function getWorks() {
       shelves: shelvesOf(b).map((s) => s.slug),
       chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
       minutes: Math.max(1, Math.round(w / WPM)),
-      added: addedDate([isMultiChapter(b) ? `src/content/chapters/${b.slug}` : `src/content/stories/${b.slug}.md`]),
+      added: b.addedAt,
     };
   });
 }
@@ -41,11 +42,12 @@ export type WorkData = Awaited<ReturnType<typeof getWorks>>[number];
 
 // Shelves that have at least two works with text, each with its works (oldest publication first).
 export async function getShelves() {
+  const books = await getBooks();
   const all = await getWorks();
   const yr = (w: WorkData) => parseInt(w.year.match(/\d{4}/)?.[0] || '', 10) || 9999;
   return shelves
     .map((s: Shelf) => {
-      const slugs = new Set(worksOf(s).map((b) => b.slug));
+      const slugs = new Set(worksOf(s, books).map((b) => b.slug));
       const ws = all.filter((w) => slugs.has(w.slug)).sort((a, b) => yr(a) - yr(b));
       return { shelf: s, works: ws, minutes: ws.reduce((n, w) => n + w.minutes, 0) };
     })

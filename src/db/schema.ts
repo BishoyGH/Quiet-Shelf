@@ -58,6 +58,7 @@ export const works = sqliteTable(
     blurb: text('blurb').notNull(),
     color: text('color').notNull(),
     addedAt: text('added_at').notNull(),
+    position: integer('position').notNull().default(0), // catalogue order
   },
   (t) => [check('works_kind', oneOf(t.kind, WORK_KINDS))],
 );

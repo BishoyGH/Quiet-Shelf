@@ -1,5 +1,5 @@
 import { Database, type Statement } from 'bun:sqlite';
-import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { drizzle } from 'drizzle-orm/bun-sqlite';
 import { migrate } from 'drizzle-orm/bun-sqlite/migrator';
 import * as schema from './schema';
@@ -34,7 +34,8 @@ export function closeDb(db: Db) {
 // and the PRAGMA it contains for this has no effect inside Drizzle's transaction.
 // The check for orphans comes after the commit, so for a database worth keeping use migrateFile
 // (tools/db/migrate.ts), which works on a copy.
-export function migrateDb(db: Db, migrationsFolder = join(import.meta.dir, 'migrations')) {
+// import.meta.url, not Bun's import.meta.dir: Vite loads this file during the site build.
+export function migrateDb(db: Db, migrationsFolder = fileURLToPath(new URL('./migrations', import.meta.url))) {
   db.$client.run('PRAGMA foreign_keys = OFF');
   try {
     migrate(db, { migrationsFolder });
