@@ -3,3 +3,5 @@ pre-commit:
     - name: biome
       glob: "*.{ts,js,json,jsonc,css,webmanifest}"
       run: bunx biome check --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
+    - name: dump matches database
+      run: bun tools/qs.ts dump --check --if-present
