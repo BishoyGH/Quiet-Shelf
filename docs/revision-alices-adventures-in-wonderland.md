@@ -16,3 +16,7 @@
 - Later-edition stanzas in ch. 10 are kept in square brackets as in Gutenberg.
 
 **Doubtful**: ch. 5 jaws stanza first line is awkward; ch. 9 "Gryphon: look at the picture" refers to an illustration not yet added.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `alices-adventures-in-wonderland`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

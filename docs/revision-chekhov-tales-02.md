@@ -22,3 +22,7 @@ Findings:
 - Peasants, servants, porters and small tradesmen now speak Egyptian colloquial, per the 2026-12-19 dialect rule in `glossary.md`. Educated speakers, merchants, officials and priests stay in MSA. (Makar and his customer in At the Barber's).
 - Literal calques, ambiguous or wrong words, missing tanwin and unsteady spellings corrected.
 - At the Barber's: kopecks had been written as بنس.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `at-the-barbers`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.

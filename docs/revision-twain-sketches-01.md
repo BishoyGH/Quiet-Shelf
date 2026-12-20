@@ -29,3 +29,7 @@ Findings:
 - The Jumping Frog: horse distemper was rendered as a dog disease; now خناق الخيل. A few Egyptian phrases corrected.
 - The Story of the Bad Little Boy: wrong verbs corrected in the elephant and conscience passages.
 - My Watch, How I Edited an Agricultural Paper: small wording fixes. The Story of the Good Little Boy: no change.
+
+## Leftover dialect removed 2026-12-20
+
+Works: `the-story-of-the-bad-little-boy`. The remaining dialect speech was rewritten in simple MSA (TASKS.md P6.1). Only that speech was changed; it was not compared again with the source, so a review is still owed. Earlier notes that say a speaker uses dialect no longer apply.
