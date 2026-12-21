@@ -77,6 +77,13 @@
     "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6 wider scan.\n- \"The Snow Queen\" (ch. 6): Matthew 18:3 «إن لم ترجعوا وتصيروا مثل الأولاد فلن تدخلوا ملكوت السماوات» matches Van Dyck (the opening «الحق أقول لكم» is left out).\n- \"The Red Shoes\" (ch. 18): «أبانا الذي في السماوات» is the opening of the Lord's Prayer, Matthew 6:9, and matches Van Dyck.\n"
   },
   {
+    "id": "01a29a09-838e-72b4-9f24-4816ea589977",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "P4.7: chapter V split out",
+    "text": "Part one, chapter V of the French («Suite de \"la loge no 5\"», from \"Ayant dit, M. Richard ne s'occupa plus du tout de l'inspecteur\") was not missing: the English relay joined it to chapter IV, and the Arabic followed. It was already translated in full (Mme Giry, Isidore Saack, the little bench, the fan). It is now its own chapter, split at that sentence, titled «تتمة \"المقصورة الخامسة\"». Chapters after it moved up by one: the Arabic has 29 files, a prologue, 27 chapters and an epilogue, as in the French. Old addresses /books/the-phantom-of-the-opera/chapter-06/ and later now show the chapter that was one before it (chapter-06 is the new chapter VI, \"الكمان المسحور\"; the chapter that was at chapter-06 is now chapter-07); every old address still leads to a chapter, and the last, chapter-29, is new. Saved reading positions for chapters after the split are off by one. The glossary's structure note (files 02-27 are chapters I-XXVI, 28 the epilogue) is superseded: files 02-28 are chapters I-XXVII, 29 is the epilogue. Text of the split was not changed, so the revision still owed is unchanged.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
