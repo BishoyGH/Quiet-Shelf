@@ -216,9 +216,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P2.5 Editing commands.** `qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`. Each write is one transaction and updates the hash.
   - Needs: P2.3
   - Done when: every command has a test, including Arabic text piped in on Windows.
-- [ ] **P2.6 Comparison page.** A development-only page, `/dev/compare/<slug>/<n>/`, shows Arabic, original and relay side by side by paragraph, with findings and check results.
+- [x] **P2.6 Comparison page.** A development-only page, `/dev/compare/<slug>/<n>/`, shows Arabic, original and relay side by side by paragraph, with findings and check results.
   - Needs: P3.2, P4.2
   - Done when: it works for one English and one Russian work, and is absent from the production build.
+  - Result (2026-12-21): `src/pages/dev/compare/[slug]/[n].astro` and `src/data/compare.ts`. Rows follow the original's alignment (saved with `qs align --save` when it still fits the text, otherwise computed by length on the spot); the relay joins by Arabic paragraph; gaps are shaded. Checks shown are those stored for the chapter's current hash; findings come from the chapter's reviews. A source not yet fetched is listed with the command that fetches it. Tried on A Christmas Carol (English) and A Blunder (Russian); `dist/` has no `dev/` folder. Not yet tried with a relay source or any findings, since none exist (P5.2).
 
 ## P3 Import from Markdown
 
