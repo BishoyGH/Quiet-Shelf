@@ -275,9 +275,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 ## P5 Enforcement
 
-- [ ] **P5.1 Session identity.** Find out whether a tool run by Claude Code can read the session ID by itself. If not, the session states it. This prevents mistakes, not deliberate bypassing.
+- [x] **P5.1 Session identity.** Find out whether a tool run by Claude Code can read the session ID by itself. If not, the session states it. This prevents mistakes, not deliberate bypassing.
   - Needs: nothing
   - Done when: the method is written here.
+  - Method (checked 2026-12-21): a process run by Claude Code (Bash, PowerShell, so `bun run qs ...`) reads the session ID from the environment variable `CLAUDE_CODE_SESSION_ID`. It is a UUID and equals the name of the session's transcript file in `~/.claude/projects/<project>/<id>.jsonl`. `qs review` and `qs verify` read it themselves; no session states it. If the variable is missing (a different client), the command refuses and asks for `--session <id>`. A subagent gets the same ID as the session that spawned it, so the commands cannot tell them apart: review and verification must be run in separate top-level sessions, never in subagents of the drafting or reviewing session.
 - [ ] **P5.2 Review commands.** `qs review start|finding|finish` and `qs verify start|finding|finish`. They enforce coverage, choose the verification sample, hide session A's findings until the sample is done, and refuse a repeated session.
   - Needs: P4.3, P5.1
   - Done when: tests cover each rule under Approval, including losing approval after a one-word edit or a source change.
