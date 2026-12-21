@@ -253,7 +253,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P4.5 Original-language names.** Add the Russian, Danish or French form of each name in the 84 works, and correct Arabic forms that follow the English spelling instead of the original sound.
   - Needs: P4.1
   - Done when: every recurring name in those works has both forms.
-- [ ] **P4.6 Check Bible quotations.** Record each quoted verse. The six epigraphs in "What Men Live By" were written from memory and never checked.
+- [x] **P4.6 Check Bible quotations.** Record each quoted verse. The six epigraphs in "What Men Live By" were written from memory and never checked.
   - Needs: P3.1
   - Done when: every direct quotation matches Van Dyck and has its reference.
 

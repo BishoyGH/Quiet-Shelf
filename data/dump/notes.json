@@ -35,6 +35,48 @@
     "text": "P4.5 (original-language names). Every glossary entry of the 84 works now carries the original-language form (`original_form`), and the recurring names that had no entry were added (124 entries). Names were checked against the fetched original text where the fetch gave the full text, and otherwise against the Wikisource chapter pages; the Danish and French works could not be checked because their fetched sources are contents pages only (their forms are from the editions' usual spelling, unverified).\n\nThe chapter text was not changed here. Where it still differs from the glossary form, the reviewer of that work should bring the text to the glossary:\n- the-queen-of-spades: the Countess is Anna Fedotovna (Анна Федотовна), not Fedorovna.\n- the-nose: the Russian is Чехтарёва (Chekhtaryova); the Arabic follows the English \"Tchektyriev\".\n- misery: Аниська (Aniska), not Anisya.\n- diary-of-a-madman: Мавра (مافرا), Меджи (ميدجي), Зверков (زفيركوف), Полинияк (the text's own spelling).\n- about-love / gooseberries / man-in-a-case: Алёхин, Burkin (بوركين) and Ivan Ivanych should agree across the three stories.\n- hush: Краснухин (كراسنوخين), the text has كراسنيخين. white-nights: Настенька (ناستينكا). ladies: Временский (فريمينسكي).\n- agafya: 16 Alice in Wonderland entries were filed under this work and were moved to alices-adventures-in-wonderland.\n\nGlossary entries that name a Russian street, unit or title still use the English-relay Arabic where the original word differs (Diary of a Madman: Гороховая is Peas Street, the Arabic says Bean Street). Not changed here.\n\nUpdate: the source fetcher was fixed (chapter subpages of Wikisource works, frames and numbered parts on feb-web.ru and rvb.ru, windows-1251 decoding, retry on 429), and the full originals of nine works were re-fetched. The Phantom names were then checked against the French text: Lachenal, Papin (the Arabic has بامبان from the English \"Pampin\"), Erik. In \"The Nose\" the clerk is Ярыжкин (ياريجكين).\n\n\nUnchecked Danish forms (andersens-fairy-tales). The fetched kb.dk source is a contents page, so these forms come from the usual Danish spelling and were not compared with the text; tolstoy.ru's `three-questions` has no fetched source either. Check them when the Danish text is found:\n- Kay, Gerda: Kay, Gerda (كاي، غيردا)\n- Karen: Karen (كارين)\n- Cupid: Amor (كيوبيد)\n- Councillor Knap: Justitsraad Knap (المستشار كناب)\n- Kjoge, Prastoe, Soroe, Roeskilde, Corsor, Bordingborg: Køge, Præstø, Sorø, Roskilde, Korsør, Bordingborg (كيوغه، براستو، سورو، روسكيلده، كورسور، بوردينغبورغ)\n- East Street: Østergade (شارع الشرق)\n- Peter Schlemihl: Peter Schlemihl (بيتر شليميل)\n- King Hroar, King Waldemar: Kong Hroar, Kong Valdemar (الملك هرّوار، الملك فالدمار)\n- Tuk, Augusta: Tuk, Gustava (توك، غوستافا)"
   },
   {
+    "id": "01a299fe-d122-7685-a997-3335824a1fc5",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6.\n- 1 John 3:14, 3:17-18, 4:7-8, 4:12, 4:16, 4:20: the six epigraphs now match Van Dyck word for word (diacritics left off). Fixed: 4:7 begins «لأن المحبة»; 4:12 now ends with «ومحبته قد تكملت فينا»; 4:20 has the inner quotation marks; 3:18 ends with «!».\n- 4:7-8 and 4:16 are excerpts that start mid-verse.\n"
+  },
+  {
+    "id": "01a299fe-d16c-7053-9e73-905e332ec680",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6.\n- Luke 22:33-34 (Peter's promise and the answer): replaced the plain-MSA wording with Van Dyck (the English \"darkness\" is «السجن» in Van Dyck).\n- Luke 22:62: «فخرج بطرس إلى خارج وبكى بكاءً مرًّا» (Matthew 26:75 reads «فخرج إلى خارج…»).\n- The rest of Peter's story is a paraphrase and stays in simple MSA.\n"
+  },
+  {
+    "id": "01a299fe-d1b5-7198-9853-27d29930a836",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6.\n- Ch. 20: Matthew 16:26 «ماذا ينتفع الإنسان لو ربح العالم كله وخسر نفسه» already matches Van Dyck (the verse begins «لأنه»; Lord Henry cites it from memory).\n"
+  },
+  {
+    "id": "01a29a00-9637-76af-a8f7-5e432d77100f",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6 wider scan.\n- Ch. 14: Isaiah 1:18 followed the English («فإني أجعلها بيضاء كالثلج»); now Van Dyck: «إن كانت خطاياكم كالقرمز تبيضّ كالثلج».\n"
+  },
+  {
+    "id": "01a29a00-9682-73e3-9175-2e4398a9aed6",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6 wider scan.\n- Ch. 1: Job 14:14 («إِنْ مَاتَ رَجُلٌ أَفَيَحْيَا؟ ...») already matches Van Dyck word for word. The \"Necronomicon\" verses are invented, not scripture.\n"
+  },
+  {
+    "id": "01a29a00-96e4-73c9-be47-0aa84c443b01",
+    "kind": "report",
+    "origin": "qs",
+    "heading": null,
+    "text": "Bible quotations checked against Smith–Van Dyck (1865), P4.6 wider scan.\n- \"The Snow Queen\" (ch. 6): Matthew 18:3 «إن لم ترجعوا وتصيروا مثل الأولاد فلن تدخلوا ملكوت السماوات» matches Van Dyck (the opening «الحق أقول لكم» is left out).\n- \"The Red Shoes\" (ch. 18): «أبانا الذي في السماوات» is the opening of the Lord's Prayer, Matthew 6:9, and matches Van Dyck.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
