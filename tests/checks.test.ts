@@ -1,0 +1,164 @@
+import { afterAll, expect, test } from 'bun:test';
+import { join } from 'node:path';
+import { closeDb, openDb } from '../src/db/client';
+import { checks } from '../src/db/schema';
+import { bible } from '../tools/checks/bible';
+import { completeness } from '../tools/checks/completeness';
+import { dialect } from '../tools/checks/dialect';
+import { glossary } from '../tools/checks/glossary';
+import { leftovers } from '../tools/checks/leftovers';
+import { length } from '../tools/checks/length';
+import { metadata } from '../tools/checks/metadata';
+import type { Check, Context } from '../tools/checks/types';
+import { check } from '../tools/commands/check';
+import { AUTO_REASON } from '../tools/source/align';
+import { addCats, sandbox } from './helpers/qs';
+
+const hash = 'a'.repeat(64);
+function ctx(body: string, extra: Partial<Context> = {}): Context {
+  return {
+    work: {
+      slug: 'w',
+      kind: 'story',
+      title: 'ت',
+      original: 'T',
+      byline: 'ب',
+      bylineOriginal: 'B',
+      year: '1900',
+      blurb: 'ن',
+    },
+    chapter: { number: 1, title: 'عنوان', body, bodyHash: hash },
+    chapters: [{ number: 1, body, bodyHash: hash }],
+    sources: [{ id: 's', role: 'original', url: 'https://example.org/a', textHash: hash, edition: 'e', rights: 'r' }],
+    alignments: [],
+    sourceText: null,
+    glossary: [],
+    bibleQuotes: [],
+    images: [],
+    linkStatus: new Map(),
+    allow: () => false,
+    ...extra,
+  };
+}
+const results = (c: Check, body: string, extra: Partial<Context> = {}) => c.run(ctx(body, extra)).map((f) => f.result);
+
+test('dialect: colloquial words fail, ambiguous ones warn, MSA passes, the allow-list excuses', () => {
+  expect(results(dialect, 'ذهب الرجل إلى البيت وهو يقول الحق.')).toEqual([]);
+  expect(results(dialect, 'أنا مش عايز أروح كده.')).toEqual(['fail', 'fail', 'fail']);
+  expect(results(dialect, 'هو بيقول إنه هاروح غدا')).toEqual(['fail', 'fail']);
+  expect(results(dialect, 'أحبه بحب وأعطيته بقدر ما يستطيع')).toEqual([]); // real MSA that looks like a prefix
+  expect(results(dialect, 'قال إنه ماشي.')).toEqual(['warn']);
+  expect(results(dialect, 'قال «مش»', { allow: (c, v) => c === 'dialect' && v === 'مش' })).toEqual([]);
+});
+
+const row = (a: number[], s: number[], reason: string | null = null) => ({
+  chapter: 1,
+  sourceId: 's',
+  chapterHash: hash,
+  sourceHash: hash,
+  arabicParagraphs: a,
+  sourceParagraphs: s,
+  reason,
+});
+
+test('completeness: unexplained gaps and paragraph counts fail', () => {
+  const body = 'أ\n\nب\n\nج';
+  expect(results(completeness, body)).toEqual(['warn']); // not aligned
+  expect(results(completeness, body, { alignments: [row([1], [1]), row([2], [2]), row([3], [3])] })).toEqual([]);
+  expect(
+    results(completeness, body, {
+      alignments: [row([1], [1]), row([2], [2]), row([3], [3]), row([], [4], AUTO_REASON)],
+    }),
+  ).toContain('fail');
+  expect(
+    results(completeness, body, {
+      alignments: [row([1], [1]), row([2], [2]), row([3], [3]), row([], [4], 'omitted on purpose')],
+    }),
+  ).toEqual(['fail']); // count 3 vs 4
+  const old = { alignments: [{ ...row([1], [1]), chapterHash: 'b'.repeat(64) }] };
+  expect(results(completeness, body, old)).toEqual(['warn']);
+});
+
+test('length: a chapter far from the work median fails', () => {
+  const chapters = [1, 2, 3].map((n) => ({
+    number: n,
+    body: n === 3 ? 'ا'.repeat(100) : 'ا'.repeat(500),
+    bodyHash: hash,
+  }));
+  const alignments = [1, 2, 3].map((n) => ({ ...row([1], [n]), chapter: n }));
+  const sourceText = ['x'.repeat(500), 'x'.repeat(500), 'x'.repeat(500)];
+  const base = { chapters, alignments, sourceText };
+  const at = (n: number) =>
+    length
+      .run({ ...ctx(chapters[n - 1].body, base), chapter: { title: 't', ...chapters[n - 1] } })
+      .map((f) => f.result);
+  expect(at(1)).toEqual([]);
+  expect(at(3)).toEqual(['fail']);
+  expect(results(length, 'ا', {})).toEqual(['warn']);
+});
+
+test('glossary: a name in the source needs its Arabic form, and a known variant fails', () => {
+  const g = [{ english: 'Ulthar', originalForm: null, arabic: 'أولثار', notes: 'not أولتار' }];
+  const withSource = { glossary: g, sourceText: ['He lived in Ulthar.'], alignments: [row([1], [1])] };
+  expect(results(glossary, 'عاش في أولثار.', withSource)).toEqual([]);
+  expect(results(glossary, 'عاش في مدينة.', withSource)).toEqual(['fail']);
+  expect(results(glossary, 'عاش في أولتار.', { glossary: g })).toEqual(['fail']);
+  expect(results(glossary, 'عاش', {})).toEqual(['warn']);
+});
+
+test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatched marks', () => {
+  expect(results(leftovers, 'قال «نعم» وذهب (بسرعة) إلى Ulthar.\n\nنص [^1] آخر.\n\n[^1]: هامش.')).toEqual([]);
+  expect(results(leftovers, 'He went home to the town.')).toEqual(['fail']);
+  expect(results(leftovers, 'ذهب домой')).toEqual(['fail']);
+  expect(results(leftovers, 'ذهب ذهب الرجل')).toEqual(['warn']);
+  expect(results(leftovers, 'ذهب في في البيت')).toEqual(['fail']);
+  expect(results(leftovers, 'ذهب، ذهب الرجل')).toEqual([]);
+  expect(results(leftovers, 'نص **غامق')).toEqual(['fail']);
+  expect(results(leftovers, 'قال «نعم')).toEqual(['fail']);
+  expect(results(leftovers, 'نص [^2] بلا هامش')).toEqual(['fail']);
+  expect(results(leftovers, 'رابط [نص](http://x')).toContain('fail');
+});
+
+test('bible: a recorded verse must be in the chapter word for word', () => {
+  const q = [{ reference: 'يوحنا 3: 16', text: 'لأنه هكذا أحب الله العالم' }];
+  expect(results(bible, 'قال: لأنه هكذا   أحب الله العالم حتى', { bibleQuotes: q })).toEqual([]);
+  expect(results(bible, 'قال: لأنه هكذا أحب الله الدنيا', { bibleQuotes: q })).toEqual(['fail']);
+  expect(results(bible, 'لا شيء')).toEqual([]);
+});
+
+test('metadata: missing fields, a dead link, and an image without alt text fail', () => {
+  expect(results(metadata, 'نص', { linkStatus: new Map([['https://example.org/a', 'ok']]) })).toEqual([]);
+  expect(results(metadata, 'نص', { linkStatus: new Map([['https://example.org/a', 'dead']]) })).toEqual(['fail']);
+  expect(results(metadata, 'نص', { sources: [] })).toEqual(['fail']);
+  expect(results(metadata, '<img src="/a.webp">')).toEqual(['fail']);
+  expect(results(metadata, '<img src="/a.webp" alt="غلاف">')).toEqual([]);
+  expect(results(metadata, '![](a.webp)')).toEqual(['fail']);
+  const c = ctx('نص');
+  c.chapter.title = ' ';
+  expect(metadata.run(c).map((f) => f.result)).toEqual(['fail']);
+});
+
+const box = sandbox();
+afterAll(box.remove);
+
+test('qs check runs every check, stores results by text hash, and fails on a failure', async () => {
+  box.qs(addCats);
+  box.qs(['chapter', 'put', 'the-cats-of-ulthar', '1', '--title', 'قطط'], 'ذهب الرجل إلى البيت.\n');
+  const args = ['the-cats-of-ulthar', '--db', join(box.dir, 'test.sqlite'), '--dir', join(box.dir, 'none')];
+  const out = await check([...args, '--no-links']);
+  expect(out).toContain('1 chapters, 7 checks');
+  box.qs(['chapter', 'put', 'the-cats-of-ulthar', '1', '--title', 'قطط'], 'أنا مش عايز كده.\n');
+  await expect(check([...args, '--no-links'])).rejects.toThrow('dialect: fail');
+  expect(box.qs(['check', 'the-cats-of-ulthar', '--only', 'dialect', '--no-links']).code).toBe(1);
+  expect(box.qs(['check', 'the-cats-of-ulthar', '--only', 'bible', '--no-links']).code).toBe(0);
+});
+
+test('results are stored once per chapter and check, under the current hash', async () => {
+  const db = openDb(join(box.dir, 'test.sqlite'));
+  const rows = db.select().from(checks).all();
+  closeDb(db);
+  expect(rows.length).toBe(7);
+  const dialectRow = rows.find((r) => r.name === 'dialect');
+  expect(dialectRow?.result).toBe('fail');
+  expect(dialectRow?.chapterHash).toMatch(/^[0-9a-f]{64}$/);
+});

@@ -6,7 +6,7 @@ import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import { alignments, chapters, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { align, gaps } from '../source/align';
+import { AUTO_REASON, align, gaps } from '../source/align';
 import { type Fetcher, fetchSource, fetchUrl, toParagraphs } from '../source/fetch';
 import { dbOption, requireWork, withDb } from './shared';
 
@@ -114,7 +114,7 @@ export function alignCommand(argv: string[]): string {
               sourceHash: row.textHash as string,
               arabicParagraphs: b.arabic,
               sourceParagraphs: b.source,
-              reason: !b.arabic.length || !b.source.length ? 'No match found by length; a reviewer decides.' : null,
+              reason: !b.arabic.length || !b.source.length ? AUTO_REASON : null,
             })
             .run();
       })();

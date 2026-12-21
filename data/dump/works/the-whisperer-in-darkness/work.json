@@ -105,7 +105,456 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (2×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «Ex nihilo nihil fit»."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×)."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

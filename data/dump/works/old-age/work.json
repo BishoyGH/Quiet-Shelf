@@ -54,7 +54,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "leftovers",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Doubled word «هي هي»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

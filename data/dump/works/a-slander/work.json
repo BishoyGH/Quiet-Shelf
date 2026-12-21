@@ -54,7 +54,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "leftovers",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Doubled word «آه آه».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "c5925027a971a8a659ac3c29851d15cb9729cdaa8619d3424d1c8e3815f80fa5",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

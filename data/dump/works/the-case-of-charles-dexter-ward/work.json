@@ -74,7 +74,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (7×).\nwarn: Word that may be colloquial «يعني» (3×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «of Wisdom».\nfail: Latin sentence left in: «Magna et Ultima».\nfail: Latin sentence left in: «Lapide Philosophico».\nfail: Latin sentence left in: «Per Adonai Eloim, Adonai Jehova, Adonai ».\nfail: Latin sentence left in: «DIES MIES JESCHET BOENE DOESEF DOUVEMA E».\nfail: Latin sentence left in: «ng-'ngah, Yog-Sothoth».\nfail: Latin sentence left in: «Ng'ngah, Yog-Sothoth».\nfail: Latin sentence left in: «cngengah, Yogge-Sothotha».\nfail: Latin sentence left in: «H'EE----L'GEB F'AI' THRODOG».\nfail: Latin sentence left in: «necandus est. Cadaver aq».\nfail: Latin sentence left in: «forti dissolvendum, nec aliq».\nfail: Latin sentence left in: «d retinendum. Tace ut potes».\nfail: Latin sentence left in: «PER ADONAI ELOIM, ADONAI JEHOVA, ADONAI ».\nfail: Latin sentence left in: «OGTHROD AI'F GEB'L----EE''H».\nfail: Latin sentence left in: «NGAH'NG AI'Y».\nwarn: Doubled word «جد جد».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «ويتبسم ويتبسم».\nfail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

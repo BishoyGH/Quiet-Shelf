@@ -56,7 +56,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «إيه» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «Cthulhu fhtagn! Ph'nglui mglw'nafh Cthul».\nfail: Latin sentence left in: «R'lyeh! Cthulhu fhtagn! I».\nfail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "078ed09034890aca0c48dd908ec9eee8eefff1d3e768a1a13482f43c10a29c0b",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

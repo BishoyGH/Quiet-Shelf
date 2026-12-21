@@ -242,9 +242,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Needs: P3.1, P4.1
   - Done when: it works on Gutenberg and Wikisource texts in English, Russian, Danish and French, and a changed source is reported.
   - Result (2026-12-21): `tools/source/` (fetch, align) and `tools/commands/source.ts`. Tried on Gutenberg (A Christmas Carol), Russian Wikisource (A Blunder), the Danish kb.dk text of Andersen, French Wikisource and rvb.ru. Alignment is by paragraph length only. Known gaps: The Phantom of the Opera's French page is a contents page, so its chapters need fetching from their own pages (P4.7); Wikisource navigation lines are kept at the top of the text; PDF sources (tolstoy.ru) must be saved by hand.
-- [ ] **P4.3 Automatic checks.** Build `qs check <slug>` and `qs check --all` for the table below. Each check has a version and is tested with text that should pass and text that should fail.
+- [x] **P4.3 Automatic checks.** Build `qs check <slug>` and `qs check --all` for the table below. Each check has a version and is tested with text that should pass and text that should fail.
   - Needs: P4.2
   - Done when: all checks run on the whole catalogue, and results are stored by text hash.
+  - Result (2026-12-21): `tools/checks/` (one file per check, each with a `version`), run by `qs check <slug>|--all [--only <name>] [--no-links] [--verbose]`; it exits 1 on any failure. Results are in the `checks` table, one row per chapter and check for the chapter's current hash, and in the dump. First run over 536 chapters: 201 failures (13 dialect, 16 glossary, 172 leftovers: unbalanced « », Latin phrases kept from the source, 14 unmatched `*`), 2,419 warnings. Completeness, length and glossary-in-source only judge chapters saved with `qs align --save` and a fetched source; the rest warn "not aligned", so P6.3 must align first. Exceptions go in the `allowlist` table (check name + the word or phrase, scoped to a work or chapter). A doubled particle (في في) fails, other doubled words warn. A source link is dead only on 404/410; a site that blocks robots is not counted.
 - [x] **P4.4 Clean the glossary.** About 35 lines still mention Egyptian, colloquial or dialect speech, which the current rule replaces. Rewrite or delete them.
   - Needs: nothing
   - Done when: no line contradicts the MSA rule.
