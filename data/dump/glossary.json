@@ -18,7 +18,7 @@
   {
     "id": "00e65ac406077f1b",
     "english": "Mazini",
-    "originalForm": null,
+    "originalForm": "Мазини",
     "arabic": "مازيني",
     "notes": "tenor, as Garnett",
     "work": "the-grasshopper"
@@ -122,7 +122,7 @@
   {
     "id": "029f7f6b88386bbd",
     "english": "kumiss",
-    "originalForm": null,
+    "originalForm": "кумыс",
     "arabic": "الكُمِيس",
     "notes": "fermented mare's milk",
     "work": "how-much-land-does-a-man-need"
@@ -170,7 +170,7 @@
   {
     "id": "033c863b4be743b4",
     "english": "Zemstvo",
-    "originalForm": null,
+    "originalForm": "земство",
     "arabic": "الزيمستفو",
     "notes": "district council, left transliterated",
     "work": "ward-no-6"
@@ -184,9 +184,17 @@
     "work": "the-great-god-pan"
   },
   {
+    "id": "03ab9f76c78b3c02",
+    "english": "Fontanka",
+    "originalForm": "Фонтанка",
+    "arabic": "نهر فونتانكا",
+    "notes": null,
+    "work": "white-nights"
+  },
+  {
     "id": "03b99809791aabc4",
     "english": "Yalta / Oreanda / Theodosia",
-    "originalForm": null,
+    "originalForm": "Ялта / Ореанда / Феодосия",
     "arabic": "يالطا / أورياندا / تيودوسيا",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -198,6 +206,14 @@
     "arabic": "قلعة جاك سترو / الإسبانيين / كينغستيد",
     "notes": "Hampstead places (ch. 15)",
     "work": "dracula"
+  },
+  {
+    "id": "04261e6c31dcff11",
+    "english": "Yulia",
+    "originalForm": "Юлия",
+    "arabic": "يوليا",
+    "notes": null,
+    "work": "a-tripping-tongue"
   },
   {
     "id": "0468a4a801eceab7",
@@ -250,7 +266,7 @@
   {
     "id": "0546351475098b83",
     "english": "Simon",
-    "originalForm": null,
+    "originalForm": "Семён",
     "arabic": "سيمون",
     "notes": "neighbour accused of the theft",
     "work": "how-much-land-does-a-man-need"
@@ -266,10 +282,18 @@
   {
     "id": "05e7658d1f17296f",
     "english": "Andrey Yefimitch Ragin",
-    "originalForm": null,
+    "originalForm": "Андрей Ефимыч Рагин",
     "arabic": "أندريه يفيميتش راغين",
     "notes": "the doctor",
     "work": "ward-no-6"
+  },
+  {
+    "id": "06079d2ca751f3d4",
+    "english": "Lushkov",
+    "originalForm": "Лушков",
+    "arabic": "لوشكوف",
+    "notes": null,
+    "work": "the-beggar"
   },
   {
     "id": "06134fd5874d41ab",
@@ -290,7 +314,7 @@
   {
     "id": "0689fd49cde2f833",
     "english": "Fedya / Pavlusha (Pavel) / Ilyusha / Kostya / Vanya",
-    "originalForm": null,
+    "originalForm": "Федя / Павлуша (Павел) / Илюша / Костя / Ваня",
     "arabic": "فيديا / بافلوشا (بافل) / إليوشا / كوستيا / فانيا",
     "notes": "the five boys",
     "work": "bezhin-meadow"
@@ -330,7 +354,7 @@
   {
     "id": "07a0802995ae7a04",
     "english": "Dianka",
-    "originalForm": null,
+    "originalForm": "Дианка",
     "arabic": "ديانكا",
     "notes": "narrator's dog",
     "work": "bezhin-meadow"
@@ -346,7 +370,7 @@
   {
     "id": "080e068a8fce37da",
     "english": "Petrovitch",
-    "originalForm": null,
+    "originalForm": "Петрович",
     "arabic": "بتروفيتش",
     "notes": "the tailor",
     "work": "the-overcoat"
@@ -382,6 +406,14 @@
     "arabic": "محكمة التفتيش",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "08ce08ed4a8daa89",
+    "english": "Afanasy",
+    "originalForm": "Афанасий",
+    "arabic": "أفاناسي",
+    "notes": null,
+    "work": "the-man-in-a-case"
   },
   {
     "id": "08d8b7c7543c7670",
@@ -422,6 +454,14 @@
     "arabic": "نوسفيراتو",
     "notes": "transliterated",
     "work": "dracula"
+  },
+  {
+    "id": "0972b191cc2503d6",
+    "english": "Smith",
+    "originalForm": "Смит",
+    "arabic": "سميث",
+    "notes": null,
+    "work": "an-avenger"
   },
   {
     "id": "099159d4f4ea0bf1",
@@ -538,15 +578,23 @@
   {
     "id": "0bff71fc0beb79a7",
     "english": "Alyahin",
-    "originalForm": null,
+    "originalForm": "Аляхин",
     "arabic": "ألياهين",
     "notes": "shoemaker",
     "work": "vanka"
   },
   {
+    "id": "0c09bfb58da0bfee",
+    "english": "Lahore",
+    "originalForm": "Lahore",
+    "arabic": "لاهور",
+    "notes": null,
+    "work": "the-phantom-of-the-opera"
+  },
+  {
     "id": "0c2350e3d4697777",
     "english": "Mamma Valérius",
-    "originalForm": null,
+    "originalForm": "maman Valérius",
     "arabic": "الأم فاليريوس",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -600,6 +648,14 @@
     "work": "the-tomb"
   },
   {
+    "id": "0c9eed62cc0b24de",
+    "english": "Kutsyn",
+    "originalForm": "Куцын",
+    "arabic": "كوتسين",
+    "notes": null,
+    "work": "the-lion-and-the-sun"
+  },
+  {
     "id": "0cbbd20f830a36af",
     "english": "Basil Elton",
     "originalForm": null,
@@ -650,7 +706,7 @@
   {
     "id": "0e0e2a97b64e0ae1",
     "english": "Korostelev",
-    "originalForm": null,
+    "originalForm": "Коростелёв",
     "arabic": "كوروستيليف",
     "notes": null,
     "work": "the-grasshopper"
@@ -722,7 +778,7 @@
   {
     "id": "0fb4904824af43bf",
     "english": "Ivan Ionov; Kuzma; Ivan Dementyitch",
-    "originalForm": null,
+    "originalForm": "Иван Ионов; Кузьма; Иван Дементьич",
     "arabic": "إيفان إيونوف؛ كوزما؛ إيفان ديمنتيتش",
     "notes": null,
     "work": "the-schoolmistress"
@@ -730,7 +786,7 @@
   {
     "id": "0fc75652c4ccd707",
     "english": "Katinka Bridge / Obuchoff Bridge",
-    "originalForm": null,
+    "originalForm": "Калинкин мост / Обухов мост",
     "arabic": "جسر كالينكين / جسر أوبوخوف",
     "notes": null,
     "work": "the-overcoat"
@@ -784,6 +840,14 @@
     "work": "the-cats-of-ulthar"
   },
   {
+    "id": "10c4aa51ddba702f",
+    "english": "Anna Alexeyevna",
+    "originalForm": "Анна Алексеевна",
+    "arabic": "آنا ألكسيفنا",
+    "notes": null,
+    "work": "about-love"
+  },
+  {
     "id": "10cbaf03488b17f6",
     "english": "Vesta (Hestia)",
     "originalForm": null,
@@ -794,7 +858,7 @@
   {
     "id": "1108d868ca0f61d3",
     "english": "Mitry Mitritch; Vladimir Ivanitch",
-    "originalForm": null,
+    "originalForm": "Митрий Митрич; Владимир Иваныч",
     "arabic": "ميتري ميتريتش؛ فلاديمير إيفانيتش",
     "notes": null,
     "work": "a-chameleon"
@@ -832,6 +896,14 @@
     "work": "frankenstein"
   },
   {
+    "id": "12028cba9a76f0bb",
+    "english": "Kirila",
+    "originalForm": "Кирила",
+    "arabic": "كيريلا",
+    "notes": null,
+    "work": "darkness"
+  },
+  {
     "id": "121f67ef45425e17",
     "english": "pewter soldier",
     "originalForm": null,
@@ -866,7 +938,7 @@
   {
     "id": "12c00d9dbfd53e8d",
     "english": "Elburz / Mont Blanc",
-    "originalForm": null,
+    "originalForm": "Эльборус / Монблан",
     "arabic": "إلبروز / مونبلان",
     "notes": "\"The Bet\"",
     "work": "the-bet"
@@ -898,7 +970,7 @@
   {
     "id": "131e632289a4c74e",
     "english": "Rosy hours of Mazenderan",
-    "originalForm": null,
+    "originalForm": "heures roses du Mazenderan",
     "arabic": "ساعات مازندران الوردية",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -938,7 +1010,7 @@
   {
     "id": "13fc61854f579b1e",
     "english": "Plevna / Kovno",
-    "originalForm": null,
+    "originalForm": "Плевна / Ковно",
     "arabic": "بليفنا / كوفنو",
     "notes": null,
     "work": "the-kiss"
@@ -1008,12 +1080,36 @@
     "work": "the-rats-in-the-walls"
   },
   {
+    "id": "15354ac030d7889c",
+    "english": "Tfais",
+    "originalForm": "Тфайс",
+    "arabic": "تفايس",
+    "notes": null,
+    "work": "a-daughter-of-albion"
+  },
+  {
     "id": "153639566d7ffac1",
     "english": "Nikolay Ivanovitch / Tchumbaroklov Waste, alias Himalaiskoe",
     "originalForm": null,
     "arabic": "نيكولاي إيفانيتش / أرض تشومباروكلوف الخراب، المسمّاة هيمالايسكوي",
     "notes": "brother",
     "work": null
+  },
+  {
+    "id": "1540aa0ada120473",
+    "english": "Rothschild",
+    "originalForm": "Ротшильд",
+    "arabic": "روتشيلد",
+    "notes": null,
+    "work": "rothschilds-fiddle"
+  },
+  {
+    "id": "159762d4507e291c",
+    "english": "Chervyakov",
+    "originalForm": "Червяков",
+    "arabic": "تشيرفياكوف",
+    "notes": null,
+    "work": "the-death-of-a-government-clerk"
   },
   {
     "id": "159c01d78b1c0ca9",
@@ -1050,7 +1146,7 @@
   {
     "id": "168f87d5283a61f8",
     "english": "Angel of Music",
-    "originalForm": null,
+    "originalForm": "l'Ange de la Musique",
     "arabic": "ملاك الموسيقى",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -1096,9 +1192,17 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "16bc9b39ac35b61f",
+    "english": "Blistanov",
+    "originalForm": "Блистанов",
+    "arabic": "بليستانوف",
+    "notes": null,
+    "work": "boots"
+  },
+  {
     "id": "170aa185b34716f8",
     "english": "Ferdinand VIII",
-    "originalForm": null,
+    "originalForm": "Фердинанд VIII",
     "arabic": "فرديناند الثامن",
     "notes": null,
     "work": "diary-of-a-madman"
@@ -1146,7 +1250,7 @@
   {
     "id": "18d3d6887fad35cf",
     "english": "Leo Tolstoy",
-    "originalForm": null,
+    "originalForm": "Лев Толстой",
     "arabic": "ليف تولستوي",
     "notes": "author",
     "work": "the-death-of-ivan-ilyich"
@@ -1162,7 +1266,7 @@
   {
     "id": "18e7accb09d74331",
     "english": "Mogilev district",
-    "originalForm": null,
+    "originalForm": "Могилёвская губерния",
     "arabic": "منطقة موغيليف",
     "notes": null,
     "work": "the-darling"
@@ -1192,6 +1296,22 @@
     "work": null
   },
   {
+    "id": "1963b6de35919e80",
+    "english": "Maxim Nikolaich",
+    "originalForm": "Максим Николаич",
+    "arabic": "ماكسيم نيكولايتش",
+    "notes": null,
+    "work": "rothschilds-fiddle"
+  },
+  {
+    "id": "1973c7aaf86ffa36",
+    "english": "Vremensky",
+    "originalForm": "Временский",
+    "arabic": "فريمينسكي",
+    "notes": null,
+    "work": "ladies"
+  },
+  {
     "id": "1997b07391d62e8c",
     "english": "brougham / hansom",
     "originalForm": null,
@@ -1216,10 +1336,18 @@
     "work": null
   },
   {
+    "id": "19f572c693e8bfa8",
+    "english": "Belikov",
+    "originalForm": "Беликов",
+    "arabic": "بيليكوف",
+    "notes": null,
+    "work": "the-man-in-a-case"
+  },
+  {
     "id": "1a1212e52d05725c",
     "english": "Polignac",
-    "originalForm": null,
-    "arabic": "بوليناك",
+    "originalForm": "Полинияк",
+    "arabic": "بولينياك",
     "notes": null,
     "work": "diary-of-a-madman"
   },
@@ -1330,7 +1458,7 @@
   {
     "id": "1c005369cfce2b7f",
     "english": "Pelageya",
-    "originalForm": null,
+    "originalForm": "Пелагея",
     "arabic": "بيلاغيا",
     "notes": "Vanka's mother",
     "work": "vanka"
@@ -1338,7 +1466,7 @@
   {
     "id": "1cf7079af24328e8",
     "english": "Magar (the ass)",
-    "originalForm": null,
+    "originalForm": "Магар",
     "arabic": "ماغار",
     "notes": null,
     "work": "the-kiss"
@@ -1350,6 +1478,14 @@
     "arabic": "الرجل العجوز المخيف",
     "notes": null,
     "work": "the-strange-high-house-in-the-mist"
+  },
+  {
+    "id": "1d2459602834e051",
+    "english": "Marguerite",
+    "originalForm": "Marguerite",
+    "arabic": "مارغريت",
+    "notes": null,
+    "work": "the-phantom-of-the-opera"
   },
   {
     "id": "1d3c9b95064bf980",
@@ -1368,12 +1504,28 @@
     "work": "the-unnamable"
   },
   {
+    "id": "1daf2e1e074f9ea6",
+    "english": "Kuldarov",
+    "originalForm": "Кулдаров",
+    "arabic": "كولداروف",
+    "notes": null,
+    "work": "joy"
+  },
+  {
     "id": "1dc495f8b17f2346",
     "english": "Mary",
     "originalForm": null,
     "arabic": "ماري",
     "notes": null,
     "work": "the-great-god-pan"
+  },
+  {
+    "id": "1e1296c0b1edff38",
+    "english": "Nadya (Nadenka)",
+    "originalForm": "Надя (Наденька)",
+    "arabic": "ناديا (نادينكا)",
+    "notes": null,
+    "work": "a-joke"
   },
   {
     "id": "1e1a44a866b1047c",
@@ -1394,7 +1546,7 @@
   {
     "id": "1e5050084003ce2c",
     "english": "Agafya (Agasha)",
-    "originalForm": null,
+    "originalForm": "Агафья (Агаша)",
     "arabic": "أغافيا (أغاشا)",
     "notes": null,
     "work": "agafya"
@@ -1402,7 +1554,7 @@
   {
     "id": "1e62ed777f245877",
     "english": "Hryukin",
-    "originalForm": null,
+    "originalForm": "Хрюкин",
     "arabic": "خريوكين",
     "notes": "goldsmith",
     "work": "a-chameleon"
@@ -1432,6 +1584,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "1f84c7c3a6f8e3e1",
+    "english": "Mavra",
+    "originalForm": "Мавра",
+    "arabic": "مافرا",
+    "notes": null,
+    "work": "the-man-in-a-case"
+  },
+  {
     "id": "1fa5d8eb4ab01b69",
     "english": "grisette",
     "originalForm": null,
@@ -1442,7 +1602,7 @@
   {
     "id": "1fcd83292f5c40e0",
     "english": "Masha",
-    "originalForm": null,
+    "originalForm": "Маша",
     "arabic": "ماشا",
     "notes": "wife",
     "work": "the-lottery-ticket"
@@ -1462,6 +1622,14 @@
     "arabic": "ميغارا",
     "notes": null,
     "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "2069a86bff121f59",
+    "english": "Marfutkin",
+    "originalForm": "Марфуткин",
+    "arabic": "مارفوتكين",
+    "notes": null,
+    "work": "the-marshals-widow"
   },
   {
     "id": "20740913abe1e601",
@@ -1549,7 +1717,7 @@
     "originalForm": null,
     "arabic": "اليرقة، الحمامة",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "21dabdebd5c27b78",
@@ -1586,7 +1754,7 @@
   {
     "id": "22a72f22321026b1",
     "english": "Iona Potapov",
-    "originalForm": null,
+    "originalForm": "Иона Потапов",
     "arabic": "إيونا بوتابوف",
     "notes": "cab driver",
     "work": "misery"
@@ -1634,7 +1802,7 @@
   {
     "id": "239a54d91e21ae41",
     "english": "Shrek",
-    "originalForm": null,
+    "originalForm": "Шрек",
     "arabic": "شريك",
     "notes": "consulting doctor; sound-play in ch. VIII rendered with nonsense rhyme",
     "work": "the-grasshopper"
@@ -1698,7 +1866,7 @@
   {
     "id": "24477765fb4dfc22",
     "english": "Olga Ignatyevna",
-    "originalForm": null,
+    "originalForm": "Ольга Игнатьевна",
     "arabic": "أولغا إغناتيفنا",
     "notes": null,
     "work": "vanka"
@@ -1706,7 +1874,7 @@
   {
     "id": "248c05bc03e9046e",
     "english": "Mihail Averyanitch",
-    "originalForm": null,
+    "originalForm": "Михаил Аверьяныч",
     "arabic": "ميخائيل أفيريانيتش",
     "notes": "the postmaster",
     "work": "ward-no-6"
@@ -1722,7 +1890,7 @@
   {
     "id": "2504cfa1a3d34e02",
     "english": "Dmitri Dmitritch Gurov",
-    "originalForm": null,
+    "originalForm": "Дмитрий Дмитрич Гуров",
     "arabic": "ديمتري ديمتريتش غوروف",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -1730,7 +1898,7 @@
   {
     "id": "2529784574ad219b",
     "english": "Masha",
-    "originalForm": null,
+    "originalForm": "Маша",
     "arabic": "ماشا",
     "notes": "the superintendent's daughter",
     "work": "ward-no-6"
@@ -1738,7 +1906,7 @@
   {
     "id": "25561caa259c7565",
     "english": "Old Gontcharny Street",
-    "originalForm": null,
+    "originalForm": "Старо-Гончарная",
     "arabic": "شارع غونتشارني القديم",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -1802,7 +1970,7 @@
   {
     "id": "26754b864c88ad7d",
     "english": "Alyosha, Sonia",
-    "originalForm": null,
+    "originalForm": "Алёша, Соня",
     "arabic": "أليوشا، سونيا",
     "notes": "children",
     "work": "a-trifle-from-life"
@@ -1818,7 +1986,7 @@
   {
     "id": "26f2bc5c56ceeb7f",
     "english": "Tomsky (Paul)",
-    "originalForm": null,
+    "originalForm": "Томский (Павел)",
     "arabic": "تومسكي (بول)",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -1906,7 +2074,7 @@
   {
     "id": "2872f1cf85a1cec7",
     "english": "Nikolay Ilyitch Belyaev",
-    "originalForm": null,
+    "originalForm": "Николай Ильич Беляев",
     "arabic": "نيكولاي إيليتش بيلياييف",
     "notes": null,
     "work": "a-trifle-from-life"
@@ -1938,7 +2106,7 @@
   {
     "id": "29bc916097bfafba",
     "english": "Petrovka",
-    "originalForm": null,
+    "originalForm": "Петровка",
     "arabic": "شارع بتروفكا",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -2016,6 +2184,14 @@
     "work": "polaris"
   },
   {
+    "id": "2c7ba3cd3cdc680d",
+    "english": "Confucius",
+    "originalForm": "Конфуций",
+    "arabic": "كونفوشيوس",
+    "notes": null,
+    "work": "the-coffee-house-of-surat"
+  },
+  {
     "id": "2c7f3316bfadc0fe",
     "english": "Alice",
     "originalForm": null,
@@ -2030,6 +2206,14 @@
     "arabic": "ثيتيس",
     "notes": null,
     "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "2c8dcc4d29a39d62",
+    "english": "Makar Kuzmich",
+    "originalForm": "Макар Кузьмич",
+    "arabic": "ماكار كوزميتش",
+    "notes": null,
+    "work": "at-the-barbers"
   },
   {
     "id": "2c9663f94f2e1d6f",
@@ -2062,6 +2246,14 @@
     "arabic": "قِعق",
     "notes": null,
     "work": "the-phantom-of-the-opera"
+  },
+  {
+    "id": "2d0207d7d8c2eb05",
+    "english": "Sofya",
+    "originalForm": "Софья",
+    "arabic": "صوفيا",
+    "notes": null,
+    "work": "old-age"
   },
   {
     "id": "2d063a557d0ccbe5",
@@ -2120,6 +2312,14 @@
     "work": null
   },
   {
+    "id": "2e63235b13ef49de",
+    "english": "Lefaucheux",
+    "originalForm": "Лефоше",
+    "arabic": "لوفوشيه",
+    "notes": null,
+    "work": "an-avenger"
+  },
+  {
     "id": "2e697e707f30e29a",
     "english": "Mem.",
     "originalForm": null,
@@ -2130,7 +2330,7 @@
   {
     "id": "2e92096928524242",
     "english": "Princess Pauline",
-    "originalForm": null,
+    "originalForm": "княгиня Полина",
     "arabic": "الأميرة بولين",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -2176,6 +2376,14 @@
     "work": "the-diary-of-alonzo-typer"
   },
   {
+    "id": "2efc712bea3325cd",
+    "english": "Murkin",
+    "originalForm": "Муркин",
+    "arabic": "موركين",
+    "notes": null,
+    "work": "boots"
+  },
+  {
     "id": "2f0e8fcf2abc8c22",
     "english": "Red Hook / Flatbush / Parker Place",
     "originalForm": null,
@@ -2194,7 +2402,7 @@
   {
     "id": "2f5622989c963329",
     "english": "Klimovo",
-    "originalForm": null,
+    "originalForm": "Климово",
     "arabic": "كليموفو",
     "notes": null,
     "work": "a-malefactor"
@@ -2210,7 +2418,7 @@
   {
     "id": "2f732b47469f8318",
     "english": "_sonika_",
-    "originalForm": null,
+    "originalForm": "сонника",
     "arabic": "سونيكا",
     "notes": "winning at once; glossed in a footnote",
     "work": "the-queen-of-spades"
@@ -2224,12 +2432,36 @@
     "work": "the-horror-in-the-burying-ground"
   },
   {
+    "id": "2f816ffe1acea2a1",
+    "english": "Nikolay Ivanych",
+    "originalForm": "Николай Иваныч",
+    "arabic": "نيكولاي إيفانيتش",
+    "notes": null,
+    "work": "gooseberries"
+  },
+  {
+    "id": "2f8686e08334384a",
+    "english": "Rosina",
+    "originalForm": "Розина",
+    "arabic": "روزينا",
+    "notes": null,
+    "work": "white-nights"
+  },
+  {
     "id": "3033d8dd2dff4eac",
     "english": "Valley of the Kings",
     "originalForm": null,
     "arabic": "وادي الملوك",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "307f192a7e680468",
+    "english": "Vaska",
+    "originalForm": "Васька",
+    "arabic": "فاسكا",
+    "notes": null,
+    "work": "darkness"
   },
   {
     "id": "308cc80bed137241",
@@ -2250,7 +2482,7 @@
   {
     "id": "3117535f0e18e085",
     "english": "Box Five",
-    "originalForm": null,
+    "originalForm": "loge n° 5",
     "arabic": "المقصورة الخامسة",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -2288,6 +2520,14 @@
     "work": null
   },
   {
+    "id": "31f22c9f402c00c8",
+    "english": "Jesus",
+    "originalForm": "Иисус",
+    "arabic": "يسوع",
+    "notes": null,
+    "work": "the-student"
+  },
+  {
     "id": "31ff41661ee20cf3",
     "english": "Henry Sargent Moore",
     "originalForm": null,
@@ -2306,7 +2546,7 @@
   {
     "id": "32362628eb09c5c4",
     "english": "Mitrofan Petrov; Ignashka",
-    "originalForm": null,
+    "originalForm": "Митрофан Петров; Игнашка",
     "arabic": "ميتروفان بيتروف؛ إغناشكا",
     "notes": null,
     "work": "a-malefactor"
@@ -2322,7 +2562,7 @@
   {
     "id": "3278e0b9244e7bc0",
     "english": "Stanislav order / \"Polar Star\"",
-    "originalForm": null,
+    "originalForm": "орден Станислава / «Полярная звезда»",
     "arabic": "وسام ستانيسلاف / «النجم القطبي»",
     "notes": "the ex-sorter's delusion",
     "work": "ward-no-6"
@@ -2330,10 +2570,18 @@
   {
     "id": "32966487f28bf9cb",
     "english": "Hanov",
-    "originalForm": null,
+    "originalForm": "Ханов",
     "arabic": "خانوف",
     "notes": "landowner",
     "work": "the-schoolmistress"
+  },
+  {
+    "id": "32cb293335eefd56",
+    "english": "Limonadov",
+    "originalForm": "Лимонадов",
+    "arabic": "ليمونادوف",
+    "notes": null,
+    "work": "a-tragic-actor"
   },
   {
     "id": "32fd1ab67cd1c742",
@@ -2386,7 +2634,7 @@
   {
     "id": "33ae45f463b54dcb",
     "english": "Kay, Gerda",
-    "originalForm": null,
+    "originalForm": "Kay, Gerda",
     "arabic": "كاي، غيردا",
     "notes": "The Snow Queen",
     "work": "andersens-fairy-tales"
@@ -2405,12 +2653,12 @@
     "originalForm": null,
     "arabic": "ملكة القلوب / ملك القلوب / ولد القلوب",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "344c99af91eade83",
     "english": "Chaplitsky",
-    "originalForm": null,
+    "originalForm": "Чаплицкий",
     "arabic": "تشابليتسكي",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -2472,6 +2720,14 @@
     "work": "the-kiss"
   },
   {
+    "id": "3574e23727333bcf",
+    "english": "Lidochka",
+    "originalForm": "Лидочка",
+    "arabic": "ليدوتشكا",
+    "notes": null,
+    "work": "a-pink-stocking"
+  },
+  {
     "id": "359ce0ec500ac10d",
     "english": "Quetzalcoatl / Kukulcan",
     "originalForm": null,
@@ -2530,7 +2786,7 @@
   {
     "id": "369bcb6f2284de55",
     "english": "Yefim Stepanov; Pelageya",
-    "originalForm": null,
+    "originalForm": "Ефим Степанов; Пелагея",
     "arabic": "يفيم ستيبانوف؛ بيلاغيا",
     "notes": "her dead father and mother",
     "work": "sleepy"
@@ -2538,7 +2794,7 @@
   {
     "id": "36bc2a7e7ebda6c0",
     "english": "Lobytko (\"the setter\")",
-    "originalForm": null,
+    "originalForm": "Лобытко",
     "arabic": "لوبيتكو («الصائد»)",
     "notes": null,
     "work": "the-kiss"
@@ -2586,7 +2842,7 @@
   {
     "id": "377c6d6dc3b47167",
     "english": "Sergey Sergeyitch",
-    "originalForm": null,
+    "originalForm": "Сергей Сергеич",
     "arabic": "سيرغي سيرغيتش",
     "notes": "the medical assistant",
     "work": "ward-no-6"
@@ -2594,7 +2850,7 @@
   {
     "id": "3796bf74f56454dc",
     "english": "Rurik",
-    "originalForm": null,
+    "originalForm": "Рюрик",
     "arabic": "روريك",
     "notes": null,
     "work": "the-student"
@@ -2626,7 +2882,7 @@
   {
     "id": "3873847e812beb69",
     "english": "Yeldyrin",
-    "originalForm": null,
+    "originalForm": "Елдырин",
     "arabic": "يلديرين",
     "notes": "policeman",
     "work": "a-chameleon"
@@ -2642,7 +2898,7 @@
   {
     "id": "3887b3a0780e6426",
     "english": "Neffsky Avenue",
-    "originalForm": null,
+    "originalForm": "Невский проспект",
     "arabic": "شارع نيفسكي",
     "notes": "as in other works",
     "work": "the-nose"
@@ -2680,6 +2936,14 @@
     "work": "the-invisible-man"
   },
   {
+    "id": "391c4b071cd8b9ce",
+    "english": "Avdeev",
+    "originalForm": "Авдеев",
+    "arabic": "أفدييف",
+    "notes": null,
+    "work": "in-trouble"
+  },
+  {
     "id": "39321754a165e7ea",
     "english": "Cerberus",
     "originalForm": null,
@@ -2710,6 +2974,14 @@
     "arabic": "مونتغمري",
     "notes": null,
     "work": "the-island-of-doctor-moreau"
+  },
+  {
+    "id": "39cccf77dd745a6b",
+    "english": "Faust",
+    "originalForm": "Faust",
+    "arabic": "فاوست",
+    "notes": null,
+    "work": "the-phantom-of-the-opera"
   },
   {
     "id": "3a052fe11a4776a5",
@@ -2768,6 +3040,14 @@
     "work": "through-the-gates-of-the-silver-key"
   },
   {
+    "id": "3aeed78f820ed92c",
+    "english": "Sigaev",
+    "originalForm": "Сигаев",
+    "arabic": "سيغاييف",
+    "notes": null,
+    "work": "an-avenger"
+  },
+  {
     "id": "3b3d2b47a2b85478",
     "english": "Anacreon",
     "originalForm": null,
@@ -2802,7 +3082,7 @@
   {
     "id": "3bf72a6505bc9df7",
     "english": "Karen",
-    "originalForm": null,
+    "originalForm": "Karen",
     "arabic": "كارين",
     "notes": "The Red Shoes",
     "work": "andersens-fairy-tales"
@@ -2842,7 +3122,7 @@
   {
     "id": "3ccbfb77dd434b68",
     "english": "Trishka",
-    "originalForm": null,
+    "originalForm": "Тришка",
     "arabic": "تريشكا",
     "notes": "Antichrist figure (author's note kept)",
     "work": "bezhin-meadow"
@@ -2992,6 +3272,14 @@
     "work": "dracula"
   },
   {
+    "id": "3f351d2fdbf79342",
+    "english": "Volga",
+    "originalForm": "Волга",
+    "arabic": "الفولغا",
+    "notes": null,
+    "work": "the-grasshopper"
+  },
+  {
     "id": "3f5ae7398fe2a22f",
     "english": "Bacchus (Dionysus)",
     "originalForm": null,
@@ -3010,7 +3298,7 @@
   {
     "id": "3f705e15bf3418ae",
     "english": "Anton Chekhov",
-    "originalForm": null,
+    "originalForm": "Антон Чехов",
     "arabic": "أنطون تشيخوف",
     "notes": "author of \"The Bet\"",
     "work": "the-bet"
@@ -3118,6 +3406,14 @@
     "arabic": "طليطلة",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "4120f8053473782f",
+    "english": "Gruzdev",
+    "originalForm": "Груздев",
+    "arabic": "غروزديف",
+    "notes": null,
+    "work": "after-the-theatre"
   },
   {
     "id": "4168ea65631165fd",
@@ -3314,7 +3610,7 @@
   {
     "id": "4507d76926e67cc1",
     "english": "Tyestov's / Iversky Madonna",
-    "originalForm": null,
+    "originalForm": "Тестов / Иверская",
     "arabic": "مطعم تيستوف / العذراء الإيبيرية",
     "notes": "Moscow",
     "work": "ward-no-6"
@@ -3378,7 +3674,7 @@
   {
     "id": "464084d9b6ad04d2",
     "english": "Ryabovsky",
-    "originalForm": null,
+    "originalForm": "Рябовский",
     "arabic": "ريابوفسكي",
     "notes": "painter",
     "work": "the-grasshopper"
@@ -3432,6 +3728,14 @@
     "work": null
   },
   {
+    "id": "466580cf5bb69a0d",
+    "english": "Lyubov Grigoryevna",
+    "originalForm": "Любовь Григорьевна",
+    "arabic": "ليوبوف غريغوريفنا",
+    "notes": null,
+    "work": "a-happy-ending"
+  },
+  {
     "id": "4681a7d950bb27f1",
     "english": "Rev. Bunting",
     "originalForm": null,
@@ -3466,7 +3770,7 @@
   {
     "id": "469766194695847a",
     "english": "Praskovya Fyodorovna",
-    "originalForm": null,
+    "originalForm": "Прасковья Фёдоровна",
     "arabic": "براسكوفيا فيودوروفنا",
     "notes": "wife",
     "work": "the-death-of-ivan-ilyich"
@@ -3506,7 +3810,7 @@
   {
     "id": "470b2adbc4aee47b",
     "english": "Petrishtchev (Fyodor Dmitryevitch)",
-    "originalForm": null,
+    "originalForm": "Петрищев",
     "arabic": "بتريشتشيف (فيودور ديمتريفيتش)",
     "notes": "daughter's suitor",
     "work": "the-death-of-ivan-ilyich"
@@ -3534,6 +3838,14 @@
     "arabic": "بارثولان / نيميد / تالا / كتاب الغزوات",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "4748e869278f20d1",
+    "english": "Voldemar",
+    "originalForm": "Вольдемар",
+    "arabic": "فولديمار",
+    "notes": null,
+    "work": "an-enigmatic-nature"
   },
   {
     "id": "474f5f78a2b618c7",
@@ -3570,7 +3882,7 @@
   {
     "id": "47d214a25bc26497",
     "english": "Debienne, Poligny",
-    "originalForm": null,
+    "originalForm": "Debienne, Poligny",
     "arabic": "ديبيين، بوليني",
     "notes": "the old managers",
     "work": "the-phantom-of-the-opera"
@@ -3632,6 +3944,14 @@
     "work": null
   },
   {
+    "id": "48999599a8dd1f17",
+    "english": "Yegor",
+    "originalForm": "Егор",
+    "arabic": "يغور",
+    "notes": null,
+    "work": "frost"
+  },
+  {
     "id": "48b45085862c2c6f",
     "english": "larboard / starboard",
     "originalForm": null,
@@ -3650,10 +3970,18 @@
   {
     "id": "48fd7ca6746af9a9",
     "english": "Sasha / Sashenka",
-    "originalForm": null,
+    "originalForm": "Саша / Сашенька",
     "arabic": "ساشا / ساشنكا",
     "notes": "the vet's son",
     "work": "the-darling"
+  },
+  {
+    "id": "49107f9ee6468827",
+    "english": "Agnyushka",
+    "originalForm": "Агнюшка",
+    "arabic": "أغنيوشكا",
+    "notes": null,
+    "work": "a-transgression"
   },
   {
     "id": "493928c9db6a6912",
@@ -3682,10 +4010,18 @@
   {
     "id": "498063110aabe641",
     "english": "Teploff",
-    "originalForm": null,
+    "originalForm": "Теплов",
     "arabic": "تيبلوف",
     "notes": "gentleman of the Household/chamberlain = حاجب البلاط",
     "work": "diary-of-a-madman"
+  },
+  {
+    "id": "499dd04abd54330d",
+    "english": "Sergey",
+    "originalForm": "Сергей",
+    "arabic": "سيرغي",
+    "notes": null,
+    "work": "a-slander"
   },
   {
     "id": "49cae8f0c804ed1a",
@@ -3730,7 +4066,7 @@
   {
     "id": "4b0923549c9a3b09",
     "english": "Konstantin Makaritch",
-    "originalForm": null,
+    "originalForm": "Константин Макарыч",
     "arabic": "كونستانتين ماكاريتش",
     "notes": "grandfather",
     "work": "vanka"
@@ -3818,7 +4154,7 @@
   {
     "id": "4cb1c279fa163ca6",
     "english": "Cupid",
-    "originalForm": null,
+    "originalForm": "Amor",
     "arabic": "كيوبيد",
     "notes": null,
     "work": "andersens-fairy-tales"
@@ -3829,7 +4165,7 @@
     "originalForm": null,
     "arabic": "الغريفون",
     "notes": "speaks simple MSA",
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "4d1ad54a78257091",
@@ -3890,7 +4226,7 @@
   {
     "id": "4e41fdcde6c31bc9",
     "english": "Marya Vassilyevna",
-    "originalForm": null,
+    "originalForm": "Марья Васильевна",
     "arabic": "ماريا فاسيليفنا",
     "notes": "schoolmistress; \"Vassilyevna\" in Semyon's address = فاسيليفنا",
     "work": "the-schoolmistress"
@@ -3906,8 +4242,8 @@
   {
     "id": "4e6e5ff9111761a5",
     "english": "Iarygin / Potantchikoff",
-    "originalForm": null,
-    "arabic": "ياريغين / بوتانتشيكوف",
+    "originalForm": "Ярыжкин / Потанчиков",
+    "arabic": "ياريجكين / بوتانتشيكوف",
     "notes": null,
     "work": "the-nose"
   },
@@ -3930,7 +4266,7 @@
   {
     "id": "4eb52ad0e9280acf",
     "english": "St. Martin's summer",
-    "originalForm": null,
+    "originalForm": "бабье лето",
     "arabic": "صيف القديس مارتن",
     "notes": "Indian summer",
     "work": "the-lottery-ticket"
@@ -3966,6 +4302,14 @@
     "arabic": "دارلينغتون / جورج",
     "notes": "Singleton's relations",
     "work": "dorian-gray"
+  },
+  {
+    "id": "4fbce4c15c3469c9",
+    "english": "Gusev",
+    "originalForm": "Гусев",
+    "arabic": "غوسيف",
+    "notes": null,
+    "work": "gusev"
   },
   {
     "id": "4fc5f5aa9f76f159",
@@ -4058,7 +4402,7 @@
   {
     "id": "51c004d419cecba9",
     "english": "Lieutenant-General von Rabbek",
-    "originalForm": null,
+    "originalForm": "фон Раббек",
     "arabic": "الفريق فون رابيك",
     "notes": "\"Rabbek, Grabbek, Labbek\" kept as wordplay",
     "work": "the-kiss"
@@ -4082,7 +4426,7 @@
   {
     "id": "522d13e0d35573e4",
     "english": "Mukhorty",
-    "originalForm": null,
+    "originalForm": "Мухортый",
     "arabic": "موخورتي",
     "notes": "the stallion",
     "work": "master-and-man"
@@ -4130,7 +4474,7 @@
   {
     "id": "52d771a82f30ffb5",
     "english": "Semyon",
-    "originalForm": null,
+    "originalForm": "Семён",
     "arabic": "سيميون",
     "notes": "driver",
     "work": "the-schoolmistress"
@@ -4186,7 +4530,7 @@
   {
     "id": "53d40541f3461e85",
     "english": "General Zhigalov; Prohor",
-    "originalForm": null,
+    "originalForm": "Жигалов; Прохор",
     "arabic": "الجنرال جيغالوف؛ بروخور",
     "notes": "cook",
     "work": "a-chameleon"
@@ -4202,7 +4546,7 @@
   {
     "id": "5420ab0f5af5394c",
     "english": "Madame Lopuhov / Vahter / Salrnanov",
-    "originalForm": null,
+    "originalForm": "Лопухов / Вахтер / Сальманов",
     "arabic": "مدام لوبوخوف / فاختر / سالمانوف",
     "notes": null,
     "work": "the-kiss"
@@ -4214,6 +4558,14 @@
     "arabic": "الحضانة",
     "notes": "same word in Laura's narrative and in Carmilla's dream",
     "work": "carmilla"
+  },
+  {
+    "id": "5470a06ff63923f5",
+    "english": "Zhmykhov",
+    "originalForm": "Жмыхов",
+    "arabic": "جميخوف",
+    "notes": null,
+    "work": "the-album"
   },
   {
     "id": "54a4f8b8101457f9",
@@ -4264,9 +4616,17 @@
     "work": "the-rats-in-the-walls"
   },
   {
+    "id": "55458db6af037750",
+    "english": "Matryona",
+    "originalForm": "Матрёна",
+    "arabic": "ماتريونا",
+    "notes": null,
+    "work": "sorrow"
+  },
+  {
     "id": "5564841f00a31eb4",
     "english": "Nizhneye Gorodistche; Vyazovye",
-    "originalForm": null,
+    "originalForm": "Нижнее Городище; Вязовье",
     "arabic": "نيجنيي غوروديشتشي؛ فيازوفيه",
     "notes": "villages",
     "work": "the-schoolmistress"
@@ -4278,6 +4638,14 @@
     "arabic": "جبال الكاربات",
     "notes": null,
     "work": "dracula"
+  },
+  {
+    "id": "557fab369d2d4822",
+    "english": "Matryona",
+    "originalForm": "Матрёна",
+    "arabic": "ماتريونا",
+    "notes": null,
+    "work": "what-men-live-by"
   },
   {
     "id": "5584aae690ae3097",
@@ -4312,6 +4680,14 @@
     "work": "pickmans-model"
   },
   {
+    "id": "55b663034e9cf22d",
+    "english": "Shakhkes",
+    "originalForm": "Шахкес",
+    "arabic": "شاخكيس",
+    "notes": null,
+    "work": "rothschilds-fiddle"
+  },
+  {
     "id": "55bab871cd200679",
     "english": "Mouse",
     "originalForm": null,
@@ -4322,8 +4698,8 @@
   {
     "id": "55bf603b09f4e0bc",
     "english": "Meggy / Fidel",
-    "originalForm": null,
-    "arabic": "ميغي / فيديل",
+    "originalForm": "Меджи / Фидель",
+    "arabic": "ميدجي / فيديل",
     "notes": "the dogs; Polkan = بولكان, Treasure = تريزور",
     "work": "diary-of-a-madman"
   },
@@ -4346,7 +4722,7 @@
   {
     "id": "561a37bb42708c83",
     "english": "Kuzma Ionitch",
-    "originalForm": null,
+    "originalForm": "Кузьма Ионыч",
     "arabic": "كوزما إيونيتش",
     "notes": "the dead son",
     "work": "misery"
@@ -4458,7 +4834,7 @@
   {
     "id": "5759537ab88d5ced",
     "english": "Yakov; Darya; Kutka",
-    "originalForm": null,
+    "originalForm": "Яков; Дарья; Кутька",
     "arabic": "يعقوب؛ داريا؛ كوتكا",
     "notes": "husband; another woman; dog",
     "work": "agafya"
@@ -4530,7 +4906,7 @@
   {
     "id": "5800944ae2233d4c",
     "english": "Prasskovna Ossipovna",
-    "originalForm": null,
+    "originalForm": "Прасковья Осиповна",
     "arabic": "براسكوفيا أوسيبوفنا",
     "notes": "his wife",
     "work": "the-nose"
@@ -4570,7 +4946,7 @@
   {
     "id": "585cf75b001f3ff5",
     "english": "Alexandra Yevgrafovna",
-    "originalForm": null,
+    "originalForm": "Александра Евграфовна",
     "arabic": "ألكسندرا يفغرافوفنا",
     "notes": null,
     "work": "the-kiss"
@@ -4582,6 +4958,14 @@
     "arabic": "مدرسة الحقوق",
     "notes": null,
     "work": "the-death-of-ivan-ilyich"
+  },
+  {
+    "id": "586dcc8cba4042f0",
+    "english": "Ivan Ivanych",
+    "originalForm": "Иван Иваныч",
+    "arabic": "إيفان إيفانيتش",
+    "notes": null,
+    "work": "about-love"
   },
   {
     "id": "587fae26c613a545",
@@ -4626,7 +5010,7 @@
   {
     "id": "5995992b251817d6",
     "english": "Grishkino / Goryachkin",
-    "originalForm": null,
+    "originalForm": "Гришкино / Горячкино",
     "arabic": "غريشكينو / غوريتشكين",
     "notes": null,
     "work": "master-and-man"
@@ -4680,6 +5064,14 @@
     "work": "out-of-the-aeons"
   },
   {
+    "id": "5b0c847960e9d0cc",
+    "english": "Nevyrazimov",
+    "originalForm": "Невыразимов",
+    "arabic": "نيفيرازيموف",
+    "notes": null,
+    "work": "small-fry"
+  },
+  {
     "id": "5b185eb925b0c3a6",
     "english": "Juan Romero / Mr. Arthur",
     "originalForm": null,
@@ -4730,7 +5122,7 @@
   {
     "id": "5c0b617bf278de24",
     "english": "Erik, the Opera ghost, O. G.",
-    "originalForm": null,
+    "originalForm": "Erik, le fantôme de l'Opéra, F. O.",
     "arabic": "إريك، شبح الأوبرا، ش. أ.",
     "notes": "\"O. G.\" = Opera Ghost, rendered ش. أ.",
     "work": "the-phantom-of-the-opera"
@@ -4781,7 +5173,7 @@
     "originalForm": null,
     "arabic": "ماري آن، بات",
     "notes": "Pat in simple MSA",
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "5cec0af742473916",
@@ -4810,8 +5202,8 @@
   {
     "id": "5d12603821fadd93",
     "english": "Rémy, Mercier, Gabriel, Mifroid, Mauclair, Lachenel",
-    "originalForm": null,
-    "arabic": "ريمي، مرسييه، غابرييل، ميفروا، موكلير، لاشينيل",
+    "originalForm": "Rémy, Mercier, Gabriel, Mifroid, Mauclair, Lachenal",
+    "arabic": "ريمي، مرسييه، غابرييل، ميفروا، موكلير، لاشينال",
     "notes": null,
     "work": "the-phantom-of-the-opera"
   },
@@ -4845,7 +5237,7 @@
     "originalForm": null,
     "arabic": "الدبس",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "5e19453d2f653350",
@@ -4914,7 +5306,7 @@
   {
     "id": "5f326df8c5e9152e",
     "english": "Bakvist",
-    "originalForm": null,
+    "originalForm": "Баквист",
     "arabic": "باكفيست",
     "notes": null,
     "work": "the-schoolmistress"
@@ -5061,7 +5453,7 @@
     "originalForm": null,
     "arabic": "قطّ تشيشاير",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "623b7e0759af8bb8",
@@ -5090,7 +5482,7 @@
   {
     "id": "62706ea62846ddd3",
     "english": "Otchumyelov",
-    "originalForm": null,
+    "originalForm": "Очумелов",
     "arabic": "أوتشوميلوف",
     "notes": "police superintendent",
     "work": "a-chameleon"
@@ -5170,7 +5562,7 @@
   {
     "id": "6337ccb83126e384",
     "english": "Gerasim",
-    "originalForm": null,
+    "originalForm": "Герасим",
     "arabic": "غراسيم",
     "notes": "peasant servant, the one honest person",
     "work": "the-death-of-ivan-ilyich"
@@ -5190,6 +5582,22 @@
     "arabic": "توماس بيلدر / جامراخ / بيرسيكر",
     "notes": "Zoo keeper, animal dealer, the wolf (ch. 11)",
     "work": "dracula"
+  },
+  {
+    "id": "641a91d423e42d9c",
+    "english": "Brizzhalov",
+    "originalForm": "Бризжалов",
+    "arabic": "بريزجالوف",
+    "notes": null,
+    "work": "the-death-of-a-government-clerk"
+  },
+  {
+    "id": "642ac128289ae5e4",
+    "english": "Kovalenko",
+    "originalForm": "Коваленко",
+    "arabic": "كوفالينكو",
+    "notes": null,
+    "work": "the-man-in-a-case"
   },
   {
     "id": "647b590a1239cf2b",
@@ -5330,7 +5738,7 @@
   {
     "id": "671883331447baf2",
     "english": "Dmitry Ivanitch",
-    "originalForm": null,
+    "originalForm": "Дмитрий Иваныч",
     "arabic": "دميتري إيفانيتش",
     "notes": null,
     "work": "the-huntsman"
@@ -5394,7 +5802,7 @@
   {
     "id": "6889274b96f446e0",
     "english": "Varka",
-    "originalForm": null,
+    "originalForm": "Варька",
     "arabic": "فارفا",
     "notes": "nurse-girl",
     "work": "sleepy"
@@ -5544,9 +5952,17 @@
     "work": "a-christmas-carol"
   },
   {
+    "id": "6b20dde9c97c4096",
+    "english": "Kozyavkin",
+    "originalForm": "Козявкин",
+    "arabic": "كوزيافكين",
+    "notes": null,
+    "work": "gone-astray"
+  },
+  {
     "id": "6b26764ef2db95dd",
     "english": "Naroumoff",
-    "originalForm": null,
+    "originalForm": "Нарумов",
     "arabic": "ناروموف",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -5554,7 +5970,7 @@
   {
     "id": "6b2ebefca3a189e6",
     "english": "Denis Grigoryev",
-    "originalForm": null,
+    "originalForm": "Денис Григорьев",
     "arabic": "دينيس غريغورييف",
     "notes": "peasant; his brothers Kuzma, Yegor = كوزما، يغور",
     "work": "a-malefactor"
@@ -5600,6 +6016,14 @@
     "work": null
   },
   {
+    "id": "6c30b2a667277871",
+    "english": "Nastenka",
+    "originalForm": "Настенька",
+    "arabic": "ناستينكا",
+    "notes": null,
+    "work": "white-nights"
+  },
+  {
     "id": "6c430302d43a4fa2",
     "english": "Nodens",
     "originalForm": null,
@@ -5610,7 +6034,7 @@
   {
     "id": "6c735815ed10f40b",
     "english": "Polyenov",
-    "originalForm": null,
+    "originalForm": "Поленов",
     "arabic": "بولينوف",
     "notes": "painter",
     "work": "the-grasshopper"
@@ -5650,8 +6074,8 @@
   {
     "id": "6d367093a9da98ea",
     "english": "Sverkoff",
-    "originalForm": null,
-    "arabic": "سفيركوف",
+    "originalForm": "Зверков",
+    "arabic": "زفيركوف",
     "notes": null,
     "work": "diary-of-a-madman"
   },
@@ -5678,6 +6102,14 @@
     "arabic": "إدغار آلان بو",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "6d5e22fad6d126e7",
+    "english": "Prokofy Osipych Poplavsky",
+    "originalForm": "Прокофий Осипыч Поплавский",
+    "arabic": "بروكوفي أوسيبيتش بوبلافسكي",
+    "notes": null,
+    "work": "the-orator"
   },
   {
     "id": "6d6f798399314fc6",
@@ -5738,7 +6170,7 @@
   {
     "id": "6dee19c2fd37b57c",
     "english": "Hermann",
-    "originalForm": null,
+    "originalForm": "Германн",
     "arabic": "هرمان",
     "notes": "German-Russian engineer officer",
     "work": "the-queen-of-spades"
@@ -5800,6 +6232,14 @@
     "work": "the-outsider"
   },
   {
+    "id": "6f0a4cfed57781b9",
+    "english": "Vyun",
+    "originalForm": "Вьюн",
+    "arabic": "فيون",
+    "notes": null,
+    "work": "vanka"
+  },
+  {
     "id": "6f57cb47eade53d6",
     "english": "Oenone",
     "originalForm": null,
@@ -5858,7 +6298,7 @@
   {
     "id": "6ff88a8c093f66e3",
     "english": "Bashkirs",
-    "originalForm": null,
+    "originalForm": "башкиры",
     "arabic": "البشكير",
     "notes": null,
     "work": "how-much-land-does-a-man-need"
@@ -5970,7 +6410,7 @@
   {
     "id": "71f2b6f639a0bb6a",
     "english": "Kineshmo",
-    "originalForm": null,
+    "originalForm": "Кинешма",
     "arabic": "كينيشما",
     "notes": "Volga town",
     "work": "the-grasshopper"
@@ -6042,7 +6482,7 @@
   {
     "id": "7287e5296507fb5e",
     "english": "Ivan Ilyitch Golovin (\"Jean\", \"Vanya\")",
-    "originalForm": null,
+    "originalForm": "Иван Ильич Головин",
     "arabic": "إيفان إيليتش غولوفين («جان» من زوجته، «فانيا» طفلًا)",
     "notes": null,
     "work": "the-death-of-ivan-ilyich"
@@ -6098,10 +6538,18 @@
   {
     "id": "73892087413014c4",
     "english": "Count St. Germain",
-    "originalForm": null,
+    "originalForm": "граф Сен-Жермен",
     "arabic": "الكونت سان جيرمان",
     "notes": null,
     "work": "the-queen-of-spades"
+  },
+  {
+    "id": "73cd62a2ae6a69b4",
+    "english": "Vaksin",
+    "originalForm": "Ваксин",
+    "arabic": "فاكسين",
+    "notes": null,
+    "work": "nerves"
   },
   {
     "id": "745350648b2c4dd0",
@@ -6202,7 +6650,7 @@
   {
     "id": "768f77141f882bc2",
     "english": "Myestetchki",
-    "originalForm": null,
+    "originalForm": "Местечки",
     "arabic": "ميستيتشكي",
     "notes": "village",
     "work": "the-kiss"
@@ -6264,6 +6712,14 @@
     "work": "the-curse-of-yig"
   },
   {
+    "id": "7781b7dca268f456",
+    "english": "Gorny",
+    "originalForm": "Горный",
+    "arabic": "غورني",
+    "notes": null,
+    "work": "after-the-theatre"
+  },
+  {
     "id": "779abb8cd2568806",
     "english": "Trifonof / Fedka / Martha / Mary",
     "originalForm": null,
@@ -6280,6 +6736,14 @@
     "work": "frankenstein"
   },
   {
+    "id": "77db42515d4a0ff4",
+    "english": "Peter",
+    "originalForm": "Пётр",
+    "arabic": "بطرس",
+    "notes": null,
+    "work": "the-student"
+  },
+  {
     "id": "782c387e1900f59a",
     "english": "Santa Cruz / St. Thomas / Virgin Islands",
     "originalForm": null,
@@ -6290,7 +6754,7 @@
   {
     "id": "7865fae8d36dd600",
     "english": "chancellery",
-    "originalForm": null,
+    "originalForm": "департамент",
     "arabic": "ديوان",
     "notes": null,
     "work": "the-overcoat"
@@ -6330,7 +6794,7 @@
   {
     "id": "78f1a3f9cc7e926c",
     "english": "Barnay",
-    "originalForm": null,
+    "originalForm": "Барнай",
     "arabic": "بارناي",
     "notes": "actor",
     "work": "the-grasshopper"
@@ -6338,7 +6802,7 @@
   {
     "id": "792041f8b39370e3",
     "english": "Pomeranian",
-    "originalForm": null,
+    "originalForm": "шпиц",
     "arabic": "البومرانيان",
     "notes": "the dog",
     "work": "the-lady-with-the-dog"
@@ -6358,6 +6822,14 @@
     "arabic": "كوفنت غاردن",
     "notes": null,
     "work": "dorian-gray"
+  },
+  {
+    "id": "794c9eb83ed56fb4",
+    "english": "Alyokhin",
+    "originalForm": "Алёхин",
+    "arabic": "أليوخين",
+    "notes": null,
+    "work": "gooseberries"
   },
   {
     "id": "794ed5d57c59defd",
@@ -6386,7 +6858,7 @@
   {
     "id": "79a0b00d00693c7f",
     "english": "Councillor Knap",
-    "originalForm": null,
+    "originalForm": "Justitsraad Knap",
     "arabic": "المستشار كناب",
     "notes": "Shoes of Fortune",
     "work": "andersens-fairy-tales"
@@ -6442,7 +6914,7 @@
   {
     "id": "7a4c8a041d10efd9",
     "english": "Shebek / Shvarts",
-    "originalForm": null,
+    "originalForm": "Шебек / Шварц",
     "arabic": "شيبك / شفارتس",
     "notes": null,
     "work": "the-death-of-ivan-ilyich"
@@ -6482,7 +6954,7 @@
   {
     "id": "7a87a37426d3abf5",
     "english": "Kjoge, Prastoe, Soroe, Roeskilde, Corsor, Bordingborg",
-    "originalForm": null,
+    "originalForm": "Køge, Præstø, Sorø, Roskilde, Korsør, Bordingborg",
     "arabic": "كيوغه، براستو، سورو، روسكيلده، كورسور، بوردينغبورغ",
     "notes": null,
     "work": "andersens-fairy-tales"
@@ -6616,6 +7088,14 @@
     "work": null
   },
   {
+    "id": "7cdf65ec493b22fc",
+    "english": "Mushkin",
+    "originalForm": "Мушкин",
+    "arabic": "موشكين",
+    "notes": null,
+    "work": "in-the-graveyard"
+  },
+  {
     "id": "7d01c04f76f2623e",
     "english": "Diomedes (king of Thrace)",
     "originalForm": null,
@@ -6624,9 +7104,17 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "7d374dbfe8024d50",
+    "english": "Vasichka",
+    "originalForm": "Васичка",
+    "arabic": "فاسيتشكا",
+    "notes": null,
+    "work": "a-tripping-tongue"
+  },
+  {
     "id": "7d9dad421086afbc",
     "english": "Smirnin, Vladimir Platonitch (\"Voloditchka\")",
-    "originalForm": null,
+    "originalForm": "Смирнин, Владимир Платоныч («Володичка»)",
     "arabic": "سميرنين، فلاديمير بلاتونيتش («فولوديتشكا»)",
     "notes": "army vet",
     "work": "the-darling"
@@ -6661,7 +7149,7 @@
     "originalForm": null,
     "arabic": "أرنب مارس",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "7e3dc5fd63a7c5c8",
@@ -6722,7 +7210,7 @@
   {
     "id": "7f7f77a3090b52f2",
     "english": "Verney's pavilion",
-    "originalForm": null,
+    "originalForm": "Верне",
     "arabic": "جناح فيرني",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -6738,7 +7226,7 @@
   {
     "id": "8005be598ff06993",
     "english": "_vint_",
-    "originalForm": null,
+    "originalForm": "винт",
     "arabic": "«فينت»",
     "notes": "card game",
     "work": "the-lottery-ticket"
@@ -6754,7 +7242,7 @@
   {
     "id": "804b1020c4054e91",
     "english": "Northern Bee",
-    "originalForm": null,
+    "originalForm": "«Северная пчела»",
     "arabic": "«النحلة الشمالية»",
     "notes": "newspaper",
     "work": "the-nose"
@@ -6856,6 +7344,14 @@
     "work": "dracula"
   },
   {
+    "id": "8297c4863bc5d821",
+    "english": "Optimov",
+    "originalForm": "Оптимов",
+    "arabic": "أوبتيموف",
+    "notes": null,
+    "work": "minds-in-ferment"
+  },
+  {
     "id": "82a745322c91e0d5",
     "english": "Yezidees",
     "originalForm": null,
@@ -6890,7 +7386,7 @@
   {
     "id": "82ecb219c97acdb8",
     "english": "Boltovo",
-    "originalForm": null,
+    "originalForm": "Болтово",
     "arabic": "بولتوفو",
     "notes": null,
     "work": "the-huntsman"
@@ -6906,7 +7402,7 @@
   {
     "id": "8325d4b87f869226",
     "english": "M. Faure (examining magistrate)",
-    "originalForm": null,
+    "originalForm": "M. Faure",
     "arabic": "السيد فور",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -6954,7 +7450,7 @@
   {
     "id": "83da7b383769663c",
     "english": "faro / punt",
-    "originalForm": null,
+    "originalForm": "фараон / понтировать",
     "arabic": "الفارو / يراهن",
     "notes": "card game; \"ace\" = آص, \"queen of spades\" = ملكة البستوني",
     "work": "the-queen-of-spades"
@@ -6974,6 +7470,14 @@
     "arabic": "مخطوطات بناكوت",
     "notes": null,
     "work": "polaris"
+  },
+  {
+    "id": "8484cf18357c25b5",
+    "english": "Belova",
+    "originalForm": "Белова",
+    "arabic": "بيلوفا",
+    "notes": null,
+    "work": "ward-no-6"
   },
   {
     "id": "84db30546be31469",
@@ -7066,7 +7570,7 @@
   {
     "id": "85e08ab3225ea619",
     "english": "Sophie",
-    "originalForm": null,
+    "originalForm": "Софи",
     "arabic": "صوفي",
     "notes": "the director's daughter",
     "work": "diary-of-a-madman"
@@ -7138,7 +7642,7 @@
   {
     "id": "86926dd148c55532",
     "english": "Vasilisa / Lukerya",
-    "originalForm": null,
+    "originalForm": "Василиса / Лукерья",
     "arabic": "فاسيليسا / لوكيريا",
     "notes": "the widows",
     "work": "the-student"
@@ -7165,7 +7669,7 @@
     "originalForm": null,
     "arabic": "رقصة الكركند",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "8724f6b1db73d3b9",
@@ -7250,7 +7754,7 @@
   {
     "id": "88dc1858b6c619d6",
     "english": "Tivoli",
-    "originalForm": null,
+    "originalForm": "Тиволи",
     "arabic": "تيفولي",
     "notes": "open-air theatre",
     "work": "the-darling"
@@ -7282,7 +7786,7 @@
   {
     "id": "896286da5496013f",
     "english": "East Street",
-    "originalForm": null,
+    "originalForm": "Østergade",
     "arabic": "شارع الشرق",
     "notes": "Copenhagen",
     "work": "andersens-fairy-tales"
@@ -7370,7 +7874,7 @@
   {
     "id": "8cf535885df46e84",
     "english": "Chekalinsky",
-    "originalForm": null,
+    "originalForm": "Чекалинский",
     "arabic": "تشيكالينسكي",
     "notes": "banker",
     "work": "the-queen-of-spades"
@@ -7400,6 +7904,14 @@
     "work": "jekyll-and-hyde"
   },
   {
+    "id": "8dd05a19fd8073db",
+    "english": "Miguev",
+    "originalForm": "Мигуев",
+    "arabic": "ميغوييف",
+    "notes": null,
+    "work": "a-transgression"
+  },
+  {
     "id": "8ddd7cea49c2f08a",
     "english": "Regent's Park",
     "originalForm": null,
@@ -7413,7 +7925,7 @@
     "originalForm": null,
     "arabic": "بيل السحلية",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "8e98eb7505adc45c",
@@ -7450,7 +7962,7 @@
   {
     "id": "8ef83577f18e2c72",
     "english": "Byezhin Prairie / Bezhin Meadow",
-    "originalForm": null,
+    "originalForm": "Бежин луг",
     "arabic": "مرج بيجين",
     "notes": "title",
     "work": "bezhin-meadow"
@@ -7458,7 +7970,7 @@
   {
     "id": "8f257487b0bef648",
     "english": "droshky",
-    "originalForm": null,
+    "originalForm": "дрожки",
     "arabic": "درشكي",
     "notes": null,
     "work": "the-nose"
@@ -7490,7 +8002,7 @@
   {
     "id": "8fc41d24736d2ed0",
     "english": "rouble / kopeck",
-    "originalForm": null,
+    "originalForm": "рубль",
     "arabic": "روبل / كوبيك",
     "notes": null,
     "work": "the-overcoat"
@@ -7538,7 +8050,7 @@
   {
     "id": "906bcb231b53b97a",
     "english": "Yevgeny Fyodoritch Hobotov",
-    "originalForm": null,
+    "originalForm": "Евгений Фёдорыч Хоботов",
     "arabic": "يفغيني فيودوريتش خوبوتوف",
     "notes": "the young doctor",
     "work": "ward-no-6"
@@ -7554,7 +8066,7 @@
   {
     "id": "908fdf9182e4966d",
     "english": "Apfel Restaurant",
-    "originalForm": null,
+    "originalForm": "Апфель",
     "arabic": "مطعم «أبفل»",
     "notes": null,
     "work": "a-trifle-from-life"
@@ -7618,7 +8130,7 @@
   {
     "id": "91c5de483c0133cb",
     "english": "Olga Ivanovna Irnin",
-    "originalForm": null,
+    "originalForm": "Ольга Ивановна Ирнина",
     "arabic": "أولغا إيفانوفنا إيرنين",
     "notes": null,
     "work": "a-trifle-from-life"
@@ -7682,7 +8194,7 @@
   {
     "id": "92b1602fe3ae52bc",
     "english": "Taras",
-    "originalForm": null,
+    "originalForm": "Тарас",
     "arabic": "تاراس",
     "notes": "the old host at Grishkino",
     "work": "master-and-man"
@@ -7698,7 +8210,7 @@
   {
     "id": "92d5a90eb722260b",
     "english": "Madame Podtotchina (Alexandra)",
-    "originalForm": null,
+    "originalForm": "Подточина (Александра)",
     "arabic": "السيدة بودتوتشينا (ألكسندرا)",
     "notes": "colonel's wife",
     "work": "the-nose"
@@ -7730,10 +8242,18 @@
   {
     "id": "93e45cff2b1e05b9",
     "english": "Semyon Lazaritch",
-    "originalForm": null,
+    "originalForm": "Семён Лазарыч",
     "arabic": "سيميون لازاريتش",
     "notes": "the barber",
     "work": "ward-no-6"
+  },
+  {
+    "id": "93f1f0f1c82d6c27",
+    "english": "Suleiman",
+    "originalForm": "Сулейман",
+    "arabic": "سليمان",
+    "notes": null,
+    "work": "a-tripping-tongue"
   },
   {
     "id": "9403c955c17b6ec1",
@@ -7742,6 +8262,30 @@
     "arabic": "آكل الجثث / آكلة للجثث",
     "notes": null,
     "work": "the-statement-of-randolph-carter"
+  },
+  {
+    "id": "943ba29431e0ca0f",
+    "english": "Luganovich",
+    "originalForm": "Луганович",
+    "arabic": "لوغانوفيتش",
+    "notes": null,
+    "work": "about-love"
+  },
+  {
+    "id": "943dc361f21e399d",
+    "english": "Semyon",
+    "originalForm": "Семён",
+    "arabic": "سيميون",
+    "notes": null,
+    "work": "boots"
+  },
+  {
+    "id": "94b66a1578254f44",
+    "english": "Varya",
+    "originalForm": "Варя",
+    "arabic": "فاريا",
+    "notes": null,
+    "work": "a-country-cottage"
   },
   {
     "id": "94bdc2497e991c02",
@@ -7814,6 +8358,14 @@
     "arabic": "أزاثوث",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "967675a76c0893a4",
+    "english": "Grigory Petrov",
+    "originalForm": "Григорий Петров",
+    "arabic": "غريغوري بتروف",
+    "notes": null,
+    "work": "sorrow"
   },
   {
     "id": "96d00126415c868f",
@@ -7954,8 +8506,8 @@
   {
     "id": "99f6f1ed8714b5dd",
     "english": "Joseph Buquet, Pampin",
-    "originalForm": null,
-    "arabic": "جوزيف بوكيه، بامبان",
+    "originalForm": "Joseph Buquet, Papin",
+    "arabic": "جوزيف بوكيه، بابان",
     "notes": null,
     "work": "the-phantom-of-the-opera"
   },
@@ -7968,9 +8520,17 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "9a16d95058ebc082",
+    "english": "Podtyagin",
+    "originalForm": "Подтягин",
+    "arabic": "بودتياغين",
+    "notes": null,
+    "work": "oh-the-public"
+  },
+  {
     "id": "9a42f7d84935bd65",
     "english": "Akulina",
-    "originalForm": null,
+    "originalForm": "Акулина",
     "arabic": "أكولينا",
     "notes": null,
     "work": "the-huntsman"
@@ -7994,7 +8554,7 @@
   {
     "id": "9a9a0fa2b4d654d8",
     "english": "Slaviansky Bazaar",
-    "originalForm": null,
+    "originalForm": "Славянский базар",
     "arabic": "البازار السلافي",
     "notes": "Moscow hotel",
     "work": "the-lady-with-the-dog"
@@ -8050,7 +8610,7 @@
   {
     "id": "9bf8077d43069aea",
     "english": "Ivan Jakovlevitch",
-    "originalForm": null,
+    "originalForm": "Иван Яковлевич",
     "arabic": "إيفان ياكوفليفيتش",
     "notes": "the barber",
     "work": "the-nose"
@@ -8066,16 +8626,24 @@
   {
     "id": "9c6a0a5addd1f0da",
     "english": "Sadovaia / Koniouchennaia / Tauris Gardens",
-    "originalForm": null,
+    "originalForm": "Садовая / Конюшенная / Таврический сад",
     "arabic": "ساداوايا / كونيوشنايا / حدائق تافريدا",
     "notes": null,
     "work": "the-nose"
   },
   {
+    "id": "9c7e0c241c362a8d",
+    "english": "Burkin",
+    "originalForm": "Буркин",
+    "arabic": "بوركين",
+    "notes": null,
+    "work": "gooseberries"
+  },
+  {
     "id": "9c85867f0c8bcba2",
     "english": "Countess Anna Fedorovna",
-    "originalForm": null,
-    "arabic": "الكونتيسة آنا فيدوروفنا",
+    "originalForm": "графиня Анна Федотовна",
+    "arabic": "الكونتيسة آنا فيدوتوفنا",
     "notes": null,
     "work": "the-queen-of-spades"
   },
@@ -8114,7 +8682,7 @@
   {
     "id": "9cd3beac3590cf25",
     "english": "Marcus Aurelius / Diogenes / the Stoics",
-    "originalForm": null,
+    "originalForm": "Марк Аврелий / Диоген / стоики",
     "arabic": "ماركوس أوريليوس / ديوجين / الرواقيون",
     "notes": null,
     "work": "ward-no-6"
@@ -8128,6 +8696,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "9cdd7730eab36460",
+    "english": "Pocheshikhin",
+    "originalForm": "Почешихин",
+    "arabic": "بوتشيشيخين",
+    "notes": null,
+    "work": "minds-in-ferment"
+  },
+  {
     "id": "9ce5e56ce02cc718",
     "english": "Sefton Asylum",
     "originalForm": null,
@@ -8138,7 +8714,7 @@
   {
     "id": "9ceb4e57031b8fa0",
     "english": "Alexander Pushkin",
-    "originalForm": null,
+    "originalForm": "Александр Пушкин",
     "arabic": "ألكسندر بوشكين",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -8152,6 +8728,14 @@
     "work": "dorian-gray"
   },
   {
+    "id": "9d3b9d998c54f67a",
+    "english": "Shevelitsyn",
+    "originalForm": "Шевелицын",
+    "arabic": "شيفيليتسين",
+    "notes": null,
+    "work": "boots"
+  },
+  {
     "id": "9d89a7d6112d5ef3",
     "english": "Zak / Thalarion / Lathi / Xura / Sona-Nyl / Cathuria",
     "originalForm": null,
@@ -8162,7 +8746,7 @@
   {
     "id": "9da44370d7548dfd",
     "english": "Twelve Gospels",
-    "originalForm": null,
+    "originalForm": "двенадцать Евангелий",
     "arabic": "الأناجيل الاثني عشر",
     "notes": "Good Friday reading",
     "work": "the-student"
@@ -8214,6 +8798,14 @@
     "arabic": "روبرت والتون",
     "notes": null,
     "work": "frankenstein"
+  },
+  {
+    "id": "9e78c36889426646",
+    "english": "Ivan Ivanych",
+    "originalForm": "Иван Иваныч",
+    "arabic": "إيفان إيفانيتش",
+    "notes": null,
+    "work": "the-man-in-a-case"
   },
   {
     "id": "9ec25bcd841c3479",
@@ -8290,7 +8882,7 @@
   {
     "id": "9f9535ac31aaa74f",
     "english": "Lebedetsky",
-    "originalForm": null,
+    "originalForm": "Лебедецкий",
     "arabic": "ليبيديتسكي",
     "notes": "battery commander",
     "work": "the-kiss"
@@ -8298,7 +8890,7 @@
   {
     "id": "9f9ab62e1b79837c",
     "english": "Yegor Vlassitch",
-    "originalForm": null,
+    "originalForm": "Егор Власыч",
     "arabic": "يغور فلاسيتش",
     "notes": null,
     "work": "the-huntsman"
@@ -8322,7 +8914,7 @@
   {
     "id": "a054b94797b2ddf0",
     "english": "Fyodor Vassilievitch",
-    "originalForm": null,
+    "originalForm": "Фёдор Васильевич",
     "arabic": "فيودور فاسيليفيتش",
     "notes": null,
     "work": "the-death-of-ivan-ilyich"
@@ -8330,7 +8922,7 @@
   {
     "id": "a08417f8da99bbfd",
     "english": "russalka",
-    "originalForm": null,
+    "originalForm": "русалка",
     "arabic": "روسالكا (ج. روسالكات)",
     "notes": null,
     "work": "bezhin-meadow"
@@ -8338,7 +8930,7 @@
   {
     "id": "a08a135ca92c87ab",
     "english": "Count Philippe",
-    "originalForm": null,
+    "originalForm": "comte Philippe",
     "arabic": "الكونت فيليب",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -8370,7 +8962,7 @@
   {
     "id": "a10e28a737f22063",
     "english": "Dubovo",
-    "originalForm": null,
+    "originalForm": "Дубово",
     "arabic": "دوبوفو",
     "notes": null,
     "work": "agafya"
@@ -8408,6 +9000,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "a1c5d30b0d6be6ac",
+    "english": "Vera",
+    "originalForm": "Вера",
+    "arabic": "فيرا",
+    "notes": null,
+    "work": "gone-astray"
+  },
+  {
     "id": "a1e28003093cb91f",
     "english": "Max Müller",
     "originalForm": null,
@@ -8429,7 +9029,7 @@
     "originalForm": null,
     "arabic": "الدوقة",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "a24e721fb3c6e160",
@@ -8538,7 +9138,7 @@
   {
     "id": "a466dbc91177a0dd",
     "english": "wood-spirit / water-spirit",
-    "originalForm": null,
+    "originalForm": "леший / водяной",
     "arabic": "عفريت الغابة / عفريت الماء",
     "notes": "leshy / vodyanoy",
     "work": "bezhin-meadow"
@@ -8554,7 +9154,7 @@
   {
     "id": "a4934f4cfa25b3e7",
     "english": "Empress Eugénie",
-    "originalForm": null,
+    "originalForm": "Евгения",
     "arabic": "الإمبراطورة أوجيني",
     "notes": null,
     "work": "the-kiss"
@@ -8578,7 +9178,7 @@
   {
     "id": "a5597b391de980ca",
     "english": "Kovaloff (Platon)",
-    "originalForm": null,
+    "originalForm": "Ковалёв (Платон)",
     "arabic": "كوفاليوف (بلاتون)",
     "notes": "\"committee-man\" = عضو اللجنة, calls himself \"Major\" = الرائد",
     "work": "the-nose"
@@ -8590,6 +9190,14 @@
     "arabic": "المخطوطات البناكوتية",
     "notes": null,
     "work": "the-shadow-out-of-time"
+  },
+  {
+    "id": "a5b321a699727264",
+    "english": "Ali",
+    "originalForm": "Али",
+    "arabic": "علي",
+    "notes": null,
+    "work": "the-coffee-house-of-surat"
   },
   {
     "id": "a60369d13e773a36",
@@ -8616,6 +9224,14 @@
     "work": "dracula"
   },
   {
+    "id": "a6228c5fb9824ae6",
+    "english": "Komarov",
+    "originalForm": "Комаров",
+    "arabic": "كوماروف",
+    "notes": null,
+    "work": "the-grasshopper"
+  },
+  {
     "id": "a67bd689c01ffa57",
     "english": "schooner / searchlight / coastguard",
     "originalForm": null,
@@ -8634,7 +9250,7 @@
   {
     "id": "a6948d249ef6f5f0",
     "english": "Christine Daaé",
-    "originalForm": null,
+    "originalForm": "Christine Daaé",
     "arabic": "كريستين دآيه",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -8662,6 +9278,14 @@
     "arabic": "أهوال مورو",
     "notes": "the pamphlet; the half-remembered \"Moreau Hollows\" = أغوار مورو",
     "work": "the-island-of-doctor-moreau"
+  },
+  {
+    "id": "a6ff33d8fb05cfad",
+    "english": "Laev",
+    "originalForm": "Лаев",
+    "arabic": "لايف",
+    "notes": null,
+    "work": "gone-astray"
   },
   {
     "id": "a71e655113b4a1cf",
@@ -8722,8 +9346,8 @@
   {
     "id": "a81c31e98d0a7b6e",
     "english": "Madame Tchektyriev",
-    "originalForm": null,
-    "arabic": "السيدة تشختيريف",
+    "originalForm": "Чехтарёва",
+    "arabic": "السيدة تشيختاريوفا",
     "notes": null,
     "work": "the-nose"
   },
@@ -8754,7 +9378,7 @@
   {
     "id": "a8bf3db41ede9331",
     "english": "Ascension Avenue / Isaac Bridge",
-    "originalForm": null,
+    "originalForm": "Вознесенский проспект / Исаакиевский мост",
     "arabic": "شارع الصعود / جسر إسحاق",
     "notes": null,
     "work": "the-nose"
@@ -8786,7 +9410,7 @@
   {
     "id": "a992d764dad297fd",
     "english": "Anna Sergeyevna (von Diderits)",
-    "originalForm": null,
+    "originalForm": "Анна Сергеевна (фон Дидериц)",
     "arabic": "آنّا سيرغييفنا (فون ديديريتس)",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -8810,7 +9434,7 @@
   {
     "id": "a9cd349d38f82dd9",
     "english": "the Evil One / the Devil",
-    "originalForm": null,
+    "originalForm": "нечистый / чёрт",
     "arabic": "الشرير / الشيطان",
     "notes": null,
     "work": "how-much-land-does-a-man-need"
@@ -8858,7 +9482,7 @@
   {
     "id": "aa70278663530565",
     "english": "Sourin",
-    "originalForm": null,
+    "originalForm": "Сурин",
     "arabic": "سورين",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -8902,6 +9526,14 @@
     "arabic": "مارشال أندروز / سيمز",
     "notes": "Disinterment (the narrator is unnamed)",
     "work": null
+  },
+  {
+    "id": "aae76265350c82cc",
+    "english": "Melkin",
+    "originalForm": "Мелкин",
+    "arabic": "ميلكين",
+    "notes": null,
+    "work": "a-transgression"
   },
   {
     "id": "ab4d39046df1f2c1",
@@ -8960,9 +9592,17 @@
     "work": "the-nameless-city"
   },
   {
+    "id": "ac7ef6e7712a3ef1",
+    "english": "Mikhaila",
+    "originalForm": "Михайла",
+    "arabic": "ميخائيل",
+    "notes": null,
+    "work": "what-men-live-by"
+  },
+  {
     "id": "ac8bebb30e5df87e",
     "english": "Merzlyakov",
-    "originalForm": null,
+    "originalForm": "Мерзляков",
     "arabic": "ميرزلياكوف",
     "notes": null,
     "work": "the-kiss"
@@ -9034,7 +9674,7 @@
   {
     "id": "add3d69576f400ed",
     "english": "Osip Stepanitch Dymov",
-    "originalForm": null,
+    "originalForm": "Осип Степаныч Дымов",
     "arabic": "أوسيب ستيبانيتش ديموف",
     "notes": "doctor",
     "work": "the-grasshopper"
@@ -9162,7 +9802,7 @@
   {
     "id": "b02514be752e2ad6",
     "english": "Vanka (Ivan) Zhukov",
-    "originalForm": null,
+    "originalForm": "Ванька (Иван) Жуков",
     "arabic": "فانكا (إيفان) جوكوف",
     "notes": null,
     "work": "vanka"
@@ -9170,7 +9810,7 @@
   {
     "id": "b03c85b19a165e38",
     "english": "Zemstvo",
-    "originalForm": null,
+    "originalForm": "земство",
     "arabic": "الزيمستفو",
     "notes": "council; kept transliterated as elsewhere",
     "work": "the-schoolmistress"
@@ -9186,7 +9826,7 @@
   {
     "id": "b05609ed219e49b8",
     "english": "titular councillor",
-    "originalForm": null,
+    "originalForm": "титулярный советник",
     "arabic": "مستشار فخري",
     "notes": "rank; \"state-councillor\" = مستشار الدولة",
     "work": "the-overcoat"
@@ -9194,7 +9834,7 @@
   {
     "id": "b0618bbcab6bf040",
     "english": "Ivan Semyonovitch Akinfov",
-    "originalForm": null,
+    "originalForm": "Иван Семёнович Акинфов",
     "arabic": "إيفان سيميونوفيتش أكينفوف",
     "notes": "watchman",
     "work": "a-malefactor"
@@ -9242,7 +9882,7 @@
   {
     "id": "b14a45f89eb5c5d6",
     "english": "Raoul de Chagny, Vicomte",
-    "originalForm": null,
+    "originalForm": "Raoul de Chagny, vicomte",
     "arabic": "راؤول دو شانيي، الفيكونت",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -9269,7 +9909,7 @@
     "originalForm": null,
     "arabic": "إلسي، ليسي، تيلي",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "b170679d561aa897",
@@ -9344,6 +9984,14 @@
     "work": "vikram-and-the-vampire"
   },
   {
+    "id": "b1fd32aca1405952",
+    "english": "Pavel Ivanych",
+    "originalForm": "Павел Иваныч",
+    "arabic": "بافل إيفانيتش",
+    "notes": null,
+    "work": "gusev"
+  },
+  {
     "id": "b1fed6a83ebb837b",
     "english": "Miskatonic Valley",
     "originalForm": null,
@@ -9416,6 +10064,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "b2d2058e6faf0e28",
+    "english": "Nelly",
+    "originalForm": "Нелли",
+    "arabic": "نيلي",
+    "notes": null,
+    "work": "the-looking-glass"
+  },
+  {
     "id": "b2ee8dd4f6250660",
     "english": "Count Carlsfeld / Grand Duke Charles",
     "originalForm": null,
@@ -9426,7 +10082,7 @@
   {
     "id": "b300c2abc0e71550",
     "english": "Pirogov / Pasteur / Koch",
-    "originalForm": null,
+    "originalForm": "Пирогов / Пастер / Кох",
     "arabic": "بيروغوف / باستور / كوخ",
     "notes": null,
     "work": "ward-no-6"
@@ -9464,6 +10120,14 @@
     "work": null
   },
   {
+    "id": "b40969dbb5c3ee78",
+    "english": "Marya Petrovna",
+    "originalForm": "Марья Петровна",
+    "arabic": "ماريا بتروفنا",
+    "notes": null,
+    "work": "a-peculiar-man"
+  },
+  {
     "id": "b41ea6dedf28365d",
     "english": "Theseus",
     "originalForm": null,
@@ -9490,7 +10154,7 @@
   {
     "id": "b46721c6cf9930b3",
     "english": "Ward No. 6",
-    "originalForm": null,
+    "originalForm": "Палата № 6",
     "arabic": "العنبر رقم ٦",
     "notes": "the lodge for the insane; \"lodge\" = الجناح",
     "work": "ward-no-6"
@@ -9544,10 +10208,18 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "b53b2901098e4acd",
+    "english": "Semyon",
+    "originalForm": "Семён",
+    "arabic": "سيميون",
+    "notes": null,
+    "work": "what-men-live-by"
+  },
+  {
     "id": "b53ef8653ced7220",
     "english": "Anisya",
-    "originalForm": null,
-    "arabic": "أنيسيا",
+    "originalForm": "Аниська",
+    "arabic": "أنيسكا",
     "notes": "daughter",
     "work": "misery"
   },
@@ -9586,10 +10258,18 @@
   {
     "id": "b5eae67f665ce470",
     "english": "Lizaveta Ivanovna / Lizanka",
-    "originalForm": null,
+    "originalForm": "Лизавета Ивановна / Лизанька",
     "arabic": "ليزافيتا إيفانوفنا / ليزانكا",
     "notes": "the Countess's ward and companion",
     "work": "the-queen-of-spades"
+  },
+  {
+    "id": "b5eb1ad5ccd4f815",
+    "english": "Trezor",
+    "originalForm": "Трезор",
+    "arabic": "تريزور",
+    "notes": null,
+    "work": "diary-of-a-madman"
   },
   {
     "id": "b5ec6e758eb26da2",
@@ -9602,7 +10282,7 @@
   {
     "id": "b6028ea451fb49be",
     "english": "Olga Ivanovna",
-    "originalForm": null,
+    "originalForm": "Ольга Ивановна",
     "arabic": "أولغا إيفانوفنا",
     "notes": null,
     "work": "the-grasshopper"
@@ -9622,6 +10302,22 @@
     "arabic": "الإرينيّات / الأومينيدات",
     "notes": null,
     "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "b66664e95fcc55e9",
+    "english": "Sasha",
+    "originalForm": "Саша",
+    "arabic": "ساشا",
+    "notes": null,
+    "work": "a-country-cottage"
+  },
+  {
+    "id": "b6aa4070654a74a4",
+    "english": "Matryona",
+    "originalForm": "Матрёна",
+    "arabic": "ماتريونا",
+    "notes": null,
+    "work": "white-nights"
   },
   {
     "id": "b6c5e7109e007660",
@@ -9650,10 +10346,18 @@
   {
     "id": "b6f907f9c251898e",
     "english": "Poprishchin (Axanti / Aksenty Ivanovitch)",
-    "originalForm": null,
+    "originalForm": "Аксентий Иванович Поприщин",
     "arabic": "أكسنتي إيفانوفيتش بوبريشتشين",
     "notes": "titular councillor = مستشار شرفي",
     "work": "diary-of-a-madman"
+  },
+  {
+    "id": "b74722af52e57d78",
+    "english": "Peplov",
+    "originalForm": "Пеплов",
+    "arabic": "بيبلوف",
+    "notes": null,
+    "work": "a-blunder"
   },
   {
     "id": "b769d20d61864319",
@@ -9662,6 +10366,14 @@
     "arabic": "زكوبا / ياديث / الدول / نهينغ / بوو",
     "notes": null,
     "work": "through-the-gates-of-the-silver-key"
+  },
+  {
+    "id": "b76c5d51212bf1eb",
+    "english": "Marfa",
+    "originalForm": "Марфа",
+    "arabic": "مارفا",
+    "notes": null,
+    "work": "a-slander"
   },
   {
     "id": "b7a3bf8b9f2a7668",
@@ -9678,6 +10390,14 @@
     "arabic": "بلوتوس",
     "notes": "god of wealth",
     "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "b7aa8d91c8ca29d5",
+    "english": "Lukich",
+    "originalForm": "Лукич",
+    "arabic": "لوكيتش",
+    "notes": null,
+    "work": "the-looking-glass"
   },
   {
     "id": "b7c479b258db53dc",
@@ -9698,7 +10418,7 @@
   {
     "id": "b87fc55a025c9d9a",
     "english": "Ivan Dmitritch",
-    "originalForm": null,
+    "originalForm": "Иван Дмитрич",
     "arabic": "إيفان ديمتريتش",
     "notes": null,
     "work": "the-lottery-ticket"
@@ -9706,7 +10426,7 @@
   {
     "id": "b88ec6ffac628323",
     "english": "Firmin Richard, Armand Moncharmin",
-    "originalForm": null,
+    "originalForm": "Firmin Richard, Armand Moncharmin",
     "arabic": "فيرمان ريشار، أرمان مونشارمان",
     "notes": "the new managers",
     "work": "the-phantom-of-the-opera"
@@ -9744,12 +10464,36 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "b95619b2eb516545",
+    "english": "Ukhov",
+    "originalForm": "Ухов",
+    "arabic": "أوخوف",
+    "notes": null,
+    "work": "a-work-of-art"
+  },
+  {
+    "id": "b982a661e50ccb23",
+    "english": "Nadya",
+    "originalForm": "Надя",
+    "arabic": "ناديا",
+    "notes": null,
+    "work": "after-the-theatre"
+  },
+  {
     "id": "b9e2996b4991ce1c",
     "english": "Midianites",
     "originalForm": null,
     "arabic": "المديانيون",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "b9e618c222f174bd",
+    "english": "Aristarkh",
+    "originalForm": "Аристарх",
+    "arabic": "أريستارخ",
+    "notes": null,
+    "work": "malingerers"
   },
   {
     "id": "b9f7a29897740491",
@@ -9770,7 +10514,7 @@
   {
     "id": "ba3aa759dec171ec",
     "english": "Richelieu / Duke of Orleans",
-    "originalForm": null,
+    "originalForm": "Ришелье / герцог Орлеанский",
     "arabic": "ريشيليو / دوق أورليان",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -9782,6 +10526,14 @@
     "arabic": "غوستاف يوهانسن",
     "notes": null,
     "work": null
+  },
+  {
+    "id": "babcb57bfcf747e8",
+    "english": "Masha",
+    "originalForm": "Маша",
+    "arabic": "ماشا",
+    "notes": null,
+    "work": "a-tragic-actor"
   },
   {
     "id": "bba2890dd310239f",
@@ -9848,6 +10600,14 @@
     "work": "beyond-the-wall-of-sleep"
   },
   {
+    "id": "bd089dcf78927a49",
+    "english": "Pavel Konstantinych",
+    "originalForm": "Павел Константиныч",
+    "arabic": "بافل كونستانتينيتش",
+    "notes": null,
+    "work": "about-love"
+  },
+  {
     "id": "bd0e1b7de1daabca",
     "english": "fellahin",
     "originalForm": null,
@@ -9870,6 +10630,14 @@
     "arabic": "السيد إيزاكس",
     "notes": "the theatre manager; the text calls him \"the Jew\". Chapter notes (ch. 5 to 8 files) say plainly that Wilde's portrayal is a prejudiced one",
     "work": "dorian-gray"
+  },
+  {
+    "id": "bd9a56c1f8c03d51",
+    "english": "Sofya",
+    "originalForm": "Софья",
+    "arabic": "صوفيا",
+    "notes": null,
+    "work": "about-love"
   },
   {
     "id": "bde9a06a41de8f21",
@@ -9936,6 +10704,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "be79fe4fd95f98ac",
+    "english": "Trifon",
+    "originalForm": "Трифон",
+    "arabic": "تريفون",
+    "notes": null,
+    "work": "the-marshals-widow"
+  },
+  {
     "id": "beabbc0db81a26dc",
     "english": "Nemean lion",
     "originalForm": null,
@@ -9962,7 +10738,7 @@
   {
     "id": "bf43da0335827811",
     "english": "Moscow / Petersburg / S----",
-    "originalForm": null,
+    "originalForm": "Москва / Петербург / С.",
     "arabic": "موسكو / بطرسبرغ / «س...»",
     "notes": null,
     "work": "the-lady-with-the-dog"
@@ -9970,7 +10746,7 @@
   {
     "id": "bf4d5dcba9ef967f",
     "english": "Volga / Samara",
-    "originalForm": null,
+    "originalForm": "Волга / Самара",
     "arabic": "الفولغا / سامارا",
     "notes": null,
     "work": "how-much-land-does-a-man-need"
@@ -10026,7 +10802,7 @@
   {
     "id": "c0df030a87239dba",
     "english": "Pahom",
-    "originalForm": null,
+    "originalForm": "Пахом",
     "arabic": "باخوم",
     "notes": "peasant",
     "work": "how-much-land-does-a-man-need"
@@ -10034,7 +10810,7 @@
   {
     "id": "c112c5b7e9c375a9",
     "english": "Savva Stukatch (Savka)",
-    "originalForm": null,
+    "originalForm": "Савва Стукач (Савка)",
     "arabic": "سافا ستوكاتش (سافكا)",
     "notes": "watchman",
     "work": "agafya"
@@ -10088,6 +10864,14 @@
     "work": null
   },
   {
+    "id": "c20cdd88a5d468dc",
+    "english": "Kiryakov",
+    "originalForm": "Кирьяков",
+    "arabic": "كيرياكوف",
+    "notes": null,
+    "work": "a-peculiar-man"
+  },
+  {
     "id": "c23b31b9a46c7569",
     "english": "Atlantis",
     "originalForm": null,
@@ -10130,7 +10914,7 @@
   {
     "id": "c32eda6a1293c534",
     "english": "Volodya (Vladimir Ivanovitch)",
-    "originalForm": null,
+    "originalForm": "Володя",
     "arabic": "فولوديا (فلاديمير إيفانوفيتش)",
     "notes": "son",
     "work": "the-death-of-ivan-ilyich"
@@ -10184,12 +10968,28 @@
     "work": "dorian-gray"
   },
   {
+    "id": "c49a6e3934448c80",
+    "english": "Rosalia Karlovna",
+    "originalForm": "Розалия Карловна",
+    "arabic": "روزاليا كارلوفنا",
+    "notes": null,
+    "work": "nerves"
+  },
+  {
     "id": "c49b0249dd4719c0",
     "english": "Walpurgis-Eve",
     "originalForm": null,
     "arabic": "ليلة والبورغيس",
     "notes": null,
     "work": "the-diary-of-alonzo-typer"
+  },
+  {
+    "id": "c49e6d658ea739e6",
+    "english": "Yakov (Bronza)",
+    "originalForm": "Яков (Бронза)",
+    "arabic": "ياكوف (برونزا)",
+    "notes": null,
+    "work": "rothschilds-fiddle"
   },
   {
     "id": "c4b6031f933fad79",
@@ -10218,7 +11018,7 @@
   {
     "id": "c5107ce2e6c955f2",
     "english": "Punjab lasso",
-    "originalForm": null,
+    "originalForm": "lasso du Pendjab",
     "arabic": "حبل البنجاب",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -10234,7 +11034,7 @@
   {
     "id": "c52964a506a45e71",
     "english": "verst / sazheen / desyatin",
-    "originalForm": null,
+    "originalForm": "верста / сажень / десятина",
     "arabic": "فرست / ساجين / ديسياتين",
     "notes": null,
     "work": "master-and-man"
@@ -10360,6 +11160,14 @@
     "work": "the-turn-of-the-screw"
   },
   {
+    "id": "c7f93ac0d1c93e97",
+    "english": "Krasnukhin",
+    "originalForm": "Краснухин",
+    "arabic": "كراسنوخين",
+    "notes": null,
+    "work": "hush"
+  },
+  {
     "id": "c8692e402fd94168",
     "english": "Venus (Aphrodite)",
     "originalForm": null,
@@ -10400,9 +11208,17 @@
     "work": "dracula"
   },
   {
+    "id": "c8d217545ec97ed8",
+    "english": "Akim",
+    "originalForm": "Аким",
+    "arabic": "أكيم",
+    "notes": null,
+    "work": "minds-in-ferment"
+  },
+  {
     "id": "c8dc3a9ac55e7865",
     "english": "Tchikeldyeev",
-    "originalForm": null,
+    "originalForm": "Чикельдеев",
     "arabic": "تشيكيلدييف",
     "notes": "telegraph clerk",
     "work": "the-grasshopper"
@@ -10418,7 +11234,7 @@
   {
     "id": "c925cc106de4c9bd",
     "english": "Count Sergey Paylovitch",
-    "originalForm": null,
+    "originalForm": "граф Сергей Павлович",
     "arabic": "الكونت سيرغي بافلوفيتش",
     "notes": null,
     "work": "the-huntsman"
@@ -10450,7 +11266,7 @@
   {
     "id": "c99877bdddf3b278",
     "english": "Pelagea",
-    "originalForm": null,
+    "originalForm": "Пелагея",
     "arabic": "بيلاغيا",
     "notes": "his wife",
     "work": "the-huntsman"
@@ -10488,6 +11304,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "c9f313c670ae53f9",
+    "english": "Marfa",
+    "originalForm": "Марфа",
+    "arabic": "مارفا",
+    "notes": null,
+    "work": "rothschilds-fiddle"
+  },
+  {
     "id": "ca08703bca80ad9e",
     "english": "Dinah",
     "originalForm": null,
@@ -10504,9 +11328,17 @@
     "work": "the-unnamable"
   },
   {
+    "id": "ca504b7f690b9eb5",
+    "english": "Makarushka",
+    "originalForm": "Макарушка",
+    "arabic": "ماكاروشكا",
+    "notes": null,
+    "work": "at-the-barbers"
+  },
+  {
     "id": "ca5464c336604b9c",
     "english": "Liza / Lizanka",
-    "originalForm": null,
+    "originalForm": "Лиза",
     "arabic": "ليزا / ليزانكا",
     "notes": "daughter",
     "work": "the-death-of-ivan-ilyich"
@@ -10514,7 +11346,7 @@
   {
     "id": "ca646645b03d49bc",
     "english": "Pyotr Ivanovitch",
-    "originalForm": null,
+    "originalForm": "Пётр Иванович",
     "arabic": "بيوتر إيفانوفيتش",
     "notes": "colleague; the footman Pyotr = بيوتر",
     "work": "the-death-of-ivan-ilyich"
@@ -10544,12 +11376,20 @@
     "work": "out-of-the-aeons"
   },
   {
+    "id": "cb4aca26f33e6213",
+    "english": "Burkin",
+    "originalForm": "Буркин",
+    "arabic": "بوركين",
+    "notes": null,
+    "work": "the-man-in-a-case"
+  },
+  {
     "id": "cb4e9bcb02ab492a",
     "english": "Mad Hatter / Hatter",
     "originalForm": null,
     "arabic": "صانع القبعات",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "cb528f3c2c8f5138",
@@ -10568,6 +11408,14 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "cbab66874ae7d693",
+    "english": "Somov",
+    "originalForm": "Сомов",
+    "arabic": "سوموف",
+    "notes": null,
+    "work": "a-pink-stocking"
+  },
+  {
     "id": "cbb6d2d855d8390b",
     "english": "Atys",
     "originalForm": null,
@@ -10578,7 +11426,7 @@
   {
     "id": "cbbe452ff84ac44d",
     "english": "Ivan Velikopolsky",
-    "originalForm": null,
+    "originalForm": "Иван Великопольский",
     "arabic": "إيفان فيليكوبولسكي",
     "notes": null,
     "work": "the-student"
@@ -10632,6 +11480,14 @@
     "work": "dorian-gray"
   },
   {
+    "id": "ccb57e95ca1cf49d",
+    "english": "Uzelkov",
+    "originalForm": "Узелков",
+    "arabic": "أوزيلكوف",
+    "notes": null,
+    "work": "old-age"
+  },
+  {
     "id": "ccd5dbc42b90c838",
     "english": "\"Maw and Meggins\"",
     "originalForm": null,
@@ -10658,10 +11514,18 @@
   {
     "id": "cd53303c614ea809",
     "english": "Anton Chekhov",
-    "originalForm": null,
+    "originalForm": "Антон Чехов",
     "arabic": "أنطون تشيخوف",
     "notes": "author",
     "work": "the-lady-with-the-dog"
+  },
+  {
+    "id": "cd8649c37f892704",
+    "english": "Erast Ivanych",
+    "originalForm": "Эраст Иваныч",
+    "arabic": "إيراست إيفانيتش",
+    "notes": null,
+    "work": "at-the-barbers"
   },
   {
     "id": "cd8ae1f84bce9967",
@@ -10690,7 +11554,7 @@
   {
     "id": "ce03db0751fe8f16",
     "english": "Gavrila / Yermil / Trofimitch / Ulyana / Akim / Akulina / Vasya / Feklista",
-    "originalForm": null,
+    "originalForm": "Гаврила / Ермил / Трофимыч / Ульяна / Аким / Акулина / Вася / Феклиста",
     "arabic": "غافريلا / يرميل / تروفيمتش / أوليانا / أكيم / أكولينا / فاسيا / فيكليستا",
     "notes": null,
     "work": "bezhin-meadow"
@@ -10698,7 +11562,7 @@
   {
     "id": "ce0c59bad2707475",
     "english": "shikhan",
-    "originalForm": null,
+    "originalForm": "Шихан",
     "arabic": "شيخان",
     "notes": "Bashkir word for the hillock",
     "work": "how-much-land-does-a-man-need"
@@ -10714,7 +11578,7 @@
   {
     "id": "ce1f5fcc1e4cb139",
     "english": "Petrushka",
-    "originalForm": null,
+    "originalForm": "Петрушка",
     "arabic": "بتروشكا",
     "notes": null,
     "work": "master-and-man"
@@ -10722,7 +11586,7 @@
   {
     "id": "ce5e894e1f796f45",
     "english": "Karamyshevo / Molchanovka",
-    "originalForm": null,
+    "originalForm": "Карамышево / Молчановка",
     "arabic": "كاراميشيفو / مولتشانوفكا",
     "notes": null,
     "work": "master-and-man"
@@ -10752,6 +11616,14 @@
     "work": "medusas-coil"
   },
   {
+    "id": "cf99d43b718d402d",
+    "english": "Vanka",
+    "originalForm": "Ванька",
+    "arabic": "فانكا",
+    "notes": null,
+    "work": "gusev"
+  },
+  {
     "id": "cfd02004bf01697b",
     "english": "Abdul Alhazred",
     "originalForm": null,
@@ -10766,6 +11638,14 @@
     "arabic": "كشاتريا، فايشيا، شودرا",
     "notes": null,
     "work": "vikram-and-the-vampire"
+  },
+  {
+    "id": "d018056b5192a127",
+    "english": "Nashatyrin",
+    "originalForm": "Нашатырин",
+    "arabic": "ناشاتيرين",
+    "notes": null,
+    "work": "in-an-hotel"
   },
   {
     "id": "d03a7984c2fd07e6",
@@ -10896,6 +11776,14 @@
     "work": null
   },
   {
+    "id": "d33dfc959631bb7c",
+    "english": "Voldyrev",
+    "originalForm": "Волдырев",
+    "arabic": "فولديريف",
+    "notes": null,
+    "work": "an-inquiry"
+  },
+  {
     "id": "d34d778dc46efe64",
     "english": "scorpion / grasshopper",
     "originalForm": null,
@@ -10914,7 +11802,7 @@
   {
     "id": "d3b3eda53c359876",
     "english": "Mavra / Briska",
-    "originalForm": null,
+    "originalForm": "Мавра / Брыска",
     "arabic": "مافرا / بريسكا",
     "notes": "cook / cat",
     "work": "the-darling"
@@ -10946,7 +11834,7 @@
   {
     "id": "d459e145286f1f0a",
     "english": "Peter Schlemihl",
-    "originalForm": null,
+    "originalForm": "Peter Schlemihl",
     "arabic": "بيتر شليميل",
     "notes": null,
     "work": "andersens-fairy-tales"
@@ -10994,7 +11882,7 @@
   {
     "id": "d512303c0cd3a0ea",
     "english": "The Crosses (Kresty)",
-    "originalForm": null,
+    "originalForm": "Кресты",
     "arabic": "الصلبان",
     "notes": "Vasili's village",
     "work": "master-and-man"
@@ -11024,6 +11912,14 @@
     "work": "andersens-fairy-tales"
   },
   {
+    "id": "d554668ecf88c087",
+    "english": "Pelageya",
+    "originalForm": "Пелагея",
+    "arabic": "بيلاغيا",
+    "notes": null,
+    "work": "gooseberries"
+  },
+  {
     "id": "d5afc6e243fe5b19",
     "english": "Anchises",
     "originalForm": null,
@@ -11034,7 +11930,7 @@
   {
     "id": "d5b9c82e23f1f87b",
     "english": "Nikita / Moiseika / Daryushka",
-    "originalForm": null,
+    "originalForm": "Никита / Мойсейка / Дарьюшка",
     "arabic": "نيكيتا / مويسيكا / داريوشكا",
     "notes": "porter / the Jewish patient / the doctor's cook",
     "work": "ward-no-6"
@@ -11074,7 +11970,7 @@
   {
     "id": "d6dbf39926c0bad2",
     "english": "Kukin / Ivan Petrovitch (\"Vanitchka\", \"Vanka\")",
-    "originalForm": null,
+    "originalForm": "Кукин / Иван Петрович («Ваничка», «Ванька»)",
     "arabic": "كوكين / إيفان بتروفيتش («فانيتشكا»، «فانكا»)",
     "notes": "theatre manager",
     "work": "the-darling"
@@ -11146,7 +12042,7 @@
   {
     "id": "d81a4bccba4b2ff8",
     "english": "Vasili Andreevich Brekhunov",
-    "originalForm": null,
+    "originalForm": "Василий Андреич Брехунов",
     "arabic": "فاسيلي أندريفيتش بريخونوف",
     "notes": "merchant; also أندريفيتش",
     "work": "master-and-man"
@@ -11176,6 +12072,14 @@
     "work": null
   },
   {
+    "id": "d9961948c77aa8d5",
+    "english": "Gryabov",
+    "originalForm": "Грябов",
+    "arabic": "غريابوف",
+    "notes": null,
+    "work": "a-daughter-of-albion"
+  },
+  {
     "id": "d9b5de5d0a1ed312",
     "english": "Lethal Chamber",
     "originalForm": null,
@@ -11186,7 +12090,7 @@
   {
     "id": "d9b9a568dd251d47",
     "english": "Vyborgskaya; Police Bridge",
-    "originalForm": null,
+    "originalForm": "Выборгская; Полицейский мост",
     "arabic": "فيبورغسكايا؛ جسر الشرطة",
     "notes": null,
     "work": "misery"
@@ -11202,7 +12106,7 @@
   {
     "id": "da2fd018ca2bb42c",
     "english": "the Persian, daroga, Darius",
-    "originalForm": null,
+    "originalForm": "le Persan, daroga, Darius",
     "arabic": "الفارسي، الدروغا، داريوس",
     "notes": "daroga = chief of police (author's footnote)",
     "work": "the-phantom-of-the-opera"
@@ -11210,7 +12114,7 @@
   {
     "id": "da35404437ff201f",
     "english": "Nikolai Gogol",
-    "originalForm": null,
+    "originalForm": "Николай Гоголь",
     "arabic": "نيقولاي غوغول",
     "notes": "author",
     "work": "the-overcoat"
@@ -11221,7 +12125,7 @@
     "originalForm": null,
     "arabic": "سمك اللمّاع",
     "notes": "invented so that \"does the boots and shoes\" (تلمّع) keeps its pun",
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "daa81bcfa9fe8b1d",
@@ -11250,7 +12154,7 @@
   {
     "id": "db367352da9a3c0c",
     "english": "Afanasy",
-    "originalForm": null,
+    "originalForm": "Афанасий",
     "arabic": "أفاناسي",
     "notes": "apprentice",
     "work": "sleepy"
@@ -11258,7 +12162,7 @@
   {
     "id": "db4be5c13937534d",
     "english": "Nevski Prospect",
-    "originalForm": null,
+    "originalForm": "Невский проспект",
     "arabic": "شارع نيفسكي",
     "notes": null,
     "work": "the-overcoat"
@@ -11294,6 +12198,14 @@
     "arabic": "هاثيغ-كلا",
     "notes": null,
     "work": "the-other-gods"
+  },
+  {
+    "id": "dbbd206ae801bcbc",
+    "english": "Olga",
+    "originalForm": "Ольга",
+    "arabic": "أولغا",
+    "notes": null,
+    "work": "the-beggar"
   },
   {
     "id": "dbc501e915b8cabd",
@@ -11362,7 +12274,7 @@
   {
     "id": "dd017ec8fbd95e71",
     "english": "Ivan Turgenev",
-    "originalForm": null,
+    "originalForm": "Иван Тургенев",
     "arabic": "إيفان تورغينيف",
     "notes": "author",
     "work": "bezhin-meadow"
@@ -11410,7 +12322,7 @@
   {
     "id": "de0177934618f1c7",
     "english": "sledge",
-    "originalForm": null,
+    "originalForm": "сани",
     "arabic": "مزلجة",
     "notes": null,
     "work": "misery"
@@ -11498,7 +12410,7 @@
   {
     "id": "df99e44cfa43bf67",
     "english": "Isay",
-    "originalForm": null,
+    "originalForm": "Исай",
     "arabic": "إيساي",
     "notes": "horse-thief",
     "work": "master-and-man"
@@ -11522,7 +12434,7 @@
   {
     "id": "e05effa25b00cef1",
     "english": "Pitchugin",
-    "originalForm": null,
+    "originalForm": "Пичугин",
     "arabic": "بيتشوغين",
     "notes": "timber-yard owner",
     "work": "a-chameleon"
@@ -11645,7 +12557,7 @@
     "originalForm": null,
     "arabic": "الدلفين / الدليل",
     "notes": "pun re-made",
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "e333369245874e6c",
@@ -11686,6 +12598,14 @@
     "arabic": "«الفينت»",
     "notes": "Russian vint; glossed once as a card game; whist = الويست",
     "work": "the-death-of-ivan-ilyich"
+  },
+  {
+    "id": "e422a0dc83de4246",
+    "english": "Zamukhrishin",
+    "originalForm": "Замухришин",
+    "arabic": "زاموخريشين",
+    "notes": null,
+    "work": "malingerers"
   },
   {
     "id": "e42c84787273b702",
@@ -11786,10 +12706,18 @@
   {
     "id": "e5991273b0f9e6ad",
     "english": "state-councillor / Privy Councillor",
-    "originalForm": null,
+    "originalForm": "коллежский асессор / тайный советник",
     "arabic": "مستشار دولة / مستشار سرّي",
     "notes": "the nose's rank",
     "work": "the-nose"
+  },
+  {
+    "id": "e599c8a645cad7e3",
+    "english": "Ivan Ivanych",
+    "originalForm": "Иван Иваныч",
+    "arabic": "إيفان إيفانيتش",
+    "notes": null,
+    "work": "gooseberries"
   },
   {
     "id": "e59f8d784b7ff5f1",
@@ -11824,12 +12752,36 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "e60e962123f198c0",
+    "english": "Muhammad",
+    "originalForm": "Магомет",
+    "arabic": "محمد",
+    "notes": null,
+    "work": "the-coffee-house-of-surat"
+  },
+  {
+    "id": "e67ce442a007afec",
+    "english": "Pelageya",
+    "originalForm": "Пелагея",
+    "arabic": "بيلاغيا",
+    "notes": null,
+    "work": "a-trifle-from-life"
+  },
+  {
     "id": "e689d3d23754d32a",
     "english": "Magpie, Canary, Crab",
     "originalForm": null,
     "arabic": "العقعق، الكناري، السرطان",
     "notes": null,
     "work": "alices-adventures-in-wonderland"
+  },
+  {
+    "id": "e6a2c9c4276cd29b",
+    "english": "Nikolay",
+    "originalForm": "Николай",
+    "arabic": "نيقولاي",
+    "notes": null,
+    "work": "a-happy-ending"
   },
   {
     "id": "e6c4b2c7e1755b7f",
@@ -11858,7 +12810,7 @@
   {
     "id": "e7c2f9877c83d3f6",
     "english": "Dimitri (wife's phonetic spelling)",
-    "originalForm": null,
+    "originalForm": "Дмитрий (Димитрий)",
     "arabic": "ديميتري",
     "notes": "the wife's pet \"intellectual\" form",
     "work": "the-lady-with-the-dog"
@@ -11870,6 +12822,22 @@
     "arabic": "الدبران / الهيادس",
     "notes": null,
     "work": "dorian-gray"
+  },
+  {
+    "id": "e84d4880f52522bc",
+    "english": "Varenka",
+    "originalForm": "Варенька",
+    "arabic": "فارينكا",
+    "notes": null,
+    "work": "the-man-in-a-case"
+  },
+  {
+    "id": "e855a38f8c4c51e8",
+    "english": "Skvortsov",
+    "originalForm": "Скворцов",
+    "arabic": "سكفورتسوف",
+    "notes": null,
+    "work": "the-beggar"
   },
   {
     "id": "e88a501617e99b75",
@@ -11962,7 +12930,7 @@
   {
     "id": "e964e5afacb378e6",
     "english": "Isprawnik",
-    "originalForm": null,
+    "originalForm": "исправник",
     "arabic": "إسبرافنيك (مأمور شرطة ريفي)",
     "notes": null,
     "work": "the-overcoat"
@@ -12058,7 +13026,7 @@
   {
     "id": "eb4e20cd988883f4",
     "english": "Nikita (Stepanych)",
-    "originalForm": null,
+    "originalForm": "Никита (Степаныч)",
     "arabic": "نيكيتا (ستيبانيتش)",
     "notes": "labourer",
     "work": "master-and-man"
@@ -12066,7 +13034,7 @@
   {
     "id": "eb4e4c0642e9af52",
     "english": "Zhivarev",
-    "originalForm": null,
+    "originalForm": "Живарев",
     "arabic": "جيفاريف",
     "notes": "the family he guards",
     "work": "vanka"
@@ -12122,7 +13090,7 @@
   {
     "id": "ec390da87a480a37",
     "english": "Olenka (Olga Semyonovna Plemyanniakov)",
-    "originalForm": null,
+    "originalForm": "Оленька (Ольга Семёновна Племянникова)",
     "arabic": "أولينكا (أولغا سيميونوفنا بليمانيكوف)",
     "notes": "\"the darling\" = «الحبيبة», exclamation «يا حبيبتي!»",
     "work": "the-darling"
@@ -12202,7 +13170,7 @@
   {
     "id": "ee236a3e01829110",
     "english": "Tchern / Tula",
-    "originalForm": null,
+    "originalForm": "Чернь / Тула",
     "arabic": "تشيرن / تولا",
     "notes": null,
     "work": "bezhin-meadow"
@@ -12224,6 +13192,14 @@
     "work": "frankenstein"
   },
   {
+    "id": "eef4d053fe8ede7a",
+    "english": "Polzukhin",
+    "originalForm": "Ползухин",
+    "arabic": "بولزوخين",
+    "notes": null,
+    "work": "ladies"
+  },
+  {
     "id": "ef1e271bbdef2c67",
     "english": "landgrave",
     "originalForm": null,
@@ -12234,7 +13210,7 @@
   {
     "id": "ef394d34507c1082",
     "english": "\"The Geisha\"",
-    "originalForm": null,
+    "originalForm": "«Гейша»",
     "arabic": "«الغيشا»",
     "notes": "operetta",
     "work": "the-lady-with-the-dog"
@@ -12258,8 +13234,8 @@
   {
     "id": "ef5b891127d204e1",
     "english": "Mawra",
-    "originalForm": null,
-    "arabic": "ماورا",
+    "originalForm": "Мавра",
+    "arabic": "مافرا",
     "notes": "servant, a Finnish woman",
     "work": "diary-of-a-madman"
   },
@@ -12298,7 +13274,7 @@
   {
     "id": "efcf0aa6160cdc8e",
     "english": "St Petersburg",
-    "originalForm": null,
+    "originalForm": "Петербург",
     "arabic": "سان بطرسبرغ",
     "notes": null,
     "work": "the-overcoat"
@@ -12317,7 +13293,15 @@
     "originalForm": null,
     "arabic": "الجُرَد",
     "notes": null,
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
+  },
+  {
+    "id": "f01338b68bd1e688",
+    "english": "Alyokhin",
+    "originalForm": "Алёхин",
+    "arabic": "أليوخين",
+    "notes": null,
+    "work": "about-love"
   },
   {
     "id": "f01f7cdab3ec9361",
@@ -12362,7 +13346,7 @@
   {
     "id": "f0b5c48e5b1639b9",
     "english": "Carlotta, Sorelli, Jammes, Meg Giry, Mme Giry",
-    "originalForm": null,
+    "originalForm": "Carlotta, Sorelli, Jammes, Meg Giry, la mère Giry",
     "arabic": "كارلوتا، سوريلي، جامّ، ميغ جيري، السيدة جيري",
     "notes": null,
     "work": "the-phantom-of-the-opera"
@@ -12390,6 +13374,14 @@
     "arabic": "الآلهة الأخرى",
     "notes": null,
     "work": "the-other-gods"
+  },
+  {
+    "id": "f11707c712bac233",
+    "english": "Shapkin",
+    "originalForm": "Шапкин",
+    "arabic": "شابكين",
+    "notes": null,
+    "work": "old-age"
   },
   {
     "id": "f13c9c3b28420dfb",
@@ -12426,7 +13418,7 @@
   {
     "id": "f19694da54591b7d",
     "english": "rouble",
-    "originalForm": null,
+    "originalForm": "рубль",
     "arabic": "روبل",
     "notes": null,
     "work": "how-much-land-does-a-man-need"
@@ -12442,7 +13434,7 @@
   {
     "id": "f22ab43bd0a10feb",
     "english": "Ivan Dmitritch Gromov (\"Vanya\")",
-    "originalForm": null,
+    "originalForm": "Иван Дмитрич Громов («Ваня»)",
     "arabic": "إيفان ديمتريتش غروموف («فانيا»)",
     "notes": "patient with persecution mania",
     "work": "ward-no-6"
@@ -12474,7 +13466,7 @@
   {
     "id": "f2b8250ed95bd155",
     "english": "Oboukhoff Hospital",
-    "originalForm": null,
+    "originalForm": "Обуховская больница",
     "arabic": "مستشفى أوبوخوف",
     "notes": null,
     "work": "the-queen-of-spades"
@@ -12488,9 +13480,17 @@
     "work": "the-island-of-doctor-moreau"
   },
   {
+    "id": "f2d2118ac09bfb78",
+    "english": "Perros",
+    "originalForm": "Perros",
+    "arabic": "بيروس",
+    "notes": null,
+    "work": "the-phantom-of-the-opera"
+  },
+  {
     "id": "f324676b4ce31f39",
     "english": "King Hroar, King Waldemar",
-    "originalForm": null,
+    "originalForm": "Kong Hroar, Kong Valdemar",
     "arabic": "الملك هرّوار، الملك فالدمار",
     "notes": null,
     "work": "andersens-fairy-tales"
@@ -12514,7 +13514,7 @@
   {
     "id": "f355ee6acd1634c4",
     "english": "Vassily Andreitch Pustovalov (\"Vassitchka\")",
-    "originalForm": null,
+    "originalForm": "Василий Андреич Пустовалов («Васичка»)",
     "arabic": "فاسيلي أندريتش بوستوفالوف («فاسيتشكا»)",
     "notes": "timber merchant's manager",
     "work": "the-darling"
@@ -12530,7 +13530,7 @@
   {
     "id": "f3bb26002f7cc229",
     "english": "Martha",
-    "originalForm": null,
+    "originalForm": "Марфа",
     "arabic": "مارفا",
     "notes": "Nikita's wife",
     "work": "master-and-man"
@@ -12538,8 +13538,8 @@
   {
     "id": "f3d4dffbdfa51c52",
     "english": "Tuk, Augusta",
-    "originalForm": null,
-    "arabic": "توك، أوغوستا",
+    "originalForm": "Tuk, Gustava",
+    "arabic": "توك، غوستافا",
     "notes": null,
     "work": "andersens-fairy-tales"
   },
@@ -12613,7 +13613,7 @@
     "originalForm": null,
     "arabic": "السلحفاة المزيّفة",
     "notes": "grammatically feminine",
-    "work": "agafya"
+    "work": "alices-adventures-in-wonderland"
   },
   {
     "id": "f544d7b6ad6b4ac4",
@@ -12622,6 +13622,22 @@
     "arabic": "تالوس",
     "notes": null,
     "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "f553e3574da68ada",
+    "english": "Wesson",
+    "originalForm": "Вессон",
+    "arabic": "ويسون",
+    "notes": null,
+    "work": "an-avenger"
+  },
+  {
+    "id": "f5f41089b3067736",
+    "english": "Fenogenov",
+    "originalForm": "Феногенов",
+    "arabic": "فينوغينوف",
+    "notes": null,
+    "work": "a-tragic-actor"
   },
   {
     "id": "f611a10d674940e9",
@@ -12808,6 +13824,14 @@
     "work": null
   },
   {
+    "id": "fa4455213f623927",
+    "english": "Nafanail",
+    "originalForm": "Нафанаил",
+    "arabic": "نافانائيل",
+    "notes": null,
+    "work": "fat-and-thin"
+  },
+  {
     "id": "fa52c0b7c62b61e1",
     "english": "Lincoln's Inn",
     "originalForm": null,
@@ -12850,7 +13874,7 @@
   {
     "id": "fae27f439e57560e",
     "english": "domovoy",
-    "originalForm": null,
+    "originalForm": "домовой",
     "arabic": "الدوموفوي",
     "notes": "house spirit, kept transliterated",
     "work": "bezhin-meadow"
@@ -12946,7 +13970,7 @@
   {
     "id": "fbbe39838585f650",
     "english": "Ryabovitch",
-    "originalForm": null,
+    "originalForm": "Рябович",
     "arabic": "ريابوفيتش",
     "notes": null,
     "work": "the-kiss"
@@ -12976,6 +14000,14 @@
     "work": "dorian-gray"
   },
   {
+    "id": "fd0a681b29d08c46",
+    "english": "Sasha",
+    "originalForm": "Саша",
+    "arabic": "ساشا",
+    "notes": null,
+    "work": "a-work-of-art"
+  },
+  {
     "id": "fd3258939be101de",
     "english": "Nir",
     "originalForm": null,
@@ -13002,7 +14034,7 @@
   {
     "id": "fd8490fab0af07c1",
     "english": "Akaki Akakievitch Bashmatchkin",
-    "originalForm": null,
+    "originalForm": "Акакий Акакиевич Башмачкин",
     "arabic": "أكاكي أكاكيفيتش باشماتشكين",
     "notes": null,
     "work": "the-overcoat"
@@ -13038,6 +14070,14 @@
     "arabic": "تراسك",
     "notes": null,
     "work": "the-rats-in-the-walls"
+  },
+  {
+    "id": "ff28f50dc8b70ba1",
+    "english": "Akhineev",
+    "originalForm": "Ахинеев",
+    "arabic": "أخينييف",
+    "notes": null,
+    "work": "a-slander"
   },
   {
     "id": "ff4cfccdab6c2751",
