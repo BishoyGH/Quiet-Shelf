@@ -17,8 +17,7 @@ These have no unfinished dependencies, in suggested order:
 
 1. **P6.1** Remove the Egyptian dialogue still present in nine works. It is plain text editing and needs no new tooling.
 2. **P1.1** Switch to Bun.
-3. **P4.2** Fetch the source texts and align them.
-4. **P0** Owner decisions, at any time. Only launch waits for them.
+3. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
 
@@ -239,9 +238,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Needs: nothing
   - Done when: each work has a URL, edition and rights note, recorded on the work (`qs work set`) or in a report note. Works with no usable text are listed here for a decision.
   - Result (2026-12-20): all 84 have one, recorded with `qs work set`; none is left for a decision. Report notes hold what revisers must know: the Chekhov edition differs from the one Garnett probably used, three Gogol translations look shorter than the Russian, and The Phantom of the Opera lacks a chapter (P4.7).
-- [ ] **P4.2 Fetch and align.** `qs source fetch` downloads, cleans and hashes a source, and keeps the text in the git-ignored `data/sources/`. `qs align` matches paragraphs and lists the gaps.
+- [x] **P4.2 Fetch and align.** `qs source fetch` downloads, cleans and hashes a source, and keeps the text in the git-ignored `data/sources/`. `qs align` matches paragraphs and lists the gaps.
   - Needs: P3.1, P4.1
   - Done when: it works on Gutenberg and Wikisource texts in English, Russian, Danish and French, and a changed source is reported.
+  - Result (2026-12-21): `tools/source/` (fetch, align) and `tools/commands/source.ts`. Tried on Gutenberg (A Christmas Carol), Russian Wikisource (A Blunder), the Danish kb.dk text of Andersen, French Wikisource and rvb.ru. Alignment is by paragraph length only. Known gaps: The Phantom of the Opera's French page is a contents page, so its chapters need fetching from their own pages (P4.7); Wikisource navigation lines are kept at the top of the text; PDF sources (tolstoy.ru) must be saved by hand.
 - [ ] **P4.3 Automatic checks.** Build `qs check <slug>` and `qs check --all` for the table below. Each check has a version and is tested with text that should pass and text that should fail.
   - Needs: P4.2
   - Done when: all checks run on the whole catalogue, and results are stored by text hash.
