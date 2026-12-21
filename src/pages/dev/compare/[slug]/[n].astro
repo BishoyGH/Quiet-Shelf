@@ -1,0 +1,80 @@
+---
+// Development only: the production build has no paths for this page.
+import { DB } from '../../../../../tools/db/paths';
+import { closeDb, openDb } from '../../../../db/client';
+import { chapters } from '../../../../db/schema';
+import { compare } from '../../../../data/compare';
+
+export async function getStaticPaths() {
+  if (!import.meta.env.DEV) return [];
+  const db = openDb(DB);
+  try {
+    return db.select().from(chapters).all().map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
+  } finally {
+    closeDb(db);
+  }
+}
+const { slug, n } = Astro.params;
+const db = openDb(DB);
+const data = (() => { try { return compare(db, slug!, Number(n)); } finally { closeDb(db); } })();
+const lang = (role: string) => data?.sides.find((x) => x.role === role);
+const show = (side: 'original' | 'relay', nums: number[]) =>
+  nums.map((i) => lang(side)?.paragraphs[i - 1] ?? '');
+---
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مقارنة — {slug} {n}</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 1rem; line-height: 1.6; }
+      table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+      td, th { border: 1px solid #8884; padding: .4rem .6rem; vertical-align: top; }
+      th { background: #8882; position: sticky; top: 0; }
+      td p { margin: 0 0 .5rem; }
+      .num { color: #888; font-size: .8em; width: 3.5rem; }
+      tr.gap td { background: #fc03; }
+      [lang="ru"], [lang="en"], [lang="da"], [lang="fr"] { direction: ltr; text-align: left; }
+      .pass { color: #2a7; } .warn { color: #c80; } .fail { color: #d33; }
+      .sev { font-weight: bold; }
+      ul { padding-inline-start: 1.2rem; }
+    </style>
+  </head>
+  <body>
+    {!data ? <p>لا يوجد هذا الفصل: {slug} / {n}</p> : <>
+      <h1>{data.title} <small>({data.work}، الفصل {data.chapter})</small></h1>
+      <p>صفحة تطوير فقط، لا تظهر في الموقع المنشور.</p>
+      {data.missing.length > 0 && <ul>{data.missing.map((m) => <li>لم يُجلب المصدر — <code dir="ltr">{m}</code></li>)}</ul>}
+      <section>
+        <h2>نتائج الفحوص</h2>
+        {data.checks.length === 0 ? <p>لا نتائج لهذا النص بعد: <code dir="ltr">bun run qs check {data.work}</code></p> :
+          <ul>{data.checks.map((c) => <li><span class={c.result}>{c.result}</span> <bdi>{c.name}</bdi> v{c.version}{c.details ? ` — ${c.details}` : ''}</li>)}</ul>}
+      </section>
+      <section>
+        <h2>الملاحظات</h2>
+        {data.findings.length === 0 ? <p>لا ملاحظات.</p> :
+          <ul>{data.findings.map((f) => <li>
+            <span class="sev">{f.severity}</span> · {f.category} · {f.status} · {f.stage}{f.paragraph ? ` · الفقرة ${f.paragraph}` : ''}
+            {f.sourceQuote && <div lang={lang('original')?.language ?? 'en'}>{f.sourceQuote}</div>}
+            {f.before && <div>قبل: {f.before}</div>}{f.after && <div>بعد: {f.after}</div>}{f.reason && <div>السبب: {f.reason}</div>}
+          </li>)}</ul>}
+      </section>
+      <table>
+        <thead><tr>
+          <th class="num">#</th><th>العربية</th>
+          {lang('original') && <th>الأصل ({lang('original')!.language})</th>}
+          {lang('relay') && <th>الوسيط ({lang('relay')!.language})</th>}
+        </tr></thead>
+        <tbody>
+          {data.rows.map((r) => <tr class={r.gap ? 'gap' : ''}>
+            <td class="num">{r.arabic.length ? r.arabic.join('+') : '—'}</td>
+            <td>{r.arabic.map((i) => <p id={`p${i}`}>{data.arabic[i - 1]}</p>)}</td>
+            {lang('original') && <td lang={lang('original')!.language}>{show('original', r.original).map((p) => <p>{p}</p>)}</td>}
+            {lang('relay') && <td lang={lang('relay')!.language}>{show('relay', r.relay).map((p) => <p>{p}</p>)}</td>}
+          </tr>)}
+        </tbody>
+      </table>
+    </>}
+  </body>
+</html>
