@@ -3,13 +3,35 @@ import { normalise } from '../db/hash';
 
 export type Fetcher = (url: string) => Promise<{ body: string; type: string }>;
 
+// Pages are decoded with the charset the server or the page declares (old Russian sites use windows-1251 or KOI8-R).
+export function declaredCharset(type: string, head: string): string {
+  const fromType = /charset=["']?([\w-]+)/i.exec(type)?.[1];
+  const fromMeta = /<meta[^>]+charset=["']?([\w-]+)/i.exec(head)?.[1];
+  return (fromType ?? fromMeta ?? 'utf-8').toLowerCase();
+}
+
+export function decodeBody(bytes: Uint8Array, type: string): string {
+  const charset = declaredCharset(type, new TextDecoder('latin1').decode(bytes.slice(0, 2048)));
+  try {
+    return new TextDecoder(charset).decode(bytes);
+  } catch {
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+}
+
 export const fetchUrl: Fetcher = async (url) => {
-  const res = await fetch(url, { headers: { 'User-Agent': 'QuietShelf-source-fetch/1.0' } });
-  if (!res.ok) throw new Error(`${url} answered ${res.status}.`);
+  let res: Response | undefined;
+  // Wikisource answers 429 when pages are asked for quickly: wait and try again.
+  for (let attempt = 0; attempt < 5; attempt++) {
+    res = await fetch(url, { headers: { 'User-Agent': 'QuietShelf-source-fetch/1.0' } });
+    if (res.status !== 429) break;
+    await new Promise((r) => setTimeout(r, 5000 * (attempt + 1)));
+  }
+  if (!res?.ok) throw new Error(`${url} answered ${res?.status}.`);
   const type = res.headers.get('content-type') ?? '';
   if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(url))
     throw new Error(`${url} is a PDF. Save its text by hand into data/sources/ instead.`);
-  return { body: await res.text(), type };
+  return { body: decodeBody(new Uint8Array(await res.arrayBuffer()), type), type };
 };
 
 const ENTITIES: Record<string, string> = {
@@ -80,7 +102,7 @@ export function plan(url: string): { kind: Kind; fetchFrom: string } {
     for (const [k, v] of Object.entries({
       action: 'parse',
       page,
-      prop: 'text',
+      prop: 'text|links',
       format: 'json',
       redirects: '1',
       formatversion: '2',
@@ -91,16 +113,68 @@ export function plan(url: string): { kind: Kind; fetchFrom: string } {
   return { kind: 'html', fetchFrom: url };
 }
 
+async function wikiPage(body: string, url: string): Promise<{ html: string; links: string[] }> {
+  const parse = (JSON.parse(body) as { parse?: { text?: string; links?: { title: string }[] } }).parse;
+  if (!parse?.text) throw new Error(`${url} has no page text (does the page exist?).`);
+  return { html: parse.text, links: (parse.links ?? []).map((l) => l.title) };
+}
+
 export async function fetchSource(url: string, get: Fetcher = fetchUrl): Promise<string[]> {
   const { kind, fetchFrom } = plan(url);
   const { body, type } = await get(fetchFrom);
   let paragraphs: string[];
   if (kind === 'gutenberg') paragraphs = toParagraphs(stripGutenberg(body));
   else if (kind === 'wikisource') {
-    const html = (JSON.parse(body) as { parse?: { text?: string } }).parse?.text;
-    if (!html) throw new Error(`${url} has no page text (does the page exist?).`);
-    paragraphs = toParagraphs(htmlToText(html));
-  } else paragraphs = toParagraphs(/html/i.test(type) || /<html|<body|<p[ >]/i.test(body) ? htmlToText(body) : body);
+    const first = await wikiPage(body, url);
+    const wiki = new URL(fetchFrom);
+    const page = (wiki.searchParams.get('page') ?? '').replace(/_/g, ' ');
+    // A work split into chapter subpages has only a contents page: read the subpages in order.
+    // The API lists links alphabetically: put them in the order the contents page shows them.
+    const shown = [...first.html.matchAll(/href="\/wiki\/([^"#?]+)/g)].map((m) =>
+      decodeURIComponent(m[1] ?? '').replace(/_/g, ' '),
+    );
+    const order = (t: string) => {
+      const i = shown.indexOf(t);
+      return i < 0 ? Number.MAX_SAFE_INTEGER : i;
+    };
+    let subs = [...new Set(first.links.filter((t) => t.startsWith(`${page}/`)))].sort((x, y) => order(x) - order(y));
+    // Some works have a page with the whole text: use it alone.
+    const whole = subs.find((t) => /\/(?:texte (?:entier|intégral)|полный текст|full text)$/i.test(t));
+    if (whole) subs = [whole];
+    const htmls = [first.html];
+    if (subs.length) {
+      htmls.length = 0;
+      for (const sub of subs) {
+        wiki.searchParams.set('page', sub);
+        htmls.push((await wikiPage((await get(wiki.href)).body, sub)).html);
+      }
+    }
+    paragraphs = toParagraphs(htmlToText(htmls.join('\n\n')));
+  } else {
+    let page = body;
+    let base = fetchFrom;
+    // A frameset (feb-web.ru) holds the text in its "doctext" frame.
+    const frame =
+      /<frame[^>]+name=["']?doctext["']?[^>]*>/i.exec(page)?.[0] ??
+      /<frame[^>]+src=["']([^"']+)["'][^>]+name=["']?doctext/i.exec(page)?.[0];
+    const frameSrc = frame && /src=["']?([^"'\s>]+)/i.exec(frame)?.[1];
+    if (frameSrc) {
+      base = new URL(frameSrc, fetchFrom).href;
+      page = (await get(base)).body;
+    }
+    // A text split into numbered parts (rvb.ru: 0280.htm, 0280-01.htm, ...) is read part by part.
+    const stem = /([^/]+)\.htm$/i.exec(new URL(base).pathname)?.[1];
+    const parts = stem
+      ? [...new Set([...page.matchAll(/href=["']([^"'#]*?)["']/gi)].map((m) => m[1] ?? ''))].filter((h) =>
+          new RegExp(`^(?:\\./)?${stem}-\\d+\\.htm$`, 'i').test(h),
+        )
+      : [];
+    const texts = [page];
+    for (const part of parts) texts.push((await get(new URL(part, base).href)).body);
+    paragraphs = toParagraphs(
+      texts.map((t) => (/html/i.test(type) || /<html|<body|<p[ >]/i.test(t) ? htmlToText(t) : t)).join('\n\n'),
+    );
+  }
   if (!paragraphs.length) throw new Error(`${url} gave no text.`);
   return paragraphs;
 }

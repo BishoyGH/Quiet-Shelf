@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { alignCommand, source } from '../tools/commands/source';
 import { align, gaps } from '../tools/source/align';
-import { fetchSource, plan, toParagraphs } from '../tools/source/fetch';
+import { declaredCharset, decodeBody, fetchSource, plan, toParagraphs } from '../tools/source/fetch';
 import { addCats, sandbox } from './helpers/qs';
 
 const box = sandbox();
@@ -78,4 +78,29 @@ test('fetch stores the text and hash, reports a changed source, and align saves'
   const out = alignCommand(['the-cats-of-ulthar', '1', '--save', ...opts]);
   expect(out).toContain('2 Arabic paragraphs, 2 source paragraphs');
   expect(out).toContain('saved');
+});
+
+test('a Wikisource contents page is replaced by its subpages, in order', async () => {
+  const pages: Record<string, unknown> = {
+    'Book_(A)': {
+      parse: {
+        text: '<p>Contents</p>',
+        links: [{ title: 'Book (A)/II' }, { title: 'Book (A)/I' }, { title: 'Other' }],
+      },
+    },
+    'Book (A)/I': { parse: { text: '<p>One</p>' } },
+    'Book (A)/II': { parse: { text: '<p>Two</p>' } },
+  };
+  const get = async (u: string) => ({
+    body: JSON.stringify(pages[new URL(u).searchParams.get('page') ?? '']),
+    type: 'application/json',
+  });
+  expect(await fetchSource('https://ru.wikisource.org/wiki/Book_(A)', get)).toEqual(['Two', 'One']);
+});
+
+test('pages are decoded with their declared charset', () => {
+  const bytes = new Uint8Array([0xcf, 0xf0, 0xe8, 0xe2, 0xe5, 0xf2]); // «Привет» in windows-1251
+  expect(decodeBody(bytes, 'text/html; charset=windows-1251')).toBe('Привет');
+  expect(decodeBody(bytes, 'text/html')).not.toBe('Привет');
+  expect(declaredCharset('text/html', '<meta charset="koi8-r">')).toBe('koi8-r');
 });
