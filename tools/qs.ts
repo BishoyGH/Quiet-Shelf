@@ -5,6 +5,7 @@ import { closeDb, openDb } from '../src/db/client';
 import { chapter } from './commands/chapter';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
+import { alignCommand, source } from './commands/source';
 import { work } from './commands/work';
 import { difference, dump, restore } from './db/dump';
 
@@ -18,11 +19,20 @@ const USAGE = `Usage: bun run qs <command>
                                   --source-edition --source-rights]
   chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
+  source fetch|status <slug>      [--role original|relay] [--accept]; text goes to data/sources/
+  align <slug> <n>                match a chapter with its source [--role --from --to --save]
   note list [<slug>] | add        --kind (--text | --file) [--heading] [--work]...
 Options for every command: --db <file> (default ${DB}); dump and restore also take
  --dir <folder> (default ${DUMP})`;
 
-const COMMANDS: Record<string, (argv: string[]) => string> = { work, chapter, glossary, note };
+const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
+  work,
+  chapter,
+  glossary,
+  note,
+  source,
+  align: alignCommand,
+};
 
 // The commit takes what is staged, so a dump that was written but not added would be left behind.
 function assertStaged(dir: string) {
@@ -41,10 +51,10 @@ function assertStaged(dir: string) {
   if (left) throw new Error(`Not staged, run \`git add ${dir}\`:\n${left}`);
 }
 
-function main(argv: string[]) {
+async function main(argv: string[]) {
   const run = COMMANDS[argv[0] ?? ''];
   if (run) {
-    const out = run(argv.slice(1));
+    const out = await run(argv.slice(1));
     // A chapter comes out exactly as stored, so that get and put round-trip.
     process.stdout.write(argv[0] === 'chapter' && argv[1] === 'get' ? out : `${out}\n`);
     return;
@@ -93,7 +103,7 @@ function main(argv: string[]) {
 }
 
 try {
-  main(Bun.argv.slice(2));
+  await main(Bun.argv.slice(2));
 } catch (e) {
   console.error((e as Error).message);
   process.exit(1);

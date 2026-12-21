@@ -27,6 +27,7 @@ The database is the source of truth: the site is built from it (`src/loaders/sql
 - `bun run qs dump`: write database changes to `data/dump/`; the pre-commit hook refuses a commit while they differ
 - `bun run db:reset`: rebuild it from the dump, for example after a pull (`--force` discards undumped changes)
 - `bun run qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add`, `qs note list|add`: edit it (`bun run qs` lists the options). Pass chapter text with `--file <utf-8 file>`: Windows PowerShell 5.1 pipes Arabic as question marks, which `qs` refuses
+- `bun run qs source fetch <slug> [--role relay]`: download a work's source into git-ignored `data/sources/` and record its hash; a source that changed since is reported, and kept out until `--accept`. `bun run qs align <slug> <n> [--from N --to N] [--save]`: match a chapter's paragraphs with the source's by length and list the gaps (a multi-chapter work needs `--from`/`--to`; a Wikisource contents page gives only the contents)
 - `bun run db:check`: integrity, foreign keys and chapter hashes
 - `bun run db:generate`, then `bun run db:migrate`: after changing the schema
 
