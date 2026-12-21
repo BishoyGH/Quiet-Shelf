@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
 import { chapter } from './commands/chapter';
+import { check } from './commands/check';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { alignCommand, source } from './commands/source';
@@ -21,6 +22,7 @@ const USAGE = `Usage: bun run qs <command>
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
   source fetch|status <slug>      [--role original|relay] [--accept]; text goes to data/sources/
   align <slug> <n>                match a chapter with its source [--role --from --to --save]
+  check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   note list [<slug>] | add        --kind (--text | --file) [--heading] [--work]...
 Options for every command: --db <file> (default ${DB}); dump and restore also take
  --dir <folder> (default ${DUMP})`;
@@ -30,6 +32,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   chapter,
   glossary,
   note,
+  check,
   source,
   align: alignCommand,
 };

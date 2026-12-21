@@ -49,7 +49,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "leftovers",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Doubled word «آلاف آلاف»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -54,7 +54,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (2×).\nwarn: Word that may be colloquial «آمال» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «nix de la famille».\nfail: Latin sentence left in: «faut que la jeunesse se passe».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «de c».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «la Capoul»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

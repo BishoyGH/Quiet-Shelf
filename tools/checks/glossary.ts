@@ -1,0 +1,59 @@
+import { currentAlignment } from './completeness';
+import { plain } from './text';
+import type { Check } from './types';
+
+const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const split = (s: string) => s.split(' / ').map((x) => x.trim());
+
+export const glossary: Check = {
+  name: 'glossary',
+  version: 1,
+  run(ctx) {
+    const { rows, stale } = currentAlignment(ctx, ctx.chapter.number);
+    const used = new Set(rows.flatMap((a) => a.sourceParagraphs));
+    let source: string | null = null;
+    if (ctx.sourceText && rows.length && !stale) source = ctx.sourceText.filter((_, i) => used.has(i + 1)).join('\n');
+    else if (ctx.sourceText && ctx.chapters.length === 1) source = ctx.sourceText.join('\n');
+    const body = plain(ctx.chapter.body);
+    const out: ReturnType<Check['run']> = [];
+
+    for (const g of ctx.glossary) {
+      // A variant that must not appear: the notes say "not X" or "variant: X".
+      for (const m of g.notes?.matchAll(
+        /(?:\bnot\b|\bnever\b|variants?:?)\s+([\u0600-\u06FF][\u0600-\u06FF ]*[\u0600-\u06FF])/gi,
+      ) ?? []) {
+        const variant = plain(m[1]);
+        if (body.includes(variant) && !ctx.allow('glossary', m[1]))
+          out.push({
+            result: 'fail',
+            message: `Known variant «${m[1]}» appears (the glossary form is «${g.arabic}»).`,
+          });
+      }
+      if (source === null) continue;
+      const terms = [split(g.english)];
+      const arabic = split(g.arabic);
+      const english = terms[0];
+      const pairs: [string, string][] =
+        english.length === arabic.length
+          ? english.map((e, i) => [e, arabic[i]])
+          : english.length === 1
+            ? [[english[0], g.arabic]]
+            : [];
+      for (const [e, a] of pairs) {
+        for (const term of [e, g.originalForm].filter((t): t is string => !!t && !/[()"]/.test(t))) {
+          if ([...term].length < 3) continue;
+          if (!new RegExp(`(?<![\\p{L}])${escapeRegExp(term)}(?![\\p{L}])`, 'u').test(source)) continue;
+          if (!body.includes(plain(a)) && !ctx.allow('glossary', e))
+            out.push({
+              result: 'fail',
+              message: `«${term}» is in the source but its glossary form «${a}» is not in the text.`,
+            });
+          break;
+        }
+      }
+    }
+    if (source === null && !out.length)
+      return [{ result: 'warn', message: 'No aligned source text: names in the source were not checked.' }];
+    return out;
+  },
+};

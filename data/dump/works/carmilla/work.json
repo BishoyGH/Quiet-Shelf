@@ -177,7 +177,960 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «دي» (1×)."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 2,
+      "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «دي» (2×)."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 3,
+      "chapterHash": "cb5115e812578458a28e2aedaf5c81a4247ce941262100ab941b096ecafac740",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «دي» (2×)."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 4,
+      "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «زي» (1×).\nwarn: Word that may be colloquial «كمان» (1×)."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "warn: Doubled word «اثنين اثنين».\nwarn: Doubled word «ها ها».\nfail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 5,
+      "chapterHash": "9a2d5063eaef677b4d959bcae5eea629b038c411255c6f6804e209ea64e44487",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 6,
+      "chapterHash": "98d5b113893fcb8d45c9d54b8bede3a2301f4962471fbf7d83d55c9e4b71bdc2",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «دي» (1×)."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 7,
+      "chapterHash": "9d9a72c5329f2033d3bfac15b784f006cc2160146b618e376741ba8a67bdb5ba",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 8,
+      "chapterHash": "24db82de60c25658e838c6201bd8fcd903b225a1a0defc8c49b247f2ea0c3ddc",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×)."
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 9,
+      "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 10,
+      "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 11,
+      "chapterHash": "74cb1b10cc6a357eaf1babb0a4b945ce032bb2e2844cb953676e10dde3cc3dbe",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 12,
+      "chapterHash": "ceb71e9de6128fcfb2560f01985419f06af948dd921a6c53058a491b6a509370",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "554afbc1e088dec3c23a454b2e12295bf05db2a4bb51a3170cca97c4d3a8c3ee",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "b3a1d960991dcdb5ecbc2bf0e6d86842caa9f6b79879ca5e3c15656bfce563a9",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "glossary",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Known variant «جدّي» appears (the glossary form is «سلفي»)."
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 15,
+      "chapterHash": "8dd2b5607b7788ab8fad454b49126babb764d81309cda41356a2fd0eafbec5c9",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "leftovers",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 16,
+      "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "dialect",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «Magia Posthuma».\nfail: Latin sentence left in: «Phlegon de Mirabilibus».\nfail: Latin sentence left in: «Augustinus de cura pro Mortuis».\nfail: Latin sentence left in: «Philosophicae et Christianae Cogitatione».\nwarn: Doubled word «الكثير الكثير».\nfail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 17,
+      "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

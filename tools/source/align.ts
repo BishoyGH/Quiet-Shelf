@@ -1,5 +1,7 @@
 // Matches the paragraphs of a translation with those of its source by length (Gale and Church's
 // idea): paragraphs are in the same order, and a translation's length follows its source's.
+// The reason `qs align --save` writes for a gap: it counts as no reason.
+export const AUTO_REASON = 'No match found by length; a reviewer decides.';
 export type Bead = { arabic: number[]; source: number[]; cost: number };
 
 const len = (p: string) => [...p].length;

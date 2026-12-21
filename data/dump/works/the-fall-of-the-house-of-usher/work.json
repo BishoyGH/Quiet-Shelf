@@ -49,7 +49,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «دي» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "leftovers",
+      "version": 1,
+      "result": "fail",
+      "details": "fail: Latin sentence left in: «Son c».\nfail: Latin sentence left in: «ur est un luth suspendu».\nfail: Latin sentence left in: «t qu'on le touche il r».\nfail: Unmatched « » quotation marks."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

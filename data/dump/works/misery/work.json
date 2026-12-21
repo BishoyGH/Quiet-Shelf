@@ -54,7 +54,64 @@
     }
   ],
   "alignments": [],
-  "checks": [],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "completeness",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "dialect",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (2×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "glossary",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "leftovers",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هو هو».\nwarn: Doubled word «هو هو»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "length",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []
