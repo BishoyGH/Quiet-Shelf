@@ -258,9 +258,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Done when: every direct quotation matches Van Dyck and has its reference.
   - Result (2026-12-21): quotations in What Men Live By, The Student and Dorian Gray checked against Smith–Van Dyck (getbible `arabicsv`) and fixed; references are in each work's report note.
 
-- [ ] **P4.7 Translate the missing Phantom chapter.** Part one, chapter V of the French text, «Suite de "la loge no 5"», is not in the English relay or the Arabic. Translate it from the French and renumber the chapters after it.
+- [x] **P4.7 Translate the missing Phantom chapter.** Part one, chapter V of the French text, «Suite de "la loge no 5"», is not in the English relay or the Arabic. Translate it from the French and renumber the chapters after it.
   - Needs: P4.1
   - Done when: the Arabic has 27 chapters with a foreword and an epilogue, and old `/books/the-phantom-of-the-opera/chapter-NN/` addresses still lead to a chapter.
+  - Result (2026-12-21): the chapter was not missing but joined to chapter IV in the English relay and the Arabic; it is now split out (no new translation), giving 29 files. Details in the work's report note.
 
 | Check (P4.3) | Fails when |
 |---|---|
