@@ -88,7 +88,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «جدة جدة».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «أنه ما من حال في الحياة إلا وفيها مزاياها ومتعها، ما دمنا ن"
+      "details": "warn: Doubled word «جدة جدة».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «أنه ما من حال في الحياة إلا وفيها مزاياها ومتعها، ما دمنا ن"
     },
     {
       "chapter": 1,

@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: «غدًا في الثانية عشرة أستردّ حريتي وحقي في معاشرة الناس، لكن"
+      "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «غدًا في الثانية عشرة أستردّ حريتي وحقي في معاشرة الناس، لكن"
     },
     {
       "chapter": 1,

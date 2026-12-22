@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 40 paragraphs, or a » is missing in it. It starts: بدأ أليخين: «أعيش في صوفينو وأزرع منذ زمن طويل، منذ غادرت ال"
+      "details": "warn: A quotation opens again over 40 paragraphs, or a » is missing in it. It starts: بدأ أليخين: «أعيش في صوفينو وأزرع منذ زمن طويل، منذ غادرت ال"
     },
     {
       "chapter": 1,

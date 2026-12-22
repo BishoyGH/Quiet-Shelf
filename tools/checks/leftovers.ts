@@ -35,31 +35,45 @@ const PARTICLES = new Set([
 ]);
 
 // A quotation may run over several paragraphs or lines of verse: each opens with « and only the last closes it.
-// A closing mark that is missing before another quotation looks the same, so the runs are returned as well.
+// So « at the start of a line inside a quotation either opens it again or opens one inside it: both readings are
+// followed, as the depths that are possible (true: only by reading some « as opening again). A » that is missing
+// before another quotation looks the same as opening again, so those places are returned as well.
 function quotes(body: string): { bad?: string; runs: { start: string; count: number }[] } {
   const paras = body
-    .split(/\n\s*\n/) // a block quotation (>) is one paragraph: its stanzas need not open again
+    .split(/\n\s*\n/) // a block quotation (>) is one paragraph
     .map((p) => p.replace(/^\s*(?:>[ \t]*)+/gm, '').trim())
     .filter((p) => p && !/^(?:\\?\*\s*)+$/.test(p)); // a section break does not end a quotation
   const runs: { start: string; count: number }[] = [];
-  let depth = 0;
+  let depths = new Map([[0, false]]);
   let run: (typeof runs)[number] | undefined;
   for (const [i, p] of paras.entries()) {
     for (const line of p.split('\n')) {
-      const text = line.trim();
-      for (const c of depth > 0 && text.startsWith('«') ? text.slice(1) : text) {
-        if (c === '«') depth++;
-        else if (c === '»' && --depth < 0) return { bad: p, runs };
+      for (const [at, c] of [...line.trim()].entries()) {
+        if (c !== '«' && c !== '»') continue;
+        const next = new Map<number, boolean>();
+        const reach = (depth: number, again: boolean) => next.set(depth, again && (next.get(depth) ?? true));
+        for (const [depth, again] of depths) {
+          if (c === '«') reach(depth + 1, again);
+          else if (depth > 0) reach(depth - 1, again);
+          if (c === '«' && at === 0 && depth > 0) reach(depth, true);
+        }
+        if (!next.size) return { bad: p, runs };
+        depths = next;
       }
     }
-    if (depth > 0) {
+    const again = depths.get(0);
+    if (again === undefined) {
       if (!(paras[i + 1] ?? '').startsWith('«')) return { bad: p, runs };
       if (!run) {
         run = { start: p, count: 1 };
         runs.push(run);
       }
       run.count++;
-    } else run = undefined;
+    } else {
+      if (again && !run) runs.push({ start: p, count: 1 });
+      run = undefined;
+      depths = new Map([[0, false]]);
+    }
   }
   return { runs };
 }
@@ -117,7 +131,7 @@ export const leftovers: Check = {
     for (const r of runs)
       out.push({
         result: 'warn',
-        message: `A quotation runs over ${r.count} paragraphs, or a » is missing in it. It starts: ${start(r.start)}`,
+        message: `A quotation opens again ${r.count > 1 ? `over ${r.count} paragraphs` : 'inside its paragraph'}, or a » is missing in it. It starts: ${start(r.start)}`,
       });
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');
     if ((body.match(/"/g) ?? []).length % 2) fail('Unmatched " quotation mark.');

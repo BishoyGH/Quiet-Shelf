@@ -364,7 +364,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: وتابع الببغاء الكاره للنساء: «يا ملكي، من مثل هذه المحاسن تت"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: وتابع الببغاء الكاره للنساء: «يا ملكي، من مثل هذه المحاسن تت"
     },
     {
       "chapter": 4,
@@ -588,7 +588,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: وبعد ذلك قال الشبان الثلاثة بعضهم لبعض: «علينا الآن أن نطلب \nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: وحاول أن ينفي حبه. فقال في نفسه: «لا شك أنه كان بفعل كبريائي"
+      "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: وبعد ذلك قال الشبان الثلاثة بعضهم لبعض: «علينا الآن أن نطلب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: وحاول أن ينفي حبه. فقال في نفسه: «لا شك أنه كان بفعل كبريائي"
     },
     {
       "chapter": 8,
@@ -644,7 +644,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «الكتب المقدسة مختلفة، والتقليد مختلف. ومن يعطي معنى من عنده"
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «الكتب المقدسة مختلفة، والتقليد مختلف. ومن يعطي معنى من عنده"
     },
     {
       "chapter": 9,
@@ -700,7 +700,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: فردّ مصّاص الدماء: «لا داعي لأن أفعل ذلك يا فيكرام، وقد فعلت"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: فردّ مصّاص الدماء: «لا داعي لأن أفعل ذلك يا فيكرام، وقد فعلت"
     },
     {
       "chapter": 10,
@@ -756,7 +756,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «أحمق من يطلب الدوام في هذا العالم،» قال الشاب ماهاساني، «هو\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: وقال الخاطب الثاني: «المرأة الصالحة، المرأة من أصل طاهر، هي "
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «أحمق من يطلب الدوام في هذا العالم،» قال الشاب ماهاساني، «هو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: وقال الخاطب الثاني: «المرأة الصالحة، المرأة من أصل طاهر، هي "
     },
     {
       "chapter": 11,
@@ -812,7 +812,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: وذات يوم بدأ الديوان[^169] يقول للراجا: «أيها الملك العظيم، "
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: وذات يوم بدأ الديوان[^169] يقول للراجا: «أيها الملك العظيم، "
     },
     {
       "chapter": 12,
@@ -924,7 +924,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «والآن أصغِ أيها الملك المحارب إلى ما أوشك أن أقوله لك، وتذك"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «والآن أصغِ أيها الملك المحارب إلى ما أوشك أن أقوله لك، وتذك"
     },
     {
       "chapter": 14,

@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «يتعلم يتعلم».\nwarn: Doubled word «طق طق».\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «مضى نحو ست سنين منذ مات أبوهما وأمهما، كلاهما في أسبوع واحد\nwarn: A quotation runs over 5 paragraphs, or a » is missing in it. It starts: وفهم سيمون وماتريونا من الذي كان يعيش معهما، ومن الذي كسواه \nwarn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: «قد تعلمت أن جميع الناس لا يحيون بعنايتهم بأنفسهم بل بالمحبة"
+      "details": "warn: Doubled word «يتعلم يتعلم».\nwarn: Doubled word «طق طق».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «مضى نحو ست سنين منذ مات أبوهما وأمهما، كلاهما في أسبوع واحد\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: وفهم سيمون وماتريونا من الذي كان يعيش معهما، ومن الذي كسواه \nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «قد تعلمت أن جميع الناس لا يحيون بعنايتهم بأنفسهم بل بالمحبة"
     },
     {
       "chapter": 1,

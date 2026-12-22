@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 7 paragraphs, or a » is missing in it. It starts: بدأ: «نحن أخوان: أنا، إيفان إيفانيتش، وأخي نيكولاي إيفانيتش،\nwarn: A quotation runs over 16 paragraphs, or a » is missing in it. It starts: تابع إيفان إيفانيتش بعد أن فكّر نصف دقيقة: «بعد موت زوجته بد"
+      "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it. It starts: بدأ: «نحن أخوان: أنا، إيفان إيفانيتش، وأخي نيكولاي إيفانيتش،\nwarn: A quotation opens again over 16 paragraphs, or a » is missing in it. It starts: تابع إيفان إيفانيتش بعد أن فكّر نصف دقيقة: «بعد موت زوجته بد"
     },
     {
       "chapter": 1,

@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched * (italic).\nwarn: A quotation runs over 5 paragraphs, or a » is missing in it. It starts: «فكّر سان جيرمان قليلًا."
+      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: «فكّر سان جيرمان قليلًا."
     },
     {
       "chapter": 1,

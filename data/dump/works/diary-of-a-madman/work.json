@@ -97,7 +97,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Memoirs of a Madman».\nwarn: Doubled word «إلخ إلخ».\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «آه يا عزيزي، ما ألذّ قدوم الربيع! قلبي يخفق كأنه ينتظر شيئً\nwarn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: «جلست صوفي إلى المائدة تخيط شيئًا. نظرتُ من النافذة وسلّيتُ "
+      "details": "fail: Latin sentence left in: «Memoirs of a Madman».\nwarn: Doubled word «إلخ إلخ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «آه يا عزيزي، ما ألذّ قدوم الربيع! قلبي يخفق كأنه ينتظر شيئً\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «جلست صوفي إلى المائدة تخيط شيئًا. نظرتُ من النافذة وسلّيتُ "
     },
     {
       "chapter": 1,

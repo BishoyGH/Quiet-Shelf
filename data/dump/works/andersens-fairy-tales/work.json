@@ -401,7 +401,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «mihi secus videtur».\nfail: Latin sentence left in: «locus docendi».\nfail: Latin sentence left in: «sine dubio».\nfail: Latin sentence left in: «Excellenza, miserabili».\nfail: Latin sentence left in: «Miserabili, miserabili, excellenza».\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: فأجاب الببغاء: «أوه! كانت تلك طيورًا همجية. لم تكن لها تربية"
+      "details": "fail: Latin sentence left in: «mihi secus videtur».\nfail: Latin sentence left in: «locus docendi».\nfail: Latin sentence left in: «sine dubio».\nfail: Latin sentence left in: «Excellenza, miserabili».\nfail: Latin sentence left in: «Miserabili, miserabili, excellenza».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ليتني كنت غنيًّا! هكذا كانت أمنيتي، نعم، هكذا، حين لم يكن ط\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: فأجاب الببغاء: «أوه! كانت تلك طيورًا همجية. لم تكن لها تربية"
     },
     {
       "chapter": 4,
@@ -512,8 +512,8 @@
       "chapterHash": "1854da9d3d9f7728f27799fe173816c79f44f8b524ce5b927de84040194b6104",
       "name": "leftovers",
       "version": 2,
-      "result": "fail",
-      "details": "warn: Doubled word «الطويل الطويل».\nfail: Unmatched « » quotation marks in the paragraph that starts: «أَلم يأتِ بعد؟»».\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «يتدلى فوق دربٍ ضيق في الجبل قصرٌ إقطاعي قديم. تنمو دائمة ال"
+      "result": "warn",
+      "details": "warn: Doubled word «الطويل الطويل».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «يتدلى فوق دربٍ ضيق في الجبل قصرٌ إقطاعي قديم. تنمو دائمة ال\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «في المملكة التي نحن فيها الآن تعيش أميرة ذكية ذكاءً خارقًا؛"
     },
     {
       "chapter": 6,
@@ -737,7 +737,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: وقال جندي القصدير: «لا أطيق ذلك! لقد ذرفت دموعًا من القصدير!"
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: وقال جندي القصدير: «لا أطيق ذلك! لقد ذرفت دموعًا من القصدير!"
     },
     {
       "chapter": 10,

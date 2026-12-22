@@ -737,7 +737,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched * (italic)."
+      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أنا آتٍ من أرضٍ في اللُّجّة الساطعة بالشمس،\\ حيث تنبت الحدا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «جزر المباركين، كما يقولون،\\ جزر المباركين،\\ هادئة سعيدة ليل\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «عن بروميثيوس، كيف بلا خوف\\ على حصون أولمبوس اللامعة\\ وضع قد\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «الإله الصانع الأعرج،\\ الشهير، شكّل من الطين الليّن\\ صورة عذ"
     },
     {
       "chapter": 1,
@@ -960,8 +960,8 @@
       "chapterHash": "dd8c8e4408f5ebd57786ea95e0550017c0135dbf954a92d4216b6f816043a2d2",
       "name": "leftovers",
       "version": 2,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ثم التفت على الغراب،\\ \"أيها الثرثار الماجن! انظر مصيرك!\\ لن\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ثم الملك أدميتوس، الذي كان\\ ذا ذوق نقي بحق إلهي،\\ قضى بأن غ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «خفّفي، أيتها الهاربة الجميلة، خفّفي سرعتك،\\ وأطردي مخاوفك، \nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أورفيوس بعوده جعل الأشجار،\\ وقمم الجبال المتجمدة،\\ تحني نفس"
     },
     {
       "chapter": 5,
@@ -1073,7 +1073,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched * (italic)."
+      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ناب الخنزير الأبيض قد اخترق فخذه البيضاء.\\ * * * * *\\ «يرقد"
     },
     {
       "chapter": 7,
@@ -1576,8 +1576,8 @@
       "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
       "name": "leftovers",
       "version": 2,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أنا يانوس؛ أقدم الحكام؛\\ أنظر إلى الأمام، وإلى الوراء، وإلى"
     },
     {
       "chapter": 16,
@@ -2289,7 +2289,7 @@
       "name": "dialect",
       "version": 2,
       "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×).\nwarn: Word that may be colloquial «بتدخل» (1×)."
+      "details": "warn: Word that may be colloquial «دي» (1×)."
     },
     {
       "chapter": 29,

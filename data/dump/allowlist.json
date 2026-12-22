@@ -14,5 +14,29 @@
     "check": "dialect",
     "value": "أزيك",
     "reason": "A character's name, Azik."
+  },
+  {
+    "id": "01a29d1e-2ded-7026-88c9-ebea5b30ad1c",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "dialect",
+    "value": "بتفكر",
+    "reason": "Verbal noun after بـ, not a verb."
+  },
+  {
+    "id": "01a29d1e-3150-77ba-adfd-4042c8ec5a81",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 29,
+    "check": "dialect",
+    "value": "بتدخل",
+    "reason": "Verbal noun after بـ, not a verb."
+  },
+  {
+    "id": "01a29d1e-343a-77f9-9ce8-c93ece2ba21f",
+    "work": "the-phantom-of-the-opera",
+    "chapter": 6,
+    "check": "dialect",
+    "value": "بتدخل",
+    "reason": "Verbal noun after بـ, not a verb."
   }
 ]

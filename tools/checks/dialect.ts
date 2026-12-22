@@ -80,24 +80,24 @@ const PREFIXED = [
   new RegExp(`^ه[ايتن]?(${stems})$`), // هقول، هاقول، هيقول، هتقول، هنقول
 ];
 
-// «ب» before a verbal noun is good Arabic and is spelled like the colloquial verb: بتفكّر، بتدخّل. These only warn.
-const VERBAL_NOUN = /^بت(فكر|دخل|عرف|فهم|نزل|مسك|فضل)$/;
+// «بت…» with a shadda can be «ب» and a verbal noun, which is good Arabic (بتفكّر، بتدخّل), so it only warns.
+const VERBAL_NOUN = /^و?بت[^ّ]+ّ/;
 
 export const dialect: Check = {
   name: 'dialect',
   version: 2,
   run({ chapter, allow }) {
     const seen = new Map<string, { kind: 'fail' | 'warn'; count: number }>();
-    for (const { word } of arabicWords(chapter.body)) {
+    for (const { word, raw } of arabicWords(chapter.body)) {
       const key = bare(word);
       const base = key.length > 3 && key.startsWith('و') ? key.slice(1) : key;
       let kind: 'fail' | 'warn' | undefined;
       if (NEVER.has(key) || NEVER.has(base)) kind = 'fail';
-      else if (VERBAL_NOUN.test(key) || VERBAL_NOUN.test(base)) kind = 'warn';
-      else if (PREFIXED.some((p) => p.test(key) || p.test(base))) kind = 'fail';
+      else if (PREFIXED.some((p) => p.test(key) || p.test(base))) kind = VERBAL_NOUN.test(raw) ? 'warn' : 'fail';
       else if (MAYBE.has(key)) kind = 'warn';
       if (!kind || allow('dialect', word) || allow('dialect', key)) continue;
       const entry = seen.get(word) ?? { kind, count: 0 };
+      if (kind === 'fail') entry.kind = kind; // the same word with and without its shadda
       entry.count++;
       seen.set(word, entry);
     }

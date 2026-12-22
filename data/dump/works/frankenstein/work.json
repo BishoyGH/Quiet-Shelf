@@ -807,8 +807,8 @@
       "chapterHash": "8e601ddaba50887fe98c012d30f7d4cf74fa7b69d0e4d038d80390f277d67ccc",
       "name": "leftovers",
       "version": 2,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ابن عمي العزيز، لقد كنتَ مريضًا، مريضًا جدًا، وحتى رسائل هن"
     },
     {
       "chapter": 10,
@@ -863,8 +863,8 @@
       "chapterHash": "cdca78fa96b7d2fe5b893c2145985221cdf306571eae15b74f5a9e306bbec6e0",
       "name": "leftovers",
       "version": 2,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «عزيزي فيكتور، «لعلك انتظرتَ بفارغ الصبر رسالة تحدد موعد عود"
     },
     {
       "chapter": 11,
@@ -920,7 +920,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: وتابعت الضحية التعيسة: «أعلم كم يثقل هذا الظرف الواحد عليّ و"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: وتابعت الضحية التعيسة: «أعلم كم يثقل هذا الظرف الواحد عليّ و"
     },
     {
       "chapter": 12,
@@ -1088,7 +1088,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 18 paragraphs, or a » is missing in it. It starts: «بصعوبة بالغة أتذكر العهد الأول لوجودي؛ فكل أحداث تلك الفترة"
+      "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it. It starts: «بصعوبة بالغة أتذكر العهد الأول لوجودي؛ فكل أحداث تلك الفترة"
     },
     {
       "chapter": 15,
@@ -1144,7 +1144,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 19 paragraphs, or a » is missing in it. It starts: «استلقيتُ على قشي، لكنني لم أستطع النوم. فكّرتُ في أحداث الي"
+      "details": "warn: A quotation opens again over 19 paragraphs, or a » is missing in it. It starts: «استلقيتُ على قشي، لكنني لم أستطع النوم. فكّرتُ في أحداث الي"
     },
     {
       "chapter": 16,
@@ -1200,7 +1200,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 22 paragraphs, or a » is missing in it. It starts: «أسرع الآن إلى الجزء الأشد تأثيرًا من حكايتي. سأروي أحداثًا "
+      "details": "warn: A quotation opens again over 22 paragraphs, or a » is missing in it. It starts: «أسرع الآن إلى الجزء الأشد تأثيرًا من حكايتي. سأروي أحداثًا "
     },
     {
       "chapter": 17,
@@ -1256,7 +1256,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 20 paragraphs, or a » is missing in it. It starts: «مضى بعض الوقت قبل أن أعرف تاريخ أصدقائي. كان تاريخًا لا يمك"
+      "details": "warn: A quotation opens again over 20 paragraphs, or a » is missing in it. It starts: «مضى بعض الوقت قبل أن أعرف تاريخ أصدقائي. كان تاريخًا لا يمك"
     },
     {
       "chapter": 18,
@@ -1312,7 +1312,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 38 paragraphs, or a » is missing in it. It starts: «هذا كان تاريخ سكان بيتي الأحباء. وقد أثّر فيّ تأثيرًا عميقً"
+      "details": "warn: A quotation opens again over 38 paragraphs, or a » is missing in it. It starts: «هذا كان تاريخ سكان بيتي الأحباء. وقد أثّر فيّ تأثيرًا عميقً"
     },
     {
       "chapter": 19,
@@ -1368,7 +1368,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 37 paragraphs, or a » is missing in it. It starts: «أيها الخالق الملعون، الملعون! لماذا عشتُ؟ لماذا لم أُطفئ، ف"
+      "details": "warn: A quotation opens again over 37 paragraphs, or a » is missing in it. It starts: «أيها الخالق الملعون، الملعون! لماذا عشتُ؟ لماذا لم أُطفئ، ف"
     },
     {
       "chapter": 20,
@@ -1704,7 +1704,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «قطرة قطرة»."
+      "details": "warn: Doubled word «قطرة قطرة».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «صديقي العزيز، «سررتُ أبلغ السرور بتلقي رسالة من عمي مؤرخة م"
     },
     {
       "chapter": 26,
@@ -1816,7 +1816,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: صدر حكمه، ولم يكن في وسعي إلا أن أحزن وأصبر. جلستُ بجانب فرا\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: قال الشيطان: «وهل تحلم؟ أتظن أنني كنت حينئذ ميت الإحساس بالع\nwarn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: قاطعني الكائن: «أوه، ليس هكذا، ليس هكذا. ومع ذلك لا بد أن ذل"
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: صدر حكمه، ولم يكن في وسعي إلا أن أحزن وأصبر. جلستُ بجانب فرا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: قال الشيطان: «وهل تحلم؟ أتظن أنني كنت حينئذ ميت الإحساس بالع\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: قاطعني الكائن: «أوه، ليس هكذا، ليس هكذا. ومع ذلك لا بد أن ذل"
     },
     {
       "chapter": 28,

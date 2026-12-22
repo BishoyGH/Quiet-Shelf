@@ -88,7 +88,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 5 paragraphs, or a » is missing in it. It starts: «حسنًا يا سيدي،» يهمس، «ذهب هنري إلى البيت وأحضر عدة الدفن، \nwarn: A quotation runs over 9 paragraphs, or a » is missing in it. It starts: «كانت الليلة نفسها، انتبه، قرب الفجر، وبعد ثماني ساعات بالضب"
+      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: «حسنًا يا سيدي،» يهمس، «ذهب هنري إلى البيت وأحضر عدة الدفن، \nwarn: A quotation opens again over 9 paragraphs, or a » is missing in it. It starts: «كانت الليلة نفسها، انتبه، قرب الفجر، وبعد ثماني ساعات بالضب"
     },
     {
       "chapter": 1,

@@ -88,7 +88,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 4 paragraphs, or a » is missing in it. It starts: «إذن كنتَ تدرس أسطورة ييغ؟» قال متأملًا بنبرة وقورة. «أعلم أ\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «يا ويلي يا أود، لماذا فعلت هذا؟ ألم تسمعي كل الحكايات التي "
+      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «إذن كنتَ تدرس أسطورة ييغ؟» قال متأملًا بنبرة وقورة. «أعلم أ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «يا ويلي يا أود، لماذا فعلت هذا؟ ألم تسمعي كل الحكايات التي "
     },
     {
       "chapter": 1,

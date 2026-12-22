@@ -831,7 +831,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: An unmatched [ or ] (broken link or footnote)."
+      "details": "fail: An unmatched [ or ] (broken link or footnote).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أتسرعُ قليلًا؟» قال الحدّوقُ للحلزونْ، «فخنزيرُ البحرِ خلفَ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «حساءٌ جميلٌ، غنيٌّ أخضرُ، ينتظرُ في إناءٍ ساخنٍ يُشتهى! مَن"
     },
     {
       "chapter": 10,

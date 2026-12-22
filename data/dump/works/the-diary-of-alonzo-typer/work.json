@@ -92,7 +92,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «De Vermis Mysteriis».\nwarn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «إن أسرار الأولين البدائيين الوحوش»، ورد في النص المعقد، «ال"
+      "details": "fail: Latin sentence left in: «De Vermis Mysteriis».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «إن أسرار الأولين البدائيين الوحوش»، ورد في النص المعقد، «ال"
     },
     {
       "chapter": 1,

@@ -95,7 +95,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Doubled word «ما ما».\nfail: Unmatched « » quotation marks in the paragraph that starts: «\"وفي الوقت الذي قطعتُ فيه الخصلة الأخيرة أو اقتلعتُها سمعتُ\nwarn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation runs over 100 paragraphs, or a » is missing in it. It starts: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا"
+      "details": "fail: Doubled word «ما ما».\nfail: Unmatched « » quotation marks in the paragraph that starts: «\"وفي الوقت الذي قطعتُ فيه الخصلة الأخيرة أو اقتلعتُها سمعتُ\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation opens again over 100 paragraphs, or a » is missing in it. It starts: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا"
     },
     {
       "chapter": 1,

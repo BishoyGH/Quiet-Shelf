@@ -94,8 +94,8 @@
       "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
       "name": "leftovers",
       "version": 2,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
     },
     {
       "chapter": 1,

@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Doubled word «لا لا».\nwarn: A quotation runs over 21 paragraphs, or a » is missing in it. It starts: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
+      "details": "fail: Doubled word «لا لا».\nwarn: A quotation opens again over 21 paragraphs, or a » is missing in it. It starts: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
     },
     {
       "chapter": 1,

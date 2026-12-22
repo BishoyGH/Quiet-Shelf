@@ -92,7 +92,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 14 paragraphs, or a » is missing in it. It starts: «قبل نحو أربعة أشهر وجدتُ نفسي بلا عمل. وأعلن فان أليستر عن \nwarn: A quotation runs over 24 paragraphs, or a » is missing in it. It starts: «التفت الأستاذ فان أليستر إلينا وعليه سيماء الرضا المطلق. كا\nwarn: A quotation runs over 8 paragraphs, or a » is missing in it. It starts: «وقف العالم ساكنًا لحظة طويلة رهيبة، ثم جننتُ، جننتُ جنونًا \nwarn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: «بعد أن خرج مالكولم عصر اليوم، أرسل الأستاذ في طلبي إلى الور"
+      "details": "warn: A quotation opens again over 14 paragraphs, or a » is missing in it. It starts: «قبل نحو أربعة أشهر وجدتُ نفسي بلا عمل. وأعلن فان أليستر عن \nwarn: A quotation opens again over 24 paragraphs, or a » is missing in it. It starts: «التفت الأستاذ فان أليستر إلينا وعليه سيماء الرضا المطلق. كا\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it. It starts: «وقف العالم ساكنًا لحظة طويلة رهيبة، ثم جننتُ، جننتُ جنونًا \nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «بعد أن خرج مالكولم عصر اليوم، أرسل الأستاذ في طلبي إلى الور"
     },
     {
       "chapter": 1,

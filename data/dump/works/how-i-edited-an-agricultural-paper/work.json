@@ -84,7 +84,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: فقال السيد المسن وهو يضع نظارته وينظر إليّ من فوقها بحدة، وي"
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: فقال السيد المسن وهو يضع نظارته وينظر إليّ من فوقها بحدة، وي"
     },
     {
       "chapter": 1,

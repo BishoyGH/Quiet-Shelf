@@ -480,7 +480,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation runs over 7 paragraphs, or a » is missing in it. It starts: «السيد ويلمارث، على ما أظن؟ عليك أن تعذرني لأنني لا أقف. إنن\nwarn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «هناك أربعة أنواع من الأجهزة هنا يا ويلمارث،» همس الصوت. «أر\nwarn: A quotation runs over 3 paragraphs, or a » is missing in it. It starts: «سيد ويلمارث،» قال، «آمل ألا أفزعك. أنا إنسان مثلك، وإن كان \nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: ولما ارتعت ارتعادة عنيفة توقف المتكلم لحظة قبل أن يختم. «فيا"
+      "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it. It starts: «السيد ويلمارث، على ما أظن؟ عليك أن تعذرني لأنني لا أقف. إنن\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «هناك أربعة أنواع من الأجهزة هنا يا ويلمارث،» همس الصوت. «أر\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «سيد ويلمارث،» قال، «آمل ألا أفزعك. أنا إنسان مثلك، وإن كان \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: ولما ارتعت ارتعادة عنيفة توقف المتكلم لحظة قبل أن يختم. «فيا"
     },
     {
       "chapter": 7,
