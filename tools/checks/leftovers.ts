@@ -62,8 +62,9 @@ function quotes(body: string): { bad?: string; runs: { start: string; count: num
       }
     }
     const again = depths.get(0);
+    const goesOn = (paras[i + 1] ?? '').startsWith('«');
     if (again === undefined) {
-      if (!(paras[i + 1] ?? '').startsWith('«')) return { bad: p, runs };
+      if (!goesOn) return { bad: p, runs };
       if (!run) {
         run = { start: p, count: 1 };
         runs.push(run);
@@ -72,7 +73,8 @@ function quotes(body: string): { bad?: string; runs: { start: string; count: num
     } else {
       if (again && !run) runs.push({ start: p, count: 1 });
       run = undefined;
-      depths = new Map([[0, false]]);
+      // The reading in which the quotation is still open stays possible only if the next paragraph can go on with it.
+      depths = new Map([...(goesOn ? depths : []), [0, false]]);
     }
   }
   return { runs };

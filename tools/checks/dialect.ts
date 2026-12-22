@@ -81,7 +81,9 @@ const PREFIXED = [
 ];
 
 // «بت…» with a shadda can be «ب» and a verbal noun, which is good Arabic (بتفكّر، بتدخّل), so it only warns.
-const VERBAL_NOUN = /^و?بت[^ّ]+ّ/;
+// «بتت…» can only be the verb.
+const VERBAL_NOUN = /^و?بت(?!ت)[^ّ]+ّ/;
+const onlyShadda = (w: string) => w.replace(/[\u0610-\u061A\u064B-\u0650\u0652-\u065F\u0670\u0640]/g, '');
 
 export const dialect: Check = {
   name: 'dialect',
@@ -93,7 +95,8 @@ export const dialect: Check = {
       const base = key.length > 3 && key.startsWith('و') ? key.slice(1) : key;
       let kind: 'fail' | 'warn' | undefined;
       if (NEVER.has(key) || NEVER.has(base)) kind = 'fail';
-      else if (PREFIXED.some((p) => p.test(key) || p.test(base))) kind = VERBAL_NOUN.test(raw) ? 'warn' : 'fail';
+      else if (PREFIXED.some((p) => p.test(key) || p.test(base)))
+        kind = VERBAL_NOUN.test(onlyShadda(raw)) ? 'warn' : 'fail';
       else if (MAYBE.has(key)) kind = 'warn';
       if (!kind || allow('dialect', word) || allow('dialect', key)) continue;
       const entry = seen.get(word) ?? { kind, count: 0 };
