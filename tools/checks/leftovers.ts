@@ -34,18 +34,34 @@ const PARTICLES = new Set([
   'كل',
 ]);
 
-// A quotation may run over several paragraphs: each opens with « and only the last closes it.
-function badQuotes(body: string): boolean {
-  const paras = body.split(/\n{2,}/).map((p) => p.trim());
+// A quotation may run over several paragraphs or lines of verse: each opens with « and only the last closes it.
+// A closing mark that is missing before another quotation looks the same, so the runs are returned as well.
+function quotes(body: string): { bad?: string; runs: { start: string; count: number }[] } {
+  const paras = body
+    .split(/\n\s*\n/) // a block quotation (>) is one paragraph: its stanzas need not open again
+    .map((p) => p.replace(/^\s*(?:>[ \t]*)+/gm, '').trim())
+    .filter((p) => p && !/^(?:\\?\*\s*)+$/.test(p)); // a section break does not end a quotation
+  const runs: { start: string; count: number }[] = [];
   let depth = 0;
+  let run: (typeof runs)[number] | undefined;
   for (const [i, p] of paras.entries()) {
-    for (const c of p) {
-      if (c === '«') depth++;
-      else if (c === '»' && --depth < 0) return true;
+    for (const line of p.split('\n')) {
+      const text = line.trim();
+      for (const c of depth > 0 && text.startsWith('«') ? text.slice(1) : text) {
+        if (c === '«') depth++;
+        else if (c === '»' && --depth < 0) return { bad: p, runs };
+      }
     }
-    if (depth > 0 && !(paras[i + 1] ?? '').startsWith('«')) return true;
+    if (depth > 0) {
+      if (!(paras[i + 1] ?? '').startsWith('«')) return { bad: p, runs };
+      if (!run) {
+        run = { start: p, count: 1 };
+        runs.push(run);
+      }
+      run.count++;
+    } else run = undefined;
   }
-  return false;
+  return { runs };
 }
 
 function unmatched(body: string, open: string, close: string): boolean {
@@ -59,7 +75,7 @@ function unmatched(body: string, open: string, close: string): boolean {
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 1,
+  version: 2,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -95,7 +111,14 @@ export const leftovers: Check = {
     const bare = body.replace(/\[\^[^\]\n]+\]:?/g, '').replace(/\[[^\][\n]*\]/g, '');
     if (/[[\]]/.test(bare)) fail('An unmatched [ or ] (broken link or footnote).');
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
-    if (badQuotes(body)) fail('Unmatched « » quotation marks.');
+    const { bad, runs } = quotes(body);
+    const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
+    if (bad) fail(`Unmatched « » quotation marks in the paragraph that starts: ${start(bad)}`);
+    for (const r of runs)
+      out.push({
+        result: 'warn',
+        message: `A quotation runs over ${r.count} paragraphs, or a » is missing in it. It starts: ${start(r.start)}`,
+      });
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');
     if ((body.match(/"/g) ?? []).length % 2) fail('Unmatched " quotation mark.');
 

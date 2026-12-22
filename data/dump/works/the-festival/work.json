@@ -62,14 +62,6 @@
       "chapter": 1,
       "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -78,17 +70,9 @@
       "chapter": 1,
       "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -102,17 +86,9 @@
       "chapter": 1,
       "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Efficiunt daemones, ut quae non sunt, si»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 1,

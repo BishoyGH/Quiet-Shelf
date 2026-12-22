@@ -62,14 +62,6 @@
       "chapter": 1,
       "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -78,17 +70,9 @@
       "chapter": 1,
       "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -102,17 +86,9 @@
       "chapter": 1,
       "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
       "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
-      "name": "length",
-      "version": 1,
+      "version": 2,
       "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "warn: A quotation runs over 5 paragraphs, or a » is missing in it. It starts: «حسنًا يا سيدي،» يهمس، «ذهب هنري إلى البيت وأحضر عدة الدفن، \nwarn: A quotation runs over 9 paragraphs, or a » is missing in it. It starts: «كانت الليلة نفسها، انتبه، قرب الفجر، وبعد ثماني ساعات بالضب"
     },
     {
       "chapter": 1,

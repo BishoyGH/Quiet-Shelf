@@ -69,14 +69,6 @@
       "chapter": 1,
       "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -85,17 +77,9 @@
       "chapter": 1,
       "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -109,17 +93,9 @@
       "chapter": 1,
       "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
       "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "length",
-      "version": 1,
+      "version": 2,
       "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "warn: A quotation runs over 4 paragraphs, or a » is missing in it. It starts: «أذكر الشفق والقمر والأغاني الناعمة، والنافذة التي هُدهدت عن\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «ليكن، أيها الصغير؛ إن كان أحد في هذا المكان الحجري يتوق إلى"
     },
     {
       "chapter": 1,

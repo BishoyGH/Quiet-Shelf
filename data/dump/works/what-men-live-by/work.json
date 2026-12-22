@@ -65,14 +65,6 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
-      "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
       "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "completeness",
       "version": 2,
@@ -83,17 +75,9 @@
       "chapter": 1,
       "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -107,17 +91,9 @@
       "chapter": 1,
       "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "warn: Doubled word «يتعلم يتعلم».\nwarn: Doubled word «طق طق».\nfail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
-      "name": "length",
-      "version": 1,
+      "version": 2,
       "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "warn: Doubled word «يتعلم يتعلم».\nwarn: Doubled word «طق طق».\nwarn: A quotation runs over 2 paragraphs, or a » is missing in it. It starts: «مضى نحو ست سنين منذ مات أبوهما وأمهما، كلاهما في أسبوع واحد\nwarn: A quotation runs over 5 paragraphs, or a » is missing in it. It starts: وفهم سيمون وماتريونا من الذي كان يعيش معهما، ومن الذي كسواه \nwarn: A quotation runs over 6 paragraphs, or a » is missing in it. It starts: «قد تعلمت أن جميع الناس لا يحيون بعنايتهم بأنفسهم بل بالمحبة"
     },
     {
       "chapter": 1,

@@ -268,11 +268,11 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 | Check (P4.3) | Fails when |
 |---|---|
-| dialect | A word that is never MSA appears outside the allow-list: ده، دلوقتي، إزاي، إزيك، عايز، عاوز، كده، بتاع، أوي، علشان، عشان، مش، بقى، فين، اللي، بلاش، شوية، انتي, or a هـ/بـ prefix on a present verb. Words that can also be MSA (كمان، حاجة، يعني، دي، إيه، أمال، زي، خد، ماشي) only warn. |
+| dialect | A word that is never MSA appears outside the allow-list: ده، دلوقتي، إزاي، إزيك، عايز، عاوز، كده، بتاع، أوي، علشان، عشان، مش، بقى، فين، اللي، بلاش، شوية، انتي, or a هـ/بـ prefix on a present verb. بـ before a verbal noun that is spelled the same (بتفكّر، بتدخّل) only warns. Words that can also be MSA (كمان، حاجة، يعني، دي، إيه، أمال، زي، خد، ماشي) only warn. |
 | completeness | A source paragraph is unmatched with no reason, or the saved alignment is older than the text or the source. Splits and merges that put the paragraph counts more than 5% apart only warn |
 | length | A chapter's Arabic/source length ratio is more than 30% from the work's median, not counting unmatched paragraphs with a reason |
 | glossary | A name in the source (not counting unmatched paragraphs with a reason) lacks its glossary form, or a known variant appears |
-| leftovers | Untranslated Latin or Cyrillic sentences, doubled words, broken Markdown, unmatched quotation marks or footnotes |
+| leftovers | Untranslated Latin or Cyrillic sentences, doubled words, broken Markdown, unmatched quotation marks or footnotes. A quotation that goes on into the next paragraph opens again with « there; each such quotation warns, because a missing » looks the same |
 | bible | A recorded verse is not in the chapter word for word |
 | metadata | A required field is missing, a source link is dead, or an image lacks alt text |
 
@@ -316,6 +316,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.3 Catalogue-wide scripted fixes.** Run every check on all works and fix what it finds before reading begins, so that review sessions are not spent on mechanical errors.
   - Needs: P4.3, P6.1
   - Done when: `qs check --all` passes, or each remaining failure is a listed exception.
+  - Progress (2026-12-22): the checks were wrong about quotations over several paragraphs and about بـ before a verbal noun; both are corrected, and two names are exceptions. Failing chapters went from 189 to 105, in 47 works: 54 chapters with foreign phrases, 39 with quotation marks, 16 with a glossary variant, and a few others.
 - [ ] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words. [List](#b01)
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
