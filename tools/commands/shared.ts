@@ -43,6 +43,15 @@ export function clearChecks(db: Db, work: string, chapter?: number) {
     .run();
 }
 
+// After a change to one chapter's alignment. Its length ratio moves the median of the work, which every chapter
+// is compared with, so the length results of the other chapters go too.
+export function clearAlignmentChecks(db: Db, work: string, chapter: number) {
+  clearChecks(db, work, chapter);
+  db.delete(checks)
+    .where(and(eq(checks.work, work), eq(checks.name, 'length')))
+    .run();
+}
+
 // Text that went through the wrong encoding: replacement characters, Arabic turned into
 // question marks (Windows PowerShell pipes), or UTF-8 read as a one-byte code page.
 const FILE_HINT = 'Put the text in a UTF-8 file and pass it with --file.';

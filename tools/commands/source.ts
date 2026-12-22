@@ -4,11 +4,20 @@ import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { alignments, chapters, sources } from '../../src/db/schema';
+import { alignmentEdits, alignments, chapters, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { AUTO_REASON, align, gaps, isExplained, isGap } from '../source/align';
+import { AUTO_REASON, align, gaps, isGap, isJudged } from '../source/align';
 import { type Fetcher, fetchSource, fetchUrl, readSource, toParagraphs } from '../source/fetch';
-import { assertReadable, clearChecks, dbOption, readUtf8, requireWork, withDb } from './shared';
+import {
+  assertReadable,
+  clearAlignmentChecks,
+  clearChecks,
+  dbOption,
+  readUtf8,
+  requireSession,
+  requireWork,
+  withDb,
+} from './shared';
 
 export const SOURCES = 'data/sources';
 const text = { type: 'string' } as const;
@@ -76,31 +85,65 @@ type Alignment = typeof alignments.$inferSelect;
 const gapName = (a: { arabicParagraphs: number[]; sourceParagraphs: number[] }) =>
   a.sourceParagraphs.length ? `source ${a.sourceParagraphs.join('+')}` : `arabic ${a.arabicParagraphs.join('+')}`;
 
-// Records why a paragraph has no partner, in the saved alignment.
-function explainGap(
+// After a change to the alignment of one chapter with one source.
+function recordEdit(db: Db, work: string, chapter: number, sourceId: string, session: string) {
+  db.insert(alignmentEdits)
+    .values({ id: Bun.randomUUIDv7(), work, chapter, sourceId, session, at: new Date().toISOString() })
+    .run();
+  clearAlignmentChecks(db, work, chapter);
+}
+
+// Settles a gap of the saved alignment by hand: --reason says why the paragraph has no partner, and --with
+// joins it to its real partner, a paragraph on the other side that the aligner did not match it with.
+function settleGap(
   db: Db,
   saved: Alignment[],
-  given: { source?: string; arabic?: string; reason?: string },
+  given: { source?: string; arabic?: string; reason?: string; with?: string; session?: string },
   current: { chapterHash: string; sourceHash: string | null },
 ): string {
-  if ((given.source === undefined) === (given.arabic === undefined) || given.reason === undefined)
-    throw new Error('Use: qs align <slug> <chapter> --source N | --arabic N --reason <why it has no partner>');
-  const reason = assertReadable(given.reason, '--reason').trim();
+  if (
+    (given.source === undefined) === (given.arabic === undefined) ||
+    (given.reason === undefined) === (given.with === undefined)
+  )
+    throw new Error(
+      'Use: qs align <slug> <chapter> --source N | --arabic N, with --reason <why it has no partner> or --with <paragraph on the other side>',
+    );
+  const session = requireSession(given.session);
   if (!saved.length) throw new Error('The chapter has no saved alignment. Run `qs align` with --save first.');
   if (saved.some((a) => a.chapterHash !== current.chapterHash || a.sourceHash !== current.sourceHash))
     throw new Error('The saved alignment is out of date. Run `qs align` with --save again first.');
   const name = given.source === undefined ? `arabic ${Number(given.arabic)}` : `source ${Number(given.source)}`;
   const gap = saved.find((a) => isGap(a) && gapName(a) === name);
   if (!gap) throw new Error(`The saved alignment has no gap at ${name}.`);
-  db.$client.transaction(() => {
+  recordEdit(db, gap.work, gap.chapter, gap.sourceId, session);
+  const next = `Run \`qs check ${gap.work}\` again.`;
+
+  if (given.reason !== undefined) {
+    const reason = assertReadable(given.reason, '--reason').trim();
     db.update(alignments).set({ reason }).where(eq(alignments.id, gap.id)).run();
-    clearChecks(db, gap.work, gap.chapter);
-  })();
-  return `Recorded the reason for ${name}. Run \`qs check ${gap.work}\` again.`;
+    return `Recorded the reason for ${name}. ${next}`;
+  }
+  const other = given.source === undefined ? 'sourceParagraphs' : 'arabicParagraphs';
+  const partner = saved.find((a) => a[other].includes(Number(given.with)));
+  const otherName = `${given.source === undefined ? 'source' : 'arabic'} ${given.with}`;
+  if (!partner) throw new Error(`The saved alignment has no ${otherName}.`);
+  const joined = `${name} joined by hand to ${otherName}`;
+  const sorted = (a: number[], b: number[]) => [...a, ...b].sort((x, y) => x - y);
+  db.delete(alignments).where(eq(alignments.id, gap.id)).run();
+  db.update(alignments)
+    .set({
+      arabicParagraphs: sorted(partner.arabicParagraphs, gap.arabicParagraphs),
+      sourceParagraphs: sorted(partner.sourceParagraphs, gap.sourceParagraphs),
+      // A reason why the partner had none is no longer true.
+      reason: !isGap(partner) && isJudged(partner) ? `${partner.reason}; ${joined}` : joined,
+    })
+    .where(eq(alignments.id, partner.id))
+    .run();
+  return `Recorded: ${joined}. ${next}`;
 }
 
 // qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save]
-// qs align <slug> <n> [--role] --source <paragraph> | --arabic <paragraph> --reason <text>
+// qs align <slug> <n> [--role] --source <paragraph> | --arabic <paragraph>, --reason <text> | --with <paragraph>
 export function alignCommand(argv: string[]): string {
   const { values, positionals } = parseArgs({
     args: argv,
@@ -115,6 +158,8 @@ export function alignCommand(argv: string[]): string {
       source: text,
       arabic: text,
       reason: text,
+      with: text,
+      session: text,
     },
   });
   const [slug, n] = positionals;
@@ -123,7 +168,8 @@ export function alignCommand(argv: string[]): string {
     throw new Error('Use: qs align <slug> <chapter> [--from N --to N] [--save]');
   const role = values.role ?? 'original';
   const file = join(values.dir ?? SOURCES, slug ?? '', `${role}.txt`);
-  return withDb(values.db, (db) => {
+  // One transaction: a parallel run must not work from the rows as they were before this one.
+  const run = (db: Db): string => {
     const { work, row } = findSource(db, slug, role);
     const chapter = db
       .select()
@@ -137,10 +183,10 @@ export function alignCommand(argv: string[]): string {
       eq(alignments.sourceId, row.id),
     );
     const saved = db.select().from(alignments).where(ofChapter).all();
-    if (values.source !== undefined || values.arabic !== undefined || values.reason !== undefined) {
+    if ([values.source, values.arabic, values.reason, values.with].some((v) => v !== undefined)) {
       if (values.save || values.from !== undefined || values.to !== undefined)
-        throw new Error('Record a reason on its own, without --save, --from or --to.');
-      return explainGap(db, saved, values, { chapterHash: chapter.bodyHash, sourceHash: row.textHash });
+        throw new Error('Settle a gap on its own, without --save, --from or --to.');
+      return settleGap(db, saved, values, { chapterHash: chapter.bodyHash, sourceHash: row.textHash });
     }
     if (!existsSync(file)) throw new Error(`Fetch the source first: qs source fetch ${work.slug} --role ${role}`);
     const raw = readSource(file);
@@ -158,10 +204,11 @@ export function alignCommand(argv: string[]): string {
     }));
     const bad = gaps(beads);
     // A reason stays with its paragraph only while the text on that side is the same: otherwise the
-    // number may now mean another paragraph.
-    const explained = saved.filter(isExplained);
+    // number may now mean another paragraph. A join by hand depends on both sides and is always redone.
+    const judged = saved.filter(isJudged);
     const reasons = new Map(
-      explained
+      judged
+        .filter(isGap)
         .filter((a) => (a.sourceParagraphs.length ? a.sourceHash === row.textHash : a.chapterHash === chapter.bodyHash))
         .map((a) => [gapName(a), a.reason]),
     );
@@ -169,26 +216,26 @@ export function alignCommand(argv: string[]): string {
     const reasonOf = (b: (typeof beads)[number]) =>
       b.arabic.length && b.source.length ? null : (reasons.get(nameOf(b)) ?? AUTO_REASON);
     const kept = new Set(beads.filter((b) => (reasonOf(b) ?? AUTO_REASON) !== AUTO_REASON).map(nameOf));
-    const lost = explained.filter((a) => !kept.has(gapName(a)));
-    if (values.save) {
-      db.$client.transaction(() => {
-        db.delete(alignments).where(ofChapter).run();
-        for (const b of beads)
-          db.insert(alignments)
-            .values({
-              id: Bun.randomUUIDv7(),
-              work: work.slug,
-              chapter: number,
-              sourceId: row.id,
-              chapterHash: chapter.bodyHash,
-              sourceHash: row.textHash as string,
-              arabicParagraphs: b.arabic,
-              sourceParagraphs: b.source,
-              reason: reasonOf(b),
-            })
-            .run();
-        clearChecks(db, work.slug, number); // completeness and length read the alignment
-      })();
+    const lost = judged.filter((a) => !isGap(a) || !kept.has(gapName(a)));
+    const next = beads.map((b) => ({
+      chapterHash: chapter.bodyHash,
+      sourceHash: row.textHash as string,
+      arabicParagraphs: b.arabic,
+      sourceParagraphs: b.source,
+      reason: reasonOf(b),
+    }));
+    const key = (a: (typeof next)[number]) =>
+      JSON.stringify([a.chapterHash, a.sourceHash, a.arabicParagraphs, a.sourceParagraphs, a.reason]);
+    const same = JSON.stringify(saved.map(key).sort()) === JSON.stringify(next.map(key).sort());
+    // Saving the same alignment again changes nothing, so it must not cancel a review.
+    if (values.save && !same) {
+      const session = requireSession(values.session);
+      db.delete(alignments).where(ofChapter).run();
+      for (const a of next)
+        db.insert(alignments)
+          .values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, sourceId: row.id, ...a })
+          .run();
+      recordEdit(db, work.slug, number, row.id, session);
     }
     const chars = (ps: string[]) => ps.reduce((n, p) => n + p.length, 0);
     const shorter = chars(all.slice(from - 1, to)) < chars(arabic) * 0.3;
@@ -203,7 +250,7 @@ export function alignCommand(argv: string[]): string {
         ? `${bad.length} to look at:\n${lines.slice(0, 20).join('\n')}${lines.length > 20 ? `\n  … and ${lines.length - 20} more` : ''}`
         : 'No gaps.',
       lost.length
-        ? `Reasons ${values.save ? 'not kept' : 'that --save will not keep'}; record them again if they still apply:\n${lost.map((a) => `  ${gapName(a)}: ${a.reason}`).join('\n')}`
+        ? `Decisions ${values.save ? 'not kept' : 'that --save will not keep'}; record them again if they still apply:\n${lost.map((a) => `  ${gapName(a)}: ${a.reason}`).join('\n')}`
         : '',
       shorter
         ? 'Warning: the source is much shorter than the chapter. It may be a contents page, or a chapter needs --from and --to.'
@@ -211,5 +258,6 @@ export function alignCommand(argv: string[]): string {
     ]
       .filter(Boolean)
       .join('\n');
-  });
+  };
+  return withDb(values.db, (db) => db.$client.transaction(() => run(db)).immediate());
 }

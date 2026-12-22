@@ -7,6 +7,7 @@ import type { Db } from '../../src/db/client';
 import { alignments, CATEGORIES, FINDING_STATUSES, findings, reviews, SEVERITIES, VERDICTS } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
+import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
 import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
@@ -122,16 +123,44 @@ function sampleText(db: Db, r: Records, sample: number[]) {
     .join('\n\n');
 }
 
+// The range of the alignment and what sessions decided by hand in it. A wrong range or reason would hide an
+// omission, so each stage judges them.
+function alignmentText(r: Records, dir: string): string {
+  if (!r.aligned || !r.alignment.length) return '';
+  const { role, textHash } = r.aligned;
+  const used = r.alignment.flatMap((a) => a.sourceParagraphs);
+  const range = used.length
+    ? `\nThe chapter is aligned with paragraphs ${Math.min(...used)} to ${Math.max(...used)} of the ${role} source. Check that nothing of the chapter lies outside them.`
+    : '';
+  const judged = r.alignment.filter(isJudged);
+  if (!judged.length) return range;
+  if (r.alignment.some((a) => a.chapterHash !== r.chapter.bodyHash || a.sourceHash !== textHash))
+    return `${range}\nThe alignment is out of date, so its paragraph numbers may be wrong. Align again and judge each decision made by hand:\n${judged.map((a) => `- ${a.reason}`).join('\n')}`;
+  const file = join(dir, r.chapter.work, `${role}.txt`);
+  const raw = existsSync(file) ? readSource(file) : '';
+  const source = hashText(raw) === textHash ? toParagraphs(raw) : undefined;
+  const arabic = toParagraphs(r.chapter.body);
+  const missing = `(not here: run qs source fetch ${r.chapter.work} --role ${role})`;
+  const lines = judged.flatMap((a) => [
+    `- ${isGap(a) ? 'No partner' : 'Joined'}: ${a.reason}`,
+    ...a.sourceParagraphs.map((n) => `  ${role} ${n}: ${source ? source[n - 1] : missing}`),
+    ...a.arabicParagraphs.map((n) => `  arabic ${n}: ${arabic[n - 1]}`),
+  ]);
+  return `${range}\nDecided by hand in the alignment. Check that each is right; one that hides an omission is a finding:\n${lines.join('\n')}`;
+}
+
 function start(db: Db, stage: Stage, r: Records, session: string, v: Values): string {
   const { chapter } = r;
   const name = `${chapter.work} chapter ${chapter.number}`;
   const count = toParagraphs(chapter.body).length;
+  const dir = v.dir ?? SOURCES;
   const instructions = (sample: number[]) =>
     [
       `Verification of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
       `Do not open the review's findings or work.json. Then run: qs verify sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
       '',
       sampleText(db, r, sample),
+      alignmentText(r, dir),
     ].join('\n');
 
   const own = r.reviews.find((x) => x.session === session);
@@ -144,11 +173,13 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   if (own) throw new Error(`This session already has a ${own.stage} of ${name}. Use a fresh session.`);
   if (r.editors.has(session))
     throw new Error(`This session drafted or changed ${name}, so it cannot ${stage} it. Use a fresh session.`);
+  if (stage === 'verify' && r.alignmentEdits.some((e) => e.session === session))
+    throw new Error(`This session changed the alignment of ${name}, so it cannot verify it. Use a fresh session.`);
   if (!r.sourceHash)
     throw new Error(
       `The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first, or \`qs source record\` for a text saved by hand.`,
     );
-  const file = join(v.dir ?? SOURCES, chapter.work, 'original.txt');
+  const file = join(dir, chapter.work, 'original.txt');
   if (!existsSync(file) || hashText(readSource(file)) !== r.sourceHash)
     throw new Error(
       `${file} is missing or is not the recorded source text. Run \`qs source fetch ${chapter.work}\` first.`,
@@ -186,6 +217,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
       'Still open from earlier sessions:',
       r.findings.filter((f) => f.status === 'open'),
     ),
+    alignmentText(r, dir),
   ]
     .filter(Boolean)
     .join('\n');
@@ -286,6 +318,9 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   const count = toParagraphs(r.chapter.body).length;
   const changed = own.textHashBefore !== r.contentHash;
   const open = r.findings.filter((f) => f.status === 'open');
+  const unseen = r.alignmentEdits.some(
+    (e) => e.at > own.startedAt && (own.stage === 'verify' || e.session !== own.session),
+  );
   let coverage: number;
   if (own.stage === 'review') {
     const done = v.paragraphs === undefined && verdict === 'failed' ? 0 : parseParagraphs(v.paragraphs, count).size;
@@ -298,6 +333,10 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   if (verdict === 'passed') {
     if (own.sourceHash !== r.sourceHash)
       throw new Error('The source changed since this session started. Finish with --verdict failed.');
+    if (unseen)
+      throw new Error(
+        'The alignment changed after this session started, so the change was not shown to it. Finish with --verdict failed; a fresh session takes over.',
+      );
     if (own.stage === 'review') {
       if (coverage < 1)
         throw new Error(`A review covers every paragraph: ${Math.round(coverage * count)} of ${count} were compared.`);
@@ -314,7 +353,7 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
       if (open.some(blocks)) throw new Error(list('These findings are open:', open.filter(blocks)));
     }
     assertChecked(r);
-  } else if (own.stage === 'verify' && !changed && own.sourceHash === r.sourceHash && !open.some(blocks)) {
+  } else if (own.stage === 'verify' && !changed && !unseen && own.sourceHash === r.sourceHash && !open.some(blocks)) {
     throw new Error('A failed verification needs a critical or major finding: add it with `qs verify finding`.');
   }
   db.update(reviews)

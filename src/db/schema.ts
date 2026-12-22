@@ -195,7 +195,7 @@ export const alignments = sqliteTable(
     sourceHash: text('source_hash').notNull(),
     arabicParagraphs: text('arabic_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
     sourceParagraphs: text('source_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
-    reason: text('reason'),
+    reason: text('reason'), // why a paragraph has no partner, or that it was joined to one by hand
   },
   (t) => [
     toChapter(t),
@@ -207,6 +207,22 @@ export const alignments = sqliteTable(
       sql`(json_array_length(${t.arabicParagraphs}) > 0 and json_array_length(${t.sourceParagraphs}) > 0) or length(trim(coalesce(${t.reason}, ''))) > 0`,
     ),
   ],
+);
+
+// Every change to a chapter's alignment (a new range, a gap explained or joined by hand). The sessions that
+// judged the chapter before it did not see it, and the session that made it cannot verify the chapter.
+export const alignmentEdits = sqliteTable(
+  'alignment_edits',
+  {
+    id: id(),
+    ...chapterColumns(),
+    sourceId: text('source_id')
+      .notNull()
+      .references(() => sources.id),
+    session: text('session').notNull(),
+    at: text('at').notNull(),
+  },
+  (t) => [toChapter(t)],
 );
 
 export const checks = sqliteTable(

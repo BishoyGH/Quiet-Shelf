@@ -44,8 +44,7 @@ export async function linkStatuses(urls: string[], linker: Linker | null) {
   return map;
 }
 
-function sourceText(dir: string, slug: string, src: Context['sources'][number] | undefined): string[] | null {
-  if (!src) return null;
+function sourceText(dir: string, slug: string, src: Context['sources'][number]): string[] | null {
   const file = join(dir, slug, `${src.role}.txt`);
   if (!existsSync(file)) return null;
   const raw = readSource(file);
@@ -74,19 +73,18 @@ export function contextsFor(
     .from(s.allowlist)
     .all()
     .filter((a) => a.work === null || a.work === slug);
-  // The original, unless only the relay is aligned.
-  const original = sources.find((x) => x.role === 'original');
-  const aligned = alignments.some((a) => a.sourceId === original?.id)
-    ? original
-    : (sources.find((x) => x.id === alignments[0]?.sourceId) ?? original);
-  const text = sourceText(opts.sourcesDir, slug, aligned);
+  const sourceTexts: Context['sourceTexts'] = {};
+  for (const src of sources) {
+    const text = sourceText(opts.sourcesDir, slug, src);
+    if (text) sourceTexts[src.id] = text;
+  }
   return chapters.map((chapter) => ({
     work,
     chapter,
     chapters,
     sources,
     alignments,
-    sourceText: text,
+    sourceTexts,
     glossary,
     bibleQuotes: quotes.filter((q) => q.chapter === chapter.number),
     images,

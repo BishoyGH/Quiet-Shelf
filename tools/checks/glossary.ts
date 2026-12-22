@@ -10,11 +10,13 @@ export const glossary: Check = {
   name: 'glossary',
   version: 2,
   run(ctx) {
-    const { rows, stale } = currentAlignment(ctx, ctx.chapter.number);
+    const { rows, stale, text } = currentAlignment(ctx, ctx.chapter.number);
     const used = new Set(rows.filter((a) => !isExplained(a)).flatMap((a) => a.sourceParagraphs));
     let source: string | null = null;
-    if (ctx.sourceText && rows.length && !stale) source = ctx.sourceText.filter((_, i) => used.has(i + 1)).join('\n');
-    else if (ctx.sourceText && ctx.chapters.length === 1) source = ctx.sourceText.join('\n');
+    const original = ctx.sources.find((s) => s.role === 'original');
+    const whole = original && ctx.sourceTexts[original.id];
+    if (text && rows.length && !stale) source = text.filter((_, i) => used.has(i + 1)).join('\n');
+    else if (whole && ctx.chapters.length === 1) source = whole.join('\n');
     const body = plain(ctx.chapter.body);
     const out: ReturnType<Check['run']> = [];
 

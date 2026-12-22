@@ -4,6 +4,7 @@ import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { CHECKS } from '../checks';
 import { hashText, normalise } from '../db/hash';
+import { alignedSource } from '../source/align';
 
 export const STATES = ['draft', 'checked', 'reviewed', 'approved'] as const;
 export type State = (typeof STATES)[number];
@@ -17,6 +18,9 @@ export type Records = {
   checks: (typeof s.checks.$inferSelect)[];
   reviews: (typeof s.reviews.$inferSelect)[]; // oldest first
   findings: (typeof s.findings.$inferSelect)[];
+  aligned: typeof s.sources.$inferSelect | undefined; // the original, or the relay if only that is aligned
+  alignment: (typeof s.alignments.$inferSelect)[]; // with that source
+  alignmentEdits: (typeof s.alignmentEdits.$inferSelect)[]; // of that alignment
 };
 
 // What a review approves: everything of the chapter that a reader sees.
@@ -30,11 +34,22 @@ export function recordsFor(db: Db, work: string, number: number): Records {
     .where(and(eq(s.chapters.work, work), eq(s.chapters.number, number)))
     .get();
   if (!chapter) throw new Error(`${work} has no chapter ${number}.`);
-  const source = db
+  const sources = db.select().from(s.sources).where(eq(s.sources.work, work)).all();
+  const source = sources.find((x) => x.role === 'original');
+  const rows = db
     .select()
-    .from(s.sources)
-    .where(and(eq(s.sources.work, work), eq(s.sources.role, 'original')))
-    .get();
+    .from(s.alignments)
+    .where(and(eq(s.alignments.work, work), eq(s.alignments.chapter, number)))
+    .orderBy(s.alignments.id)
+    .all();
+  const aligned = alignedSource(sources, rows);
+  const alignment = rows.filter((a) => a.sourceId === aligned?.id);
+  const alignmentEdits = db
+    .select()
+    .from(s.alignmentEdits)
+    .where(and(eq(s.alignmentEdits.work, work), eq(s.alignmentEdits.chapter, number)))
+    .all()
+    .filter((e) => e.sourceId === aligned?.id);
   const checks = db
     .select()
     .from(s.checks)
@@ -64,7 +79,19 @@ export function recordsFor(db: Db, work: string, number: number): Records {
   const editors = new Set(edits.map((e) => e.session));
   if (chapter.draftSession) editors.add(chapter.draftSession);
   const sourceHash = source?.textHash ?? null;
-  return { chapter, contentHash: contentHash(chapter), sourceHash, editors, edits, checks, reviews, findings };
+  return {
+    chapter,
+    contentHash: contentHash(chapter),
+    sourceHash,
+    editors,
+    edits,
+    checks,
+    reviews,
+    findings,
+    aligned,
+    alignment,
+    alignmentEdits,
+  };
 }
 
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';
@@ -92,16 +119,25 @@ export function stateOf(r: Records): State {
       x.textHashAfter === r.contentHash &&
       x.sourceHash === r.sourceHash,
   );
-  const reviewed = current.filter((x) => x.stage === 'review' && x.coverage === 1);
+  // Sessions before the last change to the alignment did not see it.
+  const alignedAt =
+    r.alignmentEdits
+      .map((e) => e.at)
+      .sort()
+      .at(-1) ?? '';
+  const reviewed = current.filter(
+    (x) => x.stage === 'review' && x.coverage === 1 && (x.finishedAt as string) >= alignedAt,
+  );
   if (!reviewed.length) return 'checked';
   const reviewers = r.reviews.filter((x) => x.stage === 'review').map((x) => x.session);
-  const involved = new Set([...r.editors, ...reviewers]);
+  const involved = new Set([...r.editors, ...reviewers, ...r.alignmentEdits.map((e) => e.session)]);
   const verified = current.some(
     (v) =>
       v.stage === 'verify' &&
       v.sampleDoneAt !== null &&
       v.textHashBefore === v.textHashAfter &&
       !involved.has(v.session) &&
+      v.startedAt >= alignedAt &&
       reviewed.some((a) => (a.finishedAt as string) <= v.startedAt),
   );
   return verified ? 'approved' : 'reviewed';

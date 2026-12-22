@@ -75,6 +75,7 @@ test('fetch stores the text and hash, reports a changed source, and align saves'
   );
 
   await source(['fetch', 'the-cats-of-ulthar', '--accept', ...opts], get(v1));
+  process.env.CLAUDE_CODE_SESSION_ID ??= 'test-session'; // CI has none
   const out = alignCommand(['the-cats-of-ulthar', '1', '--save', ...opts]);
   expect(out).toContain('2 Arabic paragraphs, 2 source paragraphs');
   expect(out).toContain('saved');

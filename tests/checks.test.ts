@@ -31,7 +31,7 @@ function ctx(body: string, extra: Partial<Context> = {}): Context {
     chapters: [{ number: 1, body, bodyHash: hash }],
     sources: [{ id: 's', role: 'original', url: 'https://example.org/a', textHash: hash, edition: 'e', rights: 'r' }],
     alignments: [],
-    sourceText: null,
+    sourceTexts: {},
     glossary: [],
     bibleQuotes: [],
     images: [],
@@ -109,7 +109,7 @@ test('length: a chapter far from the work median fails', () => {
   }));
   const alignments = [1, 2, 3].map((n) => ({ ...row([1], [n]), chapter: n }));
   const sourceText = ['x'.repeat(500), 'x'.repeat(500), 'x'.repeat(500)];
-  const base = { chapters, alignments, sourceText };
+  const base = { chapters, alignments, sourceTexts: { s: sourceText } };
   const at = (n: number) =>
     length
       .run({ ...ctx(chapters[n - 1].body, base), chapter: { title: 't', ...chapters[n - 1] } })
@@ -124,7 +124,7 @@ test('length: a chapter far from the work median fails', () => {
     const context = {
       chapters: all,
       alignments: [...alignments, { ...extra, chapter: n }],
-      sourceText: [...sourceText, 'x'.repeat(900)],
+      sourceTexts: { s: [...sourceText, 'x'.repeat(900)] },
     };
     return length.run({ ...ctx(body, context), chapter: { title: 't', ...all[n - 1] } }).map((f) => f.result);
   };
@@ -133,18 +133,33 @@ test('length: a chapter far from the work median fails', () => {
   const long = `${'ا'.repeat(500)}\n\n${'ا'.repeat(900)}`;
   expect(noted(1, row([2], [], AUTO_REASON), long)).toEqual(['fail']);
   expect(noted(1, row([2], [], 'A note'), long)).toEqual([]);
+  // Paragraphs are numbered as `qs align` numbers them: a blank line may hold a space.
+  const spaced = `${'ا'.repeat(250)}\n \n${'ا'.repeat(250)}\n\n${'ا'.repeat(900)}`;
+  expect(noted(1, row([3], [], 'A note'), spaced)).toEqual([]);
+
+  // Chapter 1 is aligned with the original and the others only with the relay: each uses its own text.
+  const relay = { id: 'r', role: 'relay', url: 'https://example.org/b', textHash: hash, edition: 'e', rights: 'r' };
+  const even = [1, 2, 3].map((number) => ({ number, body: 'ا'.repeat(500), bodyHash: hash }));
+  const mixed = {
+    chapters: even,
+    sources: [...ctx('').sources, relay],
+    alignments: [row([1], [1]), ...[2, 3].map((n) => ({ ...row([1], [n]), chapter: n, sourceId: 'r' }))],
+    sourceTexts: { s: ['x'.repeat(500), 'x', 'x'], r: ['x', 'x'.repeat(500), 'x'.repeat(500)] },
+  };
+  for (const c of even)
+    expect(length.run({ ...ctx(c.body, mixed), chapter: { title: 't', ...c } }).map((f) => f.result)).toEqual([]);
 });
 
 test('glossary: a name in the source needs its Arabic form, and a known variant fails', () => {
   const g = [{ english: 'Ulthar', originalForm: null, arabic: 'أولثار', notes: 'not أولتار' }];
-  const withSource = { glossary: g, sourceText: ['He lived in Ulthar.'], alignments: [row([1], [1])] };
+  const withSource = { glossary: g, sourceTexts: { s: ['He lived in Ulthar.'] }, alignments: [row([1], [1])] };
   expect(results(glossary, 'عاش في أولثار.', withSource)).toEqual([]);
   expect(results(glossary, 'عاش في مدينة.', withSource)).toEqual(['fail']);
   expect(results(glossary, 'عاش في أولتار.', { glossary: g })).toEqual(['fail']);
   // A name that is only in a paragraph left out on purpose is not missing.
   const noted = (reason: string) => ({
     glossary: g,
-    sourceText: ['He lived in a town.', 'Ulthar: see the notes.'],
+    sourceTexts: { s: ['He lived in a town.', 'Ulthar: see the notes.'] },
     alignments: [row([1], [1]), row([], [2], reason)],
   });
   expect(results(glossary, 'عاش في مدينة.', noted(AUTO_REASON))).toEqual(['fail']);

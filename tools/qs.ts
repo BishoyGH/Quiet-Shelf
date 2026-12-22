@@ -24,7 +24,8 @@ const USAGE = `Usage: bun run qs <command>
   source fetch|record|status <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
                                   record takes a text saved there by hand
   align <slug> <n>                match a chapter with its source [--role --from --to --save];
-                                  --source N | --arabic N with --reason says why a paragraph has no partner
+                                  --source N | --arabic N settles a gap: --reason says why it has no partner,
+                                  --with N joins it to the paragraph on the other side that it belongs to
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   review start|finding|finish <slug> <n>          one session reads the whole chapter
   verify start|sample|finding|finish <slug> <n>   another session checks a sample, then the findings

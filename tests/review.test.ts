@@ -323,6 +323,7 @@ test('a gap takes a reason, which survives a new alignment while its paragraph i
   const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
   writeFileSync(join(dir, WORK, 'original.txt'), [...paragraphs, 'Note. '.repeat(100)].join('\n\n'));
   await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  process.env.CLAUDE_CODE_SESSION_ID = 'A';
   const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
   const check = () => withDb((db) => completeness.run(contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0]));
   const explain = () => align('--source', '61', '--reason', 'A note by the transcriber.');
@@ -332,6 +333,7 @@ test('a gap takes a reason, which survives a new alignment while its paragraph i
   expect(check()[0].message).toContain('Source paragraph 61');
   expect(() => align('--source', '5', '--reason', 'x')).toThrow('no gap at source 5');
   expect(() => align('--source', '61')).toThrow('--reason');
+  expect(() => align('--source', '61', '--reason', 'x', '--with', '60')).toThrow('--reason');
   runChecks();
   explain();
   expect(state()).toBe('draft'); // the checks have to run again
@@ -371,6 +373,154 @@ test('a short chapter with an extra source paragraph passes once the reason is r
   align('--source', '11', '--reason', 'A note by the transcriber.');
   check();
   expect(finish()).toContain('now: reviewed');
+});
+
+// Aligns the chapter with a source that has one paragraph more, and gives the function that settles its gap.
+async function gapped(text = [...Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`), 'LOST. '.repeat(100)]) {
+  writeFileSync(join(dir, WORK, 'original.txt'), text.join('\n\n'));
+  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  const align = (session: string, ...options: string[]) => {
+    process.env.CLAUDE_CODE_SESSION_ID = session;
+    const out = alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+    runChecks();
+    return out;
+  };
+  align('drafter', '--save');
+  return align;
+}
+
+test('a reason for a gap is shown to both stages, and a new one needs a new review', async () => {
+  const align = await gapped();
+  align('drafter', '--source', '61', '--reason', 'Not needed.');
+  const out = start('A', review);
+  expect(out).toContain('Not needed.');
+  expect(out).toContain('original 61: LOST.');
+  expect(out).toContain('paragraphs 1 to 61 of the original');
+  as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(start('B', verify)).toContain('Not needed.');
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  expect(as('B', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
+
+  await Bun.sleep(5);
+  align('X', '--source', '61', '--reason', 'Another reason.');
+  expect(state()).toBe('checked');
+  await Bun.sleep(5);
+  passReview('C');
+  expect(() => start('X', verify)).toThrow('changed the alignment');
+  await Bun.sleep(5);
+  expect(passVerify('D')).toContain('now: approved');
+});
+
+test('a new range needs a new review; saving the same alignment again does not', async () => {
+  const align = await gapped();
+  align('drafter', '--save', '--to', '60');
+  await Bun.sleep(5);
+  passReview('A');
+  await Bun.sleep(5);
+  expect(passVerify('B')).toContain('now: approved');
+  await Bun.sleep(5);
+  align('X', '--save', '--to', '60');
+  expect(state()).toBe('approved');
+  align('X', '--save', '--to', '59');
+  expect(state()).toBe('checked');
+});
+
+test('a verification can be finished as failed when the alignment changed meanwhile', async () => {
+  const align = await gapped();
+  align('drafter', '--source', '61', '--reason', 'Not needed.');
+  await Bun.sleep(5);
+  passReview('A');
+  await Bun.sleep(5);
+  start('B', verify);
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  await Bun.sleep(5);
+  align('X', '--source', '61', '--reason', 'Another reason.');
+  expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow('alignment changed');
+  expect(as('B', verify, 'finish', '--verdict', 'failed')).toContain('now: checked');
+});
+
+test('a second join to one paragraph does not hide who made the first', async () => {
+  const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
+  const align = await gapped([...paragraphs, 'LOST. '.repeat(100), 'GONE. '.repeat(100)]);
+  start('A', review);
+  await Bun.sleep(5);
+  align('X', '--source', '61', '--with', '60');
+  align('A', '--source', '62', '--with', '60');
+  expect(() => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all')).toThrow('alignment changed');
+  as('A', review, 'finish', '--verdict', 'failed');
+  await Bun.sleep(5);
+  passReview('C');
+  expect(() => start('X', verify)).toThrow('changed the alignment');
+});
+
+test('decisions are shown with the text of the source they belong to, and without it when out of date', async () => {
+  withDb((db) =>
+    db
+      .insert(s.sources)
+      .values({ id: 'rel', work: WORK, role: 'relay', language: 'en', url: 'https://example.org/r' })
+      .run(),
+  );
+  const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
+  writeFileSync(join(dir, WORK, 'relay.txt'), [...paragraphs, 'RELAY. '.repeat(100)].join('\n\n'));
+  const options = ['--role', 'relay', '--dir', dir, '--db', path];
+  await source(['record', WORK, ...options]);
+  process.env.CLAUDE_CODE_SESSION_ID = 'X';
+  alignCommand([WORK, '1', '--save', ...options]);
+  alignCommand([WORK, '1', '--source', '61', '--reason', 'Not needed.', ...options]);
+  expect(start('A', review)).toContain('relay 61: RELAY.');
+  put('Y', `فقرة جديدة\n\n${body}`);
+  const out = start('C', review);
+  expect(out).toContain('out of date');
+  expect(out).toContain('Not needed.');
+  expect(out).not.toContain('RELAY.');
+});
+
+test('a session does not pass a gap that another one explained meanwhile', async () => {
+  const align = await gapped();
+  start('A', review);
+  await Bun.sleep(5);
+  align('X', '--source', '61', '--reason', 'Not needed.');
+  const finish = () => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(finish).toThrow('after this session started');
+  as('A', review, 'finish', '--verdict', 'failed');
+  await Bun.sleep(5);
+  expect(start('C', review)).toContain('Not needed.');
+  await Bun.sleep(5);
+  align('C', '--source', '61', '--reason', 'A note by the transcriber.'); // the reviewer decides it
+  expect(as('C', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all')).toContain('now: reviewed');
+});
+
+test('a paragraph that the aligner left alone can be joined to its real partner', async () => {
+  const align = await gapped();
+  expect(() => align('X', '--source', '61', '--with', '99')).toThrow('no arabic 99');
+  expect(align('X', '--source', '61', '--with', '60')).toContain('joined by hand to arabic 60');
+  const rows = withDb((db) => db.select().from(s.alignments).all());
+  const joined = rows.filter((a) => a.sourceParagraphs.includes(61));
+  expect(joined.map((a) => [a.arabicParagraphs, a.sourceParagraphs])).toEqual([
+    [
+      [59, 60],
+      [59, 60, 61],
+    ],
+  ]);
+  const found = withDb((db) => completeness.run(contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0]));
+  expect(found).toEqual([]);
+  expect(start('A', review)).toContain('original 61: LOST.');
+  expect(align('X', '--save')).toContain('source 61 joined by hand'); // listed as not kept
+});
+
+test('a change to one alignment cancels the length results of the whole work', async () => {
+  await gapped();
+  withDb((db) => {
+    db.insert(s.chapters)
+      .values({ work: WORK, number: 2, position: 2, title: 'قطط', body, bodyHash: hashText(body) })
+      .run();
+    for (const name of ['length', 'dialect'])
+      db.insert(s.checks)
+        .values({ work: WORK, chapter: 2, chapterHash: hashText(body), name, version: 1, result: 'pass' })
+        .run();
+  });
+  alignCommand([WORK, '1', '--dir', dir, '--db', path, '--source', '61', '--reason', 'A note.']);
+  expect(withDb((db) => db.select().from(s.checks).all()).map((c) => [c.chapter, c.name])).toEqual([[2, 'dialect']]);
 });
 
 test('a verifier cannot settle a critical or major finding of its own', () => {

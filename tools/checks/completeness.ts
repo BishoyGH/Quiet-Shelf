@@ -1,19 +1,16 @@
-import { isExplained, isGap } from '../source/align';
+import { alignedSource, isExplained, isGap } from '../source/align';
 import type { Check, Context, Finding } from './types';
 
-// The saved alignment of one chapter, and whether the chapter or the source text changed since.
-// A chapter aligned with both the original and the relay is judged by the original.
+// The saved alignment of one chapter, and whether the chapter or the source text changed since,
+// and the text of the source it is aligned with.
 export function currentAlignment(ctx: Context, number: number) {
   const body = ctx.chapters.find((c) => c.number === number);
   const all = ctx.alignments.filter((a) => a.chapter === number);
-  if (!body || !all.length) return { rows: [], stale: false };
-  const original = ctx.sources.find((s) => s.role === 'original');
-  const source = all.some((a) => a.sourceId === original?.id)
-    ? original
-    : ctx.sources.find((s) => s.id === all[0].sourceId);
+  if (!body || !all.length) return { rows: [], stale: false, text: null };
+  const source = alignedSource(ctx.sources, all);
   const rows = all.filter((a) => a.sourceId === source?.id);
   const stale = rows.some((a) => a.chapterHash !== body.bodyHash || a.sourceHash !== source?.textHash);
-  return { rows, stale };
+  return { rows, stale, text: (source && ctx.sourceTexts[source.id]) ?? null };
 }
 
 export const completeness: Check = {
