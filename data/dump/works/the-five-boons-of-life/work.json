@@ -50,7 +50,11 @@
       "sourceId": "91dbc0be93e242f3",
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
-      "matches": "1+2+3:1021 4:1022 5+6:1023+1024 7+8:1025+1026 9+10:1027+1028 11+12:1029+1030 13+14:1031+1032 15:1033 16+17:1034+1035 18:1036+1037 19+20:1038 21+22:1039+1040 23+24:1041+1042 25+26:1043+1044 27+28:1045+1046 29:1047"
+      "matches": "1: 2: 3:1021 4:1022 5:1023 6:1024 7:1025 8:1026 9:1027 10:1028 11:1029 12:1030 13:1031 14:1032 15:1033 16:1034 17:1035 18:1036 19:1037 20:1038 21:1039 22:1040 23:1041 24:1042 25:1043 26:1044 27:1045 28:1046 29:1047",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        "2:": "Not text: a heading."
+      }
     }
   ],
   "alignmentEdits": [
@@ -60,6 +64,13 @@
       "sourceId": "91dbc0be93e242f3",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:27.295Z"
+    },
+    {
+      "id": "01a29e4f-6714-7272-a19b-103a3a92bb1d",
+      "chapter": 1,
+      "sourceId": "91dbc0be93e242f3",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:12:13.588Z"
     }
   ],
   "checks": [
@@ -76,14 +87,14 @@
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: 29 matched Arabic paragraphs against 27 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },

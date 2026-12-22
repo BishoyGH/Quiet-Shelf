@@ -42,6 +42,11 @@ function ctx(body: string, extra: Partial<Context> = {}): Context {
 }
 const results = (c: Check, body: string, extra: Partial<Context> = {}) => c.run(ctx(body, extra)).map((f) => f.result);
 
+test('dialect: Levantine month names fail, Egyptian ones pass', () => {
+  expect(results(dialect, 'في الخامس من نيسان، وفي تشرين الأول.')).toEqual(['fail', 'fail']);
+  expect(results(dialect, 'في الخامس من أبريل، وفي أكتوبر، ثم آب إلى بيته.')).toEqual([]);
+});
+
 test('dialect: colloquial words fail, ambiguous ones warn, MSA passes, the allow-list excuses', () => {
   expect(results(dialect, 'ذهب الرجل إلى البيت وهو يقول الحق.')).toEqual([]);
   expect(results(dialect, 'أنا مش عايز أروح كده.')).toEqual(['fail', 'fail', 'fail']);

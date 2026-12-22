@@ -45,10 +45,30 @@
       "url": "https://en.wikisource.org/wiki/Azathoth",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "770cad578db5717b0c4eb9c5d62a8db640c8849dba30a0a9e1c29351ea746a49"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "00adada9e5f99447",
+      "chapterHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
+      "sourceHash": "770cad578db5717b0c4eb9c5d62a8db640c8849dba30a0a9e1c29351ea746a49",
+      "matches": "1: 2:8 3:9 4:10",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e4d-4dca-73ee-8802-1df47ecc906d",
+      "chapter": 1,
+      "sourceId": "00adada9e5f99447",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:09:56.042Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -63,14 +83,14 @@
       "chapterHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «آمال» (1×)."
     },
@@ -79,8 +99,8 @@
       "chapterHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -95,8 +115,8 @@
       "chapterHash": "57112a841e4da35cecd077981111addd414821bde197257f8375be28b01ca101",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

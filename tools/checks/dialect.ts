@@ -29,6 +29,10 @@ export const NEVER_MSA = [
 // Words that can also be MSA, so they only warn.
 export const MAYBE_MSA = ['كمان', 'حاجة', 'يعني', 'دي', 'إيه', 'أمال', 'زي', 'خد', 'ماشي'];
 
+// Decision: Egyptian month names (يناير), not the Levantine ones. «آب» is also a verb, «returned», so it is left out.
+const LEVANTINE_MONTH =
+  /(?<![\p{L}\p{M}])(?:[وفبلك]|وب|ول)?(كانون الثاني|كانون الأول|تشرين الأول|تشرين الثاني|شباط|آذار|نيسان|أيار|حزيران|تموز|أيلول)(?![\p{L}\p{M}])/gu;
+
 const bare = (w: string) => w.replace(/[أإآٱ]/g, 'ا');
 const NEVER = new Set(NEVER_MSA.map(bare));
 const MAYBE = new Set(MAYBE_MSA.map(bare));
@@ -87,7 +91,7 @@ const onlyShadda = (w: string) => w.replace(/[\u0610-\u061A\u064B-\u0650\u0652-\
 
 export const dialect: Check = {
   name: 'dialect',
-  version: 2,
+  version: 3,
   run({ chapter, allow }) {
     const seen = new Map<string, { kind: 'fail' | 'warn'; count: number }>();
     for (const { word, raw } of arabicWords(chapter.body)) {
@@ -104,10 +108,21 @@ export const dialect: Check = {
       entry.count++;
       seen.set(word, entry);
     }
-    return [...seen].map(([word, { kind, count }]) => ({
+    const months = new Set([...chapter.body.matchAll(LEVANTINE_MONTH)].map((m) => m[1]));
+    const words = [...seen].map(([word, { kind, count }]) => ({
       result: kind,
       message: `${kind === 'fail' ? 'Colloquial word' : 'Word that may be colloquial'} «${word}» (${count}×).`,
       value: word,
     }));
+    return [
+      ...words,
+      ...[...months]
+        .filter((m) => !allow('dialect', m))
+        .map((m) => ({
+          result: 'fail' as const,
+          message: `Levantine month name «${m}»: use the Egyptian one (يناير، فبراير، …).`,
+          value: m,
+        })),
+    ];
   },
 };

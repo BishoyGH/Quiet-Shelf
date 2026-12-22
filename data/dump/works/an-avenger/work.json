@@ -59,7 +59,10 @@
       "sourceId": "01a2939f-94d5-7284-b81d-0c3c0c84b381",
       "chapterHash": "dc697c5b8b5b00ab152eefe165ab7a488c0b25437bfe4d5db7fafc4ca563e47b",
       "sourceHash": "8ee43fede1ead00f0d9dd1f668697bb0498d0408060641a4a56ddbeacedea088",
-      "matches": "1+2:7 3+4:8+9 5+6:10+11 7+8+9:12 10:13 11:14+15+16 12:17 13+14:18+19 15+16:20+21 17:22 18+19:23+24 20+21:25+26 22:27+28 23+24:29 25+26:30+31 27:32+33 28+29:34+35 30+31:36+37 32+33:38 34:39 35+36:40+41 37:42 38:43+44"
+      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27 23:28 24:29 25:30 26:31 27:32+33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -69,6 +72,13 @@
       "sourceId": "01a2939f-94d5-7284-b81d-0c3c0c84b381",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:32:49.220Z"
+    },
+    {
+      "id": "01a29e4c-ff79-70dc-9693-eb278611f28f",
+      "chapter": 1,
+      "sourceId": "01a2939f-94d5-7284-b81d-0c3c0c84b381",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:09:35.993Z"
     }
   ],
   "checks": [
@@ -92,7 +102,7 @@
       "chapter": 1,
       "chapterHash": "dc697c5b8b5b00ab152eefe165ab7a488c0b25437bfe4d5db7fafc4ca563e47b",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },

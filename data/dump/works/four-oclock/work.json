@@ -28,8 +28,15 @@
       "position": 1,
       "title": "الرابعة فجرًا",
       "note": "نُشرت القصة بعد أكثر من ربع قرن من كتابتها (1949)، وتُنسب في المصدر إلى سونيا ه. غرين وحدها. ويُذكر أن لافكرافت، زوجها يومئذ، كان قارئها الأول في حلقتهم الأدبية، لكن النص لا يحمل اسمه.",
-      "bodyHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "bodyHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e51-8552-77fe-b1e2-8da350d8dc84",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -48,9 +55,12 @@
     {
       "chapter": 1,
       "sourceId": "e4519166fdd17f10",
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "sourceHash": "f35b04efc2ca99d250a06b0ad59f1c8651d0c89dc030f49381cbcec6080d9620",
-      "matches": "1+2+3:6 4+5:7+8 6:9 7+8:10+11 9+10:12+13 11+12:14+15"
+      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -60,12 +70,26 @@
       "sourceId": "e4519166fdd17f10",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:05.975Z"
+    },
+    {
+      "id": "01a29e4e-1adc-7555-b525-6cb19d100cc0",
+      "chapter": 1,
+      "sourceId": "e4519166fdd17f10",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:10:48.540Z"
+    },
+    {
+      "id": "01a29e54-1c87-7666-9814-01ecb90c2bc1",
+      "chapter": 1,
+      "sourceId": "e4519166fdd17f10",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:22.183Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -73,23 +97,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 12 matched Arabic paragraphs against 10 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
-      "name": "dialect",
       "version": 2,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -97,7 +121,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "leftovers",
       "version": 6,
       "result": "pass",
@@ -105,7 +129,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -113,7 +137,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6164eea4b2dd73b03752d43bcf8a86c740db32d755651b7a6a2e7c2e1de3ad8a",
+      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
       "name": "metadata",
       "version": 1,
       "result": "warn",

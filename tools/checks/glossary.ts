@@ -1,14 +1,11 @@
 import { isExplained } from '../source/align';
 import { currentAlignment } from './completeness';
+import { clean, ENDING, escapeRegExp, forms, hasTerm, split, termPairs } from './terms';
 import { plain } from './text';
 import type { Check } from './types';
 
-const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const split = (s: string) => s.split(' / ').map((x) => x.trim());
-
 // The variant as a whole word, alone or after و، ف، ب، ك، ل and ال: «جدي» is not in «جديد», nor «الخادم» in «الخادمة».
 // With an ending (خوخًا، خوخها) it may also be another word (جديًا), so that only warns.
-const ENDING = '(?:ا|ي|ه|ها|هم|هما|هن|ك|كم|نا|ان|ين|ون)';
 function wholeWord(variant: string, ending = ''): RegExp {
   const definite = variant.startsWith('ال');
   const prefix = definite ? '[وف]?(?:[بك]?ال|لل)' : '[وف]?(?:[بكل]?ال|لل|[بكل])?';
@@ -17,36 +14,6 @@ function wholeWord(variant: string, ending = ''): RegExp {
     'u',
   );
 }
-
-const hasTerm = (source: string, term: string) =>
-  new RegExp(`(?<!\\p{L})${escapeRegExp(term)}(?!\\p{L})`, 'u').test(source);
-
-// The text and the forms without markup, vowel marks and the ا of ـًا.
-const clean = (s: string) =>
-  plain(s.replace(/ًا|اً/g, ''))
-    .replace(/<[^<>]*>|[_*«»]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-// One word as grammar may change it: with or without the article and the letters joined to it, ة as ت before an
-// ending («مربيته»), ون as ين, and the endings above. Whole words only: «والتر» is not in «التركي».
-const inflected = (word: string) => {
-  const stem = word.replace(/^ال(?=\p{L}{2})/u, '');
-  const tail = /\p{L}{3}ة$/u.test(stem)
-    ? `${escapeRegExp(stem.slice(0, -1))}(?:ة|ات|ت${ENDING}?)`
-    : /\p{L}{3}ون$/u.test(stem)
-      ? `${escapeRegExp(stem.slice(0, -2))}(?:و|ي)(?:ن|${ENDING})?`
-      : `${escapeRegExp(stem)}(?:${ENDING}|ات|ي?ة)?`;
-  return `(?<!\\p{L})[وف]?[بكل]?(?:ال|ل)?${tail}(?!\\p{L})`;
-};
-
-// The forms that satisfy an entry: any of its alternatives, with or without what is in brackets («(جبل) أولمبوس»).
-const forms = (arabic: string) =>
-  split(arabic)
-    .flatMap((a) => [a, a.replace(/\([^)]*\)/g, ' ')])
-    .map(clean)
-    .filter((a) => /[\p{L}\p{N}]{2}/u.test(a))
-    .map((a) => new RegExp(a.split(' ').map(inflected).join(' '), 'u'));
 
 export const glossary: Check = {
   name: 'glossary',
@@ -88,15 +55,7 @@ export const glossary: Check = {
       // several entries at the same level any form is right.
       const wanted = new Map<string, { value: string; own: boolean; forms: RegExp[]; shown: string[] }>();
       for (const g of ctx.glossary) {
-        const english = split(g.english);
-        const arabic = split(g.arabic);
-        const pairs: [string, string][] =
-          english.length === arabic.length
-            ? english.map((e, i) => [e, arabic[i]])
-            : english.length === 1
-              ? [[english[0], g.arabic]]
-              : [];
-        for (const [e, a] of pairs) {
+        for (const [e, a] of termPairs(g)) {
           const term = [e, g.originalForm].find(
             (t): t is string => !!t && !/[()"]/.test(t) && [...t].length >= 3 && hasTerm(source, t),
           );

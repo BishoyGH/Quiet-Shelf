@@ -32,8 +32,20 @@
       "position": 1,
       "title": "من أعماق الدهور",
       "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها تعميمات عن «الأجانب» وأتباع الطوائف من شعوب آسيا والمحيط الهادئ تعبّر عن زمن الكاتبة وعن نظرة الراوي لا عن رأي الموقع.",
-      "bodyHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "bodyHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e4b-de57-72fd-b608-31bc7c898a2c",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e51-a322-73f4-ac82-5661a812ebd8",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -45,14 +57,46 @@
       "url": "https://en.wikisource.org/wiki/Out_of_the_Aeons",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "4809069089fd109962133d84c5871919433949e243456716d541ee7e01d4f077"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "325d60e19086e08e",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
+      "sourceHash": "4809069089fd109962133d84c5871919433949e243456716d541ee7e01d4f077",
+      "matches": "1: 2:11 3:12 :13 4:14 5:15 6:16 7:17 8:18 9:19 10:20 11:21 12:22 13:23 14:24 15:25 16:26 17:27 18:28 :29 19:30 20:31 21:32 22:33 23:34 24:35 25:36 26:37 27:38 :39 28:40 29:41 30:42 31:43 32:44 33:45 34:46 35:47 36:48 37:49 38:50 39:51 40:52 41:53 42:54 43+44:55 45:56 46:57 47:58 48:59 49:60 50:61 :62 51:63 52:64 53:65 54:66 55:67 56:68 57:69 58:70 59:71 60:72 61:73 62:74 63:75 64:76 65:77 66:78 67:79 68:80 :81 69:82 70:83 71:84 72:85 73:86 74:87 75:88 76:89 77:90 78:91 79:92 80:93 81:94 82:95 83:96 84:97 85:98 86:99 87:100",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        ":13": "Not text: a link of the web page.",
+        ":29": "Not text: a link of the web page.",
+        ":39": "Not text: a link of the web page.",
+        ":62": "Not text: a link of the web page.",
+        ":81": "Not text: a link of the web page."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e4e-f071-7219-9b9b-1be5430a9c49",
+      "chapter": 1,
+      "sourceId": "325d60e19086e08e",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:11:43.217Z"
+    },
+    {
+      "id": "01a29e54-2a0d-7146-90c3-62b2bc8c57e0",
+      "chapter": 1,
+      "sourceId": "325d60e19086e08e",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:25.645Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,31 +104,31 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -92,15 +136,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
+      "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "metadata",
       "version": 1,
       "result": "warn",

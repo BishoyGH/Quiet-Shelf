@@ -54,7 +54,10 @@
       "sourceId": "d96228270b12cd09",
       "chapterHash": "68549fc7a0824420f5b0fc4a935d7f23f9c905b7501889a91ec25810c2c28d33",
       "sourceHash": "184e28a808a3bae82d6afad77fa6381256ce17d02fce8bd7c488eb5cd9a8c5d3",
-      "matches": "1+2:10 3+4:11+12 5+6:13+14 7+8:15+16 9+10:17+18 11+12:19+20 13+14:21+22"
+      "matches": "1: 2:10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -64,6 +67,13 @@
       "sourceId": "d96228270b12cd09",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:51.594Z"
+    },
+    {
+      "id": "01a29e50-a48c-7414-909d-8955d50395ea",
+      "chapter": 1,
+      "sourceId": "d96228270b12cd09",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:34.860Z"
     }
   ],
   "checks": [
@@ -80,14 +90,14 @@
       "chapterHash": "68549fc7a0824420f5b0fc4a935d7f23f9c905b7501889a91ec25810c2c28d33",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: 14 matched Arabic paragraphs against 13 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "68549fc7a0824420f5b0fc4a935d7f23f9c905b7501889a91ec25810c2c28d33",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },

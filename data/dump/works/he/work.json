@@ -32,8 +32,15 @@
       "position": 1,
       "title": "هو",
       "note": null,
-      "bodyHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "bodyHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e51-9eea-7625-8118-73e01c81968d",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [
@@ -59,9 +66,12 @@
     {
       "chapter": 1,
       "sourceId": "91fff51010b0f8ef",
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "sourceHash": "f742a7269a04fd9526712f4dfebc12f15a90ec32c8fcc5c44a15b368b904275d",
-      "matches": "1+2:3+4 3+4:5 5+6:6+7 7+8:8+9 9:10 10+11:11+12 12+13:13+14 14:15 15+16:16+17 17+18:18+19 19+20:20+21 21+22:22+23 23+24:24+25 25+26:26+27 27+28:28+29 29+30:30+31 31+32:32+33 33+34:34+35 35:36 36+37:37+38 38+39:39+40 40:41"
+      "matches": "1: 2:3 3:4 4:5 5:6 6:7 7:8 8:9 9:10 10:11 11:12 12:13 13:14 14:15 15:16 16:17 17:18 18:19 19:20 20:21 21:22 22:23 23:24 24:25 25:26 26:27 27:28 28:29 29:30 30:31 31:32 32:33 33:34 34:35 35:36 36:37 37:38 38:39 39:40 40:41",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -71,12 +81,26 @@
       "sourceId": "91fff51010b0f8ef",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:11.363Z"
+    },
+    {
+      "id": "01a29e4e-4e0f-7684-810b-980140b6c13b",
+      "chapter": 1,
+      "sourceId": "91fff51010b0f8ef",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:11:01.647Z"
+    },
+    {
+      "id": "01a29e54-1dd8-73a6-8d1e-fe3af93c73ec",
+      "chapter": 1,
+      "sourceId": "91fff51010b0f8ef",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:22.520Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -84,7 +108,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -92,15 +116,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «زي» (1×).\nwarn: Word that may be colloquial «حاجة» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -108,7 +132,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -116,7 +140,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -124,7 +148,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
+      "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "metadata",
       "version": 1,
       "result": "warn",

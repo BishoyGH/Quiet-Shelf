@@ -28,8 +28,15 @@
       "position": 1,
       "title": "العنبر رقم ٦",
       "note": null,
-      "bodyHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "bodyHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e4b-7e7d-7379-b21b-33ffac9e980e",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -53,11 +60,102 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-bea4-767e-852d-0de46ebe5851",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
+      "sourceHash": "893b03012172e3475ec7f6187d57bcf035f5a8784f05ca4c59cc2ee0954a9e5a",
+      "matches": "1: 2:5 3:6 4:7 5:8 6:9 7:10+11 8:12 9:13 10:14 11:15 12:16 :17 :18 13:19 :20 14:21 15+16:22 17:23 18:24 19:25 :26 :27 20:28 :29 21:30 22:31 23:32+33 24:34 25:35 26:36 27:37 :38 :39 28:40 :41 29:42 30:43 31:44 32:45 33:46 34:47 35:48 36:49 37:50 38:51 39:52 :53 :54 40:55 :56 41:57 42:58 43:59 44:60 45:61 46:62 47:63 48:64 49:65+66+67 50:68 :69 :70 51:71 :72 52:73 53:74 54:75 55:76 56:77 57:78 58:79+80 59:81 60:82 61:83 62:84 63:85 64:86 65:87 66:88 67+68:89+90 69:91 70:92 71:93 72:94 73:95 74:96 75:97 76:98 77:99 78:100 79:101 80:102 81:103 82:104 83:105 84:106 85:107 :108 :109 :110 :111 86:112 87:113+114+115 88:116 89+90:117 91:118+119+120+121 :122 :123 :124 :125 :126 92:127 :128 93:129 :130 94:131 95:132 :133 :134 96:135 :136 97:137 98:138+139 99:140 100:141 101:142 102:143 103:144 104:145 105:146 106:147+148 107:149 108:150 109:151 110:152 111:153 112:154 113:155 114:156 115:157 116:158 117:159 118:160 119:161 120:162 121:163 122:164 123:165 124:166 125:167 126:168 127:169 128:170 129:171 130:172 131:173 132:174 133:175 134:176 135:177 136:178 137:179 138:180 139:181 140:182 141:183 142:184 143:185 144:186 145:187 146:188 147:189 148:190 149:191+192+193 150:194 151:195 152:196 :197 :198 :199 :200 153:201 :202 154:203 155:204 156:205 157:206 158:207 159:208 160:209 161:210 162:211 163:212 164:213 165:214 166:215 167:216 168:217 169:218 170:219 171:220 172:221 173:222 174:223 175:224 176:225 177:226 178:227 179:228 180:229 181:230 182:231 183:232 184:233 185:234 186:235 187:236 188:237 189:238 190:239 191:240 192:241 193:242 194:243 195:244 :245 :246 :247 :248 196:249 :250 197:251 198:252 199:253 200:254 201:255 202:256 203:257 204:258 205:259 :260 :261 206:262 :263 207:264 208:265 209:266 210:267 211:268 212:269 213:270 214:271 215:272 216:273 217:274 218:275+276+277 219+220:278 221:279 222:280 223:281+282 224:283 225:284 226:285 227:286 228:287 229:288 230:289 231:290 232:291 233:292 234:293 235:294 :295 :296 236:297 :298 237+238+239:299 240:300 241:301 242:302 243:303 244:304 245:305 246:306 247:307 :308 :309 248:310 :311 249:312 250:313 251:314 252:315 253:316 254:317 255:318 256:319 257:320 258:321 259:322 260:323+324 261:325 262:326 263:327 264:328+329 265:330 266:331+332 267:333 268:334 269:335 :336 :337 270:338 :339 271:340 272:341+342 273:343 274:344 275:345 276:346 277:347 278:348 279:349 280:350 :351 :352 281:353 :354 282:355 283:356 284:357 285:358 286:359 287:360 288:361 289:362 290:363 291:364 292:365 293:366 294:367 295:368 296:369+370 297:371 298:372 299:373 300:374 301:375 302:376 303:377 304:378 305:379 306:380 307:381 308:382 309:383 310:384 311:385 312:386 313:387 314:388 315:389 316:390 317:391 318:392 :393 :394 319:395 :396 320:397 321:398 322:399 323:400 324:401+402 325:403 326:404 327:405 328:406 329:407 330:408 331:409 332:410 333:411 334:412 335:413 336:414 :415 :416 337:417 :418 338:419 339:420 340:421 341:422 342:423 343:424 344:425 345:426 346:427 347:428 348:429 349:430 350:431 351:432 352:433 353:434 354:435 355:436 356:437 357:438 358:439 359:440 360:441 361:442 362:443 363:444 364:445 365:446 366:447 367:448 :449 :450 368:451 :452 369:453 370:454 371:455 372:456 373:457 374+375:458 376:459",
+      "reasons": {
+        "1:": "Not text: a heading.",
+        ":17": "Not text: a link of the web page.",
+        ":18": "Not text: a link of the web page.",
+        ":20": "Not text: a link of the web page.",
+        ":26": "Not text: a link of the web page.",
+        ":27": "Not text: a link of the web page.",
+        ":29": "Not text: a link of the web page.",
+        ":38": "Not text: a link of the web page.",
+        ":39": "Not text: a link of the web page.",
+        ":41": "Not text: a link of the web page.",
+        ":53": "Not text: a link of the web page.",
+        ":54": "Not text: a link of the web page.",
+        ":56": "Not text: a link of the web page.",
+        ":69": "Not text: a link of the web page.",
+        ":70": "Not text: a link of the web page.",
+        ":72": "Not text: a link of the web page.",
+        ":108": "Not text: a note by the editors of the web page.",
+        ":109": "Not text: a note by the editors of the web page.",
+        ":110": "Not text: a link of the web page.",
+        ":111": "Not text: a link of the web page.",
+        ":122": "Not text: a note by the editors of the web page.",
+        ":123": "Not text: a note by the editors of the web page.",
+        ":124": "Not text: a note by the editors of the web page.",
+        ":125": "Not text: a note by the editors of the web page.",
+        ":126": "Not text: a note by the editors of the web page.",
+        ":128": "Not text: a link of the web page.",
+        ":130": "Not text: a link of the web page.",
+        ":133": "Not text: a link of the web page.",
+        ":134": "Not text: a link of the web page.",
+        ":136": "Not text: a link of the web page.",
+        ":197": "Not text: a note by the editors of the web page.",
+        ":198": "Not text: a note by the editors of the web page.",
+        ":199": "Not text: a link of the web page.",
+        ":200": "Not text: a link of the web page.",
+        ":202": "Not text: a link of the web page.",
+        ":245": "Not text: a note by the editors of the web page.",
+        ":246": "Not text: a note by the editors of the web page.",
+        ":247": "Not text: a link of the web page.",
+        ":248": "Not text: a link of the web page.",
+        ":250": "Not text: a link of the web page.",
+        ":260": "Not text: a link of the web page.",
+        ":261": "Not text: a link of the web page.",
+        ":263": "Not text: a link of the web page.",
+        ":295": "Not text: a link of the web page.",
+        ":296": "Not text: a link of the web page.",
+        ":298": "Not text: a link of the web page.",
+        ":308": "Not text: a link of the web page.",
+        ":309": "Not text: a link of the web page.",
+        ":311": "Not text: a link of the web page.",
+        "266:331+332": "source 332 joined by hand to arabic 266",
+        ":336": "Not text: a link of the web page.",
+        ":337": "Not text: a link of the web page.",
+        ":339": "Not text: a link of the web page.",
+        ":351": "Not text: a link of the web page.",
+        ":352": "Not text: a link of the web page.",
+        ":354": "Not text: a link of the web page.",
+        ":393": "Not text: a link of the web page.",
+        ":394": "Not text: a link of the web page.",
+        ":396": "Not text: a link of the web page.",
+        ":415": "Not text: a link of the web page.",
+        ":416": "Not text: a link of the web page.",
+        ":418": "Not text: a link of the web page.",
+        ":449": "Not text: a link of the web page.",
+        ":450": "Not text: a link of the web page.",
+        ":452": "Not text: a link of the web page."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e51-321c-76f6-b3cd-bb16fadc8db2",
+      "chapter": 1,
+      "sourceId": "01a2939f-bea4-767e-852d-0de46ebe5851",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:11.100Z"
+    },
+    {
+      "id": "01a29e56-4621-74d5-bab5-278e939aa85e",
+      "chapter": 1,
+      "sourceId": "01a2939f-bea4-767e-852d-0de46ebe5851",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:19:43.905Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -65,31 +163,31 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (2×).\nwarn: Word that may be colloquial «زي» (1×).\nwarn: Word that may be colloquial «كمان» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -97,15 +195,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "metadata",
       "version": 1,
       "result": "warn",

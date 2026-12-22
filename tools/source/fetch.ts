@@ -49,6 +49,27 @@ const ENTITIES: Record<string, string> = {
   mdash: '—',
   ndash: '–',
   hellip: '…',
+  bull: '•',
+  deg: '°',
+  prime: '′',
+  times: '×',
+  eacute: 'é',
+  egrave: 'è',
+  agrave: 'à',
+  acirc: 'â',
+  ecirc: 'ê',
+  icirc: 'î',
+  ccedil: 'ç',
+  euml: 'ë',
+  iuml: 'ï',
+  ouml: 'ö',
+  uuml: 'ü',
+  auml: 'ä',
+  ldquo: '“',
+  rdquo: '”',
+  bdquo: '„',
+  lsquo: '‘',
+  rsquo: '’',
 };
 
 export function decodeEntities(text: string): string {
@@ -62,7 +83,23 @@ export function decodeEntities(text: string): string {
 }
 
 export function htmlToText(html: string): string {
-  const text = html
+  // The page number of the printed book. A paragraph that goes on after it is one paragraph (rvb.ru, feb-web.ru).
+  const PAGE = String.raw`<(div|span)\s[^>]*class=["']?page\b[^>]*>\s*\d+\s*</\1>`;
+  let page = html
+    .replace(
+      new RegExp(
+        String.raw`(?:</p>)?\s*(?:<p>\s*)?${PAGE}\s*(?:</p>)?\s*<p\s[^>]*class=["']?(?:text-continuation|text0)\b[^>]*>`,
+        'gi',
+      ),
+      ' ',
+    )
+    .replace(new RegExp(PAGE, 'gi'), '')
+    // The links beside each paragraph, and the page numbers, of tekster.kb.dk.
+    .replace(/<span class="symbol[^"]*"[^>]*>[^<]*<\/span>|<small>\d+<\/small>/gi, '');
+  // Old pages open a paragraph and never close it.
+  const count = (tag: RegExp) => page.match(tag)?.length ?? 0;
+  if (count(/<p\b/gi) > 2 * count(/<\/p>/gi)) page = page.replace(/<p\b/gi, '\n\n<p');
+  const text = page
     .replace(/<(script|style|sup|noscript)\b[\s\S]*?<\/\1>/gi, '')
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(
@@ -125,6 +162,26 @@ async function wikiPage(body: string, url: string): Promise<{ html: string; link
   return { html: parse.text, links: (parse.links ?? []).map((l) => l.title) };
 }
 
+// The parts of one text each repeat the menus of the site above and below it. The text is the longest stretch between
+// them. A line that all parts have can also be speech («— Да.»), so only two in a row count as a menu.
+// (Such a line right beside a menu is still lost.)
+export function withoutMenus(pages: string[][]): string[][] {
+  const [, ...parts] = pages; // the first page can be only a contents page
+  const everywhere = new Set(parts[0]?.filter((p) => parts.every((page) => page.includes(p))));
+  const chars = (ps: string[]) => ps.reduce((n, p) => n + p.length, 0);
+  return pages.map((page) => {
+    const menu = (i: number) => i >= 0 && i < page.length && everywhere.has(page[i]);
+    let run: string[] = [];
+    let longest = run;
+    page.forEach((p, i) => {
+      if (menu(i) && (menu(i - 1) || menu(i + 1))) run = [];
+      else run.push(p);
+      if (chars(run) > chars(longest)) longest = run;
+    });
+    return longest;
+  });
+}
+
 export async function fetchSource(url: string, get: Fetcher = fetchUrl): Promise<string[]> {
   const { kind, fetchFrom } = plan(url);
   const { body, type } = await get(fetchFrom);
@@ -177,9 +234,10 @@ export async function fetchSource(url: string, get: Fetcher = fetchUrl): Promise
       : [];
     const texts = [page];
     for (const part of parts) texts.push((await get(new URL(part, base).href)).body);
-    paragraphs = toParagraphs(
-      texts.map((t) => (/html/i.test(type) || /<html|<body|<p[ >]/i.test(t) ? htmlToText(t) : t)).join('\n\n'),
+    const pages = texts.map((t) =>
+      toParagraphs(/html/i.test(type) || /<html|<body|<p[ >]/i.test(t) ? htmlToText(t) : t),
     );
+    paragraphs = (parts.length > 1 ? withoutMenus(pages) : pages).flat();
   }
   if (!paragraphs.length) throw new Error(`${url} gave no text.`);
   return paragraphs;

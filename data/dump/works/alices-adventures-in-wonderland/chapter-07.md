@@ -1,7 +1,7 @@
 كانت هناك مائدة منصوبة تحت شجرة أمام البيت، وكان أرنب مارس وصانع القبعات يتناولان الشاي عليها، وبينهما جُرَد نائم نومًا عميقًا، يتّخذه الاثنان وسادة، ويريحان مرفقيهما عليه ويتحدثان من فوق رأسه. «ما أشدّ إزعاج هذا للجُرَد»، فكّرت أليس، «لكنه نائم، فلا أظنه يبالي.»
 
 <figure>
-<img src="/images/alices-adventures-in-wonderland/illus-15.webp" alt="حفلة الشاي: صانع القبعات وأرنب آذار والزَّبّاب وأليس" width="500" height="377" loading="lazy" decoding="async">
+<img src="/images/alices-adventures-in-wonderland/illus-15.webp" alt="حفلة الشاي: صانع القبعات وأرنب مارس والزَّبّاب وأليس" width="500" height="377" loading="lazy" decoding="async">
 <figcaption>حفلة الشاي المجنونة</figcaption>
 </figure>
 
@@ -211,7 +211,7 @@
 كانت هذه الوقاحة فوق ما تحتمل أليس: فنهضت بنفور شديد ومضت؛ ونام الجُرَد في الحال، ولم يلتفت الآخران إلى ذهابها قط، مع أنها نظرت خلفها مرة أو مرتين وهي تأمل نصف أمل أن ينادوها: وآخر ما رأتهم عليه أنهم كانوا يحاولون وضع الجُرَد في إبريق الشاي.
 
 <figure>
-<img src="/images/alices-adventures-in-wonderland/illus-16.webp" alt="صانع القبعات وأرنب آذار يحشران الزَّبّاب في إبريق الشاي" width="500" height="446" loading="lazy" decoding="async">
+<img src="/images/alices-adventures-in-wonderland/illus-16.webp" alt="صانع القبعات وأرنب مارس يحشران الزَّبّاب في إبريق الشاي" width="500" height="446" loading="lazy" decoding="async">
 <figcaption>الزَّبّاب في إبريق الشاي</figcaption>
 </figure>
 

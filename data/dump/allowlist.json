@@ -926,5 +926,117 @@
     "check": "leftovers",
     "value": "Impia tortorum longos hic turba furores Sanguinis innocui, non satiata, aluit. Sospite nunc patria, fracto nunc funeris antro, Mors ubi dira fuit vita salusque patent",
     "reason": "The Latin motto; its translation follows Poe's note about it."
+  },
+  {
+    "id": "01a29e59-6a4f-7113-a468-c4a54d32ccca",
+    "work": "the-music-of-erich-zann",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "gable window",
+    "reason": "Inflected: «نافذة واحدة في الجملون» and «نوافذ الجملونات»."
+  },
+  {
+    "id": "01a29e5a-00d2-74cc-a718-9e4f689959f4",
+    "work": "the-shunned-house",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "النسبية",
+    "reason": "Relativity and relative size, not genealogy."
+  },
+  {
+    "id": "01a29e5a-02b6-72f0-ab9c-aa91df2890f6",
+    "work": "the-shunned-house",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "Presbyterian",
+    "reason": "The street name Presbyterian Lane: «زقاق المشيخيين»."
+  },
+  {
+    "id": "01a29e5a-04eb-711c-a120-ca8a6935043e",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "النسبية",
+    "reason": "Relative quantities, not genealogy."
+  },
+  {
+    "id": "01a29e5a-0726-72f4-b3ee-bde92f386933",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "hermit",
+    "reason": "Used of Curwen as a recluse, not a religious hermit: «منعزلًا تمامًا»."
+  },
+  {
+    "id": "01a29e5a-12c2-726c-80f3-f4d19db69754",
+    "work": "dracula",
+    "chapter": 6,
+    "check": "glossary",
+    "value": "thruff-stean",
+    "reason": "Mr. Swales points at it: «هذا الحجر»; the stone is described in the same sentence."
+  },
+  {
+    "id": "01a29e5a-1b52-7460-8a97-f911ded85c76",
+    "work": "the-tomb",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "genealogical",
+    "reason": "As an adjective: «اكتشاف نسَبي»."
+  },
+  {
+    "id": "01a29e5a-1d51-7267-948c-d871afdb7bf4",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "heptarchy",
+    "reason": "«الممالك السبع», with the Saxons named in the same sentence."
+  },
+  {
+    "id": "01a29e5a-233d-74e8-afde-1ff4954a1ab1",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 27,
+    "check": "glossary",
+    "value": "Priam, Hecuba",
+    "reason": "Joined with «و»: «بريام وهيكوبا»."
+  },
+  {
+    "id": "01a29e5a-2542-76bc-a2eb-6d6eaf14378d",
+    "work": "the-dreams-in-the-witch-house",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "Stanislaus",
+    "reason": "The Polish saint of the parish: «ستانيسلاف», as in the other works; the glossary form is an American's name."
+  },
+  {
+    "id": "01a29e5a-2963-720e-b9e3-084af4f91ef1",
+    "work": "andersens-fairy-tales",
+    "chapter": 4,
+    "check": "glossary",
+    "value": "Toledo",
+    "reason": "The street in Naples, not the Spanish city: «توليدو»."
+  },
+  {
+    "id": "01a29e5a-2ae4-725b-9744-42b85d137d29",
+    "work": "an-enigmatic-nature",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "pince-nez",
+    "reason": "«نظارتها الأنفية», glasses held on the nose, which fall off it here."
+  },
+  {
+    "id": "01a29e5c-230f-755b-87c6-5cb64218659b",
+    "work": "dracula",
+    "chapter": 8,
+    "check": "glossary",
+    "value": "المساعد",
+    "reason": "The curate, «القسّ المساعد», not Renfield's attendant."
+  },
+  {
+    "id": "01a29e5c-2bac-7287-9252-08f0cd1f7fa8",
+    "work": "the-phantom-of-the-opera",
+    "chapter": 3,
+    "check": "glossary",
+    "value": "Count Philippe",
+    "reason": "First name alone, «فيليب», beside his brother «راؤول»."
   }
 ]

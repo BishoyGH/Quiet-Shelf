@@ -59,7 +59,10 @@
       "sourceId": "01a2939f-cc80-7304-a680-5855b4a72cb3",
       "chapterHash": "b5a68d63680b6eb137ad365c67341e195d5f9696538aeef54056c59ba70ff3a8",
       "sourceHash": "a518e487a7c64df36bc621ad78830438471c5ee4be96131ddd47d83295c366a6",
-      "matches": "1+2:8 3:9 4+5:10+11 6+7:12+13 8+9:14+15 10+11:16+17 12+13:18+19 14+15:20+21 16:22 17+18:23+24 19+20:25+26 21:27 22+23:28+29 24+25:30+31 26+27:32+33 28+29:34+35 30+31:36+37 32:38+39+40 33+34:41+42 35:43+44+45 36+37:46+47 38+39:48+49 40+41:50+51 42+43:52+53 44+45:54+55"
+      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38+39+40+41 33:42 34:43 35:44+45 36:46 37:47 38:48 39:49 40:50 41:51 42:52 43:53 44:54 45:55",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -69,6 +72,13 @@
       "sourceId": "01a2939f-cc80-7304-a680-5855b4a72cb3",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:13.244Z"
+    },
+    {
+      "id": "01a29e4e-628a-76b5-a5dc-377bc4f0337a",
+      "chapter": 1,
+      "sourceId": "01a2939f-cc80-7304-a680-5855b4a72cb3",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:11:06.890Z"
     }
   ],
   "checks": [
@@ -86,13 +96,13 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: 45 matched Arabic paragraphs against 48 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "details": "warn: 44 matched Arabic paragraphs against 48 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
       "chapterHash": "b5a68d63680b6eb137ad365c67341e195d5f9696538aeef54056c59ba70ff3a8",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },

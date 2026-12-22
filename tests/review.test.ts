@@ -496,12 +496,7 @@ test('a paragraph that the aligner left alone can be joined to its real partner'
   expect(align('X', '--source', '61', '--with', '60')).toContain('joined by hand to arabic 60');
   const rows = withDb((db) => db.select().from(s.alignments).all());
   const joined = rows.filter((a) => a.sourceParagraphs.includes(61));
-  expect(joined.map((a) => [a.arabicParagraphs, a.sourceParagraphs])).toEqual([
-    [
-      [59, 60],
-      [59, 60, 61],
-    ],
-  ]);
+  expect(joined.map((a) => [a.arabicParagraphs, a.sourceParagraphs])).toEqual([[[60], [60, 61]]]);
   const found = withDb((db) => completeness.run(contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0]));
   expect(found).toEqual([]);
   expect(start('A', review)).toContain('original 61: LOST.');

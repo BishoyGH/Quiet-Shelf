@@ -28,8 +28,20 @@
       "position": 1,
       "title": "في القبو",
       "note": null,
-      "bodyHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "bodyHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e4b-d9f3-7580-b504-fa2812066f2c",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e51-a12b-748b-aa4e-5fb59a95ce7e",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -48,9 +60,12 @@
     {
       "chapter": 1,
       "sourceId": "f334618e26f54ef0",
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "sourceHash": "66025d7c94936588c4d8816cab1cf0641c1ce4f52cf1364472b229856fbb151e",
-      "matches": "1+2:8 3+4:9+10 5+6:11+12 7+8:13+14 9+10:15+16 11+12:17+18 13+14:19+20 15+16:21+22 17+18:23+24 19+20:25+26 21+22:27+28 23+24:29+30"
+      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -60,12 +75,26 @@
       "sourceId": "f334618e26f54ef0",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:12.658Z"
+    },
+    {
+      "id": "01a29e4e-5dde-7711-89f6-75214765bfe4",
+      "chapter": 1,
+      "sourceId": "f334618e26f54ef0",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:11:05.694Z"
+    },
+    {
+      "id": "01a29e54-20f7-774e-a897-fb1ad878760d",
+      "chapter": 1,
+      "sourceId": "f334618e26f54ef0",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:23.319Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -73,7 +102,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -81,15 +110,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «آمال» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -97,7 +126,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -105,7 +134,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -113,7 +142,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
+      "chapterHash": "e592fd7b89cbf6792fc4da56eeb51fed0c8e36f19e98d750a21fb8647f623baa",
       "name": "metadata",
       "version": 1,
       "result": "warn",

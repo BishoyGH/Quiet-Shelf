@@ -32,8 +32,20 @@
       "position": 1,
       "title": "الموت المجنّح",
       "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها ألفاظ عنصرية بحق الأفارقة على لسان الراوي المجرم، تعبّر عن زمن الكاتبة وعن نظرته هو لا عن رأي الموقع، ونُقلت بمعناها.",
-      "bodyHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "bodyHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e4c-0782-73ce-9e66-73a544e84be7",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e51-b6dc-7260-8d79-b1b84d408f65",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -52,9 +64,14 @@
     {
       "chapter": 1,
       "sourceId": "601a534e01de74f6",
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "sourceHash": "5c6174ca373c7561959943a1763876fe9ebf29ba319af6b42a3e04fd32a158db",
-      "matches": "1+2+3:8 4:9 5+6:10+11 7:12+13 8+9:14 10:15 11+12:16+17 13:18 14+15:19+20 16+17:21+22 18:23 19+20:24+25 21+22:26+27 23+24:28+29 25:30 26+27:31+32 28+29:33+34 30+31:35+36 32+33:37+38 34+35:39+40 36+37:41+42 38+39:43+44 40:45 41+42:46+47 43+44:48+49 45+46:50+51 47+48:52+53 49+50:54+55 51+52:56+57 53+54:58+59 55+56:60+61 57:62 58+59:63+64 60+61:65+66 62+63:67+68 64+65:69+70 66:71+72+73 67+68:74 69+70:75+76 71+72:77+78 73:79 74+75:80+81 76+77:82+83 78+79:84+85 80+81:86+87 82+83:88+89 84+85:90+91 86:92+93 87+88:94 89:95 90+91:96+97 92+93:98+99 94+95:100+101 96+97:102+103 98+99:104+105 100+101:106+107 102:108 103+104:109+110 105+106:111+112 107+108:113+114"
+      "matches": "1: 2: 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27 23:28 24:29 25:30 26:31 27:32 28:33 29:34 30:35 31:36 32:37 33:38 34:39 35:40 36:41 37:42 38:43 39:44 40:45 41:46 42:47 43:48 44:49 45:50 46:51 47:52 48:53 49:54 50:55 51:56 52:57 53:58 54:59 55:60 56:61 57:62 58:63 59:64 60:65 61:66 62:67 63:68 64:69 65:70 66:71 67:72 :73 68:74 69:75 70:76 71:77 72:78 73:79 74:80 75:81 76:82 77:83 78:84 79:85 80:86 81:87 82:88 83:89 84:90 85:91 86:92 87:93 88:94 89:95 90:96 91:97 92:98 93:99 94:100 95:101 96:102 97:103 98:104 99:105 100:106 101:107 102:108 103:109 104:110 105:111 106:112 107:113 108:114",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        "2:": "Not text: a heading.",
+        ":73": "Not text: a link of the web page."
+      }
     }
   ],
   "alignmentEdits": [
@@ -64,12 +81,26 @@
       "sourceId": "601a534e01de74f6",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:34:28.660Z"
+    },
+    {
+      "id": "01a29e51-3d8c-748b-ae15-c20d387e303c",
+      "chapter": 1,
+      "sourceId": "601a534e01de74f6",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:14.028Z"
+    },
+    {
+      "id": "01a29e54-85ba-7274-b634-e4399d26be8c",
+      "chapter": 1,
+      "sourceId": "601a534e01de74f6",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:49.114Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -77,7 +108,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -85,15 +116,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «دي» (3×).\nwarn: Word that may be colloquial «حاجة» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -101,7 +132,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -109,7 +140,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -117,7 +148,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "metadata",
       "version": 1,
       "result": "warn",
