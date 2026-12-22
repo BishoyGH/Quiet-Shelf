@@ -67,14 +67,6 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -83,17 +75,9 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «زي» (1×).\nwarn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -107,17 +91,9 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "fail",
-      "details": "fail: Doubled word «لا لا».\nfail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "fail: Doubled word «لا لا».\nwarn: A quotation opens again over 21 paragraphs, or a » is missing in it: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
     },
     {
       "chapter": 1,

@@ -58,14 +58,6 @@
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -74,17 +66,9 @@
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -98,17 +82,9 @@
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Doubled word «كثيرة كثيرة».\nwarn: Doubled word «وأشتري وأشتري»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 1,

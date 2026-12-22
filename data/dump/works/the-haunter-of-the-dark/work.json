@@ -69,14 +69,6 @@
       "chapter": 1,
       "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -85,17 +77,9 @@
       "chapter": 1,
       "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -109,17 +93,9 @@
       "chapter": 1,
       "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
       "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "length",
-      "version": 1,
+      "version": 2,
       "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
     },
     {
       "chapter": 1,

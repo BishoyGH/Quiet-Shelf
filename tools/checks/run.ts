@@ -107,20 +107,13 @@ export function runOne(ctx: Context, checks: Check[] = CHECKS): ChapterResult {
   };
 }
 
-// Results are kept for the chapter's current text only: a changed text is checked again anyway.
+// Results are kept for the chapter's current text and the current rules only: anything older is checked again anyway.
 export function store(db: Db, ctx: Context, result: ChapterResult, checks: Check[] = CHECKS) {
   db.$client.transaction(() => {
     for (const r of result.checks) {
       const version = checks.find((c) => c.name === r.name)?.version ?? 1;
       db.delete(s.checks)
-        .where(
-          and(
-            eq(s.checks.work, result.work),
-            eq(s.checks.chapter, result.chapter),
-            eq(s.checks.name, r.name),
-            eq(s.checks.version, version),
-          ),
-        )
+        .where(and(eq(s.checks.work, result.work), eq(s.checks.chapter, result.chapter), eq(s.checks.name, r.name)))
         .run();
       db.insert(s.checks)
         .values({

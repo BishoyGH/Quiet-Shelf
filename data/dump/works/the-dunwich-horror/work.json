@@ -69,14 +69,6 @@
       "chapter": 1,
       "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -85,17 +77,9 @@
       "chapter": 1,
       "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «دي» (2×).\nwarn: Word that may be colloquial «حاجة» (4×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
@@ -109,17 +93,9 @@
       "chapter": 1,
       "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «perambulans in tenebris».\nwarn: Doubled word «هي هي».\nfail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "fail: Latin sentence left in: «perambulans in tenebris».\nwarn: Doubled word «هي هي».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «نعم يا سيدة كوري،» جاء صوت سالي المرتجف عبر الخط المشترك، «\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «منذ نحو ساعة سمع زيب ويتلي هنا التلفون يرن، وكانت السيدة كو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لكن _هذه_ ليست المصيبة الآن، هذه كانت البداية فقط. كان زيب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «علينا أن نتبعه يا شباب.» وجعل صوته مطمئنًا قدر الإمكان. «أع\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كان… حسنًا، كان في معظمه نوعًا من القوة لا ينتمي إلى جزئنا "
     },
     {
       "chapter": 1,

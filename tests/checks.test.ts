@@ -48,6 +48,10 @@ test('dialect: colloquial words fail, ambiguous ones warn, MSA passes, the allow
   expect(results(dialect, 'هو بيقول إنه هاروح غدا')).toEqual(['fail', 'fail']);
   expect(results(dialect, 'أحبه بحب وأعطيته بقدر ما يستطيع')).toEqual([]); // real MSA that looks like a prefix
   expect(results(dialect, 'قال إنه ماشي.')).toEqual(['warn']);
+  expect(results(dialect, 'نظر بتفكّر، وانتهى الأمر بتدخّل الجار، وبتطلّع.')).toEqual(['warn', 'warn', 'warn']); // بـ and a verbal noun
+  expect(results(dialect, 'نظر بِتَفَكُّرٍ وَبتدخّل')).toEqual(['warn', 'warn']);
+  expect(results(dialect, 'إنت بتعرف وبتفهم وبتتكلّم')).toEqual(['fail', 'fail', 'fail']);
+  expect(results(dialect, 'إنت بِتْفَكَّر')).toEqual(['fail']);
   expect(results(dialect, 'قال «مش»', { allow: (c, v) => c === 'dialect' && v === 'مش' })).toEqual([]);
 });
 
@@ -176,6 +180,24 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   expect(results(leftovers, 'ذهب، ذهب الرجل')).toEqual([]);
   expect(results(leftovers, 'نص **غامق')).toEqual(['fail']);
   expect(results(leftovers, 'قال «نعم')).toEqual(['fail']);
+  // A quotation over several paragraphs opens in each of them; it warns once, since a » may be missing.
+  expect(results(leftovers, '«أولا\n\n«ثانيا\n\n«ثالثا»\n\nثم ذهب.')).toEqual(['warn']);
+  expect(results(leftovers, '> «عزيزي،\n>\n> «أكتب إليك.\n>\n> «أخوك»\n\nثم ذهب.')).toEqual(['warn']);
+  expect(results(leftovers, '> «بيت أول\n>\n> بيت ثان»\n\nثم ذهب.')).toEqual([]);
+  expect(results(leftovers, '«أولا\n\n\\* \\* \\*\n\n«ثانيا»')).toEqual(['warn']);
+  expect(results(leftovers, '«ألا تمشي؟\n«ألا تشرب؟»\n\nثم ذهب.')).toEqual(['warn']);
+  // A quotation inside another may start a line or a paragraph.
+  expect(results(leftovers, '«قال لي:\n«اذهب» فذهبت»')).toEqual([]);
+  expect(results(leftovers, '«قال لي:\n\n«اذهب» فذهبت»')).toEqual(['warn']);
+  expect(results(leftovers, '«قال لي:\n«اذهب»\n\n«فذهبت»»')).toEqual(['warn', 'warn']);
+  expect(results(leftovers, '«أولا؟\n«ثانيا؟»\n\n«نعم».\n\n«لا».\n\n«ربما»».')).toEqual(['warn', 'warn']);
+  expect(results(leftovers, '«قال:\n\n«قم»\n\n«اذهب»\n\n«عد»»')).not.toContain('fail');
+  // What comes before a quotation does not change whether it balances.
+  for (const text of ['«قال:\n«قم»\n\n«فقمت»»', '«قال\n\n«قم»\n\n«فقمت»»'])
+    for (const before of ['', '«أ؟\n«ب؟»\n\n']) expect(results(leftovers, before + text)).not.toContain('fail');
+  expect(results(leftovers, '«أولا\n\nثانيا»')).toEqual(['fail']);
+  expect(results(leftovers, '«أولا\n\n«ثانيا')).toEqual(['fail', 'warn']);
+  expect(results(leftovers, 'قال «نعم»».')).toEqual(['fail']);
   expect(results(leftovers, 'نص [^2] بلا هامش')).toEqual(['fail']);
   expect(results(leftovers, 'رابط [نص](http://x')).toContain('fail');
 });

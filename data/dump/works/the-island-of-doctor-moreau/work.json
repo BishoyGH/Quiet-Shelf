@@ -238,14 +238,6 @@
       "chapter": 1,
       "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -254,17 +246,9 @@
       "chapter": 1,
       "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
       "name": "dialect",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Colloquial word «فين» (3×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "version": 2,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -278,17 +262,9 @@
       "chapter": 1,
       "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "358a5ac19f99d4c0c829ef07637c7e1a62deff5b2d913c8afbbe46c3a4daca19",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 1,
@@ -318,14 +294,6 @@
       "chapter": 2,
       "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -334,17 +302,9 @@
       "chapter": 2,
       "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
       "name": "dialect",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Colloquial word «فين» (2×)."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "version": 2,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -358,17 +318,9 @@
       "chapter": 2,
       "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "1643917b15d61f9082a015f8dceca590de097b976fbd489d6d3af9240c65c557",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 2,
@@ -398,14 +350,6 @@
       "chapter": 3,
       "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -414,17 +358,9 @@
       "chapter": 3,
       "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
       "name": "dialect",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Colloquial word «فين» (1×)."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "version": 2,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
@@ -438,17 +374,9 @@
       "chapter": 3,
       "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "d420da3f7b499b685ee1d824b64617ae12d8f11d9f4c358fd5c72927699633e2",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 3,
@@ -478,14 +406,6 @@
       "chapter": 4,
       "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -494,17 +414,9 @@
       "chapter": 4,
       "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 4,
@@ -518,17 +430,9 @@
       "chapter": 4,
       "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "5bdaaae7ac4e5aec0f50ce0c5d065763d4089ec7a8294064b68dd363103dd31c",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 4,
@@ -558,14 +462,6 @@
       "chapter": 5,
       "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -574,7 +470,7 @@
       "chapter": 5,
       "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },
@@ -582,14 +478,6 @@
       "chapter": 5,
       "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
       "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
-      "name": "glossary",
       "version": 2,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
@@ -598,17 +486,9 @@
       "chapter": 5,
       "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "ef0024f18a3e3e19fa8fbbfe74cee2add0632721ff1d7eb692910a1b6017a5c0",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 5,
@@ -638,14 +518,6 @@
       "chapter": 6,
       "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -654,17 +526,9 @@
       "chapter": 6,
       "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
       "name": "dialect",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Colloquial word «فين» (1×)."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "version": 2,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
@@ -678,17 +542,9 @@
       "chapter": 6,
       "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "275aeaf633e2ac7d6132917e5759bce7f7c7bfcd2731b077e67a3239998054e2",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 6,
@@ -718,14 +574,6 @@
       "chapter": 7,
       "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -734,17 +582,9 @@
       "chapter": 7,
       "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 7,
@@ -758,17 +598,9 @@
       "chapter": 7,
       "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "2b9e3b16ee69d6eed364f487e9032a465b09ddf7005cb87ba9794c727ec11d76",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 7,
@@ -798,14 +630,6 @@
       "chapter": 8,
       "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -814,7 +638,7 @@
       "chapter": 8,
       "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
     },
@@ -822,14 +646,6 @@
       "chapter": 8,
       "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
       "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
-      "name": "glossary",
       "version": 2,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
@@ -838,17 +654,9 @@
       "chapter": 8,
       "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "91954198b9c9e2c14091e75725f6034810831cb59d277936061782c6c668d79c",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 8,
@@ -878,14 +686,6 @@
       "chapter": 9,
       "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -894,17 +694,9 @@
       "chapter": 9,
       "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 9,
@@ -918,17 +710,9 @@
       "chapter": 9,
       "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "65eca022c87be007b13a69dd0ab66e66824816c0b03c372fbe92ca3163656d39",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 9,
@@ -958,14 +742,6 @@
       "chapter": 10,
       "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -974,17 +750,9 @@
       "chapter": 10,
       "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 10,
@@ -998,17 +766,9 @@
       "chapter": 10,
       "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "19b58673232f6a1d2f3c05be5316af4fec0e6e1a5f7157f62014ef47147e0bd2",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 10,
@@ -1038,14 +798,6 @@
       "chapter": 11,
       "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1054,17 +806,9 @@
       "chapter": 11,
       "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 11,
@@ -1078,17 +822,9 @@
       "chapter": 11,
       "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "3117799f74c4392871b7ec302a0f01e8e65eeb6e8a14192756560ecce4f70f29",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 11,
@@ -1118,14 +854,6 @@
       "chapter": 12,
       "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1134,17 +862,9 @@
       "chapter": 12,
       "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 12,
@@ -1158,17 +878,9 @@
       "chapter": 12,
       "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "c14455dfc4e2aebf2364b9eb83125ebd7666cc797575337d3945b6515869066c",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 12,
@@ -1198,14 +910,6 @@
       "chapter": 13,
       "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1214,17 +918,9 @@
       "chapter": 13,
       "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 13,
@@ -1238,97 +934,65 @@
       "chapter": 13,
       "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
       "name": "leftovers",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ألّا تمشي على أربع؛ هذه هي الشريعة. ألسنا بشرًا؟ «ألّا تلعق\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «*له* بيت الألم. «*له* اليد التي تصنع. «*له* اليد التي تجرح."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
+      "name": "length",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 13,
+      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
+      "name": "metadata",
       "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "name": "completeness",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "name": "dialect",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "name": "glossary",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 14,
+      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
+      "name": "leftovers",
+      "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
-      "name": "length",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "344d988fc1be1dbdca200093ce644db1e332bdeffa0a354a882ee7accd40bce2",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "dialect",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "glossary",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Hi non sunt homines; sunt animalia qui n».\nfail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "2ffca510ea4100d485974a4c0d4c8e28dd8e09e19ad8e302e4623d92829367cd",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "fail: Latin sentence left in: «Hi non sunt homines; sunt animalia qui n».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قلت، مشيرًا إليهم ورافعًا صوتي أكثر فأكثر ليصل إليهم: «من هذ"
     },
     {
       "chapter": 14,
@@ -1358,14 +1022,6 @@
       "chapter": 15,
       "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1374,7 +1030,7 @@
       "chapter": 15,
       "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
     },
@@ -1382,14 +1038,6 @@
       "chapter": 15,
       "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
       "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
-      "name": "glossary",
       "version": 2,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
@@ -1398,17 +1046,9 @@
       "chapter": 15,
       "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
       "name": "leftovers",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "72bd7408b6c46fe7f2a127c162e04ee6ece135863b5be07ff4938085a9042cb1",
-      "name": "length",
-      "version": 1,
+      "version": 2,
       "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم. هذه المخلوقات التي رأيتها حيوانات نُحتت وصيغت في أشكال\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: قال: «لا شك أنك رأيت ذلك من قبل. إنه لا يؤلم أكثر من وخزة دب\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: واصل: «حتى هذا اليوم لم أكترث قط لأخلاقيات المسألة. فدراسة ا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يذهبون. أطردهم حين أبدأ أحس بالوحش فيهم، وبعد قليل يهيمون ه"
     },
     {
       "chapter": 15,
@@ -1438,14 +1078,6 @@
       "chapter": 16,
       "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1454,17 +1086,9 @@
       "chapter": 16,
       "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 16,
@@ -1478,17 +1102,9 @@
       "chapter": 16,
       "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "94f7f93d1d99504ec2fa7c0054980885c4e1a69b5e42883543c48b1031a506da",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 16,
@@ -1518,14 +1134,6 @@
       "chapter": 17,
       "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1534,7 +1142,7 @@
       "chapter": 17,
       "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
     },
@@ -1542,14 +1150,6 @@
       "chapter": 17,
       "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
       "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
-      "name": "glossary",
       "version": 2,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
@@ -1558,17 +1158,9 @@
       "chapter": 17,
       "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "16c6905a0137cf9c57052dd3ba3a53c06552a8b21c8aa5982d088a48b1cbc4ac",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 17,
@@ -1598,14 +1190,6 @@
       "chapter": 18,
       "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1614,17 +1198,9 @@
       "chapter": 18,
       "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 18,
@@ -1638,17 +1214,9 @@
       "chapter": 18,
       "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "0bc9fcea215582de3c6da6faf15e1da2123704ba425573610c15d5f66dfa6eb3",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 18,
@@ -1678,14 +1246,6 @@
       "chapter": 19,
       "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1694,7 +1254,7 @@
       "chapter": 19,
       "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },
@@ -1702,14 +1262,6 @@
       "chapter": 19,
       "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
       "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
-      "name": "glossary",
       "version": 2,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
@@ -1718,17 +1270,9 @@
       "chapter": 19,
       "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "a8b87f0aa86a5bbeaa049c397357ca5f44de41ea555d90838131604ddaa72ef1",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 19,
@@ -1758,14 +1302,6 @@
       "chapter": 20,
       "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1774,17 +1310,9 @@
       "chapter": 20,
       "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 20,
@@ -1798,17 +1326,9 @@
       "chapter": 20,
       "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "4f936e223e6971b74210bd9c8098b203455e367d80301200f040bb219f278ea6",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 20,
@@ -1838,14 +1358,6 @@
       "chapter": 21,
       "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1854,17 +1366,9 @@
       "chapter": 21,
       "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 21,
@@ -1878,17 +1382,9 @@
       "chapter": 21,
       "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "5df6344db90ee3fce1337ffa3b3364108a20e0bb6a36a1af6cc42cc8b679dfd2",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 21,
@@ -1918,14 +1414,6 @@
       "chapter": 22,
       "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -1934,17 +1422,9 @@
       "chapter": 22,
       "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
       "name": "dialect",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 22,
@@ -1958,7 +1438,7 @@
       "chapter": 22,
       "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "fail",
       "details": "fail: Doubled word «ما ما»."
     },
@@ -1966,14 +1446,6 @@
       "chapter": 22,
       "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
       "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4954f350b25c6607a242a1b2236bb8583763a31afc7397c4b9a8e39a688b4dc2",
-      "name": "length",
       "version": 2,
       "result": "warn",
       "details": "warn: No usable alignment or source text: the length ratio was not measured."
@@ -1998,14 +1470,6 @@
       "chapter": 23,
       "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
       "name": "completeness",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
-      "name": "completeness",
       "version": 2,
       "result": "warn",
       "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
@@ -2014,17 +1478,9 @@
       "chapter": 23,
       "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
       "name": "dialect",
-      "version": 1,
-      "result": "fail",
-      "details": "fail: Colloquial word «فين» (1×)."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
-      "name": "glossary",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "version": 2,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 23,
@@ -2038,17 +1494,9 @@
       "chapter": 23,
       "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
       "name": "leftovers",
-      "version": 1,
+      "version": 2,
       "result": "warn",
       "details": "warn: Doubled word «الخالية الخالية»."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "f9b436ab048e12f09887ceec0e86abf3066e77a07d1003b34eac3c7ab4a90ef9",
-      "name": "length",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
     {
       "chapter": 23,
