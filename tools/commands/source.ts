@@ -272,6 +272,7 @@ export function alignCommand(argv: string[]): string {
       bad.length
         ? `${bad.length} to look at:\n${lines.slice(0, 20).join('\n')}${lines.length > 20 ? `\n  … and ${lines.length - 20} more` : ''}`
         : 'No gaps.',
+      joins.size ? `Joined by hand:\n${[...joins.values()].map((reason) => `  ${reason}`).join('\n')}` : '',
       lost.length
         ? `Decisions ${values.save ? 'not kept' : 'that --save will not keep'}; record them again if they still apply:\n${lost.map((a) => `  ${gapName(a)}: ${a.reason}`).join('\n')}`
         : '',

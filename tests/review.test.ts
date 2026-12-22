@@ -508,7 +508,9 @@ test('a paragraph that the aligner left alone can be joined to its real partner'
   // Saving again keeps the join, unless told to forget it or the text changed.
   const edits = () => withDb((db) => db.select().from(s.alignmentEdits).all().length);
   const before = edits();
-  expect(align('X', '--save')).not.toContain('not kept');
+  const again = align('X', '--save');
+  expect(again).not.toContain('not kept');
+  expect(again).toContain('Joined by hand:\n  source 61');
   expect(edits()).toBe(before);
   expect(align('X', '--fresh')).toContain('--save will not keep');
   expect(align('X', '--save', '--fresh')).toContain('source 61 joined by hand');

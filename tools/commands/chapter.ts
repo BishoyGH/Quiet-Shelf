@@ -1,6 +1,7 @@
 // qs chapter get|put
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
+import type { Db } from '../../src/db/client';
 import { chapterEdits, chapters } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { assertReadable, clearChecks, dbOption, readText, requireSession, requireWork, withDb } from './shared';
@@ -24,7 +25,10 @@ export function chapter(argv: string[]): string {
   // --note "" removes the note.
   const note = values.note === undefined ? undefined : values.note === '' ? null : assertReadable(values.note, 'note');
 
-  return withDb(values.db, (db) => {
+  const body = action === 'put' ? readText(values.file) : '';
+  const bodyHash = hashText(body);
+
+  const run = (db: Db): string => {
     const work = requireWork(db, slug);
     const here = and(eq(chapters.work, work.slug), eq(chapters.number, number));
     const old = db.select().from(chapters).where(here).get();
@@ -32,8 +36,6 @@ export function chapter(argv: string[]): string {
       if (!old) throw new Error(`${work.slug} has no chapter ${number}.`);
       return old.body;
     }
-    const body = readText(values.file);
-    const bodyHash = hashText(body);
     const changed =
       !old ||
       old.bodyHash !== bodyHash ||
@@ -41,29 +43,29 @@ export function chapter(argv: string[]): string {
       (note !== undefined && old.note !== note);
     // A change must say whose it is: that session can no longer review or verify the chapter.
     const session = changed || values.session !== undefined ? requireSession(values.session) : undefined;
-    db.$client.transaction(() => {
-      if (old) {
-        db.update(chapters).set({ body, bodyHash, title, note, position }).where(here).run();
-        // The checks look at the title too, but their results are stored by the hash of the body.
-        if (changed) clearChecks(db, work.slug, number);
-      } else {
-        if (!title) throw new Error('A new chapter needs --title.');
-        db.insert(chapters)
-          .values({
-            work: work.slug,
-            number,
-            position: position ?? number,
-            title,
-            note,
-            body,
-            bodyHash,
-            draftSession: session,
-          })
-          .run();
-      }
-      if (old && changed && session)
-        db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }).run();
-    })();
+    if (old) {
+      db.update(chapters).set({ body, bodyHash, title, note, position }).where(here).run();
+      // The checks look at the title too, but their results are stored by the hash of the body.
+      if (changed) clearChecks(db, work.slug, number);
+    } else {
+      if (!title) throw new Error('A new chapter needs --title.');
+      db.insert(chapters)
+        .values({
+          work: work.slug,
+          number,
+          position: position ?? number,
+          title,
+          note,
+          body,
+          bodyHash,
+          draftSession: session,
+        })
+        .run();
+    }
+    if (old && changed && session)
+      db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }).run();
     return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).`;
-  });
+  };
+  // One transaction, so that the comparison is with the text that is really replaced.
+  return withDb(values.db, (db) => (action === 'put' ? db.$client.transaction(() => run(db)).immediate() : run(db)));
 }
