@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "ed3ec7710b0751ed0abf481761222a009d618250468f3cb21710309389dfd1db",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «The Nose»."
     },

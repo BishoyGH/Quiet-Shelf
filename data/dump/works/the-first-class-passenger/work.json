@@ -91,9 +91,9 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Doubled word «لا لا».\nwarn: A quotation opens again over 21 paragraphs, or a » is missing in it: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
+      "version": 4,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 21 paragraphs, or a » is missing in it: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
     },
     {
       "chapter": 1,

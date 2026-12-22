@@ -54,5 +54,61 @@
     "check": "glossary",
     "value": "الخادم",
     "reason": "The source has 'the servant', not the footman Bradshaw"
+  },
+  {
+    "id": "01a29d68-98ea-74f5-b134-93b79583fd13",
+    "work": "dracula",
+    "chapter": 3,
+    "check": "leftovers",
+    "value": "ما ما",
+    "reason": "Correct Arabic: the indefinite ما followed by another ما (a relative or a verb)"
+  },
+  {
+    "id": "01a29d68-9caf-74c1-9226-04e64688a385",
+    "work": "dracula",
+    "chapter": 4,
+    "check": "leftovers",
+    "value": "ما ما",
+    "reason": "Correct Arabic: the indefinite ما followed by another ما (a relative or a verb)"
+  },
+  {
+    "id": "01a29d68-9f78-724f-9757-ad6d461faf63",
+    "work": "jekyll-and-hyde",
+    "chapter": 10,
+    "check": "leftovers",
+    "value": "ما ما",
+    "reason": "Correct Arabic: the indefinite ما followed by another ما (a relative or a verb)"
+  },
+  {
+    "id": "01a29d68-a202-7756-a8c8-407b2fa5aaec",
+    "work": "medusas-coil",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ما ما",
+    "reason": "Correct Arabic: the indefinite ما followed by another ما (a relative or a verb)"
+  },
+  {
+    "id": "01a29d68-a4de-721b-8e64-9fa07928dcf2",
+    "work": "the-island-of-doctor-moreau",
+    "chapter": 22,
+    "check": "leftovers",
+    "value": "ما ما",
+    "reason": "Correct Arabic: the indefinite ما followed by another ما (a relative or a verb)"
+  },
+  {
+    "id": "01a29d68-a76a-7063-b7bb-cf67fda83d46",
+    "work": "the-great-god-pan",
+    "chapter": 7,
+    "check": "leftovers",
+    "value": "لا لا",
+    "reason": "Correct Arabic: لا joins 'not' to لا شيء (nothing), as in the source"
+  },
+  {
+    "id": "01a29d68-a9b9-7352-bf76-c918679d943a",
+    "work": "the-first-class-passenger",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "لا لا",
+    "reason": "Sung syllables: тру-ла-ла in the source"
   }
 ]

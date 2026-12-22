@@ -32,8 +32,15 @@
       "position": 1,
       "title": "حكاية الكاليفورني",
       "note": null,
-      "bodyHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "bodyHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d68-954f-736a-b557-8fce8961a366",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -76,7 +83,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -84,15 +91,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Doubled word «لا لا»."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
+      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
       "name": "metadata",
       "version": 1,
       "result": "warn",

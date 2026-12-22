@@ -119,7 +119,7 @@ function unmatched(body: string, open: string, close: string): boolean {
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 3,
+  version: 4,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -148,12 +148,14 @@ export const leftovers: Check = {
           });
     }
 
-    const text = body.replace(/\\\*/g, '').replace(/^\s*(?:\*\s*){3,}$/gm, '');
+    // An asterisk with space on both sides is never emphasis in Markdown: * * * is a break, or a pause inside a line.
+    const text = body.replace(/\\\*/g, '').replace(/(?<=^|\s)\*+(?=\\?\s|\\?$)/gm, '');
     const flat = text.replace(/\*\*\*|\*\*|__/g, (m) => (m === '***' ? '**' : m));
     if ((flat.match(/\*\*/g) ?? []).length % 2) fail('Unmatched ** (bold).');
     if ((text.replace(/\*\*/g, '').match(/\*/g) ?? []).length % 2) fail('Unmatched * (italic).');
     const bare = body.replace(/\[\^[^\]\n]+\]:?/g, '').replace(/\[[^\][\n]*\]/g, '');
-    if (/[[\]]/.test(bare)) fail('An unmatched [ or ] (broken link or footnote).');
+    // A bracket may close in a later paragraph (an editor's note around a poem), but a footnote mark may not.
+    if (/\[\^/.test(bare) || unmatched(bare, '[', ']')) fail('An unmatched [ or ] (broken link or footnote).');
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);

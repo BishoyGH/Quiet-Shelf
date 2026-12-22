@@ -93,7 +93,7 @@
       "chapter": 1,
       "chapterHash": "de46f4c0059394bd42944439a45b96c15f363a284b898ce70b2cccf317de3986",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «perambulans in tenebris».\nwarn: Doubled word «هي هي».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «نعم يا سيدة كوري،» جاء صوت سالي المرتجف عبر الخط المشترك، «\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «منذ نحو ساعة سمع زيب ويتلي هنا التلفون يرن، وكانت السيدة كو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لكن _هذه_ ليست المصيبة الآن، هذه كانت البداية فقط. كان زيب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «علينا أن نتبعه يا شباب.» وجعل صوته مطمئنًا قدر الإمكان. «أع\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كان… حسنًا، كان في معظمه نوعًا من القوة لا ينتمي إلى جزئنا "
     },

@@ -136,7 +136,7 @@
       "position": 14,
       "title": "الفصل 14: يوميات مينا هاركر",
       "note": null,
-      "bodyHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "bodyHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "draftSession": null
     },
     {
@@ -168,7 +168,7 @@
       "position": 18,
       "title": "الفصل 18: يوميات الدكتور سيوارد",
       "note": null,
-      "bodyHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "bodyHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "draftSession": null
     },
     {
@@ -254,6 +254,16 @@
       "id": "01a29d5a-d0ef-721a-a420-02667faa6574",
       "chapter": 1,
       "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29d68-9002-7131-9796-97958e47e696",
+      "chapter": 14,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29d68-9313-7193-8484-851898960910",
+      "chapter": 18,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -306,7 +316,7 @@
       "chapter": 1,
       "chapterHash": "63cfb097f0dcbf3f769900b62513ce8adc24b547830545f90e42d7972808e545",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Denn die Todten reiten schnell»."
     },
@@ -362,7 +372,7 @@
       "chapter": 2,
       "chapterHash": "2c6205452e5e86329189244e8121bcf2bad2c2839f17c2ce2aec3f9c37628af4",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في بيرفليت، على طريق جانبي، عثرتُ على مكان كالذي بدا مطلوبً"
     },
@@ -418,9 +428,9 @@
       "chapter": 3,
       "chapterHash": "92a28fd3d60db2b05416abeae01b8ea715aa838b80cc70898a5bd85418edfadf",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Doubled word «ما ما»."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
@@ -474,9 +484,9 @@
       "chapter": 4,
       "chapterHash": "ac2b6cdf6f181e7d04f57020cecdb391e1a7cb71658cff306fdb63ee1222bd3c",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Doubled word «ما ما»."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 4,
@@ -530,7 +540,7 @@
       "chapter": 5,
       "chapterHash": "e711542daa2b8ff86933379c82b442ab0cb7dcf71345200e678e8ffc3adb5c0a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «venalia sunt»."
     },
@@ -586,7 +596,7 @@
       "chapter": 6,
       "chapterHash": "0bf1fc189383d008a9375f7f2d9d30e37a1113d3340ed9bd1ca69a31eea421fd",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «ها ها»."
     },
@@ -642,7 +652,7 @@
       "chapter": 7,
       "chapterHash": "6dc4c4b2de182fffdb4b60d4d6db25ab0edf939f05612fe249f4aa374e01aae5",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -698,7 +708,7 @@
       "chapter": 8,
       "chapterHash": "73b9376f498b0b091dbafbd33273cf2e4f0bf81d024e8bd940af4994f67ced99",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «O. H».\nwarn: Doubled word «كثيرة كثيرة»."
     },
@@ -754,7 +764,7 @@
       "chapter": 9,
       "chapterHash": "e3ea3af9016932070ac23d4e63a4ed70fd8cc79429d1f0ae3cd912969826f5d2",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -810,7 +820,7 @@
       "chapter": 10,
       "chapterHash": "350d02e505c94fd40b49f427a354efa832ec6452c33e048722c31008a2cf77f2",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -866,7 +876,7 @@
       "chapter": 11,
       "chapterHash": "cd7ff41eb75adff931fe2bb6ca2f8467e1fb8e13873d72a73ad222fff2738762",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -922,7 +932,7 @@
       "chapter": 12,
       "chapterHash": "77e73cbd5b560d0fd17fd251961413aef67afdfc42630bbc740d97e204d3335a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_17 سبتمبر._\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_20 سبتمبر._\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_18 سبتمبر._"
     },
@@ -978,7 +988,7 @@
       "chapter": 13,
       "chapterHash": "44a2e06cbf7ebdb25b780b19286e40fa8ea3956199c68b4b8353b6874cbac60c",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1000,7 +1010,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1008,7 +1018,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -1016,7 +1026,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -1024,7 +1034,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -1032,15 +1042,15 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «deux mains».\nfail: Doubled word «ذلك ذلك».\nwarn: Doubled word «المسكين المسكين».\nwarn: Doubled word «وكبرت وكبرت».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_24 سبتمبر._\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «_25 سبتمبر._ — تعال اليوم بقطار العاشرة والربع إن استطعت ال\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة السادسة._\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة 6:30 مساءً._"
+      "details": "fail: Latin sentence left in: «deux mains».\nwarn: Doubled word «المسكين المسكين».\nwarn: Doubled word «وكبرت وكبرت».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_24 سبتمبر._\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «_25 سبتمبر._ — تعال اليوم بقطار العاشرة والربع إن استطعت ال\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة السادسة._\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة 6:30 مساءً._"
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -1048,7 +1058,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "f26f7e5266a113d5832390ae69839b5eb9b92d4e3ecf67e82472978f150da9a1",
+      "chapterHash": "c094c5d688858527b4d66bcc5ad0ef3a4e483968aeb2ca9e47ee6eba401cd56d",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1090,7 +1100,7 @@
       "chapter": 15,
       "chapterHash": "55302939ee8b3689d8ce4981b46b271397555596441681f253c5b26b8d8d69ec",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_27 سبتمبر._"
     },
@@ -1146,7 +1156,7 @@
       "chapter": 16,
       "chapterHash": "14e28dd66a52868b5952b715977378cd802883c83bdf53f0366ef4ecde5dcc9a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1202,7 +1212,7 @@
       "chapter": 17,
       "chapterHash": "ed61f405afd8558dbe2a94f7c88dcf02c7926717ae1f07890a53f1d4f3e1906e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «post facto».\nwarn: Doubled word «العزيزة العزيزة»."
     },
@@ -1224,7 +1234,7 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1232,7 +1242,7 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -1240,7 +1250,7 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -1248,7 +1258,7 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -1256,15 +1266,15 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Doubled word «ذلك ذلك»."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -1272,7 +1282,7 @@
     },
     {
       "chapter": 18,
-      "chapterHash": "845e24238d320ec1de47f1940b0f48cac14d20bb5c3283f5b43ec56f1d59e431",
+      "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1314,7 +1324,7 @@
       "chapter": 19,
       "chapterHash": "9f585c2b80c280010c613d24fa72a15b8a894acb75279d41123687277607d047",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «In manus tuas, Domine».\nwarn: Doubled word «الطيبة الطيبة»."
     },
@@ -1370,7 +1380,7 @@
       "chapter": 20,
       "chapterHash": "3fecb5e5a6e1e45e37c554f474b4df403764c26e4ce1e9a8e0ddc3ee3601c355",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Potter’s Court».\nfail: Latin sentence left in: «rated Bread Company».\nfail: Latin sentence left in: «Count de Ville».\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_1 أكتوبر._"
     },
@@ -1426,7 +1436,7 @@
       "chapter": 21,
       "chapterHash": "726dd086952afc5641fac9970a83e808d3f603325e44153ba3eaaba03035c9fa",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1482,7 +1492,7 @@
       "chapter": 22,
       "chapterHash": "eff067601f0717a062caca322dae6c3fde89b0742a19b4b58d7a1ad854b7b21c",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1538,7 +1548,7 @@
       "chapter": 23,
       "chapterHash": "99e284b9663b5856dd148221ae5663cf53ee4e6128ec0f417fcd8906274c6612",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «الحقيقيين الحقيقيين».\nwarn: Doubled word «الطويل الطويل»."
     },
@@ -1594,7 +1604,7 @@
       "chapter": 24,
       "chapterHash": "e4556b136ad1d5bf8bfa70ed06a60a28476d31a83c5c4d139cdae669e7f097c5",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «ignotum pro magnifico».\nwarn: Doubled word «وكبر وكبر».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لمّا عرفت أنّه يريد العودة إلى ترانسلفانيا، تأكّدت أنّه لا "
     },
@@ -1650,7 +1660,7 @@
       "chapter": 25,
       "chapterHash": "28754506e376149bfa9f0e41154aa7c00c3037359c0b4d459def228c178bb106",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «particulari ad universale».\nfail: Latin sentence left in: «pou sto».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أنت محقّ جزئيًّا يا صديقي جون، لكن جزئيًّا فقط. أريد أن أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا صديقي جون، يا من عندك خبرة كثيرة، وأنتِ أيضًا يا سيدتي م"
     },
@@ -1706,7 +1716,7 @@
       "chapter": 26,
       "chapterHash": "19d680f3da5f54c2f7055db7fb11d0a193c292d9908cc5e67698e471e2990f7c",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «العزيز العزيز»."
     },
@@ -1762,7 +1772,7 @@
       "chapter": 27,
       "chapterHash": "fce2fa2f429028cd467a7b0ada1e728ed0ee26a8f814a3bd215c092c4df9f8d3",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «طويلة طويلة».\nwarn: Doubled word «هرولة هرولة».\nwarn: Doubled word «وعلت وعلت».\nwarn: Doubled word «وعلت وعلت»."
     },

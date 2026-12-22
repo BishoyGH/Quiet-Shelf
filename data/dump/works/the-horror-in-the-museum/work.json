@@ -93,7 +93,7 @@
       "chapter": 1,
       "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rha».\nfail: Latin sentence left in: «Ei! Ei! Ei! Ei».\nfail: Latin sentence left in: «Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أوه، نعم يا سيد جونز — الثامن والعشرين من الشهر الماضي. أذك"
     },
