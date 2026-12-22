@@ -1,9 +1,9 @@
 // qs chapter get|put
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
-import { chapters, reviews } from '../../src/db/schema';
+import { chapterEdits, chapters } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { assertReadable, currentSession, dbOption, readText, requireWork, withDb } from './shared';
+import { assertReadable, clearChecks, dbOption, readText, requireSession, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -34,22 +34,18 @@ export function chapter(argv: string[]): string {
     }
     const body = readText(values.file);
     const bodyHash = hashText(body);
-    // Whoever changes the text outside a review counts as its drafter, so cannot review or verify it.
-    // A session with a review record is barred from the other stage by that record.
-    const session = values.session ?? currentSession();
-    const reviewing =
-      session !== undefined &&
-      db
-        .select({ session: reviews.session })
-        .from(reviews)
-        .where(and(eq(reviews.work, work.slug), eq(reviews.chapter, number)))
-        .all()
-        .some((r) => r.session === session);
-    const changed = old?.bodyHash !== bodyHash;
-    const draftSession = values.session ?? (changed && !reviewing ? session : undefined);
+    const changed =
+      !old ||
+      old.bodyHash !== bodyHash ||
+      (title !== undefined && old.title !== title) ||
+      (note !== undefined && old.note !== note);
+    // A change must say whose it is: that session can no longer review or verify the chapter.
+    const session = changed || values.session !== undefined ? requireSession(values.session) : undefined;
     db.$client.transaction(() => {
       if (old) {
-        db.update(chapters).set({ body, bodyHash, title, note, position, draftSession }).where(here).run();
+        db.update(chapters).set({ body, bodyHash, title, note, position }).where(here).run();
+        // The checks look at the title too, but their results are stored by the hash of the body.
+        if (changed) clearChecks(db, work.slug, number);
       } else {
         if (!title) throw new Error('A new chapter needs --title.');
         db.insert(chapters)
@@ -61,10 +57,12 @@ export function chapter(argv: string[]): string {
             note,
             body,
             bodyHash,
-            draftSession,
+            draftSession: session,
           })
           .run();
       }
+      if (old && changed && session)
+        db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }).run();
     })();
     return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).`;
   });

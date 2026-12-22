@@ -8,6 +8,7 @@ import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
 import { chapter } from '../tools/commands/chapter';
 import { parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
+import { source } from '../tools/commands/source';
 import { hashText } from '../tools/db/hash';
 import { recordsFor, stateOf } from '../tools/review/state';
 
@@ -46,10 +47,10 @@ const as = (session: string, command: Command, action: string, ...options: strin
   return command([action, WORK, '1', ...options, '--db', path]);
 };
 const start = (session: string, command: Command) => as(session, command, 'start', '--model', 'test', '--dir', dir);
-const put = (session: string, text: string) => {
+const put = (session: string, text: string, ...options: string[]) => {
   const file = join(dir, 'text.md');
   writeFileSync(file, text);
-  as(session, chapter, 'put', '--file', file);
+  as(session, chapter, 'put', '--file', file, ...options);
 };
 const idOf = (out: string) => /finding (\S+)/.exec(out)?.[1] as string;
 
@@ -222,6 +223,90 @@ test('a session that changed the text outside a review cannot review or verify i
   expect(() => start('X', review)).toThrow('drafted or changed');
   passReview('A');
   expect(() => start('X', verify)).toThrow('drafted or changed');
+});
+
+test('the drafter stays barred after someone else changes the text', () => {
+  put('X', edited);
+  runChecks();
+  passReview('A');
+  expect(() => start('drafter', verify)).toThrow('drafted or changed');
+  expect(() => start('X', verify)).toThrow('drafted or changed');
+});
+
+test('a review cannot pass when another session changed the text meanwhile', () => {
+  start('A', review);
+  put('X', edited);
+  runChecks();
+  expect(() => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all')).toThrow('Session X changed');
+});
+
+test('approval is lost when the title or the reader note changes', () => {
+  for (const [option, n] of [
+    ['--title', 1],
+    ['--note', 2],
+  ] as const) {
+    passReview(`A${n}`);
+    expect(passVerify(`B${n}`)).toContain('now: approved');
+    put(`X${n}`, body, option, 'نص آخر');
+    expect(state()).toBe('draft');
+    runChecks();
+    expect(state()).toBe('checked');
+  }
+});
+
+test('a verification that fails late still cancels the ones that passed before it', () => {
+  passReview('A');
+  start('B1', verify);
+  passReview('C');
+  expect(passVerify('B2')).toContain('now: approved');
+  const id = idOf(as('B1', verify, 'finding', '--category', 'meaning', '--severity', 'critical'));
+  as('B1', verify, 'finish', '--verdict', 'failed');
+  start('E', review);
+  as('E', review, 'finding', '--id', id, '--status', 'rejected', '--reason', 'The meaning is right.');
+  expect(state()).toBe('checked');
+});
+
+test('a verification cannot approve from a review that was cancelled meanwhile', () => {
+  passReview('A');
+  start('B1', verify);
+  start('B2', verify);
+  as('B2', verify, 'sample', '--paragraphs', 'all');
+  const id = idOf(as('B1', verify, 'finding', '--category', 'meaning', '--severity', 'major'));
+  as('B1', verify, 'finish', '--verdict', 'failed');
+  start('C', review);
+  as('C', review, 'finding', '--id', id, '--status', 'rejected', '--reason', 'The meaning is right.');
+  as('C', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(() => as('B2', verify, 'finish', '--verdict', 'passed')).toThrow('no longer counts');
+  expect(state()).toBe('reviewed');
+});
+
+test('closing a finding takes a new explanation', () => {
+  passReview('A');
+  start('B', verify);
+  const text = ['--after', 'فقرة رقم 7', '--reason', 'Wrong tense.'];
+  const id = idOf(as('B', verify, 'finding', '--category', 'meaning', '--severity', 'major', ...text));
+  as('B', verify, 'finish', '--verdict', 'failed');
+  start('C', review);
+  expect(() => as('C', review, 'finding', '--id', id, '--status', 'fixed')).toThrow('--after');
+  expect(() => as('C', review, 'finding', '--id', id, '--status', 'rejected')).toThrow('--reason');
+  as('C', review, 'finding', '--id', id, '--status', 'fixed', '--after', 'فقرة رقم 7');
+});
+
+test('a changed source text cancels the check results; an unchanged one keeps them', async () => {
+  const record = (...options: string[]) => source(['record', WORK, '--dir', dir, '--db', path, ...options]);
+  await record();
+  expect(state()).toBe('checked');
+  writeFileSync(join(dir, WORK, 'original.txt'), 'a longer source');
+  await expect(record()).rejects.toThrow('CHANGED');
+  await record('--accept');
+  expect(state()).toBe('draft');
+});
+
+test('a source saved by hand can be recorded and reviewed', async () => {
+  withDb((db) => db.update(s.sources).set({ textHash: null }).run());
+  await source(['record', WORK, '--dir', dir, '--db', path]);
+  runChecks();
+  expect(passReview('A')).toContain('now: reviewed');
 });
 
 test('a verification needs a finished review of the same text', () => {

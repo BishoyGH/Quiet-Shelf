@@ -176,6 +176,13 @@ const chapterColumns = () => ({ work: text('work').notNull(), chapter: integer('
 const toChapter = (t: { work: AnySQLiteColumn; chapter: AnySQLiteColumn }) =>
   foreignKey({ columns: [t.work, t.chapter], foreignColumns: [chapters.work, chapters.number] });
 
+// Every change to a chapter's text, title or note: a session that made one cannot review or verify it.
+export const chapterEdits = sqliteTable(
+  'chapter_edits',
+  { id: id(), ...chapterColumns(), session: text('session').notNull() },
+  (t) => [toChapter(t)],
+);
+
 export const alignments = sqliteTable(
   'alignments',
   {
@@ -229,12 +236,14 @@ export const reviews = sqliteTable(
     session: text('session').notNull(),
     model: text('model').notNull(),
     sourceHash: text('source_hash').notNull(),
+    // Of the title, the reader note and the body together (contentHash in tools/review/state.ts).
     textHashBefore: text('text_hash_before').notNull(),
     textHashAfter: text('text_hash_after'), // null until the session finishes
     coverage: real('coverage'),
     scores: text('scores', { mode: 'json' }).$type<Record<string, number>>(),
     verdict: text('verdict', { enum: VERDICTS }),
     startedAt: text('started_at').notNull(),
+    finishedAt: text('finished_at'),
     sample: text('sample', { mode: 'json' }).$type<number[]>(), // verify: the paragraphs the tool picked
     sampleDoneAt: text('sample_done_at'), // null: the earlier findings are still hidden from this session
   },

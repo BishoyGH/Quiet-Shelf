@@ -30,7 +30,9 @@ export const fetchUrl: Fetcher = async (url) => {
   if (!res?.ok) throw new Error(`${url} answered ${res?.status}.`);
   const type = res.headers.get('content-type') ?? '';
   if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(url))
-    throw new Error(`${url} is a PDF. Save its text by hand into data/sources/ instead.`);
+    throw new Error(
+      `${url} is a PDF. Save its text by hand into data/sources/<slug>/<role>.txt, then run \`qs source record <slug>\`.`,
+    );
   return { body: decodeBody(new Uint8Array(await res.arrayBuffer()), type), type };
 };
 

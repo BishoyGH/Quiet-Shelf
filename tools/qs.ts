@@ -21,7 +21,8 @@ const USAGE = `Usage: bun run qs <command>
                                   --source-edition --source-rights]
   chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
-  source fetch|status <slug>      [--role original|relay] [--accept]; text goes to data/sources/
+  source fetch|record|status <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
+                                  record takes a text saved there by hand
   align <slug> <n>                match a chapter with its source [--role --from --to --save]
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   review start|finding|finish <slug> <n>          one session reads the whole chapter

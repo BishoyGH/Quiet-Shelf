@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import { closeDb, type Db, openDb } from '../../src/db/client';
-import { works } from '../../src/db/schema';
+import { checks, works } from '../../src/db/schema';
 import { normalise } from '../db/hash';
 import { DB } from '../db/paths';
 
@@ -33,6 +33,14 @@ export function requireWork(db: Db, slug: string | undefined) {
   const work = db.select().from(works).where(eq(works.slug, slug)).get();
   if (!work) throw new Error(`No work "${slug}".`);
   return work;
+}
+
+// Forgets check results that depended on something other than the chapter's body, such as the source.
+export function clearChecks(db: Db, work: string, chapter?: number) {
+  const of = eq(checks.work, work);
+  db.delete(checks)
+    .where(chapter === undefined ? of : and(of, eq(checks.chapter, chapter)))
+    .run();
 }
 
 // Text that went through the wrong encoding: replacement characters, Arabic turned into

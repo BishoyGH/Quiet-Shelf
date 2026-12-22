@@ -1,4 +1,4 @@
-// qs source fetch|status, qs align
+// qs source fetch|record|status, qs align
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -8,7 +8,7 @@ import { alignments, chapters, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { AUTO_REASON, align, gaps } from '../source/align';
 import { type Fetcher, fetchSource, fetchUrl, toParagraphs } from '../source/fetch';
-import { dbOption, requireWork, withDb } from './shared';
+import { clearChecks, dbOption, readUtf8, requireWork, withDb } from './shared';
 
 export const SOURCES = 'data/sources';
 const text = { type: 'string' } as const;
@@ -33,8 +33,8 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
   });
   const [action, slug] = positionals;
   const role = values.role ?? 'original';
-  if (action !== 'fetch' && action !== 'status')
-    throw new Error('Use: qs source fetch|status <slug> [--role original|relay] [--accept]');
+  if (action !== 'fetch' && action !== 'record' && action !== 'status')
+    throw new Error('Use: qs source fetch|record|status <slug> [--role original|relay] [--accept]');
   const dir = values.dir ?? SOURCES;
   const file = join(dir, slug ?? '', `${role}.txt`);
   const { row } = withDb(values.db, (db) => findSource(db, slug, role));
@@ -48,18 +48,28 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
       : `${slug} ${role}: the stored text differs from the recorded hash.`;
   }
 
-  const body = `${(await fetchSource(row.url, get)).join('\n\n')}\n`;
+  // `record` takes a text saved by hand, for a source that cannot be fetched (a PDF).
+  if (action === 'record' && !existsSync(file)) throw new Error(`Save the text as ${file} first.`);
+  const body = action === 'record' ? readUtf8(file) : `${(await fetchSource(row.url, get)).join('\n\n')}\n`;
   const hash = hashText(body);
   if (row.textHash && row.textHash !== hash && !values.accept) {
     throw new Error(
       `${slug} ${role}: the source CHANGED since it was recorded (${row.textHash.slice(0, 12)} → ${hash.slice(0, 12)}). Nothing was written. Look at ${row.url}, then run again with --accept.`,
     );
   }
-  mkdirSync(dirname(file), { recursive: true });
-  writeFileSync(file, body);
-  withDb(values.db, (db) => db.update(sources).set({ textHash: hash }).where(eq(sources.id, row.id)).run());
-  const count = body.split('\n\n').length;
-  return `Saved ${file}: ${count} paragraphs (${hash.slice(0, 12)})${row.textHash === hash ? ', unchanged' : row.textHash ? ', change accepted' : ''}.`;
+  if (action === 'fetch') {
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, body);
+  }
+  if (row.textHash !== hash)
+    withDb(values.db, (db) =>
+      db.$client.transaction(() => {
+        db.update(sources).set({ textHash: hash }).where(eq(sources.id, row.id)).run();
+        clearChecks(db, row.work); // they looked at the old source
+      })(),
+    );
+  const count = toParagraphs(body).length;
+  return `${action === 'fetch' ? 'Saved' : 'Recorded'} ${file}: ${count} paragraphs (${hash.slice(0, 12)})${row.textHash === hash ? ', unchanged' : row.textHash ? ', change accepted' : ''}.`;
 }
 
 // qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save]
@@ -117,6 +127,7 @@ export function alignCommand(argv: string[]): string {
               reason: !b.arabic.length || !b.source.length ? AUTO_REASON : null,
             })
             .run();
+        clearChecks(db, work.slug, number); // completeness and length read the alignment
       })();
     }
     const chars = (ps: string[]) => ps.reduce((n, p) => n + p.length, 0);

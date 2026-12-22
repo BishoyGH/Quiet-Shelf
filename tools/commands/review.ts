@@ -137,15 +137,17 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   const own = r.reviews.find((x) => x.session === session);
   if (own && own.stage === stage && !own.verdict) {
     if (stage === 'review') return `This session is already reviewing ${name}.`;
-    if (own.textHashBefore !== chapter.bodyHash)
+    if (own.textHashBefore !== r.contentHash)
       throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
     return own.sampleDoneAt ? `This session has finished the sample of ${name}.` : instructions(own.sample ?? []);
   }
   if (own) throw new Error(`This session already has a ${own.stage} of ${name}. Use a fresh session.`);
-  if (chapter.draftSession === session)
+  if (r.editors.has(session))
     throw new Error(`This session drafted or changed ${name}, so it cannot ${stage} it. Use a fresh session.`);
   if (!r.sourceHash)
-    throw new Error(`The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first.`);
+    throw new Error(
+      `The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first, or \`qs source record\` for a text saved by hand.`,
+    );
   const file = join(v.dir ?? SOURCES, chapter.work, 'original.txt');
   if (!existsSync(file) || hashText(readFileSync(file, 'utf8')) !== r.sourceHash)
     throw new Error(
@@ -170,7 +172,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
       session,
       model: v.model.trim(),
       sourceHash: r.sourceHash,
-      textHashBefore: chapter.bodyHash,
+      textHashBefore: r.contentHash,
       startedAt: new Date().toISOString(),
       sample,
     })
@@ -190,7 +192,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
 }
 
 function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
-  if (own.textHashBefore !== r.chapter.bodyHash)
+  if (own.textHashBefore !== r.contentHash)
     throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
   const done = parseParagraphs(v.paragraphs, toParagraphs(r.chapter.body).length);
   const missing = (own.sample ?? []).filter((n) => !done.has(n));
@@ -224,15 +226,19 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
   const paragraph = v.paragraph === undefined ? undefined : Number(v.paragraph);
   if (paragraph !== undefined && (!Number.isInteger(paragraph) || paragraph < 1 || paragraph > count))
     throw new Error(`--paragraph must be a number from 1 to ${count}.`);
+  const status = choice(v.status ?? old?.status ?? 'open', FINDING_STATUSES, '--status');
+  // Closing a finding takes its own explanation: what an earlier session wrote does not count.
+  const closing = status !== 'open' && (!old || v.status !== undefined);
+  const keep = closing ? undefined : old;
   const row = {
     paragraph: paragraph ?? old?.paragraph ?? null,
     category: choice(v.category ?? old?.category, CATEGORIES, '--category'),
     severity: choice(v.severity ?? old?.severity, SEVERITIES, '--severity'),
-    status: choice(v.status ?? old?.status ?? 'open', FINDING_STATUSES, '--status'),
+    status,
     sourceQuote: read('source-quote') ?? old?.sourceQuote ?? null,
     arabicBefore: read('before') ?? old?.arabicBefore ?? null,
-    arabicAfter: read('after') ?? old?.arabicAfter ?? null,
-    reason: read('reason') ?? old?.reason ?? null,
+    arabicAfter: read('after') ?? keep?.arabicAfter ?? null,
+    reason: read('reason') ?? keep?.reason ?? null,
   };
   if (
     own.stage === 'verify' &&
@@ -248,8 +254,7 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
     if (!row.arabicAfter && !row.reason)
       throw new Error('A fixed finding needs --after, or --reason if the fix is not in the text (or removed some).');
     const flat = (t: string) => t.replace(/\s+/g, ' ').trim();
-    const changing = v.status === 'fixed' || v.after !== undefined;
-    if (changing && row.arabicAfter && !flat(r.chapter.body).includes(flat(row.arabicAfter)))
+    if ((closing || v.after !== undefined) && row.arabicAfter && !flat(r.chapter.body).includes(flat(row.arabicAfter)))
       throw new Error('The --after text is not in the chapter. Save the fix with `qs chapter put` first.');
   }
   if (old) {
@@ -267,7 +272,7 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   const verdict = choice(v.verdict, VERDICTS, '--verdict');
   const scores = parseScores(v.score);
   const count = toParagraphs(r.chapter.body).length;
-  const changed = own.textHashBefore !== r.chapter.bodyHash;
+  const changed = own.textHashBefore !== r.contentHash;
   const open = r.findings.filter((f) => f.status === 'open');
   let coverage: number;
   if (own.stage === 'review') {
@@ -284,6 +289,11 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
     if (own.stage === 'review') {
       if (coverage < 1)
         throw new Error(`A review covers every paragraph: ${Math.round(coverage * count)} of ${count} were compared.`);
+      const other = r.edits.find((e) => e.id > own.id && e.session !== own.session);
+      if (other)
+        throw new Error(
+          `Session ${other.session} changed the chapter during this review. Finish with --verdict failed; a fresh session reviews it.`,
+        );
       if (open.length) throw new Error(list('Fix each open finding, or reject it with a reason:', open));
     } else {
       if (!own.sampleDoneAt) throw new Error('Compare the sample first, then run `qs verify sample`.');
@@ -296,10 +306,15 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
     throw new Error('A failed verification needs a critical or major finding: add it with `qs verify finding`.');
   }
   db.update(reviews)
-    .set({ verdict, scores, coverage, textHashAfter: r.chapter.bodyHash })
+    .set({ verdict, scores, coverage, textHashAfter: r.contentHash, finishedAt: new Date().toISOString() })
     .where(eq(reviews.id, own.id))
     .run();
   const state = stateOf(recordsFor(db, r.chapter.work, r.chapter.number));
+  // For example, another verification failed and the chapter was reviewed again in the meantime.
+  if (own.stage === 'verify' && verdict === 'passed' && state !== 'approved')
+    throw new Error(
+      'The review that this verification started from no longer counts. Leave it unfinished and use a fresh session.',
+    );
   return `${own.stage === 'review' ? 'Review' : 'Verification'} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.`;
 }
 
