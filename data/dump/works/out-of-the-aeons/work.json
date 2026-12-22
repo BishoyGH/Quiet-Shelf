@@ -78,7 +78,7 @@
       "chapter": 1,
       "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "d87138e298a513189cbf78ef6d47f6c17cea7e57b62c06fabc865be62bcb0dd2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «آلاف آلاف»."
     },

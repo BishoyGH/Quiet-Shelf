@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -99,7 +99,7 @@
       "chapter": 1,
       "chapterHash": "ce5390222c828b36f0f0249dc424e1024bbde73c4b3c2e00ca52930cc1189938",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «كان نعش آساف يا بيرتش، كما ظننت! عرفتُ أسنانه، والأمامية نا"
     },

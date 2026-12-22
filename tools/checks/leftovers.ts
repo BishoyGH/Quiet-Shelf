@@ -132,7 +132,9 @@ function foreignPhrases(body: string): string[] {
     const before = text.slice(0, m.index);
     const after = text.slice(m.index + m[0].length);
     const translated =
-      /^[^\p{L}\p{N}()[\]]{0,12}(?:\([^()]*\p{Script=Arabic}|\[[^[\]]*\p{Script=Arabic})/u.test(after) || // phrase (ترجمة)
+      /^(?:(?!\n\s*\n)[^\p{L}\p{N}()[\]]){0,12}(?:\([^()]*\p{Script=Arabic}|\[[^[\]]*\p{Script=Arabic})/u.test(after) || // phrase (ترجمة)
+      // After a blank line, as below a stanza, the brackets must hold the whole paragraph, or all but an attribution.
+      /^[^\p{L}\p{N}()[\]]{0,12}\([^()]*\p{Script=Arabic}[^()]*\)[^\p{L}\p{N}\n]*(?:—[^\n]*)?(?:\n|$)/u.test(after) ||
       /^[^\p{L}\p{N}\n]{0,4}(?:،\s*أي\s|\s*أي\s*«)/u.test(after) || // phrase، أي ترجمة or phrase أي «ترجمة»
       (m[0].split(/\s+/).length <= 4 && // a longer one is more likely an aside that was not translated
         /\p{Script=Arabic}[^\p{L}\p{N}\n]{0,6}\([^\p{L}\p{N}\n]{0,3}$/u.test(before) &&
@@ -144,7 +146,7 @@ function foreignPhrases(body: string): string[] {
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 5,
+  version: 6,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });

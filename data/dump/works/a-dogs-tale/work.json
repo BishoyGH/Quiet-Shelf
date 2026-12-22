@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -99,7 +99,7 @@
       "chapter": 1,
       "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وتجادلوا وتجادلوا»."
     },

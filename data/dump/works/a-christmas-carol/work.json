@@ -191,7 +191,7 @@
       "chapter": 1,
       "chapterHash": "d0d254bec6aacb0b83be54ae66633e165372818f01b11fe0650fd15f30206ac7",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -199,7 +199,7 @@
       "chapter": 1,
       "chapterHash": "d0d254bec6aacb0b83be54ae66633e165372818f01b11fe0650fd15f30206ac7",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -247,15 +247,15 @@
       "chapter": 2,
       "chapterHash": "0e4827e74c4fd8bb4e2c36de0af0f5cfe3fc9aabb5d4a6b6846c1e5d4020c7d9",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «counting-house» is in the source but its glossary form «مكتب الحسابات» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
       "chapterHash": "0e4827e74c4fd8bb4e2c36de0af0f5cfe3fc9aabb5d4a6b6846c1e5d4020c7d9",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «حلقة حلقة»."
     },
@@ -303,7 +303,7 @@
       "chapter": 3,
       "chapterHash": "768b83dfa63987144e17f45e47c34dfc83af8a3fe4674bceb7fdbf87063ba216",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -311,7 +311,7 @@
       "chapter": 3,
       "chapterHash": "768b83dfa63987144e17f45e47c34dfc83af8a3fe4674bceb7fdbf87063ba216",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -359,15 +359,15 @@
       "chapter": 4,
       "chapterHash": "a1de3c1cdc3c40270235cc2f01df622232edc9cee507770378338c3857a1d468",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Robert» is in the source but its glossary form «روبير» is not in the text.\nfail: «Parks» is in the source but its glossary form «باركس» is not in the text.\nfail: «Martha» is in the source but its glossary form «مارفا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 4,
       "chapterHash": "a1de3c1cdc3c40270235cc2f01df622232edc9cee507770378338c3857a1d468",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «كثيرة كثيرة».\nwarn: Doubled word «نصف نصف».\nwarn: Doubled word «وأدنى وأدنى».\nwarn: Doubled word «مضى مضى»."
     },
@@ -415,15 +415,15 @@
       "chapter": 5,
       "chapterHash": "f927c97e97f58ac0880b2856425afeb8cb38b89fc371586eb1e402fea8f44fd9",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Robert» is in the source but its glossary form «روبير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 5,
       "chapterHash": "f927c97e97f58ac0880b2856425afeb8cb38b89fc371586eb1e402fea8f44fd9",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «البارد البارد»."
     },
@@ -471,15 +471,15 @@
       "chapter": 6,
       "chapterHash": "f1fe7d5ee5993c36da07bdc6455761fc36ff4ee115442e95b095a1e51fa3fbf3",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «counting-house» is in the source but its glossary form «مكتب الحسابات» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
       "chapterHash": "f1fe7d5ee5993c36da07bdc6455761fc36ff4ee115442e95b095a1e51fa3fbf3",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «طويلة طويلة»."
     },

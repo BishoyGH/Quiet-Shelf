@@ -200,7 +200,7 @@
       "position": 22,
       "title": "الفصل الثامن عشر",
       "note": null,
-      "bodyHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "bodyHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "draftSession": null
     },
     {
@@ -250,6 +250,13 @@
       "note": null,
       "bodyHash": "41d0d5925bade56be515e0d947a979af3f76a9dec6af40f2e7059854478bb3d2",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-4325-7447-827b-3ba0eb447521",
+      "chapter": 22,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -394,7 +401,7 @@
     {
       "chapter": 22,
       "sourceId": "1cac039159cabc0b",
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
       "matches": "1+2:504+505 3:506+507 4+5:508 6+7:509+510 8+9:511+512 10+11:513+514 12+13:515+516 14:517 15+16:518+519 17+18:520+521 19+20:522+523 21+22:524+525 23+24:526+527 25+26:528+529"
     },
@@ -602,6 +609,13 @@
       "sourceId": "1cac039159cabc0b",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:10.090Z"
+    },
+    {
+      "id": "01a29e0c-3c5c-7439-a3ce-7ef532716819",
+      "chapter": 22,
+      "sourceId": "1cac039159cabc0b",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:51.740Z"
     }
   ],
   "checks": [
@@ -633,7 +647,7 @@
       "chapter": 1,
       "chapterHash": "2878f2d574e8f8643ab1f1f83a9ffa652c64d94950b22c53384c7572143f641e",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -641,7 +655,7 @@
       "chapter": 1,
       "chapterHash": "2878f2d574e8f8643ab1f1f83a9ffa652c64d94950b22c53384c7572143f641e",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -689,15 +703,15 @@
       "chapter": 2,
       "chapterHash": "a256f4502c5d2dc66a946e733e4d37ca358b4bba02d40d42345f315137b65497",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Robert» is in the source but its glossary form «روبير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
       "chapterHash": "a256f4502c5d2dc66a946e733e4d37ca358b4bba02d40d42345f315137b65497",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -745,7 +759,7 @@
       "chapter": 3,
       "chapterHash": "14440ff8924f1f7f2f869352567a259dbedebe30c1b04b8a098fa8523c07725c",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -753,7 +767,7 @@
       "chapter": 3,
       "chapterHash": "14440ff8924f1f7f2f869352567a259dbedebe30c1b04b8a098fa8523c07725c",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -801,7 +815,7 @@
       "chapter": 4,
       "chapterHash": "4f144bff5d82026e997fe49eafa1edd3831840910bd26ccd6f824e4444ca0515",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -809,7 +823,7 @@
       "chapter": 4,
       "chapterHash": "4f144bff5d82026e997fe49eafa1edd3831840910bd26ccd6f824e4444ca0515",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -857,15 +871,15 @@
       "chapter": 5,
       "chapterHash": "f67c64af8812f3ab554b3c9bcd324b519f4349c1d8b9dbc7b26ba4623c63d16d",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Providence» is in the source but its glossary form «بروفيدنس» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 5,
       "chapterHash": "f67c64af8812f3ab554b3c9bcd324b519f4349c1d8b9dbc7b26ba4623c63d16d",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -913,15 +927,15 @@
       "chapter": 6,
       "chapterHash": "aaf54227082640f745727c82be9967088c81d7432c2f34b50eb542b6b30591bc",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «shrine» is in the source but its glossary form «المزار» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
       "chapterHash": "aaf54227082640f745727c82be9967088c81d7432c2f34b50eb542b6b30591bc",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -969,7 +983,7 @@
       "chapter": 7,
       "chapterHash": "cbba38b1db295cb985d38366442924c8c92eb35d348cccd3aa6083bbecc45886",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -977,7 +991,7 @@
       "chapter": 7,
       "chapterHash": "cbba38b1db295cb985d38366442924c8c92eb35d348cccd3aa6083bbecc45886",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1025,7 +1039,7 @@
       "chapter": 8,
       "chapterHash": "0e40f6219339de26f6fc96f07c61e9f4b4b24f6c7f64926ac397d5ef60c2541e",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1033,7 +1047,7 @@
       "chapter": 8,
       "chapterHash": "0e40f6219339de26f6fc96f07c61e9f4b4b24f6c7f64926ac397d5ef60c2541e",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1081,15 +1095,15 @@
       "chapter": 9,
       "chapterHash": "fa892db2a9d3f0f2eb51c2496f5aaf3c6a29c5b705844d74fd35e0ddf173b0f4",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 9,
       "chapterHash": "fa892db2a9d3f0f2eb51c2496f5aaf3c6a29c5b705844d74fd35e0ddf173b0f4",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1137,7 +1151,7 @@
       "chapter": 10,
       "chapterHash": "8e601ddaba50887fe98c012d30f7d4cf74fa7b69d0e4d038d80390f277d67ccc",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -1145,7 +1159,7 @@
       "chapter": 10,
       "chapterHash": "8e601ddaba50887fe98c012d30f7d4cf74fa7b69d0e4d038d80390f277d67ccc",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ابن عمي العزيز، لقد كنتَ مريضًا، مريضًا جدًا، وحتى رسائل هن"
     },
@@ -1193,7 +1207,7 @@
       "chapter": 11,
       "chapterHash": "cdca78fa96b7d2fe5b893c2145985221cdf306571eae15b74f5a9e306bbec6e0",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -1201,7 +1215,7 @@
       "chapter": 11,
       "chapterHash": "cdca78fa96b7d2fe5b893c2145985221cdf306571eae15b74f5a9e306bbec6e0",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «عزيزي فيكتور، «لعلك انتظرتَ بفارغ الصبر رسالة تحدد موعد عود"
     },
@@ -1249,15 +1263,15 @@
       "chapter": 12,
       "chapterHash": "e57dfd40c28fdf78fe09c735d29505c0972c553c213738fbb9664fdc5b64faf6",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 12,
       "chapterHash": "e57dfd40c28fdf78fe09c735d29505c0972c553c213738fbb9664fdc5b64faf6",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وتابعت الضحية التعيسة: «أعلم كم يثقل هذا الظرف الواحد عليّ و"
     },
@@ -1305,15 +1319,15 @@
       "chapter": 13,
       "chapterHash": "27dce9d51a5ed7b759187300e5a14dbbfe2fe4093efa6940d2438c3df3928e39",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text.\nfail: «the fiend» is in the source but its glossary form «الشرير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 13,
       "chapterHash": "27dce9d51a5ed7b759187300e5a14dbbfe2fe4093efa6940d2438c3df3928e39",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1361,7 +1375,7 @@
       "chapter": 14,
       "chapterHash": "dbdd67c1dba54588288cf33c53edd87bfe166165bc5f8188a23af1c2083fade8",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1369,7 +1383,7 @@
       "chapter": 14,
       "chapterHash": "dbdd67c1dba54588288cf33c53edd87bfe166165bc5f8188a23af1c2083fade8",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1417,7 +1431,7 @@
       "chapter": 15,
       "chapterHash": "cac566a53311975e10504b0c693cedae3c10a783076b1fee384ddaeace9d45b3",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1425,7 +1439,7 @@
       "chapter": 15,
       "chapterHash": "cac566a53311975e10504b0c693cedae3c10a783076b1fee384ddaeace9d45b3",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it: «بصعوبة بالغة أتذكر العهد الأول لوجودي؛ فكل أحداث تلك الفترة"
     },
@@ -1473,15 +1487,15 @@
       "chapter": 16,
       "chapterHash": "e72708f7c1f1490fc283b70fb32699eaa2da0a4c1bfb8c00a38abe193a5084a2",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 16,
       "chapterHash": "e72708f7c1f1490fc283b70fb32699eaa2da0a4c1bfb8c00a38abe193a5084a2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 19 paragraphs, or a » is missing in it: «استلقيتُ على قشي، لكنني لم أستطع النوم. فكّرتُ في أحداث الي"
     },
@@ -1529,7 +1543,7 @@
       "chapter": 17,
       "chapterHash": "921699daa1863b22a50e888d3ad224d9c88f3b1e4b7569369bb007871cf4a9c6",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1537,7 +1551,7 @@
       "chapter": 17,
       "chapterHash": "921699daa1863b22a50e888d3ad224d9c88f3b1e4b7569369bb007871cf4a9c6",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 22 paragraphs, or a » is missing in it: «أسرع الآن إلى الجزء الأشد تأثيرًا من حكايتي. سأروي أحداثًا "
     },
@@ -1585,7 +1599,7 @@
       "chapter": 18,
       "chapterHash": "9a516b05cb3c39adb37e9878b4dad09d74772f18e986a21a70b485d39f23ff78",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1593,7 +1607,7 @@
       "chapter": 18,
       "chapterHash": "9a516b05cb3c39adb37e9878b4dad09d74772f18e986a21a70b485d39f23ff78",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 20 paragraphs, or a » is missing in it: «مضى بعض الوقت قبل أن أعرف تاريخ أصدقائي. كان تاريخًا لا يمك"
     },
@@ -1641,7 +1655,7 @@
       "chapter": 19,
       "chapterHash": "14439874fa4c7a9713e009b6b0273eacd4b7f4f10f62b11423cf95d66ee9b13d",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1649,7 +1663,7 @@
       "chapter": 19,
       "chapterHash": "14439874fa4c7a9713e009b6b0273eacd4b7f4f10f62b11423cf95d66ee9b13d",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 38 paragraphs, or a » is missing in it: «هذا كان تاريخ سكان بيتي الأحباء. وقد أثّر فيّ تأثيرًا عميقً"
     },
@@ -1697,15 +1711,15 @@
       "chapter": 20,
       "chapterHash": "9b192860a59f46594613eed7ff7ed95c61b6c1b87062335358a68464e8254886",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the fiend» is in the source but its glossary form «الشرير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 20,
       "chapterHash": "9b192860a59f46594613eed7ff7ed95c61b6c1b87062335358a68464e8254886",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 37 paragraphs, or a » is missing in it: «أيها الخالق الملعون، الملعون! لماذا عشتُ؟ لماذا لم أُطفئ، ف"
     },
@@ -1753,7 +1767,7 @@
       "chapter": 21,
       "chapterHash": "a472a9f26ea494211aee195c3ffe8284442f3e3ab94ab841b855e7f2997e80c9",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1761,7 +1775,7 @@
       "chapter": 21,
       "chapterHash": "a472a9f26ea494211aee195c3ffe8284442f3e3ab94ab841b855e7f2997e80c9",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1783,7 +1797,7 @@
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1791,7 +1805,7 @@
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -1799,7 +1813,7 @@
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -1807,23 +1821,23 @@
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text.\nfail: «the fiend» is in the source but its glossary form «الشرير» is not in the text.\nfail: «Greenwich» is in the source but its glossary form «غرينتش» is not in the text."
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
-      "name": "leftovers",
-      "version": 5,
+      "version": 4,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
+      "name": "leftovers",
+      "version": 6,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 22,
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -1831,7 +1845,7 @@
     },
     {
       "chapter": 22,
-      "chapterHash": "cf2b81b6a8362693cfe0b52a8e69cb1106e7af46bcc2b147b83c5cdaee3d1ee8",
+      "chapterHash": "641329493feebf52c0c9c38ecc50d72015f0dbdd8ecafd021acbf3ccc53d810a",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1865,15 +1879,15 @@
       "chapter": 23,
       "chapterHash": "8cd684958fdbb21c0e8a1277df54da76bbbc89e506d76cf6c29c2a3039925175",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text.\nfail: «the fiend» is in the source but its glossary form «الشرير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 23,
       "chapterHash": "8cd684958fdbb21c0e8a1277df54da76bbbc89e506d76cf6c29c2a3039925175",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1921,15 +1935,15 @@
       "chapter": 24,
       "chapterHash": "4d187f10d93c31ceb542b81a7b0dfc58756b55c5ddc133dad46e97cf0afe4618",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text.\nfail: «the fiend» is in the source but its glossary form «الشرير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 24,
       "chapterHash": "4d187f10d93c31ceb542b81a7b0dfc58756b55c5ddc133dad46e97cf0afe4618",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -1977,7 +1991,7 @@
       "chapter": 25,
       "chapterHash": "44db7d9ca55d6c846bb92260cb7d7a7fe90feb4b43b46c79fb1030fa3ebda235",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1985,7 +1999,7 @@
       "chapter": 25,
       "chapterHash": "44db7d9ca55d6c846bb92260cb7d7a7fe90feb4b43b46c79fb1030fa3ebda235",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -2033,7 +2047,7 @@
       "chapter": 26,
       "chapterHash": "16ac42c20246d19cbee5662735848941104150d904e34fa7bd7bed70fcb327f1",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -2041,7 +2055,7 @@
       "chapter": 26,
       "chapterHash": "16ac42c20246d19cbee5662735848941104150d904e34fa7bd7bed70fcb327f1",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «قطرة قطرة».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «صديقي العزيز، «سررتُ أبلغ السرور بتلقي رسالة من عمي مؤرخة م"
     },
@@ -2089,15 +2103,15 @@
       "chapter": 27,
       "chapterHash": "69655d384121f5c658380beefe9dcd0ad312f8b7fa32e50052b6937b51d98e7a",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 27,
       "chapterHash": "69655d384121f5c658380beefe9dcd0ad312f8b7fa32e50052b6937b51d98e7a",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -2145,15 +2159,15 @@
       "chapter": 28,
       "chapterHash": "41d0d5925bade56be515e0d947a979af3f76a9dec6af40f2e7059854478bb3d2",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «the monster» is in the source but its glossary form «المسخ» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 28,
       "chapterHash": "41d0d5925bade56be515e0d947a979af3f76a9dec6af40f2e7059854478bb3d2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: صدر حكمه، ولم يكن في وسعي إلا أن أحزن وأصبر. جلستُ بجانب فرا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال الشيطان: «وهل تحلم؟ أتظن أنني كنت حينئذ ميت الإحساس بالع\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: قاطعني الكائن: «أوه، ليس هكذا، ليس هكذا. ومع ذلك لا بد أن ذل"
     },

@@ -78,7 +78,7 @@
       "chapter": 1,
       "chapterHash": "2a302d7ba8404bcd066e181bfc70c7be15b94d79d5dc8cd8cdc48cf1171c662a",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "2a302d7ba8404bcd066e181bfc70c7be15b94d79d5dc8cd8cdc48cf1171c662a",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وهمس: «أتعرف ما هذا؟ إنه فوق البنفسجي.» وضحك بغرابة لدهشتي. "
     },

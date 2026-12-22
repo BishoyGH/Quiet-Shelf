@@ -95,15 +95,15 @@
       "chapter": 1,
       "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «negroes» is in the source but its glossary form «زنوج» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «جدة جدة».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أنه ما من حال في الحياة إلا وفيها مزاياها ومتعها، ما دمنا ن"
     },

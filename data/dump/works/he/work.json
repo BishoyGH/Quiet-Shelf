@@ -102,7 +102,7 @@
       "chapter": 1,
       "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -110,7 +110,7 @@
       "chapter": 1,
       "chapterHash": "23f66d69d075c0fbc30f393cf7f3e979d518385232421d801a2be08ac936b902",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وصرخت وصرخت».\nwarn: Doubled word «وصرخت وصرخت»."
     },

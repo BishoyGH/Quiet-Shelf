@@ -72,6 +72,46 @@
     "work": "the-unnamable"
   },
   {
+    "id": "01a29e0b-b336-70b2-aee9-a01696b56618",
+    "english": "Parks",
+    "originalForm": null,
+    "arabic": "باركس",
+    "notes": "Carter's servant",
+    "work": "through-the-gates-of-the-silver-key"
+  },
+  {
+    "id": "01a29e0b-b4e4-73b1-ab8e-97b3a9c66443",
+    "english": "Water Street",
+    "originalForm": null,
+    "arabic": "شارع المياه",
+    "notes": "Kingsport",
+    "work": "the-strange-high-house-in-the-mist"
+  },
+  {
+    "id": "01a29e0b-b692-749c-9da6-5b39a00fb62e",
+    "english": "Toledo",
+    "originalForm": null,
+    "arabic": "توليدو",
+    "notes": "the city in Ohio, not the Spanish one (طليطلة)",
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a29e0b-bb29-71d1-8719-f1cd752d4a21",
+    "english": "the monster",
+    "originalForm": null,
+    "arabic": "الوحش / المسخ",
+    "notes": "«الوحش» is what the text uses",
+    "work": "frankenstein"
+  },
+  {
+    "id": "01a29e0b-bc04-70fd-8bbb-d67f65babff3",
+    "english": "the fiend",
+    "originalForm": null,
+    "arabic": "الشيطان / الشرير",
+    "notes": "the text uses «الشيطان», the same word as for \"the daemon\"; the line-by-line revision decides whether to keep them apart",
+    "work": "frankenstein"
+  },
+  {
     "id": "01d5586928efba74",
     "english": "Eaglet",
     "originalForm": null,
@@ -475,7 +515,7 @@
     "id": "09d5dbebdaff64af",
     "english": "Zimbabwe / Hoggar / Rl'yeh / Yuggoth / Kadath",
     "originalForm": null,
-    "arabic": "زيمبابوي / الهقّار / رليه / يوغوث / كاداث",
+    "arabic": "زيمبابوي / الهقّار / ر'ليه / يوغوث / كاداث",
     "notes": null,
     "work": "medusas-coil"
   },
@@ -595,7 +635,7 @@
     "id": "0c2350e3d4697777",
     "english": "Mamma Valérius",
     "originalForm": "maman Valérius",
-    "arabic": "الأم فاليريوس",
+    "arabic": "ماما فاليريوس",
     "notes": null,
     "work": "the-phantom-of-the-opera"
   },
@@ -1291,7 +1331,7 @@
     "id": "190aaa01102177b3",
     "english": "Yakov (Bronze), Marfa, Rothschild, Shahkes, Maxim Nikolaitch",
     "originalForm": null,
-    "arabic": "ياكوف (برونزا)، مارفا، روتشيلد، شاهكيس، مكسيم نيقولايتش",
+    "arabic": "ياكوف (برونزا)، مارفا، روتشيلد، شاخكيس، ماكسيم نيكولايتش",
     "notes": "Rothschild's Fiddle",
     "work": null
   },
@@ -1677,7 +1717,7 @@
     "originalForm": null,
     "arabic": "غودفروا / هنري / روبير / لويس / أرمان",
     "notes": "the Comtes",
-    "work": null
+    "work": "the-alchemist"
   },
   {
     "id": "211c536fd2a79090",
@@ -1699,7 +1739,7 @@
     "id": "215e12a0a5be97b7",
     "english": "five-man",
     "originalForm": null,
-    "arabic": "إنسان بخمس (أصابع)",
+    "arabic": "إنسان بخمسة / إنسان بخمس (أصابع)",
     "notes": "the Ape-man's phrase",
     "work": "the-island-of-doctor-moreau"
   },
@@ -2083,7 +2123,7 @@
     "id": "28b01d7ef4dda0ba",
     "english": "Olympus",
     "originalForm": null,
-    "arabic": "جبل أولمبوس",
+    "arabic": "(جبل) أولمبوس",
     "notes": null,
     "work": "myths-of-greece-and-rome"
   },
@@ -2649,10 +2689,10 @@
   },
   {
     "id": "34347830d41676ed",
-    "english": "Queen / King / Knave of Hearts",
+    "english": "Queen of Hearts / King of Hearts / Knave of Hearts",
     "originalForm": null,
     "arabic": "ملكة القلوب / ملك القلوب / ولد القلوب",
-    "notes": null,
+    "notes": "«الملكة» and «الملك» alone where the source has only \"the Queen\" or \"the King\"",
     "work": "alices-adventures-in-wonderland"
   },
   {
@@ -2737,9 +2777,9 @@
   },
   {
     "id": "35c9b85f76e05d16",
-    "english": "the creature / the monster / the daemon / the fiend / the wretch",
+    "english": "the creature / the daemon / the wretch",
     "originalForm": null,
-    "arabic": "المخلوق / المسخ / الشيطان / الشرير / البائس",
+    "arabic": "المخلوق / الشيطان / البائس",
     "notes": "keep Shelley's varying words; one Arabic word per English word",
     "work": "frankenstein"
   },
@@ -3203,9 +3243,9 @@
     "id": "3e70647a10b5f738",
     "english": "Pelagea / Nikanor (\"the Snout\")",
     "originalForm": null,
-    "arabic": "بيلاجيا / نيكانور («الخَطْم»)",
+    "arabic": "بيلاغيا / نيكانور («الخَطْم»)",
     "notes": null,
-    "work": null
+    "work": "about-love"
   },
   {
     "id": "3eb951d02ab53d39",
@@ -4197,7 +4237,7 @@
     "originalForm": null,
     "arabic": "باركس",
     "notes": "Carter's servant",
-    "work": null
+    "work": "the-silver-key"
   },
   {
     "id": "4d3def6ffb3c5d91",
@@ -5427,7 +5467,7 @@
     "id": "61dccdff152b3290",
     "english": "Dodo",
     "originalForm": null,
-    "arabic": "طائر الدودو",
+    "arabic": "الدودو",
     "notes": null,
     "work": "alices-adventures-in-wonderland"
   },
@@ -6235,8 +6275,8 @@
     "id": "6f0a4cfed57781b9",
     "english": "Vyun",
     "originalForm": "Вьюн",
-    "arabic": "فيون",
-    "notes": null,
+    "arabic": "الأنقليس",
+    "notes": "the nickname is translated, because the story explains it: dark, with a long body",
     "work": "vanka"
   },
   {
@@ -6725,7 +6765,7 @@
     "originalForm": null,
     "arabic": "تريفونوف / فيدكا / مارفا / ماريا",
     "notes": null,
-    "work": null
+    "work": "what-men-live-by"
   },
   {
     "id": "77bb985163ae517e",
@@ -7069,7 +7109,7 @@
     "originalForm": null,
     "arabic": "زنوج / زنج",
     "notes": "the slur is rendered with الزنج in his speech only; reader note at the top of the story",
-    "work": null
+    "work": "the-picture-in-the-house"
   },
   {
     "id": "7cbf2600ad0e6538",
@@ -7589,7 +7629,7 @@
     "originalForm": null,
     "arabic": "نيس / ثَن",
     "notes": "\"Memory\"",
-    "work": null
+    "work": "memory"
   },
   {
     "id": "86421cd7978457e0",
@@ -8205,7 +8245,7 @@
     "originalForm": null,
     "arabic": "ميفير / غلينديل / بوتوويسيت",
     "notes": "Ghost-Eater (Maine)",
-    "work": null
+    "work": "the-ghost-eater"
   },
   {
     "id": "92d5a90eb722260b",
@@ -8387,7 +8427,7 @@
     "id": "96effdb81e65668e",
     "english": "Dan'l Webster",
     "originalForm": null,
-    "arabic": "دانل وبستر",
+    "arabic": "دانيل وبستر",
     "notes": "the frog",
     "work": null
   },
@@ -8429,7 +8469,7 @@
     "originalForm": null,
     "arabic": "سيمون / ماتريونا / ميخائيل",
     "notes": "Simon as in How Much Land",
-    "work": null
+    "work": "what-men-live-by"
   },
   {
     "id": "97aa4a064d89d24e",
@@ -9035,7 +9075,7 @@
     "id": "a24e721fb3c6e160",
     "english": "R. H. Barlow",
     "originalForm": null,
-    "arabic": "روبرت هـ. بارلو",
+    "arabic": "روبرت هـ. بارلو / ر. ه. بارلو",
     "notes": "co-author of Till A' the Seas",
     "work": null
   },
@@ -9123,7 +9163,7 @@
     "id": "a3d16b4298fa34a8",
     "english": "Alehin, Pavel Konstantinovitch",
     "originalForm": null,
-    "arabic": "أليخين، بافل كونستانتينوفيتش",
+    "arabic": "أليوخين، بافل كونستانتينيتش",
     "notes": null,
     "work": null
   },
@@ -9467,7 +9507,7 @@
     "id": "aa2e6c980787ecf7",
     "english": "Porfiry, Misha, Nafanail (Nafanya), Luise",
     "originalForm": null,
-    "arabic": "بورفيري، ميشا، نفنائيل (نفانيا)، لويزا",
+    "arabic": "بورفيري، ميشا، نافانائيل (نفانيا)، لويزا",
     "notes": "Fat and Thin",
     "work": null
   },
@@ -10875,7 +10915,7 @@
     "id": "c23b31b9a46c7569",
     "english": "Atlantis",
     "originalForm": null,
-    "arabic": "أطلانتس",
+    "arabic": "أطلنطس",
     "notes": null,
     "work": null
   },
@@ -11029,7 +11069,7 @@
     "originalForm": null,
     "arabic": "حذاء اللبّاد / معطف الفرو / المزار / الكفاس",
     "notes": null,
-    "work": null
+    "work": "what-men-live-by"
   },
   {
     "id": "c52964a506a45e71",
@@ -11053,7 +11093,7 @@
     "originalForm": null,
     "arabic": "شارع المياه / شارع السفن",
     "notes": "Kingsport",
-    "work": null
+    "work": "the-terrible-old-man"
   },
   {
     "id": "c58547bbf29be50b",

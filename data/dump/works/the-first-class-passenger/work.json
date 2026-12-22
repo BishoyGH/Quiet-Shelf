@@ -83,7 +83,7 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "08200b0e03d885e469927d10cd6c1443c6f527031ede2220799341faa2bcfd2a",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 21 paragraphs, or a » is missing in it: «الشيطان وحده يعلم! تقول الموهبة؟ العبقرية؟ الأصالة؟ ولا شيء"
     },

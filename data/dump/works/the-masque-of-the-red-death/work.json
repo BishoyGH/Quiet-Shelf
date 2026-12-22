@@ -78,7 +78,7 @@
       "chapter": 1,
       "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },

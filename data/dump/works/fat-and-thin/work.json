@@ -28,8 +28,15 @@
       "position": 1,
       "title": "السمين والنحيف",
       "note": null,
-      "bodyHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "bodyHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-51d1-77c1-a707-0f5a79decccd",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,7 +64,7 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "sourceHash": "dbcb2d1c161db21dc8df7eb63b4e05296acf8fe73d5129444258bb6eb3c4c859",
       "matches": "1+2:7 3+4:8+9 5+6:10+11 7:12 8+9:13+14 10+11:15+16 12+13:17+18 14+15:19+20 16+17:21+22 18:23"
     }
@@ -69,12 +76,19 @@
       "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:05.666Z"
+    },
+    {
+      "id": "01a29e0c-5069-74c7-9961-43befbcc9368",
+      "chapter": 1,
+      "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:56.873Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +96,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -90,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -98,23 +112,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Нафанаил» is in the source but its glossary form «نافانائيل» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «هئ هئ».\nwarn: Doubled word «هئ هئ».\nwarn: Doubled word «هئ هئ»."
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "chapterHash": "5a2a7ceda1bbbe591bd465743a763455f44d175b926b6be854547559a8fd237c",
       "name": "metadata",
       "version": 1,
       "result": "warn",

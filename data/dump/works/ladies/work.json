@@ -28,8 +28,15 @@
       "position": 1,
       "title": "السيدات",
       "note": null,
-      "bodyHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "bodyHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-5117-774e-8483-67691ae26629",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,9 +64,9 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-80b5-737a-9e63-8a39ee347d3e",
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "sourceHash": "1e538a31e7dcd0a72869121cd95b9142f67d38445f8cc35cd6a25b540a43411e",
-      "matches": "1+2:8 3+4:9+10 5+6:11+12 7+8:13+14 9+10:15+16 11+12:17+18 13+14:19+20 15+16:21+22 17+18:23+24 19:25 20+21:26+27 22+23:28+29 24+25:30+31 26+27:32+33 28+29:34+35 30+31:36+37 32:38 33+34:39+40 35+36:41+42 37+38:43+44 39:45 40+41:46 42:47 43+44:48+49 45+46:50+51 47+48:52+53 49:54"
+      "matches": "1+2:8 3+4:9+10 5+6:11+12 7+8:13+14 9:15 10+11:16+17 12+13:18+19 14+15:20+21 16+17:22+23 18+19:24+25 20+21:26+27 22+23:28+29 24+25:30+31 26+27:32+33 28+29:34+35 30+31:36+37 32:38 33+34:39+40 35+36:41+42 37+38:43+44 39:45 40+41:46 42:47 43+44:48+49 45+46:50+51 47+48:52+53 49:54"
     }
   ],
   "alignmentEdits": [
@@ -69,12 +76,19 @@
       "sourceId": "01a2939f-80b5-737a-9e63-8a39ee347d3e",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:15.430Z"
+    },
+    {
+      "id": "01a29e0c-4f8c-778a-945a-649fd5bbaf73",
+      "chapter": 1,
+      "sourceId": "01a2939f-80b5-737a-9e63-8a39ee347d3e",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:56.652Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +96,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -90,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -98,23 +112,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Временский» is in the source but its glossary form «فريمينسكي» is not in the text."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
-      "name": "leftovers",
-      "version": 5,
+      "version": 4,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
+      "name": "leftovers",
+      "version": 6,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8bc9c41ba9c987c3a3e5cc495a8cf77ac707216de3f1655bfad2394e318a29d6",
+      "chapterHash": "4c2e4b2081412134a53240815cd8bfcc98f0e457f1841e0d06bac099917c7a3d",
       "name": "metadata",
       "version": 1,
       "result": "warn",

@@ -1,7 +1,8 @@
-// qs glossary find|add
+// qs glossary find|add|set
 import { parseArgs } from 'node:util';
+import { eq } from 'drizzle-orm';
 import { glossary as table } from '../../src/db/schema';
-import { assertArabic, assertReadable, dbOption, requireWork, withDb } from './shared';
+import { assertArabic, assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -41,6 +42,38 @@ export function glossary(argv: string[]): string {
       db.$client.transaction(() => db.insert(table).values(row).run())();
       return `Added ${english}.`;
     }
-    throw new Error('Use: qs glossary find|add');
+    if (action === 'set') {
+      const { english, arabic, notes, work } = values;
+      const form = values['original-form'];
+      if (work) requireWork(db, work);
+      // An empty --notes, --original-form or --work removes it; without a work the entry applies everywhere.
+      const change = {
+        ...(english !== undefined && { english: assertReadable(english, 'English term') }),
+        ...(arabic !== undefined && { arabic: assertArabic(arabic, 'Arabic term') }),
+        ...(form !== undefined && { originalForm: form ? assertReadable(form, 'original form') : null }),
+        ...(notes !== undefined && { notes: notes ? assertReadable(notes, 'notes') : null }),
+        ...(work !== undefined && { work: work || null }),
+      };
+      if (!Object.keys(change).length)
+        throw new Error('Use: qs glossary set <id> with --english, --arabic, --original-form, --notes or --work');
+      return db.$client
+        .transaction(() => {
+          const old = db
+            .select()
+            .from(table)
+            .where(eq(table.id, term ?? ''))
+            .get();
+          if (!old) throw new Error('No entry with that ID. `qs glossary find` shows the IDs.');
+          const now = { ...old, ...change };
+          if (!now.english.trim() || !now.arabic.trim()) throw new Error('An entry needs both terms.');
+          db.update(table).set(change).where(eq(table.id, old.id)).run();
+          // The results of the glossary check looked at the old entry.
+          for (const w of old.work && now.work ? new Set([old.work, now.work]) : [undefined])
+            clearChecks(db, w, undefined, 'glossary');
+          return `Changed ${now.english}.`;
+        })
+        .immediate();
+    }
+    throw new Error('Use: qs glossary find|add|set');
   });
 }

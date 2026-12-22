@@ -100,7 +100,7 @@
       "chapter": 1,
       "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -108,7 +108,7 @@
       "chapter": 1,
       "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «فكّر سان جيرمان قليلًا."
     },

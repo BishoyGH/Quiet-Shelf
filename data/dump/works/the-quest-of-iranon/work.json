@@ -102,7 +102,7 @@
       "chapter": 1,
       "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -110,7 +110,7 @@
       "chapter": 1,
       "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أذكر الشفق والقمر والأغاني الناعمة، والنافذة التي هُدهدت عن\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ليكن، أيها الصغير؛ إن كان أحد في هذا المكان الحجري يتوق إلى"
     },

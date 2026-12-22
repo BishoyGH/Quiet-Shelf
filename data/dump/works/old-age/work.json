@@ -100,7 +100,7 @@
       "chapter": 1,
       "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -108,7 +108,7 @@
       "chapter": 1,
       "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «هي هي»."
     },
