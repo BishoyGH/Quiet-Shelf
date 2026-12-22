@@ -62,17 +62,17 @@ export const leftovers: Check = {
   version: 1,
   run({ chapter, allow }) {
     const out: Finding[] = [];
-    const fail = (message: string) => out.push({ result: 'fail', message });
+    const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
     const body = chapter.body;
 
     const cyr = body.match(/[\u0400-\u04FF]+(?:\s+[\u0400-\u04FF]+)*/g) ?? [];
-    for (const c of cyr) if (!allow('leftovers', c)) fail(`Cyrillic text left in: «${c.slice(0, 40)}».`);
+    for (const c of cyr) if (!allow('leftovers', c)) fail(`Cyrillic text left in: «${c.slice(0, 40)}».`, c);
 
     // Two or more Latin words in a row are a sentence that was not translated. A single word is a name or a term.
     for (const line of body.split('\n')) {
       const text = line.replace(/\]\([^)]*\)|<[^>]*>|https?:\/\/\S+/g, ' ');
       const run = text.match(/\b[A-Za-z][A-Za-z'’-]*(?:[\s,.;:!?]+[A-Za-z][A-Za-z'’-]*)+/g) ?? [];
-      for (const r of run) if (!allow('leftovers', r)) fail(`Latin sentence left in: «${r.slice(0, 40)}».`);
+      for (const r of run) if (!allow('leftovers', r)) fail(`Latin sentence left in: «${r.slice(0, 40)}».`, r);
     }
 
     const words = arabicWords(body);
@@ -81,7 +81,11 @@ export const leftovers: Check = {
       // Only the same word with nothing but space between: a repeated word across a comma or full stop is style.
       if (a.word === b.word && a.word.length > 1 && /^[ \t]+$/.test(body.slice(a.index + a.word.length, b.index)))
         if (!allow('leftovers', `${a.word} ${b.word}`))
-          out.push({ result: PARTICLES.has(a.word) ? 'fail' : 'warn', message: `Doubled word «${a.word} ${b.word}».` });
+          out.push({
+            result: PARTICLES.has(a.word) ? 'fail' : 'warn',
+            message: `Doubled word «${a.word} ${b.word}».`,
+            value: `${a.word} ${b.word}`,
+          });
     }
 
     const text = body.replace(/\\\*/g, '').replace(/^\s*(?:\*\s*){3,}$/gm, '');

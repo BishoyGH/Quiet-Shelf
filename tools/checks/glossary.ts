@@ -30,6 +30,7 @@ export const glossary: Check = {
           out.push({
             result: 'fail',
             message: `Known variant «${m[1]}» appears (the glossary form is «${g.arabic}»).`,
+            value: m[1],
           });
       }
       if (source === null) continue;
@@ -50,6 +51,7 @@ export const glossary: Check = {
             out.push({
               result: 'fail',
               message: `«${term}» is in the source but its glossary form «${a}» is not in the text.`,
+              value: e,
             });
           break;
         }

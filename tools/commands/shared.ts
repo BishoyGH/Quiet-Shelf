@@ -36,10 +36,15 @@ export function requireWork(db: Db, slug: string | undefined) {
 }
 
 // Forgets check results that depended on something other than the chapter's body, such as the source.
-export function clearChecks(db: Db, work: string, chapter?: number) {
-  const of = eq(checks.work, work);
+export function clearChecks(db: Db, work?: string, chapter?: number, name?: string) {
   db.delete(checks)
-    .where(chapter === undefined ? of : and(of, eq(checks.chapter, chapter)))
+    .where(
+      and(
+        work === undefined ? undefined : eq(checks.work, work),
+        chapter === undefined ? undefined : eq(checks.chapter, chapter),
+        name === undefined ? undefined : eq(checks.name, name),
+      ),
+    )
     .run();
 }
 
@@ -47,9 +52,25 @@ export function clearChecks(db: Db, work: string, chapter?: number) {
 // is compared with, so the length results of the other chapters go too.
 export function clearAlignmentChecks(db: Db, work: string, chapter: number) {
   clearChecks(db, work, chapter);
-  db.delete(checks)
-    .where(and(eq(checks.work, work), eq(checks.name, 'length')))
-    .run();
+  clearChecks(db, work, undefined, 'length');
+}
+
+// --from and --to as paragraph numbers, or all paragraphs.
+export function paragraphRange(given: { from?: string; to?: string }, count: number): [number, number] {
+  const from = given.from ? Number(given.from) : 1;
+  const to = given.to ? Number(given.to) : count;
+  if (!Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to < from || to > count)
+    throw new Error(`--from and --to must be paragraph numbers from 1 to ${count}.`);
+  return [from, to];
+}
+
+// Paragraphs with the numbers that `qs align`, `qs review` and `qs verify` use.
+export function numbered(paragraphs: string[], given: { from?: string; to?: string }): string {
+  const [from, to] = paragraphRange(given, paragraphs.length);
+  return paragraphs
+    .slice(from - 1, to)
+    .map((p, i) => `[${from + i}] ${p}`)
+    .join('\n\n');
 }
 
 // Text that went through the wrong encoding: replacement characters, Arabic turned into

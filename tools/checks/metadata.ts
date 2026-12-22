@@ -5,7 +5,7 @@ export const metadata: Check = {
   version: 1,
   run({ work, chapter, sources, images, linkStatus, allow }) {
     const out: Finding[] = [];
-    const fail = (message: string) => out.push({ result: 'fail', message });
+    const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
     for (const f of ['title', 'original', 'byline', 'bylineOriginal', 'year', 'blurb'] as const)
       if (!work[f]?.trim()) fail(`The work has no ${f}.`);
     if (!chapter.title.trim()) fail('The chapter has no title.');
@@ -13,7 +13,7 @@ export const metadata: Check = {
     for (const s of sources) {
       if (!/^https?:\/\//.test(s.url)) fail(`The ${s.role} source address is not a link: ${s.url}`);
       else if (linkStatus.get(s.url) === 'dead' && !allow('metadata', s.url))
-        fail(`The ${s.role} source link is dead: ${s.url}`);
+        fail(`The ${s.role} source link is dead: ${s.url}`, s.url);
     }
     for (const s of sources)
       if (!s.edition || !s.rights)

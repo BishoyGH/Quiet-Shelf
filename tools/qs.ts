@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
+import { allow } from './commands/allow';
 import { chapter } from './commands/chapter';
 import { check } from './commands/check';
 import { glossary } from './commands/glossary';
@@ -19,15 +20,18 @@ const USAGE = `Usage: bun run qs <command>
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language
                                   --source-edition --source-rights]
-  chapter get|put <slug> <n>      put reads --file or standard input; [--title --note --position --session]
+  chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
+                                  [--title --note --position --session]
   glossary find <text> | add      [--english --arabic --original-form --notes --work]
-  source fetch|record|status <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
-                                  record takes a text saved there by hand
+  source fetch|record|status|show <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
+                                  record takes a text saved there by hand; show numbers the paragraphs [--from --to]
   align <slug> <n>                match a chapter with its source [--role --from --to --save];
                                   --save --fresh forgets the decisions made by hand;
                                   --source N | --arabic N settles a gap: --reason says why it has no partner,
                                   --with N joins it to the paragraph on the other side that it belongs to
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
+  allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
+                                  accepted; add takes --check --value --reason [--chapter]
   review start|finding|finish <slug> <n>          one session reads the whole chapter
   verify start|sample|finding|finish <slug> <n>   another session checks a sample, then the findings
                                   start: --model; sample, review finish: --paragraphs 1-40|all
@@ -46,6 +50,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   check,
   source,
   align: alignCommand,
+  allow,
   review,
   verify,
 };

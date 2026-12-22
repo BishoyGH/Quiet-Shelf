@@ -276,6 +276,11 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | bible | A recorded verse is not in the chapter word for word |
 | metadata | A required field is missing, a source link is dead, or an image lacks alt text |
 
+- [x] **P4.8 Paragraph numbers and exceptions.** Show the numbered paragraphs that `qs align --from/--to` and `qs review` refer to, and record accepted exceptions to the checks. P6.3 needs both.
+  - Needs: P4.3
+  - Done when: `qs source show`, `qs chapter show` and `qs allow list|add|remove` have tests.
+  - Result (2026-12-22): `qs allow add` takes only a value that the check reports now, for a word or phrase of dialect, glossary, leftovers, or a dead link. Findings about structure (unmatched « », brackets, `*`) have no value and cannot be accepted: fix the text, or the check if it is wrong.
+
 ## P5 Enforcement
 
 - [x] **P5.1 Session identity.** Find out whether a tool run by Claude Code can read the session ID by itself. If not, the session states it. This prevents mistakes, not deliberate bypassing.
