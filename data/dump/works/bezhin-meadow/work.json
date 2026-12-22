@@ -32,8 +32,15 @@
       "position": 1,
       "title": "مرج بيجين",
       "note": null,
-      "bodyHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "bodyHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d3a-0742-72af-9faa-6b617a558d89",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -61,7 +68,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -69,7 +76,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -77,7 +84,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -85,7 +92,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -93,15 +100,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "leftovers",
-      "version": 2,
-      "result": "fail",
-      "details": "warn: Doubled word «وانتظر وانتظر».\nwarn: Doubled word «طويلة طويلة».\nwarn: Doubled word «بعيد بعيد».\nwarn: Doubled word «صغيرة صغيرة».\nwarn: Doubled word «ويغمز ويغمز».\nwarn: Doubled word «وتبكي وتبكي».\nfail: Unmatched « » quotation marks in the paragraph that starts: «نعم، سيكون حذرًا. لكن تحدث أشياء كثيرة؛ ربما ينحني ليغرف ال"
+      "version": 3,
+      "result": "warn",
+      "details": "warn: Doubled word «وانتظر وانتظر».\nwarn: Doubled word «طويلة طويلة».\nwarn: Doubled word «بعيد بعيد».\nwarn: Doubled word «صغيرة صغيرة».\nwarn: Doubled word «ويغمز ويغمز».\nwarn: Doubled word «وتبكي وتبكي»."
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -109,7 +116,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7d3d518b3c714ad929a6fd385fe8e9cadcd4f70ec099bf9807ac6e238c7cb92f",
+      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "metadata",
       "version": 1,
       "result": "warn",

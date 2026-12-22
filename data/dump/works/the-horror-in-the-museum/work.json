@@ -32,8 +32,15 @@
       "position": 1,
       "title": "رعب في المتحف",
       "note": "القصة منسوبة إلى هيزل هيلد، وقد كتبها لافكرافت في معظمها. فيها وصف لتعذيب حيوان وقتله.",
-      "bodyHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "bodyHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d3a-0c2e-77dd-a3e7-754e1b90f79e",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -76,7 +83,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -84,15 +91,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rha».\nfail: Latin sentence left in: «Ei! Ei! Ei! Ei».\nfail: Latin sentence left in: «Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth».\nfail: Unmatched « » quotation marks in the paragraph that starts: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك"
+      "details": "fail: Latin sentence left in: «Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rha».\nfail: Latin sentence left in: «Ei! Ei! Ei! Ei».\nfail: Latin sentence left in: «Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أوه، نعم يا سيد جونز — الثامن والعشرين من الشهر الماضي. أذك"
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "adca6e41aca6f776357c82d9701a007b9e3cfbfa747c1aac7aa9064bfee6d903",
+      "chapterHash": "35c3293b44646972358f1488e5c1c3aa39c2172f4ba41663220fb5bd7af04db6",
       "name": "metadata",
       "version": 1,
       "result": "warn",

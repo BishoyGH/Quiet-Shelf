@@ -36,8 +36,15 @@
       "position": 1,
       "title": "الشعر والآلهة",
       "note": null,
-      "bodyHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "bodyHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d39-dae1-7067-9c5b-2f4f1c253e00",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -56,7 +63,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -64,7 +71,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -72,7 +79,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -80,7 +87,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -88,15 +95,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "leftovers",
-      "version": 2,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «أو ليُرَ مصباحي في ساعة منتصف الليل في برج عالٍ جميل، حيث أ"
+      "version": 3,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أو ليُرَ مصباحي في ساعة منتصف الليل في برج عالٍ جميل، حيث أ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «الألحان المسموعة عذبة، لكن غير المسموعة أعذب: فاستمرّي إذن "
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -104,7 +111,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e1fce55557142b9df97d0d2f6376a7f21c8fb200a15749930653917bb8349558",
+      "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "metadata",
       "version": 1,
       "result": "warn",

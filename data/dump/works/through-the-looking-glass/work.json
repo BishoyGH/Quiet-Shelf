@@ -80,7 +80,7 @@
       "position": 7,
       "title": "همتي دمتي",
       "note": null,
-      "bodyHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "bodyHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "draftSession": null
     },
     {
@@ -130,6 +130,13 @@
       "note": null,
       "bodyHash": "00cc59070da3c8ecafe69378de4799a3de7040aad32f587618f010baf3e4ef48",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d39-fd2a-75f0-a05c-b2b6c84107de",
+      "chapter": 7,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [
@@ -303,7 +310,7 @@
       "chapter": 1,
       "chapterHash": "ff721d7dd05971462a106fe177c1c7afa87c147c166d4bd018e6626faf9fff51",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -359,7 +366,7 @@
       "chapter": 2,
       "chapterHash": "74135e3e4f34341f3d7632d0dfbe34314e56cb517f8bf6cb0aea9a0012d0951c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «اثنتين اثنتين».\nwarn: Doubled word «ويستديران ويستديران».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أتعلمين، كنتُ غاضبة جدًّا يا قطتي»، تابعت أليس حالما استقرّ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «والآن، إن انتبهتِ يا قطتي ولم تتكلمي كثيرًا، فسأخبركِ بكل أ"
     },
@@ -415,7 +422,7 @@
       "chapter": 3,
       "chapterHash": "2134e740e9e4f8759189fdd7f49d0974e48f8e2dfc0588d41892e5960fdbf1f7",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -471,7 +478,7 @@
       "chapter": 4,
       "chapterHash": "277855b1ac53f82d2e1360c5e97543d9f392e432d8933c9d7e1d20b6db481149",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -527,7 +534,7 @@
       "chapter": 5,
       "chapterHash": "5a0850bf44fd16b3a6696167ba4c84f6f67c3c06d678c104271dfcdd25f1971e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -583,7 +590,7 @@
       "chapter": 6,
       "chapterHash": "bf03dcda1f1fa4504dd41744fa3b559f9c9b79933acbfe5d6c4a8d5d2bd05688",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «وأفضل وأفضل»."
     },
@@ -605,7 +612,7 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -613,7 +620,7 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -621,7 +628,7 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -629,7 +636,7 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -637,15 +644,15 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "leftovers",
-      "version": 2,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «في الشتاءِ إذ تبيضُّ الحقولْ، أُنشدُ لكِ هذا لتَطربي وتقولْ"
+      "version": 3,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في الشتاءِ إذ تبيضُّ الحقولْ، أُنشدُ لكِ هذا لتَطربي وتقولْ"
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -653,7 +660,7 @@
     },
     {
       "chapter": 7,
-      "chapterHash": "ed0a38432ea2cfe7e16c8f27ca1ba7b5ba6d439bd97527868d29f70bd90df961",
+      "chapterHash": "56f29da96cfc30996f14eab8e52fd19f01d47903615a3ce790222b0a585d0a5f",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -695,7 +702,7 @@
       "chapter": 8,
       "chapterHash": "280e8ddb2f0e76e42e0908d42cd11ab26286ab15ea4783145abcdea2703c5f5d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -751,7 +758,7 @@
       "chapter": 9,
       "chapterHash": "689511ed4c7be4a7190d62c49f10de340adf0b3719a6be10176f86e4188b115e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «الهرم الهرم».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «سأحكي لكَ كلَّ ما أقدرُ على حكايتِه؛ فقليلٌ هو ما أرويهِ من"
     },
@@ -807,7 +814,7 @@
       "chapter": 10,
       "chapterHash": "7bec2eda0273349eb5969aef47fd17acb7c8c9fa00a732af91f9eb8e0f2ad631",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد».\nwarn: Doubled word «وواحد وواحد»."
     },
@@ -863,7 +870,7 @@
       "chapter": 11,
       "chapterHash": "a68cf8a991fa54016dc7c7dbc3084e88eb3885f32e177eb43b593a5145cd20d3",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -919,7 +926,7 @@
       "chapter": 12,
       "chapterHash": "aafb5b7b13366fcd85c6d12f4ac954fb9395850cec738b0d604ede60e644774e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -975,7 +982,7 @@
       "chapter": 13,
       "chapterHash": "00cc59070da3c8ecafe69378de4799a3de7040aad32f587618f010baf3e4ef48",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «يا ثلجة يا حبيبتي!» تابعت وهي تنظر من فوق كتفها إلى القطة ا"
     },

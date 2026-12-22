@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «حفيد حفيد».\nwarn: Doubled word «حفيد حفيد»."
     },

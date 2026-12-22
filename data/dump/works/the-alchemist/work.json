@@ -32,8 +32,15 @@
       "position": 1,
       "title": "الكيميائي",
       "note": null,
-      "bodyHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "bodyHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d39-dd19-733b-b490-a8cffa812950",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -76,7 +83,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -84,15 +91,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "leftovers",
-      "version": 2,
-      "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «لا بقي نبيلٌ من نسلك السفّاح"
+      "version": 3,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لا بقي نبيلٌ من نسلك السفّاح"
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f213bad98ad5cd5425c46bfda2f4e9836ae6cd7e779bbc0f83e1e03e892be246",
+      "chapterHash": "d4d8a40dbfc45cba289437bdf45b9692b5d6dc028110ff0418900003f8d21e5f",
       "name": "metadata",
       "version": 1,
       "result": "warn",

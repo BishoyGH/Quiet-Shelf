@@ -62,12 +62,17 @@ function readQuotes(paragraph: string, before: Depths): Depths | undefined {
 // are followed. Text that balances in either never fails, since a failure here cannot be accepted as an exception;
 // where a missing or extra » would look the same, it warns.
 function quotes(body: string): { bad?: string; doubts: { start: string; what: string }[] } {
-  const paras = body
+  const all = body
     .split(/\n\s*\n/) // a block quotation (>) is one paragraph
     .map((p) => p.replace(/^\s*(?:>[ \t]*)+/gm, '').trim())
     .filter((p) => p && !/^(?:\\?\*\s*)+$/.test(p)); // a section break does not end a quotation
   const doubts: { start: string; what: string }[] = [];
   const closed: Depths = new Map([[0, false]]);
+  // A figure or a note between two paragraphs is not part of a quotation it interrupts, so it is read on its own.
+  const aside = (p: string) => /^<figure[\s>][\s\S]*<\/figure>$|^\[\s*\\?\*[^\]]*\]$/.test(p);
+  const badAside = all.find((p) => aside(p) && !readQuotes(p, closed)?.has(0));
+  if (badAside) return { bad: badAside, doubts };
+  const paras = all.filter((p) => !aside(p));
   let depths = closed;
   let long: { start: string; count: number } | undefined;
   const endLong = () => {
@@ -110,7 +115,7 @@ function unmatched(body: string, open: string, close: string): boolean {
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 2,
+  version: 3,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });

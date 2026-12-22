@@ -134,7 +134,7 @@
       "chapter": 1,
       "chapterHash": "ab50341e492997129f01e2a6a1d27ba09f80a4854d03950eebe7ad9cbd275f85",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -190,7 +190,7 @@
       "chapter": 2,
       "chapterHash": "70b6b7b1edf3131f107c97d106207ca05c6dbf176d54b1a3c83c37e6b296189b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -246,7 +246,7 @@
       "chapter": 3,
       "chapterHash": "0aed28d7bdf3e966bbac2858192093e1d1482dee1be2c235ce1d0b70ec388ec2",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -302,7 +302,7 @@
       "chapter": 4,
       "chapterHash": "892f1b06cdf6f6f421983574284e808b9327aeb09cd309b70c93c4c2fbf32bff",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -358,7 +358,7 @@
       "chapter": 5,
       "chapterHash": "7a660d40e66e4065d9f12cfad1bfed26614e03e5235780f7036c67fb516d7a88",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «إن من سعى إلى جسدك في أعماق الزمن سيسكن مسكنًا لا يستجيب له"
     },

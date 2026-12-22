@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "3855f7a0f90c30ca2511b7105385d2c8c498edefc2e515fc9f032a0f8805ed78",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وطارت وطارت».\nwarn: Doubled word «وتتلمس وتتلمس».\nwarn: Doubled word «وتقهقه وتقهقه».\nwarn: A quotation opens again over 17 paragraphs, or a » is missing in it: «راندولف كارتر»، قال الصوت، «لقد جئت لترى العظماء الذين لا ي"
     },

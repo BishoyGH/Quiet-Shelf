@@ -82,7 +82,7 @@
       "chapter": 1,
       "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، عاش هنا، لكنني لا أنصحك بفعل أي شيء. إن فضولك يجعلك غي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «إذن لم تتركه وشأنه! آسف. أعرف ما حدث. لقد حدث مرة من قبل، ل"
     },

@@ -32,8 +32,15 @@
       "position": 1,
       "title": "سقوط بيت آشر",
       "note": null,
-      "bodyHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "bodyHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d39-dffb-7168-857f-4b12b8d3c71b",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -76,7 +83,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "glossary",
       "version": 2,
       "result": "warn",
@@ -84,15 +91,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Son c».\nfail: Latin sentence left in: «ur est un luth suspendu».\nfail: Latin sentence left in: «t qu'on le touche il r».\nfail: Unmatched « » quotation marks in the paragraph that starts: «لكن البطل الصالح إثلريد، إذ دخل الآن من الباب، اشتد غضبه ود"
+      "details": "fail: Latin sentence left in: «Son c».\nfail: Latin sentence left in: «ur est un luth suspendu».\nfail: Latin sentence left in: «t qu'on le touche il r».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لكن البطل الصالح إثلريد، إذ دخل الآن من الباب، اشتد غضبه ود"
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "08472df89eb09a85a07aab998f9432df41c259e9014eb36ef532b94d6d5bd62a",
+      "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "metadata",
       "version": 1,
       "result": "warn",
