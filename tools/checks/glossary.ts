@@ -6,9 +6,21 @@ import type { Check } from './types';
 const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const split = (s: string) => s.split(' / ').map((x) => x.trim());
 
+// The variant as a whole word, alone or after و، ف، ب، ك، ل and ال: «جدي» is not in «جديد», nor «الخادم» in «الخادمة».
+// With an ending (خوخًا، خوخها) it may also be another word (جديًا), so that only warns.
+const ENDING = '(?:ا|ي|ه|ها|هم|هما|هن|ك|كم|نا|ان|ين|ون)';
+function wholeWord(variant: string, ending = ''): RegExp {
+  const definite = variant.startsWith('ال');
+  const prefix = definite ? '[وف]?(?:[بك]?ال|لل)' : '[وف]?(?:[بكل]?ال|لل|[بكل])?';
+  return new RegExp(
+    `(?<!\\p{L})${prefix}${escapeRegExp(definite ? variant.slice(2) : variant)}${ending}(?!\\p{L})`,
+    'u',
+  );
+}
+
 export const glossary: Check = {
   name: 'glossary',
-  version: 2,
+  version: 3,
   run(ctx) {
     const { rows, stale, text } = currentAlignment(ctx, ctx.chapter.number);
     const used = new Set(rows.filter((a) => !isExplained(a)).flatMap((a) => a.sourceParagraphs));
@@ -26,10 +38,11 @@ export const glossary: Check = {
         /(?:\bnot\b|\bnever\b|variants?:?)\s+([\u0600-\u06FF][\u0600-\u06FF ]*[\u0600-\u06FF])/gi,
       ) ?? []) {
         const variant = plain(m[1]);
-        if (body.includes(variant) && !ctx.allow('glossary', m[1]))
+        const exact = wholeWord(variant).test(body);
+        if ((exact || wholeWord(variant, ENDING).test(body)) && !ctx.allow('glossary', m[1]))
           out.push({
-            result: 'fail',
-            message: `Known variant «${m[1]}» appears (the glossary form is «${g.arabic}»).`,
+            result: exact ? 'fail' : 'warn',
+            message: `Known variant «${m[1]}» ${exact ? 'appears' : 'may appear with an ending'} (the glossary form is «${g.arabic}»).`,
             value: m[1],
           });
       }

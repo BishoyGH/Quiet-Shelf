@@ -160,6 +160,18 @@ test('glossary: a name in the source needs its Arabic form, and a known variant 
   expect(results(glossary, 'عاش في أولثار.', withSource)).toEqual([]);
   expect(results(glossary, 'عاش في مدينة.', withSource)).toEqual(['fail']);
   expect(results(glossary, 'عاش في أولتار.', { glossary: g })).toEqual(['fail']);
+  // A variant counts only as a whole word, with or without the letters that join to its start.
+  const not = (variant: string) => ({ glossary: [{ ...g[0], notes: `not ${variant}` }] });
+  for (const text of ['قال جدّي.', 'وجدي', 'لجدي']) expect(results(glossary, text, not('جدّي'))).toEqual(['fail']);
+  for (const text of ['بيت جديد', 'كان جديًا', 'وجديد']) expect(results(glossary, text, not('جدّي'))).toEqual(['warn']);
+  for (const text of ['دخل الخادم', 'والخادم', 'قال للخادم'])
+    expect(results(glossary, text, not('الخادم'))).toEqual(['fail']);
+  for (const text of ['دخلت الخادمة', 'دخل خادم']) expect(results(glossary, text, not('الخادم'))).toEqual(['warn']);
+  expect(results(glossary, 'التفاح والخوخ', not('خوخ'))).toEqual(['fail']);
+  const ending = (text: string) => glossary.run(ctx(text, not('خوخ'))).map((f) => f.value);
+  expect(ending('أكل خوخًا')).toEqual(['خوخ']); // with an ending it warns and can be accepted
+  expect(ending('وخوخها')).toEqual(['خوخ']);
+  expect(ending('الخوخة')).toEqual([undefined]);
   // A name that is only in a paragraph left out on purpose is not missing.
   const noted = (reason: string) => ({
     glossary: g,
