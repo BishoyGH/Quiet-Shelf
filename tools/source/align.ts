@@ -2,6 +2,12 @@
 // idea): paragraphs are in the same order, and a translation's length follows its source's.
 // The reason `qs align --save` writes for a gap: it counts as no reason.
 export const AUTO_REASON = 'No match found by length; a reviewer decides.';
+type Match = { arabicParagraphs: number[]; sourceParagraphs: number[]; reason: string | null };
+// A paragraph with no partner on the other side.
+export const isGap = (a: Omit<Match, 'reason'>) => !a.arabicParagraphs.length || !a.sourceParagraphs.length;
+// A gap for which someone wrote the reason.
+export const isExplained = (a: Match) => isGap(a) && !!a.reason?.trim() && a.reason !== AUTO_REASON;
+
 export type Bead = { arabic: number[]; source: number[]; cost: number };
 
 const len = (p: string) => [...p].length;

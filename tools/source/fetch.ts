@@ -1,4 +1,5 @@
 // Downloads a source text and cleans it into paragraphs separated by one blank line.
+import { readFileSync } from 'node:fs';
 import { normalise } from '../db/hash';
 
 export type Fetcher = (url: string) => Promise<{ body: string; type: string }>;
@@ -73,6 +74,9 @@ export function htmlToText(html: string): string {
     .replace(/<[^>]+>/g, '');
   return decodeEntities(text);
 }
+
+// A stored source text. Windows PowerShell 5.1 starts a UTF-8 file with a byte order mark, which is not text.
+export const readSource = (file: string) => normalise(readFileSync(file, 'utf8')).replace(/^\uFEFF/, '');
 
 // Paragraphs: blank-line separated, lines inside one joined, whitespace collapsed.
 export function toParagraphs(text: string): string[] {

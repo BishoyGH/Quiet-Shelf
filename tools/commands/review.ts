@@ -1,5 +1,5 @@
 // qs review start|finding|finish, qs verify start|sample|finding|finish
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
@@ -7,7 +7,7 @@ import type { Db } from '../../src/db/client';
 import { alignments, CATEGORIES, FINDING_STATUSES, findings, reviews, SEVERITIES, VERDICTS } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
-import { toParagraphs } from '../source/fetch';
+import { readSource, toParagraphs } from '../source/fetch';
 import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
@@ -149,7 +149,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
       `The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first, or \`qs source record\` for a text saved by hand.`,
     );
   const file = join(v.dir ?? SOURCES, chapter.work, 'original.txt');
-  if (!existsSync(file) || hashText(readFileSync(file, 'utf8')) !== r.sourceHash)
+  if (!existsSync(file) || hashText(readSource(file)) !== r.sourceHash)
     throw new Error(
       `${file} is missing or is not the recorded source text. Run \`qs source fetch ${chapter.work}\` first.`,
     );
@@ -249,6 +249,18 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
     throw new Error(
       'A verifier can only reopen a finding of an earlier session (--status open), not close or regrade it.',
     );
+  // A critical or major problem found here sends the chapter back to review, so its finder cannot settle it.
+  // Only a mistaken finding can be withdrawn, by rejecting it.
+  if (own.stage === 'verify' && (!old || old.review === own.id)) {
+    if (row.severity !== 'minor' && row.status === 'fixed')
+      throw new Error(
+        'A verifier cannot mark a critical or major finding as fixed. Finish with --verdict failed, or reject the finding with a reason if it was a mistake.',
+      );
+    if (old && old.severity !== 'minor' && row.severity === 'minor')
+      throw new Error(
+        'A verifier cannot lower a critical or major finding to minor. If it was a mistake, reject it with a reason.',
+      );
+  }
   if (row.status === 'rejected' && !row.reason) throw new Error('A rejected finding needs --reason.');
   if (row.status === 'fixed') {
     if (!row.arabicAfter && !row.reason)

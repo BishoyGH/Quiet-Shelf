@@ -1,11 +1,11 @@
 // Runs the checks on chapters and stores the results by chapter text hash.
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { and, asc, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { toParagraphs } from '../source/fetch';
+import { readSource, toParagraphs } from '../source/fetch';
 import { CHECKS } from './index';
 import type { Check, Context, Finding, Result } from './types';
 
@@ -48,7 +48,7 @@ function sourceText(dir: string, slug: string, src: Context['sources'][number] |
   if (!src) return null;
   const file = join(dir, slug, `${src.role}.txt`);
   if (!existsSync(file)) return null;
-  const raw = readFileSync(file, 'utf8');
+  const raw = readSource(file);
   return src.textHash && hashText(raw) === src.textHash ? toParagraphs(raw) : null;
 }
 
@@ -74,7 +74,11 @@ export function contextsFor(
     .from(s.allowlist)
     .all()
     .filter((a) => a.work === null || a.work === slug);
-  const aligned = sources.find((x) => x.id === alignments[0]?.sourceId) ?? sources.find((x) => x.role === 'original');
+  // The original, unless only the relay is aligned.
+  const original = sources.find((x) => x.role === 'original');
+  const aligned = alignments.some((a) => a.sourceId === original?.id)
+    ? original
+    : (sources.find((x) => x.id === alignments[0]?.sourceId) ?? original);
   const text = sourceText(opts.sourcesDir, slug, aligned);
   return chapters.map((chapter) => ({
     work,

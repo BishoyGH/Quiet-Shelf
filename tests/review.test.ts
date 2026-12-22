@@ -6,9 +6,11 @@ import { eq } from 'drizzle-orm';
 import { closeDb, type Db, migrateDb, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
+import { completeness } from '../tools/checks/completeness';
+import { contextsFor, runOne, store } from '../tools/checks/run';
 import { chapter } from '../tools/commands/chapter';
 import { parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
-import { source } from '../tools/commands/source';
+import { alignCommand, source } from '../tools/commands/source';
 import { hashText } from '../tools/db/hash';
 import { recordsFor, stateOf } from '../tools/review/state';
 
@@ -307,6 +309,83 @@ test('a source saved by hand can be recorded and reviewed', async () => {
   await source(['record', WORK, '--dir', dir, '--db', path]);
   runChecks();
   expect(passReview('A')).toContain('now: reviewed');
+});
+
+test('a source saved by hand with a byte order mark can be reviewed', async () => {
+  withDb((db) => db.update(s.sources).set({ textHash: null }).run());
+  writeFileSync(join(dir, WORK, 'original.txt'), '\uFEFFsource\r\n');
+  await source(['record', WORK, '--dir', dir, '--db', path]);
+  expect(await source(['status', WORK, '--dir', dir, '--db', path])).toContain('ok');
+  expect(start('A', review)).toContain('started');
+});
+
+test('a gap takes a reason, which survives a new alignment while its paragraph is the same', async () => {
+  const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
+  writeFileSync(join(dir, WORK, 'original.txt'), [...paragraphs, 'Note. '.repeat(100)].join('\n\n'));
+  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+  const check = () => withDb((db) => completeness.run(contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0]));
+  const explain = () => align('--source', '61', '--reason', 'A note by the transcriber.');
+
+  expect(explain).toThrow('no saved alignment');
+  align('--save');
+  expect(check()[0].message).toContain('Source paragraph 61');
+  expect(() => align('--source', '5', '--reason', 'x')).toThrow('no gap at source 5');
+  expect(() => align('--source', '61')).toThrow('--reason');
+  runChecks();
+  explain();
+  expect(state()).toBe('draft'); // the checks have to run again
+  expect(check()).toEqual([]);
+
+  put('X', edited);
+  expect(check()[0]).toMatchObject({ result: 'fail', message: expect.stringContaining('out of date') });
+  expect(explain).toThrow('out of date');
+  expect(align('--save')).toContain('explained: A note');
+  expect(check()).toEqual([]);
+
+  // A changed source may have another paragraph 61.
+  writeFileSync(join(dir, WORK, 'original.txt'), [...paragraphs, 'Text. '.repeat(100)].join('\n\n'));
+  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  expect(align('--save')).toContain('not kept');
+  expect(check()[0].message).toContain('Source paragraph 61');
+});
+
+test('a short chapter with an extra source paragraph passes once the reason is recorded', async () => {
+  const lines = (word: string) => Array.from({ length: 10 }, (_, i) => `${word} ${i + 1}`);
+  put('X', lines('فقرة رقم').join('\n\n'));
+  writeFileSync(join(dir, WORK, 'original.txt'), [...lines('Paragraph'), 'Note. '.repeat(100)].join('\n\n'));
+  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+  const check = () => {
+    runChecks();
+    withDb((db) => {
+      const ctx = contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0];
+      store(db, ctx, runOne(ctx, [completeness]), [completeness]);
+    });
+  };
+  align('--save');
+  check();
+  start('A', review);
+  const finish = () => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(finish).toThrow('completeness (failed)');
+  align('--source', '11', '--reason', 'A note by the transcriber.');
+  check();
+  expect(finish()).toContain('now: reviewed');
+});
+
+test('a verifier cannot settle a critical or major finding of its own', () => {
+  passReview('A');
+  start('B', verify);
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  const add = ['--category', 'omission', '--severity', 'critical'];
+  expect(() => as('B', verify, 'finding', ...add, '--status', 'fixed', '--reason', 'ok')).toThrow('as fixed');
+  const id = idOf(as('B', verify, 'finding', ...add));
+  const change = (...options: string[]) => as('B', verify, 'finding', '--id', id, ...options);
+  expect(() => change('--severity', 'minor')).toThrow('to minor');
+  expect(() => change('--status', 'fixed', '--reason', 'ok')).toThrow('as fixed');
+  expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow(id);
+  change('--status', 'rejected', '--reason', 'The passage is in paragraph 8.');
+  expect(as('B', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
 });
 
 test('a verification needs a finished review of the same text', () => {

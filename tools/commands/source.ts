@@ -1,14 +1,14 @@
 // qs source fetch|record|status, qs align
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import { alignments, chapters, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { AUTO_REASON, align, gaps } from '../source/align';
-import { type Fetcher, fetchSource, fetchUrl, toParagraphs } from '../source/fetch';
-import { clearChecks, dbOption, readUtf8, requireWork, withDb } from './shared';
+import { AUTO_REASON, align, gaps, isExplained, isGap } from '../source/align';
+import { type Fetcher, fetchSource, fetchUrl, readSource, toParagraphs } from '../source/fetch';
+import { assertReadable, clearChecks, dbOption, readUtf8, requireWork, withDb } from './shared';
 
 export const SOURCES = 'data/sources';
 const text = { type: 'string' } as const;
@@ -41,7 +41,7 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
 
   if (action === 'status') {
     if (!existsSync(file)) return `${slug} ${role}: not fetched (${row.url}).`;
-    const now = hashText(readFileSync(file, 'utf8'));
+    const now = hashText(readSource(file));
     if (!row.textHash) return `${slug} ${role}: fetched, hash not recorded yet (${now.slice(0, 12)}).`;
     return now === row.textHash
       ? `${slug} ${role}: ok (${now.slice(0, 12)}).`
@@ -72,12 +72,50 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
   return `${action === 'fetch' ? 'Saved' : 'Recorded'} ${file}: ${count} paragraphs (${hash.slice(0, 12)})${row.textHash === hash ? ', unchanged' : row.textHash ? ', change accepted' : ''}.`;
 }
 
+type Alignment = typeof alignments.$inferSelect;
+const gapName = (a: { arabicParagraphs: number[]; sourceParagraphs: number[] }) =>
+  a.sourceParagraphs.length ? `source ${a.sourceParagraphs.join('+')}` : `arabic ${a.arabicParagraphs.join('+')}`;
+
+// Records why a paragraph has no partner, in the saved alignment.
+function explainGap(
+  db: Db,
+  saved: Alignment[],
+  given: { source?: string; arabic?: string; reason?: string },
+  current: { chapterHash: string; sourceHash: string | null },
+): string {
+  if ((given.source === undefined) === (given.arabic === undefined) || given.reason === undefined)
+    throw new Error('Use: qs align <slug> <chapter> --source N | --arabic N --reason <why it has no partner>');
+  const reason = assertReadable(given.reason, '--reason').trim();
+  if (!saved.length) throw new Error('The chapter has no saved alignment. Run `qs align` with --save first.');
+  if (saved.some((a) => a.chapterHash !== current.chapterHash || a.sourceHash !== current.sourceHash))
+    throw new Error('The saved alignment is out of date. Run `qs align` with --save again first.');
+  const name = given.source === undefined ? `arabic ${Number(given.arabic)}` : `source ${Number(given.source)}`;
+  const gap = saved.find((a) => isGap(a) && gapName(a) === name);
+  if (!gap) throw new Error(`The saved alignment has no gap at ${name}.`);
+  db.$client.transaction(() => {
+    db.update(alignments).set({ reason }).where(eq(alignments.id, gap.id)).run();
+    clearChecks(db, gap.work, gap.chapter);
+  })();
+  return `Recorded the reason for ${name}. Run \`qs check ${gap.work}\` again.`;
+}
+
 // qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save]
+// qs align <slug> <n> [--role] --source <paragraph> | --arabic <paragraph> --reason <text>
 export function alignCommand(argv: string[]): string {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, role: text, from: text, to: text, save: { type: 'boolean' }, dir: text },
+    options: {
+      ...dbOption,
+      role: text,
+      from: text,
+      to: text,
+      save: { type: 'boolean' },
+      dir: text,
+      source: text,
+      arabic: text,
+      reason: text,
+    },
   });
   const [slug, n] = positionals;
   const number = Number(n);
@@ -93,8 +131,19 @@ export function alignCommand(argv: string[]): string {
       .where(and(eq(chapters.work, work.slug), eq(chapters.number, number)))
       .get();
     if (!chapter) throw new Error(`${work.slug} has no chapter ${number}.`);
+    const ofChapter = and(
+      eq(alignments.work, work.slug),
+      eq(alignments.chapter, number),
+      eq(alignments.sourceId, row.id),
+    );
+    const saved = db.select().from(alignments).where(ofChapter).all();
+    if (values.source !== undefined || values.arabic !== undefined || values.reason !== undefined) {
+      if (values.save || values.from !== undefined || values.to !== undefined)
+        throw new Error('Record a reason on its own, without --save, --from or --to.');
+      return explainGap(db, saved, values, { chapterHash: chapter.bodyHash, sourceHash: row.textHash });
+    }
     if (!existsSync(file)) throw new Error(`Fetch the source first: qs source fetch ${work.slug} --role ${role}`);
-    const raw = readFileSync(file, 'utf8');
+    const raw = readSource(file);
     if (!row.textHash || hashText(raw) !== row.textHash)
       throw new Error('The stored source text does not match its recorded hash. Run `qs source fetch` again.');
     const all = toParagraphs(raw);
@@ -108,11 +157,22 @@ export function alignCommand(argv: string[]): string {
       source: b.source.map((x) => x + from - 1),
     }));
     const bad = gaps(beads);
+    // A reason stays with its paragraph only while the text on that side is the same: otherwise the
+    // number may now mean another paragraph.
+    const explained = saved.filter(isExplained);
+    const reasons = new Map(
+      explained
+        .filter((a) => (a.sourceParagraphs.length ? a.sourceHash === row.textHash : a.chapterHash === chapter.bodyHash))
+        .map((a) => [gapName(a), a.reason]),
+    );
+    const nameOf = (b: (typeof beads)[number]) => gapName({ arabicParagraphs: b.arabic, sourceParagraphs: b.source });
+    const reasonOf = (b: (typeof beads)[number]) =>
+      b.arabic.length && b.source.length ? null : (reasons.get(nameOf(b)) ?? AUTO_REASON);
+    const kept = new Set(beads.filter((b) => (reasonOf(b) ?? AUTO_REASON) !== AUTO_REASON).map(nameOf));
+    const lost = explained.filter((a) => !kept.has(gapName(a)));
     if (values.save) {
       db.$client.transaction(() => {
-        db.delete(alignments)
-          .where(and(eq(alignments.work, work.slug), eq(alignments.chapter, number), eq(alignments.sourceId, row.id)))
-          .run();
+        db.delete(alignments).where(ofChapter).run();
         for (const b of beads)
           db.insert(alignments)
             .values({
@@ -124,7 +184,7 @@ export function alignCommand(argv: string[]): string {
               sourceHash: row.textHash as string,
               arabicParagraphs: b.arabic,
               sourceParagraphs: b.source,
-              reason: !b.arabic.length || !b.source.length ? AUTO_REASON : null,
+              reason: reasonOf(b),
             })
             .run();
         clearChecks(db, work.slug, number); // completeness and length read the alignment
@@ -135,13 +195,16 @@ export function alignCommand(argv: string[]): string {
     const show = (xs: number[]) => (xs.length ? xs.join('+') : '-');
     const lines = bad.map(
       (b) =>
-        `  arabic ${show(b.arabic)} ↔ source ${show(b.source)}${b.arabic.length && b.source.length ? ' (lengths far apart)' : ' (no partner)'}`,
+        `  arabic ${show(b.arabic)} ↔ source ${show(b.source)}${b.arabic.length && b.source.length ? ' (lengths far apart)' : kept.has(nameOf(b)) ? ` (explained: ${reasonOf(b)})` : ' (no partner)'}`,
     );
     return [
       `${work.slug} chapter ${number}: ${arabic.length} Arabic paragraphs, ${to - from + 1} source paragraphs, ${beads.length} matches${values.save ? ', saved' : ''}.`,
       bad.length
         ? `${bad.length} to look at:\n${lines.slice(0, 20).join('\n')}${lines.length > 20 ? `\n  … and ${lines.length - 20} more` : ''}`
         : 'No gaps.',
+      lost.length
+        ? `Reasons ${values.save ? 'not kept' : 'that --save will not keep'}; record them again if they still apply:\n${lost.map((a) => `  ${gapName(a)}: ${a.reason}`).join('\n')}`
+        : '',
       shorter
         ? 'Warning: the source is much shorter than the chapter. It may be a contents page, or a chapter needs --from and --to.'
         : '',
