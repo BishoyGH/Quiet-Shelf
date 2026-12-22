@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها»."
     },

@@ -28,8 +28,25 @@
       "position": 1,
       "title": "ملكة البستوني",
       "note": null,
-      "bodyHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "bodyHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d68-8d92-73c7-9698-101d2c09f3f5",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29d69-f7b9-7082-bce0-30111badc05a",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29d6d-cb1e-724f-a484-778829df9030",
+      "chapter": 1,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -57,7 +74,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -65,7 +82,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -73,7 +90,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -81,7 +98,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -89,15 +106,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «فكّر سان جيرمان قليلًا."
+      "version": 4,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «فكّر سان جيرمان قليلًا."
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -105,7 +122,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
+      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
       "name": "metadata",
       "version": 1,
       "result": "warn",

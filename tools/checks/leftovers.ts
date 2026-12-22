@@ -119,7 +119,7 @@ function unmatched(body: string, open: string, close: string): boolean {
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 3,
+  version: 4,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -148,11 +148,17 @@ export const leftovers: Check = {
           });
     }
 
-    const text = body.replace(/\\\*/g, '').replace(/^\s*(?:\*\s*){3,}$/gm, '');
+    // Three or more asterisks standing alone are a break, or a pause inside a line: * * *
+    const pause = /(?<=^|\s)\*(?:[ \t]*\*){2,}(?=\\?\s|\\?$)/gm;
+    const text = body.replace(/\\\*/g, '\\').replace(pause, '');
     const flat = text.replace(/\*\*\*|\*\*|__/g, (m) => (m === '***' ? '**' : m));
     if ((flat.match(/\*\*/g) ?? []).length % 2) fail('Unmatched ** (bold).');
     if ((text.replace(/\*\*/g, '').match(/\*/g) ?? []).length % 2) fail('Unmatched * (italic).');
-    const bare = body.replace(/\[\^[^\]\n]+\]:?/g, '').replace(/\[[^\][\n]*\]/g, '');
+    const bare = body
+      .replace(/\[\^[^\]\n]+\]:?/g, '')
+      .replace(/\[[^\][\n]*\]/g, '')
+      // An editor's note around a poem opens at the start of a paragraph and closes at the end of a later one.
+      .replace(/(?<=^\s*|\n\s*\n)\[(?!\^)[^\][]*\](?=\s*$|\s*\n\s*\n)/g, '');
     if (/[[\]]/.test(bare)) fail('An unmatched [ or ] (broken link or footnote).');
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);

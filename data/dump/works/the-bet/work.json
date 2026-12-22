@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "fd342b648216cd9e3f19c877393174b7f7434c88202d7a6003ab9fc4bc60857a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «غدًا في الثانية عشرة أستردّ حريتي وحقي في معاشرة الناس، لكن"
     },

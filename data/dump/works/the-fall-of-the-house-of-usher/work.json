@@ -93,7 +93,7 @@
       "chapter": 1,
       "chapterHash": "95b7a88d0e99468318244e575ca084a116854f6744a59f1cd43a2f2b1b4d398e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Son c».\nfail: Latin sentence left in: «ur est un luth suspendu».\nfail: Latin sentence left in: «t qu'on le touche il r».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لكن البطل الصالح إثلريد، إذ دخل الآن من الباب، اشتد غضبه ود"
     },

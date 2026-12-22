@@ -90,7 +90,7 @@
       "chapter": 1,
       "chapterHash": "66a435eac4b6e68ed8ad83824c7fb1763d48cb6e06669f87f7defe3bcf73f365",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لا، لم أستطع أن أفهم شيئًا من الرق. وهنا السيد فيليبس يستسل\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «راندولف كارتر»، بدا أنه يقول، «لقد أرسلك الأقدمون، تجلياتي \nwarn: A quotation opens again over 7 paragraphs, or a » is missing in it: «أيها السادة»، تابع، «لن أطلب منكم أن تصدقوا هذه الأمور حتى \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «بطريقة غير مباشرة»، تابع، «حصل كارتر على نسخة جيدة من الرق \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «حمقى! ماذا يثبت هذا؟ إن كان هذا حقًّا المفتاح الذي كان لابن"
     },

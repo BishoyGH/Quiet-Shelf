@@ -181,7 +181,7 @@
       "chapter": 1,
       "chapterHash": "ac8fe070ac6c52424efd57ebf9a423808a50b40234e60d131843a134c79c0380",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «على الشاطئ تتكسّر أمواج الغيوم، والشمسان التوأمان تغيبان ور"
     },
@@ -237,7 +237,7 @@
       "chapter": 2,
       "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Ne raillons pas les fous; leur folie dur».\nfail: Latin sentence left in: «tre.... Voil».\nfail: Latin sentence left in: «toute la diff».\nwarn: Doubled word «وايزوت وايزوت».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيدة س. هاملتون تشستر، من حديقة تشستر، مدينة نيويورك. زار\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيد وايلد،» كرّر، «أتعرف ماذا فعل بعد ظهر اليوم؟ نزل إلى \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «فانس،» قرأ بصوت عالٍ، «أوسغود أوزوالد فانس.» وعند سماع اسمه"
     },
@@ -293,7 +293,7 @@
       "chapter": 3,
       "chapterHash": "597b5b2b39f69a127a71ecc5980374c8c7f71dded6837f340050f4718fb4c4a1",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «J’avais bien l’honneur, madame».\nwarn: Doubled word «وانتظرنا وانتظرنا».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أليك، ما لم يكن عندك خيط لا أعرف شيئًا عنه، فلن تستطيع أن ت"
     },
@@ -349,7 +349,7 @@
       "chapter": 4,
       "chapterHash": "b49f8f4de613255b44545ee71f4fd9d654616b81f7801c58648a696f306a03e4",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -405,7 +405,7 @@
       "chapter": 5,
       "chapterHash": "b88a1d0b1ea4ce5f6a2e39fb5f78b45edf88f3fcfb303ee449696551f16bdc72",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «وانتظرت وانتظرت»."
     },
@@ -461,7 +461,7 @@
       "chapter": 6,
       "chapterHash": "c72bae22823d72815ecdbea8eff9ea5101993c663e8b84a9901cb0bcefa7e9ae",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Mais je croy que je».\nfail: Latin sentence left in: «Suis descendu on puiz».\nfail: Latin sentence left in: «breux onquel disoit».\nfail: Latin sentence left in: «Heraclytus estre Veret».\nfail: Latin sentence left in: «grand veneur».\nfail: Latin sentence left in: «Chasseur, chasseur, chassez encore».\nfail: Latin sentence left in: «Quittez Rosette et Jeanneton».\nfail: Latin sentence left in: «Tonton, tonton, tontaine, tonton».\nfail: Latin sentence left in: «Ou, pour, rabattre, d».\nfail: Latin sentence left in: «s l’aurore».\nfail: Latin sentence left in: «Que les Amours soient de planton».\nfail: Latin sentence left in: «Tonton, tontaine, tonton».\nfail: Latin sentence left in: «faites courtoisie».\nfail: Latin sentence left in: «Jardiner un oiseau».\nfail: Latin sentence left in: «au vif».\nfail: Latin sentence left in: «tre un hagard n’est pas si facile».\nfail: Latin sentence left in: «hagard au bloc».\nfail: Latin sentence left in: «Essimer abaisser».\nfail: Latin sentence left in: «a lui donnera des reins».\nfail: Latin sentence left in: «la fili».\nfail: Latin sentence left in: «au bloc».\nfail: Latin sentence left in: «faire courtoisie».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ثلاثةٌ هي عجيبةٌ فوقي، وأربعةٌ لا أعرفها:"
     },
@@ -517,7 +517,7 @@
       "chapter": 7,
       "chapterHash": "e8580e794bb0d30ea09fc8a166b685fa34fd064e8bf358162f19ed1c608326db",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «هي هي»."
     },
@@ -573,7 +573,7 @@
       "chapter": 8,
       "chapterHash": "e55a9e9294f820c7d092a8e5b7fced47060e88b58cb86ec3ea757818ff6b51d1",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Ferme tes yeux».\nfail: Latin sentence left in: «Croise tes bras sur ton sein».\nfail: Latin sentence left in: «Et de ton c».\nfail: Latin sentence left in: «ur endormi».\nfail: Latin sentence left in: «jamais tout dessein».\nfail: Latin sentence left in: «Je chante la nature».\nfail: Latin sentence left in: «toiles du soir, les larmes du matin».\nfail: Latin sentence left in: «Les couchers de soleil».\nfail: Latin sentence left in: «l’horizon lointain».\nfail: Latin sentence left in: «Le ciel qui parle au c».\nfail: Latin sentence left in: «ur d’existence future»."
     },
@@ -629,7 +629,7 @@
       "chapter": 9,
       "chapterHash": "93b7c8e96c5f2fcf82f3de201ff934a17cb566c895d97e9f3400c36ddb27644e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «bon soir».\nfail: Latin sentence left in: «C’est toi Georges».\nfail: Latin sentence left in: «mon vieux».\nfail: Latin sentence left in: «Tiens, c’est toi».\nfail: Latin sentence left in: «vive le coup du P».\nfail: Latin sentence left in: «re Fran».\nfail: Latin sentence left in: «Aux armes».\nfail: Latin sentence left in: «Formez vos bataillons».\nfail: Latin sentence left in: «Marchons! Marchons».\nfail: Latin sentence left in: «encore toi mon vieux».\nfail: Latin sentence left in: «c’est moi».\nfail: Latin sentence left in: «Perdus! perdus».\nwarn: Doubled word «لقمة لقمة».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «عزيزي جاك،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ترى، قبل الحصار كانت عندي رسالة تعريف إلى «نموذج» هنا، مصرف"
     },
@@ -685,7 +685,7 @@
       "chapter": 10,
       "chapterHash": "1fac36ec9823d0192b05da6f6ce468da0c55f704c20098b36d82d336930fa6c9",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Et tout les jours pass».\nfail: Latin sentence left in: «s dans la tristesse».\nfail: Latin sentence left in: «Nous sont compt».\nfail: Latin sentence left in: «s comme des jours heureux».\nfail: Latin sentence left in: «plus ou moins».\nfail: Latin sentence left in: «comme pensionnaires».\nfail: Latin sentence left in: «mon Dieu».\nfail: Latin sentence left in: «famille Americaine».\nfail: Latin sentence left in: «Veux tu».\nfail: Latin sentence left in: «veux tu! Oh! le vilain, oh! le vilain».\nfail: Latin sentence left in: «Mais, madame».\nfail: Latin sentence left in: «il n’a pas l’air tr».\nfail: Latin sentence left in: «s f».\nfail: Latin sentence left in: «pension serieux».\nfail: Latin sentence left in: «pension de famille».\nfail: Latin sentence left in: «at home».\nfail: Latin sentence left in: «The pension more serious».\nfail: Latin sentence left in: «il n’en existe pas».\nfail: Latin sentence left in: «demain Valentine».\nfail: Latin sentence left in: «un peu sans g».\nfail: Latin sentence left in: «Ma foi».\nfail: Latin sentence left in: «On ferme! on ferme».\nfail: Latin sentence left in: «On ferme! on ferme».\nfail: Latin sentence left in: «je ne sais pas».\nfail: Latin sentence left in: «en connaisseur».\nfail: Latin sentence left in: «Bonjour, madame! bonjour, monsieur».\nfail: Latin sentence left in: «Dieu! qu’il est beau».\nfail: Latin sentence left in: «ma foi ils ont bien l’air».\nwarn: Doubled word «اثنين اثنين»."
     },
@@ -741,7 +741,7 @@
       "chapter": 11,
       "chapterHash": "ddd662f3ac64d5f1c9d6f29f70f063b934895b93c6c5b61b0f6818c386478b5f",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Chapeau! Chapeau».\nfail: Latin sentence left in: «Et moi».\nfail: Latin sentence left in: «demain beau jeune homme».\nfail: Latin sentence left in: «l’Enfant Prodigue».\nfail: Latin sentence left in: «petits verres».\nfail: Latin sentence left in: «cherchons la femme».\nfail: Latin sentence left in: «Nom de Dieu».\nfail: Latin sentence left in: «Dieu de Dieu de».\nwarn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وأخرى وأخرى»."
     },

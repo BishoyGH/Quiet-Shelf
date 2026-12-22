@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "5b0aa3e0feee5bd0e822172f988b292ab10476c1834e294fc6e97e8be413b6e5",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Efficiunt daemones, ut quae non sunt, si»."
     },

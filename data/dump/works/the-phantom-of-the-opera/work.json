@@ -140,7 +140,7 @@
       "position": 14,
       "title": "الفصل الثالث عشر: قيثارة أبولو",
       "note": null,
-      "bodyHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "bodyHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "draftSession": null
     },
     {
@@ -294,6 +294,11 @@
       "id": "01a29d39-fadb-74c5-95cd-35d96f2a4cc2",
       "chapter": 18,
       "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29d68-88c1-75e9-98e4-4208a2d018f4",
+      "chapter": 14,
+      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
     }
   ],
   "images": [],
@@ -355,7 +360,7 @@
       "chapter": 1,
       "chapterHash": "3f02289f0ae6e6d63678f8e075b17f156e27faaccc5fcaa26423fbffa379d467",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «سيدي:"
     },
@@ -411,7 +416,7 @@
       "chapter": 2,
       "chapterHash": "6514bc52e0a0e59447c8176694608d170e4adcb70eb9d36bbbbe580361c3d66d",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أفسدت حادثة مؤسفة الحفلة الصغيرة التي أقامها السيدان ديبيين"
     },
@@ -467,7 +472,7 @@
       "chapter": 3,
       "chapterHash": "95524b064dc8daf15320de43644750e159a23acb496e75a38f6a7e33f1dc7065",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -523,7 +528,7 @@
       "chapter": 4,
       "chapterHash": "9c2371877d1b7fca0e2af1a8171fdd93414c6d4d3fd12704544e0df95b1d77b5",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 22 paragraphs, or a » is missing in it: «بدا السيدان ديبيين وبوليني يزدادان اهتياجًا، وبدا أن لديهما"
     },
@@ -579,7 +584,7 @@
       "chapter": 5,
       "chapterHash": "7f967277711e78ffd004334265d27f581d7a42104b250bd5936f98711e0eb4ae",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it: «سيدي المدير العزيز:\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «سيدي المدير العزيز:\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «سيدينا:"
     },
@@ -635,7 +640,7 @@
       "chapter": 6,
       "chapterHash": "a477cbb9d7e4567a1545b575d4e8e9f35611984ac4bff14b0e96951551dff37c",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في نهاية العرض يعطيني دائمًا فرنكين، وأحيانًا خمسة، وأحيانً"
     },
@@ -691,7 +696,7 @@
       "chapter": 7,
       "chapterHash": "51ca30db9902a4c64c1cf3c2841849b30cc4dc43449aef5880468acebe39f41a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سيدي:"
     },
@@ -747,7 +752,7 @@
       "chapter": 8,
       "chapterHash": "38a06b286173d2684f694660833a382582ba2fa00a3358f4c632f48422043256",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -803,7 +808,7 @@
       "chapter": 9,
       "chapterHash": "4b234ac20c1acef717cf4d4800ca39db7e24be49f530de148a455d285512af26",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 9 paragraphs, or a » is missing in it: «سيدَيّ المديرين العزيزين:\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يا رفيق لعبي الصغير العزيز:"
     },
@@ -859,7 +864,7 @@
       "chapter": 10,
       "chapterHash": "9c5419515762da0ae2888c0032c8ad936deedf1d7b940bd585bc79126fa8c3d9",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «عزيزي:"
     },
@@ -915,7 +920,7 @@
       "chapter": 11,
       "chapterHash": "65ae1d43f19e3b8acf3c25f6b4f395e0113c251afb52417f15faea0429cd9116",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -971,7 +976,7 @@
       "chapter": 12,
       "chapterHash": "2e717eb221462f139f535755bd17a130f1b522241f0039378b9e8cbe9b98a0d4",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1027,7 +1032,7 @@
       "chapter": 13,
       "chapterHash": "cd039904c0789e4e20e066defbcd8ad2cb8e63d1c1046d8f6b198f6d0e5778ff",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «عصبية عصبية»."
     },
@@ -1049,7 +1054,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1057,7 +1062,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -1065,7 +1070,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -1073,7 +1078,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -1081,15 +1086,15 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "leftovers",
-      "version": 3,
-      "result": "fail",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لم أكن أحلم يا عزيزي، كنتُ خارج غرفتي دون أن أعرف كيف. أنت \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لكنني علمتُ أن كل ذلك موجود وأنه ليس في تلك البحيرة ال\nwarn: A quotation opens again over 7 paragraphs, or a » is missing in it: «الرعب!» قالت. «هذا هو الأمر المروع فيه. إنه يملؤني رعبًا وم\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لو عشتُ مئة سنة لظللتُ أسمع صيحة الحزن والغضب فوق الإن\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ثم فحّ عليّ. \"آه، أخيفك، أليس كذلك؟... أظن ذلك!... ربما تظن\nfail: Unmatched \" quotation mark."
+      "version": 4,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لم أكن أحلم يا عزيزي، كنتُ خارج غرفتي دون أن أعرف كيف. أنت \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لكنني علمتُ أن كل ذلك موجود وأنه ليس في تلك البحيرة ال\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «الرعب!» قالت. «هذا هو الأمر المروع فيه. إنه يملؤني رعبًا وم\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لو عشتُ مئة سنة لظللتُ أسمع صيحة الحزن والغضب فوق الإن\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ثم فحّ عليّ. \"آه، أخيفك، أليس كذلك؟... أظن ذلك!... ربما تظن"
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -1097,7 +1102,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "5f91fa025190728defed17a56465d9e21a3a06a0785137b695fc5002f295e52d",
+      "chapterHash": "ea4188b41403a1b9882b248d064328df1677e65095094f84ef2e45f9024dd5a1",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1139,7 +1144,7 @@
       "chapter": 15,
       "chapterHash": "269cf0ce42c8717f6f02b69f3dc717cffcc74b45023795d2409c817567f3b92e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1195,7 +1200,7 @@
       "chapter": 16,
       "chapterHash": "d4800a1346cf82fbef217d31be43ff5cf930212ecc165e1a929ad95c2aadcde1",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1251,7 +1256,7 @@
       "chapter": 17,
       "chapterHash": "459dfa7fee7ad1e689ebc12bc5ee8a6b6b3258fcdc7882b24ad4f35717899471",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1307,7 +1312,7 @@
       "chapter": 18,
       "chapterHash": "869fe189d116a921ec9e7c194851570391251ed07dca0002c4ff60e90b551153",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it: «سيدتي:"
     },
@@ -1363,7 +1368,7 @@
       "chapter": 19,
       "chapterHash": "73d2974ea4154c374664d2236e9ac66c91db22136de2bfdd8c3f5e22c0f228d0",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1419,7 +1424,7 @@
       "chapter": 20,
       "chapterHash": "ed9237598df6801a4c878ec6a366176c168bc8ac643f4956fe0b31f0a9fa8c82",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1475,7 +1480,7 @@
       "chapter": 21,
       "chapterHash": "2a2dfa4e1da07ea081cd4485cef075427c6c105e32a533cf05fc37609bd9387e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «والأبواب والأبواب»."
     },
@@ -1531,7 +1536,7 @@
       "chapter": 22,
       "chapterHash": "c20251502c3a2f1a33c2ae8c2190c37f93b5875ca7bffc6271a5a02dcbc75ce4",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1587,7 +1592,7 @@
       "chapter": 23,
       "chapterHash": "b0307bfa3a2b408a6ae0e3140e5f6347c0e63c454a938fb682ed73c2453b9784",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1643,7 +1648,7 @@
       "chapter": 24,
       "chapterHash": "7034b98e42a0919a2f1a0163ee08ef3f4cc1a82780e1098d9f2a850af35a601e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1699,7 +1704,7 @@
       "chapter": 25,
       "chapterHash": "f1baf6efe62c8ec8fa5ca01532dfc6cdc0db31af9cd78e2b3113f2393d199f2d",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1755,7 +1760,7 @@
       "chapter": 26,
       "chapterHash": "3ffd9d61a1ba3b90f534fda97a5db6b6c7b554c816b876b58f24f836074049fe",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -1811,7 +1816,7 @@
       "chapter": 27,
       "chapterHash": "31569456c1b3cc3fe49c9064d0d6e4aa80dfec994fc272aecfdd0e182d469d22",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: Doubled word «درجة درجة».\nwarn: Doubled word «وندر وندر»."
     },
@@ -1867,7 +1872,7 @@
       "chapter": 28,
       "chapterHash": "826e85f1a4d16a4d86c74238797a7e9d21ef4aa2f19c893989fa63eba4f68d7e",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أقول لك إنني قبّلتها هكذا، على جبينها... ولم تسحب جبينها عن"
     },
@@ -1923,7 +1928,7 @@
       "chapter": 29,
       "chapterHash": "6a4a185e3b32671ce5c1613b4b8a0550911d1fd6174df64426ac53eb8e95c453",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },

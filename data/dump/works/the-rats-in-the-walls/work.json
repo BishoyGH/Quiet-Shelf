@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «DIV . . . OPS . . . MAGNA. MAT».\nfail: Latin sentence left in: «P. GETAE. PROP . . . TEMP . . . DONA».\nfail: Latin sentence left in: «L. PRAEC . . . VS . . . PONTIFI . . . AT».\nfail: Latin sentence left in: «Sblood, thou stinkard, I'll learn ye how».\nfail: Latin sentence left in: «s ad aodaun . . . agus bas dunach ort! D».\nfail: Latin sentence left in: «s dholas ort, agus leat-sa! . . . Ungl .»."
     },

@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "7cdc990effc954271dd331ff8c3a4d911f4e019a9a834b483fdedbf3fe285e4a",
       "name": "leftovers",
-      "version": 3,
+      "version": 4,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Unaussprechlichen Kulten»."
     },
