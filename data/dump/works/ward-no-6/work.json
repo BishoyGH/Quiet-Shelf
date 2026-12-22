@@ -74,6 +74,14 @@
     {
       "chapter": 1,
       "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "name": "completeness",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
       "name": "dialect",
       "version": 1,
       "result": "warn",
@@ -90,6 +98,14 @@
     {
       "chapter": 1,
       "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "name": "glossary",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
       "name": "leftovers",
       "version": 1,
       "result": "warn",
@@ -100,6 +116,14 @@
       "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
       "name": "length",
       "version": 1,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "3b90e568a070e2ae9f5be0b296c63b3ecda06d5211f69150e321b5bd5b49893c",
+      "name": "length",
+      "version": 2,
       "result": "warn",
       "details": "warn: No usable alignment or source text: the length ratio was not measured."
     },
