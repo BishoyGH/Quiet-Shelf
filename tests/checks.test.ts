@@ -205,6 +205,7 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
     expect(results(leftovers, `«أولا\n\n${aside}\n\nثانيا»`)).toEqual(['fail']);
     expect(results(leftovers, `«أولا»\n\n${aside}\n\nثانيا`)).toEqual([]);
   }
+  expect(results(leftovers, '<figure>\n<figcaption>قال:\n«أ\n«ب»</figcaption>\n</figure>')).toEqual(['warn']);
   expect(results(leftovers, '«أولا[*]\n\n[* اسم مكان.]\n\n«ثانيا»')).toEqual(['warn']);
   expect(results(leftovers, '«أولا\n\n[\\* اسم «مكان.]\n\n«ثانيا»')).toEqual(['fail']);
   expect(results(leftovers, 'نص [^2] بلا هامش')).toEqual(['fail']);
