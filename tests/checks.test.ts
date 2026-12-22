@@ -210,14 +210,20 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   expect(results(leftovers, '«أولا\n\nثانيا»')).toEqual(['fail']);
   expect(results(leftovers, '«أولا\n\n«ثانيا')).toEqual(['fail', 'warn']);
   expect(results(leftovers, 'قال «نعم»».')).toEqual(['fail']);
-  // An asterisk between spaces is a pause or a break, not emphasis.
-  for (const text of ['دخان * * * ثم صمت * * *', '> بيت\\\n> * * * * *\\\n> بيت', '* * *'])
+  // Three asterisks standing alone are a pause or a break, not emphasis; one or two are stray.
+  for (const text of ['دخان * * * ثم صمت * * *', '> بيت\\\n> * * * * *\\\n> بيت', '* * *', '*نعم \\**'])
     expect(results(leftovers, text)).toEqual([]);
-  for (const text of ['قال *نعم', 'قال *نعم *', 'قال **نعم', 'ثم * * * قال *نعم'])
+  for (const text of ['قال *نعم', 'قال **نعم', 'ثم * * * قال *نعم', 'ذهب * إلى', 'ذهب ** إلى'])
     expect(results(leftovers, text)).toEqual(['fail']);
   // A bracket may close in a later paragraph.
   expect(results(leftovers, '[وتتابع القصيدة:\n\n> بيت]')).toEqual([]);
-  for (const text of ['[وتتابع:\n\nبيت', 'بيت]\n\n[ثم', 'نص [^1 آخر\n\nثم]'])
+  for (const text of [
+    '[وتتابع:\n\nبيت',
+    'بيت]\n\n[ثم',
+    'قال [نعم.\n\nوعاد كلمة] إلى',
+    '[نعم.\n\nوعاد] إلى',
+    'نص [^1 آخر\n\nثم]',
+  ])
     expect(results(leftovers, text)).toContain('fail');
   // A figure or a note that interrupts a quotation is read on its own.
   const figure = '<figure>\n<img src="/a.webp" alt="رسم «أ»">\n</figure>';

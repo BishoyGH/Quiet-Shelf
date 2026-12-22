@@ -148,14 +148,18 @@ export const leftovers: Check = {
           });
     }
 
-    // An asterisk with space on both sides is never emphasis in Markdown: * * * is a break, or a pause inside a line.
-    const text = body.replace(/\\\*/g, '').replace(/(?<=^|\s)\*+(?=\\?\s|\\?$)/gm, '');
+    // Three or more asterisks standing alone are a break, or a pause inside a line: * * *
+    const pause = /(?<=^|\s)\*(?:[ \t]*\*){2,}(?=\\?\s|\\?$)/gm;
+    const text = body.replace(/\\\*/g, '\\').replace(pause, '');
     const flat = text.replace(/\*\*\*|\*\*|__/g, (m) => (m === '***' ? '**' : m));
     if ((flat.match(/\*\*/g) ?? []).length % 2) fail('Unmatched ** (bold).');
     if ((text.replace(/\*\*/g, '').match(/\*/g) ?? []).length % 2) fail('Unmatched * (italic).');
-    const bare = body.replace(/\[\^[^\]\n]+\]:?/g, '').replace(/\[[^\][\n]*\]/g, '');
-    // A bracket may close in a later paragraph (an editor's note around a poem), but a footnote mark may not.
-    if (/\[\^/.test(bare) || unmatched(bare, '[', ']')) fail('An unmatched [ or ] (broken link or footnote).');
+    const bare = body
+      .replace(/\[\^[^\]\n]+\]:?/g, '')
+      .replace(/\[[^\][\n]*\]/g, '')
+      // An editor's note around a poem opens at the start of a paragraph and closes at the end of a later one.
+      .replace(/(?<=^\s*|\n\s*\n)\[(?!\^)[^\][]*\](?=\s*$|\s*\n\s*\n)/g, '');
+    if (/[[\]]/.test(bare)) fail('An unmatched [ or ] (broken link or footnote).');
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
