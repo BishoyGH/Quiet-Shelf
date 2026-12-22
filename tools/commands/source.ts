@@ -142,7 +142,7 @@ function settleGap(
   return `Recorded: ${joined}. ${next}`;
 }
 
-// qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save]
+// qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save [--fresh]]
 // qs align <slug> <n> [--role] --source <paragraph> | --arabic <paragraph>, --reason <text> | --with <paragraph>
 export function alignCommand(argv: string[]): string {
   const { values, positionals } = parseArgs({
@@ -154,6 +154,7 @@ export function alignCommand(argv: string[]): string {
       from: text,
       to: text,
       save: { type: 'boolean' },
+      fresh: { type: 'boolean' },
       dir: text,
       source: text,
       arabic: text,
@@ -168,7 +169,6 @@ export function alignCommand(argv: string[]): string {
     throw new Error('Use: qs align <slug> <chapter> [--from N --to N] [--save]');
   const role = values.role ?? 'original';
   const file = join(values.dir ?? SOURCES, slug ?? '', `${role}.txt`);
-  // One transaction: a parallel run must not work from the rows as they were before this one.
   const run = (db: Db): string => {
     const { work, row } = findSource(db, slug, role);
     const chapter = db
@@ -184,8 +184,8 @@ export function alignCommand(argv: string[]): string {
     );
     const saved = db.select().from(alignments).where(ofChapter).all();
     if ([values.source, values.arabic, values.reason, values.with].some((v) => v !== undefined)) {
-      if (values.save || values.from !== undefined || values.to !== undefined)
-        throw new Error('Settle a gap on its own, without --save, --from or --to.');
+      if (values.save || values.fresh || values.from !== undefined || values.to !== undefined)
+        throw new Error('Settle a gap on its own, without --save, --fresh, --from or --to.');
       return settleGap(db, saved, values, { chapterHash: chapter.bodyHash, sourceHash: row.textHash });
     }
     if (!existsSync(file)) throw new Error(`Fetch the source first: qs source fetch ${work.slug} --role ${role}`);
@@ -198,25 +198,48 @@ export function alignCommand(argv: string[]): string {
     if (!Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to < from || to > all.length)
       throw new Error(`--from and --to must be paragraph numbers from 1 to ${all.length}.`);
     const arabic = toParagraphs(chapter.body);
-    const beads = align(arabic, all.slice(from - 1, to)).map((b) => ({
+    let beads = align(arabic, all.slice(from - 1, to)).map((b) => ({
       ...b,
       source: b.source.map((x) => x + from - 1),
     }));
-    const bad = gaps(beads);
-    // A reason stays with its paragraph only while the text on that side is the same: otherwise the
-    // number may now mean another paragraph. A join by hand depends on both sides and is always redone.
     const judged = saved.filter(isJudged);
+    // Decisions made by hand stay while the text they are about is the same: otherwise a number may now mean
+    // another paragraph. A join is about both sides, and has to be made of whole new matches.
+    const joins = new Map<(typeof beads)[number], string | null>();
+    for (const a of values.fresh ? [] : judged) {
+      if (isGap(a) || a.chapterHash !== chapter.bodyHash || a.sourceHash !== row.textHash) continue;
+      const inside = beads.filter(
+        (b) =>
+          b.arabic.some((x) => a.arabicParagraphs.includes(x)) || b.source.some((x) => a.sourceParagraphs.includes(x)),
+      );
+      const covers = (parts: number[], whole: number[]) => String(parts.sort((x, y) => x - y)) === String(whole);
+      if (
+        !covers(
+          inside.flatMap((b) => b.arabic),
+          a.arabicParagraphs,
+        ) ||
+        !covers(
+          inside.flatMap((b) => b.source),
+          a.sourceParagraphs,
+        )
+      )
+        continue;
+      const joined = { arabic: a.arabicParagraphs, source: a.sourceParagraphs, cost: 0 };
+      joins.set(joined, a.reason);
+      beads = beads.flatMap((b) => (b === inside[0] ? [joined] : inside.includes(b) ? [] : [b]));
+    }
+    const bad = gaps(beads);
     const reasons = new Map(
-      judged
+      (values.fresh ? [] : judged)
         .filter(isGap)
         .filter((a) => (a.sourceParagraphs.length ? a.sourceHash === row.textHash : a.chapterHash === chapter.bodyHash))
         .map((a) => [gapName(a), a.reason]),
     );
     const nameOf = (b: (typeof beads)[number]) => gapName({ arabicParagraphs: b.arabic, sourceParagraphs: b.source });
     const reasonOf = (b: (typeof beads)[number]) =>
-      b.arabic.length && b.source.length ? null : (reasons.get(nameOf(b)) ?? AUTO_REASON);
-    const kept = new Set(beads.filter((b) => (reasonOf(b) ?? AUTO_REASON) !== AUTO_REASON).map(nameOf));
-    const lost = judged.filter((a) => !isGap(a) || !kept.has(gapName(a)));
+      b.arabic.length && b.source.length ? (joins.get(b) ?? null) : (reasons.get(nameOf(b)) ?? AUTO_REASON);
+    const kept = new Set(beads.filter((b) => isJudged({ reason: reasonOf(b) })).map(nameOf));
+    const lost = judged.filter((a) => !kept.has(gapName(a)));
     const next = beads.map((b) => ({
       chapterHash: chapter.bodyHash,
       sourceHash: row.textHash as string,
@@ -259,5 +282,8 @@ export function alignCommand(argv: string[]): string {
       .filter(Boolean)
       .join('\n');
   };
-  return withDb(values.db, (db) => db.$client.transaction(() => run(db)).immediate());
+  // A change reads and writes in one transaction: a parallel run must not work from the rows as they were
+  // before this one. Only looking takes no lock.
+  const changes = values.save || values.source !== undefined || values.arabic !== undefined;
+  return withDb(values.db, (db) => (changes ? db.$client.transaction(() => run(db)).immediate() : run(db)));
 }

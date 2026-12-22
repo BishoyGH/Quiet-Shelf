@@ -28,6 +28,7 @@ test('the comparison pairs Arabic paragraphs with source paragraphs and lists th
     body,
     type: 'text/plain',
   }));
+  process.env.CLAUDE_CODE_SESSION_ID ??= 'test-session'; // CI has none
   alignCommand(['the-cats-of-ulthar', '1', '--save', '--db', dbPath, '--dir', dir]);
   const again = openDb(dbPath);
   const c = compare(again, 'the-cats-of-ulthar', 1, dir);

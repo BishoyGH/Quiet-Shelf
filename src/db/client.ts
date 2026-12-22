@@ -11,6 +11,7 @@ const statements = new WeakMap<Database, Statement[]>();
 export function openDb(path: string) {
   const sqlite = new Database(path, { create: true, strict: true });
   sqlite.run('PRAGMA foreign_keys = ON');
+  sqlite.run('PRAGMA busy_timeout = 5000'); // wait for another `qs` that is writing
   // Drizzle never finalizes what it prepares, and Windows keeps the file locked until
   // every statement is finalized, so keep hold of them.
   const open: Statement[] = [];

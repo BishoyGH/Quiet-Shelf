@@ -505,7 +505,17 @@ test('a paragraph that the aligner left alone can be joined to its real partner'
   const found = withDb((db) => completeness.run(contextsFor(db, WORK, { sourcesDir: dir, links: new Map() })[0]));
   expect(found).toEqual([]);
   expect(start('A', review)).toContain('original 61: LOST.');
-  expect(align('X', '--save')).toContain('source 61 joined by hand'); // listed as not kept
+  // Saving again keeps the join, unless told to forget it or the text changed.
+  const edits = () => withDb((db) => db.select().from(s.alignmentEdits).all().length);
+  const before = edits();
+  expect(align('X', '--save')).not.toContain('not kept');
+  expect(edits()).toBe(before);
+  expect(align('X', '--fresh')).toContain('--save will not keep');
+  expect(align('X', '--save', '--fresh')).toContain('source 61 joined by hand');
+  expect(edits()).toBe(before + 1);
+  align('X', '--source', '61', '--with', '60');
+  put('X', edited);
+  expect(align('X', '--save')).toContain('not kept');
 });
 
 test('a change to one alignment cancels the length results of the whole work', async () => {
