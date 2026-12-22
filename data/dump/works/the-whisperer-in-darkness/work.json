@@ -134,7 +134,7 @@
       "chapter": 1,
       "chapterHash": "f56a6a314bb43a3050a6c09f228f6b3d3df525bf4cf9faa5b8eefc631e61d09d",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -190,7 +190,7 @@
       "chapter": 2,
       "chapterHash": "f20a63daa7c2edac22ac525b96bf96f72ae361d8bd39d61a64bb7471fa7f9d8c",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -246,7 +246,7 @@
       "chapter": 3,
       "chapterHash": "ba746361972ce83c7793e2422a700bbc3109c62dc62d0dac3d096133260f16ba",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -302,7 +302,7 @@
       "chapter": 4,
       "chapterHash": "836df55316e6d3e7f0dca4de22a9f4153ff223e4534a78b80515284f65dac671",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -358,7 +358,7 @@
       "chapter": 5,
       "chapterHash": "e9d94ab44462d67dced5e54598d681d6c979432942c5ee96ca33614d3021bfc2",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -414,7 +414,7 @@
       "chapter": 6,
       "chapterHash": "3227d4a81bf25bb59318602612ffb80640226d52764d06ea282f33299fed86b7",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -470,7 +470,7 @@
       "chapter": 7,
       "chapterHash": "13526a6048fc391f7774307d05ea60e27e83560d6867e96f1029b256f47d5a14",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -526,7 +526,7 @@
       "chapter": 8,
       "chapterHash": "c5d97bf7e37f050778ddadabc663070a7921977cb54e81132bc78eb1cb8c50da",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },

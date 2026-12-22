@@ -87,7 +87,7 @@
       "chapter": 1,
       "chapterHash": "b4d8d8f4925977eb3f956006b77fad5514f02479454a969fcf8e420086ce375a",
       "name": "glossary",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },

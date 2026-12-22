@@ -38,5 +38,21 @@
     "check": "dialect",
     "value": "بتدخل",
     "reason": "Verbal noun after بـ, not a verb."
+  },
+  {
+    "id": "01a29d5a-d457-7569-8254-4f2fb7e5401a",
+    "work": "jekyll-and-hyde",
+    "chapter": 2,
+    "check": "glossary",
+    "value": "الخادم",
+    "reason": "The source has 'the servant', not the footman Bradshaw"
+  },
+  {
+    "id": "01a29d5a-d6f3-7089-83ef-478404a71939",
+    "work": "jekyll-and-hyde",
+    "chapter": 5,
+    "check": "glossary",
+    "value": "الخادم",
+    "reason": "The source has 'the servant', not the footman Bradshaw"
   }
 ]
