@@ -32,9 +32,11 @@ const PER_WORK = [
   ['authors', s.workAuthors, ['position']],
   ['genres', s.workGenres, ['position']],
   ['chapters', s.chapters, ['number']],
+  ['edits', s.chapterEdits, ['id']],
   ['images', s.images, ['file']],
   ['sources', s.sources, ['id']],
   ['alignments', s.alignments, ['id']],
+  ['alignmentEdits', s.alignmentEdits, ['id']],
   ['checks', s.checks, ['chapter', 'name', 'version', 'chapterHash']],
   ['reviews', s.reviews, ['id']],
   ['bibleQuotes', s.bibleQuotes, ['id']],
@@ -81,7 +83,10 @@ export function render(db: Db, { verify = true } = {}): Map<string, string> {
     }
     const reviews = new Set(own.reviews!.map((r) => r.id));
     const out: Row = { ...work };
-    for (const [name, list] of Object.entries(own)) out[name] = list.map((r) => without(r, 'work', 'body'));
+    // Left out when empty: most works have none.
+    for (const [name, list] of Object.entries(own))
+      if ((name !== 'edits' && name !== 'alignmentEdits') || list.length)
+        out[name] = list.map((r) => without(r, 'work', 'body'));
     out.findings = findings.filter((f) => reviews.has(f.review));
     files.set(`works/${slug}/work.json`, json(out));
   }

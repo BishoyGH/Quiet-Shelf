@@ -1,4 +1,5 @@
 // Downloads a source text and cleans it into paragraphs separated by one blank line.
+import { readFileSync } from 'node:fs';
 import { normalise } from '../db/hash';
 
 export type Fetcher = (url: string) => Promise<{ body: string; type: string }>;
@@ -30,7 +31,9 @@ export const fetchUrl: Fetcher = async (url) => {
   if (!res?.ok) throw new Error(`${url} answered ${res?.status}.`);
   const type = res.headers.get('content-type') ?? '';
   if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(url))
-    throw new Error(`${url} is a PDF. Save its text by hand into data/sources/ instead.`);
+    throw new Error(
+      `${url} is a PDF. Save its text by hand into data/sources/<slug>/<role>.txt, then run \`qs source record <slug>\`.`,
+    );
   return { body: decodeBody(new Uint8Array(await res.arrayBuffer()), type), type };
 };
 
@@ -71,6 +74,9 @@ export function htmlToText(html: string): string {
     .replace(/<[^>]+>/g, '');
   return decodeEntities(text);
 }
+
+// A stored source text. Windows PowerShell 5.1 starts a UTF-8 file with a byte order mark, which is not text.
+export const readSource = (file: string) => normalise(readFileSync(file, 'utf8')).replace(/^\uFEFF/, '');
 
 // Paragraphs: blank-line separated, lines inside one joined, whitespace collapsed.
 export function toParagraphs(text: string): string[] {

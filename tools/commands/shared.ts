@@ -1,11 +1,22 @@
 import { existsSync, readFileSync } from 'node:fs';
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import { closeDb, type Db, openDb } from '../../src/db/client';
-import { works } from '../../src/db/schema';
+import { checks, works } from '../../src/db/schema';
 import { normalise } from '../db/hash';
 import { DB } from '../db/paths';
 
 export const dbOption = { db: { type: 'string', default: DB } } as const;
+
+// Claude Code gives every process it runs the ID of its session (P5.1 in TASKS.md).
+export const currentSession = () => process.env.CLAUDE_CODE_SESSION_ID?.trim() || undefined;
+
+export function requireSession(given: string | undefined): string {
+  const own = currentSession();
+  if (own && given && own !== given) throw new Error(`This is session ${own}; --session says ${given}. Leave it out.`);
+  const session = own ?? given?.trim();
+  if (!session) throw new Error('CLAUDE_CODE_SESSION_ID is not set. Pass --session <id>.');
+  return session;
+}
 
 export function withDb<T>(path: string, run: (db: Db) => T): T {
   if (!existsSync(path)) throw new Error(`No database at ${path}. Run \`bun run db:reset\` first.`);
@@ -22,6 +33,23 @@ export function requireWork(db: Db, slug: string | undefined) {
   const work = db.select().from(works).where(eq(works.slug, slug)).get();
   if (!work) throw new Error(`No work "${slug}".`);
   return work;
+}
+
+// Forgets check results that depended on something other than the chapter's body, such as the source.
+export function clearChecks(db: Db, work: string, chapter?: number) {
+  const of = eq(checks.work, work);
+  db.delete(checks)
+    .where(chapter === undefined ? of : and(of, eq(checks.chapter, chapter)))
+    .run();
+}
+
+// After a change to one chapter's alignment. Its length ratio moves the median of the work, which every chapter
+// is compared with, so the length results of the other chapters go too.
+export function clearAlignmentChecks(db: Db, work: string, chapter: number) {
+  clearChecks(db, work, chapter);
+  db.delete(checks)
+    .where(and(eq(checks.work, work), eq(checks.name, 'length')))
+    .run();
 }
 
 // Text that went through the wrong encoding: replacement characters, Arabic turned into

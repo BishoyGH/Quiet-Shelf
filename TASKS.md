@@ -15,9 +15,10 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.1** Remove the Egyptian dialogue still present in nine works. It is plain text editing and needs no new tooling.
-2. **P1.1** Switch to Bun.
-3. **P0** Owner decisions, at any time. Only launch waits for them.
+1. **P5.4** Project skills for review and verification. The pilot (P6.2) waits for them.
+2. **P6.3** Catalogue-wide scripted fixes.
+3. **P5.3** Status and audit.
+4. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
 
@@ -158,10 +159,12 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | `authors`, `works`, `work_authors` | Metadata now in `site.ts`, including each credited author, kind, year, blurb, cover colour and fixed `added_at` |
 | `genres`, `work_genres`, `shelves` | The fixed genre list and the shelf rules |
 | `chapters` | Order, title, reader note, body, body hash, drafting session |
+| `chapter_edits` | Each change to a chapter's text, title or note, with its session |
 | `images` | File, alt text, caption, source |
 | `glossary` | English, original-language form, Arabic, notes, optional work |
 | `sources` | `original` or `relay`, language, URL, edition, rights note, text hash |
 | `alignments` | Paragraph matches between a chapter hash and a source hash, with reasons for gaps |
+| `alignment_edits` | Each change to a chapter's alignment, with its session and time |
 | `checks` | Result per chapter hash, check name and check version |
 | `reviews` | Stage (review, verify, audit), session, model, source hash, text hash before and after, coverage, scores, verdict |
 | `findings` | As described under Review |
@@ -266,9 +269,9 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | Check (P4.3) | Fails when |
 |---|---|
 | dialect | A word that is never MSA appears outside the allow-list: ده، دلوقتي، إزاي، إزيك، عايز، عاوز، كده، بتاع، أوي، علشان، عشان، مش، بقى، فين، اللي، بلاش، شوية، انتي, or a هـ/بـ prefix on a present verb. Words that can also be MSA (كمان، حاجة، يعني، دي، إيه، أمال، زي، خد، ماشي) only warn. |
-| completeness | A source paragraph is unmatched with no reason, or the Arabic paragraph count differs from the original by more than 5% |
-| length | A chapter's Arabic/source length ratio is more than 30% from the work's median |
-| glossary | A name in the source lacks its glossary form, or a known variant appears |
+| completeness | A source paragraph is unmatched with no reason, or the saved alignment is older than the text or the source. Splits and merges that put the paragraph counts more than 5% apart only warn |
+| length | A chapter's Arabic/source length ratio is more than 30% from the work's median, not counting unmatched paragraphs with a reason |
+| glossary | A name in the source (not counting unmatched paragraphs with a reason) lacks its glossary form, or a known variant appears |
 | leftovers | Untranslated Latin or Cyrillic sentences, doubled words, broken Markdown, unmatched quotation marks or footnotes |
 | bible | A recorded verse is not in the chapter word for word |
 | metadata | A required field is missing, a source link is dead, or an image lacks alt text |
@@ -279,9 +282,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Needs: nothing
   - Done when: the method is written here.
   - Method (checked 2026-12-21): a process run by Claude Code (Bash, PowerShell, so `bun run qs ...`) reads the session ID from the environment variable `CLAUDE_CODE_SESSION_ID`. It is a UUID and equals the name of the session's transcript file in `~/.claude/projects/<project>/<id>.jsonl`. `qs review` and `qs verify` read it themselves; no session states it. If the variable is missing (a different client), the command refuses and asks for `--session <id>`. A subagent gets the same ID as the session that spawned it, so the commands cannot tell them apart: review and verification must be run in separate top-level sessions, never in subagents of the drafting or reviewing session.
-- [ ] **P5.2 Review commands.** `qs review start|finding|finish` and `qs verify start|finding|finish`. They enforce coverage, choose the verification sample, hide session A's findings until the sample is done, and refuse a repeated session.
+- [x] **P5.2 Review commands.** `qs review start|finding|finish` and `qs verify start|finding|finish`. They enforce coverage, choose the verification sample, hide session A's findings until the sample is done, and refuse a repeated session.
   - Needs: P4.3, P5.1
   - Done when: tests cover each rule under Approval, including losing approval after a one-word edit or a source change.
+  - Result (2026-12-22): `tools/commands/review.ts`, with the state calculated in `tools/review/state.ts` (`stateOf`, for P5.3 and P5.5). `qs verify sample` was added: it records that the sample was compared, and only then shows the earlier findings. `chapter_edits` keeps every session that changed a chapter's text, title or note, and none of them can review or verify it. A new source text or alignment clears the check results. `qs source record` takes a source saved by hand (a PDF). A session can hold one record per chapter, so a chapter that failed verification needs a new reviewer and a new verifier. A check that only warns does not block, so a chapter that was never aligned can be approved; P6.3 aligns first. Once aligned, a chapter must be aligned again after each edit. `qs align --source N` (or `--arabic N`) settles a gap by hand: `--reason` says why the paragraph has no partner, `--with` joins it to its real partner. `alignment_edits` records who changed an alignment and when: both stages are shown its range and the decisions made by hand, a later change needs a new review, and its session cannot verify the chapter. A verifier can withdraw its own critical or major finding only by rejecting it with a reason.
 - [ ] **P5.3 Status and audit.** `qs status` shows the state of each work and batch. `qs audit` picks 5 random published works.
   - Needs: P5.2
   - Done when: the tables under [Revision backlog](#revision-backlog) are generated by `qs status` and removed from this file. The batch tasks stay.

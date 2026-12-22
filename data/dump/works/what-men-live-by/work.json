@@ -57,7 +57,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -73,7 +73,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
+      "name": "completeness",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "dialect",
       "version": 1,
       "result": "pass",
@@ -89,7 +97,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
+      "name": "glossary",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: No aligned source text: names in the source were not checked."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "leftovers",
       "version": 1,
       "result": "fail",
@@ -105,7 +121,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "31f5f68a259f1239905f5bf31e4962f0c25226fb9ad0c8927eb4b2920f4aee91",
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
+      "name": "length",
+      "version": 2,
+      "result": "warn",
+      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
       "name": "metadata",
       "version": 1,
       "result": "warn",

@@ -2,6 +2,19 @@
 // idea): paragraphs are in the same order, and a translation's length follows its source's.
 // The reason `qs align --save` writes for a gap: it counts as no reason.
 export const AUTO_REASON = 'No match found by length; a reviewer decides.';
+type Match = { arabicParagraphs: number[]; sourceParagraphs: number[]; reason: string | null };
+// A paragraph with no partner on the other side.
+export const isGap = (a: Omit<Match, 'reason'>) => !a.arabicParagraphs.length || !a.sourceParagraphs.length;
+// A row that a session decided by hand: a gap with a reason, or a join.
+export const isJudged = (a: Pick<Match, 'reason'>) => !!a.reason?.trim() && a.reason !== AUTO_REASON;
+export const isExplained = (a: Match) => isGap(a) && isJudged(a);
+
+// The source that a chapter is judged by: the original, unless only the relay is aligned.
+export function alignedSource<S extends { id: string; role: string }>(sources: S[], rows: { sourceId: string }[]) {
+  const original = sources.find((s) => s.role === 'original');
+  return rows.some((a) => a.sourceId === original?.id) ? original : sources.find((s) => s.id === rows[0]?.sourceId);
+}
+
 export type Bead = { arabic: number[]; source: number[]; cost: number };
 
 const len = (p: string) => [...p].length;

@@ -4,7 +4,7 @@ import { and, eq } from 'drizzle-orm';
 import { GENRES, WORK_KINDS, type WorkKind } from '../../src/data/site';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { assertArabic, assertReadable, dbOption, requireWork, withDb } from './shared';
+import { assertArabic, assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
 
 // Option name → column, all required by `add`.
 const FIELDS = {
@@ -138,6 +138,7 @@ export function work(argv: string[]): string {
           .set({ url, language, ...stale, ...details })
           .where(same)
           .run();
+        if (old.url !== url) clearChecks(db, slug);
       }
     }
   };

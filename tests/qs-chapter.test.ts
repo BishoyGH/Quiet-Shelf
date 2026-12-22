@@ -40,6 +40,14 @@ test('an empty title or position is refused', () => {
   expect(get()).toBe('نص جديد\n');
 });
 
+test('a change needs a session, which cannot be given wrongly', () => {
+  expect(box.qs(put, body, '').err).toContain('--session');
+  expect(box.qs([...put, '--session', 'other'], body).err).toContain('Leave it out');
+  expect(get()).toBe('نص جديد\n');
+  expect(box.qs([...put, '--session', 'other'], body, '').code).toBe(0);
+  expect(box.qs(put, body, '').code).toBe(0); // nothing changes
+});
+
 test('a new chapter needs a title', () => {
   expect(box.qs(['chapter', 'put', 'the-cats-of-ulthar', '2'], body).err).toContain('--title');
 });

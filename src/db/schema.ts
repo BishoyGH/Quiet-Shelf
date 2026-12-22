@@ -176,6 +176,13 @@ const chapterColumns = () => ({ work: text('work').notNull(), chapter: integer('
 const toChapter = (t: { work: AnySQLiteColumn; chapter: AnySQLiteColumn }) =>
   foreignKey({ columns: [t.work, t.chapter], foreignColumns: [chapters.work, chapters.number] });
 
+// Every change to a chapter's text, title or note: a session that made one cannot review or verify it.
+export const chapterEdits = sqliteTable(
+  'chapter_edits',
+  { id: id(), ...chapterColumns(), session: text('session').notNull() },
+  (t) => [toChapter(t)],
+);
+
 export const alignments = sqliteTable(
   'alignments',
   {
@@ -188,7 +195,7 @@ export const alignments = sqliteTable(
     sourceHash: text('source_hash').notNull(),
     arabicParagraphs: text('arabic_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
     sourceParagraphs: text('source_paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
-    reason: text('reason'),
+    reason: text('reason'), // why a paragraph has no partner, or that it was joined to one by hand
   },
   (t) => [
     toChapter(t),
@@ -200,6 +207,22 @@ export const alignments = sqliteTable(
       sql`(json_array_length(${t.arabicParagraphs}) > 0 and json_array_length(${t.sourceParagraphs}) > 0) or length(trim(coalesce(${t.reason}, ''))) > 0`,
     ),
   ],
+);
+
+// Every change to a chapter's alignment (a new range, a gap explained or joined by hand). The sessions that
+// judged the chapter before it did not see it, and the session that made it cannot verify the chapter.
+export const alignmentEdits = sqliteTable(
+  'alignment_edits',
+  {
+    id: id(),
+    ...chapterColumns(),
+    sourceId: text('source_id')
+      .notNull()
+      .references(() => sources.id),
+    session: text('session').notNull(),
+    at: text('at').notNull(),
+  },
+  (t) => [toChapter(t)],
 );
 
 export const checks = sqliteTable(
@@ -229,12 +252,16 @@ export const reviews = sqliteTable(
     session: text('session').notNull(),
     model: text('model').notNull(),
     sourceHash: text('source_hash').notNull(),
+    // Of the title, the reader note and the body together (contentHash in tools/review/state.ts).
     textHashBefore: text('text_hash_before').notNull(),
     textHashAfter: text('text_hash_after'), // null until the session finishes
     coverage: real('coverage'),
     scores: text('scores', { mode: 'json' }).$type<Record<string, number>>(),
     verdict: text('verdict', { enum: VERDICTS }),
     startedAt: text('started_at').notNull(),
+    finishedAt: text('finished_at'),
+    sample: text('sample', { mode: 'json' }).$type<number[]>(), // verify: the paragraphs the tool picked
+    sampleDoneAt: text('sample_done_at'), // null: the earlier findings are still hidden from this session
   },
   (t) => [
     toChapter(t),

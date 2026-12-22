@@ -1,20 +1,26 @@
+import { isExplained } from '../source/align';
+import { toParagraphs } from '../source/fetch';
 import { currentAlignment } from './completeness';
-import { letters, paragraphs } from './text';
+import { letters } from './text';
 import type { Check, Context } from './types';
 
 const ratioOf = (ctx: Context, number: number): number | null => {
-  const { rows, stale } = currentAlignment(ctx, number);
+  const { rows, stale, text } = currentAlignment(ctx, number);
   const body = ctx.chapters.find((c) => c.number === number);
-  if (!rows.length || stale || !ctx.sourceText || !body) return null;
-  const used = [...new Set(rows.flatMap((a) => a.sourceParagraphs))];
-  const source = used.reduce((n, p) => n + letters(ctx.sourceText?.[p - 1] ?? ''), 0);
-  const arabic = paragraphs(body.body).reduce((n, p) => n + letters(p), 0);
+  if (!rows.length || stale || !text || !body) return null;
+  // A paragraph whose lack of a partner was explained says nothing about the translation's length.
+  const used = [...new Set(rows.filter((a) => !isExplained(a)).flatMap((a) => a.sourceParagraphs))];
+  const skipped = new Set(rows.filter(isExplained).flatMap((a) => a.arabicParagraphs));
+  const source = used.reduce((n, p) => n + letters(text[p - 1] ?? ''), 0);
+  const arabic = toParagraphs(body.body)
+    .filter((_, i) => !skipped.has(i + 1))
+    .reduce((n, p) => n + letters(p), 0);
   return source ? arabic / source : null;
 };
 
 export const length: Check = {
   name: 'length',
-  version: 1,
+  version: 2,
   run(ctx) {
     const mine = ratioOf(ctx, ctx.chapter.number);
     if (mine === null)

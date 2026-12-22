@@ -34,8 +34,8 @@ export type Context = {
     sourceParagraphs: number[];
     reason: string | null;
   }[];
-  // The text of the original source (or of the relay) by paragraph, when it was fetched and still matches its hash.
-  sourceText: string[] | null;
+  // The text of each source by paragraph, by source ID, when it was fetched and still matches its hash.
+  sourceTexts: Record<string, string[]>;
   glossary: { english: string; originalForm: string | null; arabic: string; notes: string | null }[];
   bibleQuotes: { reference: string; text: string }[];
   allow: (check: string, value: string) => boolean; // accepted exceptions, with their reasons in the table
