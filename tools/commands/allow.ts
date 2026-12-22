@@ -2,18 +2,15 @@
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { allowlist, sources } from '../../src/db/schema';
-import { contextsFor, runOne } from '../checks/run';
+import { allowlist } from '../../src/db/schema';
+import { contextsFor, fetchLinker, type Linker, linkStatuses, runOne } from '../checks/run';
 import { assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
 const text = { type: 'string' } as const;
 
 // What the checks report now and an exception could accept, with the exact value it needs.
-function open(db: Db, work: string, dir: string) {
-  // Links are not tried here, so each one counts as dead: a dead link can be accepted too.
-  const urls = db.select({ url: sources.url }).from(sources).where(eq(sources.work, work)).all();
-  const links = new Map(urls.map((s) => [s.url, 'dead' as const]));
+function open(db: Db, work: string, dir: string, links: Awaited<ReturnType<typeof linkStatuses>> = new Map()) {
   return contextsFor(db, work, { sourcesDir: dir, links }).flatMap((ctx) =>
     runOne(ctx).checks.flatMap((c) =>
       c.findings.flatMap((f) =>
@@ -23,7 +20,7 @@ function open(db: Db, work: string, dir: string) {
   );
 }
 
-export function allow(argv: string[]): string {
+export async function allow(argv: string[], linker: Linker = fetchLinker): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -44,7 +41,7 @@ export function allow(argv: string[]): string {
         .from(allowlist)
         .all()
         .filter((a) => (a.work === null || a.work === work) && (a.chapter === null || here(a.chapter)));
-      const left = open(db, work, dir).filter((f) => here(f.chapter) && f.check !== 'metadata');
+      const left = open(db, work, dir).filter((f) => here(f.chapter));
       return [
         accepted.length ? 'Accepted:' : 'Nothing is accepted yet.',
         ...accepted.map(
@@ -59,14 +56,16 @@ export function allow(argv: string[]): string {
     if (!values.check || !values.value || !values.reason)
       throw new Error('Use: qs allow add <slug> --check <name> --value <exact text> --reason <why> [--chapter N]');
     const { check } = values;
-    const value = assertReadable(values.value, 'value');
+    const { value } = values; // compared with what the check reports, so a damaged one is refused below
+    // Only a link that is dead now can be accepted. `list` tries none, so it does not show them.
+    const links = await linkStatuses(check === 'metadata' ? [value] : [], linker);
     const reason = assertReadable(values.reason, 'reason').trim();
     return withDb(values.db, (db) => {
       const work = requireWork(db, slug).slug;
       return db.$client
         .transaction(() => {
           // An exception that matches nothing is a typing mistake, and would do nothing without a word.
-          if (!open(db, work, dir).some((f) => f.check === check && f.value === value && here(f.chapter)))
+          if (!open(db, work, dir, links).some((f) => f.check === check && f.value === value && here(f.chapter)))
             throw new Error(
               `The ${check} check does not report exactly «${value}» there. \`qs allow list ${work}\` shows what can be accepted.`,
             );

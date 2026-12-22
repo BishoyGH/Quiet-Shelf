@@ -1,6 +1,7 @@
 import { afterAll, expect, test } from 'bun:test';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { allow } from '../tools/commands/allow';
 import { addCats, sandbox } from './helpers/qs';
 
 const { dir, qs, remove } = sandbox();
@@ -52,6 +53,17 @@ test('a new exception cancels the stored results of its check only', async () =>
   const before = stored();
   qs(['allow', 'add', WORK, '--check', 'leftovers', '--value', latin, '--reason', 'Latin.', '--chapter', '2']);
   expect(before.filter((r) => !stored().includes(r))).toEqual(['2 leftovers']);
+});
+
+test('a source link can be accepted only when it is dead', async () => {
+  const url = 'https://example.org/cats';
+  const add = (status: 'ok' | 'dead') =>
+    allow(
+      ['add', WORK, '--check', 'metadata', '--value', url, '--reason', 'Gone.', '--db', join(dir, 'test.sqlite')],
+      async () => status,
+    );
+  await expect(add('ok')).rejects.toThrow('does not report exactly');
+  expect(await add('dead')).toContain('Accepted');
 });
 
 test('chapter show and source show number the paragraphs', () => {
