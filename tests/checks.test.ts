@@ -51,6 +51,7 @@ test('dialect: colloquial words fail, ambiguous ones warn, MSA passes, the allow
   expect(results(dialect, 'نظر بتفكّر، وانتهى الأمر بتدخّل الجار، وبتطلّع.')).toEqual(['warn', 'warn', 'warn']); // بـ and a verbal noun
   expect(results(dialect, 'نظر بِتَفَكُّرٍ وَبتدخّل')).toEqual(['warn', 'warn']);
   expect(results(dialect, 'إنت بتعرف وبتفهم وبتتكلّم')).toEqual(['fail', 'fail', 'fail']);
+  expect(results(dialect, 'إنت بِتْفَكَّر')).toEqual(['fail']);
   expect(results(dialect, 'قال «مش»', { allow: (c, v) => c === 'dialect' && v === 'مش' })).toEqual([]);
 });
 
@@ -189,6 +190,7 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   expect(results(leftovers, '«قال لي:\n«اذهب» فذهبت»')).toEqual([]);
   expect(results(leftovers, '«قال لي:\n\n«اذهب» فذهبت»')).toEqual(['warn']);
   expect(results(leftovers, '«قال لي:\n«اذهب»\n\n«فذهبت»»')).toEqual(['warn']);
+  expect(results(leftovers, '«أولا؟\n«ثانيا؟»\n\n«نعم».\n\n«لا».\n\n«ربما»».')).toEqual(['fail', 'warn']);
   expect(results(leftovers, '«أولا\n\nثانيا»')).toEqual(['fail']);
   expect(results(leftovers, '«أولا\n\n«ثانيا')).toEqual(['fail', 'warn']);
   expect(results(leftovers, 'قال «نعم»».')).toEqual(['fail']);

@@ -46,6 +46,7 @@ function quotes(body: string): { bad?: string; runs: { start: string; count: num
   const runs: { start: string; count: number }[] = [];
   let depths = new Map([[0, false]]);
   let run: (typeof runs)[number] | undefined;
+  let carried = false;
   for (const [i, p] of paras.entries()) {
     for (const line of p.split('\n')) {
       for (const [at, c] of [...line.trim()].entries()) {
@@ -73,8 +74,10 @@ function quotes(body: string): { bad?: string; runs: { start: string; count: num
     } else {
       if (again && !run) runs.push({ start: p, count: 1 });
       run = undefined;
-      // The reading in which the quotation is still open stays possible only if the next paragraph can go on with it.
-      depths = new Map([...(goesOn ? depths : []), [0, false]]);
+      // The reading in which the quotation is still open stays possible for one paragraph, if that can go on with it.
+      // Longer, and it would take in a stray » far away.
+      carried = goesOn && !carried && depths.size > 1;
+      depths = new Map([...(carried ? depths : []), [0, false]]);
     }
   }
   return { runs };
