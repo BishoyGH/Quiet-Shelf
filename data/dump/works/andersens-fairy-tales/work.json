@@ -231,7 +231,7 @@
       "chapter": 1,
       "chapterHash": "afcd717f4efb734b0874f213f4a156e8746f1ae23d4f2174de2653b857bf8905",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -287,9 +287,9 @@
       "chapter": 2,
       "chapterHash": "1eb52d8b9aae2d67040fb3d1ea1b66d6036ddae4fa705c3ef73ddf287648e7c8",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Ach! du lieber Augustin».\nfail: Latin sentence left in: «Alles ist weg, weg, weg».\nfail: Latin sentence left in: «Ach! du lieber Augustin».\nfail: Latin sentence left in: «Alles ist weg, weg, weg».\nfail: Latin sentence left in: «Ach! du lieber Augustin».\nfail: Latin sentence left in: «Alles ist weg, weg, weg»."
+      "version": 5,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -343,7 +343,7 @@
       "chapter": 3,
       "chapterHash": "bab686988f33bb64e2d63fcc22a3f71a04c01caa34c946c4a959cf39bfd84a8d",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -399,9 +399,9 @@
       "chapter": 4,
       "chapterHash": "dfa8fd4d3ec1fc9ca41e923fb87d8d9fe3c0daee1227b4eb40cb0b9a70f39e4e",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «mihi secus videtur».\nfail: Latin sentence left in: «locus docendi».\nfail: Latin sentence left in: «sine dubio».\nfail: Latin sentence left in: «Excellenza, miserabili».\nfail: Latin sentence left in: «Miserabili, miserabili, excellenza».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ليتني كنت غنيًّا! هكذا كانت أمنيتي، نعم، هكذا، حين لم يكن ط\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فأجاب الببغاء: «أوه! كانت تلك طيورًا همجية. لم تكن لها تربية"
+      "version": 5,
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ليتني كنت غنيًّا! هكذا كانت أمنيتي، نعم، هكذا، حين لم يكن ط\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فأجاب الببغاء: «أوه! كانت تلك طيورًا همجية. لم تكن لها تربية"
     },
     {
       "chapter": 4,
@@ -455,7 +455,7 @@
       "chapter": 5,
       "chapterHash": "cbef2cbbe4585f6aed9620b8421326f64924bf5678c0c436e4f8b6243dee900b",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -511,7 +511,7 @@
       "chapter": 6,
       "chapterHash": "1854da9d3d9f7728f27799fe173816c79f44f8b524ce5b927de84040194b6104",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «الطويل الطويل».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يتدلى فوق دربٍ ضيق في الجبل قصرٌ إقطاعي قديم. تنمو دائمة ال\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «في المملكة التي نحن فيها الآن تعيش أميرة ذكية ذكاءً خارقًا؛"
     },
@@ -567,7 +567,7 @@
       "chapter": 7,
       "chapterHash": "f39a5f7bf94b5497e5b8bfa9c5fd7d0df8ea9e7039282ad2cc78d03d89b15bf1",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -623,9 +623,9 @@
       "chapter": 8,
       "chapterHash": "347d04a14c7d644101864af499e640fdb5af2c874bdf95c4fb1f9c2a9e203385",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Asperula odorata».\nwarn: Doubled word «وكبرت وكبرت».\nwarn: Doubled word «أحفاد أحفاد».\nwarn: A quotation opens again over 14 paragraphs, or a » is missing in it: فقال العجوز: «سمّاها اليونان والرومان حورية الشجر؛ لكن هذا ل"
+      "version": 5,
+      "result": "warn",
+      "details": "warn: Doubled word «وكبرت وكبرت».\nwarn: Doubled word «أحفاد أحفاد».\nwarn: A quotation opens again over 14 paragraphs, or a » is missing in it: فقال العجوز: «سمّاها اليونان والرومان حورية الشجر؛ لكن هذا ل"
     },
     {
       "chapter": 8,
@@ -679,7 +679,7 @@
       "chapter": 9,
       "chapterHash": "168855d94c88e13bd815f4693bd3bb55b9f9b242c2fd9cf7069a9955515b98c7",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «المظلم المظلم»."
     },
@@ -735,7 +735,7 @@
       "chapter": 10,
       "chapterHash": "f8c1d94d3de1f78dad31075c6d9d7f5910e956e5418ddbee2dce7fde97713b92",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: وقال جندي القصدير: «لا أطيق ذلك! لقد ذرفت دموعًا من القصدير!"
     },
@@ -791,7 +791,7 @@
       "chapter": 11,
       "chapterHash": "f271e0146fde669bee736d6e1bfff768cb40a81aadc30542acb5e83d554e8350",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -847,7 +847,7 @@
       "chapter": 12,
       "chapterHash": "239507b7207225597659ef8627138dc671bbca7ff5e28889239f44debcb34ac7",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -903,7 +903,7 @@
       "chapter": 13,
       "chapterHash": "e66e30d829fe75c238ddccfd220d009d45f369da6f69db10a84dd5b0893fc828",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -959,7 +959,7 @@
       "chapter": 14,
       "chapterHash": "48b84bba039773d681ccdaaef629c7acff3611c8cfbdd626436fa8977addfeba",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -1015,7 +1015,7 @@
       "chapter": 15,
       "chapterHash": "4acb600f34c63923fad74ef543a03b6519ab8d99bfc79aa928e8d120f084e174",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -1071,7 +1071,7 @@
       "chapter": 16,
       "chapterHash": "0ec700edfab7f64bac48da88ebed52dccbc6c0230405bcfbd4bfd5f75c4eb08b",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -1127,7 +1127,7 @@
       "chapter": 17,
       "chapterHash": "1d8222ae8742a9dc9ee112ecbaa7626d3b0fa21ed6f115df08945e3fd85dd442",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -1183,7 +1183,7 @@
       "chapter": 18,
       "chapterHash": "3592da652db5624a5059de73b3f8f5f8a7351d3f5f3613ad5e39b92f6cd6e395",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },

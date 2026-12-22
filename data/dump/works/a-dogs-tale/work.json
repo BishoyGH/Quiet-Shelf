@@ -82,7 +82,7 @@
       "chapter": 1,
       "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «وتجادلوا وتجادلوا»."
     },

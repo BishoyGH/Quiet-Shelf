@@ -117,9 +117,34 @@ function unmatched(body: string, open: string, close: string): boolean {
   return depth !== 0;
 }
 
+const LATIN = String.raw`[\p{Script=Latin}][\p{Script=Latin}\p{M}'’-]*`;
+const PHRASE = new RegExp(
+  String.raw`(?<![\p{Script=Latin}\p{M}])${LATIN}(?:(?:(?!\n\s*\n)[\s,.;:!?…])+${LATIN})+`,
+  'gu',
+);
+
+// Two or more Latin words in a row are a sentence that was not translated, unless its Arabic is beside it: the
+// original is often kept with a translation. A single word is a name or a term. Lines of verse are one phrase.
+function foreignPhrases(body: string): string[] {
+  const text = body.replace(/^[ \t]*(?:>[ \t]*)+/gm, '').replace(/\]\([^)\n]*\)|<[^<>]*>|https?:\/\/\S+/g, ' ');
+  const out: string[] = [];
+  for (const m of text.matchAll(PHRASE)) {
+    const before = text.slice(0, m.index);
+    const after = text.slice(m.index + m[0].length);
+    const translated =
+      /^[^\p{L}\p{N}()[\]]{0,12}(?:\([^()]*\p{Script=Arabic}|\[[^[\]]*\p{Script=Arabic})/u.test(after) || // phrase (ترجمة)
+      /^[^\p{L}\p{N}\n]{0,4}(?:،\s*أي\s|\s*أي\s*«)/u.test(after) || // phrase، أي ترجمة or phrase أي «ترجمة»
+      (m[0].split(/\s+/).length <= 4 && // a longer one is more likely an aside that was not translated
+        /\p{Script=Arabic}[^\p{L}\p{N}\n]{0,6}\([^\p{L}\p{N}\n]{0,3}$/u.test(before) &&
+        /^[^\p{L}\p{N}(]{0,6}\)/u.test(after)); // ترجمة (phrase)
+    if (!translated) out.push(m[0].replace(/\s+/g, ' '));
+  }
+  return out;
+}
+
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 4,
+  version: 5,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -128,12 +153,8 @@ export const leftovers: Check = {
     const cyr = body.match(/[\u0400-\u04FF]+(?:\s+[\u0400-\u04FF]+)*/g) ?? [];
     for (const c of cyr) if (!allow('leftovers', c)) fail(`Cyrillic text left in: «${c.slice(0, 40)}».`, c);
 
-    // Two or more Latin words in a row are a sentence that was not translated. A single word is a name or a term.
-    for (const line of body.split('\n')) {
-      const text = line.replace(/\]\([^)]*\)|<[^>]*>|https?:\/\/\S+/g, ' ');
-      const run = text.match(/\b[A-Za-z][A-Za-z'’-]*(?:[\s,.;:!?]+[A-Za-z][A-Za-z'’-]*)+/g) ?? [];
-      for (const r of run) if (!allow('leftovers', r)) fail(`Latin sentence left in: «${r.slice(0, 40)}».`, r);
-    }
+    for (const p of foreignPhrases(body))
+      if (!allow('leftovers', p)) fail(`Latin sentence left in: «${p.slice(0, 40)}».`, p);
 
     const words = arabicWords(body);
     for (let i = 1; i < words.length; i++) {

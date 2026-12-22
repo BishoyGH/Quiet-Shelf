@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it: بدأ: «نحن أخوان: أنا، إيفان إيفانيتش، وأخي نيكولاي إيفانيتش،\nwarn: A quotation opens again over 16 paragraphs, or a » is missing in it: تابع إيفان إيفانيتش بعد أن فكّر نصف دقيقة: «بعد موت زوجته بد"
     },

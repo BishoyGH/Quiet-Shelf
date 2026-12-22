@@ -271,7 +271,7 @@
       "chapter": 1,
       "chapterHash": "2c518216ddf3e984e18e125625245f533a3b31408b5839fa21b18e6eb5b84d08",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -327,7 +327,7 @@
       "chapter": 2,
       "chapterHash": "5f62f0d152e1f1be26b1a056437dd22bd9c398a1aebfe7fed7b40145da6cbb81",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -383,7 +383,7 @@
       "chapter": 3,
       "chapterHash": "b60c84c61b59db5f854a4e102604467c3b1cd312807e82f36bbe96efb327c607",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: جاء فيها: «لقد فقدتُ ابنتي الحبيبة، فبهذه الصفة كنتُ أحبّها."
     },
@@ -439,7 +439,7 @@
       "chapter": 4,
       "chapterHash": "7bc381a8b01af46c063ff51dbee35a29e96d73c81148e9709882a8782638e6c1",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يجب أن أخبرك برؤياي عنك؛ فمن الغريب جدًا أن نحلم نحن الاثنت"
     },
@@ -495,7 +495,7 @@
       "chapter": 5,
       "chapterHash": "e91f66ad92c07bda729940c0323f84aa8a4d0dc9487901002876772bd9866422",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «اثنين اثنين».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لكن أن نموت كما يموت العشّاق — أن نموت معًا، لكي نحيا معًا."
     },
@@ -551,7 +551,7 @@
       "chapter": 6,
       "chapterHash": "df652e89b4bc11338b2fc88a84c9f96d53923ecc1b9bda6315011058718a53cb",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال مبتسمًا: «بالتأكيد يا عزيزتي، يسرّني جدًا أنك تجدينها شب\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «وهكذا يمكنك الآن أن تقرئي بوضوح الاسم المكتوب في الزاوية.\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أنا واثقة أنه كذلك. أعلم كم أنتم طيبون جميعًا؛ لكنني، يا طف"
     },
@@ -607,7 +607,7 @@
       "chapter": 7,
       "chapterHash": "38772fc329eb42c8b45aa62a3e595281d9ff52d500c2e2269935581986673150",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كنتِ محقة تمامًا في أن تسأليني ذلك أو أي شيء. أنتِ لا تعلمي"
     },
@@ -663,7 +663,7 @@
       "chapter": 8,
       "chapterHash": "bf5c0c9e289526ad03240c35df6163a38bc194324d247b13c952f30896715a49",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قالت، ما إن اجتمعنا: «كنتُ خائفة جدًا الليلة الماضية، وأنا و"
     },
@@ -719,7 +719,7 @@
       "chapter": 9,
       "chapterHash": "55112306e958cf4c726ef414792345356b748f62fd774406a3d10b406785e18e",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -775,7 +775,7 @@
       "chapter": 10,
       "chapterHash": "9ec0dbae504ecbab07d6cd933f209742a1799b3ce8337da21416faaf32ff97f7",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -831,7 +831,7 @@
       "chapter": 11,
       "chapterHash": "f24b518bbc67e6574b071c67e29f4aaca26ca3e5fa0e46fc3247222822845f2b",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال أبي: «جرّبني؛ فلستُ مثل هذا المتعصب الذي تظنني."
     },
@@ -887,7 +887,7 @@
       "chapter": 12,
       "chapterHash": "b31d9626cf8568375a8b0f45ec30013708b6659481225a1fe3bb8a91986d113b",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 32 paragraphs, or a » is missing in it: «أميرية! لكن ضيافته ملكية على كل حال. فعنده مصباح علاء الدين"
     },
@@ -943,7 +943,7 @@
       "chapter": 13,
       "chapterHash": "756647d4f2f7e68b6c6b052b7b6026daf79ee9b0d79fa14beb6a1e92ed6f65a9",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 33 paragraphs, or a » is missing in it: «‹إذن سنفقد سيدتي الكونتيسة، لكنني آمل أن يكون ذلك لساعات قل"
     },
@@ -999,7 +999,7 @@
       "chapter": 14,
       "chapterHash": "5abacea30003c627e6375216cd3b4925694469fc63e9d4d94b127d6e96de56fd",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «غير أن بعض المساوئ ظهرت سريعًا. فأولًا، اشتكت ميلاركا من فت\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أقلقها الأموات العائدون يا سيدي؛ فقد تُتُبّع كثير منهم إلى "
     },
@@ -1055,7 +1055,7 @@
       "chapter": 15,
       "chapterHash": "4c1ef20473824c07fe53abe62410aad1e78842fb635c7e8f592b4aafd1ceaa86",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it: «كانت طفلتي الحبيبة تسوء الآن بسرعة. وكان الطبيب الذي يعالجه"
     },
@@ -1111,7 +1111,7 @@
       "chapter": 16,
       "chapterHash": "67f35cbc522143174297f36e8f90da4ca8f49dba6f35275226d9f919d6617840",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -1167,9 +1167,9 @@
       "chapter": 17,
       "chapterHash": "36ad557650506fb425dc9ab0ecaaaf6cc80f938a80e2bc61be8d8e6f42e8713d",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Magia Posthuma».\nfail: Latin sentence left in: «Phlegon de Mirabilibus».\nfail: Latin sentence left in: «Augustinus de cura pro Mortuis».\nfail: Latin sentence left in: «Philosophicae et Christianae Cogitatione».\nwarn: Doubled word «الكثير الكثير».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لدي مذكرات كثيرة وأوراق أخرى كتبها ذلك الرجل الاستثنائي؛ وأ"
+      "version": 5,
+      "result": "warn",
+      "details": "warn: Doubled word «الكثير الكثير».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لدي مذكرات كثيرة وأوراق أخرى كتبها ذلك الرجل الاستثنائي؛ وأ"
     },
     {
       "chapter": 17,

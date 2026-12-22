@@ -28,8 +28,15 @@
       "position": 1,
       "title": "موت إيفان إيليتش",
       "note": null,
-      "bodyHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "bodyHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d7f-28ea-774c-81cd-d53964aea2b1",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,7 +64,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -65,7 +72,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -73,7 +80,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -81,7 +88,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -89,15 +96,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «nix de la famille».\nfail: Latin sentence left in: «faut que la jeunesse se passe».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «de c».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «il faut».\nfail: Latin sentence left in: «la Capoul»."
+      "version": 5,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -105,7 +112,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "625ceceac2e201e35eefc3a95dc932c9714fd32ef34f6d42e45385fc87feba87",
+      "chapterHash": "ff79d750b015b3a4be49a260a8d586942db53f0bf4893f43e02fe339f814e18d",
       "name": "metadata",
       "version": 1,
       "result": "warn",

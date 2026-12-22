@@ -32,8 +32,15 @@
       "position": 1,
       "title": "في جبال الجنون",
       "note": null,
-      "bodyHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "bodyHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d7f-1dc0-76d7-be52-0b3e93731839",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [
@@ -89,7 +96,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -97,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -105,7 +112,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -113,7 +120,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -121,15 +128,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Corona Mundi».\nfail: Latin sentence left in: «li! Tekeli-li».\nfail: Latin sentence left in: «li! Tekeli-li».\nfail: Latin sentence left in: «li! Tekeli-li».\nfail: Latin sentence left in: «li! Tekeli-li».\nfail: Latin sentence left in: «South Station Under».\nfail: Latin sentence left in: «Washington Under».\nfail: Latin sentence left in: «Park Street Under».\nfail: Latin sentence left in: «li! Tekeli-li».\nfail: Latin sentence left in: «li! Tekeli-li».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «طائرة مولتون أُجبرت على الهبوط على الهضبة في السفوح، لكن لا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «صعدت مع كارول فوق أعلى السفوح. لا نجرؤ على تجربة القمم العا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «فاولر يحقق اكتشافًا بالغ الأهمية في شظايا حجر الرمل والحجر \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١٠:١٥ مساءً. اكتشاف مهم. أورندورف وواتكنز، يعملان تحت الأرض\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١١:٣٠ مساءً. انتباه، دايير، بابودي، دوغلاس. أمر في أعلى الأ"
+      "version": 5,
+      "result": "warn",
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «طائرة مولتون أُجبرت على الهبوط على الهضبة في السفوح، لكن لا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «صعدت مع كارول فوق أعلى السفوح. لا نجرؤ على تجربة القمم العا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «فاولر يحقق اكتشافًا بالغ الأهمية في شظايا حجر الرمل والحجر \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١٠:١٥ مساءً. اكتشاف مهم. أورندورف وواتكنز، يعملان تحت الأرض\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١١:٣٠ مساءً. انتباه، دايير، بابودي، دوغلاس. أمر في أعلى الأ"
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -137,7 +144,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "e2281b9104845c903bcaf3935c5a5944262f42b690ed62e1f5cb3085cebd0cfb",
+      "chapterHash": "402207de372a26701349b6e7fea2f6f977e557957990a65f6be40c1dbe374b85",
       "name": "metadata",
       "version": 1,
       "result": "warn",

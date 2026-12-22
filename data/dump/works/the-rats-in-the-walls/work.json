@@ -32,8 +32,15 @@
       "position": 1,
       "title": "الجرذان في الجدران",
       "note": null,
-      "bodyHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "bodyHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d7f-1f6e-7795-ab62-2eac1f53c640",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -76,7 +83,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -84,15 +91,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «DIV . . . OPS . . . MAGNA. MAT».\nfail: Latin sentence left in: «P. GETAE. PROP . . . TEMP . . . DONA».\nfail: Latin sentence left in: «L. PRAEC . . . VS . . . PONTIFI . . . AT».\nfail: Latin sentence left in: «Sblood, thou stinkard, I'll learn ye how».\nfail: Latin sentence left in: «s ad aodaun . . . agus bas dunach ort! D».\nfail: Latin sentence left in: «s dholas ort, agus leat-sa! . . . Ungl .»."
+      "version": 5,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "16c57b5fcb582482489cebbfb2b6fe96f010688a860ba74e880dd297ecbc037b",
+      "chapterHash": "b5d1d4b842b17d4c78a840da25f04a67dd264d22a7c774affbca1656d67ec610",
       "name": "metadata",
       "version": 1,
       "result": "warn",

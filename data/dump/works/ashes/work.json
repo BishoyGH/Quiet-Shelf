@@ -90,7 +90,7 @@
       "chapter": 1,
       "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 14 paragraphs, or a » is missing in it: «قبل نحو أربعة أشهر وجدتُ نفسي بلا عمل. وأعلن فان أليستر عن \nwarn: A quotation opens again over 24 paragraphs, or a » is missing in it: «التفت الأستاذ فان أليستر إلينا وعليه سيماء الرضا المطلق. كا\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «وقف العالم ساكنًا لحظة طويلة رهيبة، ثم جننتُ، جننتُ جنونًا \nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «بعد أن خرج مالكولم عصر اليوم، أرسل الأستاذ في طلبي إلى الور"
     },

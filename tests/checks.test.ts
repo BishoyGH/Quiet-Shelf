@@ -183,6 +183,30 @@ test('glossary: a name in the source needs its Arabic form, and a known variant 
   expect(results(glossary, 'عاش', {})).toEqual(['warn']);
 });
 
+test('leftovers: a foreign phrase needs its Arabic beside it', () => {
+  for (const text of [
+    'قال: «*Nemo me impune lacessit*» (لا يستفزني أحد دون عقاب).',
+    '*Hi non sunt homines* [هؤلاء ليسوا بشرًا].',
+    'كان _le phénix de la famille_، أي عنقاء الأسرة.',
+    'طيّب القلب، _bon enfant_ أي «فتىً طيبًا».',
+    'بأثر رجعي (_ex post facto_).',
+    '> Son cœur est un luth suspendu;\n> Sitôt qu’on le touche il résonne.\n>\n> (قلبه عود معلّق.)',
+  ])
+    expect(results(leftovers, text)).toEqual([]);
+  for (const text of [
+    'ثم قال: He went home to the town. ومضى.',
+    '*Ex nihilo nihil fit*، كما تعلم.',
+    'قال *mon Dieu* (oh) ومضى.',
+    'قال *mon Dieu* ومضى (يا إلهي).',
+    'قال (he went home to the town.',
+    'نهض الرجل (he was very tired and went home).',
+  ])
+    expect(results(leftovers, text)).toContain('fail');
+  const values = (body: string) => leftovers.run(ctx(body)).map((f) => f.value);
+  expect(values('> Ténébreux onquel  \n> disoit été')).toEqual(['Ténébreux onquel disoit été']);
+  expect(values('He went home.\n\nShe slept well.')).toEqual(['He went home', 'She slept well']);
+});
+
 test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatched marks', () => {
   expect(results(leftovers, 'قال «نعم» وذهب (بسرعة) إلى Ulthar.\n\nنص [^1] آخر.\n\n[^1]: هامش.')).toEqual([]);
   expect(results(leftovers, 'He went home to the town.')).toEqual(['fail']);

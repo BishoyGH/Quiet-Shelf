@@ -82,9 +82,9 @@
       "chapter": 1,
       "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «HEL. HELOYM. SOTHER. EMMANVEL. SABOATH. »."
+      "version": 5,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
