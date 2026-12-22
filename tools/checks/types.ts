@@ -1,7 +1,8 @@
 import type { CHECK_RESULTS } from '../../src/db/schema';
 
 export type Result = (typeof CHECK_RESULTS)[number];
-export type Finding = { result: 'warn' | 'fail'; message: string };
+// `value` is what an exception in the allow-list has to match, for a finding that can be accepted.
+export type Finding = { result: 'warn' | 'fail'; message: string; value?: string };
 
 // Everything a check may look at for one chapter. Checks never write.
 export type Context = {

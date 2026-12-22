@@ -100,6 +100,7 @@ export const dialect: Check = {
     return [...seen].map(([word, { kind, count }]) => ({
       result: kind,
       message: `${kind === 'fail' ? 'Colloquial word' : 'Word that may be colloquial'} «${word}» (${count}×).`,
+      value: word,
     }));
   },
 };

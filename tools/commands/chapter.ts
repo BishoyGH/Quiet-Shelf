@@ -1,10 +1,20 @@
-// qs chapter get|put
+// qs chapter get|show|put
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import { chapterEdits, chapters } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { assertReadable, clearChecks, dbOption, readText, requireSession, requireWork, withDb } from './shared';
+import { toParagraphs } from '../source/fetch';
+import {
+  assertReadable,
+  clearChecks,
+  dbOption,
+  numbered,
+  readText,
+  requireSession,
+  requireWork,
+  withDb,
+} from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -12,12 +22,12 @@ export function chapter(argv: string[]): string {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, file: text, title: text, note: text, position: text, session: text },
+    options: { ...dbOption, file: text, title: text, note: text, position: text, session: text, from: text, to: text },
   });
   const [action, slug, n] = positionals;
   const number = Number(n);
-  if ((action !== 'get' && action !== 'put') || !Number.isInteger(number) || number < 1)
-    throw new Error('Use: qs chapter get|put <slug> <number>');
+  if ((action !== 'get' && action !== 'show' && action !== 'put') || !Number.isInteger(number) || number < 1)
+    throw new Error('Use: qs chapter get|show|put <slug> <number>');
   if (values.position !== undefined && !/^[1-9]\d*$/.test(values.position))
     throw new Error('--position must be a whole number from 1.');
   const position = values.position === undefined ? undefined : Number(values.position);
@@ -32,9 +42,9 @@ export function chapter(argv: string[]): string {
     const work = requireWork(db, slug);
     const here = and(eq(chapters.work, work.slug), eq(chapters.number, number));
     const old = db.select().from(chapters).where(here).get();
-    if (action === 'get') {
+    if (action !== 'put') {
       if (!old) throw new Error(`${work.slug} has no chapter ${number}.`);
-      return old.body;
+      return action === 'get' ? old.body : numbered(toParagraphs(old.body), values);
     }
     const changed =
       !old ||

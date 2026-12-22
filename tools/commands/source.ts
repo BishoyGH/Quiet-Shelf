@@ -1,4 +1,4 @@
-// qs source fetch|record|status, qs align
+// qs source fetch|record|status|show, qs align
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -13,6 +13,8 @@ import {
   clearAlignmentChecks,
   clearChecks,
   dbOption,
+  numbered,
+  paragraphRange,
   readUtf8,
   requireSession,
   requireWork,
@@ -38,12 +40,14 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, role: text, accept: { type: 'boolean' }, dir: text },
+    options: { ...dbOption, role: text, accept: { type: 'boolean' }, dir: text, from: text, to: text },
   });
   const [action, slug] = positionals;
   const role = values.role ?? 'original';
-  if (action !== 'fetch' && action !== 'record' && action !== 'status')
-    throw new Error('Use: qs source fetch|record|status <slug> [--role original|relay] [--accept]');
+  if (action !== 'fetch' && action !== 'record' && action !== 'status' && action !== 'show')
+    throw new Error(
+      'Use: qs source fetch|record|status|show <slug> [--role original|relay] [--accept] [--from N --to N]',
+    );
   const dir = values.dir ?? SOURCES;
   const file = join(dir, slug ?? '', `${role}.txt`);
   const { row } = withDb(values.db, (db) => findSource(db, slug, role));
@@ -55,6 +59,15 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
     return now === row.textHash
       ? `${slug} ${role}: ok (${now.slice(0, 12)}).`
       : `${slug} ${role}: the stored text differs from the recorded hash.`;
+  }
+
+  if (action === 'show') {
+    const raw = existsSync(file) ? readSource(file) : undefined;
+    if (raw === undefined || hashText(raw) !== row.textHash)
+      throw new Error(
+        `${file} is missing or is not the recorded source text. Run \`qs source fetch ${slug} --role ${role}\` first.`,
+      );
+    return numbered(toParagraphs(raw), values);
   }
 
   // `record` takes a text saved by hand, for a source that cannot be fetched (a PDF).
@@ -193,10 +206,7 @@ export function alignCommand(argv: string[]): string {
     if (!row.textHash || hashText(raw) !== row.textHash)
       throw new Error('The stored source text does not match its recorded hash. Run `qs source fetch` again.');
     const all = toParagraphs(raw);
-    const from = values.from ? Number(values.from) : 1;
-    const to = values.to ? Number(values.to) : all.length;
-    if (!Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to < from || to > all.length)
-      throw new Error(`--from and --to must be paragraph numbers from 1 to ${all.length}.`);
+    const [from, to] = paragraphRange(values, all.length);
     const arabic = toParagraphs(chapter.body);
     let beads = align(arabic, all.slice(from - 1, to)).map((b) => ({
       ...b,
