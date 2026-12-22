@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "d09b820fe4bf1bc864e7869520a90768136a225c8c5e25377160f03ca8d98838",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Latin sentence left in: «spes mea Christus».\nfail: Unmatched * (italic)."
     },

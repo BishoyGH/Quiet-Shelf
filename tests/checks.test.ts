@@ -198,6 +198,16 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   expect(results(leftovers, '«أولا\n\nثانيا»')).toEqual(['fail']);
   expect(results(leftovers, '«أولا\n\n«ثانيا')).toEqual(['fail', 'warn']);
   expect(results(leftovers, 'قال «نعم»».')).toEqual(['fail']);
+  // A figure or a note that interrupts a quotation is read on its own.
+  const figure = '<figure>\n<img src="/a.webp" alt="رسم «أ»">\n</figure>';
+  for (const aside of [figure, '[\\* اسم مكان.]', '[\\* اسم «مكان».]']) {
+    expect(results(leftovers, `«أولا\n\n${aside}\n\n«ثانيا»`)).toEqual(['warn']);
+    expect(results(leftovers, `«أولا\n\n${aside}\n\nثانيا»`)).toEqual(['fail']);
+    expect(results(leftovers, `«أولا»\n\n${aside}\n\nثانيا`)).toEqual([]);
+  }
+  expect(results(leftovers, '<figure>\n<figcaption>قال:\n«أ\n«ب»</figcaption>\n</figure>')).toEqual(['warn']);
+  expect(results(leftovers, '«أولا[*]\n\n[* اسم مكان.]\n\n«ثانيا»')).toEqual(['warn']);
+  expect(results(leftovers, '«أولا\n\n[\\* اسم «مكان.]\n\n«ثانيا»')).toEqual(['fail']);
   expect(results(leftovers, 'نص [^2] بلا هامش')).toEqual(['fail']);
   expect(results(leftovers, 'رابط [نص](http://x')).toContain('fail');
 });

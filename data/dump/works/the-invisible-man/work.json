@@ -310,7 +310,7 @@
       "chapter": 1,
       "chapterHash": "fa9c9e5fc6abbb224eaf963acab9fcc5372b8786216daca3e2df3e48a4512d31",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -366,7 +366,7 @@
       "chapter": 2,
       "chapterHash": "7d03dea904efba4ba9e690ced24f70a6f9514b429f3c5ad58bb3e4eb8fdf3c75",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «بالتأكيد»، قال الغريب، «بالتأكيد، لكنني في العادة أحب أن أك"
     },
@@ -422,7 +422,7 @@
       "chapter": 3,
       "chapterHash": "90f767287c4987431551b66e3f07916b1e1ac0ac9c2c2401a1856f6253cbbddc",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -478,7 +478,7 @@
       "chapter": 4,
       "chapterHash": "0ace1d488ccbe4dacb4dec49f06807ff8d93725faa2698130225ce52cfcf331a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «هذا كل شيء. لم يقل كلمة؛ حدّق فقط، وأعاد كمّه إلى جيبه بسرع"
     },
@@ -534,7 +534,7 @@
       "chapter": 5,
       "chapterHash": "c3ab92395f73e1b83bdd62ca3eb70e2f7230e2e021c41283b22fb018ee13fe2a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «خطو خطو».\nwarn: Doubled word «خطو خطو»."
     },
@@ -590,7 +590,7 @@
       "chapter": 6,
       "chapterHash": "308302482fe7a3448b8cceb83c33d237d831497c6d4c068405b715c0e2384599",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -646,7 +646,7 @@
       "chapter": 7,
       "chapterHash": "b7c6d3cd3e7f49014213791d2191a25cb5d30eb8a29a8fd212eec5f3eb730a44",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -702,7 +702,7 @@
       "chapter": 8,
       "chapterHash": "9a03e1dcfcb7d8b087063c5e853276898757e59c9c54fca205bc403cbf21ac04",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -758,7 +758,7 @@
       "chapter": 9,
       "chapterHash": "905c1792d1271861120dc83eb060e80953ee14d1104821ed7d89a2fbfe89ca2b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -814,7 +814,7 @@
       "chapter": 10,
       "chapterHash": "0fc61b4256da318c74f83a708e66b6081c334412410939483734c93c03df14e9",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -870,7 +870,7 @@
       "chapter": 11,
       "chapterHash": "fc9bdecfdcb168de9f45c57938f512fbf1c74a4a5166466f2937695cc8868801",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -926,7 +926,7 @@
       "chapter": 12,
       "chapterHash": "22a8da65f34ba78252680c2eac09190a4bf14da3adddc7dd5ee9cba2c57fa55d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -982,7 +982,7 @@
       "chapter": 13,
       "chapterHash": "a31a42050d0f1189a8ca2e134f279f25f347f4a080215fac3caf791ade88c24b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1038,7 +1038,7 @@
       "chapter": 14,
       "chapterHash": "47588b561bc62a77ec9c9ab8cb73084f25ece328f1fb8dd2c3ecd53ea525e2a3",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1094,7 +1094,7 @@
       "chapter": 15,
       "chapterHash": "c94925723cc641dc404ef35c240bf632931ca86ce2ac20a8f31e2e7c0771ce94",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «خطو خطو».\nwarn: Doubled word «خطو خطو»."
     },
@@ -1150,7 +1150,7 @@
       "chapter": 16,
       "chapterHash": "835af05f6c5271848d14b8804579a7c09789415394dc3eb4302657a93568768c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1206,7 +1206,7 @@
       "chapter": 17,
       "chapterHash": "1333c9b2f63a1b2b5a001093a4a87708ee757f2b5dab7ad2f1a4f56e8d14e646",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال الرجل الخفي وهو يتشبث به رغم قصف في ضلوعه: «اسمع المنطق،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: قال الرجل الخفي مرارًا: «كان خائفًا مني، رأيت أنه خائف مني! "
     },
@@ -1262,7 +1262,7 @@
       "chapter": 18,
       "chapterHash": "32a45fe3ccc2160d8acefc6f3bace1f0bf72bbab97d314c246ace3194eca0881",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: مشى إلى رأس الدرج، واستدار، وحدّق إلى الأبواب المقفلة. قال: \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «هل هناك شيء كحيوان غير مرئي؟ ... في البحر نعم. آلاف، ملايين\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال: «إنه غير مرئي! ويُقرأ كأنه غضب ينمو إلى هوس! ما قد يفعل"
     },
@@ -1318,7 +1318,7 @@
       "chapter": 19,
       "chapterHash": "df6645f56ac0f1398a33269f019d523a2baebd93ac8c407d1603a5a08c3e7a65",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كأن المعرفة يمكن أن تكون أي إرضاء لرجل!\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «وهذه حقيقة أخرى تعرف أنها صحيحة. إذا حُطم لوح زجاج يا كمب و\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: نهض الرجل الخفي وبدأ يذرع غرفة المطالعة الصغيرة. «لك أن تصيح\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: استدار فجأة. «سرقتُ الرجل العجوز، سرقتُ أبي."
     },
@@ -1374,7 +1374,7 @@
       "chapter": 20,
       "chapterHash": "67f98e1c16dfd13ac9bce6c9b9d2d9f79f2366b70bac0c9209ec398f307f736b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 9 paragraphs, or a » is missing in it: «كنتُ قد غادرت كوخ تشيزلستو»، قال، «حين حدث ذلك. كان في ديسم\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ثلاث أو أربع ساعات، القطة. العظام والأوتار والدهن كانت آخر \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أذكر ذلك الصباح قبل التحوّل بوضوح شديد. لا بدّ أنني صعدت شا\nwarn: A quotation opens again over 17 paragraphs, or a » is missing in it: «وكان هناك أحد يطرق الباب. كان صاحب البيت بتهديدات واستفسارا"
     },
@@ -1430,7 +1430,7 @@
       "chapter": 21,
       "chapterHash": "63cf5ff0373a55d774cc68a4876e2f16faa8290364f52e37d5f0652b91a2ebfa",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it: «وجدتُ في نزولي الدرج أول مرة صعوبة لم أتوقعها لأنني لم أستط"
     },
@@ -1486,7 +1486,7 @@
       "chapter": 22,
       "chapterHash": "e652100e9fc868bc4f649849fe6c674f43b394019c3136693f14e685d1b245d2",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 13 paragraphs, or a » is missing in it: «هكذا بدأتُ في يناير الماضي، وفي الهواء حولي بداية عاصفة ثلج\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «هذا هو! أواني فنية. حسنًا، استدرت عند الدرجة العليا ودرت، و"
     },
@@ -1542,7 +1542,7 @@
       "chapter": 23,
       "chapterHash": "fe0bd33855da05cc5163203f06af5c24be9c9cec1e15aec6f62d52864e3c8a4f",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it: «ولا أنا. وكان الثلج قد أنذرني بأخطار أخرى. لم أستطع أن أخرج\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «كنت جائعًا. في الأسفل وجدت رغيفًا وبعض الجبن العطن، أكثر من\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كان يمكن أن أحطم الشياطين الحمقى. وأخيرًا، وأنا واهن من الر\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «والله يا كمب، أنت لا تعرف ما _هو_ الغضب! ... أن تعمل سنوات،"
     },
@@ -1598,7 +1598,7 @@
       "chapter": 24,
       "chapterHash": "db8ecd36b22a1eb5b6b4f98aff72615e1944f6f497c438d65781ded8bc161067",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ارتكبتُ خطأ يا كمب، خطأً هائلًا، في إنجاز هذا الأمر وحدي. أ"
     },
@@ -1654,7 +1654,7 @@
       "chapter": 25,
       "chapterHash": "8e7b32feae32fa4d8573c53c9ffcdc817559e218962125f9bdc47d912d81942c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1710,7 +1710,7 @@
       "chapter": 26,
       "chapterHash": "800181db2fb68fcafd2a51c630c2490829cc3552edf2309ad2cf07a1d9c06da4",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1766,7 +1766,7 @@
       "chapter": 27,
       "chapterHash": "f98e98a5096b8e6e1de059b5fbd1f32fd17c510e0b492b6d555deba19cfdc26a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وقف عند النافذة يحدّق إلى السفح الحار. «لا بدّ أن يحصل على ا"
     },
@@ -1822,7 +1822,7 @@
       "chapter": 28,
       "chapterHash": "6b4033ab3db882cdb037c67d1d2cb10161fbc4446c1365ffea0a4be1ef321c1b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1878,7 +1878,7 @@
       "chapter": 29,
       "chapterHash": "87a221c1ac99326de3e705983619fba4de7533f35b5cbaf4a7b1282470ac9525",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },

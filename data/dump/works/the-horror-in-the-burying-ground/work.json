@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "734624d74405599b48f43c1b369adb0b27b5066c69fd7678758a3c271fef5cdf",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «حسنًا يا سيدي،» يهمس، «ذهب هنري إلى البيت وأحضر عدة الدفن، \nwarn: A quotation opens again over 9 paragraphs, or a » is missing in it: «كانت الليلة نفسها، انتبه، قرب الفجر، وبعد ثماني ساعات بالضب"
     },

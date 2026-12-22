@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "5c7feb0c1353b85a95c26786232ca3cc14ea1ba5d22758c31538c23e896e1d88",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Doubled word «لا لا»."
     },

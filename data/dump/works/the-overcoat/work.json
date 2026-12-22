@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "34958034729a5ff9be957bb9e8c57ff767c425f7eb3b587d9c15a29f295e1ac5",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Latin sentence left in: «The Mantle».\nwarn: Doubled word «هو هو»."
     },

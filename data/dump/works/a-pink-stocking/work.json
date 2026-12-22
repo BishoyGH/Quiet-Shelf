@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «بين بين»."
     },

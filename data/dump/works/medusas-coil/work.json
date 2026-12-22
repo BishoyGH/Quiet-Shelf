@@ -93,9 +93,9 @@
       "chapter": 1,
       "chapterHash": "c524f55c9917028fe744a904372a152d9bc85a564f92af64efb733c0f02ddac6",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
-      "details": "fail: Doubled word «ما ما».\nfail: Unmatched « » quotation marks in the paragraph that starts: «\"وفي الوقت الذي قطعتُ فيه الخصلة الأخيرة أو اقتلعتُها سمعتُ\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation opens again over 100 paragraphs, or a » is missing in it: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا"
+      "details": "fail: Doubled word «ما ما».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation opens again over 126 paragraphs, or a » is missing in it: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «اركض!» صرخ، «اركض لتنجو بحياتك! أنت لا تعلم ما فعلت! لم أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «تقصد ريفرسايد، مكان الشيخ دي روسي. كانت تجري هناك أشياء غري"
     },
     {
       "chapter": 1,

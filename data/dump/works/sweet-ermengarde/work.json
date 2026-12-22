@@ -82,7 +82,7 @@
       "chapter": 1,
       "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «جاك، يا ملاكي، أخيرًا، أعني، هذا غير متوقع إطلاقًا وغير مسب"
     },

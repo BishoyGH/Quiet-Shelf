@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "3dd3566d9fd5d3b8acab219595e24a8de5d05a330a220f0bc0bbe1095c01e239",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «فكّر سان جيرمان قليلًا."
     },

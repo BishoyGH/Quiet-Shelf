@@ -735,7 +735,7 @@
       "chapter": 1,
       "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا آتٍ من أرضٍ في اللُّجّة الساطعة بالشمس،\\ حيث تنبت الحدا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «جزر المباركين، كما يقولون،\\ جزر المباركين،\\ هادئة سعيدة ليل\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «عن بروميثيوس، كيف بلا خوف\\ على حصون أولمبوس اللامعة\\ وضع قد\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «الإله الصانع الأعرج،\\ الشهير، شكّل من الطين الليّن\\ صورة عذ"
     },
@@ -791,7 +791,7 @@
       "chapter": 2,
       "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -847,7 +847,7 @@
       "chapter": 3,
       "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -903,7 +903,7 @@
       "chapter": 4,
       "chapterHash": "c86b10f6a8a972bde6bd92afc822facefc0025d202855c0376aae969b9b25c85",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -959,7 +959,7 @@
       "chapter": 5,
       "chapterHash": "dd8c8e4408f5ebd57786ea95e0550017c0135dbf954a92d4216b6f816043a2d2",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم التفت على الغراب،\\ \"أيها الثرثار الماجن! انظر مصيرك!\\ لن\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم الملك أدميتوس، الذي كان\\ ذا ذوق نقي بحق إلهي،\\ قضى بأن غ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «خفّفي، أيتها الهاربة الجميلة، خفّفي سرعتك،\\ وأطردي مخاوفك، \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «أورفيوس بعوده جعل الأشجار،\\ وقمم الجبال المتجمدة،\\ تحني نفس"
     },
@@ -1015,7 +1015,7 @@
       "chapter": 6,
       "chapterHash": "f4d26154bf72af902d0a645ff1fe20200470596e27574531f7af84cce47a680c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1071,7 +1071,7 @@
       "chapter": 7,
       "chapterHash": "1bfa90cf6dc1ecf92b2c44507dcfcdc1ef6da40ab5ea736032fd489522ba5fa3",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ناب الخنزير الأبيض قد اخترق فخذه البيضاء.\\ * * * * *\\ «يرقد"
     },
@@ -1127,7 +1127,7 @@
       "chapter": 8,
       "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1183,7 +1183,7 @@
       "chapter": 9,
       "chapterHash": "406d7b4c8a4b24e55962dad359378edd43f4314ca1957fa2de0a4a8cfdc3f833",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1239,7 +1239,7 @@
       "chapter": 10,
       "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1295,7 +1295,7 @@
       "chapter": 11,
       "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1351,7 +1351,7 @@
       "chapter": 12,
       "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1407,7 +1407,7 @@
       "chapter": 13,
       "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1463,7 +1463,7 @@
       "chapter": 14,
       "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1519,7 +1519,7 @@
       "chapter": 15,
       "chapterHash": "8f78b99ca6a7a5440feffa8fc739ef5b9a223fa0dbfdfbbb76c76706fab1999e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1575,7 +1575,7 @@
       "chapter": 16,
       "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا يانوس؛ أقدم الحكام؛\\ أنظر إلى الأمام، وإلى الوراء، وإلى"
     },
@@ -1631,7 +1631,7 @@
       "chapter": 17,
       "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1687,7 +1687,7 @@
       "chapter": 18,
       "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1743,7 +1743,7 @@
       "chapter": 19,
       "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1799,7 +1799,7 @@
       "chapter": 20,
       "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1855,7 +1855,7 @@
       "chapter": 21,
       "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1911,7 +1911,7 @@
       "chapter": 22,
       "chapterHash": "b059f8c8a6db0ba552f513d275911d6df75f64c32ee4c6b4bf7159e2dc8a8330",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1967,7 +1967,7 @@
       "chapter": 23,
       "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «تميزا تميزا»."
     },
@@ -2023,7 +2023,7 @@
       "chapter": 24,
       "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -2079,7 +2079,7 @@
       "chapter": 25,
       "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -2135,7 +2135,7 @@
       "chapter": 26,
       "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -2191,7 +2191,7 @@
       "chapter": 27,
       "chapterHash": "37cc27bc867b644170e8166906e55b58931674e5c72803f04e6ebcda12d2413e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -2247,7 +2247,7 @@
       "chapter": 28,
       "chapterHash": "4e77c7346222e0ac64323c88a7dc2f95658c6b53c120837c4f9a178ff6e72e4e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Unmatched \" quotation mark."
     },
@@ -2303,7 +2303,7 @@
       "chapter": 29,
       "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -2359,7 +2359,7 @@
       "chapter": 30,
       "chapterHash": "f4e2e3caa1924cebe7cca64904a35bd08fd65e5200f31676760f78dd6b68f9c0",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Latin sentence left in: «God be with you».\nwarn: Doubled word «مينوس مينوس»."
     },

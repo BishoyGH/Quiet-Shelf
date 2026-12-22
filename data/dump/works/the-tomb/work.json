@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "55a4db709c349e8f34743936875a7ae378077a034d1e22931935a2d45b2399f3",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "fail",
       "details": "fail: Latin sentence left in: «Sedibus ut saltem placidis in morte quie»."
     },

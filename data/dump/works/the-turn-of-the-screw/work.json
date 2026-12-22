@@ -282,7 +282,7 @@
       "chapter": 1,
       "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -338,7 +338,7 @@
       "chapter": 2,
       "chapterHash": "a5bcac9505b335f6c0662652625d01ef2c3aa62e3b9cf38109e99b4464b336e0",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «خطوة خطوة»."
     },
@@ -394,7 +394,7 @@
       "chapter": 3,
       "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -450,7 +450,7 @@
       "chapter": 4,
       "chapterHash": "7fe4ed6e3d437d4b8060769c68c1d04e2dee03df02504c5bc60c9a35158c3f98",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -506,7 +506,7 @@
       "chapter": 5,
       "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -562,7 +562,7 @@
       "chapter": 6,
       "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -618,7 +618,7 @@
       "chapter": 7,
       "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -674,7 +674,7 @@
       "chapter": 8,
       "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «ضربة ضربة»."
     },
@@ -730,7 +730,7 @@
       "chapter": 9,
       "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -786,7 +786,7 @@
       "chapter": 10,
       "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -842,7 +842,7 @@
       "chapter": 11,
       "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -898,7 +898,7 @@
       "chapter": 12,
       "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -954,7 +954,7 @@
       "chapter": 13,
       "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1010,7 +1010,7 @@
       "chapter": 14,
       "chapterHash": "df0eeef1678a3162a67dc29f90af2ccbeb29be60ed5fec6b7373937fa56683c2",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1066,7 +1066,7 @@
       "chapter": 15,
       "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1122,7 +1122,7 @@
       "chapter": 16,
       "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1178,7 +1178,7 @@
       "chapter": 17,
       "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Doubled word «خبز خبز»."
     },
@@ -1234,7 +1234,7 @@
       "chapter": 18,
       "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1290,7 +1290,7 @@
       "chapter": 19,
       "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1346,7 +1346,7 @@
       "chapter": 20,
       "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1402,7 +1402,7 @@
       "chapter": 21,
       "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1458,7 +1458,7 @@
       "chapter": 22,
       "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1514,7 +1514,7 @@
       "chapter": 23,
       "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1570,7 +1570,7 @@
       "chapter": 24,
       "chapterHash": "5d509512ba1e0e26208b4d9cf416f3b84b4b62c274c6e298c5b363136a1631cb",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1626,7 +1626,7 @@
       "chapter": 25,
       "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },

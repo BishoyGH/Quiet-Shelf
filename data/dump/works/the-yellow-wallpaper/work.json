@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "bb427ebabc423547b5dbecead5888e2f18c6b2d18aba0868853a1edfba744e24",
       "name": "leftovers",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال: «لكن يا حبيبتي! سينتهي عقد الإيجار بعد ثلاثة أسابيع، ول"
     },
