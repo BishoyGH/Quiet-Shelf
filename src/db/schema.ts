@@ -235,6 +235,8 @@ export const reviews = sqliteTable(
     scores: text('scores', { mode: 'json' }).$type<Record<string, number>>(),
     verdict: text('verdict', { enum: VERDICTS }),
     startedAt: text('started_at').notNull(),
+    sample: text('sample', { mode: 'json' }).$type<number[]>(), // verify: the paragraphs the tool picked
+    sampleDoneAt: text('sample_done_at'), // null: the earlier findings are still hidden from this session
   },
   (t) => [
     toChapter(t),

@@ -7,6 +7,17 @@ import { DB } from '../db/paths';
 
 export const dbOption = { db: { type: 'string', default: DB } } as const;
 
+// Claude Code gives every process it runs the ID of its session (P5.1 in TASKS.md).
+export const currentSession = () => process.env.CLAUDE_CODE_SESSION_ID?.trim() || undefined;
+
+export function requireSession(given: string | undefined): string {
+  const own = currentSession();
+  if (own && given && own !== given) throw new Error(`This is session ${own}; --session says ${given}. Leave it out.`);
+  const session = own ?? given?.trim();
+  if (!session) throw new Error('CLAUDE_CODE_SESSION_ID is not set. Pass --session <id>.');
+  return session;
+}
+
 export function withDb<T>(path: string, run: (db: Db) => T): T {
   if (!existsSync(path)) throw new Error(`No database at ${path}. Run \`bun run db:reset\` first.`);
   const db = openDb(path);

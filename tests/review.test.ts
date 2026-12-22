@@ -1,0 +1,309 @@
+import { afterEach, beforeEach, expect, test } from 'bun:test';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { eq } from 'drizzle-orm';
+import { closeDb, type Db, migrateDb, openDb } from '../src/db/client';
+import * as s from '../src/db/schema';
+import { CHECKS } from '../tools/checks';
+import { chapter } from '../tools/commands/chapter';
+import { parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
+import { hashText } from '../tools/db/hash';
+import { recordsFor, stateOf } from '../tools/review/state';
+
+const WORK = 'cats';
+const body = `${Array.from({ length: 60 }, (_, i) => `فقرة رقم ${i + 1}`).join('\n\n')}\n`;
+const edited = body.replace('فقرة رقم 7\n', 'جملة رقم 7\n');
+const realSession = process.env.CLAUDE_CODE_SESSION_ID;
+let dir: string;
+let path: string;
+
+function withDb<T>(run: (db: Db) => T): T {
+  const db = openDb(path);
+  try {
+    return run(db);
+  } finally {
+    closeDb(db);
+  }
+}
+const state = () => withDb((db) => stateOf(recordsFor(db, WORK, 1)));
+
+// Records a result of every check for the chapter's current text, as `qs check` does.
+function runChecks(result: 'pass' | 'warn' | 'fail' = 'pass') {
+  withDb((db) => {
+    const { chapter } = recordsFor(db, WORK, 1);
+    db.delete(s.checks).run();
+    for (const { name, version } of CHECKS)
+      db.insert(s.checks)
+        .values({ work: WORK, chapter: 1, chapterHash: chapter.bodyHash, name, version, result })
+        .run();
+  });
+}
+
+type Command = (argv: string[]) => string;
+const as = (session: string, command: Command, action: string, ...options: string[]) => {
+  process.env.CLAUDE_CODE_SESSION_ID = session;
+  return command([action, WORK, '1', ...options, '--db', path]);
+};
+const start = (session: string, command: Command) => as(session, command, 'start', '--model', 'test', '--dir', dir);
+const put = (session: string, text: string) => {
+  const file = join(dir, 'text.md');
+  writeFileSync(file, text);
+  as(session, chapter, 'put', '--file', file);
+};
+const idOf = (out: string) => /finding (\S+)/.exec(out)?.[1] as string;
+
+function passReview(session: string) {
+  start(session, review);
+  return as(session, review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+}
+function passVerify(session: string) {
+  start(session, verify);
+  as(session, verify, 'sample', '--paragraphs', 'all');
+  return as(session, verify, 'finish', '--verdict', 'passed');
+}
+
+beforeEach(() => {
+  dir = mkdtempSync(join(tmpdir(), 'qs-review-'));
+  path = join(dir, 'test.sqlite');
+  mkdirSync(join(dir, WORK));
+  writeFileSync(join(dir, WORK, 'original.txt'), 'source');
+  withDb((db) => {
+    migrateDb(db);
+    db.insert(s.works)
+      .values({
+        slug: WORK,
+        kind: 'story',
+        title: 'قطط',
+        original: 'Cats',
+        byline: 'كاتب',
+        bylineOriginal: 'Writer',
+        year: '1920',
+        blurb: 'نبذة',
+        color: '#123456',
+        addedAt: '2026-01-01',
+      })
+      .run();
+    db.insert(s.chapters)
+      .values({
+        work: WORK,
+        number: 1,
+        position: 1,
+        title: 'قطط',
+        body,
+        bodyHash: hashText(body),
+        draftSession: 'drafter',
+      })
+      .run();
+    db.insert(s.sources)
+      .values({
+        id: 'src',
+        work: WORK,
+        role: 'original',
+        language: 'en',
+        url: 'https://example.org',
+        textHash: hashText('source'),
+      })
+      .run();
+  });
+  runChecks();
+});
+afterEach(() => {
+  if (realSession === undefined) delete process.env.CLAUDE_CODE_SESSION_ID;
+  else process.env.CLAUDE_CODE_SESSION_ID = realSession;
+  rmSync(dir, { recursive: true, force: true });
+});
+
+test('a chapter goes from draft to checked, reviewed and approved', () => {
+  withDb((db) => db.delete(s.checks).run());
+  expect(state()).toBe('draft');
+  runChecks('warn');
+  expect(state()).toBe('checked');
+  expect(passReview('A')).toContain('now: reviewed');
+  expect(passVerify('B')).toContain('now: approved');
+});
+
+test('approval is lost after a one-word edit, even when the checks pass again', () => {
+  passReview('A');
+  passVerify('B');
+  put('X', edited);
+  expect(state()).toBe('draft');
+  runChecks();
+  expect(state()).toBe('checked');
+});
+
+test('approval is lost when the source changes', () => {
+  passReview('A');
+  passVerify('B');
+  withDb((db) =>
+    db
+      .update(s.sources)
+      .set({ textHash: hashText('new') })
+      .run(),
+  );
+  expect(state()).toBe('checked');
+  withDb((db) => db.update(s.sources).set({ textHash: null }).run());
+  expect(state()).toBe('checked');
+  expect(() => start('C', review)).toThrow('source fetch');
+});
+
+test('approval is lost when a check fails or has a newer version', () => {
+  passReview('A');
+  passVerify('B');
+  withDb((db) => db.update(s.checks).set({ result: 'fail' }).where(eq(s.checks.name, 'dialect')).run());
+  expect(state()).toBe('draft');
+  runChecks();
+  expect(state()).toBe('approved');
+  withDb((db) => db.update(s.checks).set({ version: 0 }).where(eq(s.checks.name, 'dialect')).run());
+  expect(state()).toBe('draft');
+});
+
+test('a session cannot start with a source file that is missing or not the recorded text', () => {
+  const file = join(dir, WORK, 'original.txt');
+  writeFileSync(file, 'another text');
+  expect(() => start('A', review)).toThrow('not the recorded source');
+  rmSync(file);
+  expect(() => start('A', review)).toThrow('missing');
+});
+
+test('neither stage can pass while the automatic checks fail', () => {
+  start('A', review);
+  runChecks('fail');
+  expect(() => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all')).toThrow('checks do not pass');
+  runChecks();
+  as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  runChecks('fail');
+  expect(() => start('B', verify)).toThrow('checks do not pass');
+});
+
+test('a review must cover every paragraph', () => {
+  start('A', review);
+  expect(() => as('A', review, 'finish', '--verdict', 'passed')).toThrow('--paragraphs');
+  expect(() => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', '1-59')).toThrow('59 of 60');
+  as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', '1-30,31-60');
+  expect(state()).toBe('reviewed');
+});
+
+test('a review cannot pass with an open finding, and a fix must be in the text', () => {
+  start('A', review);
+  const add = ['--category', 'meaning', '--severity', 'major', '--paragraph', '7', '--before', 'فقرة رقم 7'];
+  const id = idOf(as('A', review, 'finding', ...add));
+  const finish = () => as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(finish).toThrow(id);
+  const fix = () => as('A', review, 'finding', '--id', id, '--status', 'fixed', '--after', 'جملة رقم 7');
+  expect(fix).toThrow('not in the chapter');
+  put('A', edited);
+  runChecks();
+  fix();
+  expect(finish()).toContain('now: reviewed');
+  expect(() => as('A', review, 'finding', ...add)).toThrow('no open review');
+});
+
+test('rejecting a finding needs a reason', () => {
+  start('A', review);
+  const add = ['--category', 'name', '--severity', 'minor', '--status', 'rejected'];
+  expect(() => as('A', review, 'finding', ...add)).toThrow('--reason');
+  as('A', review, 'finding', ...add, '--reason', 'The glossary has this form.');
+});
+
+test('one session cannot take two parts', () => {
+  expect(() => start('drafter', review)).toThrow('drafted or changed');
+  passReview('A');
+  expect(() => start('A', review)).toThrow('fresh session');
+  expect(() => start('A', verify)).toThrow('fresh session');
+  expect(() => start('drafter', verify)).toThrow('drafted or changed');
+  start('B', verify);
+  expect(() => start('B', review)).toThrow('fresh session');
+});
+
+test('a session that changed the text outside a review cannot review or verify it', () => {
+  put('X', edited);
+  runChecks();
+  expect(() => start('X', review)).toThrow('drafted or changed');
+  passReview('A');
+  expect(() => start('X', verify)).toThrow('drafted or changed');
+});
+
+test('a verification needs a finished review of the same text', () => {
+  expect(() => start('B', verify)).toThrow('not ready');
+  start('A', review);
+  as('A', review, 'finish', '--verdict', 'failed', '--paragraphs', 'all');
+  expect(() => start('B', verify)).toThrow('not ready');
+});
+
+test('the earlier findings stay hidden until the sample is done', () => {
+  start('A', review);
+  const id = idOf(
+    as('A', review, 'finding', '--category', 'name', '--severity', 'major', '--status', 'fixed', '--reason', 'SECRET'),
+  );
+  as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+
+  const out = start('B', verify);
+  expect(out).not.toContain('SECRET');
+  expect(out).not.toContain(id);
+  expect(start('B', verify)).toBe(out); // asking again gives the same sample
+  expect(() => as('B', verify, 'finding', '--id', id, '--status', 'open')).toThrow('No finding');
+  expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow('sample first');
+
+  const sample = withDb((db) => recordsFor(db, WORK, 1).reviews[1].sample) as number[];
+  expect(sample).toHaveLength(12);
+  expect(() => as('B', verify, 'sample', '--paragraphs', sample.slice(1).join(','))).toThrow(`sample: ${sample[0]}.`);
+  expect(as('B', verify, 'sample', '--paragraphs', sample.join(','))).toContain('SECRET');
+  expect(() => as('B', verify, 'finding', '--id', id, '--status', 'rejected')).toThrow('only reopen');
+  as('B', verify, 'finding', '--id', id, '--status', 'open');
+  expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow(id);
+});
+
+test('a failed verification sends the chapter back for a new review and a new verifier', () => {
+  passReview('A');
+  start('B', verify);
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  expect(() => as('B', verify, 'finish', '--verdict', 'failed')).toThrow('needs a critical or major finding');
+  const id = idOf(as('B', verify, 'finding', '--category', 'omission', '--severity', 'critical'));
+  expect(as('B', verify, 'finish', '--verdict', 'failed')).toContain('now: checked');
+
+  expect(start('C', review)).toContain(id);
+  as('C', review, 'finding', '--id', id, '--status', 'rejected', '--reason', 'The passage is in paragraph 8.');
+  expect(state()).toBe('checked'); // A's review no longer counts, though the text is the same
+  as('C', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(() => start('B', verify)).toThrow('fresh session');
+  expect(passVerify('D')).toContain('now: approved');
+});
+
+test('a verifier that changes the text cannot approve it', () => {
+  passReview('A');
+  start('B', verify);
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  put('B', edited);
+  runChecks();
+  expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow('text changed');
+  expect(as('B', verify, 'finish', '--verdict', 'failed')).toContain('now: checked');
+});
+
+test('an open minor finding does not block approval', () => {
+  passReview('A');
+  start('B', verify);
+  as('B', verify, 'sample', '--paragraphs', 'all');
+  as('B', verify, 'finding', '--category', 'readability', '--severity', 'minor');
+  expect(as('B', verify, 'finish', '--verdict', 'passed', '--score', 'accuracy=5')).toContain('now: approved');
+});
+
+test('the session comes from Claude Code, or from --session', () => {
+  expect(() => as('A', review, 'start', '--model', 'test', '--session', 'other')).toThrow('Leave it out');
+  expect(() => as('', review, 'start', '--model', 'test')).toThrow('--session');
+  expect(as('', review, 'start', '--model', 'test', '--dir', dir, '--session', 'A')).toContain('started');
+});
+
+test('the sample is a fifth of the paragraphs, at least 10, and all of a very short text', () => {
+  expect(pickSample(4)).toEqual([1, 2, 3, 4]);
+  expect(pickSample(30)).toHaveLength(10);
+  const sample = pickSample(101);
+  expect(sample).toHaveLength(21);
+  expect(new Set(sample).size).toBe(21);
+  expect(sample.every((n) => n >= 1 && n <= 101)).toBe(true);
+});
+
+test('paragraph lists are read strictly', () => {
+  expect([...parseParagraphs('1-3, 5', 5)]).toEqual([1, 2, 3, 5]);
+  for (const bad of ['0', '3-2', '6', 'x', '1,,2']) expect(() => parseParagraphs(bad, 5)).toThrow('range');
+});

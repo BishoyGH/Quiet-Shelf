@@ -1,0 +1,331 @@
+// qs review start|finding|finish, qs verify start|sample|finding|finish
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parseArgs } from 'node:util';
+import { eq } from 'drizzle-orm';
+import type { Db } from '../../src/db/client';
+import { alignments, CATEGORIES, FINDING_STATUSES, findings, reviews, SEVERITIES, VERDICTS } from '../../src/db/schema';
+import { hashText } from '../db/hash';
+import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
+import { toParagraphs } from '../source/fetch';
+import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
+import { SOURCES } from './source';
+
+type Stage = 'review' | 'verify';
+type Finding = Records['findings'][number];
+
+const SCORES = ['accuracy', 'completeness', 'msa', 'readability', 'glossary'];
+const text = { type: 'string' } as const;
+const options = {
+  ...dbOption,
+  session: text,
+  dir: text,
+  model: text,
+  paragraphs: text,
+  id: text,
+  paragraph: text,
+  category: text,
+  severity: text,
+  status: text,
+  reason: text,
+  'source-quote': text,
+  before: text,
+  after: text,
+  verdict: text,
+  score: { type: 'string', multiple: true },
+} as const;
+const parse = (args: string[]) => parseArgs({ args, allowPositionals: true, options });
+type Values = ReturnType<typeof parse>['values'];
+
+// Each action takes only its own options, so that a misplaced one is not silently ignored.
+const ALLOWED: Record<string, string[]> = {
+  start: ['model', 'dir'],
+  sample: ['paragraphs'],
+  finding: ['id', 'paragraph', 'category', 'severity', 'status', 'reason', 'source-quote', 'before', 'after'],
+  finish: ['verdict', 'score', 'paragraphs'],
+};
+
+function choice<T extends string>(value: string | undefined, of: readonly T[], option: string): T {
+  if (!of.includes(value as T)) throw new Error(`${option} must be one of: ${of.join(', ')}.`);
+  return value as T;
+}
+
+// "1-12,15" or "all" → paragraph numbers.
+export function parseParagraphs(given: string | undefined, count: number): Set<number> {
+  if (!given) throw new Error('Say which paragraphs you compared: --paragraphs 1-40, or --paragraphs all.');
+  if (given.trim() === 'all') return new Set(Array.from({ length: count }, (_, i) => i + 1));
+  const out = new Set<number>();
+  for (const part of given.split(',')) {
+    const m = /^\s*(\d+)(?:\s*-\s*(\d+))?\s*$/.exec(part);
+    const from = Number(m?.[1]);
+    const to = Number(m?.[2] ?? from);
+    if (!m || from < 1 || to < from || to > count)
+      throw new Error(`--paragraphs: "${part.trim()}" is not a range from 1 to ${count}.`);
+    for (let i = from; i <= to; i++) out.add(i);
+  }
+  return out;
+}
+
+// At least 20% of the paragraphs, never fewer than 10, and all of them in a very short chapter.
+export function pickSample(count: number, random = Math.random): number[] {
+  const left = Array.from({ length: count }, (_, i) => i + 1);
+  const size = Math.min(count, Math.max(10, Math.ceil(count / 5)));
+  return Array.from({ length: size }, () => left.splice(Math.floor(random() * left.length), 1)[0]).sort(
+    (a, b) => a - b,
+  );
+}
+
+function parseScores(given: string[] | undefined) {
+  if (!given) return undefined;
+  return Object.fromEntries(
+    given.map((g) => {
+      const [name, value] = g.split('=');
+      if (!SCORES.includes(name) || !/^[1-5]$/.test(value ?? ''))
+        throw new Error(`--score takes <name>=<1 to 5>, with a name from: ${SCORES.join(', ')}.`);
+      return [name, Number(value)];
+    }),
+  );
+}
+
+const show = (f: Finding) =>
+  [
+    `${f.id}  ${f.severity} ${f.category}, ${f.status}${f.paragraph ? `, paragraph ${f.paragraph}` : ''}`,
+    f.sourceQuote && `  source: ${f.sourceQuote}`,
+    f.arabicBefore && `  before: ${f.arabicBefore}`,
+    f.arabicAfter && `  after: ${f.arabicAfter}`,
+    f.reason && `  reason: ${f.reason}`,
+  ]
+    .filter(Boolean)
+    .join('\n');
+const list = (title: string, all: Finding[]) => (all.length ? `${title}\n${all.map(show).join('\n')}` : '');
+
+function assertChecked(records: Records) {
+  const bad = checkProblems(records);
+  if (bad.length) throw new Error(`The automatic checks do not pass: ${bad.join(', ')}. Run \`qs check <slug>\`.`);
+}
+
+function sampleText(db: Db, r: Records, sample: number[]) {
+  const arabic = toParagraphs(r.chapter.body);
+  const rows = db
+    .select()
+    .from(alignments)
+    .where(eq(alignments.work, r.chapter.work))
+    .all()
+    .filter(
+      (a) => a.chapter === r.chapter.number && a.chapterHash === r.chapter.bodyHash && a.sourceHash === r.sourceHash,
+    );
+  return sample
+    .map((n) => {
+      const source = rows.filter((a) => a.arabicParagraphs.includes(n)).flatMap((a) => a.sourceParagraphs);
+      return `[${n}]${source.length ? ` source paragraph ${source.join('+')}` : ''}\n${arabic[n - 1]}`;
+    })
+    .join('\n\n');
+}
+
+function start(db: Db, stage: Stage, r: Records, session: string, v: Values): string {
+  const { chapter } = r;
+  const name = `${chapter.work} chapter ${chapter.number}`;
+  const count = toParagraphs(chapter.body).length;
+  const instructions = (sample: number[]) =>
+    [
+      `Verification of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
+      `Do not open the review's findings or work.json. Then run: qs verify sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
+      '',
+      sampleText(db, r, sample),
+    ].join('\n');
+
+  const own = r.reviews.find((x) => x.session === session);
+  if (own && own.stage === stage && !own.verdict) {
+    if (stage === 'review') return `This session is already reviewing ${name}.`;
+    if (own.textHashBefore !== chapter.bodyHash)
+      throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+    return own.sampleDoneAt ? `This session has finished the sample of ${name}.` : instructions(own.sample ?? []);
+  }
+  if (own) throw new Error(`This session already has a ${own.stage} of ${name}. Use a fresh session.`);
+  if (chapter.draftSession === session)
+    throw new Error(`This session drafted or changed ${name}, so it cannot ${stage} it. Use a fresh session.`);
+  if (!r.sourceHash)
+    throw new Error(`The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first.`);
+  const file = join(v.dir ?? SOURCES, chapter.work, 'original.txt');
+  if (!existsSync(file) || hashText(readFileSync(file, 'utf8')) !== r.sourceHash)
+    throw new Error(
+      `${file} is missing or is not the recorded source text. Run \`qs source fetch ${chapter.work}\` first.`,
+    );
+  if (stage === 'verify') {
+    assertChecked(r);
+    const state = stateOf(r);
+    // Says nothing about which findings are open: this session must not know yet.
+    if (state === 'checked')
+      throw new Error(`${name} is not ready: its current text and source need a finished review.`);
+    if (state === 'approved') throw new Error(`${name} is already approved.`);
+  }
+  if (!v.model?.trim()) throw new Error('Say which model this session runs: --model <name>.');
+  const sample = stage === 'verify' ? pickSample(count) : null;
+  db.insert(reviews)
+    .values({
+      id: Bun.randomUUIDv7(),
+      work: chapter.work,
+      chapter: chapter.number,
+      stage,
+      session,
+      model: v.model.trim(),
+      sourceHash: r.sourceHash,
+      textHashBefore: chapter.bodyHash,
+      startedAt: new Date().toISOString(),
+      sample,
+    })
+    .run();
+  if (sample) return instructions(sample);
+  const others = r.reviews.filter((x) => x.stage === 'review' && !x.verdict).length;
+  return [
+    `Review of ${name} started: compare all ${count} paragraphs with the original.`,
+    others ? `Note: ${others} other session(s) started a review of it and did not finish.` : '',
+    list(
+      'Still open from earlier sessions:',
+      r.findings.filter((f) => f.status === 'open'),
+    ),
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+  if (own.textHashBefore !== r.chapter.bodyHash)
+    throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+  const done = parseParagraphs(v.paragraphs, toParagraphs(r.chapter.body).length);
+  const missing = (own.sample ?? []).filter((n) => !done.has(n));
+  if (missing.length) throw new Error(`Still to compare from the sample: ${missing.join(', ')}.`);
+  if (!own.sampleDoneAt)
+    db.update(reviews).set({ sampleDoneAt: new Date().toISOString() }).where(eq(reviews.id, own.id)).run();
+  const earlier = r.findings.filter((f) => f.review !== own.id);
+  return [
+    'Sample done. Now check every critical and major finding and its fix.',
+    list(
+      'Critical and major:',
+      earlier.filter((f) => f.severity !== 'minor'),
+    ) || 'There are no critical or major findings.',
+    list(
+      'Minor:',
+      earlier.filter((f) => f.severity === 'minor'),
+    ),
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+  const read = (key: 'source-quote' | 'before' | 'after' | 'reason') =>
+    v[key] === undefined ? undefined : assertReadable(v[key], `--${key}`);
+  const old = v.id === undefined ? undefined : r.findings.find((f) => f.id === v.id);
+  const hidden = own.stage === 'verify' && !own.sampleDoneAt;
+  if (v.id !== undefined && (!old || (hidden && old.review !== own.id)))
+    throw new Error(`No finding ${v.id} that this session can change.`);
+  const count = toParagraphs(r.chapter.body).length;
+  const paragraph = v.paragraph === undefined ? undefined : Number(v.paragraph);
+  if (paragraph !== undefined && (!Number.isInteger(paragraph) || paragraph < 1 || paragraph > count))
+    throw new Error(`--paragraph must be a number from 1 to ${count}.`);
+  const row = {
+    paragraph: paragraph ?? old?.paragraph ?? null,
+    category: choice(v.category ?? old?.category, CATEGORIES, '--category'),
+    severity: choice(v.severity ?? old?.severity, SEVERITIES, '--severity'),
+    status: choice(v.status ?? old?.status ?? 'open', FINDING_STATUSES, '--status'),
+    sourceQuote: read('source-quote') ?? old?.sourceQuote ?? null,
+    arabicBefore: read('before') ?? old?.arabicBefore ?? null,
+    arabicAfter: read('after') ?? old?.arabicAfter ?? null,
+    reason: read('reason') ?? old?.reason ?? null,
+  };
+  if (
+    own.stage === 'verify' &&
+    old &&
+    old.review !== own.id &&
+    (row.status !== 'open' || row.severity !== old.severity)
+  )
+    throw new Error(
+      'A verifier can only reopen a finding of an earlier session (--status open), not close or regrade it.',
+    );
+  if (row.status === 'rejected' && !row.reason) throw new Error('A rejected finding needs --reason.');
+  if (row.status === 'fixed') {
+    if (!row.arabicAfter && !row.reason)
+      throw new Error('A fixed finding needs --after, or --reason if the fix is not in the text (or removed some).');
+    const flat = (t: string) => t.replace(/\s+/g, ' ').trim();
+    const changing = v.status === 'fixed' || v.after !== undefined;
+    if (changing && row.arabicAfter && !flat(r.chapter.body).includes(flat(row.arabicAfter)))
+      throw new Error('The --after text is not in the chapter. Save the fix with `qs chapter put` first.');
+  }
+  if (old) {
+    db.update(findings).set(row).where(eq(findings.id, old.id)).run();
+    return `Changed finding ${old.id} (${row.severity}, ${row.status}).`;
+  }
+  const id = Bun.randomUUIDv7();
+  db.insert(findings)
+    .values({ id, review: own.id, ...row })
+    .run();
+  return `Added finding ${id} (${row.severity}, ${row.status}).`;
+}
+
+function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+  const verdict = choice(v.verdict, VERDICTS, '--verdict');
+  const scores = parseScores(v.score);
+  const count = toParagraphs(r.chapter.body).length;
+  const changed = own.textHashBefore !== r.chapter.bodyHash;
+  const open = r.findings.filter((f) => f.status === 'open');
+  let coverage: number;
+  if (own.stage === 'review') {
+    const done = v.paragraphs === undefined && verdict === 'failed' ? 0 : parseParagraphs(v.paragraphs, count).size;
+    coverage = count ? done / count : 0;
+  } else {
+    if (v.paragraphs !== undefined) throw new Error('A verification reports its paragraphs with `qs verify sample`.');
+    coverage = own.sampleDoneAt && count ? Math.min(1, (own.sample ?? []).length / count) : 0;
+  }
+
+  if (verdict === 'passed') {
+    if (own.sourceHash !== r.sourceHash)
+      throw new Error('The source changed since this session started. Finish with --verdict failed.');
+    if (own.stage === 'review') {
+      if (coverage < 1)
+        throw new Error(`A review covers every paragraph: ${Math.round(coverage * count)} of ${count} were compared.`);
+      if (open.length) throw new Error(list('Fix each open finding, or reject it with a reason:', open));
+    } else {
+      if (!own.sampleDoneAt) throw new Error('Compare the sample first, then run `qs verify sample`.');
+      if (changed)
+        throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+      if (open.some(blocks)) throw new Error(list('These findings are open:', open.filter(blocks)));
+    }
+    assertChecked(r);
+  } else if (own.stage === 'verify' && !changed && own.sourceHash === r.sourceHash && !open.some(blocks)) {
+    throw new Error('A failed verification needs a critical or major finding: add it with `qs verify finding`.');
+  }
+  db.update(reviews)
+    .set({ verdict, scores, coverage, textHashAfter: r.chapter.bodyHash })
+    .where(eq(reviews.id, own.id))
+    .run();
+  const state = stateOf(recordsFor(db, r.chapter.work, r.chapter.number));
+  return `${own.stage === 'review' ? 'Review' : 'Verification'} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.`;
+}
+
+function run(stage: Stage, argv: string[]): string {
+  const { values, positionals } = parse(argv);
+  const [action = '', slug, n] = positionals;
+  const actions = stage === 'review' ? ['start', 'finding', 'finish'] : ['start', 'sample', 'finding', 'finish'];
+  const number = Number(n);
+  if (!actions.includes(action) || !Number.isInteger(number) || number < 1)
+    throw new Error(`Use: qs ${stage} ${actions.join('|')} <slug> <chapter>`);
+  const extra = Object.keys(values).filter((k) => !['db', 'session', ...ALLOWED[action]].includes(k));
+  if (extra.length) throw new Error(`\`${stage} ${action}\` does not take --${extra.join(', --')}.`);
+  const session = requireSession(values.session);
+  return withDb(values.db, (db) =>
+    db.$client
+      .transaction(() => {
+        const r = recordsFor(db, requireWork(db, slug).slug, number);
+        if (action === 'start') return start(db, stage, r, session, values);
+        const own = r.reviews.find((x) => x.session === session && x.stage === stage && !x.verdict);
+        if (!own) throw new Error(`This session has no open ${stage} here. Run \`qs ${stage} start\` first.`);
+        if (action === 'sample') return sampleDone(db, r, own, values);
+        return action === 'finding' ? finding(db, r, own, values) : finish(db, r, own, values);
+      })
+      .immediate(),
+  );
+}
+
+export const review = (argv: string[]) => run('review', argv);
+export const verify = (argv: string[]) => run('verify', argv);

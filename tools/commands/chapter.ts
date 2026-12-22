@@ -1,9 +1,9 @@
 // qs chapter get|put
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
-import { chapters } from '../../src/db/schema';
+import { chapters, reviews } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { assertReadable, dbOption, readText, requireWork, withDb } from './shared';
+import { assertReadable, currentSession, dbOption, readText, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -34,12 +34,22 @@ export function chapter(argv: string[]): string {
     }
     const body = readText(values.file);
     const bodyHash = hashText(body);
+    // Whoever changes the text outside a review counts as its drafter, so cannot review or verify it.
+    // A session with a review record is barred from the other stage by that record.
+    const session = values.session ?? currentSession();
+    const reviewing =
+      session !== undefined &&
+      db
+        .select({ session: reviews.session })
+        .from(reviews)
+        .where(and(eq(reviews.work, work.slug), eq(reviews.chapter, number)))
+        .all()
+        .some((r) => r.session === session);
+    const changed = old?.bodyHash !== bodyHash;
+    const draftSession = values.session ?? (changed && !reviewing ? session : undefined);
     db.$client.transaction(() => {
       if (old) {
-        db.update(chapters)
-          .set({ body, bodyHash, title, note, position, draftSession: values.session })
-          .where(here)
-          .run();
+        db.update(chapters).set({ body, bodyHash, title, note, position, draftSession }).where(here).run();
       } else {
         if (!title) throw new Error('A new chapter needs --title.');
         db.insert(chapters)
@@ -51,7 +61,7 @@ export function chapter(argv: string[]): string {
             note,
             body,
             bodyHash,
-            draftSession: values.session,
+            draftSession,
           })
           .run();
       }
