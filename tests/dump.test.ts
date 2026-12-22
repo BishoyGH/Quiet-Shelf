@@ -97,6 +97,40 @@ test('dump, restore and dump again give the same files', () => {
   closeDb(restored);
 });
 
+test('an alignment is dumped as one entry, and restored in the same order with its reasons', () => {
+  const { db, dbPath, dir } = sample('aligned');
+  const h = hashText(body);
+  const at = { work: 'the-cats-of-ulthar', chapter: 1, sourceId: 'o', chapterHash: h, sourceHash: h };
+  const match = (id: string, arabicParagraphs: number[], sourceParagraphs: number[], reason: string | null = null) =>
+    db
+      .insert(s.alignments)
+      .values({ ...at, id, arabicParagraphs, sourceParagraphs, reason })
+      .run();
+  match('b', [], [3], 'محذوفة عمدًا');
+  match('c', [2, 3], [4], 'arabic 3 joined by hand to source 4');
+  match('d', [4], [], 'A translator note');
+  const all = (from: typeof db) =>
+    from
+      .select()
+      .from(s.alignments)
+      .orderBy(s.alignments.id)
+      .all()
+      .map(({ id: _, ...rest }) => rest);
+  const before = all(db);
+  dump(db, dir, dbPath);
+  closeDb(db);
+  const work = JSON.parse(readDump(dir).get('works/the-cats-of-ulthar/work.json') ?? '');
+  expect(work.alignments).toHaveLength(1);
+  expect(work.alignments[0].matches).toBe('1:1+2 :3 2+3:4 4:');
+
+  const copy = join(root, 'aligned-copy.sqlite');
+  restore(copy, dir);
+  const restored = openDb(copy);
+  expect(all(restored)).toEqual(before);
+  expect(difference(restored, dir)).toEqual([]);
+  closeDb(restored);
+});
+
 test('dump refuses a chapter edited without its hash', () => {
   const { db, dir } = sample('edited');
   db.update(s.chapters).set({ body: 'نص آخر' }).run();

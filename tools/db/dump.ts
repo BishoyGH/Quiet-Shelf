@@ -62,6 +62,46 @@ const rows = (db: Db, table: unknown, keys: readonly string[]) =>
 const without = (row: Row, ...keys: string[]) =>
   Object.fromEntries(Object.entries(row).filter(([k]) => !keys.includes(k)));
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
+// The alignment of one chapter with one source is one entry, because there are tens of thousands of matches:
+// "1:1 2+3:2 :3" matches Arabic paragraph 1 with 1, 2 and 3 with 2, and leaves source paragraph 3 without a partner.
+// A match has no lasting identity, so its ID is not kept, only its place in the order.
+const KEYS = ['chapter', 'sourceId', 'chapterHash', 'sourceHash'] as const;
+type Packed = Row & { matches: string; reasons?: Record<string, string> };
+
+function packAlignments(list: Row[]): Packed[] {
+  const groups = new Map<string, Row[]>();
+  for (const row of list) {
+    const key = JSON.stringify(KEYS.map((k) => row[k]));
+    groups.set(key, [...(groups.get(key) ?? []), row]);
+  }
+  return [...groups.values()]
+    .map((group) => {
+      const name = (a: Row) =>
+        `${(a.arabicParagraphs as number[]).join('+')}:${(a.sourceParagraphs as number[]).join('+')}`;
+      const reasons = group.filter((a) => a.reason !== null).map((a) => [name(a), a.reason as string]);
+      return {
+        ...Object.fromEntries(KEYS.map((k) => [k, group[0]![k]])),
+        matches: group.map(name).join(' '),
+        ...(reasons.length && { reasons: Object.fromEntries(reasons) }),
+      };
+    })
+    .sort(compare(KEYS));
+}
+
+function unpackAlignment({ matches, reasons, ...keys }: Packed): Row[] {
+  const numbers = (part = '') => (part ? part.split('+').map(Number) : []);
+  return matches.split(' ').map((match) => {
+    const [arabic, source] = match.split(':');
+    return {
+      ...keys,
+      id: Bun.randomUUIDv7(),
+      arabicParagraphs: numbers(arabic),
+      sourceParagraphs: numbers(source),
+      reason: reasons?.[match] ?? null,
+    };
+  });
+}
+
 const chapterFile = (number: unknown) => `chapter-${String(number).padStart(2, '0')}.md`;
 
 // Every dump file as path (relative to the dump folder) → content.
@@ -86,7 +126,7 @@ export function render(db: Db, { verify = true } = {}): Map<string, string> {
     // Left out when empty: most works have none.
     for (const [name, list] of Object.entries(own))
       if ((name !== 'edits' && name !== 'alignmentEdits') || list.length)
-        out[name] = list.map((r) => without(r, 'work', 'body'));
+        out[name] = name === 'alignments' ? packAlignments(list) : list.map((r) => without(r, 'work', 'body'));
     out.findings = findings.filter((f) => reviews.has(f.review));
     files.set(`works/${slug}/work.json`, json(out));
   }
@@ -198,7 +238,8 @@ function load(db: Db, files: Map<string, string>) {
     for (const [name, table] of SHARED.slice(3)) for (const row of parse(`${name}.json`)) insert(table, row);
     for (const { slug, data } of works) {
       for (const [name, table] of PER_WORK) {
-        for (const row of data[name] ?? []) {
+        const list = data[name] ?? [];
+        for (const row of name === 'alignments' ? (list as Packed[]).flatMap(unpackAlignment) : list) {
           if (name !== 'chapters') {
             insert(table, { ...row, work: slug });
             continue;

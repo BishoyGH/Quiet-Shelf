@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
+      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "sourceHash": "9d1ed09a6b76fb73322922158b3d7194051673ebc48f13e4357bcd699b7aaa2e",
+      "matches": "1+2:10 3+4:11 5:12+13 6+7:14 8:15+16 9+10:17+18 11+12:19+20 13+14:21+22 15+16:23+24 17+18:25+26 19+20+21:27 22:28+29+30 23:31 24+25:32+33 26+27:34+35 28+29:36 30+31:37+38 32+33:39+40 34+35:41+42 36+37:43+44 38+39:45+46 40:47 41:48+49 42+43+44:50 45+46:51+52 47:53+54 48+49:55+56 50:57 51+52:58+59 53+54:60+61 55+56:62+63 57+58:64+65"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-b9c6-73e4-bd76-123d645b00a8",
+      "chapter": 1,
+      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:10.982Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Алёхин» is in the source but its glossary form «أليوخين» is not in the text.\nfail: «Пелагея» is in the source but its glossary form «بيلاغيا» is not in the text."
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

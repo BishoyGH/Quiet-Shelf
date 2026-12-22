@@ -123,10 +123,125 @@
       "url": "https://www.gutenberg.org/ebooks/389",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1+2:6+7 3+4:8+9 5+6:10+11 7:12 8+9:13+14 10+11:15+16 12+13:17+18 14+15:19+20 16+17:21+22 18+19:23+24 20+21:25+26 22+23:27+28 24+25:29+30 26+27:31+32 28+29:33+34 30+31:35+36 32+33:37+38 34+35:39+40 36:41 37+38:42+43 39:44"
+    },
+    {
+      "chapter": 2,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1:46 2+3:47+48 4+5:49+50 6+7:51+52 8:53 9+10:54+55 11+12:56+57 13+14:58+59 15:60 16+17:61+62"
+    },
+    {
+      "chapter": 3,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1+2:64+65 3+4:66+67 5:68 6+7:69+70 8+9:71+72 10:73 11+12:74+75 13+14:76+77 15+16:78+79 17:80 18+19:81+82 20+21:83+84 22+23:85+86 24+25:87+88 26+27:89+90 28+29:91 30:92+93 31+32:94+95 33+34:96+97 35+36:98+99 37+38:100+101"
+    },
+    {
+      "chapter": 4,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1+2:103+104 3:105 4+5:106+107 6+7:108+109 8:110 9+10:111+112 11:113 12:114+115+116 13+14+15:117 16+17:118+119 18+19:120+121 20+21:122+123 22:124 23+24:125+126 25+26:127+128 27+28:129+130 29+30:131+132 31+32:133+134 33+34:135+136"
+    },
+    {
+      "chapter": 5,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1:138+139 2+3:140 4:141 5+6:142+143 7+8:144+145 9+10:146 11+12:147+148 13+14:149+150 15+16:151+152 17+18:153+154 19+20:155+156 21+22:157+158 23:159 24:160+161 25+26:162 27:163 28+29:164+165 30+31:166+167 32+33:168+169 34+35:170+171 36+37:172+173 38+39+40:174 41+42:175+176 43:177+178+179 44:180 45+46:181+182 47+48:183+184 49+50:185+186 51+52:187+188 53+54:189+190 55+56:191+192 57+58+59:193 60:194+195 61+62:196+197 63+64:198+199 65+66:200+201 67+68:202+203 69+70:204+205 71+72:206+207"
+    },
+    {
+      "chapter": 6,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1+2:209+210 3:211 4+5:212+213 6+7:214+215 8+9:216+217 10+11:218+219 12+13:220+221 14+15:222+223 16+17:224+225 18+19:226+227 20+21:228+229 22+23:230+231 24+25:232+233 26:234 27+28:235+236 29+30:237+238 31+32:239+240 33:241 34:242+243 35+36:244 37+38:245+246 39+40:247+248 41+42:249+250 43+44:251+252 45+46:253+254 47+48:255+256 49+50:257+258 51+52:259+260 53+54:261+262"
+    },
+    {
+      "chapter": 7,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1+2:264+265 3+4:266+267 5+6:268+269 7+8:270+271 9+10:272+273 11+12:274+275 13+14:276+277 15+16:278+279 17+18:280+281 19+20:282+283 21+22:284+285 23+24:286+287 25+26:288+289 27+28:290+291 29+30:292+293 31+32:294+295 33+34:296+297 35:298 36+37:299+300 38+39:301+302 40+41:303+304 42+43:305+306 44+45:307+308 46+47:309 48:310+311"
+    },
+    {
+      "chapter": 8,
+      "sourceId": "5bdd43d876a73d08",
+      "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "matches": "1:313 2+3:314+315 4+5:316+317 6+7:318+319 8+9:320+321 10+11:322+323 12+13:324+325 14+15:326+327 16+17:328+329 18+19:330 20:331+332"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-fc00-7679-9ea9-9710ec0dd850",
+      "chapter": 1,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:27.936Z"
+    },
+    {
+      "id": "01a29df4-fca7-76c2-943e-a3204bea8337",
+      "chapter": 2,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.103Z"
+    },
+    {
+      "id": "01a29df4-fd65-73b6-ada6-044e50ad235f",
+      "chapter": 3,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.293Z"
+    },
+    {
+      "id": "01a29df4-fe08-7596-9c0b-36787c16cd96",
+      "chapter": 4,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.456Z"
+    },
+    {
+      "id": "01a29df4-fec4-74fa-b061-687595204ddf",
+      "chapter": 5,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.644Z"
+    },
+    {
+      "id": "01a29df4-ff74-7680-9bb8-29d7a9d33bdf",
+      "chapter": 6,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.820Z"
+    },
+    {
+      "id": "01a29df5-0008-762d-98b8-e24ea5f7518a",
+      "chapter": 7,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:28.968Z"
+    },
+    {
+      "id": "01a29df5-00b7-7057-ad51-b1a0c79c206c",
+      "chapter": 8,
+      "sourceId": "5bdd43d876a73d08",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:29.143Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -141,8 +256,8 @@
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -157,8 +272,8 @@
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
     },
     {
       "chapter": 1,
@@ -173,8 +288,8 @@
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -197,8 +312,8 @@
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -213,8 +328,8 @@
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
     },
     {
       "chapter": 2,
@@ -229,8 +344,8 @@
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -253,8 +368,8 @@
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
@@ -269,8 +384,8 @@
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
@@ -285,8 +400,8 @@
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
@@ -309,8 +424,8 @@
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 4,
@@ -325,8 +440,8 @@
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
     },
     {
       "chapter": 4,
@@ -341,8 +456,8 @@
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 4,
@@ -365,8 +480,8 @@
       "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 5,
@@ -381,8 +496,8 @@
       "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 5,
@@ -397,8 +512,8 @@
       "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 5,
@@ -421,8 +536,8 @@
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
@@ -437,8 +552,8 @@
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Mayfair» is in the source but its glossary form «ميفير» is not in the text."
     },
     {
       "chapter": 6,
@@ -453,8 +568,8 @@
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
@@ -477,8 +592,8 @@
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
@@ -493,8 +608,8 @@
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
@@ -509,8 +624,8 @@
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
@@ -533,8 +648,8 @@
       "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 8,
@@ -549,8 +664,8 @@
       "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Robert» is in the source but its glossary form «روبير» is not in the text.\nfail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
     },
     {
       "chapter": 8,
@@ -565,8 +680,8 @@
       "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 8,

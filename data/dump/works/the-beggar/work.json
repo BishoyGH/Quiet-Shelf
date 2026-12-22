@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-97d8-72a3-a441-913ad04a9adf",
+      "chapterHash": "71cdbf9c6b2ddd72267c0c097c5c79fb55658e44276078b3a6630aede47d6d7e",
+      "sourceHash": "7b98bcca118ca6d299da94f43613ed44ba34b04162803dd5690081180a68b33f",
+      "matches": "1+2:7 3+4:8+9 5+6:10+11 7+8:12+13 9:14 10+11:15+16 12+13:17+18 14+15:19+20 16:21 17+18:22+23 19:24 20+21:25+26 22+23:27+28 24:29+30 25:31 26+27:32+33 28+29:34+35 30+31:36+37 32+33:38+39 34+35:40+41 36+37:42 38:43+44 39+40:45+46 41+42:47 43+44:48+49 45+46:50+51 47:52+53 48+49:54+55 50+51:56 52:57"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-e21b-74f5-bbf3-c615b3a79417",
+      "chapter": 1,
+      "sourceId": "01a2939f-97d8-72a3-a441-913ad04a9adf",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:21.307Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "71cdbf9c6b2ddd72267c0c097c5c79fb55658e44276078b3a6630aede47d6d7e",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "71cdbf9c6b2ddd72267c0c097c5c79fb55658e44276078b3a6630aede47d6d7e",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "71cdbf9c6b2ddd72267c0c097c5c79fb55658e44276078b3a6630aede47d6d7e",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

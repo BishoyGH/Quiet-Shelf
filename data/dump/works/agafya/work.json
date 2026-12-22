@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
+      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
+      "sourceHash": "fbf66d801bbedcd01f46de893842011b6bdefa5c190ab8bceafadeffa0cf3290",
+      "matches": "1+2:8 3+4:9+10 5+6:11+12 7+8:13+14 9+10:15+16 11+12:17+18 13+14:19+20 15+16:21+22 17:23 18+19:24+25 20+21:26+27 22:28 23+24:29+30 25+26:31+32 27:33 28+29:34+35 30+31:36+37 32+33:38+39 34+35:40+41 36+37:42+43 38+39:44+45 40+41:46+47 42+43:48+49 44+45:50+51 46:52 47+48:53+54 49+50:55+56 51+52:57+58 53+54:59+60 55+56:61+62 57+58:63+64 59+60:65+66 61:67 62+63:68+69 64+65:70+71 66+67:72+73 68:74 69+70:75+76 71+72:77+78 73+74:79+80 75+76:81+82 77+78:83+84 79:85 80+81:86+87 82+83:88+89 84+85:90+91 86:92 87+88:93+94 89+90:95+96 91+92:97+98 93+94:99+100 95+96:101+102 97:103 98+99:104+105 100+101:106+107 102+103:108+109"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-5d31-723c-8858-910fc964aa3c",
+      "chapter": 1,
+      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:47.281Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

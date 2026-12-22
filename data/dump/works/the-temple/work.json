@@ -52,10 +52,27 @@
       "url": "https://www.gutenberg.org/ebooks/79842",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "2f35b1dd5bbf9549",
+      "chapterHash": "b4ad0bdb07bb414976097687363dbf2add59a348469f8081600abacd7586de67",
+      "sourceHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5",
+      "matches": "1:4+5 2+3+4:6 5+6:7+8 7+8:9+10 9+10:11+12 11+12:13+14 13+14:15+16 15:17 16+17:18+19 18+19:20+21 20+21:22+23 22+23:24+25 24+25:26+27 26+27:28+29 28+29:30+31 30+31:32+33 32+33:34+35 34+35:36+37 36+37:38+39 38+39:40+41 40+41:42+43 42+43:44+45 44+45:46 46:47+48 47:49"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-53d7-7238-8233-f4f08eaf8613",
+      "chapter": 1,
+      "sourceId": "2f35b1dd5bbf9549",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:50.423Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -70,8 +87,8 @@
       "chapterHash": "b4ad0bdb07bb414976097687363dbf2add59a348469f8081600abacd7586de67",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -86,8 +103,8 @@
       "chapterHash": "b4ad0bdb07bb414976097687363dbf2add59a348469f8081600abacd7586de67",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «shrine» is in the source but its glossary form «المزار» is not in the text."
     },
     {
       "chapter": 1,
@@ -102,8 +119,8 @@
       "chapterHash": "b4ad0bdb07bb414976097687363dbf2add59a348469f8081600abacd7586de67",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

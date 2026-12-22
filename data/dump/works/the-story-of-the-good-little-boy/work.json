@@ -41,10 +41,27 @@
       "url": "https://www.gutenberg.org/ebooks/3189",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "168e60b150392c10",
+      "chapterHash": "ea141fca27dcb3312067bf14e40b067132690f06ce6a76013dcd071289b7c9d3",
+      "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
+      "matches": "1+2:162 3+4:163+164 5+6:165+166 7:167+168 8:169 9+10:170+171 11+12:172+173"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-5241-7488-94cf-f3c9194417a1",
+      "chapter": 1,
+      "sourceId": "168e60b150392c10",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:50.017Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -59,8 +76,8 @@
       "chapterHash": "ea141fca27dcb3312067bf14e40b067132690f06ce6a76013dcd071289b7c9d3",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -75,8 +92,8 @@
       "chapterHash": "ea141fca27dcb3312067bf14e40b067132690f06ce6a76013dcd071289b7c9d3",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -91,8 +108,8 @@
       "chapterHash": "ea141fca27dcb3312067bf14e40b067132690f06ce6a76013dcd071289b7c9d3",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

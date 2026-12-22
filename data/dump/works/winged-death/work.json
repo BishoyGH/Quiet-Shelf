@@ -45,10 +45,27 @@
       "url": "https://en.wikisource.org/wiki/Winged_Death",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "5c6174ca373c7561959943a1763876fe9ebf29ba319af6b42a3e04fd32a158db"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "601a534e01de74f6",
+      "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
+      "sourceHash": "5c6174ca373c7561959943a1763876fe9ebf29ba319af6b42a3e04fd32a158db",
+      "matches": "1+2+3:8 4:9 5+6:10+11 7:12+13 8+9:14 10:15 11+12:16+17 13:18 14+15:19+20 16+17:21+22 18:23 19+20:24+25 21+22:26+27 23+24:28+29 25:30 26+27:31+32 28+29:33+34 30+31:35+36 32+33:37+38 34+35:39+40 36+37:41+42 38+39:43+44 40:45 41+42:46+47 43+44:48+49 45+46:50+51 47+48:52+53 49+50:54+55 51+52:56+57 53+54:58+59 55+56:60+61 57:62 58+59:63+64 60+61:65+66 62+63:67+68 64+65:69+70 66:71+72+73 67+68:74 69+70:75+76 71+72:77+78 73:79 74+75:80+81 76+77:82+83 78+79:84+85 80+81:86+87 82+83:88+89 84+85:90+91 86:92+93 87+88:94 89:95 90+91:96+97 92+93:98+99 94+95:100+101 96+97:102+103 98+99:104+105 100+101:106+107 102:108 103+104:109+110 105+106:111+112 107+108:113+114"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-e934-7033-965f-588788b9ba04",
+      "chapter": 1,
+      "sourceId": "601a534e01de74f6",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:34:28.660Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -63,8 +80,8 @@
       "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -79,8 +96,8 @@
       "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "82859c59e093ed4c99afcf8f281e9ae6104f7c3cdeb7ef702c04fb13909e936b",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

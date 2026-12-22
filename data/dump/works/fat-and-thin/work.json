@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
+      "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
+      "sourceHash": "dbcb2d1c161db21dc8df7eb63b4e05296acf8fe73d5129444258bb6eb3c4c859",
+      "matches": "1+2:7 3+4:8+9 5+6:10+11 7:12 8+9:13+14 10+11:15+16 12+13:17+18 14+15:19+20 16+17:21+22 18:23"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-a502-7515-90a5-ced8f4311841",
+      "chapter": 1,
+      "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:05.666Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -69,7 +86,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 18 matched Arabic paragraphs against 17 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Нафанаил» is in the source but its glossary form «نافانائيل» is not in the text."
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "087ab356199041b370100e0e665671c61be4356abaf04b6d4c77988ec36980ea",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

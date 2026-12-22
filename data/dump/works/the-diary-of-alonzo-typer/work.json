@@ -49,10 +49,27 @@
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_31/Issue_2/The_Diary_of_Alonzo_Typer",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "4a5a588059a8850dc3096797b241fdae5a1a11a239eae85448c73129aa530a04"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "19bf171422da3fd2",
+      "chapterHash": "8914778b24c2365983ec6af4f3cbb1b34b45764280e92256b5fe771154db3bcd",
+      "sourceHash": "4a5a588059a8850dc3096797b241fdae5a1a11a239eae85448c73129aa530a04",
+      "matches": "1+2:9+10 3+4:11+12 5:13 6:14+15+16 7+8:17+18 9+10:19+20 11+12:21+22 13+14:23+24 15+16:25+26 17+18:27+28 19+20:29+30 21:31 22+23:32+33 24+25:34 26:35+36 27+28:37+38 29+30:39+40 31+32:41+42 33+34:43+44 35:45 36+37:46+47 38+39:48+49 40+41:50+51 42+43:52+53 44+45:54+55 46+47:56+57 48+49:58+59 50+51:60 52:61+62 53+54:63+64 55+56:65 57:66+67 58+59:68+69 60+61:70+71 62+63:72+73 64+65:74+75 66+67:76+77 68+69:78+79 70+71:80+81 72+73:82 74:83+84 75+76:85+86 77+78:87+88 79+80:89+90 81+82:91+92 83+84:93+94 85+86:95+96 87:97 88+89:98+99 90+91:100+101 92:102 93+94:103 95:104+105+106 96+97:107 98+99:108+109 100+101:110 102:111+112 103+104:113+114"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-f22c-735f-a607-14502ea770b4",
+      "chapter": 1,
+      "sourceId": "19bf171422da3fd2",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:25.420Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -67,8 +84,8 @@
       "chapterHash": "8914778b24c2365983ec6af4f3cbb1b34b45764280e92256b5fe771154db3bcd",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -83,8 +100,8 @@
       "chapterHash": "8914778b24c2365983ec6af4f3cbb1b34b45764280e92256b5fe771154db3bcd",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Necronomicon» is in the source but its glossary form «النيكرونوميكون» is not in the text."
     },
     {
       "chapter": 1,
@@ -99,8 +116,8 @@
       "chapterHash": "8914778b24c2365983ec6af4f3cbb1b34b45764280e92256b5fe771154db3bcd",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

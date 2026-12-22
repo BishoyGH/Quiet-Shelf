@@ -45,10 +45,27 @@
       "url": "https://en.wikisource.org/wiki/The_Night_Ocean",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "e45da9d9362448f9e2246b9e979fe33834892a6cf1adc5713d02503861a90511"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "f024d79807f51e24",
+      "chapterHash": "0558bc796e97300c930bc2477cf6b6837686fd835502e13ec48d431b3de34bb5",
+      "sourceHash": "e45da9d9362448f9e2246b9e979fe33834892a6cf1adc5713d02503861a90511",
+      "matches": "1:3+4 2:5+6+7 3+4:8+9 5+6:10+11 7+8:12+13 9:14 10+11:15 12+13:16+17 14+15:18+19 16+17:20+21 18+19:22+23 20+21:24+25 22+23:26+27 24+25:28+29 26:30+31 27+28:32+33 29:34 30+31:35+36 32+33:37+38 34+35:39+40 36+37:41+42 38+39:43+44 40+41:45+46 42+43:47+48 44+45:49+50 46+47:51+52 48+49:53+54 50:55"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-401b-7467-ae0d-57423c0da538",
+      "chapter": 1,
+      "sourceId": "f024d79807f51e24",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:45.371Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -64,7 +81,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 50 matched Arabic paragraphs against 53 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -79,8 +96,8 @@
       "chapterHash": "0558bc796e97300c930bc2477cf6b6837686fd835502e13ec48d431b3de34bb5",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «R. H. Barlow» is in the source but its glossary form «روبرت هـ. بارلو» is not in the text."
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "0558bc796e97300c930bc2477cf6b6837686fd835502e13ec48d431b3de34bb5",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

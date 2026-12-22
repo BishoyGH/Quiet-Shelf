@@ -57,7 +57,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-7fca-7562-8770-aef8343aaed6",
+      "chapterHash": "362cee2092c76bb0c7a551bcca9b746e993f9f68eb89b79220f860086498b2fc",
+      "sourceHash": "ff56ee7e7c2d3359473f8a531e7dce2705e703f71421727eaece3eb6c6094932",
+      "matches": "1:8+9 2+3:10+11 4+5:12+13 6+7:14+15 8+9:16+17 10:18+19 11+12:20+21 13+14:22+23 15+16:24+25 17+18:26+27 19+20:28+29 21+22:30+31"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-bee5-7137-938a-4aaeb38f2906",
+      "chapter": 1,
+      "sourceId": "01a2939f-7fca-7562-8770-aef8343aaed6",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:12.293Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -73,7 +90,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 22 matched Arabic paragraphs against 24 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -88,8 +105,8 @@
       "chapterHash": "362cee2092c76bb0c7a551bcca9b746e993f9f68eb89b79220f860086498b2fc",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -104,8 +121,8 @@
       "chapterHash": "362cee2092c76bb0c7a551bcca9b746e993f9f68eb89b79220f860086498b2fc",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
