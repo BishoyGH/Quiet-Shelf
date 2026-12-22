@@ -168,6 +168,10 @@ test('glossary: a name in the source needs its Arabic form, and a known variant 
     expect(results(glossary, text, not('الخادم'))).toEqual(['fail']);
   for (const text of ['دخلت الخادمة', 'دخل خادم']) expect(results(glossary, text, not('الخادم'))).toEqual(['warn']);
   expect(results(glossary, 'التفاح والخوخ', not('خوخ'))).toEqual(['fail']);
+  const ending = (text: string) => glossary.run(ctx(text, not('خوخ'))).map((f) => f.value);
+  expect(ending('أكل خوخًا')).toEqual(['خوخ']); // with an ending it warns and can be accepted
+  expect(ending('وخوخها')).toEqual(['خوخ']);
+  expect(ending('الخوخة')).toEqual([undefined]);
   // A name that is only in a paragraph left out on purpose is not missing.
   const noted = (reason: string) => ({
     glossary: g,
