@@ -88,7 +88,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rha».\nfail: Latin sentence left in: «Ei! Ei! Ei! Ei».\nfail: Latin sentence left in: «Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth».\nfail: Unmatched « » quotation marks in the paragraph that starts: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك"
+      "details": "fail: Latin sentence left in: «Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rha».\nfail: Latin sentence left in: «Ei! Ei! Ei! Ei».\nfail: Latin sentence left in: «Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth».\nfail: Unmatched « » quotation marks in the paragraph that starts: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك"
     },
     {
       "chapter": 1,

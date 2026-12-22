@@ -95,7 +95,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «أذكر الشفق والقمر والأغاني الناعمة، والنافذة التي هُدهدت عن\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «ليكن، أيها الصغير؛ إن كان أحد في هذا المكان الحجري يتوق إلى"
+      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أذكر الشفق والقمر والأغاني الناعمة، والنافذة التي هُدهدت عن\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ليكن، أيها الصغير؛ إن كان أحد في هذا المكان الحجري يتوق إلى"
     },
     {
       "chapter": 1,

@@ -88,7 +88,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وطارت وطارت».\nwarn: Doubled word «وتتلمس وتتلمس».\nwarn: Doubled word «وتقهقه وتقهقه».\nwarn: A quotation opens again over 17 paragraphs, or a » is missing in it. It starts: «راندولف كارتر»، قال الصوت، «لقد جئت لترى العظماء الذين لا ي"
+      "details": "warn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وطارت وطارت».\nwarn: Doubled word «وتتلمس وتتلمس».\nwarn: Doubled word «وتقهقه وتقهقه».\nwarn: A quotation opens again over 17 paragraphs, or a » is missing in it: «راندولف كارتر»، قال الصوت، «لقد جئت لترى العظماء الذين لا ي"
     },
     {
       "chapter": 1,

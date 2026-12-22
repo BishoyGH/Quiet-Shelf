@@ -381,7 +381,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «أفسدت حادثة مؤسفة الحفلة الصغيرة التي أقامها السيدان ديبيين"
+      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أفسدت حادثة مؤسفة الحفلة الصغيرة التي أقامها السيدان ديبيين"
     },
     {
       "chapter": 2,
@@ -493,7 +493,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 22 paragraphs, or a » is missing in it. It starts: «بدا السيدان ديبيين وبوليني يزدادان اهتياجًا، وبدا أن لديهما"
+      "details": "warn: A quotation opens again over 22 paragraphs, or a » is missing in it: «بدا السيدان ديبيين وبوليني يزدادان اهتياجًا، وبدا أن لديهما"
     },
     {
       "chapter": 4,
@@ -605,7 +605,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «في نهاية العرض يعطيني دائمًا فرنكين، وأحيانًا خمسة، وأحيانً"
+      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في نهاية العرض يعطيني دائمًا فرنكين، وأحيانًا خمسة، وأحيانً"
     },
     {
       "chapter": 6,
@@ -1053,7 +1053,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «لم أكن أحلم يا عزيزي، كنتُ خارج غرفتي دون أن أعرف كيف. أنت \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «نعم، لكنني علمتُ أن كل ذلك موجود وأنه ليس في تلك البحيرة ال\nwarn: A quotation opens again over 7 paragraphs, or a » is missing in it. It starts: «الرعب!» قالت. «هذا هو الأمر المروع فيه. إنه يملؤني رعبًا وم\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «نعم، لو عشتُ مئة سنة لظللتُ أسمع صيحة الحزن والغضب فوق الإن\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «ثم فحّ عليّ. \"آه، أخيفك، أليس كذلك؟... أظن ذلك!... ربما تظن\nfail: Unmatched \" quotation mark."
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لم أكن أحلم يا عزيزي، كنتُ خارج غرفتي دون أن أعرف كيف. أنت \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لكنني علمتُ أن كل ذلك موجود وأنه ليس في تلك البحيرة ال\nwarn: A quotation opens again over 7 paragraphs, or a » is missing in it: «الرعب!» قالت. «هذا هو الأمر المروع فيه. إنه يملؤني رعبًا وم\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، لو عشتُ مئة سنة لظللتُ أسمع صيحة الحزن والغضب فوق الإن\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ثم فحّ عليّ. \"آه، أخيفك، أليس كذلك؟... أظن ذلك!... ربما تظن\nfail: Unmatched \" quotation mark."
     },
     {
       "chapter": 14,
@@ -1837,7 +1837,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «أقول لك إنني قبّلتها هكذا، على جبينها... ولم تسحب جبينها عن"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أقول لك إنني قبّلتها هكذا، على جبينها... ولم تسحب جبينها عن"
     },
     {
       "chapter": 28,

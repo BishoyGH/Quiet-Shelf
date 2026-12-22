@@ -189,8 +189,12 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   // A quotation inside another may start a line or a paragraph.
   expect(results(leftovers, '«قال لي:\n«اذهب» فذهبت»')).toEqual([]);
   expect(results(leftovers, '«قال لي:\n\n«اذهب» فذهبت»')).toEqual(['warn']);
-  expect(results(leftovers, '«قال لي:\n«اذهب»\n\n«فذهبت»»')).toEqual(['warn']);
-  expect(results(leftovers, '«أولا؟\n«ثانيا؟»\n\n«نعم».\n\n«لا».\n\n«ربما»».')).toEqual(['fail', 'warn']);
+  expect(results(leftovers, '«قال لي:\n«اذهب»\n\n«فذهبت»»')).toEqual(['warn', 'warn']);
+  expect(results(leftovers, '«أولا؟\n«ثانيا؟»\n\n«نعم».\n\n«لا».\n\n«ربما»».')).toEqual(['warn', 'warn']);
+  expect(results(leftovers, '«قال:\n\n«قم»\n\n«اذهب»\n\n«عد»»')).not.toContain('fail');
+  // What comes before a quotation does not change whether it balances.
+  for (const text of ['«قال:\n«قم»\n\n«فقمت»»', '«قال\n\n«قم»\n\n«فقمت»»'])
+    for (const before of ['', '«أ؟\n«ب؟»\n\n']) expect(results(leftovers, before + text)).not.toContain('fail');
   expect(results(leftovers, '«أولا\n\nثانيا»')).toEqual(['fail']);
   expect(results(leftovers, '«أولا\n\n«ثانيا')).toEqual(['fail', 'warn']);
   expect(results(leftovers, 'قال «نعم»».')).toEqual(['fail']);

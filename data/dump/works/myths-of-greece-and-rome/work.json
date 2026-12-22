@@ -737,7 +737,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أنا آتٍ من أرضٍ في اللُّجّة الساطعة بالشمس،\\ حيث تنبت الحدا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «جزر المباركين، كما يقولون،\\ جزر المباركين،\\ هادئة سعيدة ليل\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «عن بروميثيوس، كيف بلا خوف\\ على حصون أولمبوس اللامعة\\ وضع قد\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «الإله الصانع الأعرج،\\ الشهير، شكّل من الطين الليّن\\ صورة عذ"
+      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا آتٍ من أرضٍ في اللُّجّة الساطعة بالشمس،\\ حيث تنبت الحدا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «جزر المباركين، كما يقولون،\\ جزر المباركين،\\ هادئة سعيدة ليل\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «عن بروميثيوس، كيف بلا خوف\\ على حصون أولمبوس اللامعة\\ وضع قد\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «الإله الصانع الأعرج،\\ الشهير، شكّل من الطين الليّن\\ صورة عذ"
     },
     {
       "chapter": 1,
@@ -961,7 +961,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ثم التفت على الغراب،\\ \"أيها الثرثار الماجن! انظر مصيرك!\\ لن\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ثم الملك أدميتوس، الذي كان\\ ذا ذوق نقي بحق إلهي،\\ قضى بأن غ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «خفّفي، أيتها الهاربة الجميلة، خفّفي سرعتك،\\ وأطردي مخاوفك، \nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أورفيوس بعوده جعل الأشجار،\\ وقمم الجبال المتجمدة،\\ تحني نفس"
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم التفت على الغراب،\\ \"أيها الثرثار الماجن! انظر مصيرك!\\ لن\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم الملك أدميتوس، الذي كان\\ ذا ذوق نقي بحق إلهي،\\ قضى بأن غ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «خفّفي، أيتها الهاربة الجميلة، خفّفي سرعتك،\\ وأطردي مخاوفك، \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «أورفيوس بعوده جعل الأشجار،\\ وقمم الجبال المتجمدة،\\ تحني نفس"
     },
     {
       "chapter": 5,
@@ -1073,7 +1073,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ناب الخنزير الأبيض قد اخترق فخذه البيضاء.\\ * * * * *\\ «يرقد"
+      "details": "fail: Unmatched * (italic).\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ناب الخنزير الأبيض قد اخترق فخذه البيضاء.\\ * * * * *\\ «يرقد"
     },
     {
       "chapter": 7,
@@ -1577,7 +1577,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «أنا يانوس؛ أقدم الحكام؛\\ أنظر إلى الأمام، وإلى الوراء، وإلى"
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا يانوس؛ أقدم الحكام؛\\ أنظر إلى الأمام، وإلى الوراء، وإلى"
     },
     {
       "chapter": 16,

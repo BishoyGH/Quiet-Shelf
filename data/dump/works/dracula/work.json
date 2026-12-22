@@ -352,7 +352,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «في بيرفليت، على طريق جانبي، عثرتُ على مكان كالذي بدا مطلوبً"
+      "details": "warn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في بيرفليت، على طريق جانبي، عثرتُ على مكان كالذي بدا مطلوبً"
     },
     {
       "chapter": 2,
@@ -912,7 +912,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it. It starts: «_17 سبتمبر._\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it. It starts: «_20 سبتمبر._\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: «_18 سبتمبر._"
+      "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_17 سبتمبر._\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_20 سبتمبر._\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_18 سبتمبر._"
     },
     {
       "chapter": 12,
@@ -1080,7 +1080,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «_27 سبتمبر._"
+      "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_27 سبتمبر._"
     },
     {
       "chapter": 15,
@@ -1360,7 +1360,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Potter’s Court».\nfail: Latin sentence left in: «rated Bread Company».\nfail: Latin sentence left in: «Count de Ville».\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: «_1 أكتوبر._"
+      "details": "fail: Latin sentence left in: «Potter’s Court».\nfail: Latin sentence left in: «rated Bread Company».\nfail: Latin sentence left in: «Count de Ville».\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_1 أكتوبر._"
     },
     {
       "chapter": 20,
@@ -1584,7 +1584,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «ignotum pro magnifico».\nwarn: Doubled word «وكبر وكبر».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «لمّا عرفت أنّه يريد العودة إلى ترانسلفانيا، تأكّدت أنّه لا "
+      "details": "fail: Latin sentence left in: «ignotum pro magnifico».\nwarn: Doubled word «وكبر وكبر».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لمّا عرفت أنّه يريد العودة إلى ترانسلفانيا، تأكّدت أنّه لا "
     },
     {
       "chapter": 24,
@@ -1640,7 +1640,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «particulari ad universale».\nfail: Latin sentence left in: «pou sto».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «أنت محقّ جزئيًّا يا صديقي جون، لكن جزئيًّا فقط. أريد أن أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «يا صديقي جون، يا من عندك خبرة كثيرة، وأنتِ أيضًا يا سيدتي م"
+      "details": "fail: Latin sentence left in: «particulari ad universale».\nfail: Latin sentence left in: «pou sto».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أنت محقّ جزئيًّا يا صديقي جون، لكن جزئيًّا فقط. أريد أن أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا صديقي جون، يا من عندك خبرة كثيرة، وأنتِ أيضًا يا سيدتي م"
     },
     {
       "chapter": 25,

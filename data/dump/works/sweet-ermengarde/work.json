@@ -84,7 +84,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «جاك، يا ملاكي، أخيرًا، أعني، هذا غير متوقع إطلاقًا وغير مسب"
+      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «جاك، يا ملاكي، أخيرًا، أعني، هذا غير متوقع إطلاقًا وغير مسب"
     },
     {
       "chapter": 1,

@@ -232,7 +232,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Ne raillons pas les fous; leur folie dur».\nfail: Latin sentence left in: «tre.... Voil».\nfail: Latin sentence left in: «toute la diff».\nwarn: Doubled word «وايزوت وايزوت».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «السيدة س. هاملتون تشستر، من حديقة تشستر، مدينة نيويورك. زار\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «السيد وايلد،» كرّر، «أتعرف ماذا فعل بعد ظهر اليوم؟ نزل إلى \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «فانس،» قرأ بصوت عالٍ، «أوسغود أوزوالد فانس.» وعند سماع اسمه"
+      "details": "fail: Latin sentence left in: «Ne raillons pas les fous; leur folie dur».\nfail: Latin sentence left in: «tre.... Voil».\nfail: Latin sentence left in: «toute la diff».\nwarn: Doubled word «وايزوت وايزوت».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيدة س. هاملتون تشستر، من حديقة تشستر، مدينة نيويورك. زار\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيد وايلد،» كرّر، «أتعرف ماذا فعل بعد ظهر اليوم؟ نزل إلى \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «فانس،» قرأ بصوت عالٍ، «أوسغود أوزوالد فانس.» وعند سماع اسمه"
     },
     {
       "chapter": 2,
@@ -288,7 +288,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «J’avais bien l’honneur, madame».\nwarn: Doubled word «وانتظرنا وانتظرنا».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «أليك، ما لم يكن عندك خيط لا أعرف شيئًا عنه، فلن تستطيع أن ت"
+      "details": "fail: Latin sentence left in: «J’avais bien l’honneur, madame».\nwarn: Doubled word «وانتظرنا وانتظرنا».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أليك، ما لم يكن عندك خيط لا أعرف شيئًا عنه، فلن تستطيع أن ت"
     },
     {
       "chapter": 3,
@@ -456,7 +456,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Mais je croy que je».\nfail: Latin sentence left in: «Suis descendu on puiz».\nfail: Latin sentence left in: «breux onquel disoit».\nfail: Latin sentence left in: «Heraclytus estre Veret».\nfail: Latin sentence left in: «grand veneur».\nfail: Latin sentence left in: «Chasseur, chasseur, chassez encore».\nfail: Latin sentence left in: «Quittez Rosette et Jeanneton».\nfail: Latin sentence left in: «Tonton, tonton, tontaine, tonton».\nfail: Latin sentence left in: «Ou, pour, rabattre, d».\nfail: Latin sentence left in: «s l’aurore».\nfail: Latin sentence left in: «Que les Amours soient de planton».\nfail: Latin sentence left in: «Tonton, tontaine, tonton».\nfail: Latin sentence left in: «faites courtoisie».\nfail: Latin sentence left in: «Jardiner un oiseau».\nfail: Latin sentence left in: «au vif».\nfail: Latin sentence left in: «tre un hagard n’est pas si facile».\nfail: Latin sentence left in: «hagard au bloc».\nfail: Latin sentence left in: «Essimer abaisser».\nfail: Latin sentence left in: «a lui donnera des reins».\nfail: Latin sentence left in: «la fili».\nfail: Latin sentence left in: «au bloc».\nfail: Latin sentence left in: «faire courtoisie».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «ثلاثةٌ هي عجيبةٌ فوقي، وأربعةٌ لا أعرفها:"
+      "details": "fail: Latin sentence left in: «Mais je croy que je».\nfail: Latin sentence left in: «Suis descendu on puiz».\nfail: Latin sentence left in: «breux onquel disoit».\nfail: Latin sentence left in: «Heraclytus estre Veret».\nfail: Latin sentence left in: «grand veneur».\nfail: Latin sentence left in: «Chasseur, chasseur, chassez encore».\nfail: Latin sentence left in: «Quittez Rosette et Jeanneton».\nfail: Latin sentence left in: «Tonton, tonton, tontaine, tonton».\nfail: Latin sentence left in: «Ou, pour, rabattre, d».\nfail: Latin sentence left in: «s l’aurore».\nfail: Latin sentence left in: «Que les Amours soient de planton».\nfail: Latin sentence left in: «Tonton, tontaine, tonton».\nfail: Latin sentence left in: «faites courtoisie».\nfail: Latin sentence left in: «Jardiner un oiseau».\nfail: Latin sentence left in: «au vif».\nfail: Latin sentence left in: «tre un hagard n’est pas si facile».\nfail: Latin sentence left in: «hagard au bloc».\nfail: Latin sentence left in: «Essimer abaisser».\nfail: Latin sentence left in: «a lui donnera des reins».\nfail: Latin sentence left in: «la fili».\nfail: Latin sentence left in: «au bloc».\nfail: Latin sentence left in: «faire courtoisie».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ثلاثةٌ هي عجيبةٌ فوقي، وأربعةٌ لا أعرفها:"
     },
     {
       "chapter": 6,
@@ -624,7 +624,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «bon soir».\nfail: Latin sentence left in: «C’est toi Georges».\nfail: Latin sentence left in: «mon vieux».\nfail: Latin sentence left in: «Tiens, c’est toi».\nfail: Latin sentence left in: «vive le coup du P».\nfail: Latin sentence left in: «re Fran».\nfail: Latin sentence left in: «Aux armes».\nfail: Latin sentence left in: «Formez vos bataillons».\nfail: Latin sentence left in: «Marchons! Marchons».\nfail: Latin sentence left in: «encore toi mon vieux».\nfail: Latin sentence left in: «c’est moi».\nfail: Latin sentence left in: «Perdus! perdus».\nwarn: Doubled word «لقمة لقمة».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: «عزيزي جاك،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: «ترى، قبل الحصار كانت عندي رسالة تعريف إلى «نموذج» هنا، مصرف"
+      "details": "fail: Latin sentence left in: «bon soir».\nfail: Latin sentence left in: «C’est toi Georges».\nfail: Latin sentence left in: «mon vieux».\nfail: Latin sentence left in: «Tiens, c’est toi».\nfail: Latin sentence left in: «vive le coup du P».\nfail: Latin sentence left in: «re Fran».\nfail: Latin sentence left in: «Aux armes».\nfail: Latin sentence left in: «Formez vos bataillons».\nfail: Latin sentence left in: «Marchons! Marchons».\nfail: Latin sentence left in: «encore toi mon vieux».\nfail: Latin sentence left in: «c’est moi».\nfail: Latin sentence left in: «Perdus! perdus».\nwarn: Doubled word «لقمة لقمة».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «عزيزي جاك،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ترى، قبل الحصار كانت عندي رسالة تعريف إلى «نموذج» هنا، مصرف"
     },
     {
       "chapter": 9,

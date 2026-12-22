@@ -361,7 +361,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «اثنتين اثنتين».\nwarn: Doubled word «ويستديران ويستديران».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «أتعلمين، كنتُ غاضبة جدًّا يا قطتي»، تابعت أليس حالما استقرّ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «والآن، إن انتبهتِ يا قطتي ولم تتكلمي كثيرًا، فسأخبركِ بكل أ"
+      "details": "warn: Doubled word «اثنتين اثنتين».\nwarn: Doubled word «ويستديران ويستديران».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أتعلمين، كنتُ غاضبة جدًّا يا قطتي»، تابعت أليس حالما استقرّ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «والآن، إن انتبهتِ يا قطتي ولم تتكلمي كثيرًا، فسأخبركِ بكل أ"
     },
     {
       "chapter": 2,
@@ -753,7 +753,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: Doubled word «الهرم الهرم».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «سأحكي لكَ كلَّ ما أقدرُ على حكايتِه؛ فقليلٌ هو ما أرويهِ من"
+      "details": "warn: Doubled word «الهرم الهرم».\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «سأحكي لكَ كلَّ ما أقدرُ على حكايتِه؛ فقليلٌ هو ما أرويهِ من"
     },
     {
       "chapter": 9,
@@ -977,7 +977,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «يا ثلجة يا حبيبتي!» تابعت وهي تنظر من فوق كتفها إلى القطة ا"
+      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «يا ثلجة يا حبيبتي!» تابعت وهي تنظر من فوق كتفها إلى القطة ا"
     },
     {
       "chapter": 13,

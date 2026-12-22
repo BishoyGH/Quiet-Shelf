@@ -384,7 +384,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «يجب أن أخبرك برؤياي عنك؛ فمن الغريب جدًا أن نحلم نحن الاثنت"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يجب أن أخبرك برؤياي عنك؛ فمن الغريب جدًا أن نحلم نحن الاثنت"
     },
     {
       "chapter": 4,
@@ -608,7 +608,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «بالتأكيد؛ فأنتِ لا تظنين أن الأرواح الشريرة تفزع من قطع الش\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: قالت، ما إن اجتمعنا: «كنتُ خائفة جدًا الليلة الماضية، وأنا و"
+      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «بالتأكيد؛ فأنتِ لا تظنين أن الأرواح الشريرة تفزع من قطع الش\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قالت، ما إن اجتمعنا: «كنتُ خائفة جدًا الليلة الماضية، وأنا و"
     },
     {
       "chapter": 8,
@@ -832,7 +832,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «كانت طفلتي العزيزة جميلة جدًا. ولم تضع قناعًا. وأضاف حماسها\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «أميرية! لكن ضيافته ملكية على كل حال. فعنده مصباح علاء الدين"
+      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «كانت طفلتي العزيزة جميلة جدًا. ولم تضع قناعًا. وأضاف حماسها\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أميرية! لكن ضيافته ملكية على كل حال. فعنده مصباح علاء الدين"
     },
     {
       "chapter": 12,
@@ -888,7 +888,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «ثم مضت تقدّم التماسها، وكان بنبرة شخص يعني مثل هذا الطلب من\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: «‹إذن سنفقد سيدتي الكونتيسة، لكنني آمل أن يكون ذلك لساعات قل"
+      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «ثم مضت تقدّم التماسها، وكان بنبرة شخص يعني مثل هذا الطلب من\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «‹إذن سنفقد سيدتي الكونتيسة، لكنني آمل أن يكون ذلك لساعات قل"
     },
     {
       "chapter": 13,
@@ -944,7 +944,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «زارتها أولًا أحلام مرعبة؛ ثم، كما تخيلت، طيف، يشبه أحيانًا \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «غير أن بعض المساوئ ظهرت سريعًا. فأولًا، اشتكت ميلاركا من فت"
+      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «زارتها أولًا أحلام مرعبة؛ ثم، كما تخيلت، طيف، يشبه أحيانًا \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «غير أن بعض المساوئ ظهرت سريعًا. فأولًا، اشتكت ميلاركا من فت"
     },
     {
       "chapter": 14,
@@ -1000,7 +1000,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «‹اعذرني›، قال الطبيب العجوز من غراتس، وقد بدا مستاءً، ‹سأعر\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «كانت طفلتي الحبيبة تسوء الآن بسرعة. وكان الطبيب الذي يعالجه"
+      "details": "fail: Unmatched « » quotation marks in the paragraph that starts: «‹اعذرني›، قال الطبيب العجوز من غراتس، وقد بدا مستاءً، ‹سأعر\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «كانت طفلتي الحبيبة تسوء الآن بسرعة. وكان الطبيب الذي يعالجه"
     },
     {
       "chapter": 15,
@@ -1112,7 +1112,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Magia Posthuma».\nfail: Latin sentence left in: «Phlegon de Mirabilibus».\nfail: Latin sentence left in: «Augustinus de cura pro Mortuis».\nfail: Latin sentence left in: «Philosophicae et Christianae Cogitatione».\nwarn: Doubled word «الكثير الكثير».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it. It starts: «لدي مذكرات كثيرة وأوراق أخرى كتبها ذلك الرجل الاستثنائي؛ وأ"
+      "details": "fail: Latin sentence left in: «Magia Posthuma».\nfail: Latin sentence left in: «Phlegon de Mirabilibus».\nfail: Latin sentence left in: «Augustinus de cura pro Mortuis».\nfail: Latin sentence left in: «Philosophicae et Christianae Cogitatione».\nwarn: Doubled word «الكثير الكثير».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لدي مذكرات كثيرة وأوراق أخرى كتبها ذلك الرجل الاستثنائي؛ وأ"
     },
     {
       "chapter": 17,

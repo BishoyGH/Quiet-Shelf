@@ -95,7 +95,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
     },
     {
       "chapter": 1,

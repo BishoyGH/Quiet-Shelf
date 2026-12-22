@@ -93,7 +93,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it. It starts: وتابع الصيني، تلميذ كونفوشيوس، قائلًا: «وكذلك في أمور الإيما"
+      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: وتابع الصيني، تلميذ كونفوشيوس، قائلًا: «وكذلك في أمور الإيما"
     },
     {
       "chapter": 1,

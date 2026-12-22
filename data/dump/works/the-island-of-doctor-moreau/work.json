@@ -936,7 +936,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «ألّا تمشي على أربع؛ هذه هي الشريعة. ألسنا بشرًا؟ «ألّا تلعق\nwarn: A quotation opens again inside its paragraph, or a » is missing in it. It starts: «*له* بيت الألم. «*له* اليد التي تصنع. «*له* اليد التي تجرح."
+      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ألّا تمشي على أربع؛ هذه هي الشريعة. ألسنا بشرًا؟ «ألّا تلعق\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «*له* بيت الألم. «*له* اليد التي تصنع. «*له* اليد التي تجرح."
     },
     {
       "chapter": 13,
@@ -992,7 +992,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "fail",
-      "details": "fail: Latin sentence left in: «Hi non sunt homines; sunt animalia qui n».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: قلت، مشيرًا إليهم ورافعًا صوتي أكثر فأكثر ليصل إليهم: «من هذ"
+      "details": "fail: Latin sentence left in: «Hi non sunt homines; sunt animalia qui n».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قلت، مشيرًا إليهم ورافعًا صوتي أكثر فأكثر ليصل إليهم: «من هذ"
     },
     {
       "chapter": 14,
@@ -1048,7 +1048,7 @@
       "name": "leftovers",
       "version": 2,
       "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «نعم. هذه المخلوقات التي رأيتها حيوانات نُحتت وصيغت في أشكال\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it. It starts: قال: «لا شك أنك رأيت ذلك من قبل. إنه لا يؤلم أكثر من وخزة دب\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it. It starts: واصل: «حتى هذا اليوم لم أكترث قط لأخلاقيات المسألة. فدراسة ا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it. It starts: «يذهبون. أطردهم حين أبدأ أحس بالوحش فيهم، وبعد قليل يهيمون ه"
+      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم. هذه المخلوقات التي رأيتها حيوانات نُحتت وصيغت في أشكال\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: قال: «لا شك أنك رأيت ذلك من قبل. إنه لا يؤلم أكثر من وخزة دب\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: واصل: «حتى هذا اليوم لم أكترث قط لأخلاقيات المسألة. فدراسة ا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يذهبون. أطردهم حين أبدأ أحس بالوحش فيهم، وبعد قليل يهيمون ه"
     },
     {
       "chapter": 15,
