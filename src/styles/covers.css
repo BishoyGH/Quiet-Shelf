@@ -126,6 +126,19 @@
   }
 }
 
+/* A cover in a round gold frame, for an author */
+.medal {
+  display: block;
+  width: 11rem;
+  height: 11rem;
+  margin: 1rem auto;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+}
+
 /* What moves in front of a scene (src/data/ambience.ts) */
 .am {
   position: absolute;

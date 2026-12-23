@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { getBooks } from './catalogue';
+import { seeded } from './random';
 import { authorsOf, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
 
 // Per-work data shared by the home library and the shelf pages: chapter URLs, reading time
@@ -45,6 +46,7 @@ export type WorkData = Awaited<ReturnType<typeof getWorks>>[number];
 export async function getShelves() {
   const books = await getBooks();
   const all = await getWorks();
+  const pictured = new Set<string>();
   const yr = (w: WorkData) => parseInt(w.year.match(/\d{4}/)?.[0] || '', 10) || 9999;
   return shelves
     .map((s: Shelf) => {
@@ -52,5 +54,41 @@ export async function getShelves() {
       const ws = all.filter((w) => slugs.has(w.slug)).sort((a, b) => yr(a) - yr(b));
       return { shelf: s, works: ws, minutes: ws.reduce((n, w) => n + w.minutes, 0) };
     })
-    .filter((x) => x.works.length >= 2);
+    .filter((x) => x.works.length >= 2)
+    .map((x) => {
+      // The work whose cover stands for the shelf: always the same one, and not the one of another shelf.
+      const order = shuffle(x.works, x.shelf.slug);
+      const cover = order.find((w) => !pictured.has(w.slug)) ?? order[0];
+      pictured.add(cover.slug);
+      return { ...x, cover };
+    });
+}
+
+/** The same mixed order in every build. */
+export const shuffle = (works: WorkData[], key = '') =>
+  [...works].sort((a, b) => seeded(key + a.slug)() - seeded(key + b.slug)());
+
+/** Authors with their works, the one with most works first. A work by two authors counts for both. */
+export function authorsWithWorks(works: WorkData[]) {
+  const own = Map.groupBy(
+    works.flatMap((work) => work.authors.map((name) => ({ name, work }))),
+    (x) => x.name,
+  );
+  return [...own]
+    .map(([name, list]) => ({
+      name,
+      works: list.map((x) => x.work),
+      url: `/library/#${new URLSearchParams({ authors: name })}`,
+    }))
+    .sort((a, b) => b.works.length - a.works.length || a.name.localeCompare(b.name, 'ar'));
+}
+
+/** Four works that share the most authors and genres with this one. */
+export function similarTo(work: WorkData, works: WorkData[]) {
+  const shared = (a: string[], b: string[]) => a.filter((x) => b.includes(x)).length;
+  const score = (w: WorkData) => shared(w.authors, work.authors) + 2 * shared(w.genres, work.genres);
+  return shuffle(works, work.slug)
+    .filter((w) => w.slug !== work.slug && score(w) > 0)
+    .sort((a, b) => score(b) - score(a))
+    .slice(0, 4);
 }

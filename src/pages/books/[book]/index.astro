@@ -2,66 +2,89 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
-import { isMultiChapter, shelvesOf, worksOf } from '../../../data/site';
+import { chapLabel, minutesLabel } from '../../../data/labels';
+import { ambienceOf } from '../../../data/scenes';
+import { isMultiChapter, shelvesOf, site, worksOf } from '../../../data/site';
+import { getWorks, similarTo } from '../../../data/works';
 import Cover from '../../../components/Cover.astro';
 import SourceLink from '../../../components/SourceLink.astro';
 import SaveBook from '../../../components/SaveBook.astro';
+import WorkCard from '../../../components/WorkCard.astro';
+import '../../../styles/work.css';
 export async function getStaticPaths() {
   const books = await getBooks();
-  return books.filter((b) => isMultiChapter(b)).map((b) => ({ params: { book: b.slug }, props: { b } }));
+  const works = await getWorks();
+  return books.filter((b) => isMultiChapter(b)).map((b) => {
+    const work = works.find((w) => w.slug === b.slug);
+    return { params: { book: b.slug }, props: { b, minutes: work?.minutes, similar: work ? similarTo(work, works) : [] } };
+  });
 }
-const { b } = Astro.props;
+const { b, minutes, similar } = Astro.props;
 const books = await getBooks();
 const myShelves = shelvesOf(b).filter((s) => worksOf(s, books).length >= 2);
 const chapters = (await getCollection('chapters'))
   .filter((c) => c.id.startsWith(b.slug + '/'))
-  .sort((x, y) => x.data.order - y.data.order);
+  .sort((x, y) => x.data.order - y.data.order)
+  .map((c) => ({ url: `/books/${c.id}/`, title: c.data.title }));
 ---
-<Base title={b.title}>
-  <div class="book-hero">
-    <div class="cover"><Cover slug={b.slug} color={b.color} eager /></div>
+<Base title={b.title} description={b.blurb}>
+  <a class="back" href="/library/">→ المكتبة</a>
+  <div class="work">
+    <div class="window"><div data-ambience={ambienceOf(b)}><Cover slug={b.slug} color={b.color} eager /></div></div>
     <div>
       <h1>{b.title}</h1>
-      <p class="meta">{b.author} · {b.year}</p>
-      <p class="meta latin"><bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi></p>
-      <SourceLink url={b.source} />
-      <div class="tags">{b.genres.map((g) => <span class="tag">{g}</span>)}{myShelves.map((s) => <a class="tag shelf-tag" href={`/shelves/${s.slug}/`}>{s.title}</a>)}</div>
+      <p class="by">{b.author}، {b.year}{minutes && ` · ${minutesLabel(minutes)}`}</p>
+      <p class="tags">{b.genres.map((g) => <span>{g}</span>)}{myShelves.map((s) => <a href={`/shelves/${s.slug}/`}>{s.title}</a>)}</p>
+      <p class="blurb">{b.blurb}</p>
+      <div id="book-progress" class="progress-box" hidden>
+        <span class="bar"><i></i></span>
+        <p></p>
+      </div>
+      <div class="actions">
+        {chapters.length > 0 && <a class="btn-gold" id="start" href={chapters[0].url}>ابدأ القراءة</a>}
+        <SaveBook urls={chapters.map((c) => c.url)} />
+      </div>
+      <div class="facts">
+        <p><bdi lang="en" dir="ltr">{b.original}, {b.authorOriginal}</bdi></p>
+        <SourceLink url={b.source} />
+        <p>{site.aiLabel}</p>
+      </div>
     </div>
   </div>
-  <p>{b.blurb}</p>
-  <span class="label">{`${'ترجمة ومراجعة بالذكاء الاصطناعي'}`}</span>
-  <div id="book-progress" class="book-progress" hidden data-urls={JSON.stringify(chapters.map((c) => `/books/${c.id}/`))} data-titles={JSON.stringify(chapters.map((c) => c.data.title))}>
-    <div class="cprog"><i id="bp-bar"></i></div>
-    <p class="meta" id="bp-text"></p>
-    <a class="btn" id="bp-continue" href="#"></a>
-  </div>
-  <SaveBook urls={chapters.map((c) => `/books/${c.id}/`)} />
-  <ul class="list">
-    {chapters.map((c) => <li data-url={`/books/${c.id}/`}><a href={`/books/${c.id}/`}>{c.data.title}</a></li>)}
-  </ul>
-  <script is:inline>
-    (function () {
-      var box = document.getElementById('book-progress'); if (!box) return;
-      var urls = JSON.parse(box.dataset.urls), titles = JSON.parse(box.dataset.titles), read = {};
-      try { read = JSON.parse(localStorage.getItem('qs-read') || '{}'); } catch (e) {}
-      var n = urls.filter(function (u) { return read[u]; }).length;
-      var started = n > 0; urls.forEach(function (u) { try { if (parseFloat(localStorage.getItem('qs-pos:' + u)) > 0.01) started = true; } catch (e) {} });
-      var next = urls.findIndex(function (u) { return !read[u]; });
-      // Resume the chapter the reader was last in, if it belongs to this book; else the first unread one.
-      var last = null; try { last = JSON.parse(localStorage.getItem('qs-last') || 'null'); } catch (e) {}
-      var li = last ? urls.indexOf(last.url) : -1, idx = next;
-      if (li >= 0) {
-        if (!read[urls[li]]) idx = li;                       // still reading that chapter
-        else { var after = urls.findIndex(function (u, i) { return i > li && !read[u]; }); if (after >= 0) idx = after; }
-      }
-      box.hidden = false;
-      document.getElementById('bp-bar').style.width = Math.round(n / urls.length * 100) + '%';
-      var a = document.getElementById('bp-continue');
-      if (idx < 0) { document.getElementById('bp-text').textContent = '✓ أنهيتَ هذا الكتاب'; a.textContent = 'اقرأ من البداية'; a.href = urls[0]; }
-      else {
-        document.getElementById('bp-text').textContent = started ? 'قرأتَ ' + n + ' من ' + urls.length + ' فصلًا' : 'لم تبدأ بعد';
-        a.textContent = (started ? 'تابع: ' : 'ابدأ القراءة: ') + titles[idx]; a.href = urls[idx];
-      }
-    })();
-  </script>
+  <section>
+    <div class="rule" data-reveal><h2>الفصول</h2><span>{chapLabel(chapters.length)}</span></div>
+    <ol class="list">
+      {chapters.map((c) => <li data-url={c.url}><a href={c.url}>{c.title}</a></li>)}
+    </ol>
+  </section>
+  {similar.length > 1 && (
+  <section>
+    <div class="rule" data-reveal><h2>قد تعجبك أيضًا</h2></div>
+    <ul class="cards4">{similar.map((w) => <li><WorkCard work={w} /></li>)}</ul>
+  </section>
+  )}
 </Base>
+<script>
+  import { addAmbience } from '../../../data/ambience';
+  import { startedWorks } from '../../../data/progress';
+
+  const art = document.querySelector<HTMLElement>('[data-ambience]')!;
+  addAmbience(art.querySelector('.art')!, art.dataset.ambience as Parameters<typeof addAmbience>[1]);
+
+  const items = Array.from(document.querySelectorAll<HTMLElement>('li[data-url]'));
+  const chapters = items.map((li) => li.dataset.url!);
+  const [book] = chapters.length ? startedWorks([{ chapters }]) : [];
+  if (book) {
+    const box = document.getElementById('book-progress')!;
+    const start = document.getElementById('start') as HTMLAnchorElement;
+    const done = book.status === 'done';
+    box.hidden = false;
+    box.querySelector<HTMLElement>('.bar i')!.style.width = Math.round(book.share * 100) + '%';
+    box.querySelector('p')!.textContent = done ? '✓ أنهيتَ هذا الكتاب' : `أنهيتَ ${book.chaptersRead} من ${chapters.length}`;
+    if (done) start.textContent = 'اقرأ من البداية';
+    else {
+      start.href = book.next;
+      start.textContent = `تابع: ${items[chapters.indexOf(book.next)].textContent}`;
+    }
+  }
+</script>

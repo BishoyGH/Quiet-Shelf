@@ -8,14 +8,13 @@ import WorkCard from '../components/WorkCard.astro';
 import { countLabel, minutesLabel } from '../data/labels';
 import { coverPath } from '../data/covers';
 import { QUOTES } from '../data/quotes';
-import { seeded } from '../data/random';
 import { ambienceOf } from '../data/scenes';
 import { site } from '../data/site';
-import { getShelves, getWorks, type WorkData } from '../data/works';
+import { authorsWithWorks, getShelves, getWorks, shuffle, type WorkData } from '../data/works';
 import '../styles/home.css';
 
 const works = await getWorks();
-const shuffled = [...works].sort((a, b) => seeded(a.slug)() - seeded(b.slug)());
+const shuffled = shuffle(works);
 
 // The three arches: a month of works each, by length.
 const arches = [
@@ -41,27 +40,15 @@ const arches = [
   .filter((a) => a.works.length > 0);
 const first = arches.length > 1 ? 1 : 0;
 
-// One wide cover for each shelf, no work twice.
-const onShelf = new Set<string>();
-const shelves = (await getShelves()).map(({ shelf, works: own }) => {
-  const order = [...own].sort((a, b) => seeded(shelf.slug + a.slug)() - seeded(shelf.slug + b.slug)());
-  const work = order.find((w) => !onShelf.has(w.slug)) ?? order[0];
-  onShelf.add(work.slug);
-  return { shelf, work, count: own.length };
-});
-
-const byAuthor = Map.groupBy(shuffled, (w) => w.authors[0]);
-const authors = [...byAuthor]
-  .filter(([, own]) => own.length >= 3)
-  .map(([name]) => {
-    const own = shuffled.filter((w) => w.authors.includes(name));
-    return {
-      name,
-      cover: coverPath(own[0].slug),
-      about: `على الرف ${countLabel(own.length)}، منها «${own[0].title}» و«${own[1].title}».`,
-      url: `/library/#${new URLSearchParams({ authors: name })}`,
-    };
-  });
+const shelves = await getShelves();
+const authors = authorsWithWorks(shuffled)
+  .filter((a) => a.works.filter((w) => w.authors[0] === a.name).length >= 3)
+  .map(({ name, works: own, url }) => ({
+    name,
+    url,
+    cover: coverPath(own[0].slug),
+    about: `على الرف ${countLabel(own.length)}، منها «${own[0].title}» و«${own[1].title}».`,
+  }));
 
 const texts = [...(await getCollection('stories')), ...(await getCollection('chapters'))];
 const quotes = QUOTES.flatMap(({ slug, text }) => {
@@ -154,8 +141,8 @@ const start = arches[first]?.works[0];
   <section>
     <div class="rule" data-reveal><h2>الأرفف</h2><a href="/shelves/">كل الأرفف</a></div>
     <ul class="shelves">
-      {shelves.map(({ shelf, work, count }) => (
-        <li><a href={`/shelves/${shelf.slug}/`}><Cover slug={work.slug} color={work.color} shape="wide" /><span><b>{shelf.title}</b><small>{countLabel(count)}</small></span></a></li>
+      {shelves.map(({ shelf, cover, works: own }) => (
+        <li><a href={`/shelves/${shelf.slug}/`}><Cover slug={cover.slug} color={cover.color} shape="wide" /><span><b>{shelf.title}</b><small>{countLabel(own.length)}</small></span></a></li>
       ))}
     </ul>
   </section>

@@ -69,6 +69,8 @@ A work is a row in the database with its authors, genres, sources and chapters. 
 - `qs chapter put <slug> <n> --file <file> --title <title>`: text. A story is chapter 1.
 - `kind: 'story'` is served at `/stories/<slug>/`. `kind: 'novel'` (multi-chapter fiction), `'collection'` (linked or framed story collection) and `'book'` (non-fiction) are served at `/books/<slug>/chapter-NN/`; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
+The library is `/library/` (`src/components/Library.astro`); its filters live in the URL hash, and `/authors/` links to it with one. A book's page (`/books/<slug>/`) shows its chapters; a story has only its reading page.
+
 The library's added date is the work's `added_at`, set by `work add`. Pages get the works from `getBooks()` in `src/data/catalogue.ts`, in catalogue order (`position`).
 
 Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
@@ -77,7 +79,7 @@ Content schemas are in `src/content.config.ts` (`note` is an optional reader war
 
 ### Client side
 
-No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`, and `old.css` holds the pages not yet redesigned (P7.9 to P7.11 empty it). The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
+No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`, and `old.css` holds the pages not yet redesigned (P7.10 and P7.11 empty it). `library.css`, `work.css` and `home.css` are imported by their pages, after `Base`, so that they win. The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
 
 The home page (`src/pages/index.astro`) holds lists chosen at build time, and its scripts pick from them by the reader's date. Quotations are copied from the translations into `src/data/quotes.ts`; one that no longer matches its text is left out.
 

@@ -4,10 +4,10 @@
 interface Props { urls: string[] }
 const { urls } = Astro.props;
 ---
-<div id="save-book" class="savebook" data-urls={JSON.stringify(urls)} hidden>
-  <button type="button" id="sb-btn"></button>
-  <button type="button" id="sb-remove" class="ghost" hidden>إزالة النسخة المحفوظة</button>
-  <p id="sb-status" class="meta" role="status"></p>
+<div id="save-book" class="save" data-urls={JSON.stringify(urls)} hidden>
+  <button type="button" id="sb-btn" class="btn-line"></button>
+  <button type="button" id="sb-remove" class="btn-line" hidden>إزالة النسخة المحفوظة</button>
+  <p id="sb-status" role="status"></p>
 </div>
 <script>
   import { savePage, runQueue } from '../data/offline';
@@ -36,12 +36,12 @@ const { urls } = Astro.props;
       });
       const all = have.size === urls.length;
       btn.disabled = busy || all || !navigator.onLine;
-      btn.textContent = all ? '✓ الكتاب محفوظ للقراءة دون اتصال' : '⬇ حفظ الكتاب للقراءة دون اتصال';
+      btn.textContent = all ? '✓ محفوظ دون اتصال' : 'احفظ دون اتصال';
       rm.hidden = have.size === 0;
       if (!busy) {
         status.textContent = !navigator.onLine && !all
-          ? 'أنت غير متصل: المتاح هو الفصول المعلَّمة بعلامة ✓ فقط.'
-          : have.size ? `محفوظ ${have.size} من ${urls.length} فصلًا` : '';
+          ? 'أنت غير متصل: المتاح هو الفصول المكتوب بجانبها «محفوظ» فقط.'
+          : have.size && !all ? `محفوظ ${have.size} من ${urls.length} فصلًا` : '';
       }
     }
     btn.onclick = async () => {
