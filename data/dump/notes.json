@@ -105,6 +105,20 @@
     "text": "Session B, claude-opus-5-6. Verdict: passed.\n\nSample: 10 of 11 paragraphs (1, 2, 4 to 11), compared word by word with the Weird Tales text of February 1926 (source paragraphs 9 to 18). Paragraph 3 was read afterwards, with the earlier findings already shown.\n\nAlignment: source paragraphs 9 to 18 hold the whole story. The one decision made by hand (the author's line) is right and hides no omission.\n\nEarlier findings: both major fixes are right. Paragraph 3, \"cotter\": فلاح, and the same word is used in paragraphs 7 and 10. Paragraph 9, \"cleanly picked\": جُرّدا من اللحم تجريدًا تامًا. The minor fixes shown are in the text.\n\nNo critical or major finding is open. Three new minor findings are open, for a later edit:\n\n- Paragraph 7: قبل أن يلقوه خارج ساحته is correct (meet him), but without vowels it can be read as \"throw him out\". Suggested: يقابلوه. This was the closest call on severity: the rendering is right and the context supports it, so it is minor.\n- Paragraph 9: أن أي نور لم يعد يظهر is an awkward order. Suggested: أنه لم يعد يظهر أي نور.\n- Paragraph 3: في آخر ساحة مهملة, from the review's fix, can be read as \"in the last neglected yard\". Suggested: في الطرف الخلفي من ساحة مهملة.\n"
   },
   {
+    "id": "01a2a2b0-7720-7392-a49f-1561006d7f78",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "**Compared:** all paragraphs of the chapter, line by line, with the Russian original (source paragraphs 10 to 32). The English relay was not opened.\n\n**Main problems:** details and mistranslations that fit the English version rather than the Russian, and small omissions. All recorded problems were fixed. The last two Arabic paragraphs were joined, as in the original, so the chapter now has 23.\n\n**Doubts for the verifier**\n- «الأنقليس» (eel) is kept for Вьюн, which is strictly a loach; it is the glossary form.\n- «معزة سيدور» keeps the Russian proverb, with «بلا رحمة» added to make its sense clear.\n- «مقرعة خشبية» for колотушка, «صلاة السحر» for заутреня, and the two grouse names are choices worth a second look.\n- «أربعون رطلًا» stands for one pood (40 Russian pounds).\n- The credit line still names only the English translator, as in the other relayed works.\n\n**Page:** seen in headless Chrome at 1280 px (opening only) and 500 px (whole page), not at a true phone width. The source link opens.\n"
+  },
+  {
+    "id": "01a2a2b1-8aa1-74a1-84b5-543b09d110a6",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Change after the review of chapter 1, 2026-12-23",
+    "text": "After the review of chapter 1 was finished, the full-page view showed that the address line on the envelope was displayed as a code block, because it started with spaces. The spaces were removed; no word was changed. The finished review could not record this as a finding, and it covers the text before this fix, so the chapter needs a new review in a fresh session.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

@@ -502,3 +502,6 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.4 Missing illustrations.** The project rule is to include a work's illustrations, but some were skipped: Leech's in `a-christmas-carol`, one each in `the-curse-of-yig` and `the-horror-in-the-burying-ground`, and three in `the-phantom-of-the-opera` (chapters XIII, XX and XXII).
   - Needs: nothing
   - Done when: each is added as `docs/images.md` describes, or the reason for leaving it out is in the work's report.
+- [ ] **BUG.5 Indented lines shown as code.** A line that starts with four or more spaces is shown as a grey code block, with its `_` marks visible. Found in `dracula`, chapters 11, 13 and 15 (11 lines); the one in `vanka` is fixed.
+  - Needs: nothing
+  - Done when: the Dracula lines have no leading spaces and look right on the page, and an automatic check fails on such a line. The text can be fixed in batch B18.

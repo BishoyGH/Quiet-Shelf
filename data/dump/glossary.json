@@ -112,6 +112,54 @@
     "work": "frankenstein"
   },
   {
+    "id": "01a2a2af-fffb-764f-98a4-7720bd4c310b",
+    "english": "sheat-fish",
+    "originalForm": "сом",
+    "arabic": "سلّور",
+    "notes": null,
+    "work": "vanka"
+  },
+  {
+    "id": "01a2a2b0-03f1-7169-94e5-ebaff260d1c6",
+    "english": "black grouse",
+    "originalForm": "тетерев",
+    "arabic": "الطيهوج الأسود",
+    "notes": null,
+    "work": "vanka"
+  },
+  {
+    "id": "01a2a2b0-0841-73a3-b194-6fd918f4ca32",
+    "english": "hazel grouse",
+    "originalForm": "рябчик",
+    "arabic": "طيهوج البندق",
+    "notes": "Garnett has woodcock",
+    "work": "vanka"
+  },
+  {
+    "id": "01a2a2b0-0d1f-7562-97f8-efda8bdf13ed",
+    "english": "watchman's clapper",
+    "originalForm": "колотушка",
+    "arabic": "مقرعة خشبية",
+    "notes": "Garnett has mallet",
+    "work": "vanka"
+  },
+  {
+    "id": "01a2a2b0-115d-7536-a62a-8264342db82c",
+    "english": "Alyona, Yegorka",
+    "originalForm": "Алена, Егорка",
+    "arabic": "ألْيونا، يغوركا",
+    "notes": null,
+    "work": "vanka"
+  },
+  {
+    "id": "01a2a2b0-1507-72eb-8ae5-bb61fe9e6c24",
+    "english": "Fedka",
+    "originalForm": "Федька",
+    "arabic": "فيدكا",
+    "notes": null,
+    "work": "vanka"
+  },
+  {
     "id": "01d5586928efba74",
     "english": "Eaglet",
     "originalForm": null,
