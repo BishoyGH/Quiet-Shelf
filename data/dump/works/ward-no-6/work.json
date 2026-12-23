@@ -191,7 +191,7 @@
       "chapter": 1,
       "chapterHash": "bfc34b859ed711cc4b7b9a28b6d18e553bdb9b3935494aac4b57915afc253f73",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «أحفاد أحفاد»."
     },

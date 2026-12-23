@@ -129,7 +129,7 @@
       "chapter": 1,
       "chapterHash": "981eaf22503e65d147d8efdc5978769eefb1e4f9945780e2248cefd2d624bc3b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «والمراقبة والمراقبة»."
     },

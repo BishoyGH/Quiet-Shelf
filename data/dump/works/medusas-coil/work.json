@@ -138,7 +138,7 @@
       "chapter": 1,
       "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation opens again over 126 paragraphs, or a » is missing in it: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «اركض!» صرخ، «اركض لتنجو بحياتك! أنت لا تعلم ما فعلت! لم أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «تقصد ريفرسايد، مكان الشيخ دي روسي. كانت تجري هناك أشياء غري"
     },

@@ -117,7 +117,7 @@
       "chapter": 1,
       "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
     },

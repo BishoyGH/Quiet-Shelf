@@ -136,7 +136,7 @@
       "chapter": 1,
       "chapterHash": "858ac1bb27e5c406ec0177bea5a80e2423d83af3b2d352d98c7e9f35c06595ad",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «تسي تسي».\nwarn: Doubled word «تسي تسي».\nwarn: Doubled word «تسي تسي»."
     },

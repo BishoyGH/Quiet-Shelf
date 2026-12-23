@@ -115,7 +115,7 @@
       "chapter": 1,
       "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «قطعة قطعة».\nwarn: Doubled word «قطعة قطعة»."
     },

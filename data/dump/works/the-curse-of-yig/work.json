@@ -109,7 +109,7 @@
       "chapter": 1,
       "chapterHash": "0b66fc091f5589446491b4c771f8b75e9d4824507b59c091aecf1c5e60cee515",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «إذن كنتَ تدرس أسطورة ييغ؟» قال متأملًا بنبرة وقورة. «أعلم أ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يا ويلي يا أود، لماذا فعلت هذا؟ ألم تسمعي كل الحكايات التي "
     },

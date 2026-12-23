@@ -136,7 +136,7 @@
       "chapter": 1,
       "chapterHash": "479d7cf62e2df10692a63877ff85eab687481363d31c973cd7dbbe923f097f43",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وصرخت وصرخت».\nwarn: Doubled word «وصرخت وصرخت»."
     },

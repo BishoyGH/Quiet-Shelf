@@ -134,7 +134,7 @@
       "chapter": 1,
       "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: قال لي: «يا جاك، أنت تعرف هنري جاكسون الذي ذهب إلى كوخ وراء \nwarn: A quotation opens again over 19 paragraphs, or a » is missing in it: «٥ نوفمبر. اسمي دانيال موريس. يسمّونني هنا \"دان المجنون\" لأن\nwarn: A quotation opens again over 10 paragraphs, or a » is missing in it: «١٦ مارس، الرابعة صباحًا. هذه إضافة من روز س. موريس، على وشك"
     },

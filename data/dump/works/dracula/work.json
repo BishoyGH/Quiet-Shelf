@@ -114,7 +114,7 @@
       "position": 11,
       "title": "الفصل 11: يوميات لوسي وستنرا",
       "note": null,
-      "bodyHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "bodyHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "draftSession": null
     },
     {
@@ -130,7 +130,7 @@
       "position": 13,
       "title": "الفصل 13: يوميات الدكتور سيوارد (تابع)",
       "note": "في نهاية الفصل يقول الأطفال «السيدة الدميلة»، وهي نطق طفولي محرَّف لعبارة «السيدة الجميلة» (في الأصل الإنجليزي «bloofer lady» بدل «beautiful lady»).",
-      "bodyHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "bodyHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "draftSession": null
     },
     {
@@ -146,7 +146,7 @@
       "position": 15,
       "title": "الفصل 15: يوميات الدكتور سيوارد (تابع)",
       "note": null,
-      "bodyHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "bodyHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "draftSession": null
     },
     {
@@ -351,6 +351,21 @@
       "id": "01a29e59-5024-725b-8a94-5db94affeb0d",
       "chapter": 9,
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a2a2f1-71bd-7084-a9a9-90240f09bf6e",
+      "chapter": 11,
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5"
+    },
+    {
+      "id": "01a2a2f1-8182-709d-b3d0-b14c74dedcc4",
+      "chapter": 13,
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5"
+    },
+    {
+      "id": "01a2a2f1-944c-75c0-81b2-dd93670e6d79",
+      "chapter": 15,
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5"
     }
   ],
   "images": [],
@@ -445,7 +460,7 @@
     {
       "chapter": 11,
       "sourceId": "8b873b09f8c9ea40",
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
       "matches": "1:696 2:697 3:698 4:699 5:700 6:701 7+8:702 9+10:703 11:704 12:705 13:706 14:707 15:708 16:709 17+18:710 19:711 20:712 21:713 22:714 23:715 24:716 25:717 26:718 27:719 28:720 29:721 30:722 31:723 32:724 33:725 34:726 35:727 36:728 37:729 38:730 39:731 40:732 41:733 42:734 43:735 44:736 45:737 46:738 47:739 48:740 49:741 50:742 51:743 52:744 53:745 54:746 55:747 56:748 57:749 58:750 59:751 60:752 61:753 62:754 63:755 64:756 65:757 66:758 67:759 68:760 69:761 70:762 71:763 72:764 73:765 74:766 75:767 76:768 77:769 78:770 79:771 80:772 81:773",
       "reasons": {
@@ -462,7 +477,7 @@
     {
       "chapter": 13,
       "sourceId": "8b873b09f8c9ea40",
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
       "matches": "1:885 2:886 3:887 4:888 5:889 6:890 7:891 8:892 9:893 10:894 11:895 12:896 13:897 14:898 15:899 16:900 17:901 18:902 19:903 20:904 21:905 22:906 23:907 24:908 25:909 26:910 27:911 28:912 29:913 30:914 31:915 32:916 33:917 34:918 35:919 36:920 37:921 38:922 39:923 40:924 41:925 42:926 43:927 44:928 45:929 46:930 47:931 48:932 49:933 50:934 51:935 52:936 53:937 54:938 55:939 56:940 57:941 58:942 59:943 60:944 61:945 62:946 63:947 64:948 65:949 66:950 67:951 68:952 69:953 70:954 71:955 72:956 73:957 74:958 75:959 76:960 77:961 78:962 79:963 80:964 81:965 82:966 83:967 84:968 85:969 86:970 87:971 88:972 89:973 90:974 91:975 92:976 93:977 94:978 95:979 96:980 97:981 98:982 99:983 100:984 101:985 102:986 103:987 104:988 105:989 106:990 107:991 108:992 109:993 110:994"
     },
@@ -479,7 +494,7 @@
     {
       "chapter": 15,
       "sourceId": "8b873b09f8c9ea40",
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
       "matches": "1:1108 2:1109 3:1110 4:1111 5:1112 6:1113 7:1114 8:1115 9:1116 10:1117 11:1118 12:1119 13:1120 14:1121 15:1122 16:1123 17:1124 18:1125 19:1126 20:1127 21:1128 22:1129 23:1130 24:1131 25:1132 26:1133 27:1134 28:1135 29:1136 30:1137 31:1138 32:1139 33:1140 34:1141 35:1142 36:1143 37:1144 38:1145 39:1146 40:1147 41:1148 42:1149 43:1150 44:1151 45:1152 46:1153 47:1154 48:1155 49:1156 50:1157 51:1158 52:1159 53:1160 54:1161 55:1162 56:1163 57:1164 58:1165 59:1166 60:1167 61:1168 62:1169 63:1170 64:1171 65:1172 66:1173 67:1174 68:1175 69:1176 70:1177 71:1178 72:1179 73:1180 74:1181 75:1182 76:1183 77:1184 78:1185 79:1186 80:1187 81:1188 82:1189 83:1190 84:1191 85:1192 86:1193 87:1194 88:1195 89:1196 90:1197 91:1198 92:1199 93:1200 94:1201 95:1202 96:1203 97:1204 98:1205 99:1206 100:1207 101:1208 102:1209 103:1210 104:1211 105:1212 106:1213"
     },
@@ -1173,6 +1188,34 @@
       "sourceId": "8b873b09f8c9ea40",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:24:00.531Z"
+    },
+    {
+      "id": "01a2a2f1-797d-77b5-9fab-833624da0d4f",
+      "chapter": 11,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5",
+      "at": "2026-12-23T12:47:43.997Z"
+    },
+    {
+      "id": "01a2a2f1-8cbc-7280-a496-8e00eaa01b28",
+      "chapter": 13,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5",
+      "at": "2026-12-23T12:47:48.924Z"
+    },
+    {
+      "id": "01a2a2f1-9e38-74d0-a6ef-52d7f84955ca",
+      "chapter": 15,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5",
+      "at": "2026-12-23T12:47:53.400Z"
+    },
+    {
+      "id": "01a2a2f4-d016-77a7-bcbb-1b3703107144",
+      "chapter": 11,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5",
+      "at": "2026-12-23T12:51:22.774Z"
     }
   ],
   "checks": [
@@ -1212,7 +1255,7 @@
       "chapter": 1,
       "chapterHash": "63cfb097f0dcbf3f769900b62513ce8adc24b547830545f90e42d7972808e545",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1268,7 +1311,7 @@
       "chapter": 2,
       "chapterHash": "2c6205452e5e86329189244e8121bcf2bad2c2839f17c2ce2aec3f9c37628af4",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في بيرفليت، على طريق جانبي، عثرتُ على مكان كالذي بدا مطلوبً"
     },
@@ -1324,7 +1367,7 @@
       "chapter": 3,
       "chapterHash": "92a28fd3d60db2b05416abeae01b8ea715aa838b80cc70898a5bd85418edfadf",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1380,7 +1423,7 @@
       "chapter": 4,
       "chapterHash": "ac2b6cdf6f181e7d04f57020cecdb391e1a7cb71658cff306fdb63ee1222bd3c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1436,7 +1479,7 @@
       "chapter": 5,
       "chapterHash": "e711542daa2b8ff86933379c82b442ab0cb7dcf71345200e678e8ffc3adb5c0a",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1492,7 +1535,7 @@
       "chapter": 6,
       "chapterHash": "44a141b0b63948802b0213acb9385ff09292df3e04b42e5f3fa90226e2c041fa",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «ها ها»."
     },
@@ -1548,7 +1591,7 @@
       "chapter": 7,
       "chapterHash": "6dc4c4b2de182fffdb4b60d4d6db25ab0edf939f05612fe249f4aa374e01aae5",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1604,7 +1647,7 @@
       "chapter": 8,
       "chapterHash": "2dcef9416291beeeaedfa45de32f95a2371d405d2b321751da5b3ac3a5d05af6",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «كثيرة كثيرة»."
     },
@@ -1660,7 +1703,7 @@
       "chapter": 9,
       "chapterHash": "3546ec6c0281a2eaca7808041235baa723f50967dbebbaf67cd931ae07b09295",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1716,7 +1759,7 @@
       "chapter": 10,
       "chapterHash": "350d02e505c94fd40b49f427a354efa832ec6452c33e048722c31008a2cf77f2",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1738,7 +1781,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1746,7 +1789,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -1754,7 +1797,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -1762,7 +1805,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -1770,15 +1813,15 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -1786,7 +1829,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "cafd60770c51397b9d2209ae4a6364ed4f249d309f41bcad2b0ee6aa7cb395f6",
+      "chapterHash": "1af9dcf6369147c05b706d8736e3951dbda7d04d604b70cb10e3bf9c536629a5",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1828,7 +1871,7 @@
       "chapter": 12,
       "chapterHash": "27ef1fc73a7591488b99289730f624e66e0521fdc17df27c312064b154a3343f",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_17 سبتمبر._\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_20 سبتمبر._\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_18 سبتمبر._"
     },
@@ -1850,7 +1893,7 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1858,7 +1901,7 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -1866,7 +1909,7 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -1874,7 +1917,7 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -1882,15 +1925,15 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -1898,7 +1941,7 @@
     },
     {
       "chapter": 13,
-      "chapterHash": "6d6da3f7a54367174acb0cdd41f07f932181c0373dfe6fbdff5cebb06eb1b2f0",
+      "chapterHash": "21ed462bac40c6dedd1cefdd84cfb3cd9b52bbf131be63b58d7640561daebf8f",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1940,7 +1983,7 @@
       "chapter": 14,
       "chapterHash": "b41b97eddf5f10f6674fdf122b9167c4ee36189fb9861e6c20a18eae4f54845e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «المسكين المسكين».\nwarn: Doubled word «وكبرت وكبرت».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_24 سبتمبر._\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «_25 سبتمبر._ — تعال اليوم بقطار العاشرة والربع إن استطعت ال\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة السادسة._\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة 6:30 مساءً._"
     },
@@ -1962,7 +2005,7 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1970,7 +2013,7 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -1978,7 +2021,7 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -1986,7 +2029,7 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -1994,15 +2037,15 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_27 سبتمبر._"
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -2010,7 +2053,7 @@
     },
     {
       "chapter": 15,
-      "chapterHash": "792749846df260b30743ee021158fa8df17337da0f1a17fd85f528a69901294d",
+      "chapterHash": "3b75e1c73f1f67b3b65cbc58532efc6017e128ab95054da144d9802be744ce69",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -2052,7 +2095,7 @@
       "chapter": 16,
       "chapterHash": "144b0414d1b799d5357ca64688b4888b86e104476443c33219d8e595fcb585f2",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -2108,7 +2151,7 @@
       "chapter": 17,
       "chapterHash": "ed61f405afd8558dbe2a94f7c88dcf02c7926717ae1f07890a53f1d4f3e1906e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «العزيزة العزيزة»."
     },
@@ -2164,7 +2207,7 @@
       "chapter": 18,
       "chapterHash": "49712e5f643d7ea994486ad36ed7b9dfbe928d801aa71a448e7b5362f537ade9",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -2220,7 +2263,7 @@
       "chapter": 19,
       "chapterHash": "4726bf3e1990517b2c4292bac856a6d82366a5dd6f4abedd1abf6deb33b79d1b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «الطيبة الطيبة»."
     },
@@ -2276,7 +2319,7 @@
       "chapter": 20,
       "chapterHash": "036bca3ebb34967310603d705c4c2ef6d0d0045de18d5da555668f2a9477a70e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_1 أكتوبر._"
     },
@@ -2332,7 +2375,7 @@
       "chapter": 21,
       "chapterHash": "726dd086952afc5641fac9970a83e808d3f603325e44153ba3eaaba03035c9fa",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -2388,7 +2431,7 @@
       "chapter": 22,
       "chapterHash": "eff067601f0717a062caca322dae6c3fde89b0742a19b4b58d7a1ad854b7b21c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -2444,7 +2487,7 @@
       "chapter": 23,
       "chapterHash": "26379d4144a0455075714db5e0beb8239ae1911c20f7f05ac2b1d0f11989b1df",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «الحقيقيين الحقيقيين».\nwarn: Doubled word «الطويل الطويل»."
     },
@@ -2500,7 +2543,7 @@
       "chapter": 24,
       "chapterHash": "ee2d6ecdc33f2e571a16f9e33100c4e2f78c5da0be9e4825caf792788f590f17",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وكبر وكبر».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لمّا عرفت أنّه يريد العودة إلى ترانسيلفانيا، تأكّدت أنّه لا"
     },
@@ -2556,7 +2599,7 @@
       "chapter": 25,
       "chapterHash": "17ed23818e5524343dfd31aac85cc29428f5c3e81663768534a4885149ba976b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أنت محقّ جزئيًّا يا صديقي جون، لكن جزئيًّا فقط. أريد أن أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا صديقي جون، يا من عندك خبرة كثيرة، وأنتِ أيضًا يا سيدتي م"
     },
@@ -2612,7 +2655,7 @@
       "chapter": 26,
       "chapterHash": "b52be9012a68cbd51d6670869b02955a4f16ffba61578abfb6909a5c4d67c093",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «العزيز العزيز»."
     },
@@ -2668,7 +2711,7 @@
       "chapter": 27,
       "chapterHash": "c2e864ace51e7292538968e28252b1e61a8b8961546f184da80c49db26cd102e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «طويلة طويلة».\nwarn: Doubled word «هرولة هرولة».\nwarn: Doubled word «وعلت وعلت».\nwarn: Doubled word «وعلت وعلت»."
     },

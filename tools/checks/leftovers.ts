@@ -1,3 +1,4 @@
+import { markdownToHtml } from 'satteri';
 import { arabicWords } from './text';
 import type { Check, Finding } from './types';
 
@@ -144,9 +145,13 @@ function foreignPhrases(body: string): string[] {
   return out;
 }
 
+// The first line that a reader would see as a block of code: indented by four spaces or a tab, in most places.
+// The site's own Markdown library decides, because the exceptions (footnotes, lists, verse) are many.
+const shownAsCode = (body: string) => /<pre><code[^>]*>\s*([^\n]*)/.exec(markdownToHtml(body).html)?.[1];
+
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 6,
+  version: 7,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -186,6 +191,8 @@ export const leftovers: Check = {
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
+    const code = shownAsCode(body);
+    if (code !== undefined) fail(`Shown as code, because of the spaces before it: ${start(code)}`);
     if (bad) fail(`Unmatched « » quotation marks in the paragraph that starts: ${start(bad)}`);
     for (const d of doubts) out.push({ result: 'warn', message: `A quotation ${d.what}: ${start(d.start)}` });
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');

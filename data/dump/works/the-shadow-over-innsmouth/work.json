@@ -139,7 +139,7 @@
       "chapter": 1,
       "chapterHash": "73d6ec9ec1237c502239b19f98006e21c98a8ce636f41db9935a7d479d868c62",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 11 paragraphs, or a » is missing in it: «إنسماوث؟ إنها بلدة غريبة عند مصب نهر مانوكسِت. كانت تكاد تك\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «هناك بدأ كل شيء، ذلك المكان الملعون، منبع كل شر، حيث يبدأ ا\nwarn: A quotation opens again over 11 paragraphs, or a » is missing in it: «يا سيدي، عرف أوبد أن على هذه الأرض أشياء لم يسمع بها معظم ا\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «افترض أنك رأيت ذات ليلة شيئًا ثقيلًا يُلقى من زورق أوبد خلف\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «نُظف كل شيء في الصباح، لكن بقيت _آثار_… أمسك أوبد بالأمر وق\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا إلهي، ما الذي رأيته منذ كنت في الخامسة عشرة، _منا، منا، \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «لعنك الله، لا تجلس هناك تحدق فيّ بهاتين العينين، أنا أقول ل\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «إي-يآآآه!…"
     },

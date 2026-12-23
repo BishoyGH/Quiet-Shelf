@@ -148,7 +148,7 @@
       "chapter": 1,
       "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وانتظر وانتظر».\nwarn: Doubled word «طويلة طويلة».\nwarn: Doubled word «بعيد بعيد».\nwarn: Doubled word «صغيرة صغيرة».\nwarn: Doubled word «ويغمز ويغمز».\nwarn: Doubled word «وتبكي وتبكي»."
     },

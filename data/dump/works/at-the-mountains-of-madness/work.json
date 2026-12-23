@@ -182,7 +182,7 @@
       "chapter": 1,
       "chapterHash": "7530aca18b196adb4dcaa9c5c290bf6d32603cf9802019ed4bf9ccf876b99b55",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «طائرة مولتون أُجبرت على الهبوط على الهضبة في السفوح، لكن لا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «صعدت مع كارول فوق أعلى السفوح. لا نجرؤ على تجربة القمم العا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «فاولر يحقق اكتشافًا بالغ الأهمية في شظايا حجر الرمل والحجر \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١٠:١٥ مساءً. اكتشاف مهم. أورندورف وواتكنز، يعملان تحت الأرض\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «١١:٣٠ مساءً. انتباه، دايير، بابودي، دوغلاس. أمر في أعلى الأ"
     },
