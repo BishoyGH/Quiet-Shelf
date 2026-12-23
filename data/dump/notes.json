@@ -224,6 +224,13 @@
     "text": "Verdict: passed. Sample: paragraphs 1, 3, 5, 8, 10, 15, 17, 19, 23, 24, compared with the Weird Tales text (October 1923) before the earlier findings were opened. The rest of the chapter was read once against the source.\n\n- New finding: one, minor, left open. Paragraph 24: \"drag down\" is translated only as \"drag\" (لتجرّ); better لتجرّ إلى الأعماق.\n- The three major findings of the review (paragraphs 10, 17, 19) are fixed correctly. No similar error was found elsewhere.\n- Alignment: the source range 8 to 32 holds the whole chapter; what lies outside is page furniture and the magazine's notice of the next story. The count of 22 against 25 comes from the three title lines (8 to 10). Both scene breaks match the large initials that open new sections on the Wikisource page. The italics of \"that hand!\" are in the source.\n- \"Philistine legend\" is الفلسطينية القديمة: the Van Dyck Bible also uses this name for the Philistines, so it was not recorded as a finding.\n"
   },
   {
+    "id": "01a2a366-3f43-72b4-b7ed-23d19fdb296e",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "All 37 paragraphs were compared with the Weird Tales text (Wikisource, source paragraphs 8 to 43). The one decision made by hand in the alignment (the author's line, Arabic paragraph 1) is right: it matches source paragraph 7, \"Author of 'Dagon'...\", with the author's name.\n\nNo sentence was missing or added. 23 findings, all fixed: 2 major, 21 minor. The major ones were a garbled sentence at the end of paragraph 3 (who can tell why Warren did not return) and \"deserted city of the dead\" in paragraph 12, which read as \"deserted by the dead\". The minor ones were mostly calques.\n\nOld open points: \"Beat it!\" is now «انجُ بجلدك!» in paragraphs 23 and 33, an idiom that suits the narrator's remark on slang better than «اهرب!». «مرأى الناس», «مستودع العظام», «ممتلئة» and the empty memorial graves were kept.\n\nDoubts for the verifier: the threefold «انجُ بجلدك!» in paragraph 33 is longer than the English cry; «العذب الرنّان» for \"mellow tenor\" does not name the tenor range; «محدّثي» for \"my auditor\".\n\nThe source's edition and rights were added to the metadata. The page was seen in Chrome at 390 px and 1280 px, from the title to the last line: no fault found. The source link opens.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
