@@ -5,3 +5,4 @@ dist
 image-src
 data/*.sqlite*
 data/sources/
+data/translations/

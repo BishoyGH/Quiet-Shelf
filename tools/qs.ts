@@ -10,6 +10,7 @@ import { note } from './commands/note';
 import { auditStage, review, verify } from './commands/review';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
+import { translate } from './commands/translate';
 import { work } from './commands/work';
 import { difference, dump, restore } from './db/dump';
 
@@ -30,6 +31,8 @@ const USAGE = `Usage: bun run qs <command>
                                   --save --fresh forgets the decisions made by hand;
                                   --source N | --arabic N settles a gap: --reason says why it has no partner,
                                   --with N joins it to the paragraph on the other side that it belongs to
+  translate <slug> <n>            translate a chapter from its original into data/translations/ [--from --to --model --out];
+                                  the database does not change
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
                                   accepted; add takes --check --value --reason [--chapter]
@@ -57,6 +60,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   allow,
   review,
   verify,
+  translate,
   status,
   audit: (argv) => (/^[a-z]/.test(argv[0] ?? '') ? auditStage(argv) : audit(argv)),
 };

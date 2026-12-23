@@ -1,0 +1,103 @@
+import { expect, test } from 'bun:test';
+import { type Ask, parse, parseIssues, remember, split, translateChapter } from '../tools/translate/run';
+
+const p = (n: number, text: string) => `<p n="${n}">${text}</p>`;
+const answer = (...list: string[]) => `<notes>ملاحظات</notes><translation>${list.join('\n')}</translation>`;
+
+test('an answer must have exactly the paragraphs that were asked for', () => {
+  expect(parse(answer(p(3, 'أ'), p(4, 'ب')), [3, 4])).toEqual([
+    { n: 3, text: 'أ' },
+    { n: 4, text: 'ب' },
+  ]);
+  expect(() => parse(answer(p(3, 'أ')), [3, 4])).toThrow('Asked for paragraphs 3,4, got 3.');
+  expect(() => parse(answer(p(4, 'ب'), p(3, 'أ')), [3, 4])).toThrow('got 4,3');
+  expect(() => parse(answer(p(3, ' ')), [3])).toThrow('empty');
+  expect(() => parse('no tags', [3])).toThrow('no <translation>');
+});
+
+test('a long chapter is cut between paragraphs into parts of similar length', () => {
+  const source = Array.from({ length: 10 }, (_, i) => ({ n: i + 1, text: 'word '.repeat(100) }));
+  expect(split(source, 1000)).toEqual([source]);
+  expect(split(source, 600).map((part) => part.length)).toEqual([5, 5]);
+  expect(split(source, 300).flat()).toEqual(source);
+});
+
+test('remarks are read by line, and one that cannot be read is an error', () => {
+  const text = '<issues>\n[3] | Major | س | x | خطأ\nكلام\n٤ | minor | س | x | خطأ\n</issues>';
+  expect(parseIssues(text, [3, 4], 'meaning')).toEqual([
+    { n: 3, severity: 'major', note: 'س | x | خطأ' },
+    { n: 4, severity: 'minor', note: 'س | x | خطأ' },
+  ]);
+  expect(parseIssues('<issues>\n4 | س | غامض\n</issues>', [3, 4], 'reader')).toEqual([
+    { n: 4, severity: 'reader', note: 'س | غامض' },
+  ]);
+  expect(parseIssues('<issues></issues>', [3], 'reader')).toEqual([]);
+  expect(() => parseIssues('<issues>9 | major | س | x</issues>', [3], 'meaning')).toThrow('Cannot read');
+  expect(() => parseIssues('<issues>3 | لا | س | x</issues>', [3], 'meaning')).toThrow('Cannot read');
+});
+
+test('a run that failed goes on from its saved answers, but never repeats a bad one', async () => {
+  const saved = new Map<string, string>();
+  let calls = 0;
+  const ask: Ask = async () => `${++calls}`;
+  const make = () =>
+    remember(
+      ask,
+      (k) => saved.get(k),
+      (k, a) => saved.set(k, a),
+    );
+  const first = make();
+  expect([await first('polish', 'x'), await first('polish', 'x')]).toEqual(['1', '2']);
+  const second = make();
+  expect([await second('polish', 'x'), await second('polish', 'y')]).toEqual(['2', '3']);
+});
+
+test('only the paragraphs with a remark are written again, and they are compared again', async () => {
+  const steps: string[] = [];
+  let checks = 0;
+  const ask: Ask = async (step, text) => {
+    steps.push(step);
+    if (step === 'brief') return 'ورقة';
+    if (step === 'translate') return answer(p(1, 'أ'), p(2, 'ب'));
+    if (step === 'polish') return answer(p(1, 'أأ'), p(2, 'بب'));
+    if (step === 'reader') return '<issues></issues>';
+    if (step === 'meaning') return checks++ ? '<issues></issues>' : '<issues>2 | major | بب | two | خطأ</issues>';
+    expect(text).toContain('<current>بب</current>');
+    expect(text).not.toContain('<current>أأ</current>');
+    return answer(p(2, 'ج'));
+  };
+  const source = [
+    { n: 1, text: 'one' },
+    { n: 2, text: 'two' },
+  ];
+  const result = await translateChapter({ about: '', names: '', source }, ask);
+  expect(result.text.map((x) => x.text)).toEqual(['أأ', 'ج']);
+  expect(result.open).toEqual([]);
+  expect(steps).toEqual(['brief', 'translate', 'polish', 'meaning', 'reader', 'repair', 'meaning']);
+});
+
+test('a serious remark that is still open is repaired a second time, and no more', async () => {
+  let repairs = 0;
+  const ask: Ask = async (step) => {
+    if (step === 'brief') return '';
+    if (step === 'reader') return '<issues></issues>';
+    if (step === 'meaning') return '<issues>1 | major | أ | one | خطأ</issues>';
+    if (step === 'repair') repairs++;
+    return answer(p(1, 'أ'));
+  };
+  const result = await translateChapter({ about: '', names: '', source: [{ n: 1, text: 'one' }] }, ask);
+  expect(repairs).toBe(2);
+  expect(result.open.map((i) => i.severity)).toEqual(['major']);
+});
+
+test('an answer in the wrong form is asked for once more', async () => {
+  let tries = 0;
+  const ask: Ask = async (step) => {
+    if (step === 'brief') return '';
+    if (step === 'meaning' || step === 'reader') return '<issues></issues>';
+    return step === 'translate' && !tries++ ? 'آسف' : answer(p(1, 'أ'));
+  };
+  const result = await translateChapter({ about: '', names: '', source: [{ n: 1, text: 'one' }] }, ask);
+  expect(result.text).toEqual([{ n: 1, text: 'أ' }]);
+  expect(tries).toBe(2);
+});
