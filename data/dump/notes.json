@@ -182,6 +182,13 @@
     "text": "Compared: all 15 Arabic paragraphs with paragraphs 512 to 525 of Project Gutenberg #2148, line by line. Paragraph 1 is the author's line that this site adds. No paragraph is missing, and nothing of the chapter lies outside the range.\n\nMain problems, all fixed: 44 findings (14 major, 30 minor). Garbled or calqued phrases, wrong agreement, and some places where the meaning had moved. The edition and rights of the source were missing and are now recorded.\n\nDoubts for the verifier:\n- \"pest ban\" is لعنة الوباء; it could also be read as a proclamation.\n- \"grotesque\" is شاذّة مضحكة مخيفة معًا, three words for one.\n- \"Hernani\" is إرناني, and مسرحية is added so that the reader knows it is a play.\n- \"like a thief in the night\" is كلصّ في الليل, as in 1 Thessalonians 5:2 (Van Dyck). This was compared from memory, not with a printed text.\n- The prince is also called \"the duke\" in the original; the Arabic keeps الدوق.\n\nPage: seen whole in the dev server at 390 px and 1280 px, no fault found. Two phrases of paragraph 5 (the blue windows, the gaudy appearances) were reworded slightly after the server had loaded the text, so the page showed their previous wording. No illustrations, footnotes, verse or section breaks.\n"
   },
   {
+    "id": "01a2a347-dd5d-72d1-9b4c-a0a331301712",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Verified by claude-opus-5-6 in a fresh session.\n\n- Sample: paragraphs 1, 2, 4, 5, 6, 7, 11, 12, 13, 15, compared with source paragraphs 512 to 525. The other paragraphs were read against the source too.\n- Alignment: right. 511 is the title and 526 starts the next tale. The only decision by hand is the author's line, which is not in the source.\n- Earlier findings: all 14 major fixes are in the text and agree with the source. There were no critical ones. None was reopened.\n- New findings: two minor ones in paragraph 5, left open: the pronoun in «امتدادها» (should be «امتداده»), and «أبوابه المطوية» for \"folding doors\" (rather «القابلة للطي»).\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
