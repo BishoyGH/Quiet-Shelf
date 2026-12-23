@@ -33,6 +33,10 @@ export const CATEGORIES = [
   'bug',
 ] as const;
 export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
+// What the reports from before the review commands support. None of them is an approval ("What old reports are worth"
+// in TASKS.md): line by line, a separate session compared the whole text with the English; partial, part of it;
+// structural, paragraph counts and sample passages; draft only, no revision; no report, nothing was recorded.
+export const EVIDENCE = ['line by line', 'partial', 'structural', 'draft only', 'no report'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
 
 // CHECK constraints: a text `enum` only narrows the TypeScript type, SQLite would take anything.
@@ -59,8 +63,14 @@ export const works = sqliteTable(
     color: text('color').notNull(),
     addedAt: text('added_at').notNull(),
     position: integer('position').notNull().default(0), // catalogue order
+    batch: text('batch'), // of the revision, B01 to B27 (P6 in TASKS.md)
+    evidence: text('evidence', { enum: EVIDENCE }), // null for a work added after the review commands
   },
-  (t) => [check('works_kind', oneOf(t.kind, WORK_KINDS))],
+  (t) => [
+    check('works_kind', oneOf(t.kind, WORK_KINDS)),
+    check('works_batch', sql`${t.batch} glob 'B[0-9][0-9]'`),
+    check('works_evidence', oneOf(t.evidence, EVIDENCE)),
+  ],
 );
 
 const workRef = () =>
@@ -198,6 +208,7 @@ export const alignments = sqliteTable(
     reason: text('reason'), // why a paragraph has no partner, or that it was joined to one by hand
   },
   (t) => [
+    index('alignments_chapter').on(t.work, t.chapter),
     toChapter(t),
     check('alignments_chapter_hash', isHash(t.chapterHash)),
     check('alignments_source_hash', isHash(t.sourceHash)),

@@ -48,7 +48,7 @@ function seeded() {
 test('migrating an empty database works, and again changes nothing', () => {
   const db = seeded();
   migrateDb(db);
-  expect(db.select().from(s.works).all()).toEqual([work]);
+  expect(db.select().from(s.works).all()).toEqual([{ ...work, batch: null, evidence: null }]);
   db.insert(s.findings).values(finding).run();
 });
 
@@ -60,6 +60,16 @@ const invalid: [string, (db: ReturnType<typeof seeded>) => unknown, RegExp][] = 
       db
         .insert(s.works)
         .values({ ...work, slug: 'x', kind: 'poem' as never })
+        .run(),
+    /CHECK/,
+  ],
+  ['batch that is not B01 to B99', (db) => db.update(s.works).set({ batch: 'one' }).run(), /CHECK/],
+  [
+    'unknown evidence',
+    (db) =>
+      db
+        .update(s.works)
+        .set({ evidence: 'approved' as never })
         .run(),
     /CHECK/,
   ],

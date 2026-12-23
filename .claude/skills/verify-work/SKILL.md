@@ -17,7 +17,7 @@ Until step 2 is finished, do not open the findings or the review's report. That 
 
 ## 1. Prepare
 
-1. `bun run qs work show <slug>`: the metadata and sources. The chapters are the files `data/dump/works/<slug>/chapter-NN.md` (list the names only). Without a chapter argument, take the first chapter that `verify start` accepts.
+1. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `reviewed`.
 2. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>`.
 3. `bun run qs note list <slug> --kind style`: the decisions on voice and forms of address.
 4. `bun run qs check <slug>`.
