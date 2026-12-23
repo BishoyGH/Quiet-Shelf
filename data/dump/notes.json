@@ -147,6 +147,13 @@
     "text": "Verdict: passed. Model: claude-opus-5-6. Compared with the Russian original (Wikisource, Nauka vol. 5).\n\nSample: paragraphs 1, 2, 6, 9, 13, 14, 15, 16, 18, 20, compared word by word before the earlier findings were seen. The other paragraphs were also read against the source.\n\nAlignment: source paragraphs 10 to 32 hold the whole story. The two decisions made by hand are right: paragraph 1 is the site's author line, and source 25 (the grandfather's cry at the hare) is inside Arabic paragraph 16. Nothing is omitted.\n\nEarlier findings: the 7 major ones (paragraphs 4, 11, 14 and 16) are fixed in the text, and each fix agrees with the Russian. None was reopened.\n\nNew findings, all minor and left open for the next time the chapter is reopened:\n- Paragraph 16: \"долго нюхает табак\" is \"for a long time\", not \"slowly\" (ببطء).\n- Paragraph 18: \"скука\" is dreariness or lonely boredom, not quite \"misery\" (بؤسي).\n- Paragraph 21: \"выбежал на улицу\" is \"ran out\", not \"went out\" (خرج).\n\nThe first two follow the English relay. Names agree with the glossary, and no dialect was found.\n"
   },
   {
+    "id": "01a2a331-8fcf-7719-9a63-771ba834d1d4",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 19 Arabic paragraphs with paragraphs 904 to 921 of Project Gutenberg #2148 (The Works of Edgar Allan Poe, The Raven Edition, vol. 2). Nothing is missing. Paragraph 1 is the site's own author line.\n\nFindings: 27 (4 major, 23 minor), all fixed. Major: the wrong verb for opening the lantern (twice, paragraph 4), \"I fairly chuckled\" translated as \"I almost chuckled\" (paragraph 5), and \"I swore\" translated as taking an oath (paragraph 18). The minor ones are mostly calques (\"stone dead\", \"dead hour of the night\", \"light heart\") and imprecise words.\n\nMetadata: the edition and rights of the source were added. The source link opens the text used.\n\nPage: seen in full in the development site at 390 px and 1280 px, in the night theme only. No layout faults, no pictures, no reader note.\n\nDoubts for the verifier:\n- Paragraph 7: \"death watches\" is explained inside the text (the beetle's tapping, herald of death).\n- Paragraph 8: \"stalked with his black shadow before him\" is read as Death's shadow going ahead of Death.\n- Paragraph 4: \"Evil Eye\" is kept as his evil eye, without the capital's hint of the superstition.\n- Paragraph 18: the emphasis on \"very\" pale is given by the wording, not by italics.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
