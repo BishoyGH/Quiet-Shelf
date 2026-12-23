@@ -9,21 +9,56 @@ permissions:
   contents: read
 
 jobs:
-  check:
+  test:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # for a pull request, the first parent is the branch it goes into
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: package.json
       - run: bun install --frozen-lockfile
       - run: bun run check
-      - run: bun run build # includes the file-count and file-size limits
-      - run: bun run check:links
       - name: Dump round trip # restore then dump must change no file
         run: |
           bun run qs restore
           bun run qs dump
           git status --porcelain data/dump
           test -z "$(git status --porcelain data/dump)"
+      - name: Published works stay published
+        if: github.event_name == 'pull_request'
+        run: bun run check:published HEAD^1
+
+  # The site for readers has only published works, so the pages of the whole catalogue are built and checked too.
+  site:
+    name: site (${{ matrix.works }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - works: published
+            drafts: ''
+          - works: all
+            drafts: '1'
+    env:
+      QS_DRAFTS: ${{ matrix.drafts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+      - run: bun install --frozen-lockfile
+      - run: bun run build # includes the file-count and file-size limits
+      - run: bun run check:links
+
+  # The one check that `main` requires. It must run and fail when a job above fails: a skipped check counts as passed.
+  check:
+    if: always()
+    needs: [test, site]
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.test.result }} ${{ needs.site.result }}" = "success success"

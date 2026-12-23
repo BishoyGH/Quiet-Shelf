@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { getBooks } from '../../data/catalogue';
 import { site } from '../../data/site';
 import SourceLink from '../../components/SourceLink.astro';
+import Draft from '../../components/Draft.astro';
 import Finish from '../../components/Finish.astro';
 import Ornament from '../../components/Ornament.astro';
 import ReaderSide from '../../components/ReaderSide.astro';
@@ -24,6 +25,7 @@ const back = { href: '/library/', label: 'المكتبة' };
 ---
 <Base title={`${entry.data.title} — ${b.author}`} description={b.blurb} reader back={back} heading={b.title}>
   <ReaderSide slot="aside" slug={slug!} minutes={readingMinutes(entry.body)} back={back} />
+  <Draft show={b.draft} />
   <header class="opening">
     <p>{b.author}، {b.year}</p>
     <h1>{entry.data.title}</h1>

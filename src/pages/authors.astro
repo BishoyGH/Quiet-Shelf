@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import NoWorks from '../components/NoWorks.astro';
 import { countLabel } from '../data/labels';
 import { coverPath } from '../data/covers';
 import { authorsWithWorks, getWorks, shuffle } from '../data/works';
@@ -14,7 +15,7 @@ const authors = authorsWithWorks(shuffle(await getWorks())).map((a) => {
 ---
 <Base title="المؤلفون" description="كل المؤلفين الذين لهم أعمال على الرف.">
   <h1>المؤلفون</h1>
-  <p class="lead">مرتبون بعدد أعمالهم على الرف.</p>
+  {authors.length > 0 ? <p class="lead">مرتبون بعدد أعمالهم على الرف.</p> : <NoWorks />}
   <ul class="wall authors">
     {authors.map((a) => (
       <li><a href={a.url}>

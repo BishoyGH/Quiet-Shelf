@@ -6,6 +6,7 @@ import { chapLabel, minutesLabel } from '../../../data/labels';
 import { ambienceOf } from '../../../data/scenes';
 import { isMultiChapter, shelvesOf, site, worksOf } from '../../../data/site';
 import { getWorks, similarTo } from '../../../data/works';
+import Draft from '../../../components/Draft.astro';
 import Cover from '../../../components/Cover.astro';
 import SourceLink from '../../../components/SourceLink.astro';
 import SaveBook from '../../../components/SaveBook.astro';
@@ -29,6 +30,7 @@ const chapters = (await getCollection('chapters'))
 ---
 <Base title={b.title} description={b.blurb}>
   <a class="back" href="/library/">→ المكتبة</a>
+  <Draft show={b.draft} />
   <div class="work">
     <div class="window"><div data-ambience={ambienceOf(b)}><Cover slug={b.slug} color={b.color} eager /></div></div>
     <div>
