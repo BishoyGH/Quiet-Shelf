@@ -70,10 +70,14 @@ bun run qs review finding <slug> <n> --id <id> --status rejected --reason "..."
 
 Paragraph numbers move if you split or join paragraphs. Read each changed paragraph again in its place.
 
+Minor points that an earlier verifier left open are listed as open findings (`review start`, or the last verification report): settle them too.
+
 ## 4. Structure, page and metadata
 
+Do all of this before step 5: any edit after `finish`, even of one space, cancels the review, and a session can review a chapter only once.
+
 - Section breaks, footnotes, verse, chapter title and order.
-- The page in `bun run dev`, at phone and desktop width: layout, pictures, alt text, captions and the reader note. If you have no browser, say in the report that the page was not seen.
+- The whole page in `bun run dev`, from the title to the last line, at phone (about 390 px) and desktop width: layout, pictures, alt text, captions and the reader note. Look for text shown as something else, such as a line in a grey code block because it starts with spaces. If you have no browser, say in the report that the page was not seen.
 - Title, author, year, genres, blurb, and a source link that opens the exact text used.
 - A fault in the site code goes to "Known bugs" in `TASKS.md`. A mistake that is likely to repeat should become an automatic check: search the catalogue for it and put it in the result.
 

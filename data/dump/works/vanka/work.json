@@ -30,8 +30,35 @@
       "position": 1,
       "title": "فانكا",
       "note": null,
-      "bodyHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "bodyHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a2ad-efa9-7065-b308-37452ffa6b1d",
+      "chapter": 1,
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6"
+    },
+    {
+      "id": "01a2a2ae-45bf-7716-ab19-83599e3da27d",
+      "chapter": 1,
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6"
+    },
+    {
+      "id": "01a2a2b0-f28c-7056-9d02-20bce267cf38",
+      "chapter": 1,
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6"
+    },
+    {
+      "id": "01a2a2ba-3006-77ab-a868-3a0ed6916e69",
+      "chapter": 1,
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62"
+    },
+    {
+      "id": "01a2a2ba-ca97-710e-9457-3ffab13fe84a",
+      "chapter": 1,
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62"
     }
   ],
   "images": [],
@@ -59,9 +86,9 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
-      "matches": "1: 2:10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24+25 17:26 18:27 19:28 20:29 21:30 22:31 23+24:32",
+      "matches": "1: 2:10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24+25 17:26 18:27 19:28 20:29 21:30 22:31 23:32",
       "reasons": {
         "1:": "Not text: the author's line that this site adds.",
         "16:24+25": "source 25 joined by hand to arabic 16"
@@ -89,12 +116,61 @@
       "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:43.784Z"
+    },
+    {
+      "id": "01a2a2ae-aef8-75bb-8a71-57c8e21a9026",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
+      "at": "2026-12-23T11:34:46.776Z"
+    },
+    {
+      "id": "01a2a2af-dd78-7343-b207-1235ddeb64bc",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
+      "at": "2026-12-23T11:36:04.216Z"
+    },
+    {
+      "id": "01a2a2b0-f72a-7169-becc-fb1135e85553",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
+      "at": "2026-12-23T11:37:16.330Z"
+    },
+    {
+      "id": "01a2a2b0-faa4-7139-b0ba-60f4b76c77aa",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
+      "at": "2026-12-23T11:37:17.220Z"
+    },
+    {
+      "id": "01a2a2ba-5b31-723d-8398-3bbd1e82e0a0",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:47:31.761Z"
+    },
+    {
+      "id": "01a2a2ba-d4ee-774b-aab1-9dc0bfec8de7",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:48:02.926Z"
+    },
+    {
+      "id": "01a2a2ba-d8d0-7211-bf50-f8fa36d37160",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:48:03.920Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -102,7 +178,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -110,7 +186,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -118,7 +194,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -126,7 +202,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "leftovers",
       "version": 6,
       "result": "pass",
@@ -134,7 +210,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -142,14 +218,768 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "7f8f4b54f63958cc34db70602461ab0299f90d90015561d692b861c5523b3ae6",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "metadata",
       "version": 1,
       "result": "warn",
       "details": "warn: The relay source has no edition or rights note."
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "chapter": 1,
+      "stage": "review",
+      "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
+      "model": "claude-opus-5-6",
+      "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
+      "textHashBefore": "681abd9a631be96d6cf923720265facd5c93f50afcb3e46f13d3fa280090c317",
+      "textHashAfter": "d50c699cd20e03ce8d343b7132a66a874164e0cb2cf48931059bf9c3c50646b5",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 4,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T11:31:45.519Z",
+      "finishedAt": "2026-12-23T11:36:34.841Z",
+      "sample": null,
+      "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "chapter": 1,
+      "stage": "review",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "model": "claude-opus-5-6",
+      "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
+      "textHashBefore": "caa6c4b0443f93e72c5f55d4399fa8f3efefbe1ff7e57d610efdf829fe65d9ec",
+      "textHashAfter": "6b3d7030851fe8b534212fa9c020c1d25985ca156f97101c466da961538789e6",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T11:46:17.027Z",
+      "finishedAt": "2026-12-23T11:50:30.376Z",
+      "sample": null,
+      "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a2be-e989-7507-8967-b90c9f18f009",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "849cc52d-3526-40d3-9fcf-f5398c3f094d",
+      "model": "claude-opus-5-6",
+      "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
+      "textHashBefore": "6b3d7030851fe8b534212fa9c020c1d25985ca156f97101c466da961538789e6",
+      "textHashAfter": "6b3d7030851fe8b534212fa9c020c1d25985ca156f97101c466da961538789e6",
+      "coverage": 0.43478260869565216,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 5,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T11:52:30.345Z",
+      "finishedAt": "2026-12-23T11:53:21.432Z",
+      "sample": [
+        1,
+        2,
+        6,
+        9,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20
+      ],
+      "sampleDoneAt": "2026-12-23T11:53:09.191Z"
+    }
+  ],
   "bibleQuotes": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "01a2a2ad-75f6-7003-b038-f19121d37df7",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 2,
+      "sourceQuote": "ушли к заутрене",
+      "arabicBefore": "إلى قدّاس منتصف الليل",
+      "arabicAfter": "إلى صلاة السَّحَر",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-7815-7117-9f02-d91fbd3139de",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "перевел глаза на темное окно, в котором мелькало отражение его свечки",
+      "arabicBefore": "رفع فانكا عينيه إلى الأيقونة المظلمة التي انعكس عليها ضوء شمعته، وتذكّر بوضوح جدّه",
+      "arabicAfter": "حوّل فانكا عينيه إلى النافذة المظلمة التي كان يتراقص فيها انعكاس شمعته، وتخيّل بوضوح جدّه",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-7a81-75fd-91dd-6a45e8a4feea",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "у господ Живаревых",
+      "arabicBefore": "عند أسرة تُدعى جيفاريف",
+      "arabicAfter": "عند السادة آل جيفاريف",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-7c99-768b-a194-0f8fb2b21ec9",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "маленький, тощенький",
+      "arabicBefore": "نحيلًا لكنه شديد الخفة",
+      "arabicAfter": "صغير الجسم نحيلًا، لكنه شديد الخفة",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-8035-72df-aba5-c02dcc40db6f",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "стучит в свою колотушку",
+      "arabicBefore": "ويطرق بمطرقته الصغيرة",
+      "arabicAfter": "ويدقّ بمقرعته الخشبية",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-82fa-77bf-a24a-405daa01fcdf",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "за свой черный цвет",
+      "arabicBefore": "بسبب لونه الداكن",
+      "arabicAfter": "بسبب لونه الأسود",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-86e0-72b9-986c-e427535082f4",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "самое иезуитское ехидство",
+      "arabicBefore": "أشدّ الدهاء اليسوعي",
+      "arabicAfter": "أشدّ الخبث اليسوعي",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-898d-76f9-8cf6-cc82b31fe445",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "забраться в ледник",
+      "arabicBefore": "أو يتسرب إلى المخزن",
+      "arabicAfter": "أو يتسرب إلى مخزن الثلج",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-8c15-70b5-b0df-5fdeb59a9590",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 4,
+      "sourceQuote": "Ему уж не раз отбивали задние ноги",
+      "arabicBefore": "وقد كادوا يمزقون ساقيه الخلفيتين أكثر من مرة",
+      "arabicAfter": "وقد أوجعوه ضربًا على ساقيه الخلفيتين أكثر من مرة",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-90eb-733c-91db-01297ed01e8c",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 5,
+      "sourceQuote": "на ярко-красные окна деревенской церкви",
+      "arabicBefore": "نحو نوافذ الكنيسة الحمراء",
+      "arabicAfter": "نحو نوافذ كنيسة القرية المتوهّجة بالحمرة",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-92ee-74f2-abb2-e551ccc5c9d0",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 5,
+      "sourceQuote": "подвязана к поясу",
+      "arabicBefore": "ومطرقته الصغيرة معلقة بحزامه",
+      "arabicAfter": "ومقرعته معلقة بحزامه",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-951f-77c6-98b6-196650d6495e",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 5,
+      "sourceQuote": "всплескивает руками, пожимается от холода… щиплет то горничную, то кухарку",
+      "arabicBefore": "وهو يشبك يديه ويهزّ كتفيه من البرد، ثم يقرص بضحكة شيخ الخادمة أولًا ثم الطبّاخة",
+      "arabicAfter": "وهو يصفّق بيديه وينكمش من البرد، ويضحك ضحكة شيخ خافتة وهو يقرص الخادمة تارةً والطبّاخة تارةً",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-96da-729c-b818-9e5c85c74f71",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 6,
+      "sourceQuote": "Табачку нешто нам понюхать?",
+      "arabicBefore": "ما رأيكنّ في قبضة من النشوق؟",
+      "arabicAfter": "ما رأيكنّ في شمّة من النشوق؟",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-98f7-71d1-9ab3-28a7dbe2cae5",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 7,
+      "sourceQuote": "Бабы нюхают и чихают",
+      "arabicBefore": "تشمّ النساء وتعطسن",
+      "arabicAfter": "تشمّ النساء النشوق ويعطسن",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-9ab9-7553-8195-109884ffd643",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 8,
+      "sourceQuote": "Отдирай, примерзло!",
+      "arabicBefore": "انزعنَه فقد تجمّد في أنفكنّ!",
+      "arabicAfter": "انزعنه بقوة، لقد تجمّد والتصق!",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-9c9a-7346-a330-6aaed0433022",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 9,
+      "sourceQuote": "крутит мордой и, обиженная, отходит в сторону",
+      "arabicBefore": "وتحرّك رأسها وتمضي غاضبة",
+      "arabicAfter": "وتلوي خطمها وتبتعد مستاءة",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-9e8e-7587-9372-28b1c3602e71",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 9,
+      "sourceQuote": "струйками дыма",
+      "arabicBefore": "وحلقات الدخان",
+      "arabicAfter": "وخيوط الدخان",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-a09e-722c-8e16-a3fda5fe5c3b",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "А вчерась мне была выволочка",
+      "arabicBefore": "وأمس نلتُ توبيخًا",
+      "arabicAfter": "وأمس ضُربتُ ضربًا شديدًا",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-a2fd-748a-b5c6-eeb691f7491e",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "отчесал шпандырем",
+      "arabicBefore": "وضربني بقالب حذاء لأنني",
+      "arabicAfter": "وجلدني بسير من الجلد لأنني",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-a527-74f1-9bf1-8c7662cc0667",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "А на неделе",
+      "arabicBefore": "وقبل أسبوع أمرتني",
+      "arabicAfter": "وفي هذا الأسبوع أمرتني",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-a77d-778f-8c42-1bb419d0ffaf",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "ейной мордой начала меня в харю тыкать",
+      "arabicBefore": "ودسّت رأسها في وجهي",
+      "arabicAfter": "وراحت تدسّ رأس السمكة في وجهي",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-a980-767a-aad5-04d2b3dbf996",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "когда ребятенок ихний плачет",
+      "arabicBefore": "ولدهم التعيس",
+      "arabicAfter": "ولدهم الصغير",
+      "category": "addition",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-ab71-74c6-9a1e-61f0c43c4620",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 11,
+      "sourceQuote": "сделай божецкую милость",
+      "arabicBefore": "أظهِر رحمة إلهية، وخذني",
+      "arabicAfter": "ارحمني لوجه الله، وخذني",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-ad57-72c7-b583-ddf670ff6158",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 12,
+      "sourceQuote": "покривил рот",
+      "arabicBefore": "تحرّك فمه، ومسح",
+      "arabicAfter": "لوى فانكا فمه، ومسح",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-af72-74e5-afbf-a0351fe6a6a9",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 13,
+      "sourceQuote": "богу молиться",
+      "arabicBefore": "وسأصلّي من أجلك، وإن فعلتُ شيئًا فاضربني كما تضرب معزة سيدور",
+      "arabicAfter": "وسأصلّي لله، وإن أسأتُ فاضربني بلا رحمة كما تُضرب معزة سيدور",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-b18b-7613-91f2-008c27751841",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 13,
+      "sourceQuote": "в подпаски пойду",
+      "arabicBefore": "أو أذهب راعيًا بدل فيدكا",
+      "arabicAfter": "أو أعمل مساعدًا للراعي بدل فيدكا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-b353-7267-936d-646ff3b9cb7a",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 13,
+      "sourceQuote": "просто смерть одна",
+      "arabicBefore": "إنها ليست حياة على الإطلاق",
+      "arabicAfter": "إنه الموت بعينه",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-b505-770f-91aa-e6d569d1d06f",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 13,
+      "sourceQuote": "буду тебя кормить",
+      "arabicBefore": "سأعتني بك من أجل هذا",
+      "arabicAfter": "سأطعمك جزاءً لهذا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-b6b5-723c-b740-1d520e43b076",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 13,
+      "sourceQuote": "всё равно как за мамку Пелагею",
+      "arabicBefore": "كما أصلّي لأمي.",
+      "arabicAfter": "كما أصلّي لأمي بيلاغيا.",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-b89c-73b5-bc8d-a5d766270bfa",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 14,
+      "sourceQuote": "Со звездой тут ребята не ходят",
+      "arabicBefore": "لا يخرجون بالنجمة",
+      "arabicAfter": "لا يطوفون على البيوت بنجمة الميلاد",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-ba4e-77e9-9859-942ab5b256d3",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 14,
+      "sourceQuote": "на окне крючки продаются прямо с леской",
+      "arabicBefore": "في واجهة محل أدوات صيد معروضة للبيع، وقد رُكّبت عليها الخيوط جاهزة لكل أنواع السمك",
+      "arabicAfter": "في واجهة محل صنانير معروضة للبيع، وقد رُكّبت عليها الخيوط جاهزة لكل أنواع السمك",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-bbe6-759d-839f-e0dd3d52236f",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 14,
+      "sourceQuote": "ружья всякие на манер бариновых",
+      "arabicBefore": "على نمط بنادق المعلّم في بيتنا",
+      "arabicAfter": "مثل بنادق السيد في قريتنا",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-bdde-77b8-a885-ab591bf1cb9b",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 14,
+      "sourceQuote": "и тетерева, и рябцы, и зайцы",
+      "arabicBefore": "دجاج الرّمث وطيور الوُدّ وسمك وأرانب",
+      "arabicAfter": "الطيهوج الأسود وطيهوج البندق والأرانب البرية",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-c4cc-7353-a97d-bb82f3eaf122",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 15,
+      "sourceQuote": "у господ будет елка с гостинцами, возьми мне золоченный орех и в зеленый сундучок спрячь",
+      "arabicBefore": "حين تنصبون شجرة الميلاد في البيت الكبير، احصل لي على جوزة مذهّبة، وخبّئها في الصندوق الأخضر",
+      "arabicAfter": "حين تُقام عند السادة شجرة الميلاد وعليها الهدايا، خذ لي جوزة مذهّبة، وخبّئها في الصندوق الأخضر الصغير",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-cdd7-7252-85d4-18dff09d2381",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 16,
+      "sourceQuote": "И дед крякал, и мороз крякал, а глядя на них, и Ванька крякал",
+      "arabicBefore": "كان الجدّ يصدر صوتًا في حلقه، والغابة تطقطق بالصقيع، وفانكا ينظر إليهما ويقهقه",
+      "arabicAfter": "كان الجدّ يطقطق بحلقه، والصقيع يطقطق، وفانكا ينظر إليهما فيطقطق مثلهما",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-cfea-7130-9b65-cb993845cac9",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 16,
+      "sourceQuote": "Откуда ни возьмись, по сугробам летит стрелой заяц",
+      "arabicBefore": "وأينما نظرتَ طار أرنب كالسهم",
+      "arabicAfter": "وفجأةً ينطلق أرنب من حيث لا يُدرى كالسهم",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-d1d6-7350-9314-f9fb73ca4fdb",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 17,
+      "sourceQuote": "а там принимались убирать ее",
+      "arabicBefore": "ويشرع هناك في تزيينها",
+      "arabicAfter": "وهناك يشرعون في تزيينها",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-d41e-726b-b8d9-3095b27dd160",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 17,
+      "sourceQuote": "сироту Ваньку спровадили… в Москву к сапожнику Аляхину…",
+      "arabicBefore": "نُقل فانكا إلى مطبخ الخدم عند جدّه، ومن المطبخ إلى الإسكافي في موسكو.",
+      "arabicAfter": "أُبعد فانكا اليتيم إلى مطبخ الخدم عند جدّه، ومن المطبخ إلى موسكو، إلى الإسكافي ألياهين...",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-d653-7744-91ce-ca7ac2c45651",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 18,
+      "sourceQuote": "упал и насилу очухался",
+      "arabicBefore": "حتى سقطتُ.",
+      "arabicAfter": "حتى سقطتُ ولم أُفِق إلا بصعوبة.",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-d86a-76ea-9fef-ee446edab23c",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 22,
+      "sourceQuote": "на почтовых тройках с пьяными ямщиками и звонкими колокольцами",
+      "arabicBefore": "في عربات بريد يقودها سائقون سكارى وتدقّ أجراسها",
+      "arabicAfter": "في عربات بريد تجرّها ثلاثة خيول، ويقودها حوذيون سكارى، وترنّ أجراسها",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2ad-da6d-7261-8358-198fdaa99f4d",
+      "review": "01a2a2ab-eaef-77f6-a8e7-76fa72fd7641",
+      "paragraph": 24,
+      "sourceQuote": "Около печи ходит Вьюн и вертит хвостом…",
+      "arabicBefore": "وعند الموقد كان الأنقليس يهزّ ذيله.",
+      "arabicAfter": "وعند الموقد يمشي الأنقليس ويهزّ ذيله...",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-cdb1-71aa-b2c2-840ffe587680",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 2,
+      "sourceQuote": "отданный три месяца тому назад в ученье к сапожнику Аляхину",
+      "arabicBefore": "تدرّب منذ ثلاثة أشهر عند الإسكافي ألياهين",
+      "arabicAfter": "أُرسل قبل ثلاثة أشهر ليتعلّم الصنعة عند الإسكافي ألياهين",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-d1de-7414-a417-19e56cdeb79f",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "старая Каштанка и кобелек Вьюн",
+      "arabicBefore": "كاشتانكا العجوز والأنقليس، المسمّى كذلك",
+      "arabicAfter": "الكلبة العجوز كاشتانكا والكلب الصغير الأنقليس، المسمّى كذلك",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-d5ed-74ec-87a9-0324bb98cf0a",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "раза два его вешали",
+      "arabicBefore": "وشنقوه مرتين",
+      "arabicAfter": "وشنقوه مرة أو مرتين",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-da2c-7738-95f0-6bd407bb2458",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "как на своих, так и на чужих",
+      "arabicBefore": "إلى الغرباء وإلى أسياده",
+      "arabicAfter": "إلى الغرباء وإلى أهل الدار",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-de1a-760a-8f89-6bf11cf56214",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 11,
+      "sourceQuote": "спать мне велят в сенях",
+      "arabicBefore": "وينيمونني في الممرّ",
+      "arabicAfter": "وينيمونني في مدخل البيت",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-e38d-7285-99d6-aa76fceecdf5",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 13,
+      "sourceQuote": "Хотел было пешком на деревню бежать",
+      "arabicBefore": "أردتُ أن أهرب إلى القرية",
+      "arabicAfter": "أردتُ أن أهرب إلى القرية ماشيًا",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-e905-7328-a882-d7a3f850cac3",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 14,
+      "sourceQuote": "на клирос петь никого не пущают",
+      "arabicBefore": "ولا يسمحون لأحد بالدخول في الجوقة",
+      "arabicAfter": "ولا يسمحون لأحد بأن يرتّل مع جوقة الكنيسة",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-ed88-729e-9ec2-04d6b910474b",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 15,
+      "sourceQuote": "Попроси у барышни Ольги Игнатьевны",
+      "arabicBefore": "اسأل الآنسة أولغا إغناتيفنا",
+      "arabicAfter": "اطلبها من الآنسة أولغا إغناتيفنا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-f213-70dd-b907-8ea3c5117582",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 16,
+      "sourceQuote": "ждут, которой из них помирать?",
+      "arabicBefore": "تنتظر أيّها سيموت",
+      "arabicAfter": "تنتظر لترى أيّها سيموت",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-f607-713e-ba78-6590835d2764",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 19,
+      "sourceQuote": "свернул вчетверо исписанный лист",
+      "arabicBefore": "طوى فانكا ورقة الكتابة مرتين",
+      "arabicAfter": "طوى فانكا الورقة المكتوبة مرتين",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-fa9b-7606-b90e-3af4a9eb159f",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 21,
+      "sourceQuote": "не набрасывая на себя шубейки",
+      "arabicBefore": "دون أن يلبس معطفه الصغير",
+      "arabicAfter": "دون أن يلبس معطف الفرو الصغير",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-fe34-7672-9ecc-2b661588b94c",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 23,
+      "sourceQuote": "свесив босые ноги",
+      "arabicBefore": "يدلّي ساقيه العاريتين",
+      "arabicAfter": "يدلّي قدميه الحافيتين",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2bf-79a4-727e-b8a9-a3f64ca7b5d6",
+      "review": "01a2a2be-e989-7507-8967-b90c9f18f009",
+      "paragraph": 16,
+      "sourceQuote": "долго нюхает табак",
+      "arabicBefore": "ويشمّ النشوق ببطء",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "The Russian says he sniffs for a long time (долго), not slowly; 'slowly' comes from the English relay. Suggest: ويشمّ النشوق طويلًا."
+    },
+    {
+      "id": "01a2a2bf-7dbe-700a-93ce-9689e6fddea9",
+      "review": "01a2a2be-e989-7507-8967-b90c9f18f009",
+      "paragraph": 18,
+      "sourceQuote": "а скука такая, что и сказать нельзя",
+      "arabicBefore": "لا أستطيع أن أصف لك مدى بؤسي",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "скука is dreariness, a heavy lonely boredom; بؤس (misery) follows the English relay. The sense of distress is kept. Suggest: وبي وحشة لا توصف."
+    },
+    {
+      "id": "01a2a2bf-aac4-7546-ac17-ed705b5060d7",
+      "review": "01a2a2be-e989-7507-8967-b90c9f18f009",
+      "paragraph": 21,
+      "sourceQuote": "прямо в рубахе выбежал на улицу",
+      "arabicBefore": "وخرج إلى الشارع كما هو في قميصه",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "выбежал is 'ran out'; the haste is lost. Suggest: وركض إلى الشارع."
+    }
+  ]
 }
