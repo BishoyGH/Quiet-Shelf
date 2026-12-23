@@ -55,7 +55,7 @@
     background 0.2s,
     transform 0.15s;
 }
-.side a:not(.logo):hover {
+.side a:not(.logo, [aria-current]):hover {
   background: var(--card);
 }
 .side a:not(.logo):active {

@@ -565,3 +565,9 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.9 Slanted words after a joined prefix.** Markdown does not read `_` as slanting when a letter stands right before it, so a form such as `و_كلمة_` or `لـ_كلمة_` shows its `_` marks on the page. A search on 2026-12-23 found about 95 places in 25 works, most in `the-dunwich-horror`, `the-haunter-of-the-dark`, `the-turn-of-the-screw`, `myths-of-greece-and-rome`, `dracula` and `at-the-mountains-of-madness`.
   - Needs: nothing
   - Done when: an automatic check fails on such a form, and each place is fixed (put the prefix inside the marks: `_وكلمة_`). The text can be fixed in each work's batch.
+- [x] **BUG.10 Short name of the installed app.** Phones showed only «الرف» under the icon, the `short_name` of the manifest (on iPhone, `apple-mobile-web-app-title`).
+  - Needs: nothing
+  - Done when: both are the full name, «الرف الهادئ».
+- [x] **BUG.11 Hover on the current page in the side menu.** The hover style replaced the background of the current page and kept its text colour: dark green on dark green at night, white on white by day.
+  - Needs: nothing
+  - Done when: the current page keeps its own colours on hover, and no other link or button has unreadable text on hover in any theme.
