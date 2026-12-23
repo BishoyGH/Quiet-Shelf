@@ -85,7 +85,7 @@ const BY_SLUG: [RegExp, SceneKind][] = [
   [/huntsman|agafya|darling|trifle|avenger|malefactor|sorrow$/, 'birch'],
   [/how-much-land|gooseb|country-cottage|bezhin|student|happy-ending|jumping-frog|agricult/, 'field'],
   [
-    /wallpaper|sleepy|the-bet|picture-in|tell-tale|lottery|turn-of-the|in-an-hotel|looking-glass$|shunned|ivan-ily|statement-of|ladies/,
+    /wallpaper|^sleepy$|the-bet|picture-in|tell-tale|lottery|turn-of-the|in-an-hotel|^the-looking-glass$|shunned|ivan-ily|statement-of|ladies/,
     'window',
   ],
   [
@@ -93,7 +93,7 @@ const BY_SLUG: [RegExp, SceneKind][] = [
     'candle',
   ],
   [
-    /pendulum|amontillado|outsider|in-the-vault|rats-in|beast-in|nameless-city|gates-of|unnamable|from-beyond|evil-cler/,
+    /pendulum|amontillado|outsider|in-the-vault|rats-in|beast-in|nameless-city|gates-of|unnamable|^from-beyond$|evil-cler/,
     'corridor',
   ],
   [
@@ -103,7 +103,7 @@ const BY_SLUG: [RegExp, SceneKind][] = [
   [/ulthar|black-cat/, 'cat'],
   [/the-temple|dagon|innsmouth|oysters/, 'under'],
   [/green-meadow|joy|pink-stock|about-love|sweet-erm|boons|good-little/, 'flowers'],
-  [/colour-out|eryx|cosmoses|wall-of-sleep|azathoth|challenge-from|nyarl|the-crawling/, 'planet'],
+  [/eryx|cosmoses|wall-of-sleep|azathoth|challenge-from|nyarl|the-crawling/, 'planet'],
   [/wonderland/, 'shroom'],
   [/through-the-looking|minds-in/, 'chess'],
   [/myths|poetry|other-gods|hypnos|the-tree$|sarnath|medusa|aphlar|iranon/, 'ruins'],
