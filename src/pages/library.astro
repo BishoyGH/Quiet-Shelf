@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import NoWorks from '../components/NoWorks.astro';
 import Library from '../components/Library.astro';
 import { getShelves, getWorks } from '../data/works';
 import '../styles/library.css';
@@ -8,6 +9,6 @@ const works = await getWorks();
 const shelfTitles = Object.fromEntries((await getShelves()).map((x) => [x.shelf.slug, x.shelf.title]));
 ---
 <Base title="المكتبة" description="كل الأعمال: ابحث عن عنوان أو مؤلف، أو اختر بالنوع والطول.">
-  <div class="title-row"><h1>المكتبة</h1><p><a href="/shelves/">الأرفف</a><a href="/authors/">المؤلفون</a></p></div>
-  <Library works={works} shelfTitles={shelfTitles} />
+  <div class="title-row"><h1>المكتبة</h1><p>{Object.keys(shelfTitles).length > 0 && <a href="/shelves/">الأرفف</a>}<a href="/authors/">المؤلفون</a></p></div>
+  {works.length > 0 ? <Library works={works} shelfTitles={shelfTitles} /> : <NoWorks />}
 </Base>

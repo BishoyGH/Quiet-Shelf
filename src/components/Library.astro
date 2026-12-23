@@ -17,7 +17,7 @@ const FILTERS = [
   { key: 'length', label: 'الطول', options: { short: 'أقل من ساعة', medium: 'بضع ساعات', long: 'طويل' } },
   { key: 'status', label: 'الحالة', options: { new: 'لم أبدأ', reading: 'أقرأ الآن', done: 'أنهيته', saved: 'محفوظ دون اتصال' } },
   { key: 'shelf', label: 'الرف', options: shelfTitles },
-];
+].filter((f) => Object.keys(f.options).length > 0);
 const data = { authors, works: works.map(({ blurb, color, ...w }) => w) };
 ---
 <section id="library" class="library">

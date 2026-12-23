@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "bun --bun astro dev",
-    "build": "bun --bun astro build && bun scripts/build-sw.ts && bun scripts/check-file-count.ts",
+    "build": "NODE_ENV=production bun --bun astro build && bun scripts/drop-unpublished.ts && bun scripts/build-sw.ts && bun scripts/check-file-count.ts",
     "check:files": "bun scripts/check-file-count.ts",
     "preview": "bun --bun astro preview",
     "images": "bun scripts/optimize-images.ts",
@@ -19,6 +19,7 @@
     "prepare": "lefthook install",
     "qs": "bun tools/qs.ts",
     "check:links": "bun scripts/check-links.ts",
+    "check:published": "bun scripts/check-published.ts",
     "session": "bun scripts/session.ts",
     "db:generate": "bun --bun drizzle-kit generate",
     "db:migrate": "bun tools/db/migrate.ts",

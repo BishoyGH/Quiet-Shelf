@@ -2,8 +2,13 @@
 import type { Loader, LoaderContext } from 'astro/loaders';
 import { hasUnsavedChanges, restore } from '../../tools/db/dump';
 import { DB, DUMP } from '../../tools/db/paths';
+import { publishedWorks } from '../../tools/review/published';
 import { closeDb, type Db, openDb } from '../db/client';
 import * as s from '../db/schema';
+
+// The site for readers has only published works. The development site has them all, with a banner on the others,
+// and so has a test build with QS_DRAFTS=1.
+const withDrafts = import.meta.env.DEV || process.env.QS_DRAFTS === '1';
 
 let prepared = false;
 
@@ -46,6 +51,7 @@ export const textLoader = (which: 'stories' | 'chapters'): Loader => ({
     fill(
       context,
       read((db) => {
+        const published = publishedWorks(db);
         const stories = new Set(
           db
             .select()
@@ -58,7 +64,7 @@ export const textLoader = (which: 'stories' | 'chapters'): Loader => ({
           .select()
           .from(s.chapters)
           .all()
-          .filter((c) => stories.has(c.work) === (which === 'stories'))
+          .filter((c) => stories.has(c.work) === (which === 'stories') && (withDrafts || published.has(c.work)))
           .map((c) => ({
             id: which === 'stories' ? c.work : `${c.work}/chapter-${String(c.number).padStart(2, '0')}`,
             data: { title: c.title, order: c.position, ...(c.note !== null && { note: c.note }) },
@@ -77,10 +83,12 @@ export const workLoader = (): Loader => ({
         const authors = byPosition(db.select().from(s.workAuthors).all());
         const genres = byPosition(db.select().from(s.workGenres).all());
         const sources = db.select().from(s.sources).all();
+        const published = publishedWorks(db);
         return db
           .select()
           .from(s.works)
           .all()
+          .filter((w) => withDrafts || published.has(w.slug))
           .map((w) => {
             const own = sources.filter((r) => r.work === w.slug);
             // The page shows the English text used: the relay where there is one.
@@ -103,6 +111,7 @@ export const workLoader = (): Loader => ({
                 genres: genres.filter((g) => g.work === w.slug).map((g) => g.genre),
                 color: w.color,
                 addedAt: w.addedAt,
+                draft: !published.has(w.slug),
               },
             };
           });

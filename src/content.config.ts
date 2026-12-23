@@ -38,6 +38,7 @@ const works = defineCollection({
     genres: z.array(z.string()),
     color: z.string(),
     addedAt: z.string(),
+    draft: z.boolean(), // not published: on the development site only
   }),
 });
 

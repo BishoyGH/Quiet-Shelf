@@ -1,0 +1,5 @@
+---
+// A banner for a work that is not published. The site for readers has no such works (src/loaders/sqlite.ts).
+interface Props { show: boolean }
+---
+{Astro.props.show && <p class="draft"><b>مسودة</b> لم تكتمل مراجعة هذا العمل، فلا يظهر في الموقع المنشور.</p>}

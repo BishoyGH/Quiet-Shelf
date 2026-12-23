@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
 import { site, isMultiChapter } from '../../../data/site';
+import Draft from '../../../components/Draft.astro';
 import Finish from '../../../components/Finish.astro';
 import Ornament from '../../../components/Ornament.astro';
 import ReaderSide from '../../../components/ReaderSide.astro';
@@ -28,6 +29,7 @@ const back = { href: `/books/${book}/`, label: 'صفحة الكتاب' };
 ---
 <Base title={`${entry.data.title} — ${b.title}`} description={b.blurb} reader toc={toc} back={back} heading={b.title} current={url}>
   <ReaderSide slot="aside" slug={book!} minutes={readingMinutes(entry.body)} toc={toc} current={url} back={back} />
+  <Draft show={b.draft} />
   <header class="opening">
     <p><a href={back.href}>{b.title}</a>، {b.author}</p>
     <h1>{entry.data.title}</h1>

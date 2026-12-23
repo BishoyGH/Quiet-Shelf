@@ -38,7 +38,7 @@ test('an exception is accepted for one chapter, listed, and removed', () => {
   expect(qs(['allow', 'remove', 'none']).err).toContain('qs allow remove <id>');
   expect(qs(['allow', 'remove', id]).out).toContain('no longer accepted');
   expect(qs(['allow', 'list', WORK]).out).toContain(`chapter 1: ${latin}`);
-});
+}, 20_000); // starts `qs` many times, which is slow on a busy computer
 
 test('a new exception cancels the stored results of its check only', async () => {
   const { closeDb, openDb } = await import('../src/db/client');

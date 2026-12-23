@@ -10,6 +10,7 @@ const list = await getShelves();
   <a class="back" href="/library/">→ المكتبة</a>
   <h1>الأرفف</h1>
   <p class="lead">مجموعات منتقاة من أعمال المكتبة. تُضاف إليها الأعمال الجديدة تلقائيًّا.</p>
+  {list.length === 0 && <p>لا توجد أرفف بعد. يظهر الرف حين يكون فيه عملان على الأقل.</p>}
   <ul class="shelf-grid">
     {list.map(({ shelf, works, minutes, cover }) => (
       <li><a class="card" href={`/shelves/${shelf.slug}/`}>

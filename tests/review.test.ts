@@ -12,6 +12,7 @@ import { chapter } from '../tools/commands/chapter';
 import { parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
 import { alignCommand, source } from '../tools/commands/source';
 import { hashText } from '../tools/db/hash';
+import { lostWorks, publishedWorks } from '../tools/review/published';
 import { recordsFor, stateOf } from '../tools/review/state';
 
 const WORK = 'cats';
@@ -627,4 +628,76 @@ test('the sample is a fifth of the paragraphs, at least 10, and all of a very sh
 test('paragraph lists are read strictly', () => {
   expect([...parseParagraphs('1-3, 5', 5)]).toEqual([1, 2, 3, 5]);
   for (const bad of ['0', '3-2', '6', 'x', '1,,2']) expect(() => parseParagraphs(bad, 5)).toThrow('range');
+});
+
+const published = () => withDb((db) => [...publishedWorks(db)]);
+const lostNow = (...before: string[]) => withDb((db) => lostWorks(before, db));
+
+test('a work is published while all its chapters are approved', () => {
+  withDb((db) => {
+    const { slug: _, ...work } = db.select().from(s.works).get()!;
+    db.insert(s.works)
+      .values({ ...work, slug: 'empty' })
+      .run();
+  });
+  expect(published()).toEqual([]);
+  passReview('A');
+  expect(published()).toEqual([]);
+  passVerify('B');
+  expect(published()).toEqual([WORK]);
+  put('C', edited);
+  runChecks();
+  expect(published()).toEqual([]);
+});
+
+test('one unapproved chapter keeps the whole work back', () => {
+  passReview('A');
+  passVerify('B');
+  withDb((db) => {
+    const first = db.select().from(s.chapters).get()!;
+    db.insert(s.chapters)
+      .values({ ...first, number: 2, position: 2 })
+      .run();
+  });
+  expect(state()).toBe('approved');
+  expect(published()).toEqual([]);
+});
+
+test('a change may not take a published work off the site', () => {
+  passReview('A');
+  passVerify('B');
+  expect(lostNow(WORK)).toEqual([]);
+  runChecks('fail');
+  expect(lostNow(WORK)).toEqual([WORK]);
+  put('C', edited);
+  runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]);
+  expect(lostNow()).toEqual([]); // it was not published before
+  passReview('D');
+  passVerify('E');
+  expect(lostNow(WORK)).toEqual([]);
+  expect(lostNow('removed')).toEqual(['removed']);
+});
+
+test('a failed audit may take a work off the site, but a later edit may not hide behind it', () => {
+  passReview('A');
+  passVerify('B');
+  const later = (seconds: number) => new Date(Date.now() + seconds * 1000).toISOString();
+  const again = (stage: 'review' | 'verify' | 'audit', verdict: 'passed' | 'failed', at: string) =>
+    withDb((db) => {
+      const from = stage === 'review' ? 'review' : 'verify';
+      const { id: _, ...record } = db.select().from(s.reviews).where(eq(s.reviews.stage, from)).get()!;
+      db.insert(s.reviews)
+        .values({ ...record, id: Bun.randomUUIDv7(), session: at, stage, verdict, startedAt: at, finishedAt: at })
+        .run();
+    });
+  again('audit', 'failed', later(1));
+  expect(published()).toEqual([]);
+  expect(lostNow(WORK)).toEqual([]);
+  again('review', 'passed', later(2));
+  again('verify', 'passed', later(3));
+  expect(published()).toEqual([WORK]);
+  put('C', edited);
+  runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]);
 });

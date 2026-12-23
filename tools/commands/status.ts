@@ -2,6 +2,7 @@
 import { parseArgs } from 'node:util';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
+import { allApproved } from '../review/published';
 import { checkProblems, recordsFor, STATES, type State, stateOf } from '../review/state';
 import { dbOption, requireWork, withDb } from './shared';
 
@@ -26,9 +27,7 @@ function statusOf(db: Db, works: Work[]): WorkStatus[] {
   }));
 }
 
-// Published works: all their chapters are approved ("Decisions" in TASKS.md).
-export const approvedWorks = (all: WorkStatus[]) =>
-  all.filter((w) => w.chapters.length > 0 && w.chapters.every((c) => c.state === 'approved'));
+export const approvedWorks = (all: WorkStatus[]) => all.filter((w) => allApproved(w.chapters.map((c) => c.state)));
 
 export function pick<T>(from: T[], count: number, random = Math.random): T[] {
   const left = [...from];
