@@ -42,7 +42,7 @@
       "position": 2,
       "title": "البحث عن السيد هايد",
       "note": null,
-      "bodyHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "bodyHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "draftSession": null
     },
     {
@@ -125,6 +125,11 @@
       "id": "01a2a2b4-7be5-7011-8736-5671bf33f834",
       "chapter": 1,
       "session": "78a2b2b8-5d2e-48dc-aa59-6a2434759d38"
+    },
+    {
+      "id": "01a2a2e3-102e-7508-94f7-d3561a342d69",
+      "chapter": 2,
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5"
     }
   ],
   "images": [],
@@ -150,9 +155,12 @@
     {
       "chapter": 2,
       "sourceId": "6029e680686876f5",
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "sourceHash": "f9083feccd2e6d98f557996f89f5c068ff12c044aec588075a19074edbbbad11",
-      "matches": "1:44 2:45 3:46 4:47 5:48 6:49 7:50 8:51 9:52 10:53 11:54 12:55 13:56 14:57 15+16:58+59 17:60 18:61 19:62 20:63 21:64 22:65 23:66 24:67 25:68 26:69 27:70 28:71 29:72 30:73 31:74 32:75 33:76 34:77 35:78 36:79 37:80 38:81 39:82 40:83 41:84 42:85 43:86 44:87 45:88 46:89 47:90 48:91 49:92 50:93"
+      "matches": "1:44 2:45 3:46 4:47 5:48 6:49 7:50 8:51 9:52 10:53 11:54 12:55 13:56 14:57 15:58 16:59 17:60 18:61 19:62 20:63 21:64 22:65 23:66 24:67 25:68 26:69 27:70 28:71 29:72 30:73 31:74 32:75 33:76 34:77 35:78 36:79 37:80 38:81 39:82 40:83 41:84 42:85 43:86 44:87 45:88 46:89 47:90 48:91 49:92 50:93 51:",
+      "reasons": {
+        "51:": "Not text: a footnote, kept apart from the text in the source."
+      }
     },
     {
       "chapter": 3,
@@ -365,6 +373,13 @@
       "sourceId": "6029e680686876f5",
       "session": "78a2b2b8-5d2e-48dc-aa59-6a2434759d38",
       "at": "2026-12-23T11:41:19.073Z"
+    },
+    {
+      "id": "01a2a2e3-148b-747e-bd4d-894470551645",
+      "chapter": 2,
+      "sourceId": "6029e680686876f5",
+      "session": "a37d5bb1-3e79-44d9-ac03-dcb827c456d5",
+      "at": "2026-12-23T12:32:00.651Z"
     }
   ],
   "checks": [
@@ -426,7 +441,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -434,7 +449,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -442,7 +457,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -450,7 +465,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -458,7 +473,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "leftovers",
       "version": 6,
       "result": "pass",
@@ -466,7 +481,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -474,7 +489,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
+      "chapterHash": "5fdc8bc6b1a8dc860374fcbe6cb6bbd83c6b07924cb719fc519f68677a657be4",
       "name": "metadata",
       "version": 1,
       "result": "warn",
