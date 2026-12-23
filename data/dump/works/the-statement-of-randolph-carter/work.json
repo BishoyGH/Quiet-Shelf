@@ -34,8 +34,15 @@
       "position": 1,
       "title": "إفادة راندولف كارتر",
       "note": null,
-      "bodyHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "bodyHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a363-ace7-718c-9b02-ece757449fb3",
+      "chapter": 1,
+      "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8"
     }
   ],
   "images": [],
@@ -45,8 +52,8 @@
       "role": "original",
       "language": "en",
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_5/Issue_2/The_Statement_of_Randolph_Carter",
-      "edition": null,
-      "rights": null,
+      "edition": "Weird Tales, vol. 5, no. 2 (February 1925)",
+      "rights": "Public domain: published in the United States before 1931; Lovecraft died in 1937.",
       "textHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7"
     }
   ],
@@ -54,7 +61,7 @@
     {
       "chapter": 1,
       "sourceId": "b1db450624536922",
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
       "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43",
       "reasons": {
@@ -76,12 +83,19 @@
       "sourceId": "b1db450624536922",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:13:29.539Z"
+    },
+    {
+      "id": "01a2a363-d9e7-7797-9820-d5769f5f2bca",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8",
+      "at": "2026-12-23T14:52:39.783Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -89,7 +103,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -97,7 +111,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -105,7 +119,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -113,7 +127,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -121,7 +135,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -129,14 +143,385 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1b64890474862eb961b255d67f3af1514355c86b402f38e5434b6d90aa667f9a",
+      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
       "name": "metadata",
       "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
+      "result": "pass",
+      "details": null
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "chapter": 1,
+      "stage": "review",
+      "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8",
+      "model": "claude-opus-5-6",
+      "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
+      "textHashBefore": "14612b9bca7afc07f0688141917d2e66ce4e681a08844cd3ab4d9428296ffcaa",
+      "textHashAfter": "abdc03bc17b1dc5ba736d26ea7a48fc4bf487862eae764498b960f5f6ddbba8a",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:50:25.338Z",
+      "finishedAt": "2026-12-23T14:55:15.189Z",
+      "sample": null,
+      "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "ca38ce5b-2bea-4d95-a6ea-55cec52df3de",
+      "model": "claude-opus-5-6",
+      "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
+      "textHashBefore": "abdc03bc17b1dc5ba736d26ea7a48fc4bf487862eae764498b960f5f6ddbba8a",
+      "textHashAfter": "abdc03bc17b1dc5ba736d26ea7a48fc4bf487862eae764498b960f5f6ddbba8a",
+      "coverage": 0.2702702702702703,
+      "scores": {
+        "accuracy": 4,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:56:14.688Z",
+      "finishedAt": "2026-12-23T14:56:52.762Z",
+      "sample": [
+        1,
+        4,
+        6,
+        10,
+        16,
+        22,
+        24,
+        28,
+        30,
+        37
+      ],
+      "sampleDoneAt": "2026-12-23T14:56:41.300Z"
+    }
+  ],
   "bibleQuotes": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "01a2a363-0dc7-71e7-8d3b-5a9f75156d03",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 3,
+      "sourceQuote": "if there be anywhere so blessed a thing",
+      "arabicBefore": "إن كان في الدنيا مكان بهذه النعمة",
+      "arabicAfter": "إن كان لنعمة كهذه وجود في أي مكان",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-127f-7245-bdb4-b374123c636c",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 3,
+      "sourceQuote": "why Harley Warren did not return, he or his shade—or some nameless thing I cannot describe—alone can tell",
+      "arabicBefore": "سواء هو أو طيفه، أو شيء بلا اسم لا أستطيع وصفه، فهو وحده القادر على أن يقول",
+      "arabicAfter": "أما لماذا لم يعد هارلي وارين، فلا يقدر أن يخبركم به إلا هو أو طيفه، أو شيء بلا اسم لا أستطيع وصفه.",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-1742-7149-8944-7fe251bd0b02",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 5,
+      "sourceQuote": "I have no distinct memory of it",
+      "arabicBefore": "ليست لي ذاكرة واضحة به",
+      "arabicAfter": "لكنني لا أتذكره بوضوح",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-1a76-76bd-93ed-ec1eef846c57",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 6,
+      "sourceQuote": "so ancient that I trembled",
+      "arabicBefore": "بلغت من القِدم أنني ارتعدت من كثرة",
+      "arabicAfter": "بلغت من القِدم حدًّا جعلني أرتعد من كثرة",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-1da8-7466-8a9f-9dc34fe73746",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 6,
+      "sourceQuote": "antique slabs, urns, cenotaphs, and mausolean façades",
+      "arabicBefore": "وقبور تذكارية خالية وواجهات الأضرحة",
+      "arabicAfter": "والقبور التذكارية الخالية وواجهات الأضرحة",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-2115-74b2-8a31-45bd8756521c",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 6,
+      "sourceQuote": "partly concealed by the gross luxuriance of the unhealthy vegetation",
+      "arabicBefore": "يخفي بعضها الغطاء المفرط للنبات المعتلّ",
+      "arabicAfter": "يخفيها جزئيًا نبات معتلّ مفرط الكثافة",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-2484-77c5-942d-88e925e14832",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 7,
+      "sourceQuote": "half-obliterated sepulcher",
+      "arabicBefore": "ضريح شبه ممحو",
+      "arabicAfter": "ضريح نصف مطموس",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-27b0-75f0-a277-f4c5a354cf1f",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 7,
+      "sourceQuote": "our combined strength loosened the stone",
+      "arabicBefore": "أرخت قوتانا المجتمعتان الحجر",
+      "arabicAfter": "تزحزح الحجر بقوتنا مجتمعَين",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-2c32-71d1-9080-e82ad1e1b81e",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 8,
+      "sourceQuote": "miasmal gases so nauseous that we started back in horror",
+      "arabicBefore": "بلغت من الغثيان أننا تراجعنا مذعورين",
+      "arabicAfter": "مثيرة للغثيان إلى حدّ أننا تراجعنا مذعورين",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-3097-754c-a1f7-d4287436c22a",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 8,
+      "sourceQuote": "found the exhalations less unbearable",
+      "arabicBefore": "أخفّ احتمالًا",
+      "arabicAfter": "أيسر احتمالًا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-34c4-7132-afa5-7ff42bfcc578",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 9,
+      "sourceQuote": "drag a bundle of nerves like you",
+      "arabicBefore": "أسحب حزمة أعصاب مثلك",
+      "arabicAfter": "أجرّ إنسانًا متوتر الأعصاب مثلك",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-384f-73a5-b8a4-640fc1e6963f",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 10,
+      "sourceQuote": "desperately anxious to accompany my friend",
+      "arabicBefore": "متلهفًا بيأس إلى مرافقة صديقي",
+      "arabicAfter": "شديد التلهف إلى مرافقة صديقي",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-3ba1-719c-a30e-bb18bd3c1d13",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 10,
+      "sourceQuote": "disappeared within that indescribable ossuary",
+      "arabicBefore": "ذلك المستودع الذي لا يوصف للعظام",
+      "arabicAfter": "مستودع العظام ذاك الذي لا يوصف",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-3f01-7724-979e-f76ca4d2cbd3",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 12,
+      "sourceQuote": "that hoary and deserted city of the dead",
+      "arabicBefore": "لتلك المدينة الهرمة المهجورة من الموتى",
+      "arabicAfter": "لمدينة الموتى تلك، الهرمة المهجورة،",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-425f-7642-b741-0057bbda280a",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 15,
+      "sourceQuote": "Speechless, I could only wait",
+      "arabicBefore": "وقد أخرستني الدهشة فلم أقدر إلا على الانتظار",
+      "arabicAfter": "انعقد لساني فلم أقدر إلا على الانتظار",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-45ca-726f-b555-f936a54cd3a8",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 16,
+      "sourceQuote": "it's terrible—monstrous—unbelievable",
+      "arabicBefore": "مسخ",
+      "arabicAfter": "إنه فظيع... شنيع...",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-4986-7585-bbc4-c373f73c8bc5",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 21,
+      "sourceQuote": "for the love of God",
+      "arabicBefore": "من أجل حب الله",
+      "arabicAfter": "أستحلفك بالله، أعد",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-4da5-763f-80f7-430861622311",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 23,
+      "sourceQuote": "Beat it! For God's sake, put back the slab and beat it, Carter!",
+      "arabicBefore": "اهرب! لأجل الله أعد اللوح واهرب يا كارتر!",
+      "arabicAfter": "انجُ بجلدك! بالله عليك أعد اللوح وانجُ بجلدك يا كارتر!",
+      "category": "register",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-51c4-73f1-8039-86a94ddd4d59",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 33,
+      "sourceQuote": "Beat it! Beat it! Beat it!",
+      "arabicBefore": "اهرب! اهرب! اهرب!",
+      "arabicAfter": "انجُ بجلدك! انجُ بجلدك! انجُ بجلدك!",
+      "category": "register",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-556b-76fd-9882-a187fe1df189",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 34,
+      "sourceQuote": "how many interminable eons",
+      "arabicBefore": "كم من الدهور الطويلة",
+      "arabicAfter": "كم من الدهور التي لا تنتهي",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-5912-7671-8990-d414a162807a",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 35,
+      "sourceQuote": "in answer heard the thing which has brought this cloud over my mind",
+      "arabicBefore": "وسمعت جوابًا هو الشيء الذي أنزل",
+      "arabicAfter": "فسمعت، جوابًا عن ندائي، الشيء الذي أنزل",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-5c96-715b-a854-1ca190081642",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 35,
+      "sourceQuote": "unearthly",
+      "arabicBefore": "غير أرضي",
+      "arabicAfter": "ليس من هذا العالم",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a363-6038-7664-9ab6-2f4d25fd20db",
+      "review": "01a2a361-ccba-70fa-b665-2f1a1d995969",
+      "paragraph": 35,
+      "sourceQuote": "the falling tombs",
+      "arabicBefore": "والقبور الساقطة",
+      "arabicAfter": "والقبور المتهاوية",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a367-7ec0-747b-9d16-a99f0f251fe8",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 4,
+      "sourceQuote": "Warren would never tell me just what was in that book.",
+      "arabicBefore": "ولم يقل لي وارين قط ما في ذلك الكتاب بالضبط.",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "'Would never tell' is a repeated refusal; the Arabic only says that he never told. Something like: وكان وارين يأبى دائمًا أن يخبرني."
+    },
+    {
+      "id": "01a2a367-8241-7175-9e6b-66cf118382bd",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 6,
+      "sourceQuote": "the manifold signs of immemorial years",
+      "arabicBefore": "من كثرة علامات السنين التي لا يحدّها ذكر",
+      "arabicAfter": null,
+      "category": "readability",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Awkward calque: immemorial means older than memory reaches, and 'years that no mention limits' is hard to follow in Arabic."
+    },
+    {
+      "id": "01a2a367-85dd-740f-9803-89d8ea1c5f13",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 8,
+      "sourceQuote": "in his mellow tenor voice",
+      "arabicBefore": "بصوته العذب الرنّان",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Outside the sample. The pitch of the voice (tenor, high) is lost; it contrasts with the deep voice at the end."
+    }
+  ]
 }
