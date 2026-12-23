@@ -31,6 +31,7 @@ export async function getWorks() {
       year: b.year,
       genres: b.genres,
       color: b.color,
+      blurb: b.blurb,
       shelves: shelvesOf(b).map((s) => s.slug),
       chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],
       minutes: Math.max(1, Math.round(w / WPM)),

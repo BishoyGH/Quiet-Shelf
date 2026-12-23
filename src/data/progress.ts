@@ -35,3 +35,30 @@ export function resumeUrl(chapters: string[], read: Record<string, number>, last
   if (i >= 0 && !read[chapters[i]]) return chapters[i];
   return chapters.slice(i + 1).find((u) => !read[u]) ?? chapters.find((u) => !read[u]) ?? chapters[0];
 }
+
+/** The works the reader has opened, the latest first, with the page to go on from. */
+export function startedWorks<T extends { chapters: string[] }>(works: T[]) {
+  const read = readMap();
+  const seen = lsJson<Record<string, number>>('qs-seen', {});
+  const last = lsJson<{ url?: string }>('qs-last', {}).url;
+  // Data saved before qs-seen existed has no times; the last opened page still sorts first.
+  const time = (u: string) => (u === last ? Infinity : seen[u] || 0);
+  return works
+    .map((work) => {
+      const { chapters } = work;
+      const latest = chapters.reduce((a, b) => (time(b) > time(a) ? b : a));
+      const at = time(latest);
+      let status = workStatus(chapters, read);
+      if (status === 'new' && at) status = 'reading';
+      return {
+        work,
+        status,
+        at,
+        chaptersRead: countRead(chapters, read),
+        share: fraction(chapters, read),
+        next: resumeUrl(chapters, read, at ? latest : undefined),
+      };
+    })
+    .filter((w) => w.status !== 'new')
+    .sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : 0));
+}

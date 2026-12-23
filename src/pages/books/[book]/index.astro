@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
 import { isMultiChapter, shelvesOf, worksOf } from '../../../data/site';
+import Cover from '../../../components/Cover.astro';
 import SourceLink from '../../../components/SourceLink.astro';
 import SaveBook from '../../../components/SaveBook.astro';
 export async function getStaticPaths() {
@@ -18,7 +19,7 @@ const chapters = (await getCollection('chapters'))
 ---
 <Base title={b.title}>
   <div class="book-hero">
-    <div class="cover" style={`--c:${b.color}`} aria-hidden="true"><span>{b.title}</span></div>
+    <div class="cover"><Cover slug={b.slug} color={b.color} eager /></div>
     <div>
       <h1>{b.title}</h1>
       <p class="meta">{b.author} · {b.year}</p>

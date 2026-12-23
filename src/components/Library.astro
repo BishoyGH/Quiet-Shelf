@@ -1,7 +1,8 @@
 ---
-// Home page library: covers, search, genre/form chips, filter sheet (with a searchable author picker),
-// sort, continue-reading card and per-work progress. Everything is pre-rendered; the script only
+// The library page: covers, search, genre/form chips, filter sheet (with a searchable author picker),
+// sort and per-work progress. Everything is pre-rendered; the script only
 // filters, sorts and adds on-device state (progress, saved offline), so it works offline.
+import Cover from './Cover.astro';
 import { GENRES } from '../data/site';
 import { hoursLabel, chapLabel, formLabel, countLabel } from '../data/labels';
 interface Work {
@@ -15,16 +16,6 @@ const hours = hoursLabel;
 const authors = [...new Set(works.flatMap((w) => w.authors))];
 ---
 <section id="library" class="library">
-  <div id="continue" class="continue" hidden>
-    <a id="continue-link" href="/" class="cover mini"><span id="continue-cover"></span></a>
-    <div class="cbody">
-      <div class="meta">تابع القراءة · <a href="/reading/">كل قراءاتي</a></div>
-      <a id="continue-title" href="/" class="ctitle"></a>
-      <div class="meta" id="continue-sub"></div>
-      <div class="cprog"><i id="continue-bar"></i></div>
-    </div>
-  </div>
-
   <div class="lib-search"><input type="search" id="q" placeholder="ابحث عن عنوان أو مؤلف" aria-label="ابحث عن عنوان أو مؤلف" autocomplete="off" /></div>
 
   <div class="chips" id="genre-chips" role="group" aria-label="النوع الأدبي">
@@ -49,7 +40,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   <ul id="cards" class="cards">
     {works.map((w) => (
       <li class="wcard" data-slug={w.slug}>
-        <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span><em>{w.author}</em></a>
+        <a class="cover" href={w.url} tabindex="-1" aria-hidden="true"><Cover slug={w.slug} color={w.color} /></a>
         <div class="cbody">
           <a class="ctitle" href={w.url}>{w.title}</a>
           <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : formLabel[w.kind] + ' · ' + chapLabel(w.chapters.length)} · {hours(w.minutes)}</div>
@@ -101,7 +92,7 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
 </section>
 <script>
   import { countLabel, chapLabel } from '../data/labels';
-  import { lsGet, readMap, pos, countRead, workStatus, fraction } from '../data/progress';
+  import { readMap, countRead, workStatus, fraction } from '../data/progress';
 
   type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[] };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
@@ -249,20 +240,6 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   $('f-show').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   dlg.querySelector('[data-close]')!.addEventListener('click', () => dlg.close());
-
-  // ---- continue-reading card ----
-  try {
-    const last = JSON.parse(lsGet('qs-last') || 'null');
-    const w = last && works.find((x) => x.chapters.includes(last.url));
-    if (w) {
-      $('continue').hidden = false;
-      ($('continue-link') as HTMLAnchorElement).href = last.url; ($('continue-link') as HTMLElement).style.setProperty('--c', w.color);
-      $('continue-cover').textContent = w.title;
-      const t = $('continue-title') as HTMLAnchorElement; t.href = last.url; t.textContent = last.title;
-      $('continue-sub').textContent = w.author;
-      $('continue-bar').style.width = Math.round(fraction(w.chapters, read) * 100) + '%';
-    }
-  } catch {}
 
   fromHash(); render(); loadSaved();
 </script>

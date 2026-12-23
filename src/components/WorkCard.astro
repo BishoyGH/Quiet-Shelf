@@ -1,0 +1,13 @@
+---
+// A wide card: the scene, the title, the author and the reading time. Without `work` it is an empty card for a
+// <template>, filled by src/data/card.ts.
+import Cover from './Cover.astro';
+import { minutesLabel } from '../data/labels';
+import type { WorkData } from '../data/works';
+interface Props { work?: Pick<WorkData, 'slug' | 'url' | 'title' | 'author' | 'minutes' | 'color'> }
+const { work } = Astro.props;
+---
+<a class="card" href={work?.url}>
+  {work ? <Cover slug={work.slug} color={work.color} shape="wide" /> : <span class="art" aria-hidden="true"><img alt="" width="640" height="400" loading="lazy" decoding="async" /></span>}
+  <span class="body"><b>{work?.title}</b><small>{work && `${work.author} · ${minutesLabel(work.minutes)}`}</small></span>
+</a>

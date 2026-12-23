@@ -1,0 +1,201 @@
+/* Drawn covers (Cover.astro) and what they do under the pointer. */
+.art {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--c, #456) 80%, #fff), var(--c, #456));
+}
+.art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+/* A wide card: picture above, title and author below. The scene moves a little closer. */
+.card {
+  display: block;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+}
+.card .art {
+  height: 11.25rem;
+}
+.card .body {
+  display: block;
+  padding: 0.5rem 1.1rem 0.95rem;
+}
+.card b,
+.card small,
+.card .bar {
+  display: block;
+}
+.card b {
+  font: 700 1.5rem / 1.65 var(--title);
+}
+.card small {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.card :is(b, small) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card .bar {
+  margin-top: 0.55rem;
+}
+.card:is(:hover, :focus-visible) img {
+  transform: scale(1.05);
+}
+.cards4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A book: the cover swings open and shows its pages. The spine is on the right, as in Arabic books. */
+.book {
+  position: relative;
+  display: block;
+  perspective: 900px;
+  text-align: center;
+  text-decoration: none;
+}
+.book .art {
+  aspect-ratio: 48 / 65;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  transform-origin: 100% 50%;
+  transition: transform 0.6s var(--ease);
+}
+.book::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  inset-inline: 1px 5px;
+  aspect-ratio: 48 / 65;
+  border-radius: 0.9rem;
+  background: repeating-linear-gradient(90deg, #f7efdb 0 2px, #e2d5b6 2px 3px);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+@media (hover: hover) {
+  .book:hover .art {
+    transform: rotateY(36deg);
+  }
+  .book:hover::before {
+    opacity: 1;
+  }
+}
+.book:focus-visible .art {
+  transform: rotateY(36deg);
+}
+.book:focus-visible::before {
+  opacity: 1;
+}
+
+@media (max-width: 74rem) {
+  .cards4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 56rem) {
+  .cards4 {
+    gap: 0.9rem;
+  }
+  .card .art {
+    height: 8.5rem;
+  }
+  .card .body {
+    padding: 0.35rem 0.8rem 0.75rem;
+  }
+  .card b {
+    font-size: 1.25rem;
+  }
+  .card small {
+    font-size: 0.82rem;
+    white-space: normal;
+  }
+}
+
+/* What moves in front of a scene (src/data/ambience.ts) */
+.am {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.am i {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fffbe6;
+  box-shadow: 0 0 6px 1px #fff3c4aa;
+  animation: twinkle 5s ease-in-out infinite;
+}
+.am s {
+  position: absolute;
+  left: 0;
+  height: 9px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent, #ffffff3d 30%, #ffffff3d 70%, transparent);
+  filter: blur(2.5px);
+  animation: drift 50s linear infinite;
+}
+.am u {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 58%, #ffd98a55, transparent 48%);
+  mix-blend-mode: screen;
+  animation: flicker 4.5s ease-in-out infinite;
+}
+.am.still * {
+  animation-play-state: paused;
+}
+[data-motion="off"] .am {
+  display: none;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes drift {
+  from {
+    transform: translateX(-120%);
+  }
+  to {
+    transform: translateX(330%);
+  }
+}
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  22% {
+    opacity: 0.8;
+  }
+  38% {
+    opacity: 0.5;
+  }
+  64% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.6;
+  }
+}

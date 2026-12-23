@@ -1,17 +1,7 @@
 // Which scene and colours the cover of a work is drawn with. The drawing itself is in scripts/covers/;
 // the site uses this file to know what may move in front of a cover (stars, clouds or candlelight).
 
-/** A repeatable random number generator: the same text always gives the same sequence. */
-export function seeded(text: string): () => number {
-  let h = 2166136261;
-  for (const ch of text) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
-  return () => {
-    h = Math.imul(h ^ (h >>> 15), 2246822507);
-    h = Math.imul(h ^ (h >>> 13), 3266489909);
-    h ^= h >>> 16;
-    return (h >>> 0) / 4294967296;
-  };
-}
+import { seeded } from './random';
 
 export type Palette = {
   top: string;

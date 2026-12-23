@@ -1,32 +1,274 @@
 ---
-import { countLabel } from '../data/labels';
+// "Today": what to read now. The page is static, so it holds lists, and scripts choose from them by the reader's date.
+// A section with too little to show is left out.
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Library from '../components/Library.astro';
+import Cover from '../components/Cover.astro';
+import WorkCard from '../components/WorkCard.astro';
+import { countLabel, minutesLabel } from '../data/labels';
+import { coverPath } from '../data/covers';
+import { QUOTES } from '../data/quotes';
+import { seeded } from '../data/random';
+import { ambienceOf } from '../data/scenes';
 import { site } from '../data/site';
-import { getWorks, getShelves } from '../data/works';
+import { getShelves, getWorks, type WorkData } from '../data/works';
+import '../styles/home.css';
 
 const works = await getWorks();
-const shelfList = await getShelves();
-const shelfTitles = Object.fromEntries(shelfList.map((x) => [x.shelf.slug, x.shelf.title]));
+const shuffled = [...works].sort((a, b) => seeded(a.slug)() - seeded(b.slug)());
+
+// The three arches: a month of works each, by length.
+const arches = [
+  { label: 'قبل النوم', from: 0, to: 10 },
+  { label: 'قصة اليوم', from: 11, to: 45 },
+  { label: 'لأمسية كاملة', from: 46, to: 180 },
+]
+  .map(({ label, from, to }) => ({
+    label,
+    works: shuffled
+      .filter((w) => w.minutes >= from && w.minutes <= to)
+      .slice(0, 31)
+      .map((w) => ({
+        title: w.title,
+        about: `${w.author} · ${minutesLabel(w.minutes)}`,
+        blurb: w.blurb,
+        cover: coverPath(w.slug),
+        start: w.chapters[0],
+        contents: w.kind === 'story' ? '' : w.url,
+        ambience: ambienceOf(w),
+      })),
+  }))
+  .filter((a) => a.works.length > 0);
+const first = arches.length > 1 ? 1 : 0;
+
+// One wide cover for each shelf, no work twice.
+const onShelf = new Set<string>();
+const shelves = (await getShelves()).map(({ shelf, works: own }) => {
+  const order = [...own].sort((a, b) => seeded(shelf.slug + a.slug)() - seeded(shelf.slug + b.slug)());
+  const work = order.find((w) => !onShelf.has(w.slug)) ?? order[0];
+  onShelf.add(work.slug);
+  return { shelf, work, count: own.length };
+});
+
+const byAuthor = Map.groupBy(shuffled, (w) => w.authors[0]);
+const authors = [...byAuthor]
+  .filter(([, own]) => own.length >= 3)
+  .map(([name]) => {
+    const own = shuffled.filter((w) => w.authors.includes(name));
+    return {
+      name,
+      cover: coverPath(own[0].slug),
+      about: `على الرف ${countLabel(own.length)}، منها «${own[0].title}» و«${own[1].title}».`,
+      url: `/library/#${new URLSearchParams({ authors: name })}`,
+    };
+  });
+
+const texts = [...(await getCollection('stories')), ...(await getCollection('chapters'))];
+const quotes = QUOTES.flatMap(({ slug, text }) => {
+  const work = works.find((w) => w.slug === slug);
+  const found = work && texts.some((t) => (t.id === slug || t.id.startsWith(`${slug}/`)) && t.body?.includes(text));
+  return found ? [{ text: `«${text}»`, from: `من «${work.title}»، ${work.author}`, url: work.url }] : [];
+});
+
+const small = ({ slug, url, title, author, minutes, color, chapters }: WorkData) => ({ slug, url, title, author, minutes, color, chapters });
+const data = { arches, first, authors, quotes, works: works.map(small) };
+const start = arches[first]?.works[0];
 ---
 <Base title={site.name}>
-  <section class="hero" aria-labelledby="hero-title">
-    <svg class="hero-shelf" viewBox="0 0 120 40" width="120" height="40" aria-hidden="true">
-      <g fill="currentColor"><rect x="6" y="8" width="9" height="28" rx="1.5"/><rect x="18" y="14" width="8" height="22" rx="1.5" opacity=".7"/><rect x="29" y="5" width="10" height="31" rx="1.5" opacity=".9"/><rect x="42" y="12" width="8" height="24" rx="1.5" opacity=".6"/><rect x="53" y="9" width="9" height="27" rx="1.5" opacity=".8"/><path d="M66 36l3-26 8 1.5-3 26z" opacity=".7"/><rect x="82" y="11" width="9" height="25" rx="1.5"/><rect x="94" y="6" width="8" height="30" rx="1.5" opacity=".75"/></g>
-      <rect x="2" y="36" width="116" height="2.5" rx="1.2" fill="currentColor"/>
-    </svg>
-    <h1 id="hero-title">{site.name}</h1>
-    <p class="hero-tag">{site.tagline}</p>
-    <p class="hero-stats">{countLabel(works.length)} · {new Set(works.flatMap((w) => w.authors)).size} مؤلفًا · مجانًا للجميع</p>
+  <script is:inline>
+    // Addresses from before the library had its own page
+    if (location.hash === '#all-marks') location.replace('/bookmarks/');
+    else if (/^#(q|genres|forms|authors|shelves|status|length|sort)=/.test(location.hash)) location.replace('/library/' + location.hash);
+  </script>
+  <p class="date" id="date">&nbsp;</p>
+  <h1 id="greeting">قراءة اليوم</h1>
+  {start && (
+  <section class="hero" id="hero" aria-label="اختيارات اليوم">
+    <div class="pick" id="pick" aria-live="polite">
+      <small>{arches[first].label}</small>
+      <h2>{start.title}</h2>
+      <p class="about">{start.about}</p>
+      <p>{start.blurb}</p>
+      <div><a class="btn-gold" href={start.start}>ابدأ القراءة</a><a class="btn-line" href={start.contents} hidden={!start.contents}>الفصول</a></div>
+    </div>
+    <div class="arches" role="group" aria-label="اختر">
+      {arches.map((a, i) => (
+        <button type="button" class="arch" aria-pressed={i === first ? 'true' : 'false'} aria-label={`${a.label}: ${a.works[0].title}`}>
+          <span class="art"><img src={a.works[0].cover} alt="" width="480" height="650" decoding="async" /></span>
+          <span class="name" aria-hidden="true">{a.label}</span>
+        </button>
+      ))}
+    </div>
   </section>
-  <section class="shelf-row" aria-label="الأرفف">
-    <div class="row-head"><h2>الأرفف</h2><a href="/shelves/">عرض الكل</a></div>
-    <ul class="shelf-tiles">
-      {shelfList.map(({ shelf, works: ws }) => (
-        <li><a class="stile" href={`/shelves/${shelf.slug}/`} style={`--c:${shelf.color}`}><b>{shelf.title}</b><span>{countLabel(ws.length)}</span></a></li>
+  )}
+  <script type="application/json" id="home-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script is:inline>
+    // Runs before the first paint, so the works of another day never flash.
+    (function () {
+      var now = new Date(), hour = now.getHours();
+      document.getElementById('date').textContent = now.toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
+      document.getElementById('greeting').textContent = hour < 5 || hour >= 17 ? 'مساء القراءة' : 'صباح القراءة';
+      var hero = document.getElementById('hero');
+      if (!hero) return;
+      var data = JSON.parse(document.getElementById('home-data').textContent);
+      var day = Math.floor((now - now.getTimezoneOffset() * 60000) / 86400000);
+      var buttons = hero.querySelectorAll('.arch'), pick = document.getElementById('pick');
+      var today = data.arches.map(function (a) { return a.works[day % a.works.length]; });
+      function show(i) {
+        var w = today[i], links = pick.querySelectorAll('a'), lines = pick.querySelectorAll('p');
+        buttons.forEach(function (b, n) { b.setAttribute('aria-pressed', String(n === i)); });
+        pick.querySelector('small').textContent = data.arches[i].label;
+        pick.querySelector('h2').textContent = w.title;
+        lines[0].textContent = w.about; lines[1].textContent = w.blurb;
+        links[0].href = w.start; links[1].href = w.contents; links[1].hidden = !w.contents;
+      }
+      buttons.forEach(function (b, i) {
+        b.querySelector('img').src = today[i].cover;
+        b.dataset.ambience = today[i].ambience;
+        b.setAttribute('aria-label', data.arches[i].label + ': ' + today[i].title);
+        b.addEventListener('click', function () {
+          show(i);
+          pick.classList.remove('rise'); void pick.offsetWidth; pick.classList.add('rise');
+        });
+      });
+      show(data.first);
+    })();
+  </script>
+
+  <section id="by-time" hidden>
+    <div class="rule" data-reveal>
+      <h2 id="time-title">كم معك من الوقت؟</h2>
+      <div class="slide" role="group" aria-labelledby="time-title">
+        {[5, 15, 30, 60].map((m) => <button type="button" data-minutes={m} aria-pressed="false">{minutesLabel(m)}</button>)}
+      </div>
+    </div>
+    <ul class="cards4 rise" id="time-cards"></ul>
+  </section>
+
+  <section id="continue" hidden>
+    <div class="rule" data-reveal><h2>تابع القراءة</h2><a href="/reading/">كل قراءاتي</a></div>
+    <ul class="cards4" id="continue-cards"></ul>
+  </section>
+
+  {shelves.length > 0 && (
+  <section>
+    <div class="rule" data-reveal><h2>الأرفف</h2><a href="/shelves/">كل الأرفف</a></div>
+    <ul class="shelves">
+      {shelves.map(({ shelf, work, count }) => (
+        <li><a href={`/shelves/${shelf.slug}/`}><Cover slug={work.slug} color={work.color} shape="wide" /><span><b>{shelf.title}</b><small>{countLabel(count)}</small></span></a></li>
       ))}
     </ul>
   </section>
-  <Library works={works} shelfTitles={shelfTitles} />
-  <script is:inline>if (location.hash === '#all-marks') location.replace('/bookmarks/');</script>
+  )}
+
+  <div class="trio">
+    <section class="panel" id="short" hidden>
+      <h2>تنتهي في خمس دقائق</h2>
+      <ul id="short-list"></ul>
+    </section>
+    {authors.length > 0 && (
+    <section class="panel author" id="author">
+      <h2>كاتب الشهر</h2>
+      <img class="medal" src={authors[0].cover} alt="" width="480" height="650" loading="lazy" decoding="async" />
+      <h3>{authors[0].name}</h3>
+      <p>{authors[0].about}</p>
+      <a href={authors[0].url}>كل الأعمال</a>
+    </section>
+    )}
+    {quotes.length > 0 && (
+    <section class="panel quote" id="quote" aria-label="اقتباس اليوم">
+      <blockquote>{quotes[0].text}</blockquote>
+      <a href={quotes[0].url}>{quotes[0].from}</a>
+    </section>
+    )}
+  </div>
+  <template id="card"><WorkCard /></template>
+  <template id="row"><li><a><span class="art" aria-hidden="true"><img alt="" width="480" height="650" loading="lazy" decoding="async" /></span><span><b></b><small></small></span><em></em></a></li></template>
 </Base>
+<script>
+  import { addAmbience } from '../data/ambience';
+  import { type CardWork, cardOf } from '../data/card';
+  import { coverPath } from '../data/covers';
+  import { minutesLabel } from '../data/labels';
+  import { startedWorks } from '../data/progress';
+  import { seeded } from '../data/random';
+
+  type Work = CardWork & { chapters: string[] };
+  type Data = {
+    works: Work[];
+    authors: { name: string; cover: string; about: string; url: string }[];
+    quotes: { text: string; from: string; url: string }[];
+  };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const { works, authors, quotes } = JSON.parse($('home-data').textContent!) as Data;
+  const now = new Date();
+  const day = Math.floor((now.getTime() - now.getTimezoneOffset() * 60000) / 86400000);
+  /** The same choice all day, another one tomorrow, with as many authors as there are. */
+  const ofToday = (list: Work[], count: number, key = '') => {
+    const rank = new Map(list.map((w) => [w, seeded(w.slug + key + day)()]));
+    const order = [...list].sort((a, b) => rank.get(a)! - rank.get(b)!);
+    const turn = (w: Work, i: number) => order.slice(0, i).filter((x) => x.author === w.author).length;
+    const turns = new Map(order.map((w, i) => [w, turn(w, i)]));
+    return order.sort((a, b) => turns.get(a)! - turns.get(b)!).slice(0, count);
+  };
+
+  document.querySelectorAll<HTMLElement>('.arch').forEach((arch) =>
+    addAmbience(arch.querySelector('.art')!, arch.dataset.ambience as Parameters<typeof addAmbience>[1]),
+  );
+
+  // Works that fill the time: as close to it as leaves four to choose from
+  const card = $<HTMLTemplateElement>('card');
+  const forTime = (minutes: number) => {
+    const fit = [0.65, 0.4, 0].map((least) => works.filter((w) => w.minutes <= minutes && w.minutes >= minutes * least));
+    return ofToday(fit.find((list) => list.length >= 4) ?? fit[2], 4, String(minutes));
+  };
+  const choices = [...document.querySelectorAll<HTMLButtonElement>('[data-minutes]')].filter((button, i, all) => {
+    const [least, most] = [Number(all[i - 1]?.dataset.minutes ?? 0), Number(button.dataset.minutes)];
+    const some = works.some((w) => w.minutes > least && w.minutes <= most);
+    if (!some) button.remove();
+    return some;
+  });
+  const choose = (button: HTMLElement) => {
+    choices.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+    const cards = forTime(Number(button.dataset.minutes)).map((w) => cardOf(card, w));
+    cards.forEach((li, i) => li.style.setProperty('--i', String(i)));
+    $('time-cards').replaceChildren(...cards);
+  };
+  choices.forEach((b) => b.addEventListener('click', () => choose(b)));
+  if (choices.length) {
+    choices[0].parentElement!.style.setProperty('--n', String(choices.length));
+    $('by-time').hidden = false;
+    choose(choices.find((b) => b.dataset.minutes === '15') ?? choices[0]);
+  }
+
+  const reading = startedWorks(works).filter((w) => w.status === 'reading').slice(0, 4);
+  $('continue').hidden = reading.length === 0;
+  $('continue-cards').append(...reading.map(({ work, next, share }) => cardOf(card, work, next, share)));
+
+  const short = ofToday(works.filter((w) => w.minutes <= 5), 5);
+  $('short').hidden = short.length < 3;
+  for (const w of short) {
+    const li = $<HTMLTemplateElement>('row').content.cloneNode(true) as DocumentFragment;
+    li.querySelector('a')!.href = w.url;
+    li.querySelector<HTMLElement>('.art')!.style.setProperty('--c', w.color);
+    li.querySelector('img')!.src = coverPath(w.slug);
+    li.querySelector('b')!.textContent = w.title;
+    li.querySelector('small')!.textContent = w.author;
+    li.querySelector('em')!.textContent = minutesLabel(w.minutes);
+    $('short-list').append(li);
+  }
+
+  const author = authors[(now.getFullYear() * 12 + now.getMonth()) % authors.length];
+  if (author) {
+    $('author').querySelector('img')!.src = author.cover;
+    $('author').querySelector('h3')!.textContent = author.name;
+    $('author').querySelector('p')!.textContent = author.about;
+    $('author').querySelector('a')!.href = author.url;
+  }
+  const quote = quotes[day % quotes.length];
+  if (quote) {
+    $('quote').querySelector('blockquote')!.textContent = quote.text;
+    $('quote').querySelector('a')!.textContent = quote.from;
+    $('quote').querySelector('a')!.href = quote.url;
+  }
+</script>

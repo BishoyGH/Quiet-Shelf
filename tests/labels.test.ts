@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { chapLabel, countLabel, hoursLabel } from '../src/data/labels';
+import { chapLabel, countLabel, hoursLabel, minutesLabel } from '../src/data/labels';
 
 test('chapter counts follow Arabic number agreement', () => {
   expect([1, 2, 10, 11].map(chapLabel)).toEqual(['فصل واحد', 'فصلان', '10 فصول', '11 فصلًا']);
@@ -24,5 +24,23 @@ test('hours are rounded', () => {
     'نحو ساعتين',
     'نحو 3 ساعات',
     'نحو 11 ساعة',
+  ]);
+});
+
+test('reading times are exact below an hour, then to the half hour', () => {
+  expect([1, 2, 10, 11, 59, 60, 74, 75, 119, 150, 179, 200, 660].map(minutesLabel)).toEqual([
+    'دقيقة',
+    'دقيقتان',
+    '10 دقائق',
+    '11 دقيقة',
+    '59 دقيقة',
+    'ساعة',
+    'ساعة',
+    'ساعة ونصف',
+    'ساعتان',
+    'ساعتان ونصف',
+    '3 ساعات',
+    '3 ساعات',
+    '11 ساعة',
   ]);
 });

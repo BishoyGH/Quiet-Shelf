@@ -48,7 +48,7 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.2 Site address.** Choose the custom domain. Installed apps are tied to the address, so this must be settled before launch.
   - Needs: nothing
   - Done when: the domain is recorded under Decisions.
-- [ ] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.ts`, or supply another.
+- [x] **P0.3 App icon.** Approve the placeholder drawn by `scripts/make-icons.ts`, or supply another. The owner chose "two windows" on 2026-12-23: an open book whose pages are arched windows.
   - Needs: nothing
   - Done when: the approved icon is in `public/icons/`.
 - [ ] **P0.4 Genres.** Check the genre of each work in `src/data/site.ts`; they were first guesses.
@@ -436,7 +436,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P7.2 First deployment.** Build with Bun and run `wrangler deploy`.
   - Needs: P7.1, P5.5, P0.1, P0.4, P0.6, P6.4, P7.11
   - Done when: the live site shows only approved works, and shelves left empty or thin have been checked.
-- [ ] **P7.3 Test on real devices.** Android Chrome: install, airplane mode, update bar. iPhone Safari: add to home screen, offline, storage after several days. Desktop Chrome and one small phone. Also check the bottom tab bar, which appears only in the installed app.
+- [ ] **P7.3 Test on real devices.** Android Chrome: install, airplane mode, update bar. iPhone Safari: add to home screen, offline, storage after several days. Desktop Chrome and one small phone. Also check the bottom tab bar.
   - Needs: P7.2, P0.3
   - Done when: results are recorded, and faults are fixed or listed under Known bugs.
 - [ ] **P7.4 Manifest screenshots.** Add real phone screenshots for Android's fuller install screen.
@@ -454,7 +454,7 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.7 Redesign: artwork.** A drawn cover for every work, tall and wide, made by `bun run covers` (`scripts/covers/`).
   - Needs: nothing
   - Done when: every work has both covers, and a test fails if one is missing.
-- [ ] **P7.8 Redesign: foundation, logo and home.** Theme variables and styles split by area, sidebar and bottom tab bar, the "two windows" logo and icons, a `Cover` component, and the new home page (three arches, pick by time, continue reading, shelves).
+- [x] **P7.8 Redesign: foundation, logo and home.** Theme variables and styles split by area, sidebar and bottom tab bar, the "two windows" logo and icons, a `Cover` component, and the new home page (three arches, pick by time, continue reading, shelves).
   - Needs: P7.7
   - Done when: the home page matches the reference in all three themes, on a phone and a desktop.
 - [ ] **P7.9 Redesign: library, shelves, authors and work pages.** The library moves to `/library/`. Includes P8.4.

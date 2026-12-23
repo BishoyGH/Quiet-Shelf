@@ -1,0 +1,87 @@
+/* Self-hosted fonts. Amiri lacks some brackets, so "QS Brackets" comes first in every reading font list. */
+@font-face {
+  font-family: "QS Brackets";
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0028-0029, U+005B, U+005D, U+00AB, U+00BB;
+  src: url(/fonts/qs-brackets.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Amiri";
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/amiri-arabic-400-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Amiri";
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/amiri-arabic-700-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Scheherazade New";
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/scheherazade-new-arabic-400-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Scheherazade New";
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/scheherazade-new-arabic-700-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 108%;
+  src: url(/fonts/noto-naskh-arabic-arabic-400-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  font-weight: 700;
+  font-display: swap;
+  size-adjust: 108%;
+  src: url(/fonts/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plex Arabic";
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");
+}
+/* Latin letters and digits of the interface font: one weight serves all. A family of its own, because a face with
+   a range of weights would replace the Arabic faces above instead of adding to them. */
+@font-face {
+  font-family: "Plex Latin";
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0021-007E, U+00A0, U+00B7, U+00D7, U+2013-2014, U+2026, U+2190-2193;
+  src: url(/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2) format("woff2");
+}
+/* Titles */
+@font-face {
+  font-family: "Aref Ruqaa";
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/aref-ruqaa-arabic-700-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Aref Ruqaa";
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00B7, U+00D7, U+2013-2014, U+2026, U+2190-2193;
+  src: url(/fonts/aref-ruqaa-latin-700-normal.woff2) format("woff2");
+}
