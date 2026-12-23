@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { countLabel } from '../data/labels';
+import { coverPath } from '../data/covers';
+import { authorsWithWorks, getWorks, shuffle } from '../data/works';
+import '../styles/library.css';
+
+const taken = new Set<string>();
+const authors = authorsWithWorks(shuffle(await getWorks())).map((a) => {
+  const picture = a.works.find((w) => !taken.has(w.slug)) ?? a.works[0];
+  taken.add(picture.slug);
+  return { ...a, cover: coverPath(picture.slug) };
+});
+---
+<Base title="المؤلفون" description="كل المؤلفين الذين لهم أعمال على الرف.">
+  <h1>المؤلفون</h1>
+  <p class="lead">مرتبون بعدد أعمالهم على الرف.</p>
+  <ul class="wall authors">
+    {authors.map((a) => (
+      <li><a href={a.url}>
+        <img class="medal" src={a.cover} alt="" width="480" height="650" loading="lazy" decoding="async" />
+        <b>{a.name}</b><small>{countLabel(a.works.length)}</small>
+      </a></li>
+    ))}
+  </ul>
+</Base>

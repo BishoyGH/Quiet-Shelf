@@ -1,0 +1,260 @@
+/* The library, shelves and authors */
+.title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+}
+.title-row p {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+}
+.title-row a {
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  color: var(--gold-text);
+}
+.search {
+  display: flex;
+  gap: 0.6rem;
+  margin: 0.75rem 0 1rem;
+}
+.search input,
+.author-panel input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 3.25rem;
+  padding: 0.5rem 1.25rem;
+  border: 1.5px solid var(--ctl);
+  border-radius: 1rem;
+  background: var(--card);
+  color: inherit;
+  font: inherit;
+  font-size: 1.1rem;
+}
+.chips {
+  display: flex;
+  gap: 0.55rem;
+  overflow-x: auto;
+  padding: 3px;
+  margin: 0 -3px;
+  scrollbar-width: none;
+}
+.chips.wrap {
+  flex-wrap: wrap;
+}
+.chip {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0 1.05rem;
+  border: 1px solid var(--ctl);
+  border-radius: 99px;
+  background: var(--card);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.15s;
+}
+.chip:active {
+  transform: scale(0.965);
+}
+.chip[aria-pressed="true"] {
+  background: var(--acc);
+  border-color: var(--acc);
+  color: var(--on-acc);
+  font-weight: 600;
+}
+.search .chip {
+  border-radius: 1rem;
+}
+.sorts {
+  gap: 0;
+  margin-block: 0.4rem 0;
+}
+.sorts button {
+  flex: none;
+  min-height: 2.75rem;
+  padding: 0 0.85rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-weight: 500;
+  cursor: pointer;
+}
+.sorts [aria-pressed="true"] {
+  color: var(--gold-text);
+  font-weight: 600;
+  text-decoration: underline 2px;
+  text-underline-offset: 0.5em;
+}
+.found {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  min-height: 2.75rem;
+  margin: 0.25rem 0 1.1rem;
+}
+
+/* A wall of covers */
+.wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 1.9rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.book :is(b, small),
+.authors :is(b, small) {
+  display: block;
+}
+.book b,
+.authors b {
+  margin-top: 0.6rem;
+  font: 700 1.3rem / 1.55 var(--title);
+  text-wrap: balance;
+}
+.book small,
+.authors small {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.book .bar {
+  display: block;
+  width: 70%;
+  margin: 0.5rem auto 0;
+}
+.book .state {
+  color: var(--gold-text);
+  font-weight: 600;
+}
+.authors a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+.authors .medal {
+  width: 8.6rem;
+  height: 8.6rem;
+  margin-bottom: 1.1rem;
+  transition: transform 0.5s var(--ease);
+}
+.authors a:hover .medal {
+  transform: scale(1.04);
+}
+
+.shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shelf-grid .card {
+  height: 100%;
+}
+.shelf-grid .blurb {
+  display: block;
+  margin-top: 0.4rem;
+}
+#shelf-progress {
+  margin-bottom: 2rem;
+}
+
+/* The filters: a sheet from below on phones, a window in the middle on larger screens */
+#filters {
+  width: min(100%, 44rem);
+  padding-bottom: 0;
+}
+@media (min-width: 44rem) {
+  #filters {
+    margin: auto;
+    border-radius: 1.35rem;
+    padding: 1.5rem 1.75rem 0;
+  }
+}
+#filters .set-label {
+  color: inherit;
+  font-weight: 600;
+}
+.picker-btn {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--ctl);
+  border-radius: 0.9rem;
+  background: none;
+  text-align: start;
+  cursor: pointer;
+}
+.author-panel {
+  margin-top: 0.6rem;
+}
+.author-list {
+  max-height: 14rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.author-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  padding: 0 0.25rem;
+}
+.author-list input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--acc);
+}
+.sheet-foot {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0.75rem 0 max(1.1rem, env(safe-area-inset-bottom));
+  background: var(--card);
+}
+.sheet-foot .btn-gold {
+  flex: 1;
+}
+
+@media (max-width: 56rem) {
+  .wall {
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    gap: 1.4rem 1rem;
+  }
+  .book b,
+  .authors b {
+    font-size: 1.15rem;
+  }
+  .authors .medal {
+    width: 7.2rem;
+    height: 7.2rem;
+  }
+  .search {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    margin-inline: -1.1rem;
+    padding: max(0.5rem, env(safe-area-inset-top)) 1.1rem 0.5rem;
+    background: var(--bg);
+  }
+}

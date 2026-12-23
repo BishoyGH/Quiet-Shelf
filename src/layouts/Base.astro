@@ -21,7 +21,7 @@ interface Props {
 const NAV = [
   { href: '/', label: 'اليوم', icon: 'M4 5h16v15H4zM4 10h16M9 3v4M15 3v4' },
   { href: '/library/', label: 'المكتبة', icon: 'M5 4v16M10 4v16M15 5l4 15' },
-  { href: '/shelves/', label: 'الأرفف', icon: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' },
+  { href: '/authors/', label: 'المؤلفون', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-6 15-6 16 0' },
   { href: '/reading/', label: 'قراءاتي', icon: 'M12 6c-2-2-5-2-8-1v13c3-1 6-1 8 1 2-2 5-2 8-1V5c-3-1-6-1-8 1zM12 6v13' },
 ];
 const MORE = [
@@ -30,7 +30,9 @@ const MORE = [
 ];
 const MOON = 'M20 14A8 8 0 1 1 10 4a7 7 0 0 0 10 10z';
 const path = Astro.url.pathname;
-const here = (href: string) => (href === '/' ? path === '/' : path.startsWith(href)) ? 'page' : undefined;
+// Shelves and book pages belong to the library.
+const area = /^\/(shelves|books)\//.test(path) ? '/library/' : path;
+const here = (href: string) => (path === href ? 'page' : href !== '/' && area.startsWith(href) ? 'true' : undefined);
 const { title, description = site.tagline, reader = false, toc, tocTitle = '', current = '' } = Astro.props;
 ---
 <!doctype html>

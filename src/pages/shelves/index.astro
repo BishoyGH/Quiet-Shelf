@@ -1,24 +1,21 @@
 ---
-import { countLabel } from '../../data/labels';
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
+import { countLabel, hoursLabel } from '../../data/labels';
 import { getShelves } from '../../data/works';
-import { hoursLabel } from '../../data/labels';
+import '../../styles/library.css';
 const list = await getShelves();
 ---
 <Base title="الأرفف" description="مجموعات منتقاة من الأعمال: حسب المؤلف أو الأدب أو النوع.">
+  <a class="back" href="/library/">→ المكتبة</a>
   <h1>الأرفف</h1>
-  <p class="meta">مجموعات منتقاة من أعمال المكتبة. تُضاف إليها الأعمال الجديدة تلقائيًّا.</p>
+  <p class="lead">مجموعات منتقاة من أعمال المكتبة. تُضاف إليها الأعمال الجديدة تلقائيًّا.</p>
   <ul class="shelf-grid">
-    {list.map(({ shelf, works, minutes }) => (
-      <li>
-        <a class="shelf-card" href={`/shelves/${shelf.slug}/`} style={`--c:${shelf.color}`}>
-          <span class="mosaic" aria-hidden="true">{works.slice(0, 4).map((w) => <i><Cover slug={w.slug} color={w.color} /></i>)}</span>
-          <b>{shelf.title}</b>
-          <span class="meta">{shelf.blurb}</span>
-          <span class="meta">{countLabel(works.length)} · {hoursLabel(minutes)}</span>
-        </a>
-      </li>
+    {list.map(({ shelf, works, minutes, cover }) => (
+      <li><a class="card" href={`/shelves/${shelf.slug}/`}>
+        <Cover slug={cover.slug} color={cover.color} shape="wide" />
+        <span class="body"><b>{shelf.title}</b><small>{countLabel(works.length)} · {hoursLabel(minutes)}</small><span class="blurb">{shelf.blurb}</span></span>
+      </a></li>
     ))}
   </ul>
 </Base>

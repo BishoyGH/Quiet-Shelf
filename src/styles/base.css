@@ -230,6 +230,30 @@ button {
   background: var(--gold);
   border-radius: 9px;
 }
+.progress-box .bar {
+  display: block;
+}
+.progress-box p {
+  margin: 0.4rem 0 0.9rem;
+  color: var(--muted);
+}
+
+/* Under a page title, and the link to the page above */
+.lead {
+  max-width: 44rem;
+  margin: 0 0 1.6rem;
+  color: var(--muted);
+}
+.back {
+  display: inline-block;
+  padding-block: 0.5rem;
+  font-weight: 600;
+  color: var(--gold-text);
+  text-decoration: none;
+}
+.back:hover {
+  text-decoration: underline;
+}
 @media (max-width: 56rem) {
   .rule {
     flex-wrap: wrap;

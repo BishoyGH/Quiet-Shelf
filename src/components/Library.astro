@@ -1,107 +1,76 @@
 ---
-// The library page: covers, search, genre/form chips, filter sheet (with a searchable author picker),
-// sort and per-work progress. Everything is pre-rendered; the script only
-// filters, sorts and adds on-device state (progress, saved offline), so it works offline.
-import Cover from './Cover.astro';
+// The library page: covers, search, genres, sorting and a sheet of filters (with a searchable author picker).
+// Everything is pre-rendered; the script only filters, sorts and adds on-device state (progress, saved offline),
+// so it works offline.
+import BookCard from './BookCard.astro';
 import { GENRES } from '../data/site';
-import { hoursLabel, chapLabel, formLabel, countLabel } from '../data/labels';
-interface Work {
-  slug: string; kind: 'story' | 'novel' | 'collection' | 'book'; url: string; title: string; author: string; authors: string[]; authorOriginal: string;
-  original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[];
-}
-interface Props { works: Work[]; shelfTitles: Record<string, string> }
+import { countLabel } from '../data/labels';
+import type { WorkData } from '../data/works';
+interface Props { works: WorkData[]; shelfTitles: Record<string, string> }
 const { works, shelfTitles } = Astro.props;
 
-const hours = hoursLabel;
 const authors = [...new Set(works.flatMap((w) => w.authors))];
+const genres = GENRES.filter((g) => works.some((w) => w.genres.includes(g)));
+const SORTS = { added: 'الأحدث', length: 'الأقصر', title: 'أبجديًّا', author: 'المؤلف', year: 'الأقدم نشرًا' };
+const FILTERS = [
+  { key: 'form', label: 'الشكل', options: { novel: 'رواية', collection: 'مجموعة', book: 'كتاب', story: 'قصة قصيرة' } },
+  { key: 'length', label: 'الطول', options: { short: 'أقل من ساعة', medium: 'بضع ساعات', long: 'طويل' } },
+  { key: 'status', label: 'الحالة', options: { new: 'لم أبدأ', reading: 'أقرأ الآن', done: 'أنهيته', saved: 'محفوظ دون اتصال' } },
+  { key: 'shelf', label: 'الرف', options: shelfTitles },
+];
+const data = { authors, works: works.map(({ blurb, color, ...w }) => w) };
 ---
 <section id="library" class="library">
-  <div class="lib-search"><input type="search" id="q" placeholder="ابحث عن عنوان أو مؤلف" aria-label="ابحث عن عنوان أو مؤلف" autocomplete="off" /></div>
-
-  <div class="chips" id="genre-chips" role="group" aria-label="النوع الأدبي">
+  <div class="search">
+    <input type="search" id="q" placeholder="ابحث عن عنوان أو مؤلف" aria-label="ابحث عن عنوان أو مؤلف" autocomplete="off" />
+    <button type="button" class="chip" id="open-filters" aria-haspopup="dialog" aria-controls="filters"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" /></svg>تصفية <span id="fcount"></span></button>
+  </div>
+  <div class="chips" id="genres" role="group" aria-label="النوع الأدبي">
     <button type="button" class="chip" data-all aria-pressed="true">الكل</button>
-    {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}
+    {genres.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}
   </div>
-  <div class="form-row">
-  <div class="chips seg-row" id="form-chips" role="group" aria-label="الشكل">
-    <button type="button" class="chip" data-form="novel" aria-pressed="false">رواية</button>
-    <button type="button" class="chip" data-form="collection" aria-pressed="false">مجموعة</button>
-    <button type="button" class="chip" data-form="book" aria-pressed="false">كتاب</button>
-    <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button>
+  <div class="chips sorts" role="group" aria-label="الترتيب">
+    {Object.entries(SORTS).map(([key, label]) => <button type="button" data-sort={key} aria-pressed="false">{label}</button>)}
   </div>
-  <button type="button" class="chip filter-btn" id="open-filters" aria-haspopup="dialog">⚙ الفلاتر <span id="fcount"></span></button>
-  </div>
-
-  <div class="lib-bar">
+  <div class="found">
     <b id="count" role="status">{countLabel(works.length)}</b>
-    <button type="button" class="linkbtn sort-btn" id="sort-btn" aria-haspopup="dialog" aria-controls="filters"></button>
+    <div class="chips wrap" id="active" role="group" aria-label="التصفية المختارة"></div>
   </div>
 
-  <ul id="cards" class="cards">
-    {works.map((w) => (
-      <li class="wcard" data-slug={w.slug}>
-        <a class="cover" href={w.url} tabindex="-1" aria-hidden="true"><Cover slug={w.slug} color={w.color} /></a>
-        <div class="cbody">
-          <a class="ctitle" href={w.url}>{w.title}</a>
-          <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : formLabel[w.kind] + ' · ' + chapLabel(w.chapters.length)} · {hours(w.minutes)}</div>
-          <div class="tags">{w.genres.map((g) => <span class="tag">{g}</span>)}</div>
-          <div class="cprog" hidden><i></i></div>
-          <div class="meta cstate"></div>
-        </div>
-      </li>
-    ))}
+  <ul id="cards" class="wall">
+    {works.map((w) => <li data-slug={w.slug}><BookCard work={w} /></li>)}
   </ul>
-  <p id="empty" class="meta" hidden>لا توجد أعمال تطابق هذه الفلاتر. <button type="button" class="linkbtn" id="empty-clear">مسح الفلاتر</button></p>
+  <p id="empty" hidden>لا توجد أعمال تطابق اختيارك. <button type="button" class="btn-line" id="empty-clear">عرض الكل</button></p>
 
-  <dialog id="filters" class="sheet" aria-label="الفلاتر">
-    <div class="sheet-head"><b>الفلاتر</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
-    <div class="set-row"><span class="set-label" id="lbl-sort">الترتيب</span><div class="chips wrap" id="f-sort" role="group" aria-labelledby="lbl-sort">
-      <button type="button" class="chip" data-sort="added" aria-pressed="true">الأحدث إضافة</button>
-      <button type="button" class="chip" data-sort="title" aria-pressed="false">العنوان</button>
-      <button type="button" class="chip" data-sort="author" aria-pressed="false">المؤلف</button>
-      <button type="button" class="chip" data-sort="year" aria-pressed="false">الأقدم نشرًا</button>
-      <button type="button" class="chip" data-sort="length" aria-pressed="false">الأقصر أولًا</button></div></div>
-    <div class="set-row"><span class="set-label">الرف</span><div class="chips wrap" id="f-shelves">
-      {Object.entries(shelfTitles).map(([slug, t]) => <button type="button" class="chip" data-shelf={slug} aria-pressed="false">{t}</button>)}</div></div>
-    <div class="set-row"><span class="set-label">النوع الأدبي</span><div class="chips wrap" id="f-genres">
-      {GENRES.map((g) => <button type="button" class="chip" data-genre={g} aria-pressed="false">{g}</button>)}</div></div>
-    <div class="set-row"><span class="set-label">الشكل</span><div class="chips wrap" id="f-forms">
-      <button type="button" class="chip" data-form="novel" aria-pressed="false">رواية</button>
-      <button type="button" class="chip" data-form="collection" aria-pressed="false">مجموعة</button>
-      <button type="button" class="chip" data-form="book" aria-pressed="false">كتاب</button>
-      <button type="button" class="chip" data-form="story" aria-pressed="false">قصة قصيرة</button></div></div>
+  <dialog id="filters" class="sheet" aria-label="تصفية الأعمال">
+    <div class="sheet-head"><b>تصفية الأعمال</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+    {FILTERS.map(({ key, label, options }) => (
+      <div class="set-row"><span class="set-label" id={`lbl-${key}`}>{label}</span><div class="chips wrap" role="group" aria-labelledby={`lbl-${key}`}>
+        {Object.entries(options).map(([value, text]) => <button type="button" class="chip" {...{ [`data-${key}`]: value }} aria-pressed="false">{text}</button>)}
+      </div></div>
+    ))}
     <div class="set-row"><span class="set-label">المؤلف</span>
       <button type="button" class="picker-btn" id="author-btn" aria-expanded="false" aria-controls="author-panel">الكل ▾</button>
       <div id="author-panel" class="author-panel" hidden>
         <input type="search" id="author-q" placeholder="ابحث عن مؤلف" aria-label="ابحث عن مؤلف" autocomplete="off" />
         <ul id="author-list" class="author-list"></ul>
       </div></div>
-    <div class="set-row"><span class="set-label">الحالة</span><div class="chips wrap" id="f-status">
-      <button type="button" class="chip" data-status="new" aria-pressed="false">لم أبدأ</button>
-      <button type="button" class="chip" data-status="reading" aria-pressed="false">أقرأ الآن</button>
-      <button type="button" class="chip" data-status="done" aria-pressed="false">أنهيته</button>
-      <button type="button" class="chip" data-status="saved" aria-pressed="false">محفوظ دون اتصال</button></div></div>
-    <div class="set-row"><span class="set-label">الطول</span><div class="chips wrap" id="f-length">
-      <button type="button" class="chip" data-length="short" aria-pressed="false">أقل من ساعة</button>
-      <button type="button" class="chip" data-length="medium" aria-pressed="false">بضع ساعات</button>
-      <button type="button" class="chip" data-length="long" aria-pressed="false">طويل</button></div></div>
-    <div class="sheet-foot"><button type="button" class="primary" id="f-show">عرض النتائج</button><button type="button" class="ghostbtn" id="f-clear">مسح</button></div>
+    <div class="sheet-foot"><button type="button" class="btn-gold" id="f-show">عرض النتائج</button><button type="button" class="btn-line" id="f-clear">مسح</button></div>
   </dialog>
 
-  <script type="application/json" id="works-data" set:html={JSON.stringify({ works, authors })} />
+  <script type="application/json" id="works-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
 </section>
 <script>
-  import { countLabel, chapLabel } from '../data/labels';
-  import { readMap, countRead, workStatus, fraction } from '../data/progress';
+  import { countLabel } from '../data/labels';
+  import { readMap, workStatus, fraction } from '../data/progress';
 
-  type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; color: string; chapters: string[]; minutes: number; added: string; shelves: string[] };
+  type Work = { slug: string; kind: string; url: string; title: string; author: string; authors: string[]; authorOriginal: string; original: string; year: string; genres: string[]; chapters: string[]; minutes: number; added: string; shelves: string[] };
   const data = JSON.parse(document.getElementById('works-data')!.textContent || '{}') as { works: Work[]; authors: string[] };
   const works = data.works;
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
   // ---- on-device state: read marks, positions, last chapter, saved copies ----
   const read = readMap();
-  const readCount = (w: Work) => countRead(w.chapters, read);
   const status = (w: Work) => workStatus(w.chapters, read);
   const savedSlugs = new Set<string>();
   async function loadSaved() {
@@ -126,8 +95,12 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   function fromHash() {
     const p = new URLSearchParams(location.hash.slice(1));
     state.q = p.get('q') || '';
-    (['genres', 'forms', 'authors', 'shelves', 'status', 'length'] as const).forEach((k) => { state[k] = new Set((p.get(k) || '').split('|').filter(Boolean)); });
-    state.sort = p.get('sort') || 'added';
+    (['genres', 'forms', 'authors', 'shelves', 'status', 'length'] as const).forEach((k) => {
+      state[k].clear();
+      (p.get(k) || '').split('|').filter(Boolean).forEach((v) => state[k].add(v));
+    });
+    const sort = p.get('sort');
+    state.sort = sort && document.querySelector(`[data-sort="${CSS.escape(sort)}"]`) ? sort : 'added';
   }
 
   // Arabic-friendly matching: ignore tashkeel, tatweel and alef/ya/ta-marbuta variants.
@@ -152,7 +125,6 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     return true;
   }
 
-  const SORTS: Record<string, string> = { added: 'الأحدث إضافة', title: 'العنوان', author: 'المؤلف', year: 'الأقدم نشرًا', length: 'الأقصر أولًا' };
   const list = $('cards');
   const items = new Map<string, HTMLElement>(works.map((w) => [w.slug, list.querySelector(`[data-slug="${w.slug}"]`) as HTMLElement]));
   function sorted(ws: Work[]) {
@@ -165,8 +137,24 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     return a;
   }
 
-  function pressed(root: ParentNode, attr: string, set: Set<string>) {
-    root.querySelectorAll<HTMLElement>(`[data-${attr}]`).forEach((b) => b.setAttribute('aria-pressed', String(set.has(b.dataset[attr]!))));
+  const FILTERS = [['form', state.forms], ['length', state.length], ['status', state.status], ['shelf', state.shelves]] as const;
+  function pressed(attr: string, set: Set<string>) {
+    document.querySelectorAll<HTMLElement>(`#library [data-${attr}]`).forEach((b) => b.setAttribute('aria-pressed', String(set.has(b.dataset[attr]!))));
+  }
+  // The chosen filters, each a button that takes it away
+  function drawActive() {
+    const chosen = [
+      ...FILTERS.flatMap(([key, set]) => [...set].map((v) => ({ set, v, text: document.querySelector(`#filters [data-${key}="${CSS.escape(v)}"]`)?.textContent ?? v }))),
+      ...[...state.authors].map((v) => ({ set: state.authors, v, text: v })),
+    ];
+    $('fcount').textContent = chosen.length ? `(${chosen.length})` : '';
+    $('active').replaceChildren(...chosen.map(({ set, v, text }) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.textContent = `${text} ×`;
+      b.setAttribute('aria-label', `إزالة: ${text}`);
+      b.addEventListener('click', () => { set.delete(v); render(); $('open-filters').focus(); });
+      return b;
+    }));
   }
   function render() {
     const shown = sorted(works.filter(matches));
@@ -176,30 +164,19 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
     $('count').textContent = countLabel(shown.length);
     $('empty').hidden = shown.length > 0;
     $('f-show').textContent = shown.length ? `عرض ${countLabel(shown.length)}` : 'لا نتائج';
-    // card state
     works.forEach((w) => {
-      const li = items.get(w.slug)!, st = status(w), n = readCount(w);
-      const prog = li.querySelector<HTMLElement>('.cprog')!, txt = li.querySelector<HTMLElement>('.cstate')!;
-      const parts: string[] = [];
-      if (st === 'done') parts.push('✓ أنهيتَه');
-      else if (st === 'reading') parts.push(w.chapters.length > 1 ? `قرأتَ ${n} من ${chapLabel(w.chapters.length)}` : 'بدأتَ القراءة');
-      if (savedSlugs.has(w.slug)) parts.push('محفوظ دون اتصال');
-      txt.textContent = parts.join(' · ');
-      const frac = fraction(w.chapters, read);
-      prog.hidden = st === 'new';
-      (prog.firstElementChild as HTMLElement).style.width = Math.round(frac * 100) + '%';
+      const li = items.get(w.slug)!, st = status(w), bar = li.querySelector<HTMLElement>('.bar')!;
+      bar.hidden = st !== 'reading';
+      (bar.firstElementChild as HTMLElement).style.width = Math.round(fraction(w.chapters, read) * 100) + '%';
+      li.querySelector('.state')!.textContent = [st === 'done' && '✓ أنهيتَه', savedSlugs.has(w.slug) && 'محفوظ'].filter(Boolean).join(' · ');
     });
-    // controls
-    pressed($('genre-chips'), 'genre', state.genres); pressed($('f-genres'), 'genre', state.genres);
-    $('genre-chips').querySelector('[data-all]')!.setAttribute('aria-pressed', String(state.genres.size === 0));
-    pressed($('form-chips'), 'form', state.forms); pressed($('f-forms'), 'form', state.forms);
-    pressed($('f-shelves'), 'shelf', state.shelves); pressed($('f-status'), 'status', state.status); pressed($('f-length'), 'length', state.length);
-    const active = state.forms.size + state.authors.size + state.shelves.size + state.status.size + state.length.size + (state.genres.size ? 1 : 0);
-    $('fcount').textContent = active ? `· ${active}` : '';
+    pressed('genre', state.genres);
+    document.querySelector('#genres [data-all]')!.setAttribute('aria-pressed', String(state.genres.size === 0));
+    FILTERS.forEach(([key, set]) => pressed(key, set));
+    pressed('sort', new Set([state.sort]));
+    drawActive();
     $('author-btn').textContent = (state.authors.size ? [...state.authors].join('، ') : 'الكل') + ' ▾';
     ($('q') as HTMLInputElement).value = state.q;
-    pressed($('f-sort'), 'sort', new Set([state.sort]));
-    $('sort-btn').textContent = 'الترتيب: ' + (SORTS[state.sort] || SORTS.added);
     drawAuthors();
     toHash();
   }
@@ -225,18 +202,14 @@ const authors = [...new Set(works.flatMap((w) => w.authors))];
   // ---- wiring ----
   const toggle = (set: Set<string>, v: string) => { set.has(v) ? set.delete(v) : set.add(v); render(); };
   document.querySelectorAll<HTMLElement>('[data-genre]').forEach((b) => b.addEventListener('click', () => toggle(state.genres, b.dataset.genre!)));
-  document.querySelectorAll<HTMLElement>('[data-form]').forEach((b) => b.addEventListener('click', () => toggle(state.forms, b.dataset.form!)));
-  document.querySelectorAll<HTMLElement>('[data-shelf]').forEach((b) => b.addEventListener('click', () => toggle(state.shelves, b.dataset.shelf!)));
-  document.querySelectorAll<HTMLElement>('[data-status]').forEach((b) => b.addEventListener('click', () => toggle(state.status, b.dataset.status!)));
-  document.querySelectorAll<HTMLElement>('[data-length]').forEach((b) => b.addEventListener('click', () => toggle(state.length, b.dataset.length!)));
-  $('genre-chips').querySelector('[data-all]')!.addEventListener('click', () => { state.genres.clear(); render(); });
+  FILTERS.forEach(([key, set]) => document.querySelectorAll<HTMLElement>(`#filters [data-${key}]`).forEach((b) => b.addEventListener('click', () => toggle(set, b.dataset[key]!))));
+  document.querySelector('#genres [data-all]')!.addEventListener('click', () => { state.genres.clear(); render(); });
   $('q').addEventListener('input', (e) => { state.q = (e.target as HTMLInputElement).value.trim(); render(); });
   document.querySelectorAll<HTMLElement>('[data-sort]').forEach((b) => b.addEventListener('click', () => { state.sort = b.dataset.sort!; render(); }));
   const clearAll = () => { state.q = ''; (['genres', 'forms', 'authors', 'shelves', 'status', 'length'] as const).forEach((k) => state[k].clear()); render(); };
   $('empty-clear').addEventListener('click', clearAll); $('f-clear').addEventListener('click', clearAll);
   const dlg = $('filters') as HTMLDialogElement;
   $('open-filters').addEventListener('click', () => dlg.showModal());
-  $('sort-btn').addEventListener('click', () => dlg.showModal());
   $('f-show').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   dlg.querySelector('[data-close]')!.addEventListener('click', () => dlg.close());

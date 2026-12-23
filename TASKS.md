@@ -457,7 +457,7 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.8 Redesign: foundation, logo and home.** Theme variables and styles split by area, sidebar and bottom tab bar, the "two windows" logo and icons, a `Cover` component, and the new home page (three arches, pick by time, continue reading, shelves).
   - Needs: P7.7
   - Done when: the home page matches the reference in all three themes, on a phone and a desktop.
-- [ ] **P7.9 Redesign: library, shelves, authors and work pages.** The library moves to `/library/`. Includes P8.4.
+- [x] **P7.9 Redesign: library, shelves, authors and work pages.** The library moves to `/library/`. Includes P8.4.
   - Needs: P7.8
   - Done when: these pages match the reference, and the library and authors pages open offline.
 - [ ] **P7.10 Redesign: reader.** Both reading pages together, with the settings panel, side column and end of chapter.
@@ -478,7 +478,7 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [ ] **P8.3 Second Lovecraft pass.** One more fresh line-by-line session for each Lovecraft work, since this is the project's leading collection.
   - Needs: P6.4, P6.5, P6.6, P6.7, P6.8, P6.9, P6.10, P6.11
   - Done when: each has a second review and verification.
-- [ ] **P8.4 Authors page.** `/authors/`, one row per author. It was planned for about 15 authors, and the catalogue now has more.
+- [x] **P8.4 Authors page.** `/authors/`, one row per author. It was planned for about 15 authors, and the catalogue now has more.
   - Needs: P3.2
   - Done when: it is linked from the library.
 - [ ] **P8.5 Search inside texts.** Test whether Pagefind, or an alternative, handles Arabic (diacritics, alef, ya and ta marbuta) and works offline.

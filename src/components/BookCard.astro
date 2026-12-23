@@ -1,0 +1,17 @@
+---
+// One book on a wall of covers: the drawn cover, title, author, form and reading time. The slots under them (progress
+// and state) are filled in the browser.
+import Cover from './Cover.astro';
+import { formLabel, minutesLabel } from '../data/labels';
+import type { WorkData } from '../data/works';
+interface Props { work: WorkData }
+const { work: w } = Astro.props;
+---
+<a class="book" href={w.url}>
+  <Cover slug={w.slug} color={w.color} />
+  <b>{w.title}</b>
+  <small>{w.author}</small>
+  <small>{w.kind === 'story' ? '' : `${formLabel[w.kind]} · `}{minutesLabel(w.minutes)}</small>
+  <span class="bar" hidden><i></i></span>
+  <small class="state"></small>
+</a>
