@@ -346,7 +346,10 @@ test('leftovers: across a blank line only a paragraph that is all in brackets is
 test('leftovers: a line shown as code fails, a paragraph inside a footnote or a list passes', () => {
   expect(results(leftovers, 'نص.\n\n    عنوان الخبر\n\nنص.')).toEqual(['fail']);
   expect(results(leftovers, '\tعنوان الخبر')).toEqual(['fail']);
+  expect(results(leftovers, 'نص.\n\n* * *\n\n    عنوان الخبر')).toEqual(['fail']);
+  expect(results(leftovers, '>     عنوان الخبر')).toEqual(['fail']);
   expect(results(leftovers, 'نص.\n\n   عنوان الخبر')).toEqual([]);
+  expect(results(leftovers, 'بيت أول\n    بيت ثان')).toEqual([]);
   expect(results(leftovers, 'نص[^1].\n\n[^1]: حاشية.\n\n    فقرة ثانية منها.')).toEqual([]);
   expect(results(leftovers, '- بند.\n\n    فقرة ثانية منه.\n\nنص.\n\n    عنوان')).toEqual(['fail']);
 });

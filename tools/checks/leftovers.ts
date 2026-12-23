@@ -1,3 +1,4 @@
+import { markdownToHtml } from 'satteri';
 import { arabicWords } from './text';
 import type { Check, Finding } from './types';
 
@@ -144,15 +145,9 @@ function foreignPhrases(body: string): string[] {
   return out;
 }
 
-// Markdown shows a line that starts with four spaces or a tab as code, except inside a footnote or a list.
-function shownAsCode(body: string): string | undefined {
-  let inside = false;
-  for (const line of body.split('\n')) {
-    if (/^(?: {4}|\t)\s*\S/.test(line)) {
-      if (!inside) return line.trim();
-    } else if (line.trim()) inside = /^ {0,3}(?:\[\^[^\]]+\]:|[-*+]\s|\d+[.)]\s)/.test(line);
-  }
-}
+// The first line that a reader would see as a block of code: indented by four spaces or a tab, in most places.
+// The site's own Markdown library decides, because the exceptions (footnotes, lists, verse) are many.
+const shownAsCode = (body: string) => /<pre><code[^>]*>\s*([^\n]*)/.exec(markdownToHtml(body).html)?.[1];
 
 export const leftovers: Check = {
   name: 'leftovers',
@@ -197,7 +192,7 @@ export const leftovers: Check = {
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
     const code = shownAsCode(body);
-    if (code) fail(`A line that starts with four spaces or a tab is shown as code: ${start(code)}`);
+    if (code !== undefined) fail(`Shown as code, because of the spaces before it: ${start(code)}`);
     if (bad) fail(`Unmatched « » quotation marks in the paragraph that starts: ${start(bad)}`);
     for (const d of doubts) out.push({ result: 'warn', message: `A quotation ${d.what}: ${start(d.start)}` });
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');
