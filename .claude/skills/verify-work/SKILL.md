@@ -38,7 +38,7 @@ bun run qs verify finding <slug> <n> --paragraph N --category <c> --severity <s>
 ```
 
 - Categories: omission, addition, meaning, name, register, dialect, grammar, readability, bug.
-- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, dialect, garbled sentence, broken page. `minor`: awkward phrase, calque, punctuation. Do not lower a severity to let the chapter pass.
+- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, dialect, garbled sentence, broken page. `minor`: awkward phrase, calque, punctuation. Do not lower a severity to let the chapter pass. A minor point does not stop the approval: record it and leave it open. It is fixed when the chapter is next reopened.
 
 Then `bun run qs verify sample <slug> <n> --paragraphs <the sample>`. It shows the earlier findings.
 

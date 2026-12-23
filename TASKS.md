@@ -15,8 +15,8 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.2** Pilot: `vanka` and chapter 1 of `jekyll-and-hyde` are left.
-2. **P5.5** Publishing gate, or **P5.6** Audit records.
+1. **P5.5** Publishing gate, then **P5.6** Audit records.
+2. **P6.4** Batch B01, the launch set. Every other batch is open too.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
@@ -54,7 +54,7 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.4 Genres.** Check the genre of each work in `src/data/site.ts`; they were first guesses.
   - Needs: nothing
   - Done when: corrections are made, or the list is approved as it is.
-- [ ] **P0.5 Wording questions.** In Jekyll and Hyde, "Mr. Seek" is explained in brackets in the text, and "Queer Street" is «الشارع المريب». Arkham is «أركام», though «أركهام» is closer to the English sound.
+- [ ] **P0.5 Wording questions.** In Jekyll and Hyde, "Mr. Seek" is explained in brackets in the text, and "Queer Street" was «الشارع المريب». Arkham is «أركام», though «أركهام» is closer to the English sound. "Queer Street" is settled (2026-12-23): it is given by its meaning, «ورطة».
   - Needs: nothing
   - Done when: each answer is in the glossary.
 - [ ] **P0.6 Licence note.** `LICENSE-TRANSLATIONS.md` still says to choose between CC0 and CC BY before launch, The site footer already says CC0.
@@ -128,7 +128,7 @@ A second fresh session, neither drafter nor reviewer:
 2. Then checks every critical and major finding and its fix.
 3. Approves, or records new findings.
 
-The chapter goes back to review if session B finds a new critical or major problem, or changes the text. B never approves its own edits.
+The chapter goes back to review if session B finds a new critical or major problem, or changes the text. B never approves its own edits. Minor points that B finds stay open and do not cancel the approval: they are fixed when the chapter is next reopened for another reason (owner decision, 2026-12-23).
 
 ### 6. Approval
 
@@ -329,10 +329,12 @@ For every batch: one work per pull request for long works, several short stories
 - [x] **P6.1 Remove leftover dialect.** The change to MSA on 2026-12-19 was not complete. On 2026-12-20, Egyptian dialogue was still found in `a-dogs-tale`, `a-happy-ending`, `at-the-barbers`, `darkness`, `gusev`, `minds-in-ferment`, `overdoing-it`, `sorrow` and `what-men-live-by`. Read all the dialogue in each work, not only the matching words, and look for other works the word scan missed. Also found and fixed: `a-daughter-of-albion`, `a-work-of-art`, `boots`, `the-californians-tale`, `the-story-of-the-bad-little-boy` and `alices-adventures-in-wonderland`. Dialect that uses no tell-tale word can still be left; review sessions check for it.
   - Needs: nothing
   - Done when: all nine are in simple MSA, their reports say so, and a repeated scan finds only false matches.
-- [ ] **P6.2 Pilot.** Take `the-cats-of-ulthar` (English), `vanka` (Russian) and chapter 1 of `jekyll-and-hyde` through review and verification.
+- [x] **P6.2 Pilot.** Take `the-cats-of-ulthar` (English), `vanka` (Russian) and chapter 1 of `jekyll-and-hyde` through review and verification.
   - Needs: P5.4, P4.1
   - Done when: all three are approved, the time taken and the problems are written here, and the mechanism is corrected. Their approvals count towards their batches.
   - Progress (2026-12-23): `the-cats-of-ulthar` (985 words) is approved. The review took 4 minutes and the verification 2, both started with `bun run session`. The review fixed 14 findings (2 major), although the old report said "line by line". Problem: the verifier found 3 minor points, one of them in a fix of the review. They stay open, because an edit would cancel the approval. Decide at the end of the pilot whether to collect such points for one later pass.
+  - Result (2026-12-23): all three are approved. Every review took 4 to 8 minutes and every verification 1 to 4, so a chapter of 1,000 to 1,700 words needs about 10 minutes when nothing goes wrong. The reviews fixed 13 major and 77 minor findings: 7 major in `vanka` (translated through English, never revised), 4 in Jekyll chapter 1 and 2 in the cats, though the old reports of the last two said "line by line". The verifiers found nothing major, and 8 minor points.
+  - Corrections: `vanka` needed a second review, because the first session looked at the whole page only after `finish` and then had to edit the text. The skill now says to see the whole page first, at phone width too. Minor points of a verifier wait for the next time the chapter is reopened ("Verification" above). The reviews also found BUG.5 and BUG.6.
 - [x] **P6.3 Catalogue-wide scripted fixes.** Run every check on all works and fix what it finds before reading begins, so that review sessions are not spent on mechanical errors.
   - Needs: P4.3, P6.1
   - Done when: `qs check --all` passes, or each remaining failure is a listed exception or belongs to The Phantom of the Opera (P6.32, P6.30) or Andersen (P6.29). Those two were added on 2026-12-23: what fails there is mostly missing text, which a script cannot fix, and their tasks wait for this one.
@@ -503,3 +505,9 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.4 Missing illustrations.** The project rule is to include a work's illustrations, but some were skipped: Leech's in `a-christmas-carol`, one each in `the-curse-of-yig` and `the-horror-in-the-burying-ground`, and three in `the-phantom-of-the-opera` (chapters XIII, XX and XXII).
   - Needs: nothing
   - Done when: each is added as `docs/images.md` describes, or the reason for leaving it out is in the work's report.
+- [ ] **BUG.5 Indented lines shown as code.** A line that starts with four or more spaces is shown as a grey code block, with its `_` marks visible. Found in `dracula`, chapters 11, 13 and 15 (11 lines); the one in `vanka` is fixed.
+  - Needs: nothing
+  - Done when: the Dracula lines have no leading spaces and look right on the page, and an automatic check fails on such a line. The text can be fixed in batch B18.
+- [ ] **BUG.6 English text labelled as the original.** For a work translated through English, the source line on its page says «النص الأصلي» but links to the English relay (`src/loaders/sqlite.ts`, `src/components/SourceLink.astro`). Seen on `vanka`.
+  - Needs: nothing
+  - Done when: such a page links to the original under that label, and names the English version separately if it is still shown.
