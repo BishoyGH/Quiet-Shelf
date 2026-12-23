@@ -26,9 +26,6 @@ const { reader } = Astro.props;
       sideToc.querySelectorAll('li[data-url]').forEach(function (li) { if (sr[li.dataset.url]) li.classList.add('read'); });
       var sc = sideToc.querySelector('li.cur'); if (sc) sideToc.scrollTop = Math.max(0, sc.getBoundingClientRect().top - sideToc.getBoundingClientRect().top + sideToc.scrollTop - sideToc.clientHeight / 2);
     }
-    document.querySelectorAll('[data-side]').forEach(function (b) {
-      b.addEventListener('click', function () { var t = document.getElementById(b.dataset.side === 'aa' ? 'aa-btn' : 'marks-btn'); if (t) t.click(); });
-    });
     // Read marks in the chapter list of a book page
     document.querySelectorAll('.list li[data-url]').forEach(function (li) {
       try { if (JSON.parse(localStorage.getItem('qs-read') || '{}')[li.dataset.url]) li.classList.add('read'); } catch (e) {}
@@ -61,7 +58,7 @@ const { reader } = Astro.props;
       if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
       if (sidePct) {
         sidePct.textContent = Math.round(p * 100) + '%'; sideBar.style.width = (p * 100).toFixed(1) + '%';
-        var left = Math.ceil(sideMin * (1 - p)); sideLeft.textContent = left > 0 ? 'نحو ' + left + ' د متبقية' : 'أنهيتَ القراءة';
+        var left = p >= 0.95 ? 0 : Math.ceil(sideMin * (1 - p)); sideLeft.textContent = left <= 0 ? 'أنهيتَ القراءة' : left === 1 ? 'بقيت دقيقة' : left === 2 ? 'بقيت دقيقتان' : 'بقي ' + left + (left <= 10 ? ' دقائق' : ' دقيقة');
       }
       if (p >= 0.95) markRead();
       var y = scrollY;

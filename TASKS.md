@@ -460,7 +460,7 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.9 Redesign: library, shelves, authors and work pages.** The library moves to `/library/`. Includes P8.4.
   - Needs: P7.8
   - Done when: these pages match the reference, and the library and authors pages open offline.
-- [ ] **P7.10 Redesign: reader.** Both reading pages together, with the settings panel, side column and end of chapter.
+- [x] **P7.10 Redesign: reader.** Both reading pages together, with the settings panel, side column and end of chapter.
   - Needs: P7.8
   - Done when: the reader matches the reference, and nothing moves beside the text.
 - [ ] **P7.11 Redesign: my reading, settings and motion.** Reading totals from saved progress, bookmarks, settings with a motion switch (it follows the device by default), offline and 404 pages, and the cover moving into the work page.

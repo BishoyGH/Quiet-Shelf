@@ -5,9 +5,11 @@ import { getBooks } from '../../data/catalogue';
 import { site } from '../../data/site';
 import SourceLink from '../../components/SourceLink.astro';
 import Finish from '../../components/Finish.astro';
+import Ornament from '../../components/Ornament.astro';
 import ReaderSide from '../../components/ReaderSide.astro';
 import { readingLabel, readingMinutes } from '../../data/readingTime';
 import { errorReportUrl } from '../../data/errorLink';
+import '../../styles/reader.css';
 export async function getStaticPaths() {
   const all = await getCollection('stories');
   return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
@@ -18,17 +20,24 @@ const books = await getBooks();
 const b = books.find((x) => x.kind === 'story' && x.slug === slug)!;
 const { Content } = await render(entry);
 const url = `/stories/${slug}/`;
+const back = { href: '/library/', label: 'المكتبة' };
 ---
-<Base title={`${entry.data.title} — ${b.author}`} reader>
-  <ReaderSide slot="aside" slug={slug!} minutes={readingMinutes(entry.body)} backHref="/" backLabel="العودة إلى الرف" reportHref={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)} />
-  <p class="meta"><a href="/">{site.name}</a> · {b.author} · <bdi lang="en">{b.authorOriginal}</bdi> · <bdi lang="en">{b.original}</bdi> · {b.year}</p>
-  <h1>{entry.data.title}</h1>
-  <p class="labels"><span class="label">{site.aiLabel}</span> <span class="label time">{readingLabel(entry.body)}</span></p>
-  <SourceLink url={b.source} />
+<Base title={`${entry.data.title} — ${b.author}`} description={b.blurb} reader back={back} heading={b.title}>
+  <ReaderSide slot="aside" slug={slug!} minutes={readingMinutes(entry.body)} back={back} />
+  <header class="opening">
+    <p>{b.author}، {b.year}</p>
+    <h1>{entry.data.title}</h1>
+    <Ornament />
+    <p>{readingLabel(entry.body)} · {site.aiLabel}</p>
+  </header>
   {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
   <article class="prose" id="chapter"><Content /></article>
-  <Finish workSlug={slug!} backHref="/" backLabel="العودة إلى الرف" last />
-  <p class="meta"><a href={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)}>أبلِغ عن خطأ في هذه القصة</a></p>
+  <Finish workSlug={slug!} back={back} />
+  <div class="about">
+    <p><bdi lang="en" dir="ltr">{b.original}, {b.authorOriginal}</bdi></p>
+    <SourceLink url={b.source} />
+    <p><a href={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)}>أبلِغ عن خطأ في هذه القصة</a></p>
+  </div>
   <script is:inline define:vars={{ url, title: entry.data.title }}>
     (function () {
       var key = 'qs-pos:' + url;

@@ -79,7 +79,7 @@ Content schemas are in `src/content.config.ts` (`note` is an optional reader war
 
 ### Client side
 
-No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`, and `old.css` holds the pages not yet redesigned (P7.10 and P7.11 empty it). `library.css`, `work.css` and `home.css` are imported by their pages, after `Base`, so that they win. The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
+No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`, and `old.css` holds the pages not yet redesigned (P7.11 empties it). `home.css`, `library.css`, `work.css` and `reader.css` are imported by their pages, after `Base`, so that they win. The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
 
 The home page (`src/pages/index.astro`) holds lists chosen at build time, and its scripts pick from them by the reader's date. Quotations are copied from the translations into `src/data/quotes.ts`; one that no longer matches its text is left out.
 
