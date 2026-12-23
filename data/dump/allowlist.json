@@ -1038,5 +1038,13 @@
     "check": "glossary",
     "value": "Count Philippe",
     "reason": "First name alone, «فيليب», beside his brother «راؤول»."
+  },
+  {
+    "id": "01a2a1f0-98fe-705a-a061-fb7d6a0e9a56",
+    "work": "the-cats-of-ulthar",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "اثنتين اثنتين",
+    "reason": "Correct Arabic for «two abreast»: the repeated number means «in pairs»."
   }
 ]
