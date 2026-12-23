@@ -119,6 +119,13 @@
     "text": "After the review of chapter 1 was finished, the full-page view showed that the address line on the envelope was displayed as a code block, because it started with spaces. The spaces were removed; no word was changed. The finished review could not record this as a finding, and it covers the text before this fix, so the chapter needs a new review in a fresh session.\n"
   },
   {
+    "id": "01a2a2b6-07fe-7503-863f-713adfc7c512",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 28 paragraphs of chapter 1 with paragraphs 15 to 42 of Gutenberg #43, line by line. Alignment 28 to 28, no gaps, nothing of the chapter outside the range. No sentence is missing or added.\n\nFindings: 23, all fixed: 5 major, 18 minor. The major ones were wrong meanings:\n\n- Paragraph 2: \"set aside occasions of pleasure\" means that they gave pleasures up for the walks, not that they reserved time for them.\n- Paragraph 8: \"took to my heels\" (ran) had an Arabic idiom that suggests turning back; Enfield's \"chambers\" are his rooms, not an office.\n- Paragraph 14: \"bland old bird\" is an old man, not a bird.\n\nThe minor ones were calques, tone and small grammar slips.\n\nDoubts for the verifier:\n\n- Paragraph 8: \"chambers\" is taken as Enfield's home (they breakfast there, and he is a \"man about town\"). For Utterson in paragraph 1 it stays مكتبه.\n- Paragraph 8: الجرّاح for \"Sawbones\" follows the glossary; the slang is lost.\n- Paragraph 12: \"A likely place, isn't it?\" can be read as ironic; the Arabic keeps the question open.\n\nPage: seen in the dev server with headless Chrome, the top of the chapter at 1280 pixels and at phone width (390 and 360), and the work's page at 1280. Layout and title are right. The chapter has no pictures or reader note.\n\nMetadata: title, author, year, genres and blurb are right, and the source link opens. The source has no edition or rights note (a warning, for the whole work).\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

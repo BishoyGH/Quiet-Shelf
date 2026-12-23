@@ -34,7 +34,7 @@
       "position": 1,
       "title": "قصة الباب",
       "note": null,
-      "bodyHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "bodyHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "draftSession": null
     },
     {
@@ -120,6 +120,11 @@
       "id": "01a2a2aa-8d5b-747f-b1e1-17d32b6de7f3",
       "chapter": 1,
       "session": "04b90a74-f067-4d28-9643-e9024fc2ae24"
+    },
+    {
+      "id": "01a2a2b4-7be5-7011-8736-5671bf33f834",
+      "chapter": 1,
+      "session": "78a2b2b8-5d2e-48dc-aa59-6a2434759d38"
     }
   ],
   "images": [],
@@ -138,7 +143,7 @@
     {
       "chapter": 1,
       "sourceId": "6029e680686876f5",
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "sourceHash": "f9083feccd2e6d98f557996f89f5c068ff12c044aec588075a19074edbbbad11",
       "matches": "1:15 2:16 3:17 4:18 5:19 6:20 7:21 8:22 9:23 10:24 11:25 12:26 13:27 14:28 15:29 16:30 17:31 18:32 19:33 20:34 21:35 22:36 23:37 24:38 25:39 26:40 27:41 28:42"
     },
@@ -353,12 +358,19 @@
       "sourceId": "6029e680686876f5",
       "session": "04b90a74-f067-4d28-9643-e9024fc2ae24",
       "at": "2026-12-23T11:30:34.222Z"
+    },
+    {
+      "id": "01a2a2b4-ab61-75c2-9c08-9bd1f1e63b33",
+      "chapter": 1,
+      "sourceId": "6029e680686876f5",
+      "session": "78a2b2b8-5d2e-48dc-aa59-6a2434759d38",
+      "at": "2026-12-23T11:41:19.073Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -366,7 +378,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -374,7 +386,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -382,7 +394,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -390,7 +402,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "leftovers",
       "version": 6,
       "result": "pass",
@@ -398,7 +410,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -406,7 +418,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
+      "chapterHash": "06a4b4b778ac36b0d6904498bea5fc49ad79a29d743777f0d20f338bc028e427",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -917,7 +929,308 @@
       "details": "warn: The original source has no edition or rights note."
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "chapter": 1,
+      "stage": "review",
+      "session": "78a2b2b8-5d2e-48dc-aa59-6a2434759d38",
+      "model": "claude-opus-5-6",
+      "sourceHash": "f9083feccd2e6d98f557996f89f5c068ff12c044aec588075a19074edbbbad11",
+      "textHashBefore": "7a3338f21f7f496e9339f161aa83f81b08f59c9419944040e624bcf529dd956c",
+      "textHashAfter": "debb90d19c5f954b65325742be68a2f47a33a3a05ec910e6895e304f135670d1",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 4,
+        "completeness": 5,
+        "msa": 4,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T11:39:47.718Z",
+      "finishedAt": "2026-12-23T11:42:46.834Z",
+      "sample": null,
+      "sampleDoneAt": null
+    }
+  ],
   "bibleQuotes": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "01a2a2b4-35fc-739c-87c7-5fead30ac8c9",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 1,
+      "sourceQuote": "embarrassed in discourse",
+      "arabicBefore": "متلعثمًا فيه",
+      "arabicAfter": "متحرّجًا فيه",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-378e-711e-8200-f8c6994d548d",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 1,
+      "sourceQuote": "he used to say quaintly",
+      "arabicBefore": "وكان يقول على سجيّته",
+      "arabicAfter": "وكان يقول بأسلوبه الطريف",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-3965-7302-ae8c-cc726374102c",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 2,
+      "sourceQuote": "not only set aside occasions of pleasure, but even resisted the calls of business",
+      "arabicBefore": "ولا يكتفيان بتخصيص مواعيد المتعة لها، بل يقاومان نداء الأعمال كي",
+      "arabicAfter": "ولا يكتفيان بترك فرص اللهو من أجلها، بل يقاومان حتى نداء الأعمال كي",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-3adb-76e5-879d-edfa5efc2c9b",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 4,
+      "sourceQuote": "a certain sinister block of building",
+      "arabicBefore": "كتلة بناء شريرة",
+      "arabicAfter": "كتلة بناء مشؤومة المنظر",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-4031-7749-89e9-2c7c5d75eeec",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 4,
+      "sourceQuote": "children kept shop upon the steps",
+      "arabicBefore": "والأطفال يقيمون حانوتًا على عتبته",
+      "arabicAfter": "والأطفال يلعبون لعبة البائع والمشتري على درجاته",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-41eb-71cf-ba50-fbab533aae1f",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "took to my heels",
+      "arabicBefore": "وانطلقت على عقبيّ وقبضتُ",
+      "arabicAfter": "وركضت بأقصى سرعتي وقبضتُ",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-43b3-770e-a230-1815c84e2c37",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "we undertook that he should lose them",
+      "arabicBefore": "فقد تعهّدنا أن يخسرهم",
+      "arabicAfter": "فقد تعهّدنا أن يخسر هؤلاء وتلك",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-45a2-766d-b63b-f10cce3c45b0",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "but carrying it off, sir, really like Satan",
+      "arabicBefore": "لكنه يتحمّل الأمر يا سيدي",
+      "arabicAfter": "لكنه يخفي خوفه ويتماسك يا سيدي",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-477a-70c7-828f-2180f678f580",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "If you choose to make capital out of this accident",
+      "arabicBefore": "إن شئتم أن تجعلوا من هذا الحادث رأس مال",
+      "arabicAfter": "إن شئتم أن تتكسّبوا من هذا الحادث",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-496f-7637-a67e-17864d070ddd",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "passed the rest of the night in my chambers",
+      "arabicBefore": "وقضينا بقية الليل في مكتبي",
+      "arabicAfter": "وقضينا بقية الليل في مسكني",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-4afa-710d-8672-333f5ff3a94d",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "went in a body to the bank",
+      "arabicBefore": "ذهبنا إلى المصرف زرافات",
+      "arabicAfter": "ذهبنا إلى المصرف كلنا معًا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-4cf5-7679-85ee-d0c6ced9bc87",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 8,
+      "sourceQuote": "Not a bit of it.",
+      "arabicBefore": "ولا شيء من ذلك. كان الشيك صحيحًا",
+      "arabicAfter": "لكنه لم يكن مزوّرًا قط. كان الشيك صحيحًا",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-4f5c-730a-8b56-ef2ed8c181c8",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 10,
+      "sourceQuote": "For my man was a fellow",
+      "arabicBefore": "فقد كان رجلي هذا ممن",
+      "arabicAfter": "فقد كان صاحبي هذا ممن",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-5196-7169-a391-86a6bda897aa",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 13,
+      "sourceQuote": "about the—place with the door?",
+      "arabicBefore": "ولم تسأل قط عن المكان",
+      "arabicAfter": "ولم تسأل قط عن... المكان",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-53a2-7222-af9c-390618921776",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 14,
+      "sourceQuote": "I feel very strongly about putting questions",
+      "arabicBefore": "أشعر بشدة حيال طرح الأسئلة؛ فهي",
+      "arabicAfter": "إني شديد النفور من طرح الأسئلة؛ فهي",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-55d9-7318-ad14-89a3d0376a63",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 14,
+      "sourceQuote": "You start a question, and it’s like starting a stone",
+      "arabicBefore": "تبدأ سؤالًا فيكون كمن",
+      "arabicAfter": "تبدأ سؤالًا فتكون كمن",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-57b3-741e-8ece-86d792577bdd",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 14,
+      "sourceQuote": "some bland old bird (the last you would have thought of) is knocked on the head",
+      "arabicBefore": "رأسَ طائر وديع عجوز (آخر من كنت تظنّه)",
+      "arabicAfter": "رأسَ رجل عجوز وديع (آخر من كان يخطر ببالك)",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-59af-71aa-a050-9c8f858d8161",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 17,
+      "sourceQuote": "that’s a good rule of yours",
+      "arabicBefore": "هذه قاعدة جيدة عندك",
+      "arabicAfter": "قاعدتك هذه جيدة",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-5b90-747c-b335-caac65395b7e",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 21,
+      "sourceQuote": "Hm",
+      "arabicBefore": "«هم. وما",
+      "arabicAfter": "«همم. وما",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-5d81-7280-956e-f2f8ab0d60da",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 22,
+      "sourceQuote": "I can make no hand of it; I can’t describe him",
+      "arabicBefore": "لا أجد له وصفًا؛ لا أستطيع أن أصفه",
+      "arabicAfter": "لا أفلح في ذلك؛ لا أستطيع أن أصفه",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-5f74-75b3-b4a2-70853d915b56",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 24,
+      "sourceQuote": "surprised out of himself",
+      "arabicBefore": "وقد انتزعته الدهشة من نفسه",
+      "arabicAfter": "وقد أفقدته الدهشة تحفّظه",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-6185-77a5-8b5d-5050e9413621",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 25,
+      "sourceQuote": "I know it must seem strange",
+      "arabicBefore": "أعرف أنه لا بد يبدو غريبًا",
+      "arabicAfter": "أعرف أن الأمر يبدو غريبًا ولا شك",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b4-6369-7011-9477-73ecb976c0c9",
+      "review": "01a2a2b3-4686-7798-8343-7e01f430797b",
+      "paragraph": 27,
+      "sourceQuote": "I am ashamed of my long tongue",
+      "arabicBefore": "أخجل من لساني الطويل",
+      "arabicAfter": "أخجل من كثرة كلامي",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    }
+  ]
 }
