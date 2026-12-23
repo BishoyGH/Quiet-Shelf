@@ -103,10 +103,8 @@ export const checkProblems = ({ chapter, checks }: Records): string[] =>
     return !row ? [`${c.name} (not run on this text)`] : row.result === 'fail' ? [`${c.name} (failed)`] : [];
   });
 
-export const stateOf = (r: Records): State => (checkProblems(r).length ? 'draft' : reviewState(r));
-
-// The state apart from the automatic checks.
-export function reviewState(r: Records): Exclude<State, 'draft'> {
+export function stateOf(r: Records): State {
+  if (checkProblems(r).length) return 'draft';
   if (r.findings.some(blocks)) return 'checked';
   // A failed verification or audit sends the chapter back: only later records count.
   // Sessions can overlap, so it is the time of finishing that counts.

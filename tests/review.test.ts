@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, test } from 'bun:test';
-import { copyFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { eq } from 'drizzle-orm';
@@ -631,20 +631,7 @@ test('paragraph lists are read strictly', () => {
 });
 
 const published = () => withDb((db) => [...publishedWorks(db)]);
-// What `bun run check:published` finds between a copy of the database made earlier and the database now.
-function lostSince(copy: string): string[] {
-  const before = openDb(copy);
-  try {
-    return withDb((db) => lostWorks(before, db));
-  } finally {
-    closeDb(before);
-  }
-}
-function copyDb(): string {
-  const copy = join(dir, 'before.sqlite');
-  copyFileSync(path, copy);
-  return copy;
-}
+const lostNow = (...before: string[]) => withDb((db) => lostWorks(before, db));
 
 test('a work is published while all its chapters are approved', () => {
   withDb((db) => {
@@ -679,36 +666,38 @@ test('one unapproved chapter keeps the whole work back', () => {
 test('a change may not take a published work off the site', () => {
   passReview('A');
   passVerify('B');
-  const before = copyDb();
-  expect(lostSince(before)).toEqual([]);
+  expect(lostNow(WORK)).toEqual([]);
   runChecks('fail');
-  expect(lostSince(before)).toEqual([WORK]);
+  expect(lostNow(WORK)).toEqual([WORK]);
   put('C', edited);
   runChecks();
-  expect(lostSince(before)).toEqual([WORK]);
+  expect(lostNow(WORK)).toEqual([WORK]);
+  expect(lostNow()).toEqual([]); // it was not published before
   passReview('D');
   passVerify('E');
-  expect(lostSince(before)).toEqual([]);
+  expect(lostNow(WORK)).toEqual([]);
+  expect(lostNow('removed')).toEqual(['removed']);
 });
 
-test('a work that was not published may change', () => {
-  passReview('A');
-  const before = copyDb();
-  put('C', edited);
-  expect(lostSince(before)).toEqual([]);
-});
-
-test('a new failed audit may take a published work off the site', () => {
+test('a failed audit may take a work off the site, but a later edit may not hide behind it', () => {
   passReview('A');
   passVerify('B');
-  const before = copyDb();
-  withDb((db) => {
-    const { id: _, ...verified } = db.select().from(s.reviews).where(eq(s.reviews.stage, 'verify')).get()!;
-    const at = new Date(Date.now() + 1000).toISOString();
-    db.insert(s.reviews)
-      .values({ ...verified, id: Bun.randomUUIDv7(), session: 'F', stage: 'audit', verdict: 'failed', finishedAt: at })
-      .run();
-  });
+  const later = (seconds: number) => new Date(Date.now() + seconds * 1000).toISOString();
+  const again = (stage: 'review' | 'verify' | 'audit', verdict: 'passed' | 'failed', at: string) =>
+    withDb((db) => {
+      const from = stage === 'review' ? 'review' : 'verify';
+      const { id: _, ...record } = db.select().from(s.reviews).where(eq(s.reviews.stage, from)).get()!;
+      db.insert(s.reviews)
+        .values({ ...record, id: Bun.randomUUIDv7(), session: at, stage, verdict, startedAt: at, finishedAt: at })
+        .run();
+    });
+  again('audit', 'failed', later(1));
   expect(published()).toEqual([]);
-  expect(lostSince(before)).toEqual([]);
+  expect(lostNow(WORK)).toEqual([]);
+  again('review', 'passed', later(2));
+  again('verify', 'passed', later(3));
+  expect(published()).toEqual([WORK]);
+  put('C', edited);
+  runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]);
 });

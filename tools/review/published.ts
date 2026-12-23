@@ -1,7 +1,14 @@
 // Which works are published: those with chapters, all of them approved ("Decisions" in TASKS.md).
+// Run as a script, it prints those of the dump in this folder (for scripts/check-published.ts).
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { recordsFor, reviewState, type State, stateOf } from './state';
+import { withDb } from '../commands/shared';
+import { restore } from '../db/dump';
+import { DUMP } from '../db/paths';
+import { recordsFor, type State, stateOf } from './state';
 
 export const allApproved = (states: State[]) => states.length > 0 && states.every((state) => state === 'approved');
 
@@ -12,36 +19,41 @@ function chaptersByWork(db: Db): Map<string, number[]> {
   return works;
 }
 
-function worksWhere(db: Db, approved: (work: string, chapter: number) => boolean): Set<string> {
-  const works = [...chaptersByWork(db)];
-  return new Set(works.filter(([work, chapters]) => chapters.every((n) => approved(work, n))).map(([work]) => work));
+export function publishedWorks(db: Db): Set<string> {
+  const approved = ([work, chapters]: [string, number[]]) =>
+    chapters.every((n) => stateOf(recordsFor(db, work, n)) === 'approved');
+  return new Set([...chaptersByWork(db)].filter(approved).map(([work]) => work));
 }
 
-export const publishedWorks = (db: Db) => worksWhere(db, (work, n) => stateOf(recordsFor(db, work, n)) === 'approved');
-
-// The works published before a change that the change takes off the site, except where a new failed verification or
-// audit did it on purpose. The rules of the checks may be newer than `before`, so its check results are not read.
-export function lostWorks(before: Db, after: Db): string[] {
-  const published = publishedWorks(after);
-  const chapters = chaptersByWork(after);
-  const known = new Set(
-    before
-      .select()
-      .from(s.reviews)
-      .all()
-      .filter((r) => r.verdict === 'failed')
-      .map((r) => r.id),
-  );
+// Of the works that were published, those that no longer are, except where a failed verification or audit took them
+// down on purpose: it is then the latest one of each chapter that lost its approval.
+export function lostWorks(before: string[], db: Db): string[] {
+  const published = publishedWorks(db);
+  const chapters = chaptersByWork(db);
   const reopened = (work: string) => {
     const lost = (chapters.get(work) ?? [])
-      .map((n) => recordsFor(after, work, n))
+      .map((n) => recordsFor(db, work, n))
       .filter((r) => stateOf(r) !== 'approved');
-    return (
-      lost.length > 0 &&
-      lost.every((r) => r.reviews.some((x) => x.stage !== 'review' && x.verdict === 'failed' && !known.has(x.id)))
-    );
+    const latest = (r: (typeof lost)[number]) =>
+      r.reviews
+        .filter((x) => x.stage !== 'review' && x.finishedAt !== null)
+        .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
+        .at(-1);
+    return lost.length > 0 && lost.every((r) => latest(r)?.verdict === 'failed');
   };
-  return [...worksWhere(before, (work, n) => reviewState(recordsFor(before, work, n)) === 'approved')]
-    .filter((work) => !published.has(work) && !reopened(work))
-    .sort();
+  return before.filter((work) => !published.has(work) && !reopened(work)).sort();
 }
+
+// Reads the dump, not the database of the project, which another program may be using.
+export function withDump<T>(run: (db: Db) => T): T {
+  const dir = mkdtempSync(join(tmpdir(), 'qs-published-'));
+  try {
+    const path = join(dir, 'dump.sqlite');
+    restore(path, DUMP);
+    return withDb(path, run);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+if (import.meta.main) console.log(JSON.stringify([...withDump(publishedWorks)]));

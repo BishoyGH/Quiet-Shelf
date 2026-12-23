@@ -1,33 +1,39 @@
 // Fails when a change takes a published work off the site by mistake, for example by editing an approved chapter:
-//   bun scripts/check-published.ts <commit>    (compares data/dump/ with the one in that commit)
-import { mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+//   bun run check:published <commit>    (compares data/dump/ with the one in that commit)
+// What was published then is asked of the code of that commit, because the checks and the dump format can change.
+import { existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { withDb } from '../tools/commands/shared';
-import { restore } from '../tools/db/dump';
-import { DUMP } from '../tools/db/paths';
-import { lostWorks } from '../tools/review/published';
+import { lostWorks, withDump } from '../tools/review/published';
+
+const RULE = 'tools/review/published.ts';
+
+function run(command: string[], options: { cwd?: string; stdin?: Buffer } = {}): Buffer {
+  const result = Bun.spawnSync(command, options);
+  if (!result.success) throw new Error(`${command.join(' ')}: ${result.stderr.toString().trim()}`);
+  return result.stdout;
+}
 
 const commit = process.argv[2];
 if (!commit) {
-  console.error('Use: bun scripts/check-published.ts <commit>');
+  console.error('Use: bun run check:published <commit>');
   process.exit(1);
 }
-const dir = mkdtempSync(join(tmpdir(), 'qs-published-'));
+// Inside node_modules, git ignores it and the old code finds its packages.
+const dir = join('node_modules', '.qs-published');
+rmSync(dir, { recursive: true, force: true });
+mkdirSync(dir, { recursive: true });
 try {
-  // Relative paths, because `tar` on Windows takes "C:" for the name of a computer.
-  const archive = Bun.spawnSync(['git', 'archive', commit, DUMP]);
-  if (!archive.success) throw new Error(archive.stderr.toString().trim());
-  const unpack = Bun.spawnSync(['tar', '-xf', '-'], { cwd: dir, stdin: archive.stdout });
-  if (!unpack.success) throw new Error(unpack.stderr.toString().trim());
-  const [before, after] = [join(dir, 'before.sqlite'), join(dir, 'after.sqlite')];
-  restore(before, join(dir, DUMP));
-  restore(after, DUMP);
-  const lost = withDb(before, (b) => withDb(after, (a) => lostWorks(b, a)));
-  console.log(`Published works lost since ${commit}: ${lost.length}.`);
-  if (lost.length) {
-    console.error(`${lost.join('\n')}\nReview and verify them again before merging (\`bun run qs status <slug>\`).`);
-    process.exitCode = 1;
+  const archive = run(['git', 'archive', commit, 'data', 'src', 'tools']);
+  run(['tar', '-xf', '-'], { cwd: dir, stdin: archive });
+  if (!existsSync(join(dir, RULE))) console.log(`${commit} is older than the publishing gate: nothing to compare.`);
+  else {
+    const before: string[] = JSON.parse(run([process.execPath, RULE], { cwd: dir }).toString());
+    const lost = withDump((db) => lostWorks(before, db));
+    console.log(`Works published in ${commit}: ${before.length}. Lost since: ${lost.length}.`);
+    if (lost.length) {
+      console.error(`${lost.join('\n')}\nReview and verify them again before merging (\`bun run qs status <slug>\`).`);
+      process.exitCode = 1;
+    }
   }
 } finally {
   rmSync(dir, { recursive: true, force: true });
