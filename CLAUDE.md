@@ -37,6 +37,7 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run preview`: serve the built `dist/` (needed to test the service worker)
 - `bun run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
 - `bun run icons`: regenerate `public/icons/`
+- `bun run covers [slug ...] [--force]`: draw the missing covers into `public/images/covers/` (tall and wide, committed)
 - `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
 
 Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
@@ -64,7 +65,7 @@ The database is the source of truth: the site is built from it (`src/loaders/sql
 
 A work is a row in the database with its authors, genres, sources and chapters. Add or change it with `qs`, then `bun run qs dump` and commit `data/dump/`.
 
-- `qs work add <slug>` and `work set`: metadata. Genres must come from `GENRES` in `src/data/site.ts` (add new genres there first). A source is required: `--source` is the URL of the exact English text translated from, shown on the work's page (`--source-role relay` if it was translated through another language).
+- `qs work add <slug>` and `work set`: metadata. Genres must come from `GENRES` in `src/data/site.ts` (add new genres there first). Draw its covers with `bun run covers` after the dump, and look at them: the scene is chosen from the slug and genres in `src/data/scenes.ts`, and a slug can be added there. A source is required: `--source` is the URL of the exact English text translated from, shown on the work's page (`--source-role relay` if it was translated through another language).
 - `qs chapter put <slug> <n> --file <file> --title <title>`: text. A story is chapter 1.
 - `kind: 'story'` is served at `/stories/<slug>/`. `kind: 'novel'` (multi-chapter fiction), `'collection'` (linked or framed story collection) and `'book'` (non-fiction) are served at `/books/<slug>/chapter-NN/`; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
