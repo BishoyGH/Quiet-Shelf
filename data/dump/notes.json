@@ -175,6 +175,13 @@
     "text": "Verdict: passed. Verifier: claude-opus-5-6, a fresh session.\n\n- Sample: 18 of 90 paragraphs (2, 7, 9, 25, 30, 32, 38, 42, 46, 50, 53, 64, 67, 71, 79, 82, 83, 84) compared with Gutenberg #2148. No omission, addition or wrong meaning found.\n- Alignment: source paragraphs 527 to 615 hold the whole story (526 is the title, 616 begins the next tale). The one decision by hand, the author's line, is right.\n- Earlier findings: the three major ones (paragraphs 78, 86, 90) are fixed correctly. The same errors were not found elsewhere in the chapter.\n- Left open, minor: paragraph 82, «أليس الوقت يتأخر؟» is a calque; «ألم يتأخر الوقت؟» is more natural. Fix it when the chapter is next reopened.\n"
   },
   {
+    "id": "01a2a346-8cff-75d5-8236-476a3e6fb000",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 15 Arabic paragraphs with paragraphs 512 to 525 of Project Gutenberg #2148, line by line. Paragraph 1 is the author's line that this site adds. No paragraph is missing, and nothing of the chapter lies outside the range.\n\nMain problems, all fixed: 44 findings (14 major, 30 minor). Garbled or calqued phrases, wrong agreement, and some places where the meaning had moved. The edition and rights of the source were missing and are now recorded.\n\nDoubts for the verifier:\n- \"pest ban\" is لعنة الوباء; it could also be read as a proclamation.\n- \"grotesque\" is شاذّة مضحكة مخيفة معًا, three words for one.\n- \"Hernani\" is إرناني, and مسرحية is added so that the reader knows it is a play.\n- \"like a thief in the night\" is كلصّ في الليل, as in 1 Thessalonians 5:2 (Van Dyck). This was compared from memory, not with a printed text.\n- The prince is also called \"the duke\" in the original; the Arabic keeps الدوق.\n\nPage: seen whole in the dev server at 390 px and 1280 px, no fault found. Two phrases of paragraph 5 (the blue windows, the gaudy appearances) were reworded slightly after the server had loaded the text, so the page showed their previous wording. No illustrations, footnotes, verse or section breaks.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

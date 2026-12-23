@@ -34,8 +34,20 @@
       "position": 1,
       "title": "قناع الموت الأحمر",
       "note": null,
-      "bodyHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "bodyHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a344-c8e5-753c-ae04-a7056e5a45b6",
+      "chapter": 1,
+      "session": "ac05f541-85d1-456a-97e2-8a2044d369c4"
+    },
+    {
+      "id": "01a2a345-6d62-72fe-87f6-29f2f04251d5",
+      "chapter": 1,
+      "session": "ac05f541-85d1-456a-97e2-8a2044d369c4"
     }
   ],
   "images": [],
@@ -45,8 +57,8 @@
       "role": "original",
       "language": "en",
       "url": "https://www.gutenberg.org/ebooks/2148",
-      "edition": null,
-      "rights": null,
+      "edition": "The Works of Edgar Allan Poe, The Raven Edition, vol. 2, Project Gutenberg #2148",
+      "rights": "Public domain: Poe died in 1849.",
       "textHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee"
     }
   ],
@@ -54,7 +66,7 @@
     {
       "chapter": 1,
       "sourceId": "a7af554225460fae",
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
       "matches": "1: 2:512 3:513 4:514 5:515 6:516 7:517 8:518 9:519 10:520 11:521 12:522 13:523 14:524 15:525",
       "reasons": {
@@ -69,12 +81,19 @@
       "sourceId": "a7af554225460fae",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:13:01.328Z"
+    },
+    {
+      "id": "01a2a345-875f-72b4-a52c-c80b3b1ae4f5",
+      "chapter": 1,
+      "sourceId": "a7af554225460fae",
+      "session": "ac05f541-85d1-456a-97e2-8a2044d369c4",
+      "at": "2026-12-23T14:19:32.575Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +101,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -90,7 +109,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -98,7 +117,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -106,7 +125,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -114,7 +133,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,14 +141,567 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f0b6b6f1e4f07d9135a176af003eb14821d4c2451b5158935c2ccebe757614d7",
+      "chapterHash": "0d04e8ea13ec655f4d27566b612c88b18553bf4f73e181f9d8777d5ee7e9bdeb",
       "name": "metadata",
       "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
+      "result": "pass",
+      "details": null
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "chapter": 1,
+      "stage": "review",
+      "session": "ac05f541-85d1-456a-97e2-8a2044d369c4",
+      "model": "claude-opus-5-6",
+      "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
+      "textHashBefore": "7e87db31036fdc318eeb8dfcd107b2a605cd9d246f07cbbf50a562012714b2aa",
+      "textHashAfter": "27178c887758fbab93c31e5a651a455e0de616e71b6455668a7a1e742c1f38f2",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 4,
+        "completeness": 5,
+        "msa": 4,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:16:28.205Z",
+      "finishedAt": "2026-12-23T14:20:35.324Z",
+      "sample": null,
+      "sampleDoneAt": null
+    }
+  ],
   "bibleQuotes": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "01a2a344-56f4-762a-8873-a8bf660e0d5f",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 2,
+      "sourceQuote": "The “Red Death” had long devastated the country",
+      "arabicBefore": "طالما أهلك «الموتُ الأحمر» البلاد.",
+      "arabicAfter": "كان «الموت الأحمر» يفتك بالبلاد منذ زمن طويل.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-593f-7010-881e-f96179a6369c",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 2,
+      "sourceQuote": "Blood was its Avatar and its seal—the redness and the horror of blood",
+      "arabicBefore": "كان الدم تجسّدَه وخاتمَه، حمرةَ الدم ورعبَه.",
+      "arabicAfter": "كان الدم صورتَه المجسّدة وخاتمَه: حمرةُ الدم ورعبُه.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-5b81-72c9-90a9-3c2c4434cbae",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 2,
+      "sourceQuote": "upon the face of the victim, were the pest ban which shut him out from the aid and from the sympathy of his fellow-men",
+      "arabicBefore": "وكانت البقع القرمزية على جسد الضحية، وفي وجهه خاصةً، هي حظر الوباء الذي يقصيه عن عون بني جنسه وعطفهم.",
+      "arabicAfter": "وكانت البقع القرمزية على جسد المصاب، وعلى وجهه خاصةً، هي لعنة الوباء التي تحرمه عون الناس وعطفهم.",
+      "category": "grammar",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-63a0-7445-98f1-cc0824a09fc2",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 2,
+      "sourceQuote": "the whole seizure, progress and termination of the disease, were the incidents of half an hour",
+      "arabicBefore": "وكان الداء كلُّه، من الإصابة إلى التقدم إلى الخاتمة، حوادثَ نصفِ ساعة.",
+      "arabicAfter": "وكان الداء كلُّه، من بدء الإصابة إلى اشتدادها إلى نهايتها، لا يستغرق إلا نصف ساعة.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-6934-76bd-ab49-1bfd7e021036",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 3,
+      "sourceQuote": "When his dominions were half depopulated",
+      "arabicBefore": "فلما خلت مملكته إلى النصف من سكانها",
+      "arabicAfter": "فلما خلت مملكته من نصف سكانها",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-6cf2-778a-9737-bb46d2620ff1",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 3,
+      "sourceQuote": "a thousand hale and light-hearted friends",
+      "arabicBefore": "الأصدقاء الأصحّاء خفيفي القلوب",
+      "arabicAfter": "الأصدقاء الأصحّاء المرحين",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-7031-751a-9f38-2e6459ac4897",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 3,
+      "sourceQuote": "and welded the bolts",
+      "arabicBefore": "وسلكوا المزاليج لحامًا.",
+      "arabicAfter": "ولحموا المزاليج.",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-735c-73e2-90a4-f20d1b77237c",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 3,
+      "sourceQuote": "there were improvisatori",
+      "arabicBefore": "وكان المرتجلون،",
+      "arabicAfter": "وكان الشعراء المرتجلون،",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-765a-70b0-860a-b313fa1aa548",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "an imperial suite. In many palaces, however",
+      "arabicBefore": "كانت سبعًا، جناحًا ملكيًّا. وفي كثير من القصور تشكّل",
+      "arabicAfter": "كانت سبعًا، تؤلّف جناحًا إمبراطوريًّا. غير أن مثل هذا الجناح في كثير من القصور يشكّل",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-7929-7632-b71d-b514bf6164cc",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "the folding doors slide back nearly to the walls on either hand",
+      "arabicBefore": "هذه الأجنحة منظرًا طويلًا مستقيمًا، وتنزلق الأبواب المطوية إلى الجدران على الجانبين،",
+      "arabicAfter": "منظرًا طويلًا مستقيمًا، وتنزلق أبوابه المطوية حتى تكاد تبلغ الجدران على الجانبين،",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-7b44-74af-a39c-32fb54bfff2d",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "the vision embraced but little more than one at a time",
+      "arabicBefore": "بحيث لا تحتوي العين أكثر من حجرة واحدة في كل مرة.",
+      "arabicAfter": "بحيث لا تكاد العين تحيط بأكثر من حجرة واحدة في كل مرة.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-7cfb-76a6-bc62-195ce5d5fa15",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "vividly blue were its windows",
+      "arabicBefore": "وزجاج نوافذها أزرق ناصع.",
+      "arabicAfter": "وزجاج نوافذها زاهي الزرقة.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-7f15-7677-a4e8-311cca54657e",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "The fourth was furnished and lighted with orange—the fifth with white—the sixth with violet",
+      "arabicBefore": "والرابعة أثاثها وإضاءتها برتقاليان، والخامسة بيضاوان، والسادسة بنفسجيتان.",
+      "arabicAfter": "والرابعة برتقالية في أثاثها وإضاءتها، والخامسة بيضاء، والسادسة بنفسجية.",
+      "category": "grammar",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-80d9-7194-abc5-6ac4a39d2c8a",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "black velvet tapestries that hung all over the ceiling and down the walls",
+      "arabicBefore": "تتدلى من السقف وتنحدر على الجدران بطيّات ثقيلة فوق بساط من المادة نفسها واللون.",
+      "arabicAfter": "تغطي السقف كله وتنحدر على الجدران، وتنسدل بطيّات ثقيلة على بساط من المادة نفسها وباللون نفسه.",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-82c1-7456-b36d-fb82b614e696",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "a heavy tripod, bearing a brazier of fire",
+      "arabicBefore": "مثلّث قوائم ثقيل يحمل",
+      "arabicAfter": "حاملٌ ثقيل ذو ثلاث قوائم، عليه",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-847b-7640-adce-da9600af1a7f",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 5,
+      "sourceQuote": "a multitude of gaudy and fantastic appearances",
+      "arabicBefore": "وبهذا نشأت جموع من المظاهر الفاقعة الغريبة.",
+      "arabicAfter": "وهكذا نشأت مشاهد كثيرة غريبة صارخة الألوان.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-8691-731f-9486-05b38c0afdae",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 6,
+      "sourceQuote": "there stood against the western wall, a gigantic clock of ebony",
+      "arabicBefore": "وكان في هذه الحجرة أيضًا، مسندًا إلى الجدار الغربي، ساعةٌ عملاقة",
+      "arabicAfter": "وفي هذه الحجرة أيضًا كانت تقوم، إلى الجدار الغربي، ساعةٌ عملاقة",
+      "category": "grammar",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-888b-7540-b747-e43301101c7a",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 6,
+      "sourceQuote": "the minute-hand made the circuit of the face, and the hour was to be stricken",
+      "arabicBefore": "دورته على الوجه وتحين الساعة،",
+      "arabicAfter": "دورته على وجه الساعة ويحين وقت الدقّ،",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-8a70-7306-9c3b-93e245de42d8",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 6,
+      "sourceQuote": "the same disconcert and tremulousness and meditation as before",
+      "arabicBefore": "والتأمل كما قبل.",
+      "arabicAfter": "والتأمل كما كان من قبل.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-8c83-7544-8c1e-03c3a5910805",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 8,
+      "sourceQuote": "He had directed, in great part, the moveable embellishments",
+      "arabicBefore": "لقد أشرف في معظمه على الزينة المنقولة",
+      "arabicAfter": "وقد أشرف بنفسه على معظم الزينة المنقولة",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-8e5a-762d-8b4a-6c0750aeebad",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 8,
+      "sourceQuote": "Be sure they were grotesque",
+      "arabicBefore": "وكونوا على يقين أنهم كانوا غريبي الأطوار.",
+      "arabicAfter": "وكونوا على يقين أن هيئاتهم كانت شاذّة مضحكة مخيفة معًا.",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-904b-7206-bfd9-5d9ad82625cd",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 8,
+      "sourceQuote": "glare and glitter and piquancy and phantasm",
+      "arabicBefore": "واللمعان والحدّة والخيال المخيف، كثير",
+      "arabicAfter": "واللمعان والإثارة والخيالات الشبحية، وكثير",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-9217-713e-ab0c-a35be4aa442e",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 8,
+      "sourceQuote": "arabesque figures with unsuited limbs and appointments",
+      "arabicBefore": "أشكال أرابيسكية بأطراف وهيئات غير متناسبة.",
+      "arabicAfter": "أشكال كزخارف الأرابيسك، بأطراف وملحقات لا تناسبها.",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-93db-7288-9a13-0da186f154ab",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 8,
+      "sourceQuote": "to the chamber which lies most westwardly of the seven, there are now none of the maskers who venture",
+      "arabicBefore": "لكن إلى الحجرة الأبعد غربًا من السبع، لم يعد يجازف أحد من المتنكرين بالدخول؛",
+      "arabicAfter": "لكن الحجرة الواقعة في أقصى الغرب من السبع لم يعد أحد من المتنكرين يجازف بدخولها؛",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-95b3-7608-87a0-36e417fec591",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 9,
+      "sourceQuote": "in them beat feverishly the heart of life",
+      "arabicBefore": "كان قلب الحياة يخفق بحمّى.",
+      "arabicAfter": "كان قلب الحياة يخفق خفقانًا محمومًا.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-978a-77ce-b926-88240d3d4770",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 9,
+      "sourceQuote": "there was an uneasy cessation of all things as before",
+      "arabicBefore": "وعمّ توقفٌ قلِق لكل شيء كما قبل.",
+      "arabicAfter": "وتوقف كل شيء توقفًا قلِقًا كما كان من قبل.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-998d-7723-9eae-3b06001f1f11",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 9,
+      "sourceQuote": "there were twelve strokes to be sounded by the bell of the clock",
+      "arabicBefore": "لكن كان الآن اثنتا عشرة دقّة ستُطلقها جرس الساعة؛",
+      "arabicAfter": "لكن كان على جرس الساعة الآن أن يدقّ اثنتي عشرة دقّة؛",
+      "category": "grammar",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-9b6c-77ed-a689-0c3acfe4cf0f",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 9,
+      "sourceQuote": "there arose at length from the whole company a buzz, or murmur, expressive of",
+      "arabicBefore": "ارتفع في النهاية من الجمع كله همهمة تعبّر عن",
+      "arabicAfter": "ارتفع في النهاية من الجمع كله لغط، أو همهمة، يعبّر عن",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-9d43-75e4-94e8-88ea7dc0cad6",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 10,
+      "sourceQuote": "it may well be supposed that no ordinary appearance could have excited such sensation",
+      "arabicBefore": "يُفترض أن لا هيئة عادية كانت لتثير مثل هذا الشعور.",
+      "arabicAfter": "لا شك أن هيئةً عادية ما كانت لتثير مثل هذه الضجة.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-9f2f-71ac-837a-500667c9d6e2",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 10,
+      "sourceQuote": "gone beyond the bounds of even the prince’s indefinite decorum",
+      "arabicBefore": "وتجاوز حتى حدود لياقة الأمير غير المحدودة.",
+      "arabicAfter": "وتجاوز حتى حدود اللياقة عند الأمير، على سعتها وغموضها.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-ad23-7418-91d4-f1bfd42a2635",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 10,
+      "sourceQuote": "the utterly lost, to whom life and death are equally jests",
+      "arabicBefore": "الذين الحياةُ والموت عندهم سواءٌ في الهزل، أمورٌ لا يُهزل بها.",
+      "arabicAfter": "الذين يرون الحياة والموت كليهما هزلًا، أمورٌ لا يُهزل بها.",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b03a-7527-b51e-fb8a6fb4bdaa",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 10,
+      "sourceQuote": "all this might have been endured, if not approved, by the mad revellers around",
+      "arabicBefore": "ومع ذلك كان يمكن احتمال هذا كله، إن لم يكن استحسانه، من المحتفلين المجانين حوله.",
+      "arabicAfter": "ومع ذلك كان يمكن أن يحتمل المحتفلون المجانين من حوله هذا كله، وإن لم يستحسنوه.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b255-7657-ab82-effff75b009f",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 10,
+      "sourceQuote": "was besprinkled with the scarlet horror",
+      "arabicBefore": "منثورة بالرعب القرمزي.",
+      "arabicAfter": "مرشوشة بالرعب القرمزي.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b434-760a-bfea-b1d8129ae4de",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 11,
+      "sourceQuote": "with a slow and solemn movement ... stalked to and fro among the waltzers",
+      "arabicBefore": "التي كانت تتبختر بحركة بطيئة مهيبة،",
+      "arabicAfter": "التي كانت تروح وتجيء بخطى بطيئة مهيبة،",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b61c-7389-b025-2068275227e5",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 11,
+      "sourceQuote": "he was seen to be convulsed, in the first moment with a strong shudder",
+      "arabicBefore": "رُئي أنه تشنّج لحظةً برعدة قوية،",
+      "arabicAfter": "شوهد في اللحظة الأولى ينتفض برعدة قوية،",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b7f6-7109-9e1b-8b1e1381f0f2",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 13,
+      "sourceQuote": "the music had become hushed at the waving of his hand",
+      "arabicBefore": "وسكنت الموسيقى بإشارة من يده.",
+      "arabicAfter": "وكانت الموسيقى قد سكنت بإشارة من يده.",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-b9e7-7619-b16b-e0af786cced0",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "from a certain nameless awe with which the mad assumptions of the mummer had inspired the whole party, there were found none",
+      "arabicBefore": "لكن من رهبة غامضة بثّتها فيهم ادعاءات المتنكر المجنونة لم يوجد من يمدّ",
+      "arabicAfter": "لكن جرأة المتنكر المجنونة بثّت في الجمع كله رهبة لا اسم لها، فلم يوجد من يمدّ",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-bbb0-70e2-a508-c8634a8a9128",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "ere a decided movement had been made to arrest him",
+      "arabicBefore": "قبل أن تُبذل حركة حاسمة لإيقافه.",
+      "arabicAfter": "قبل أن يتحرك أحد حركة حاسمة لإيقافه.",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-bd98-762c-9690-7e7aa2121c3e",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "within three or four feet",
+      "arabicBefore": "على ثلاثة أو أربعة أقدام",
+      "arabicAfter": "على ثلاث أو أربع أقدام",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-bf71-70b7-84fe-231cc7779006",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "the dagger dropped gleaming upon the sable carpet, upon which, instantly afterwards, fell prostrate in death the Prince Prospero",
+      "arabicBefore": "وسقط الخنجر ملمعًا على البساط الأسود، وبعد لحظة سقط عليه الأمير بروسبيرو ميتًا.",
+      "arabicAfter": "وسقط الخنجر لامعًا على البساط الأسود، وفي إثره مباشرةً خرّ الأمير بروسبيرو على البساط ميتًا.",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-c15f-7600-84a4-cb55d2352b8a",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "a throng of the revellers at once threw themselves into the black apartment",
+      "arabicBefore": "الجامحة وقذفوا بأنفسهم إلى الحجرة السوداء،",
+      "arabicAfter": "الجامحة وقذفوا بأنفسهم في الحال إلى الحجرة السوداء،",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-c358-7774-b039-2b89aab30149",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 14,
+      "sourceQuote": "whose tall figure stood erect and motionless",
+      "arabicBefore": "الذي كان قامته الطويلة منتصبة",
+      "arabicAfter": "الذي كانت قامته الطويلة منتصبة",
+      "category": "grammar",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-c536-775c-9d07-1df289d231e2",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 15,
+      "sourceQuote": "in the blood-bedewed halls of their revel",
+      "arabicBefore": "في القاعات المبلّلة بالدم من قاعات لهوهم،",
+      "arabicAfter": "في قاعات لهوهم المبلّلة بالدم،",
+      "category": "readability",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a344-c6fe-70df-9b54-51fbad491c4f",
+      "review": "01a2a342-b72d-7498-9e92-20fffc973257",
+      "paragraph": 15,
+      "sourceQuote": "the flames of the tripods expired",
+      "arabicBefore": "وخمدت لهبُ المجامر.",
+      "arabicAfter": "وخمد لهب المجامر.",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    }
+  ]
 }
