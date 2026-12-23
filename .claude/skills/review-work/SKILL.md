@@ -34,13 +34,17 @@ Read both sides in matching blocks of about 20 paragraphs, one block at a time, 
 The original is the authority. If the work was translated through English, expect errors that the English made; the relay is only a helper. For each paragraph ask:
 
 - **Complete:** is every sentence there, and nothing added? The aligner compares whole paragraphs, so a sentence missing inside one is yours to find.
-- **Meaning:** who speaks, negation, tense, numbers, pronouns, idioms and irony.
+- **Meaning:** who speaks, negation, tense, numbers, pronouns, idioms and irony. Judge each sentence in its context: who speaks, to whom, in what mood, and what came before.
 - **Names and terms:** the glossary form (`bun run qs glossary find <text> --work <slug>`). Add new ones with `qs glossary add`.
-- **Language:** simple Modern Standard Arabic, also in speech. No dialect, calques or garbled sentences.
+- **Language:** simple Modern Standard Arabic, also in speech. No dialect or garbled sentences, and no literal translation ("Natural Arabic" in `TASKS.md`).
 - **Bible quotations:** word for word from Van Dyck. A paraphrase stays in simple MSA.
 - **Text:** typos, doubled words, agreement, punctuation, nested quotation marks.
 
 Do not skim, sample or trust the checks in place of reading. If you cannot finish the chapter, use `--verdict failed` and say where you stopped.
+
+### Then read the Arabic alone
+
+After the comparison and its fixes (step 3), read the whole chapter once more with `qs chapter show` only, without the source, as an Arabic reader would. Mark every sentence that sounds translated: you can guess the words of the original behind it, or an Arabic author would not write it so. Then go back to the source, record it and rewrite it from its meaning in context. Keep every idea, every image and the author's tone, and add nothing. Leave what the author made strange or repeated on purpose.
 
 ## 3. Record and fix
 
@@ -51,7 +55,8 @@ bun run qs review finding <slug> <n> --paragraph N --category <c> --severity <s>
 ```
 
 - Categories: omission, addition, meaning, name, register, dialect, grammar, readability, bug.
-- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, dialect, garbled sentence, broken page. `minor`: awkward phrase, calque, punctuation.
+- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, literal translation, dialect, garbled sentence, broken page. `minor`: a phrase that is awkward but not literal, punctuation.
+- A literal translation is category `readability`, severity `major`. Name the source phrase it follows in `--source-quote` and a natural wording in `--reason`; without both it is a matter of taste, not a finding.
 - A missing passage of several paragraphs is a translation task: add it to `TASKS.md` and finish with `failed`.
 
 Fix the text in one file, then save it:

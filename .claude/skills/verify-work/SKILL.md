@@ -25,9 +25,11 @@ Until step 2 is finished, do not open the findings or the review's report. That 
 4. `bun run qs check <slug>`.
 5. `bun run qs verify start <slug> <n> --model <your model ID>`. It picks the sample and prints the Arabic with the numbers of the matching source paragraphs. If it refuses, say why and stop.
 
-## 2. Compare the sample
+## 2. Read the Arabic, then compare the sample
 
-For each paragraph of the sample, read the source with `bun run qs source show <slug> --from N --to N`, and enough around it to follow the sense. Compare word by word: completeness, meaning, speaker, tense, names (`bun run qs glossary find <text> --work <slug>`), simple MSA without dialect, grammar, quotation marks. The original is the authority, not an English relay.
+First read the whole chapter with `bun run qs chapter show <slug> <n>`, without the source, as an Arabic reader would. Note every sentence that sounds translated ("Natural Arabic" in `TASKS.md`), then compare each of those places with the source, also outside the sample.
+
+For each paragraph of the sample, read the source with `bun run qs source show <slug> --from N --to N`, and enough around it to follow the sense. Compare sentence by sentence, for the meaning in its context and not for matching words: completeness, meaning, speaker, tense, names (`bun run qs glossary find <text> --work <slug>`), simple MSA without dialect, natural and not literal Arabic, grammar, quotation marks. The original is the authority, not an English relay.
 
 Also judge what `start` printed about the alignment: that the source range holds the whole chapter, and that each decision made by hand hides no omission.
 
@@ -38,7 +40,8 @@ bun run qs verify finding <slug> <n> --paragraph N --category <c> --severity <s>
 ```
 
 - Categories: omission, addition, meaning, name, register, dialect, grammar, readability, bug.
-- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, dialect, garbled sentence, broken page. `minor`: awkward phrase, calque, punctuation. Do not lower a severity to let the chapter pass. A minor point does not stop the approval: record it and leave it open. It is fixed when the chapter is next reopened.
+- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, literal translation, dialect, garbled sentence, broken page. `minor`: a phrase that is awkward but not literal, punctuation. Do not lower a severity to let the chapter pass. A minor point does not stop the approval: record it and leave it open. It is fixed when the chapter is next reopened.
+- A literal translation is category `readability`, severity `major`. Name the source phrase it follows in `--source-quote` and a natural wording in `--reason`; without both it is a matter of taste, not a finding.
 
 Then `bun run qs verify sample <slug> <n> --paragraphs <the sample>`. It shows the earlier findings.
 
