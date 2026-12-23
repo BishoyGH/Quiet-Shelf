@@ -343,6 +343,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
+  - Progress (2026-12-23): `the-tell-tale-heart`, `the-cask-of-amontillado`, `the-masque-of-the-red-death` and `the-black-cat` are approved. The reviews took 5 to 13 minutes each and the verifications 1. They fixed 36 major and 130 minor findings; the old state of all four was "draft only". The verifiers left 7 minor points open. The reviews also found BUG.9.
 - [ ] **P6.5 Batch B02, Lovecraft: tales checked only by structure.** 12 works, about 69,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
@@ -518,3 +519,6 @@ Faults found outside a review session. Anyone can add one.
 - [x] **BUG.8 English heading over footnotes.** Under a chapter with footnotes, the heading is the English word "Footnotes", and the link back has an English label. Seen on `jekyll-and-hyde` chapter 2; it is the same in the other 16 chapters that have footnotes.
   - Needs: nothing
   - Done when: both are Arabic.
+- [ ] **BUG.9 Slanted words after a joined prefix.** Markdown does not read `_` as slanting when a letter stands right before it, so a form such as `و_كلمة_` or `لـ_كلمة_` shows its `_` marks on the page. A search on 2026-12-23 found about 95 places in 25 works, most in `the-dunwich-horror`, `the-haunter-of-the-dark`, `the-turn-of-the-screw`, `myths-of-greece-and-rome`, `dracula` and `at-the-mountains-of-madness`.
+  - Needs: nothing
+  - Done when: an automatic check fails on such a form, and each place is fixed (put the prefix inside the marks: `_وكلمة_`). The text can be fixed in each work's batch.

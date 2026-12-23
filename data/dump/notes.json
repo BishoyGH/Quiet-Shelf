@@ -147,6 +147,62 @@
     "text": "Verdict: passed. Model: claude-opus-5-6. Compared with the Russian original (Wikisource, Nauka vol. 5).\n\nSample: paragraphs 1, 2, 6, 9, 13, 14, 15, 16, 18, 20, compared word by word before the earlier findings were seen. The other paragraphs were also read against the source.\n\nAlignment: source paragraphs 10 to 32 hold the whole story. The two decisions made by hand are right: paragraph 1 is the site's author line, and source 25 (the grandfather's cry at the hare) is inside Arabic paragraph 16. Nothing is omitted.\n\nEarlier findings: the 7 major ones (paragraphs 4, 11, 14 and 16) are fixed in the text, and each fix agrees with the Russian. None was reopened.\n\nNew findings, all minor and left open for the next time the chapter is reopened:\n- Paragraph 16: \"долго нюхает табак\" is \"for a long time\", not \"slowly\" (ببطء).\n- Paragraph 18: \"скука\" is dreariness or lonely boredom, not quite \"misery\" (بؤسي).\n- Paragraph 21: \"выбежал на улицу\" is \"ran out\", not \"went out\" (خرج).\n\nThe first two follow the English relay. Names agree with the glossary, and no dialect was found.\n"
   },
   {
+    "id": "01a2a331-8fcf-7719-9a63-771ba834d1d4",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 19 Arabic paragraphs with paragraphs 904 to 921 of Project Gutenberg #2148 (The Works of Edgar Allan Poe, The Raven Edition, vol. 2). Nothing is missing. Paragraph 1 is the site's own author line.\n\nFindings: 27 (4 major, 23 minor), all fixed. Major: the wrong verb for opening the lantern (twice, paragraph 4), \"I fairly chuckled\" translated as \"I almost chuckled\" (paragraph 5), and \"I swore\" translated as taking an oath (paragraph 18). The minor ones are mostly calques (\"stone dead\", \"dead hour of the night\", \"light heart\") and imprecise words.\n\nMetadata: the edition and rights of the source were added. The source link opens the text used.\n\nPage: seen in full in the development site at 390 px and 1280 px, in the night theme only. No layout faults, no pictures, no reader note.\n\nDoubts for the verifier:\n- Paragraph 7: \"death watches\" is explained inside the text (the beetle's tapping, herald of death).\n- Paragraph 8: \"stalked with his black shadow before him\" is read as Death's shadow going ahead of Death.\n- Paragraph 4: \"Evil Eye\" is kept as his evil eye, without the capital's hint of the superstition.\n- Paragraph 18: the emphasis on \"very\" pale is given by the wording, not by italics.\n"
+  },
+  {
+    "id": "01a2a333-7ffd-73d8-8f9a-e2c90f32d045",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Sample: paragraphs 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, compared word by word with Gutenberg #2148 (source paragraphs 905 to 916). The rest of the chapter was also read against the source.\n\nAlignment: source paragraphs 904 to 921 hold the whole story. The one decision made by hand (the author's line) hides no omission.\n\nEarlier findings: the 4 major fixes (paragraphs 4 twice, 5 and 18) are correct and in the text. The same errors were not found elsewhere in the chapter.\n\nNew findings, both minor, in paragraph 4, left open until the chapter is next reopened:\n- \"the whole week\" lost its \"whole\": طوال الأسبوع الذي سبق قتله.\n- \"dark lantern\" as مصباحًا معتمًا is a calque; the lantern is one with a shutter.\n\nNo critical or major finding is open. Verdict: passed.\n"
+  },
+  {
+    "id": "01a2a339-d1b7-7636-8c24-8884990d9a47",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 90 Arabic paragraphs with paragraphs 527 to 615 of Project Gutenberg #2148 (The Raven Edition, vol. 2). No sentence is missing or added; the author's line is the only text without a partner.\n\nFindings: 29 (3 major, 26 minor), all fixed. The major ones: the thought that reassures the narrator (paragraph 78) was garbled; the reply he listens for (86) read as listening to the words themselves; \"My heart grew sick\" (90) had become nausea, which lost the irony. The minor ones: emphasis on the wrong words, gender agreement, calques, the wine names.\n\nMetadata: edition and rights added to the source. \"Medoc\" added to the glossary (الميدوك). The word «دي» is accepted as part of the wine name De Grâve.\n\nPage: seen in the dev server at 390 px and 1280 px, from the title to the last line. After the fixes, the page's text was checked for every changed phrase and the main changed parts were looked at again.\n\nDoubts for the verifier:\n- \"Nitre\" is نِطرون, as the note on the Poe tales has it. Strictly that is natron; saltpetre is ملح البارود. It was kept as the established term for the crust on the walls, and is not in the glossary.\n- Speech tags follow the speech («...» قال), as in the English. This is kept throughout.\n- The closing Latin (In pace requiescat) is given only in Arabic, while the family motto keeps its Latin with a gloss.\n- The pun on De Grâve / grave cannot be kept in Arabic.\n"
+  },
+  {
+    "id": "01a2a341-abf0-7619-9fa9-e732328dba33",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Verifier: claude-opus-5-6, a fresh session.\n\n- Sample: 18 of 90 paragraphs (2, 7, 9, 25, 30, 32, 38, 42, 46, 50, 53, 64, 67, 71, 79, 82, 83, 84) compared with Gutenberg #2148. No omission, addition or wrong meaning found.\n- Alignment: source paragraphs 527 to 615 hold the whole story (526 is the title, 616 begins the next tale). The one decision by hand, the author's line, is right.\n- Earlier findings: the three major ones (paragraphs 78, 86, 90) are fixed correctly. The same errors were not found elsewhere in the chapter.\n- Left open, minor: paragraph 82, «أليس الوقت يتأخر؟» is a calque; «ألم يتأخر الوقت؟» is more natural. Fix it when the chapter is next reopened.\n"
+  },
+  {
+    "id": "01a2a346-8cff-75d5-8236-476a3e6fb000",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 15 Arabic paragraphs with paragraphs 512 to 525 of Project Gutenberg #2148, line by line. Paragraph 1 is the author's line that this site adds. No paragraph is missing, and nothing of the chapter lies outside the range.\n\nMain problems, all fixed: 44 findings (14 major, 30 minor). Garbled or calqued phrases, wrong agreement, and some places where the meaning had moved. The edition and rights of the source were missing and are now recorded.\n\nDoubts for the verifier:\n- \"pest ban\" is لعنة الوباء; it could also be read as a proclamation.\n- \"grotesque\" is شاذّة مضحكة مخيفة معًا, three words for one.\n- \"Hernani\" is إرناني, and مسرحية is added so that the reader knows it is a play.\n- \"like a thief in the night\" is كلصّ في الليل, as in 1 Thessalonians 5:2 (Van Dyck). This was compared from memory, not with a printed text.\n- The prince is also called \"the duke\" in the original; the Arabic keeps الدوق.\n\nPage: seen whole in the dev server at 390 px and 1280 px, no fault found. Two phrases of paragraph 5 (the blue windows, the gaudy appearances) were reworded slightly after the server had loaded the text, so the page showed their previous wording. No illustrations, footnotes, verse or section breaks.\n"
+  },
+  {
+    "id": "01a2a347-dd5d-72d1-9b4c-a0a331301712",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Verified by claude-opus-5-6 in a fresh session.\n\n- Sample: paragraphs 1, 2, 4, 5, 6, 7, 11, 12, 13, 15, compared with source paragraphs 512 to 525. The other paragraphs were read against the source too.\n- Alignment: right. 511 is the title and 526 starts the next tale. The only decision by hand is the author's line, which is not in the source.\n- Earlier findings: all 14 major fixes are in the text and agree with the source. There were no critical ones. None was reopened.\n- New findings: two minor ones in paragraph 5, left open: the pronoun in «امتدادها» (should be «امتداده»), and «أبوابه المطوية» for \"folding doors\" (rather «القابلة للطي»).\n"
+  },
+  {
+    "id": "01a2a34f-1604-71f1-8e1d-1d5cce85162b",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 31 Arabic paragraphs with paragraphs 413 to 442 of Project Gutenberg #2148, line by line. Paragraph 1 is the author's line that this site adds. No paragraph or sentence is missing, and nothing of the chapter lies outside the range (412 is the title, 443 starts the next tale).\n\nMain problems, all fixed: 66 findings (15 major, 51 minor). Garbled or calqued phrases, wrong agreement, some places where the meaning had moved, and `_` marks shown on the page where a prefix was joined to a slanted word (BUG.9 in TASKS.md: other works have it too). Outside the chapter text: two mistakes in the blurb were corrected, and the edition and rights of the source, which were missing, are now recorded.\n\nDoubts for the verifier:\n- \"PERVERSENESS\" is العناد المنحرف, two words for one; the capitals are not shown.\n- \"barroques\" is taken as \"strange things\": غريبة أكثر منها رهيبة.\n- \"the red of the cellar\" in the source is a misprint for \"rest\": باقي القبو.\n- \"the wife of my bosom\" is زوجتي الحبيبة; the biblical colour is lost.\n- \"a dozen stout arms\" is kept as twelve arms.\n\nPage: seen whole in the dev server, at 390 px and 1280 px (at 1280 px the related works and footer under the text were not looked at). No fault left. No illustrations, footnotes, verse or section breaks.\n"
+  },
+  {
+    "id": "01a2a350-9342-7060-abd8-110769654364",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verifier: claude-opus-5-6, a fresh session that did not draft, change or review the chapter.\n\nSample: 10 of 31 paragraphs (1, 6, 7, 12, 14, 16, 18, 21, 22, 28), compared with Gutenberg #2148 before the earlier findings were opened. The source range 413 to 442 holds the whole story; the only hand decision (the author's line) hides no omission.\n\nOwn findings: 2 minor, left open for the next time the chapter is opened: the passive \"أُشعرَت\" in paragraph 7, and two relative clauses in a row in paragraph 22. No critical or major problem.\n\nFixes: all 15 major findings of the review were checked against the source and the present text. All are right; none was reopened. The emphasis bug (a letter attached to the opening mark) was searched for in the whole chapter and does not occur again.\n\nVerdict: passed.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

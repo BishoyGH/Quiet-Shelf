@@ -1046,5 +1046,13 @@
     "check": "leftovers",
     "value": "اثنتين اثنتين",
     "reason": "Correct Arabic for «two abreast»: the repeated number means «in pairs»."
+  },
+  {
+    "id": "01a2a337-850c-71e9-b3af-98ff42c43194",
+    "work": "the-cask-of-amontillado",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of the wine name De Grâve (دي غراف), not the colloquial word."
   }
 ]
