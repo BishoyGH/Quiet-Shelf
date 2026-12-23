@@ -18,6 +18,7 @@
   border-radius: 99rem 99rem 0 0;
 }
 .window .art {
+  view-transition-name: cover;
   height: 25.25rem;
   border-radius: 99rem 99rem 0 0;
 }
@@ -58,7 +59,14 @@
   font-weight: 500;
 }
 .tags a {
+  position: relative;
   background: var(--card);
+}
+/* A taller area to touch than the label shows */
+.tags a::after {
+  content: "";
+  position: absolute;
+  inset: -0.25rem 0;
 }
 .blurb {
   margin: 0 0 1.4rem;

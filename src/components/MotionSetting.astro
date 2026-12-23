@@ -1,0 +1,19 @@
+---
+// Movement: as the device asks, always, or never. Base.astro applies the saved choice before the first paint.
+---
+<div class="set-row">
+  <span class="set-label" id="lbl-motion">الحركة</span>
+  <div class="slide" style="--n:3" role="group" aria-labelledby="lbl-motion" aria-describedby="motion-help">
+    <button type="button" data-motion-pick="auto">تلقائي</button>
+    <button type="button" data-motion-pick="on">تشغيل</button>
+    <button type="button" data-motion-pick="off">إيقاف</button>
+  </div>
+  <p id="motion-help">النجوم والغيوم والانتقال بين الصفحات. «تلقائي» يتبع إعداد جهازك.</p>
+</div>
+<script>
+  import { motionPref, setMotion, type MotionPref } from '../data/theme';
+  const buttons = document.querySelectorAll<HTMLElement>('[data-motion-pick]');
+  const sync = () => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.motionPick === motionPref())));
+  buttons.forEach((b) => b.addEventListener('click', () => { setMotion(b.dataset.motionPick as MotionPref); sync(); }));
+  sync();
+</script>

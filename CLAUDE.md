@@ -79,13 +79,15 @@ Content schemas are in `src/content.config.ts` (`note` is an optional reader war
 
 ### Client side
 
-No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`, and `old.css` holds the pages not yet redesigned (P7.11 empties it). `home.css`, `library.css`, `work.css` and `reader.css` are imported by their pages, after `Base`, so that they win. The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
+No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.css`: colours only from the variables in `theme.css`. `home.css`, `library.css`, `work.css`, `reader.css` and `mine.css` are imported by their pages, after `Base`, so that they win. The day theme is saved as `green`. Motion must stop under `data-motion="off"`, which `Base.astro` sets from `qs-motion` or the device.
 
 The home page (`src/pages/index.astro`) holds lists chosen at build time, and its scripts pick from them by the reader's date. Quotations are copied from the translations into `src/data/quotes.ts`; one that no longer matches its text is left out.
 
 Behaviour is plain scripts in `src/components/`, and reader state lives only in `localStorage` under `qs-*` keys (settings, per-page scroll position `qs-pos:<url>`, `qs-last`). `/reading/`, `/bookmarks/` and `/settings/` are built from that state; reading pages also write `qs-seen` (url → last opened, for ordering). Shared progress logic is in `src/data/progress.ts`. Saved settings are applied by an inline script in `src/layouts/Base.astro` before first paint. Keep existing key names so readers' saved data survives.
 
 The scroll-position script is duplicated in `src/pages/stories/[slug].astro` and `src/pages/books/[book]/[chapter].astro`; change both together.
+
+Between a card and its work's page the cover moves by the browser's own page transition: `Base.astro` gives the pressed cover the name `cover`, which the work's page has in its styles.
 
 Do not add Astro's client router: it breaks the inline scripts (page transitions use native `@view-transition`).
 

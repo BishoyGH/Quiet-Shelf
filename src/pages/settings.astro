@@ -1,13 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import SettingsPanel from '../components/SettingsPanel.astro';
+import MotionSetting from '../components/MotionSetting.astro';
 import DownloadAll from '../components/DownloadAll.astro';
+import '../styles/mine.css';
 ---
 <Base title="الإعدادات" description="إعدادات القراءة: السمة والخط وحجمه">
-  <div class="page settings-page">
-    <h1>الإعدادات</h1>
-    <p class="meta">تُحفظ على هذا الجهاز وحده.</p>
-    <SettingsPanel />
-    <DownloadAll />
+  <h1>الإعدادات</h1>
+  <p class="lead">تُحفظ على هذا الجهاز وحده.</p>
+  <div class="settings">
+    <section class="box"><h2>القراءة</h2><SettingsPanel /></section>
+    <div>
+      <section class="box"><h2>المظهر</h2><MotionSetting /></section>
+      <DownloadAll />
+    </div>
   </div>
 </Base>

@@ -14,7 +14,7 @@
   <div class="sheet-head"><b>علاماتي في هذه الصفحة</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
   <button type="button" class="btn-line" id="mark-here">＋ علامة عند موضع القراءة</button>
   <ul id="marks-list" class="marks-list"></ul>
-  <p id="marks-empty" class="meta">لا علامات بعد. حدّد نصًّا لتظليله أو لحفظ علامة.</p>
+  <p id="marks-empty">لا علامات بعد. حدّد نصًّا لتظليله أو لحفظ علامة.</p>
 </dialog>
 <script is:inline>
 (function () {
@@ -100,7 +100,7 @@
     var items = page().cur.items; ul.textContent = ''; empty.hidden = items.length > 0;
     items.forEach(function (it) {
       var li = el('li'), a = el('a'), del = el('button', 'linkbtn', 'حذف');
-      a.href = '#m=' + it.p; a.append(el('small', 'meta', it.type === 'hl' ? 'تظليل' : 'علامة'), el('span', 'mk-t', it.type === 'hl' ? it.x : it.t));
+      a.href = '#m=' + it.p; a.append(el('small', '', it.type === 'hl' ? 'تظليل' : 'علامة'), el('span', 'mk-t', it.type === 'hl' ? it.x : it.t));
       a.addEventListener('click', function () { dlg.close(); });
       del.type = 'button'; del.setAttribute('aria-label', 'حذف'); del.addEventListener('click', function () {
         var p = page(); p.cur.items = p.cur.items.filter(function (i) { return i.id !== it.id; }); commit(p); draw(); list();

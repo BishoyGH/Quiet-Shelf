@@ -3,16 +3,16 @@
 // qs-offline ({ images, complete }) records that the reader opted in; changes are then offered, never
 // downloaded on their own, since the reader may be on mobile data.
 ---
-<section id="dl-all" class="savebook" aria-labelledby="dl-title" hidden>
+<section id="dl-all" class="box download" aria-labelledby="dl-title" hidden>
   <h2 id="dl-title">القراءة دون اتصال</h2>
-  <p class="meta">احفظ المكتبة كلها على هذا الجهاز لتقرأ أي عمل دون اتصال.</p>
-  <p><label class="check"><input type="checkbox" id="dl-images" /> مع الرسوم التوضيحية <span id="dl-images-size"></span></label></p>
-  <button type="button" id="dl-start" hidden></button>
-  <button type="button" id="dl-cancel" class="ghost" hidden>إيقاف</button>
-  <button type="button" id="dl-remove" class="ghost" hidden>إزالة كل المحفوظ</button>
+  <p>احفظ المكتبة كلها على هذا الجهاز لتقرأ أي عمل دون اتصال.</p>
+  <p><label class="check"><input type="checkbox" id="dl-images" /> مع الأغلفة والرسوم <span id="dl-images-size"></span></label></p>
+  <button type="button" id="dl-start" class="btn-gold" hidden></button>
+  <button type="button" id="dl-cancel" class="btn-line" hidden>إيقاف</button>
+  <button type="button" id="dl-remove" class="btn-line" hidden>إزالة كل المحفوظ</button>
   <progress id="dl-bar" max="1" value="0" hidden></progress>
-  <p id="dl-status" class="meta" role="status"></p>
-  <p id="dl-warn" class="meta" hidden></p>
+  <p id="dl-status" role="status"></p>
+  <p id="dl-warn" hidden></p>
 </section>
 <script>
   import { fetchManifest, plan, download, removeAll, savedInfo, type Manifest, type Item } from '../data/offline';
@@ -56,7 +56,7 @@
     start.hidden = !pending;
     const state = !saved.count || !optedIn() ? 'new' : optedIn()!.complete ? 'update' : 'resume';
     const verb = { new: 'تنزيل المكتبة', update: 'تحديث المحفوظ', resume: 'إكمال التنزيل' }[state];
-    start.textContent = `⬇ ${verb} (${size})`;
+    start.textContent = `${verb} (${size})`;
     const note = !pending ? `✓ المكتبة كلها محفوظة. ${have}`
       : state === 'update' ? `${items.length} من الصفحات والصور جديدة أو معدَّلة. ${have}`
       : state === 'resume' ? `بقي ${items.length} من الصفحات والصور. ${have}` : have;

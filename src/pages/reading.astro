@@ -1,46 +1,72 @@
 ---
-// Works the reader has started. Cards for every work are pre-rendered hidden; the script shows and orders them.
+// What the reader has started and finished, with totals. All of it is calculated on the device from the saved progress.
 import Base from '../layouts/Base.astro';
-import Cover from '../components/Cover.astro';
+import NightWindow from '../components/NightWindow.astro';
+import WorkCard from '../components/WorkCard.astro';
+import { COVERS } from '../data/covers';
 import { getWorks } from '../data/works';
-const works = await getWorks();
+import '../styles/mine.css';
+const works = (await getWorks()).map(({ slug, url, title, author, authors, minutes, color, chapters }) => ({ slug, url, title, author, authors, minutes, color, chapters }));
+const tall = COVERS[0];
 ---
 <Base title="قراءاتي" description="الأعمال التي تقرؤها وما أنهيتَه">
-  <div class="page">
-    <h1>قراءاتي</h1>
-    <p id="reading-empty" class="meta" hidden>لم تبدأ قراءة أي عمل بعد. <a href="/library/">تصفّح المكتبة</a></p>
-    <section id="now" hidden><h2>أقرأ الآن</h2><ul class="cards"></ul></section>
-    <section id="done" hidden><h2>أنهيتُها</h2><ul class="cards"></ul></section>
-    <ul hidden id="pool">
-      {works.map((w) => (
-        <li class="wcard" data-slug={w.slug} data-chapters={JSON.stringify(w.chapters)}>
-          <a class="cover" href={w.url} tabindex="-1" aria-hidden="true"><Cover slug={w.slug} color={w.color} /></a>
-          <div class="cbody">
-            <a class="ctitle" href={w.url}>{w.title}</a>
-            <div class="meta">{w.author}</div>
-            <div class="cprog"><i></i></div>
-            <div class="meta cstate"></div>
-          </div>
-        </li>
-      ))}
-    </ul>
+  <h1>قراءاتي</h1>
+  <div id="reading-empty" class="nothing" hidden>
+    <NightWindow />
+    <p>لم تبدأ قراءة أي عمل بعد.</p>
+    <a class="btn-gold" href="/">اختر قصة لهذا اليوم</a>
   </div>
+  <dl id="totals" class="totals" hidden>
+    <div><dt>أعمال أتممتَها</dt><dd id="t-done"></dd></div>
+    <div><dt id="t-time-label">ساعات القراءة</dt><dd id="t-time"></dd></div>
+    <div><dt>مؤلفون قرأتَ لهم</dt><dd id="t-authors"></dd></div>
+  </dl>
+  <section id="now" hidden>
+    <div class="rule" data-reveal><h2>أقرأ الآن</h2></div>
+    <ul class="cards4"></ul>
+  </section>
+  <section id="done" hidden>
+    <div class="rule" data-reveal><h2>أتممتُها</h2></div>
+    <ul class="wall"></ul>
+  </section>
+  <p id="reading-note" class="lead" hidden>تُحسب الأرقام على جهازك من مواضع قراءتك المحفوظة، ولا تُرسل إلى أي مكان.</p>
+  <template id="card"><WorkCard /></template>
+  <template id="book"><a class="book"><span class="art" aria-hidden="true"><img alt="" width={tall.width} height={tall.height} loading="lazy" decoding="async" /></span><b></b><small></small></a></template>
+  <script type="application/json" id="works-data" set:html={JSON.stringify(works).replace(/</g, '\\u003c')} />
 </Base>
 <script>
-  import { chapLabel } from '../data/labels';
+  import { type CardWork, cardOf } from '../data/card';
   import { startedWorks } from '../data/progress';
+  import { motionOn } from '../data/theme';
 
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('#pool > li'), (li) => ({ li, chapters: JSON.parse(li.dataset.chapters!) as string[] }));
-  const started = startedWorks(cards);
-  started.forEach(({ work: { li, chapters }, status, chaptersRead, share, next }) => {
-    const url = status === 'done' ? li.querySelector('a')!.getAttribute('href')! : next;
-    li.querySelectorAll('a').forEach((a) => (a.href = url));
-    li.querySelector<HTMLElement>('.cprog i')!.style.width = Math.round(share * 100) + '%';
-    li.querySelector('.cstate')!.textContent = status === 'done' ? '✓ أنهيتَه'
-      : chapters.length > 1 ? `قرأتَ ${chaptersRead} من ${chapLabel(chapters.length)}` : 'بدأتَ القراءة';
-    const section = document.getElementById(status === 'done' ? 'done' : 'now')!;
-    section.hidden = false;
-    section.querySelector('ul')!.append(li);
-  });
-  document.getElementById('reading-empty')!.hidden = started.length > 0;
+  type Work = CardWork & { authors: string[]; chapters: string[] };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const started = startedWorks(JSON.parse($('works-data').textContent!) as Work[]);
+  const reading = started.filter((w) => w.status === 'reading');
+  const done = started.filter((w) => w.status === 'done');
+
+  for (const id of ['totals', 'reading-note']) $(id).hidden = started.length === 0;
+  $('reading-empty').hidden = started.length > 0;
+  $('now').hidden = reading.length === 0;
+  $('done').hidden = done.length === 0;
+  $('now').querySelector('ul')!.append(...reading.map(({ work, next, share }) => cardOf($('card'), work, { href: next, share })));
+  $('done').querySelector('ul')!.append(...done.map(({ work }) => cardOf($('book'), work, { shape: 'tall' })));
+
+  /** Shows a total, counting up to it once. */
+  function show(id: string, total: number) {
+    const draw = (n: number) => { $(id).textContent = String(n); };
+    const from = performance.now();
+    const step = (now: number) => {
+      const t = Math.min(1, Math.max(0, now - from) / 900);
+      draw(t === 1 ? total : Math.round(total * (1 - (1 - t) ** 3)));
+      if (t < 1) requestAnimationFrame(step);
+    };
+    if (motionOn() && total > 1) requestAnimationFrame(step);
+    else draw(total);
+  }
+  const minutes = started.reduce((sum, { work, share }) => sum + work.minutes * share, 0);
+  if (minutes < 60) $('t-time-label').textContent = 'دقائق القراءة';
+  show('t-done', done.length);
+  show('t-time', minutes < 60 ? Math.round(minutes) : Math.round(minutes / 60));
+  show('t-authors', new Set(started.filter(({ share }) => share > 0).flatMap(({ work }) => work.authors)).size);
 </script>

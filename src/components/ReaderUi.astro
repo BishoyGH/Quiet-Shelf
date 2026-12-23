@@ -32,7 +32,16 @@ const { reader } = Astro.props;
     });
     if (!reader) {
       // Back/forward can restore the home or book page from memory with old progress on it.
-      addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
+      // The reload waits for the page transition, and gives way to a reader who is already doing something.
+      addEventListener('pageshow', function (e) {
+        if (!e.persisted) return;
+        var busy = false, reload = function () { if (!busy) location.reload(); };
+        ['click', 'input', 'pageswap'].forEach(function (t) { addEventListener(t, function () { busy = true; }, { once: true, capture: true }); });
+        if (!('onpagereveal' in window)) return reload();
+        addEventListener('pagereveal', function (r) {
+          if (r.viewTransition) r.viewTransition.finished.then(reload, reload); else reload();
+        }, { once: true });
+      });
       return;
     }
 
