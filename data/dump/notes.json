@@ -217,6 +217,13 @@
     "text": "Compared: all 25 paragraphs with paragraphs 8 to 32 of the source (Weird Tales, October 1923, Wikisource), sentence by sentence. Nothing is missing or added. The three decisions made by hand in the alignment (by-line, two scene breaks) are right: the source page has drop initials at both breaks.\n\nFindings: 8, all minor, all fixed (paragraphs 3, 7, 8, 17 twice, 18, 19, 25): loose or literal wording and small losses of meaning.\n\nGlossary: the entry \"scaly\" was changed to الحراشف / حرشفي, because the check could not match the inflected phrase المكسوّتين بالحراشف. The text there was right and was not changed.\n\nPage: seen in full in headless Chrome at 390 and 1280 px, dark green theme only. No layout fault and no grey code block. The story has no pictures and no reader note.\n\nDoubts for the verifier:\n- \"Philistine legend\" is الأسطورة الفلسطينية القديمة, the Van Dyck adjective; a reader could take it for the modern word.\n- \"the Fish-God\" is إله السمك; الإله السمكة is also possible.\n- The completeness warning (22 against 25) comes from the three heading lines of the source.\n"
   },
   {
+    "id": "01a2a361-0ca1-76bf-b8b1-5300cf493691",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Sample: paragraphs 1, 3, 5, 8, 10, 15, 17, 19, 23, 24, compared with the Weird Tales text (October 1923) before the earlier findings were opened. The rest of the chapter was read once against the source.\n\n- New finding: one, minor, left open. Paragraph 24: \"drag down\" is translated only as \"drag\" (لتجرّ); better لتجرّ إلى الأعماق.\n- The three major findings of the review (paragraphs 10, 17, 19) are fixed correctly. No similar error was found elsewhere.\n- Alignment: the source range 8 to 32 holds the whole chapter; what lies outside is page furniture and the magazine's notice of the next story. The count of 22 against 25 comes from the three title lines (8 to 10). Both scene breaks match the large initials that open new sections on the Wikisource page. The italics of \"that hand!\" are in the source.\n- \"Philistine legend\" is الفلسطينية القديمة: the Van Dyck Bible also uses this name for the Philistines, so it was not recorded as a finding.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

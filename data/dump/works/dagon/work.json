@@ -206,6 +206,40 @@
       "finishedAt": "2026-12-23T14:48:04.479Z",
       "sample": null,
       "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a360-46db-7611-acc8-f6ff2502ea18",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "a8dda325-2dfd-4b8e-8ef7-e7a439f7c30d",
+      "model": "claude-opus-5-6",
+      "sourceHash": "550f0966db800165188f704208188e6693b2ab85b9a83caa9706a2361a66db7a",
+      "textHashBefore": "280e4642fba2ceef9a9be124c84e7faf7c9a1ac5ef4594266d027b17779dc4eb",
+      "textHashAfter": "280e4642fba2ceef9a9be124c84e7faf7c9a1ac5ef4594266d027b17779dc4eb",
+      "coverage": 0.4,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 5,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:48:45.531Z",
+      "finishedAt": "2026-12-23T14:49:35.194Z",
+      "sample": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        15,
+        17,
+        19,
+        23,
+        24
+      ],
+      "sampleDoneAt": "2026-12-23T14:49:27.285Z"
     }
   ],
   "bibleQuotes": [],
@@ -605,6 +639,18 @@
       "severity": "minor",
       "status": "fixed",
       "reason": null
+    },
+    {
+      "id": "01a2a360-c18b-74fd-b6d0-23a77dc487c6",
+      "review": "01a2a360-46db-7611-acc8-f6ff2502ea18",
+      "paragraph": 24,
+      "sourceQuote": "to drag down in their reeking talons the remnants of puny, war-exhausted mankind",
+      "arabicBefore": "لتجرّ بمخالبها النتنة بقايا البشرية الضئيلة",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "The source has them drag mankind down, below the waves; the Arabic says only that they drag it. Better: لتجرّ إلى الأعماق بمخالبها النتنة."
     }
   ]
 }
