@@ -8,7 +8,15 @@ import { authorsOf, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, wor
 const WPM = 180; // quiet Arabic reading speed; only used for the length labels
 const words = (t: string) => (t.match(/\S+/g) || []).length;
 
-export async function getWorks() {
+let built: ReturnType<typeof readWorks> | undefined;
+/** The works with text. Counting their words is slow, so a build does it once; the dev server follows changes. */
+export function getWorks() {
+  if (!import.meta.env.PROD) return readWorks();
+  built ??= readWorks();
+  return built;
+}
+
+async function readWorks() {
   const books = await getBooks();
   const chapters = await getCollection('chapters');
   const stories = await getCollection('stories');
@@ -40,7 +48,7 @@ export async function getWorks() {
     };
   });
 }
-export type WorkData = Awaited<ReturnType<typeof getWorks>>[number];
+export type WorkData = Awaited<ReturnType<typeof readWorks>>[number];
 
 // Shelves that have at least two works with text, each with its works (oldest publication first).
 export async function getShelves() {

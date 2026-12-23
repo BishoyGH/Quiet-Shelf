@@ -1,45 +1,26 @@
 ---
-// End-of-chapter card: next chapter (primary), way back, and, at the end of a work,
-// two suggestions that share a genre or author. Suggestions skip works without text.
-import Cover from './Cover.astro';
-import { getCollection } from 'astro:content';
-import { getBooks } from '../data/catalogue';
-import { workUrl, authorsOf, isMultiChapter } from '../data/site';
-interface Props { workSlug: string; nextHref?: string; nextTitle?: string; backHref: string; backLabel: string; last: boolean }
-const { workSlug, nextHref, nextTitle, backHref, backLabel, last } = Astro.props;
-const books = await getBooks();
-let picks: typeof books = [];
-if (last) {
-  const chapters = await getCollection('chapters');
-  const stories = await getCollection('stories');
-  const hasText = (b: (typeof books)[number]) =>
-    isMultiChapter(b) ? chapters.some((c) => c.id.startsWith(b.slug + '/')) : stories.some((s) => s.id === b.slug);
-  const me = books.find((b) => b.slug === workSlug)!;
-  const score = (b: (typeof books)[number]) =>
-    authorsOf(b).filter((a) => authorsOf(me).includes(a)).length * 3 + b.genres.filter((g) => me.genres.includes(g)).length;
-  picks = books.filter((b) => b.slug !== workSlug && hasText(b)).map((b) => ({ b, s: score(b) }))
-    .filter((x) => x.s > 0).sort((x, y) => y.s - x.s).slice(0, 2).map((x) => x.b);
-}
+// The end of a chapter: the next chapter, or at the end of a work the way back and works like it.
+import Ornament from './Ornament.astro';
+import WorkCard from './WorkCard.astro';
+import { getWorks, similarTo } from '../data/works';
+interface Props { workSlug: string; next?: { href: string; title: string }; back: { href: string; label: string } }
+const { workSlug, next, back } = Astro.props;
+const works = next ? [] : await getWorks();
+const work = works.find((w) => w.slug === workSlug);
+const similar = work ? similarTo(work, works).slice(0, 2) : [];
 ---
-<section class="finish" id="finish" aria-label={last ? 'نهاية العمل' : 'نهاية الفصل'}>
-  <p class="orn" aria-hidden="true">· · ·</p>
-  <h2>{last ? 'انتهت القراءة' : 'انتهى الفصل'}</h2>
-  {nextHref
-    ? <p class="meta">التالي: {nextTitle}</p>
-    : <p class="meta">أحسنتَ، وصلتَ إلى النهاية.</p>}
-  <div class="btns">
-    {nextHref && <a class="btn primary" id="finish-next" href={nextHref}>تابع إلى الفصل التالي</a>}
-    <a class={nextHref ? 'btn' : 'btn primary'} href={backHref}>{backLabel}</a>
+<section class="finish" id="finish" aria-label={next ? 'نهاية الفصل' : 'نهاية العمل'}>
+  <Ornament />
+  <h2>{next ? 'انتهى الفصل' : 'انتهت القراءة'}</h2>
+  <p>{next ? `التالي: ${next.title}` : 'أحسنتَ، وصلتَ إلى النهاية.'}</p>
+  <div>
+    {next && <a class="btn-gold" id="next-link" rel="next" href={next.href}>الفصل التالي</a>}
+    <a class="btn-line" href={back.href}>{back.label}</a>
   </div>
-  {picks.length > 0 && (
-    <div class="suggest">
-      <h3>قد يعجبك أيضًا</h3>
-      <ul>{picks.map((b) => (
-        <li><a href={workUrl(b)}>
-          <span class="cover mini"><Cover slug={b.slug} color={b.color} /></span>
-          <span>{b.title}<small>{b.author}</small></span>
-        </a></li>
-      ))}</ul>
-    </div>
-  )}
 </section>
+{similar.length > 0 && (
+<section class="similar">
+  <h2>قد يعجبك أيضًا</h2>
+  <ul class="cards4">{similar.map((w) => <li><WorkCard work={w} /></li>)}</ul>
+</section>
+)}

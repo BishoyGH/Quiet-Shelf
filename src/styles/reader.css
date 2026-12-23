@@ -1,0 +1,326 @@
+/* The reading pages. Nothing here moves beside the text. */
+body:has(.reading) {
+  background: var(--page);
+}
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: max(0.4rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 0.5rem
+    max(1.25rem, env(safe-area-inset-left));
+  background: var(--page);
+  transition: transform 0.25s ease;
+}
+.top.hide:not(:has(:focus-visible)) {
+  transform: translateY(-100%);
+}
+.top > b {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font: 700 1.3rem / 1.7 var(--title);
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tool {
+  display: grid;
+  place-items: center;
+  min-width: 2.75rem;
+  height: 2.75rem;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: none;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.tool:hover {
+  background: color-mix(in srgb, var(--line) 60%, transparent);
+}
+.progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: var(--line);
+}
+.progress i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--gold);
+}
+
+.reading main {
+  max-width: 43.75rem;
+  margin: 0 auto;
+  padding: 2.4rem 1.6rem 1rem;
+}
+.reading > footer {
+  max-width: 43.75rem;
+  margin: 1rem auto 0;
+  padding: 1rem 1.6rem max(2rem, env(safe-area-inset-bottom));
+}
+.opening {
+  text-align: center;
+}
+.opening h1 {
+  font-size: clamp(2.25rem, 5.5vw, 3rem);
+  text-wrap: balance;
+}
+.opening p,
+.about p {
+  margin: 0;
+  color: var(--muted);
+}
+.opening > p:last-child {
+  font-size: 0.9rem;
+}
+.ornament {
+  display: block;
+  margin: 0.75rem auto 1rem;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.5;
+}
+/* The lines draw outwards from the diamond, once */
+[data-motion="on"] .ornament path:not(.gem) {
+  stroke-dasharray: 1;
+  animation: draw 1.1s var(--ease) backwards;
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+.note {
+  margin: 1.5rem 0 0;
+  padding: 0.75rem 1.1rem;
+  border-inline-start: 3px solid var(--gold);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: color-mix(in srgb, var(--line) 35%, transparent);
+}
+
+.prose {
+  margin: 2.5rem 0 0;
+  font-family: var(--read);
+  font-size: calc(var(--text) * var(--fs, 1));
+  line-height: var(--lh, 2.1);
+  overflow-wrap: break-word;
+}
+.prose p {
+  margin: 0 0 1.1em;
+  text-align: justify;
+}
+[data-align="start"] .prose p {
+  text-align: start;
+}
+.prose :is(h2, h3, h4) {
+  margin: 1.6em 0 0.6em;
+  font-size: 1.25em;
+  text-align: center;
+}
+.prose > :first-child {
+  margin-top: 0;
+}
+.prose figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+[data-theme="night"] .prose img {
+  filter: brightness(0.85);
+}
+.prose figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8em;
+  line-height: 1.8;
+}
+.prose table {
+  display: block;
+  margin: 1.2rem 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.85em;
+  line-height: 1.8;
+}
+.prose :is(th, td) {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--line);
+  text-align: right;
+  vertical-align: top;
+}
+
+.finish {
+  margin: 3rem 0;
+  text-align: center;
+}
+.finish h2,
+.similar h2 {
+  font-size: 1.7rem;
+}
+.finish p {
+  margin: 0.25rem 0 1.25rem;
+  color: var(--muted);
+}
+.finish div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+}
+.similar .cards4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0.75rem 0 2.5rem;
+}
+.about {
+  text-align: center;
+  font-size: 0.9rem;
+}
+.about p + p {
+  margin-top: 0.4rem;
+}
+
+/* The column beside the text, where there is room for it with the text still in the middle */
+.reading aside {
+  display: none;
+}
+@media (min-width: 82rem) {
+  .reading aside {
+    position: fixed;
+    top: 5.5rem;
+    bottom: 1.5rem;
+    inset-inline-start: max(1.5rem, calc(50vw - 43rem));
+    display: flex;
+    flex-direction: column;
+    width: 14rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  aside .art {
+    flex: none;
+    width: 7rem;
+    height: 9.5rem;
+    border-radius: 7rem 7rem 0.5rem 0.5rem;
+  }
+  aside p {
+    margin: 0.7rem 0;
+  }
+  aside p b {
+    color: var(--fg);
+  }
+  aside .bar {
+    display: block;
+  }
+  aside .toc-list {
+    min-height: 0;
+    padding-inline-end: 0.5rem;
+    overflow: auto;
+    border-top: 1px solid var(--line);
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+  .reading:has(#side-toc) #toc-btn {
+    display: none;
+  }
+}
+@media (max-width: 40rem) {
+  .top {
+    gap: 0;
+    padding-inline: max(0.5rem, env(safe-area-inset-right)) max(0.5rem, env(safe-area-inset-left));
+  }
+  .reading main {
+    padding: 1.6rem 1.35rem 1rem;
+  }
+}
+
+/* The settings leave the text in view, so that each change shows on it */
+#settings {
+  max-height: 62vh;
+}
+#settings::backdrop {
+  background: none;
+}
+#settings .set-preview {
+  display: none;
+}
+@media (min-width: 44rem) {
+  #settings {
+    width: 22rem;
+    max-height: calc(100vh - 6rem);
+    margin: 4.25rem auto auto 1.25rem;
+    border-radius: 1.35rem;
+    box-shadow: 0 20px 60px -12px #0008;
+  }
+}
+
+/* Bookmarks and highlights (Marks.astro) */
+mark.hl {
+  padding: 0 0.05em;
+  border-radius: 0.2em;
+  background: color-mix(in srgb, var(--gold) 40%, transparent);
+  color: inherit;
+  cursor: pointer;
+}
+p.bm {
+  margin-inline-start: -0.9rem;
+  padding-inline-start: 0.7rem;
+  border-inline-start: 3px solid var(--gold);
+}
+p.flash {
+  animation: flash 1.6s ease;
+}
+[data-motion="off"] p.flash {
+  background: color-mix(in srgb, var(--gold) 25%, transparent);
+}
+@keyframes flash {
+  from {
+    background: color-mix(in srgb, var(--gold) 40%, transparent);
+  }
+}
+.mark-bar {
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: var(--r-md);
+  background: var(--fg);
+  color: var(--bg);
+  box-shadow: var(--shadow);
+}
+.mark-bar button {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+.mark-bar button:hover {
+  background: color-mix(in srgb, currentColor 15%, transparent);
+}
+.mark-bar button:focus-visible {
+  outline-color: var(--bg);
+}
+@media (forced-colors: active) {
+  mark.hl {
+    outline: 1px solid Highlight;
+    background: transparent;
+  }
+  p.bm {
+    border-inline-start: 3px solid Highlight;
+  }
+}

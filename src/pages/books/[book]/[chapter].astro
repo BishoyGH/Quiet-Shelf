@@ -4,9 +4,11 @@ import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
 import { site, isMultiChapter } from '../../../data/site';
 import Finish from '../../../components/Finish.astro';
+import Ornament from '../../../components/Ornament.astro';
 import ReaderSide from '../../../components/ReaderSide.astro';
 import { readingLabel, readingMinutes } from '../../../data/readingTime';
 import { errorReportUrl } from '../../../data/errorLink';
+import '../../../styles/reader.css';
 export async function getStaticPaths() {
   const all = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
   return all.map((entry) => {
@@ -22,22 +24,23 @@ const books = await getBooks();
 const b = books.find((x) => isMultiChapter(x) && x.slug === book)!;
 const { Content } = await render(entry);
 const url = `/books/${book}/${chapter}/`;
+const back = { href: `/books/${book}/`, label: 'صفحة الكتاب' };
 ---
-<Base title={`${entry.data.title} — ${b.title}`} reader toc={toc} tocTitle={b.title} current={url}>
-  <ReaderSide slot="aside" slug={book!} minutes={readingMinutes(entry.body)} toc={toc} current={url} backHref={`/books/${book}/`} backLabel="صفحة الكتاب" reportHref={errorReportUrl(b.title, chapter!, entry.data.title)} />
-  <p class="meta"><a href={`/books/${book}/`}>{b.title}</a> · {b.author}</p>
-  <h1>{entry.data.title}</h1>
-  <p class="labels"><span class="label">{site.aiLabel}</span> <span class="label time">{readingLabel(entry.body)}</span></p>
+<Base title={`${entry.data.title} — ${b.title}`} description={b.blurb} reader toc={toc} back={back} heading={b.title} current={url}>
+  <ReaderSide slot="aside" slug={book!} minutes={readingMinutes(entry.body)} toc={toc} current={url} back={back} />
+  <header class="opening">
+    <p><a href={back.href}>{b.title}</a>، {b.author}</p>
+    <h1>{entry.data.title}</h1>
+    <Ornament />
+    <p>{readingLabel(entry.body)} · {site.aiLabel}</p>
+  </header>
   {entry.data.note && <p class="note">ملاحظة للقارئ: {entry.data.note}</p>}
   <article class="prose" id="chapter"><Content /></article>
-  <Finish workSlug={book!} nextHref={next && `/books/${next.id}/`} nextTitle={next?.data.title} backHref={`/books/${book}/`} backLabel="العودة إلى صفحة الكتاب" last={!next} />
-  <nav class="pager" aria-label="التنقل بين الفصول">
-    {prev ? <a id="prev-link" rel="prev" href={`/books/${prev.id}/`}><small>→ السابق</small><span>{prev.data.title}</span></a> : <span />}
-    {next
-      ? <a id="next-link" rel="next" href={`/books/${next.id}/`}><small>التالي ←</small><span>{next.data.title}</span></a>
-      : <a href={`/books/${book}/`}><small>انتهى الكتاب</small><span>العودة إلى صفحة الكتاب</span></a>}
-  </nav>
-  <p class="meta"><a href={errorReportUrl(b.title, chapter!, entry.data.title)}>أبلِغ عن خطأ في هذا الفصل</a></p>
+  <Finish workSlug={book!} next={next && { href: `/books/${next.id}/`, title: next.data.title }} back={back} />
+  <div class="about">
+    {prev && <p><a id="prev-link" rel="prev" href={`/books/${prev.id}/`}>الفصل السابق: {prev.data.title}</a></p>}
+    <p><a href={errorReportUrl(b.title, chapter!, entry.data.title)}>أبلِغ عن خطأ في هذا الفصل</a></p>
+  </div>
   <script is:inline define:vars={{ url, title: `${b.title} — ${entry.data.title}` }}>
     (function () {
       var key = 'qs-pos:' + url;

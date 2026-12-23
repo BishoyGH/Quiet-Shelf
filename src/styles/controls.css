@@ -1,0 +1,175 @@
+/* Sheets, the settings controls and the lists of chapters and marks: used by the reader, the library and the settings. */
+dialog {
+  padding: 0;
+  border: 0;
+  background: var(--card);
+  color: var(--fg);
+}
+dialog::backdrop {
+  background: #0007;
+}
+.sheet {
+  width: min(100%, 40rem);
+  max-width: 100%;
+  max-height: 92vh;
+  margin: auto auto 0;
+  padding: 1rem 1.25rem max(1.25rem, env(safe-area-inset-bottom));
+  overflow: auto;
+  border-radius: 1.35rem 1.35rem 0 0;
+  box-shadow: 0 -8px 30px #0003;
+}
+.drawer {
+  inset-block: 0;
+  inset-inline: 0 auto;
+  width: min(86vw, 23rem);
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: max(1rem, env(safe-area-inset-top)) max(1.1rem, env(safe-area-inset-right)) 1rem 1.1rem;
+  overflow: auto;
+}
+.sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.sheet-head b {
+  font: 700 1.5rem / 1.6 var(--title);
+}
+.close {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+[data-motion="on"] .sheet[open] {
+  animation: rise 0.3s var(--ease);
+}
+
+.set-row {
+  margin: 1rem 0;
+}
+.set-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+.set-label output {
+  color: var(--muted);
+  font-weight: 500;
+}
+.set-row .slide {
+  background: var(--bg);
+}
+.set-row .slide button {
+  padding-inline: 0.25rem;
+}
+.f-amiri {
+  font-family: "Amiri", serif;
+}
+.f-sch {
+  font-family: "Scheherazade New", serif;
+}
+.f-naskh {
+  font-family: "Noto Naskh Arabic", serif;
+}
+input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 2.75rem;
+  margin: 0;
+  accent-color: var(--acc);
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 2.75rem;
+}
+.check input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--acc);
+}
+.set-preview {
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--r-md);
+  background: var(--page);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-family: var(--read);
+}
+.set-preview p {
+  margin: 0;
+  font-size: calc(var(--text) * var(--fs, 1));
+  line-height: var(--lh, 2.1);
+  text-align: justify;
+}
+[data-align="start"] .set-preview p {
+  text-align: start;
+}
+
+.toc-list,
+.marks-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc-list li,
+.marks-list li {
+  border-bottom: 1px solid var(--line);
+}
+.toc-list a {
+  display: block;
+  padding: 0.6rem 0.25rem;
+  text-decoration: none;
+}
+.toc-list a:hover {
+  text-decoration: underline;
+}
+.toc-list .read a::after {
+  content: " ✓";
+  color: var(--gold-text);
+}
+.toc-list .cur a {
+  color: var(--gold-text);
+  font-weight: 600;
+}
+.marks-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.marks-list a {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0;
+  text-decoration: none;
+}
+.marks-list small {
+  display: block;
+  color: var(--muted);
+}
+.mk-t {
+  display: -webkit-box;
+  overflow: hidden;
+  font: 400 1.2rem / 1.9 var(--read);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.linkbtn {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 0;
+  background: none;
+  color: var(--gold-text);
+  font-weight: 600;
+  cursor: pointer;
+}

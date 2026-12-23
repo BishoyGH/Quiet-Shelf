@@ -52,11 +52,17 @@
   --ui: "QS Brackets", "Plex Latin", "Plex Arabic", system-ui, sans-serif;
   --title: "Aref Ruqaa", "QS Brackets", "Amiri", serif;
   --read: "QS Brackets", "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+  --text: 1.3rem; /* the text of a work, before the reader's own size */
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --r-sm: 0.6rem;
   --r-md: 0.9rem;
   --r-lg: 1.35rem;
   --t: 0.2s;
+}
+@media (min-width: 56rem) {
+  :root {
+    --text: 1.5rem;
+  }
 }
 html[data-font="scheherazade"] {
   --read: "QS Brackets", "Scheherazade New", "Amiri", serif;

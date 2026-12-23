@@ -2,20 +2,20 @@
 // Reading settings controls, used by the reader's bottom sheet and by /settings/ (one per page: ids).
 // Settings are saved in localStorage (qs-theme, qs-font, qs-fs, qs-lh, qs-align, qs-wake) and
 // applied before paint by the inline script in Base.astro.
-import { THEME_COLORS, THEME_LABELS, type Theme } from '../data/theme';
+import { THEME_LABELS } from '../data/theme';
+const THEMES = { auto: 'تلقائي', ...THEME_LABELS };
 ---
 <div class="set-preview" aria-hidden="true">
   <p>في المساء الهادئ، جلس القارئ قرب النافذة، وفتح كتابًا قديمًا، ونسي أن الوقت يمضي حتى بدأت الأضواء تضيء في الشارع.</p>
 </div>
 
 <div class="set-row"><span class="set-label" id="lbl-theme">السمة</span>
-  <div class="swatches" role="group" aria-labelledby="lbl-theme">
-    <button type="button" class="sw sw-auto" data-theme-pick="auto" aria-label="تلقائي (يتبع النظام)" style="background:linear-gradient(105deg,#edf3ef 50%,#05261f 50%)"></button>
-    {Object.entries(THEME_LABELS).map(([theme, label]) => <button type="button" class="sw" data-theme-pick={theme} aria-label={label} style={`background:${THEME_COLORS[theme as Theme]}`}></button>)}
+  <div class="slide" style="--n:4" role="group" aria-labelledby="lbl-theme">
+    {Object.entries(THEMES).map(([theme, label]) => <button type="button" data-theme-pick={theme}>{label}</button>)}
   </div></div>
 
 <div class="set-row"><span class="set-label" id="lbl-font">الخط</span>
-  <div class="seg" role="group" aria-labelledby="lbl-font">
+  <div class="slide" style="--n:3" role="group" aria-labelledby="lbl-font">
     <button type="button" data-font-pick="amiri" class="f-amiri">أميري</button>
     <button type="button" data-font-pick="scheherazade" class="f-sch">شهرزاد</button>
     <button type="button" data-font-pick="naskh" class="f-naskh">نسخ</button>
@@ -28,7 +28,7 @@ import { THEME_COLORS, THEME_LABELS, type Theme } from '../data/theme';
   <input type="range" id="set-lh" min="1.7" max="2.6" step="0.1" /></div>
 
 <div class="set-row"><span class="set-label" id="lbl-align">المحاذاة</span>
-  <div class="seg" role="group" aria-labelledby="lbl-align">
+  <div class="slide" style="--n:2" role="group" aria-labelledby="lbl-align">
     <button type="button" data-align-pick="justify">ضبط</button>
     <button type="button" data-align-pick="start">بداية السطر</button>
   </div></div>
@@ -50,7 +50,7 @@ import { THEME_COLORS, THEME_LABELS, type Theme } from '../data/theme';
     document.querySelectorAll<HTMLElement>('[data-align-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.alignPick === (d.dataset.align || 'justify'))));
     fs.value = String(parseFloat(get('qs-fs') || '1'));
     lh.value = String(parseFloat(get('qs-lh') || '2.1'));
-    (document.getElementById('out-fs') as HTMLElement).textContent = fs.value;
+    (document.getElementById('out-fs') as HTMLElement).textContent = `${Math.round(Number(fs.value) * 100)}%`;
     (document.getElementById('out-lh') as HTMLElement).textContent = lh.value;
     wake.checked = get('qs-wake') === '1';
   }

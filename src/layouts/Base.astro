@@ -15,7 +15,8 @@ interface Props {
   description?: string;
   reader?: boolean;      // chapter/story page: progress line, auto-hiding bar, read state, key navigation
   toc?: TocItem[];       // chapters of the current book (enables the chapter drawer)
-  tocTitle?: string;
+  heading?: string;     // the work's title, in the reader's top bar
+  back?: { href: string; label: string }; // where the reader's top bar leads back to
   current?: string;      // href of the current chapter
 }
 const NAV = [
@@ -33,7 +34,7 @@ const path = Astro.url.pathname;
 // Shelves and book pages belong to the library.
 const area = /^\/(shelves|books)\//.test(path) ? '/library/' : path;
 const here = (href: string) => (path === href ? 'page' : href !== '/' && area.startsWith(href) ? 'true' : undefined);
-const { title, description = site.tagline, reader = false, toc, tocTitle = '', current = '' } = Astro.props;
+const { title, description = site.tagline, reader = false, toc, heading = '', back = { href: '/library/', label: 'المكتبة' }, current = '' } = Astro.props;
 ---
 <!doctype html>
 <html lang="ar" dir="rtl" data-theme="green">
@@ -85,17 +86,19 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
   <body>
     <a class="skip" href="#main">انتقل إلى المحتوى</a>
     {reader ? (
-    <div class="wrap">
-      <header class="top" id="top" data-reader="1">
-        <Logo size={30} />
-        <div class="top-actions">
-          {toc && toc.length > 0 && <button type="button" id="toc-btn" aria-haspopup="dialog" aria-controls="toc">☰ الفصول</button>}
-          <button type="button" id="marks-btn" aria-haspopup="dialog" aria-controls="marks" aria-label="علاماتي">علاماتي</button>
-          <button type="button" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">Aa</button>
-        </div>
+    <div class="reading">
+      <header class="top" id="top">
+        <a class="tool wide" href={back.href}>→ {back.label}</a>
+        <b>{heading}</b>
+        {toc && toc.length > 0 && <button type="button" class="tool" id="toc-btn" aria-haspopup="dialog" aria-controls="toc" aria-label="الفصول"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" /></svg></button>}
+        <button type="button" class="tool" id="marks-btn" aria-haspopup="dialog" aria-controls="marks" aria-label="علاماتي"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={MORE[0].icon} /></svg></button>
+        <button type="button" class="tool" id="aa-btn" aria-haspopup="dialog" aria-controls="settings" aria-label="إعدادات القراءة">أأ</button>
         <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
       </header>
-      <main id="main" class="reader-main"><slot />{Astro.slots.has('aside') && <aside class="reader-side" aria-label="عن هذا العمل"><slot name="aside" /></aside>}</main>
+      <main id="main">
+        <slot />
+        <aside aria-label="عن هذا العمل"><slot name="aside" /></aside>
+      </main>
       <Footer />
     </div>
     ) : (
@@ -125,7 +128,7 @@ const { title, description = site.tagline, reader = false, toc, tocTitle = '', c
     {reader && <SettingsSheet />}
     {toc && toc.length > 0 && (
       <dialog id="toc" class="drawer" aria-label="فصول الكتاب">
-        <div class="sheet-head"><b>{tocTitle}</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
+        <div class="sheet-head"><b>{heading}</b><button type="button" class="close" data-close aria-label="إغلاق">×</button></div>
         <ol class="toc-list">
           {toc.map((t) => (
             <li data-url={t.href} class={t.href === current ? 'cur' : undefined}>
