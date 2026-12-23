@@ -161,6 +161,13 @@
     "text": "Sample: paragraphs 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, compared word by word with Gutenberg #2148 (source paragraphs 905 to 916). The rest of the chapter was also read against the source.\n\nAlignment: source paragraphs 904 to 921 hold the whole story. The one decision made by hand (the author's line) hides no omission.\n\nEarlier findings: the 4 major fixes (paragraphs 4 twice, 5 and 18) are correct and in the text. The same errors were not found elsewhere in the chapter.\n\nNew findings, both minor, in paragraph 4, left open until the chapter is next reopened:\n- \"the whole week\" lost its \"whole\": طوال الأسبوع الذي سبق قتله.\n- \"dark lantern\" as مصباحًا معتمًا is a calque; the lantern is one with a shutter.\n\nNo critical or major finding is open. Verdict: passed.\n"
   },
   {
+    "id": "01a2a339-d1b7-7636-8c24-8884990d9a47",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 90 Arabic paragraphs with paragraphs 527 to 615 of Project Gutenberg #2148 (The Raven Edition, vol. 2). No sentence is missing or added; the author's line is the only text without a partner.\n\nFindings: 29 (3 major, 26 minor), all fixed. The major ones: the thought that reassures the narrator (paragraph 78) was garbled; the reply he listens for (86) read as listening to the words themselves; \"My heart grew sick\" (90) had become nausea, which lost the irony. The minor ones: emphasis on the wrong words, gender agreement, calques, the wine names.\n\nMetadata: edition and rights added to the source. \"Medoc\" added to the glossary (الميدوك). The word «دي» is accepted as part of the wine name De Grâve.\n\nPage: seen in the dev server at 390 px and 1280 px, from the title to the last line. After the fixes, the page's text was checked for every changed phrase and the main changed parts were looked at again.\n\nDoubts for the verifier:\n- \"Nitre\" is نِطرون, as the note on the Poe tales has it. Strictly that is natron; saltpetre is ملح البارود. It was kept as the established term for the crust on the walls, and is not in the glossary.\n- Speech tags follow the speech («...» قال), as in the English. This is kept throughout.\n- The closing Latin (In pace requiescat) is given only in Arabic, while the family motto keeps its Latin with a gloss.\n- The pun on De Grâve / grave cannot be kept in Arabic.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
