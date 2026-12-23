@@ -173,6 +173,40 @@
       "finishedAt": "2026-12-23T14:55:15.189Z",
       "sample": null,
       "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "ca38ce5b-2bea-4d95-a6ea-55cec52df3de",
+      "model": "claude-opus-5-6",
+      "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
+      "textHashBefore": "abdc03bc17b1dc5ba736d26ea7a48fc4bf487862eae764498b960f5f6ddbba8a",
+      "textHashAfter": "abdc03bc17b1dc5ba736d26ea7a48fc4bf487862eae764498b960f5f6ddbba8a",
+      "coverage": 0.2702702702702703,
+      "scores": {
+        "accuracy": 4,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:56:14.688Z",
+      "finishedAt": "2026-12-23T14:56:52.762Z",
+      "sample": [
+        1,
+        4,
+        6,
+        10,
+        16,
+        22,
+        24,
+        28,
+        30,
+        37
+      ],
+      "sampleDoneAt": "2026-12-23T14:56:41.300Z"
     }
   ],
   "bibleQuotes": [],
@@ -452,6 +486,42 @@
       "severity": "minor",
       "status": "fixed",
       "reason": null
+    },
+    {
+      "id": "01a2a367-7ec0-747b-9d16-a99f0f251fe8",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 4,
+      "sourceQuote": "Warren would never tell me just what was in that book.",
+      "arabicBefore": "ولم يقل لي وارين قط ما في ذلك الكتاب بالضبط.",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "'Would never tell' is a repeated refusal; the Arabic only says that he never told. Something like: وكان وارين يأبى دائمًا أن يخبرني."
+    },
+    {
+      "id": "01a2a367-8241-7175-9e6b-66cf118382bd",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 6,
+      "sourceQuote": "the manifold signs of immemorial years",
+      "arabicBefore": "من كثرة علامات السنين التي لا يحدّها ذكر",
+      "arabicAfter": null,
+      "category": "readability",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Awkward calque: immemorial means older than memory reaches, and 'years that no mention limits' is hard to follow in Arabic."
+    },
+    {
+      "id": "01a2a367-85dd-740f-9803-89d8ea1c5f13",
+      "review": "01a2a367-2160-743f-b8ee-8a366af3e3b8",
+      "paragraph": 8,
+      "sourceQuote": "in his mellow tenor voice",
+      "arabicBefore": "بصوته العذب الرنّان",
+      "arabicAfter": null,
+      "category": "meaning",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Outside the sample. The pitch of the voice (tenor, high) is lost; it contrasts with the deep voice at the end."
     }
   ]
 }
