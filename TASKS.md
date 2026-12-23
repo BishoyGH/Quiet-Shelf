@@ -511,9 +511,10 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.6 English text labelled as the original.** For a work translated through English, the source line on its page says «النص الأصلي» but links to the English relay (`src/loaders/sqlite.ts`, `src/components/SourceLink.astro`). Seen on `vanka`.
   - Needs: nothing
   - Done when: such a page links to the original under that label, and names the English version separately if it is still shown.
-- [ ] **BUG.7 Gaps inside slanted words.** On a narrow page, a slanted (`_..._`) line that is justified shows gaps between joined letters. Seen at 390 px in Chrome on the first line of `vanka`; the upright text beside it is right.
+- [x] **BUG.7 Gaps inside slanted words.** On a narrow page, a slanted (`_..._`) line that is justified shows gaps between joined letters. Seen at 390 px in Chrome on the first line of `vanka`; the upright text beside it is right.
   - Needs: nothing
   - Done when: slanted Arabic keeps its letters joined at every width (`src/styles/reader.css`).
-- [ ] **BUG.8 English heading over footnotes.** Under a chapter with footnotes, the heading is the English word "Footnotes", and the link back has an English label. Seen on `jekyll-and-hyde` chapter 2; it is the same in the other 16 chapters that have footnotes.
+  - Result (2026-12-23): the slant was not the cause. On a justified line, Chrome puts some of the space inside words where Amiri kerns across a word space, in upright text too and at every width. Justified text now has no kerning.
+- [x] **BUG.8 English heading over footnotes.** Under a chapter with footnotes, the heading is the English word "Footnotes", and the link back has an English label. Seen on `jekyll-and-hyde` chapter 2; it is the same in the other 16 chapters that have footnotes.
   - Needs: nothing
   - Done when: both are Arabic.
