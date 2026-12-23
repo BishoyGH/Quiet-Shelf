@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P5.4** Project skills for review and verification. The pilot (P6.2) waits for them.
+1. **P6.2** Pilot. Its first work also finishes P5.4.
 2. **P5.5** Publishing gate, or **P5.6** Audit records.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -40,7 +40,7 @@ These have no unfinished dependencies, in suggested order:
 
 ## P0 Owner decisions
 
-These need the project owner. They block only the tasks that name them.
+These need the project owner. They block only the tasks that name them. Claude researches a decision while planning and recommends an answer, the owner and Claude decide together, and then it is recorded and merged like any other task ("Unattended workflow" in `CLAUDE.md`).
 
 - [ ] **P0.1 Egypt, Article 183.** Confirm whether the licence applies to this project.
   - Needs: nothing
@@ -186,7 +186,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 |---|---|
 | Pre-commit | Formatting, lint, and the dump matches the database |
 | CI on every pull request | Types, tests, migrations, dump/restore round trip, content checks on changed works, site build, internal links, file limits |
-| Merge to `main` | CI is green. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
+| Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
 | Production build | Approved chapters only |
 | Weekly | The audit above |
 
@@ -313,6 +313,11 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [ ] **P5.6 Audit records.** `qs audit` only picks works. Record an audit like a verification (the `audit` stage exists in `reviews`), and when it finds a critical or major problem, reopen every work of the same batch.
   - Needs: P5.3
   - Done when: tests show that a failed audit takes the approval from the work and from its whole batch.
+
+- [x] **P5.7 Unattended workflow.** After the plan is approved, Claude works up to the merge without a prompt, and starts the review and verification sessions itself.
+  - Needs: P5.2
+  - Done when: the rules are in `CLAUDE.md`, a session started by a script has its own ID and can run the skills, and a hook sends Claude back when it stops with unfinished work.
+  - Result (2026-12-23): `bun run session review|verify <slug> <n>` (`scripts/session.ts`) starts `claude -p` in auto mode and then reads the state of the chapter from the database. The hook is `scripts/stop-hook.ts`, set in `.claude/settings.json`. The permission to merge and to start sessions is in the owner's own Claude Code settings (`autoMode.allow`), because project files cannot give it.
 
 ## P6 Catalogue revision
 

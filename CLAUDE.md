@@ -4,6 +4,30 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Quiet Shelf (الرف الهادئ): free Arabic translations of public-domain works, made with Claude. An Astro static site (RTL, installable PWA) for Cloudflare Workers static assets. Not deployed yet. All planned work is in `TASKS.md`: pick tasks there, tick them in the same pull request, and do not start a second plan or checklist elsewhere.
 
+## Unattended workflow
+
+The user gives a task, and approving its plan is the only checkpoint. After that, work through to the merge without asking to continue, commit, open the pull request or merge. A small task given without a plan goes the same way. Do the tasks the user named, then stop and report.
+
+1. **Plan.** Research first, and ask every question here. An owner decision (P0 in `TASKS.md`) works the same way: find the facts, show the sources, what is uncertain and a recommendation, and decide with the user. The verdict goes in the plan; after approval, record it where the task says. If a task depends on an open P0 decision, settle that in the same plan.
+2. **Work** on a new branch from an up-to-date `main`, one pull request per task. For a small open choice, take the sensible option and note it in the pull request.
+3. **Check:** `bun run check`, `bun run build`, `bun run check:links`. Fix and repeat until they pass.
+4. **Review.** Code: the `code-review` skill, then fix the real problems. Text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or the database and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
+5. **Commit, push and open the pull request.** Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
+6. **Wait for every check** (`gh pr checks <n> --watch`), including the Cloudflare build. If one fails, fix it and push again.
+7. **Merge** with `gh pr merge <n> --merge --match-head-commit <sha>` when all checks are green and the checklist is complete. Then update local `main`, and run `bun run db:reset` if the dump changed.
+
+Leave the pull request open, with the reason in it, only if:
+
+- something only the user can do is needed: a payment, a password or key, an account step
+- a major decision appears that the plan did not settle, and a wrong guess would be hard to undo
+- the work needs a deployment that the plan did not include
+- the same check still fails after 3 real attempts
+- a chapter failed verification 3 times, or its source has changed
+
+Then commit everything, switch back to `main`, run `bun run db:reset` (the database still holds the unmerged work), go on with the other named tasks, and report it at the end. Never use `--admin`, skip hooks, weaken a check, force-push `main`, or tick something that was not done.
+
+A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch holds unfinished work. A session started by `bun run session` does only its stage: it commits, and does not push, open a pull request or merge.
+
 ## Commands
 
 Bun is the runtime and package manager (version in `packageManager`). Install with `bun install`.
@@ -29,7 +53,7 @@ The database is the source of truth: the site is built from it (`src/loaders/sql
 - `bun run qs work add|set|show`, `qs chapter get|put`, `qs glossary find|add|set`, `qs note list|add`: edit it (`bun run qs` lists the options). Pass chapter text with `--file <utf-8 file>`: Windows PowerShell 5.1 pipes Arabic as question marks, which `qs` refuses
 - `bun run qs source fetch <slug> [--role relay]`: download a work's source into git-ignored `data/sources/` and record its hash; a source that changed since is reported, and kept out until `--accept`. `qs source record <slug>` does the same for a text saved there by hand (a PDF). `qs source show <slug>` and `qs chapter show <slug> <n>` print the numbered paragraphs (`--from`, `--to`). `bun run qs align <slug> <n> [--from N --to N] [--save]`: match a chapter's paragraphs with the source's by length and list the gaps (a multi-chapter work needs `--from`/`--to`; a Wikisource contents page gives only the contents). After an edit, an aligned chapter must be aligned again; `qs align <slug> <n> --source N|--arabic N` settles a gap, with `--reason <text>` (left out on purpose) or `--with N` (translated inside paragraph N of the other side); `--save --fresh` forgets those decisions
 - `bun run qs check <slug>|--all`: run the automatic checks and store the results. `qs allow list <slug>` shows the accepted exceptions and the exact values that can be accepted; `qs allow add <slug> --check <name> --value <text> --reason <why> [--chapter N]` accepts one, only when the text is right as it is
-- `bun run qs review start|finding|finish <slug> <n>` and `qs verify start|sample|finding|finish <slug> <n>`: record a review and a verification. They read the session ID themselves and refuse a session that drafted, changed or already reviewed the chapter; `qs verify sample` reveals the earlier findings. The skills `/review-work <slug>` and `/verify-work <slug>` guide a session through them; each runs in its own fresh session. The chapter's state is calculated in `tools/review/state.ts`, never stored
+- `bun run qs review start|finding|finish <slug> <n>` and `qs verify start|sample|finding|finish <slug> <n>`: record a review and a verification. They read the session ID themselves and refuse a session that drafted, changed or already reviewed the chapter; `qs verify sample` reveals the earlier findings. The skills `/review-work <slug>` and `/verify-work <slug>` guide a session through them; each runs in its own fresh session, started with `bun run session review|verify <slug> <n>` or by the user. The chapter's state is calculated in `tools/review/state.ts`, never stored
 - `bun run qs status [<batch>|<slug>]`: chapters in each state. `qs audit` picks random published works to read again
 - `bun run db:check`: integrity, foreign keys and chapter hashes
 - `bun run db:generate`, then `bun run db:migrate`: after changing the schema
