@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-a96e-73cb-abc7-e9ccd2d56426",
+      "chapterHash": "bf2d74041cc926a7114b4a9565db0c898bada600bab2bca530fc6626aeac553c",
+      "sourceHash": "c27dd0b1dd152ce65e75100830180b04fb4d8c66bb83696dd7acacca461cc40a",
+      "matches": "1:9 2+3:10 4+5:11+12 6:13 7+8:14+15 9+10:16+17 11+12:18+19 13+14:20+21 15+16:22+23 17+18:24+25 19+20:26+27 21+22:28+29 23+24:30+31 25:32 26+27:33+34 28:35+36+37 29+30+31:38 32+33:39+40 34+35:41+42 36+37:43+44 38+39:45+46 40:47 41+42:48+49 43:50+51 44+45+46:52 47:53 48+49:54+55 50:56+57 51:58+59 52+53:60 54+55:61+62 56+57:63+64 58+59:65+66 60+61:67+68 62+63:69+70 64+65:71+72 66+67:73+74 68+69:75+76 70:77+78 71+72+73:79 74:80+81 75:82"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-469a-752e-b732-184f0f529e2f",
+      "chapter": 1,
+      "sourceId": "01a2939f-a96e-73cb-abc7-e9ccd2d56426",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:47.034Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "bf2d74041cc926a7114b4a9565db0c898bada600bab2bca530fc6626aeac553c",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "bf2d74041cc926a7114b4a9565db0c898bada600bab2bca530fc6626aeac553c",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "bf2d74041cc926a7114b4a9565db0c898bada600bab2bca530fc6626aeac553c",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

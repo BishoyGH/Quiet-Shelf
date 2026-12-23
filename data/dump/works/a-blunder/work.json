@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-7bb7-740f-9798-a3c8acf6841e",
+      "chapterHash": "e9ae86679be32cb8dabeedee849106f7a76072870bf4cd217633c8734d51385b",
+      "sourceHash": "97365c1aca3783812fd53c17ce98b3a882787a94559a5d3655df6621fc69d852",
+      "matches": "1+2:7 3+4:8+9 5+6:10+11 7+8:12+13 9+10:14+15 11+12:16+17 13+14:18+19 15:20 16+17:21+22 18+19:23+24 20+21:25+26 22+23:27+28 24+25:29+30"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-48d4-74be-9ca0-bb8ad7fdf933",
+      "chapter": 1,
+      "sourceId": "01a2939f-7bb7-740f-9798-a3c8acf6841e",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:42.068Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "e9ae86679be32cb8dabeedee849106f7a76072870bf4cd217633c8734d51385b",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "e9ae86679be32cb8dabeedee849106f7a76072870bf4cd217633c8734d51385b",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "e9ae86679be32cb8dabeedee849106f7a76072870bf4cd217633c8734d51385b",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

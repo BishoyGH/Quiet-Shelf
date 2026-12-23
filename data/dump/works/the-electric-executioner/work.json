@@ -45,10 +45,27 @@
       "url": "https://en.wikisource.org/wiki/The_Electric_Executioner",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "8ea69c928f4a3b1438d258ba054736c29c0571f69bcc5f2363459d8c75fa5528"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "0dffaa28e50f5d58",
+      "chapterHash": "c686562f2b43b5fda22eb4fe7c4add74ac9bf3c126725abc0a6dc6bf88f431ff",
+      "sourceHash": "8ea69c928f4a3b1438d258ba054736c29c0571f69bcc5f2363459d8c75fa5528",
+      "matches": "1+2+3:5 4+5:6 6+7:7+8 8+9:9+10 10+11+12:11 13+14:12+13 15+16+17:14 18+19:15+16 20+21:17+18 22+23+24:19 25+26:20 27:21+22 28+29:23 30:24 31:25+26 32+33:27 34+35:28+29 36+37:30+31 38+39:32+33 40+41:34+35 42:36 43+44:37 45+46:38+39 47+48:40+41 49+50:42 51+52:43+44 53+54:45+46 55+56:47+48 57+58:49+50 59+60:51+52 61+62:53+54 63+64+65:55 66:56 67+68:57 69:58 70+71:59+60 72+73:61 74+75:62+63 76:64 77+78:65+66 79+80:67+68 81+82:69 83+84:70+71 85+86:72+73 87+88:74+75 89+90:76+77"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-f723-7693-8bda-f01d3ad1778a",
+      "chapter": 1,
+      "sourceId": "0dffaa28e50f5d58",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:26.691Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -64,7 +81,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 90 matched Arabic paragraphs against 73 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -79,8 +96,8 @@
       "chapterHash": "c686562f2b43b5fda22eb4fe7c4add74ac9bf3c126725abc0a6dc6bf88f431ff",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Huitzilopotchli» is in the source but its glossary form «هويتزيلوبوتشلي» is not in the text."
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "c686562f2b43b5fda22eb4fe7c4add74ac9bf3c126725abc0a6dc6bf88f431ff",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

@@ -41,10 +41,27 @@
       "url": "https://www.gutenberg.org/ebooks/79405",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "d41e28403f6bcb1f60104866894d5a9e5a681cc7056fa8a7e2c32f7bff44cabf"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "d93c6d211a67766a",
+      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "sourceHash": "d41e28403f6bcb1f60104866894d5a9e5a681cc7056fa8a7e2c32f7bff44cabf",
+      "matches": "1:4 2+3:5 4+5:6+7 6+7:8+9 8+9:10+11 10+11:12+13 12+13:14+15 14+15:16+17 16:18 17+18:19+20 19+20:21+22 21+22:23+24 23+24:25+26 25+26:27+28 27+28:29+30 29+30:31+32 31+32:33+34 33+34:35+36 35+36:37+38 37:39 38+39:40+41 40:42 41+42:43+44 43+44:45+46"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-43db-75d1-8d6e-cef3001fbe0a",
+      "chapter": 1,
+      "sourceId": "d93c6d211a67766a",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:46.331Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -59,8 +76,8 @@
       "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -75,8 +92,8 @@
       "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -91,8 +108,8 @@
       "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

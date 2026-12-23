@@ -45,10 +45,27 @@
       "url": "https://www.gutenberg.org/ebooks/12122",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "138c13ddfbb5989f807358d5b1a4491f2c9f242296bcb94c8f46545cb78ba4f4"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "701891d547aeeb32",
+      "chapterHash": "e1f50b92ae5eb20c853f44b88a107f017bd56c71ee847e0bd9ca2e756093ffcd",
+      "sourceHash": "138c13ddfbb5989f807358d5b1a4491f2c9f242296bcb94c8f46545cb78ba4f4",
+      "matches": "1+2+3:6 4+5:7+8 6+7:9+10 8+9:11+12 10+11:13+14 12+13:15+16 14+15:17+18 16+17:19+20 18+19:21+22 20+21:23+24 22+23:25+26 24:27 25+26:28+29 27+28:30+31 29+30:32+33 31+32:34+35 33+34:36+37 35+36:38+39 37+38:40+41 39+40:42+43 41+42:44+45 43+44:46+47 45+46:48+49 47+48:50+51 49+50:52+53 51+52:54+55 53+54:56+57 55+56:58+59 57+58:60+61 59+60:62+63 61+62:64+65 63+64:66+67 65+66:68+69 67+68:70+71 69+70:72+73 71+72:74+75 73+74:76+77 75:78 76+77:79+80 78+79:81+82 80+81:83+84 82+83:85+86 84+85:87+88 86:89 87+88:90+91 89+90:92+93 91:94 92+93:95+96 94+95:97+98 96+97:99+100 98+99:101+102 100+101:103+104 102+103:105+106 104+105:107+108 106+107:109+110 108+109:111+112 110:113 111+112:114+115 113+114:116+117 115+116:118+119 117:120 118+119:121+122 120:123 121+122:124+125 123+124:126+127 125+126:128+129 127:130 128+129:131+132 130+131:133+134 132+133:135+136 134:137 135:138+139 136+137:140+141 138:142 139+140:143+144 141+142:145+146 143+144:147+148 145+146:149+150 147+148:151+152"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-3dc4-71e3-a2ec-bf657ca5efe3",
+      "chapter": 1,
+      "sourceId": "701891d547aeeb32",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:44.772Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -63,8 +80,8 @@
       "chapterHash": "e1f50b92ae5eb20c853f44b88a107f017bd56c71ee847e0bd9ca2e756093ffcd",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -79,8 +96,8 @@
       "chapterHash": "e1f50b92ae5eb20c853f44b88a107f017bd56c71ee847e0bd9ca2e756093ffcd",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «fakir» is in the source but its glossary form «فقير هندي / الزاهد» is not in the text."
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "e1f50b92ae5eb20c853f44b88a107f017bd56c71ee847e0bd9ca2e756093ffcd",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

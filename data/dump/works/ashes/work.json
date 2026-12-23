@@ -49,10 +49,27 @@
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_3/Ashes",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "b0340b02c73ac3f4ab9fe25b3bdcec9e570afbff4a02c5ae0124214db1763b78"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "7420a6f401e9442d",
+      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
+      "sourceHash": "b0340b02c73ac3f4ab9fe25b3bdcec9e570afbff4a02c5ae0124214db1763b78",
+      "matches": "1:6+7 2+3:8+9 4:10 5+6:11+12 7+8:13+14 9+10:15+16 11+12:17+18 13+14:19+20 15+16:21+22 17+18:23+24 19+20:25+26 21+22:27+28 23+24:29+30 25:31+32 26+27:33 28+29:34+35 30+31:36+37 32+33:38+39 34+35:40 36+37:41+42 38+39:43+44 40+41:45+46 42+43:47+48 44:49 45+46:50+51 47+48:52+53 49+50:54+55 51+52:56+57 53+54:58+59 55+56:60+61 57+58:62+63 59+60:64+65 61+62:66+67 63:68 64+65:69+70 66:71 67+68:72+73 69+70:74+75 71+72:76+77 73+74:78+79 75+76:80+81 77+78:82+83 79+80:84+85 81+82:86+87 83+84:88+89 85+86:90+91 87:92 88+89:93+94 90+91:95+96 92:97"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-66d2-749a-9d38-4c6bca87aea3",
+      "chapter": 1,
+      "sourceId": "7420a6f401e9442d",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:49.746Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -67,8 +84,8 @@
       "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -83,8 +100,8 @@
       "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -99,8 +116,8 @@
       "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

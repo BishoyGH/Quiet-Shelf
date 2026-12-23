@@ -49,10 +49,27 @@
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_4/Issue_2/Imprisoned_with_the_Pharaohs",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "d975e832bb19b38d8f9369d59da2a076126e536da5856df26eb05cc4011b6f75"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "a74e19c9f373ab9f",
+      "chapterHash": "038fd82e10d6b6d99188bd9439a4242de32422e0053981f27046370b05df63b1",
+      "sourceHash": "d975e832bb19b38d8f9369d59da2a076126e536da5856df26eb05cc4011b6f75",
+      "matches": "1:6+7+8 2+3:9+10 4:11 5+6:12+13 7+8:14+15 9+10:16+17 11:18 12+13:19+20 14+15:21+22 16+17:23+24 18+19:25+26 20+21:27+28 22+23:29+30 24+25:31+32 26+27:33+34 28:35+36+37 29:38 30+31:39+40 32+33:41+42 34+35:43+44 36+37:45+46 38+39:47+48 40+41:49+50 42+43:51+52 44+45:53+54 46+47:55+56 48+49:57+58 50+51:59+60 52:61 53+54:62+63 55+56:64+65 57+58:66+67 59+60:68+69 61:70 62+63:71+72 64+65:73+74 66+67:75+76 68+69:77+78 70:79 71+72:80+81 73+74:82+83 75+76:84+85 77:86"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-bd6f-70dd-b2a9-f52812b50996",
+      "chapter": 1,
+      "sourceId": "a74e19c9f373ab9f",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:11.919Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -67,8 +84,8 @@
       "chapterHash": "038fd82e10d6b6d99188bd9439a4242de32422e0053981f27046370b05df63b1",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -83,8 +100,8 @@
       "chapterHash": "038fd82e10d6b6d99188bd9439a4242de32422e0053981f27046370b05df63b1",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -99,8 +116,8 @@
       "chapterHash": "038fd82e10d6b6d99188bd9439a4242de32422e0053981f27046370b05df63b1",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

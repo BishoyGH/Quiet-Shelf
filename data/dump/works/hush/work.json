@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
+      "chapterHash": "6f5c0a04bd7c65abd07b3c5fc65b8afe689a7da7bb80a87774eb1f37ef61f7cc",
+      "sourceHash": "5bf011abeeabf1c0278bee1c32a5c34a9e0551aaaa39075029b86024db671518",
+      "matches": "1+2:7 3+4:8+9 5+6:10+11 7:12+13 8+9:14 10+11:15+16 12+13:17+18 14+15:19+20 16+17:21+22 18+19:23+24 20:25+26 21:27 22+23:28+29 24+25:30+31 26+27:32+33 28+29:34+35 30:36"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-bc29-7038-b4bb-76615abda9ef",
+      "chapter": 1,
+      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:11.593Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "6f5c0a04bd7c65abd07b3c5fc65b8afe689a7da7bb80a87774eb1f37ef61f7cc",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "6f5c0a04bd7c65abd07b3c5fc65b8afe689a7da7bb80a87774eb1f37ef61f7cc",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Краснухин» is in the source but its glossary form «كراسنوخين» is not in the text."
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "6f5c0a04bd7c65abd07b3c5fc65b8afe689a7da7bb80a87774eb1f37ef61f7cc",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

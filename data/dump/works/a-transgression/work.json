@@ -53,7 +53,24 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-9a96-7704-95f8-fa525bd1b68b",
+      "chapterHash": "e4324786b13a1447d4b7a15f6d60162ff7f424eaaf7b57c965d38cd9cd8f0314",
+      "sourceHash": "4efafe3e05bef2f330a7af23d29ea332e160468e2e5491b8619bafa412e7badf",
+      "matches": "1+2:7 3+4:8+9 5+6:10+11 7+8:12+13 9+10:14+15 11+12:16+17 13+14:18+19 15+16:20+21 17+18:22+23 19+20:24+25 21+22:26+27 23+24:28+29 25+26:30+31 27+28:32+33 29+30:34+35 31+32:36+37 33:38 34+35:39+40 36+37:41+42 38:43 39+40:44+45"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-5997-7225-8a8d-60e52ad263cb",
+      "chapter": 1,
+      "sourceId": "01a2939f-9a96-7704-95f8-fa525bd1b68b",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:46.359Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -68,8 +85,8 @@
       "chapterHash": "e4324786b13a1447d4b7a15f6d60162ff7f424eaaf7b57c965d38cd9cd8f0314",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -84,8 +101,8 @@
       "chapterHash": "e4324786b13a1447d4b7a15f6d60162ff7f424eaaf7b57c965d38cd9cd8f0314",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "fail",
+      "details": "fail: «Агнюшка» is in the source but its glossary form «أغنيوشكا» is not in the text."
     },
     {
       "chapter": 1,
@@ -100,8 +117,8 @@
       "chapterHash": "e4324786b13a1447d4b7a15f6d60162ff7f424eaaf7b57c965d38cd9cd8f0314",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

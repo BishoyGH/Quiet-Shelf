@@ -45,10 +45,27 @@
       "url": "https://en.wikisource.org/wiki/Collapsing_Cosmoses",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "0d35595c33cd699600aabff74e09debfab4b898e563e8610647040f419685761"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "9fb6832b94cb86d0",
+      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
+      "sourceHash": "0d35595c33cd699600aabff74e09debfab4b898e563e8610647040f419685761",
+      "matches": "1+2:6 3:7 4+5:8+9 6+7:10+11 8:12 9+10:13+14 11+12:15+16"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-7b8d-7599-8ca7-0515f9ceae68",
+      "chapter": 1,
+      "sourceId": "9fb6832b94cb86d0",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:55.053Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -64,7 +81,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 12 matched Arabic paragraphs against 11 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -79,8 +96,8 @@
       "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

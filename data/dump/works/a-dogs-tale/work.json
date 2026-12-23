@@ -41,10 +41,27 @@
       "url": "https://www.gutenberg.org/ebooks/142",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "969c67b556e97a17",
+      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
+      "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
+      "matches": "1+2+3:305 4+5:306+307 6+7:308+309 8+9:310+311 10+11:312+313 12+13:314+315 14+15:316+317 16+17:318+319 18+19:320+321 20:322 21+22:323+324 23+24:325+326 25+26:327+328 27:329 28+29:330+331 30+31:332+333 32+33:334+335 34+35:336+337 36:338 37+38:339+340"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df4-531f-7412-b093-ef88b5803852",
+      "chapter": 1,
+      "sourceId": "969c67b556e97a17",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:32:44.703Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -60,7 +77,7 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 38 matched Arabic paragraphs against 36 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
@@ -75,8 +92,8 @@
       "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
       "name": "glossary",
       "version": 3,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -91,8 +108,8 @@
       "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
