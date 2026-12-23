@@ -185,3 +185,16 @@ test('a picture or the author line is not matched with text', () => {
     [[4], [2]],
   ]);
 });
+
+test('a sentence that begins with "By", or has «наконец», is text and not the author line or "The End"', () => {
+  const pairs = (a: string[], b: string[]) => align(a, b).map((x) => [x.arabic, x.source]);
+  const arabic = ['ا'.repeat(400), 'ب'.repeat(560), 'ج'.repeat(500), 'د'.repeat(450)];
+  const source = (second: string) => ['a'.repeat(400), second.padEnd(320, 'b'), 'c'.repeat(500), 'd'.repeat(450)];
+  expect(pairs(['_بقلم هـ. ب. لافكرافت._', ...arabic], ['By H. P. Lovecraft', ...source('By this time ')])).toEqual(
+    [1, 2, 3, 4, 5].map((n) => [[n], [n]]),
+  );
+  // The rest is Cyrillic too: \W matches it, and that hid the word inside.
+  const russian = source('').map((p, i) => 'авгд'[i].repeat(p.length));
+  russian[1] = 'Он наконец '.padEnd(320, 'б');
+  expect(pairs(arabic, russian)).toEqual([1, 2, 3, 4].map((n) => [[n], [n]]));
+});

@@ -20,12 +20,17 @@ export type Bead = { arabic: number[]; source: number[]; cost: number };
 // Something that is in both texts when a paragraph and its translation are.
 export type Sign = { source: RegExp; arabic: RegExp[]; weight: number };
 
+// The author's line, not a sentence such as "By the time he came". No `i` flag: with it \p{Lu} is any letter.
+const BYLINE = /^_?(?:by|By|BY)\s\p{Lu}[^\n]{0,80}(?<![,;:!?])$/u;
+// \p{L}, not \W: Cyrillic letters are \W, so «наконец» in a Russian paragraph would count as «Конец».
+const THE_END = /^[^\p{L}]*(?:the end|finis|fin|конец)[^\p{L}]*$/iu;
+
 const SIGNS: Sign[] = [
   { source: /\?/, arabic: [/؟/], weight: 1 },
   { source: /!/, arabic: [/!/], weight: 0.7 },
   { source: /^\s*[“"«„—–]/, arabic: [/^\s*[«"“—–]/], weight: 0.5 },
   { source: /^\[?(?:Illustration|Frontispiece)\b/i, arabic: [/<figure/], weight: 4 },
-  { source: /^_?by\s\p{Lu}/iu, arabic: [/^_?(?:بقلم|تأليف)/], weight: 4 },
+  { source: BYLINE, arabic: [/^_?(?:بقلم|تأليف)/], weight: 4 },
   // A numbered section: «II», «2.», «CHAPTER II», «ГЛАВА ВТОРАЯ».
   { source: /^(?:[IVXLCDM]+|\d{1,2})\.?$|^(?:CHAPTER|ГЛАВА)\s/, arabic: [/^#|^\*\*[^*]{1,30}\*\*$/], weight: 4 },
 ];
@@ -65,7 +70,9 @@ const arabicLen = (p: string) => len(p.startsWith('<figure') ? p.replace(/<[^>]+
 const isExtra = (p: string) => !!furniture('arabic', p) && !p.startsWith('#');
 const isExtraInSource = (p: string) =>
   !!furniture('source', p) ||
-  /^\[?(?:Illustration|Frontispiece|Picture)\b|^_?by\s|^\W*(?:the end|finis|fin|конец)\W*$/iu.test(p);
+  /^\[?(?:Illustration|Frontispiece)\b|^\[Picture\b/i.test(p) ||
+  BYLINE.test(p) ||
+  THE_END.test(p);
 
 // A paragraph can be split into many, or many joined, but one to one is the rule.
 const steps = (most: number) => {
