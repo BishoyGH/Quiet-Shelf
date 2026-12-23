@@ -15,8 +15,8 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P5.5** Publishing gate, then **P5.6** Audit records.
-2. **P6.4** Batch B01, the launch set. Every other batch is open too.
+1. **P6.4** Batch B01, the launch set. Every other batch is open too.
+2. **P5.6** Audit records.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
@@ -511,3 +511,6 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.6 English text labelled as the original.** For a work translated through English, the source line on its page says «النص الأصلي» but links to the English relay (`src/loaders/sqlite.ts`, `src/components/SourceLink.astro`). Seen on `vanka`.
   - Needs: nothing
   - Done when: such a page links to the original under that label, and names the English version separately if it is still shown.
+- [ ] **BUG.7 Gaps inside slanted words.** On a narrow page, a slanted (`_..._`) line that is justified shows gaps between joined letters. Seen at 390 px in Chrome on the first line of `vanka`; the upright text beside it is right.
+  - Needs: nothing
+  - Done when: slanted Arabic keeps its letters joined at every width (`src/styles/reader.css`).
