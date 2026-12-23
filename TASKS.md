@@ -35,7 +35,7 @@ These have no unfinished dependencies, in suggested order:
 | Authority | The original language wins. An English translation is only a helper. |
 | Original editions | Public-domain text is enough, including from a later academic edition (for example Chekhov 1974–83, or Dal's Andersen). Only the author's text is used, never notes, variants or commentary, and the edition is recorded. |
 | Scope of revision | All 215 works, including the 131 written in English and those already marked "revised". |
-| Review depth | A line-by-line review, then verification by a second fresh session. |
+| Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
 | Publishing | Only approved chapters. A work appears when all its chapters are approved. The 84 works translated through another language wait for their original-language revision. |
 | Licence | Translations CC0, code MIT. |
 
@@ -67,6 +67,9 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.8 Looking-Glass illustrations.** They come from Wikisource/Commons, while the rule in `CLAUDE.md` says Gutenberg only.
   - Needs: nothing
   - Done when: the rule is widened or the images are replaced.
+- [ ] **P0.9 Two wordings that reach beyond one sentence.** (a) The title of `the-festival`: «المهرجان» is a public show, and the story is about a secret religious feast («العيد»). (b) What a narrator says who calls English his own language: The Festival now says that he translates into Arabic.
+  - Needs: nothing
+  - Done when: both are recorded as `style` notes, (b) for all works.
 
 ## Revision mechanism
 
@@ -83,6 +86,12 @@ Each chapter moves through these states. The state is always calculated from sto
 
 Translate the meaning in its context: who speaks, to whom, in what mood, and what came before. Then write the sentence as an Arabic author would. Keep every idea, every image and the author's tone; add, cut and explain nothing.
 
+**The question for every sentence:** what does the author mean, imply and want the reader to feel here, and does a reader who knows only Arabic get exactly that?
+
+- **Doubt counts against the text.** A sentence passes only if the answer is a clear yes. That each word matches the source is no defence, and neither is correct grammar.
+- **Rewrite the sentence, do not patch a word.** Start from its meaning in the scene, not from the old Arabic. A word exchanged for a closer dictionary word can leave the sentence as foreign as it was.
+- **Every odd word needs a reason that the Arabic reader can see.** If the reader would ask "why this word here?" and only the source language answers, the sentence fails.
+
 A translation is **literal** when its wording or structure follows the source language and an Arabic author would not write it. Typical cases:
 
 - an idiom translated word for word («أخذ إجازته» for "he took his leave"; Arabic says «استأذن وانصرف»)
@@ -90,8 +99,11 @@ A translation is **literal** when its wording or structure follows the source la
 - the word order of the source, or strings of «كان هناك» and «بشكل…»
 - a noun phrase where Arabic uses a verb («كان لديه شعور بالخوف» for "he had a feeling of fear"; Arabic says «أحسّ بالخوف»)
 - pronouns and passives that Arabic does not need
+- a cultural, religious or historical reference used as a figure of speech, whose association an Arabic reader does not have («شجاعة هولندية» for "Dutch courage", which is the courage of a drunk man). Say what the author means by it
+- irony or humour that is lost, or a tone that does not fit the speaker
+- a connector or pronoun whose reference is unclear, and a word that first reads as another word
 
-Not literal: repetition or strangeness that the author intended, an image of the author's that works in Arabic, the broken speech of a character, Van Dyck quotations, and glossary forms.
+Not literal: repetition or strangeness that the author intended, an image of the author's that works in Arabic, the broken speech of a character, Van Dyck quotations, glossary forms, and real things under their own names (a person, a place, a religious order, a myth that the story tells). A wording that a `style` note records as the owner's choice stays.
 
 A finding of literal translation names the source phrase that was followed and gives a natural wording. Without both it is a matter of taste, not a finding.
 
@@ -112,8 +124,8 @@ Arabic paragraphs are matched to the original, and to the relay if there is one.
 A fresh session that did not draft the text:
 
 1. Reads the glossary entries for the work and the open points in its notes (`qs note list <slug>`).
-2. Compares **every** paragraph with the **original**, line by line, using the relay only to help with difficult places.
-3. Reads the whole chapter again in Arabic only, as a reader would, and marks each sentence that sounds translated ("Natural Arabic" above). Then goes back to the original and rewrites it without losing meaning.
+2. Compares **every** paragraph with the **original**, sentence by sentence, using the relay only to help with difficult places: first what the sentence means in the scene, then whether the Arabic gives an Arabic reader the same ("Natural Arabic" above).
+3. Reads the whole chapter again in Arabic only, as a reader would, and marks each sentence that sounds translated or whose point is unclear. Then goes back to the original and rewrites it without losing meaning.
 4. Does the bug-fix pass below.
 5. Records each problem as a finding, then fixes it.
 
@@ -142,7 +154,7 @@ A fault in the site code goes to [Known bugs](#known-bugs). A mistake likely to 
 
 A second fresh session, neither drafter nor reviewer:
 
-1. **First**, without opening session A's findings, reads the whole chapter in Arabic only and compares each place that sounds translated with the original. Then compares a random sample with the original: at least 20% of the paragraphs and never fewer than 10 (all of them in very short works). The tool picks the sample.
+1. **First**, without opening session A's findings, does a blind comprehension test of the whole chapter: reads only the Arabic and writes down for each paragraph what an Arabic reader understands, and every word whose purpose is unclear. Only then reads the original and compares **every** paragraph with those notes, sentence by sentence. Each difference and each unclear place is a finding.
 2. Then checks every critical and major finding and its fix.
 3. Approves, or records new findings.
 
@@ -161,7 +173,7 @@ Changing one word of the Arabic, or the source, cancels the approval. Scores fro
 
 ### 7. Audit
 
-Every week, 5 random published works (`qs audit` picks them) are re-read blind, each chapter in a fresh session that had no part in it, with a new sample as in a verification (`qs audit start`). A critical or major finding reopens that work and every work in the same batch.
+Every week, 5 random published works (`qs audit` picks them) are re-read blind, each chapter in a fresh session that had no part in it, with the comprehension test of a verification on the whole chapter and a random sample of the paragraphs for word-level accuracy: at least 20%, never fewer than 10 (`qs audit start`). A critical or major finding reopens that work and every work in the same batch.
 
 ### What old reports are worth
 
@@ -341,6 +353,9 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [x] **P5.8 Rule against literal translation.** Reviews let literal phrases through: a calque was only `minor`, nobody read the Arabic without the source, and the verifier compared "word by word".
   - Needs: P5.4
   - Done when: "Natural Arabic" above holds the rule, and the review, verification and audit skills follow it.
+- [x] **P5.9 Check every sentence for its meaning in context.** "أشدّ الخبث اليسوعي" in `vanka` (for "the most Jesuitical malice", said of a dog) passed two reviews, a verification and an audit under P5.8. One review had even changed the noun beside it to match the Russian. Every step asked whether the words match; the verification's sample left the paragraph out.
+  - Needs: P5.8
+  - Done when: the review judges each sentence by its meaning in the scene, the verification tests the comprehension of every paragraph, and a fresh session finds such phrases without a hint.
 
 ## P6 Catalogue revision
 
@@ -362,9 +377,12 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: `qs check --all` passes, or each remaining failure is a listed exception or belongs to The Phantom of the Opera (P6.32, P6.30) or Andersen (P6.29). Those two were added on 2026-12-23: what fails there is mostly missing text, which a script cannot fix, and their tasks wait for this one.
   - Progress (2026-12-22): the checks were wrong about quotations over several paragraphs and about بـ before a verbal noun; both are corrected, and two names and three verbal nouns are exceptions. Failing chapters went from 189 to 103, in 47 works: 54 chapters with foreign phrases, 37 with quotation marks, 16 with a glossary variant, and a few others. Then the quotation marks were corrected in 35 chapters (marks only, unclear places compared with the source), and the check now skips a picture or a note that interrupts a quotation (2 chapters). The glossary check now finds a variant only as a whole word (with an ending it warns): of its 16 failures one was a real error (Dracula chapter 1, plum), and two are exceptions. 35 terms of The King in Yellow were filed under Dorian Gray and have moved. Doubled words and stray marks are settled too: six chapters corrected, seven exceptions, and the check no longer takes `* * *` inside a line, or a bracket that closes in a later paragraph, for an error. The foreign phrases are settled last: the check reads accented letters and verse as one phrase and accepts a phrase with its Arabic beside it, nine chapters were corrected (English left in three, translations added in six), and the rest, mostly chants, book titles and phrases translated nearby, are exceptions. Then 342 of the 537 chapters were aligned with their originals: those with no gap whose paragraph lengths follow the source closely (matching chapters with the wrong chapter on purpose passes that test about once in 600). Completeness and length had no failures there (a claim corrected below), but the glossary check, which can now read the source, fails in 146 chapters. Many of these are faults of the glossary, not of the text: a form that names two people (Mary is ماريا in the Russian works only), or a form written with a note or alternatives («القلعة (شلوس)»). Those 146 are settled: the check allows for the article, endings, words in brackets and alternatives, and an entry of the work replaces a general one; `qs glossary set` corrects an entry, and 24 were corrected and 5 added (general entries that belonged to one work, and forms the texts do not use). 49 chapters were corrected, nearly all for a name spelled in two ways (Westenra, Transylvania, Kingsport, Atlantis, Aeneas, «الأستاذ» for the Professor in Dracula 23 to 27, and Russian names that did not yet follow the glossary), and 36 places are exceptions. `qs check --all` now has no failure. Left for the reviser of Frankenstein: "the fiend" and "the daemon" are both «الشيطان». The other 195 chapters are described in the next line.
   - Progress (2026-12-22, all 537 chapters aligned): "no completeness failure" for the first 342 chapters proved little. In a test that deleted 87 paragraphs on purpose, the aligner found none of them, because it hid a missing paragraph by joining its neighbours. It now also compares names, questions, dialogue, pictures and numbered headings, and finds most deleted paragraphs (about 95% of long ones, 80% of short ones). All 537 chapters were aligned again with it. Restored from the originals: a paragraph or passage in Through the Looking-Glass 8, At the Mountains of Madness, The Rats in the Walls, The Loved Dead, The Nose (the cathedral scene, which the English took from the censored printing, and the policeman's bribe), Diary of a Madman and Ward No. 6, and the epigraphs of In the Graveyard, White Nights and The Queen of Spades (all seven). Removed: teaser lines under ten titles that are in no source; one more was shortened to the source's. 237 Levantine month names became Egyptian ones, and the dialect check now fails on them. Names and terms that did not follow the glossary were corrected in 16 more chapters. The missing sources are recorded (Andersen, Ward No. 6, Three Questions), and the fetcher handles page numbers inside a paragraph and the menus of rvb.ru. `qs check --all` has failures only in The Phantom of the Opera (29 chapters, 146 gaps) and Andersen (15 chapters, 58 gaps). There the English used for the translation cut or changed the original, so most of the gaps are real, and they stay open for P6.32 and P6.29. Limit: the aligner compares whole paragraphs, so a sentence missing inside one is still for the reviser to find.
-- [ ] **P6.33 Redo what was approved before P5.8.** Audit an approved chapter of B01 and `vanka` (B12) under the new rule. A failed audit reopens its batch; review and verify again each chapter that lost its approval.
-  - Needs: P5.8
-  - Done when: every chapter that was approved before P5.8 is approved under the new rule, or kept its approval because the audits of its batch passed. The number of verifications that failed only for literal translation is written here.
+- [ ] **P6.33 Redo what was approved before P5.9.** Audit an approved chapter of B01 and `vanka` (B12) under the new rule. A failed audit reopens its batch; review and verify again each chapter that lost its approval.
+  - Needs: P5.9
+  - Done when: every chapter that was approved before P5.9 is approved under the new rule, or kept its approval because the audits of its batch passed. The number of verifications that failed only for literal translation is written here.
+- [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it in the review of each work.
+  - Needs: P5.9
+  - Done when: none of the five uses it as a figure of speech.
 - [ ] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.

@@ -31,6 +31,12 @@ Read both sides in matching blocks of about 20 paragraphs, one block at a time, 
 - `bun run qs source show <slug> --from N --to N` (add `--role relay` only for a difficult place)
 - `bun run qs chapter show <slug> <n> --from N --to N`
 
+Work through each block in this order:
+
+1. **Source first.** For each sentence, settle what it means in the scene: what the author says, implies and wants the reader to feel, and in what tone.
+2. **Then the Arabic.** Does a reader who knows only Arabic get exactly that? Doubt counts against the text: a sentence passes only if the answer is a clear yes. That the words match the source is no defence. Stop at every idiom, comparison, cultural or religious reference and unusual adjective, and ask why an Arabic reader would find it there.
+3. **Rewrite** each sentence that fails, from its meaning and not from the old Arabic. Do not exchange one word for a closer dictionary word and leave the rest. Then read the paragraph again in Arabic only: the new sentence must pass the same question.
+
 The original is the authority. If the work was translated through English, expect errors that the English made; the relay is only a helper. For each paragraph ask:
 
 - **Complete:** is every sentence there, and nothing added? The aligner compares whole paragraphs, so a sentence missing inside one is yours to find.
@@ -44,7 +50,7 @@ Do not skim, sample or trust the checks in place of reading. If you cannot finis
 
 ### Then read the Arabic alone
 
-After the comparison and its fixes (step 3), read the whole chapter once more with `qs chapter show` only, without the source, as an Arabic reader would. Mark every sentence that sounds translated: you can guess the words of the original behind it, or an Arabic author would not write it so. Then go back to the source, record it and rewrite it from its meaning in context. Keep every idea, every image and the author's tone, and add nothing. Leave what the author made strange or repeated on purpose.
+After the comparison and its fixes (step 3), read the whole chapter once more with `qs chapter show` only, without the source, as an Arabic reader would. Mark every sentence that sounds translated or whose point is unclear: you can guess the words of the original behind it, an Arabic author would not write it so, or a reader would ask "why this word here?". Then go back to the source, record it and rewrite it from its meaning in context. Keep every idea, every image and the author's tone, and add nothing. Leave what the author made strange or repeated on purpose.
 
 ## 3. Record and fix
 
@@ -91,6 +97,6 @@ Do all of this before step 5: any edit after `finish`, even of one space, cancel
 1. After an edit, align again with the source range from step 1: `bun run qs align <slug> <n> --from N --to N --save` (a story with one chapter has the same range). Settle each gap it lists.
 2. `bun run qs check <slug>`. Accept an exception with `qs allow add` only when the text is right as it is.
 3. `bun run qs review finish <slug> <n> --verdict passed --paragraphs all --score accuracy=N --score completeness=N --score msa=N --score readability=N --score glossary=N`. `--paragraphs` is what you really compared.
-4. Write a short report (what was compared, the main problems, doubts for the verifier) and add it: `bun run qs note add --kind report --work <slug> --heading "Review of chapter <n>, <date>" --file <file>`.
+4. Write a short report (what was compared, how many sentences were rewritten for their meaning in context, the main problems, doubts for the verifier) and add it: `bun run qs note add --kind report --work <slug> --heading "Review of chapter <n>, <date>" --file <file>`.
 5. `bun run qs dump`, then commit `data/dump/` (and `TASKS.md` if you changed it) as `revise: <slug>`, and leave nothing uncommitted. Keep the findings out of the commit message: the verifier must not see them before the sample. Do not push, open a pull request or merge: the session that started you does that.
 6. End with the result: the state that `finish` printed, the number of findings by severity, whether the page was seen, and anything left open. `/verify-work <slug>` must run in a new session.

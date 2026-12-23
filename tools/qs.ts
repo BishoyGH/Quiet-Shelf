@@ -36,7 +36,7 @@ const USAGE = `Usage: bun run qs <command>
   status [<slug> | <batch>]       chapters in each state, by batch, by work or by chapter
   audit [--count 5]               pick random published works to read again (audit start, below, records one)
   review start|finding|finish <slug> <n>          one session reads the whole chapter
-  verify start|sample|finding|finish <slug> <n>   another session checks a sample, then the findings
+  verify start|sample|finding|finish <slug> <n>   another session checks every paragraph, then the findings
   audit start|sample|finding|finish <slug> <n>    the same for approved text; one that fails reopens the whole batch
                                   start: --model; sample, review finish: --paragraphs 1-40|all
                                   finding: --category --severity [--paragraph --source-quote --before --after

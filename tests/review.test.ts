@@ -564,12 +564,15 @@ test('the earlier findings stay hidden until the sample is done', () => {
   const out = start('B', verify);
   expect(out).not.toContain('SECRET');
   expect(out).not.toContain(id);
+  expect(out).toContain('1:- 2:- 3:-'); // the numbers of every paragraph, not the text of a long chapter
+  expect(out).not.toContain('فقرة رقم');
   expect(start('B', verify)).toBe(out); // asking again gives the same sample
   expect(() => as('B', verify, 'finding', '--id', id, '--status', 'open')).toThrow('No finding');
   expect(() => as('B', verify, 'finish', '--verdict', 'passed')).toThrow('sample first');
 
   const sample = withDb((db) => recordsFor(db, WORK, 1).reviews[1].sample) as number[];
-  expect(sample).toHaveLength(12);
+  // A verification covers every paragraph.
+  expect(sample).toEqual(Array.from({ length: 60 }, (_, i) => i + 1));
   expect(() => as('B', verify, 'sample', '--paragraphs', sample.slice(1).join(','))).toThrow(`sample: ${sample[0]}.`);
   expect(as('B', verify, 'sample', '--paragraphs', sample.join(','))).toContain('SECRET');
   expect(() => as('B', verify, 'finding', '--id', id, '--status', 'rejected')).toThrow('only reopen');
