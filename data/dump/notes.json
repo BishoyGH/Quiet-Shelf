@@ -91,6 +91,13 @@
     "text": "Source text of the original: `qs source fetch` downloads volume I only (https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-root). Chapters 5 to 16 and 18 are in volume II (https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-root). The recorded text is volume I followed by volume II, each converted by the same command, separated by a blank line, and saved with `qs source record --accept`.\n"
   },
   {
+    "id": "01a2a1f1-5832-745e-90a6-7dc4e96e0609",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 11 Arabic paragraphs with paragraphs 9 to 18 of the Wikisource text (Weird Tales, February 1926). Arabic paragraph 1 is the author's line that this site adds. Nothing of the story lies outside the range.\n\nResult: no passage missing or invented. 14 findings, all fixed: 2 major, 12 minor.\n\nMain problems:\n- \"cotter\" was «كوخي», a coined word that reads as \"my cottage\". It is now «فلاح» in the text, the blurb and the glossary. This settles the older open point about «كوخي».\n- Paragraph 9: \"cleanly picked\" skeletons had become merely \"cleaned\", which lost the hint at what the cats did.\n- The rest were small: agreement, calques, one glossary form (burgesses = أعيان), and small losses or additions inside sentences.\n\nMetadata: added the edition and the rights note of the source. The source link opens the exact text. The page was seen in the dev server at 390 and 1280 pixels wide (the upper part of the page): no fault found.\n\nAccepted exception: «اثنتين اثنتين» (two abreast).\n\nDoubts for the verifier:\n- «أبو الهول» is now masculine all through paragraph 2; the English Sphinx is \"she\".\n- «الطبيب الشرعي» for coroner is an approximation, kept.\n- «اللبن» for milk (paragraph 8) is kept; some readers may take it as yoghurt.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
