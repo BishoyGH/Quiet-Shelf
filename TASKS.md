@@ -434,7 +434,7 @@ For every batch: one work per pull request for long works, several short stories
   - Needs: P0.2
   - Done when: canonical URLs use it.
 - [ ] **P7.2 First deployment.** Build with Bun and run `wrangler deploy`.
-  - Needs: P7.1, P5.5, P0.1, P0.4, P0.6, P6.4
+  - Needs: P7.1, P5.5, P0.1, P0.4, P0.6, P6.4, P7.11
   - Done when: the live site shows only approved works, and shelves left empty or thin have been checked.
 - [ ] **P7.3 Test on real devices.** Android Chrome: install, airplane mode, update bar. iPhone Safari: add to home screen, offline, storage after several days. Desktop Chrome and one small phone. Also check the bottom tab bar, which appears only in the installed app.
   - Needs: P7.2, P0.3
@@ -448,6 +448,24 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P7.6 Play release.** Run the closed test with at least 12 testers for 14 days, then publish. Check the current Play rule first.
   - Needs: P7.5
   - Done when: the app is public on Google Play.
+
+Redesign, approved by the owner from mockups on 2026-12-23. The reference is `docs/mockups/redesign.html` (open it in a browser). Day is pale green with white cards, night is emerald and gold, paper stays warm; titles are in Aref Ruqaa. URLs, `qs-*` keys, theme values and offline behaviour do not change. The home page and library must look full with 20 works and stay usable with 215.
+
+- [x] **P7.7 Redesign: artwork.** A drawn cover for every work, tall and wide, made by `bun run covers` (`scripts/covers/`).
+  - Needs: nothing
+  - Done when: every work has both covers, and a test fails if one is missing.
+- [ ] **P7.8 Redesign: foundation, logo and home.** Theme variables and styles split by area, sidebar and bottom tab bar, the "two windows" logo and icons, a `Cover` component, and the new home page (three arches, pick by time, continue reading, shelves).
+  - Needs: P7.7
+  - Done when: the home page matches the reference in all three themes, on a phone and a desktop.
+- [ ] **P7.9 Redesign: library, shelves, authors and work pages.** The library moves to `/library/`. Includes P8.4.
+  - Needs: P7.8
+  - Done when: these pages match the reference, and the library and authors pages open offline.
+- [ ] **P7.10 Redesign: reader.** Both reading pages together, with the settings panel, side column and end of chapter.
+  - Needs: P7.8
+  - Done when: the reader matches the reference, and nothing moves beside the text.
+- [ ] **P7.11 Redesign: my reading, settings and motion.** Reading totals from saved progress, bookmarks, settings with a motion switch (it follows the device by default), offline and 404 pages, and the cover moving into the work page.
+  - Needs: P7.9, P7.10
+  - Done when: settings, progress and bookmarks saved by the old design still appear, and contrast, keyboard use and reduced motion have been checked.
 
 ## P8 Later
 
