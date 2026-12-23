@@ -34,7 +34,7 @@
       "position": 1,
       "title": "قصة الباب",
       "note": null,
-      "bodyHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
+      "bodyHash": "2d2ce639de791b2fc93aa9479e00a30d9a9702e2da184041074b6b847dde174e",
       "draftSession": null
     },
     {
@@ -115,6 +115,11 @@
       "id": "01a29d39-d867-73a0-910b-352b790ffcce",
       "chapter": 8,
       "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a2a2aa-8d5b-747f-b1e1-17d32b6de7f3",
+      "chapter": 1,
+      "session": "04b90a74-f067-4d28-9643-e9024fc2ae24"
     }
   ],
   "images": [],
@@ -344,62 +349,6 @@
     }
   ],
   "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "leftovers",
-      "version": 6,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
     {
       "chapter": 2,
       "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
