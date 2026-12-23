@@ -172,7 +172,7 @@
       "chapter": 1,
       "chapterHash": "705e2feca853d5562b95f15e3c06c69661a4d5421246efc51689143065d2d175",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «جد جد».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «ويتبسم ويتبسم».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: أما الدكتور ويليت، الذي يرفض أن يؤرخ جنون تشارلز وورد إلى هذ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كنت آتي إلى ذلك»، أجاب المضيف. «ينبغي أن تعلم أنني في حال ش\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لم أخبر أحدًا. فهذه ليست قضية عادية--إنها جنون خارج الزمن و"
     },

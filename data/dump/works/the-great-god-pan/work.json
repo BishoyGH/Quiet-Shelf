@@ -364,7 +364,7 @@
       "chapter": 1,
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -420,7 +420,7 @@
       "chapter": 2,
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «الأشخاص المعنيون بهذا البيان هم هيلين ف.، التي لا بد أنها ا"
     },
@@ -476,7 +476,7 @@
       "chapter": 3,
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -532,7 +532,7 @@
       "chapter": 4,
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «رآه رآه».\nwarn: Doubled word «بعيدة بعيدة»."
     },
@@ -588,7 +588,7 @@
       "chapter": 5,
       "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «عزيزي فيليرز: فكّرت في الأمر الذي استشرتني فيه الليلة الماض"
     },
@@ -644,7 +644,7 @@
       "chapter": 6,
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «إلخ إلخ»."
     },
@@ -700,7 +700,7 @@
       "chapter": 7,
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سأخبرك قريبًا. لكنني كنت أريد أن أقول إن معلوماتي لا تنتهي "
     },
@@ -756,7 +756,7 @@
       "chapter": 8,
       "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 9 paragraphs, or a » is missing in it: «لا أدري هل ينتفع العلم بهذه الملاحظات الوجيزة لو نُشرت، لكن"
     },

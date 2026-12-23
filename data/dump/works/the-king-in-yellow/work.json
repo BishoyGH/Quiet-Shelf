@@ -480,7 +480,7 @@
       "chapter": 1,
       "chapterHash": "ac8fe070ac6c52424efd57ebf9a423808a50b40234e60d131843a134c79c0380",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «على الشاطئ تتكسّر أمواج الغيوم، والشمسان التوأمان تغيبان ور"
     },
@@ -536,7 +536,7 @@
       "chapter": 2,
       "chapterHash": "ba88fc43a9a68313beaeea9bc65e123f834b39de4f7085f434320c4d2a0022f1",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وايزوت وايزوت».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيدة س. هاملتون تشستر، من حديقة تشستر، مدينة نيويورك. زار\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيد وايلد،» كرّر، «أتعرف ماذا فعل بعد ظهر اليوم؟ نزل إلى \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «فانس،» قرأ بصوت عالٍ، «أوسغود أوزوالد فانس.» وعند سماع اسمه"
     },
@@ -592,7 +592,7 @@
       "chapter": 3,
       "chapterHash": "521fbd346cf2455b83c4bf02029b57053b13a8ccd6a9855ddb09396c26b0172f",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وانتظرنا وانتظرنا».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أليك، ما لم يكن عندك خيط لا أعرف شيئًا عنه، فلن تستطيع أن ت"
     },
@@ -648,7 +648,7 @@
       "chapter": 4,
       "chapterHash": "b49f8f4de613255b44545ee71f4fd9d654616b81f7801c58648a696f306a03e4",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -704,7 +704,7 @@
       "chapter": 5,
       "chapterHash": "398a832871d276d26f159f23c233ed19ee27b633be5bd786c38595951aaa064b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «وانتظرت وانتظرت»."
     },
@@ -760,7 +760,7 @@
       "chapter": 6,
       "chapterHash": "c72bae22823d72815ecdbea8eff9ea5101993c663e8b84a9901cb0bcefa7e9ae",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ثلاثةٌ هي عجيبةٌ فوقي، وأربعةٌ لا أعرفها:"
     },
@@ -816,7 +816,7 @@
       "chapter": 7,
       "chapterHash": "e8580e794bb0d30ea09fc8a166b685fa34fd064e8bf358162f19ed1c608326db",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «هي هي»."
     },
@@ -872,7 +872,7 @@
       "chapter": 8,
       "chapterHash": "e55a9e9294f820c7d092a8e5b7fced47060e88b58cb86ec3ea757818ff6b51d1",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -928,7 +928,7 @@
       "chapter": 9,
       "chapterHash": "472367260f2a5113acd1bb320d75a4c936ef6c032d0fc54b7a49f629aded1590",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «لقمة لقمة».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «عزيزي جاك،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ترى، قبل الحصار كانت عندي رسالة تعريف إلى «نموذج» هنا، مصرف"
     },
@@ -984,7 +984,7 @@
       "chapter": 10,
       "chapterHash": "711944c7b8adf06417794a7cbba66796a978a7de821a05e6b5e2c5e11389df35",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «اثنين اثنين»."
     },
@@ -1040,7 +1040,7 @@
       "chapter": 11,
       "chapterHash": "aa925683731449981eccb5b3c605eacedfb221ee306de1e0487ef01549ca147f",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وأخرى وأخرى»."
     },

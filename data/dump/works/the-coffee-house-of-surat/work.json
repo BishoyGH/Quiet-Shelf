@@ -128,7 +128,7 @@
       "chapter": 1,
       "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: وتابع الصيني، تلميذ كونفوشيوس، قائلًا: «وكذلك في أمور الإيما"
     },

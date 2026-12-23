@@ -137,7 +137,7 @@
       "chapter": 1,
       "chapterHash": "e0489e2de866776935d7f7ed0c9b45fe3a194607a1d7688978a0c46a450e2494",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «كان هنا عدد غير قليل من الروس مبعثرين بين هنا وميفير، جاؤوا"
     },

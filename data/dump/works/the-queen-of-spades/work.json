@@ -186,7 +186,7 @@
       "chapter": 1,
       "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «فكّر سان جيرمان قليلًا."
     },

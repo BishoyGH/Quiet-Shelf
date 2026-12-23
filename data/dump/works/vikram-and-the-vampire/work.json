@@ -567,7 +567,7 @@
       "chapter": 1,
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -623,7 +623,7 @@
       "chapter": 2,
       "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «فقد فقد».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: وعادت الزوجة إلى حديثها، وقد قطعه سيل دموع أغزر من المعتاد. \nwarn: A quotation opens again over 12 paragraphs, or a » is missing in it: فأجاب العملاق: «هذا ما أنا بسبيل أن أرويه لك. في أيام أبيك ا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فقال البيتال ساخرًا: «تذكّر المثل القديم يا فيكرام القدير، إ"
     },
@@ -679,7 +679,7 @@
       "chapter": 3,
       "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: فأجاب ابن الوزير: «أجل، قال الحكيم:\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فصاح الأمير الشاب بتورية كانت ستسرّ بادمافاتي: «ها أنت ذا عل\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: فقال ابن الوزير وهو ينهض لينصرف: «في رأيي المتواضع أن المرأة"
     },
@@ -735,7 +735,7 @@
       "chapter": 4,
       "chapterHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وتابع الببغاء الكاره للنساء: «يا ملكي، من مثل هذه المحاسن تت"
     },
@@ -791,7 +791,7 @@
       "chapter": 5,
       "chapterHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -847,7 +847,7 @@
       "chapter": 6,
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -903,7 +903,7 @@
       "chapter": 7,
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -959,7 +959,7 @@
       "chapter": 8,
       "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: وبعد ذلك قال الشبان الثلاثة بعضهم لبعض: «علينا الآن أن نطلب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: وحاول أن ينفي حبه. فقال في نفسه: «لا شك أنه كان بفعل كبريائي"
     },
@@ -1015,7 +1015,7 @@
       "chapter": 9,
       "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الكتب المقدسة مختلفة، والتقليد مختلف. ومن يعطي معنى من عنده"
     },
@@ -1071,7 +1071,7 @@
       "chapter": 10,
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: فردّ مصّاص الدماء: «لا داعي لأن أفعل ذلك يا فيكرام، وقد فعلت"
     },
@@ -1127,7 +1127,7 @@
       "chapter": 11,
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أحمق من يطلب الدوام في هذا العالم،» قال الشاب ماهاساني، «هو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: وقال الخاطب الثاني: «المرأة الصالحة، المرأة من أصل طاهر، هي "
     },
@@ -1183,7 +1183,7 @@
       "chapter": 12,
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وذات يوم بدأ الديوان[^169] يقول للراجا: «أيها الملك العظيم، "
     },
@@ -1239,7 +1239,7 @@
       "chapter": 13,
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1295,7 +1295,7 @@
       "chapter": 14,
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «والآن أصغِ أيها الملك المحارب إلى ما أوشك أن أقوله لك، وتذك"
     },

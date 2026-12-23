@@ -256,7 +256,7 @@
       "chapter": 1,
       "chapterHash": "d9c3f022fc41008c8446e7eaa45afd1571264d299e78714de2969cfff30688c5",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «إلخ إلخ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «آه يا عزيزي، ما ألذّ قدوم الربيع! قلبي يخفق كأنه ينتظر شيئً\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «جلست صوفي إلى المائدة تخيط شيئًا. نظرتُ من النافذة وسلّيتُ "
     },

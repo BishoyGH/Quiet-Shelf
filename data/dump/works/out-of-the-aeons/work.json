@@ -132,7 +132,7 @@
       "chapter": 1,
       "chapterHash": "e08402d546cd37fac68402997aa055f48724a2e44971e416eb551eaeb85c3209",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «آلاف آلاف»."
     },

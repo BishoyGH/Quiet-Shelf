@@ -113,7 +113,7 @@
       "chapter": 1,
       "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «مديدة مديدة».\nwarn: Doubled word «مديدة مديدة»."
     },

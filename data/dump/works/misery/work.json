@@ -113,7 +113,7 @@
       "chapter": 1,
       "chapterHash": "03a0f4725ea0b317659756da2441a823f558853bf76bda77676b3b8abeb0f2cb",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هه هه».\nwarn: Doubled word «هو هو».\nwarn: Doubled word «هو هو»."
     },

@@ -784,7 +784,7 @@
       "chapter": 1,
       "chapterHash": "3d6a68dea52757f5b8288f58dd44730dcb8c4a3a86a4ca671b92518240aaf9ce",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -840,7 +840,7 @@
       "chapter": 2,
       "chapterHash": "0586bd101c1ad7a77fe8b7cdfe1beab3b7b3912f18bd6e0097ae752cc32ad087",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -896,7 +896,7 @@
       "chapter": 3,
       "chapterHash": "f14e803cdf8097612e422a572aa42cedb5a996397e6c1ed96340810be3ceda46",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -952,7 +952,7 @@
       "chapter": 4,
       "chapterHash": "75ae2c9727b6a4618ab11aa61ef77002aa3d1e6290ebc7b033383b2bb74ecd39",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1008,7 +1008,7 @@
       "chapter": 5,
       "chapterHash": "dd24e73850770ecd493aafe933b9ce2ae3e8bfc39b3326466c070f07fb7380ac",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «واحدة واحدة»."
     },
@@ -1064,7 +1064,7 @@
       "chapter": 6,
       "chapterHash": "aed18c67c78c8477584e6db60cc7b5a28e2640c33d65fb12ac529a5690f72868",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: Doubled word «حين حين»."
     },
@@ -1120,7 +1120,7 @@
       "chapter": 7,
       "chapterHash": "db78c4641ff949faaaa1d2c652d564f3db34fadaec471400c8ba1af3b073698f",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1176,7 +1176,7 @@
       "chapter": 8,
       "chapterHash": "b22389ae7566a9ec193d7eaaefb38a2660b1a0831bd5987f6bb0f60a6e5d3bbf",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1232,7 +1232,7 @@
       "chapter": 9,
       "chapterHash": "c5385a023447f6043229290e094786c50747df84348f762e0f24d9ccde824617",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1288,7 +1288,7 @@
       "chapter": 10,
       "chapterHash": "6b11a726e29d52077fb0c78a1fa1178e383b36c2a50bbcf6c7ff601546df724d",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1344,7 +1344,7 @@
       "chapter": 11,
       "chapterHash": "37900335dd651b35b1d442bf5f52c20978f562ecbf6c9482f27a3da76f428682",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1400,7 +1400,7 @@
       "chapter": 12,
       "chapterHash": "03f64c0c66f643a66711e102f0b20e0b7ae4a83be17150e4c4ebd51f4b4e5c16",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1456,7 +1456,7 @@
       "chapter": 13,
       "chapterHash": "50b60b1d531a69a6407284da195e84afedb20e197877b6be5f8aa3fdad4c048e",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1512,7 +1512,7 @@
       "chapter": 14,
       "chapterHash": "1061994965e1dfe46fed55325c42919fa9edb83bdde06db6b2b665e74b2db169",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1568,7 +1568,7 @@
       "chapter": 15,
       "chapterHash": "9ec8a8fd1efc5533d7ef63c550fc9953dae7fe2b20436e27b526c400f1aa4ca1",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1624,7 +1624,7 @@
       "chapter": 16,
       "chapterHash": "aae2dece7f1ed128bcba40e963b55724240ee5d3aa45353f436d1b4ebebffbd2",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1680,7 +1680,7 @@
       "chapter": 17,
       "chapterHash": "26ca4891bacacf5fdac3413df19d68e04f220f664eaa90561561d5d032e2e62b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1736,7 +1736,7 @@
       "chapter": 18,
       "chapterHash": "cf991fa9da866385dc69a96236a1e928205cf1250ff451eb7cb468dc80fdcddc",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1792,7 +1792,7 @@
       "chapter": 19,
       "chapterHash": "4d1273ec8f89d27657e3053cc7ed48c519a524f0b65abb250e2026ed257f7576",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },
@@ -1848,7 +1848,7 @@
       "chapter": 20,
       "chapterHash": "e58d6f14ec60e36d0340ecee25ff8b391506aa9edf09361147ae60495cc0b69b",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لا أذكر»، قال دوريان. «أظنني فعلت. لكني لم أحبها حقًّا قط. "
     },
@@ -1904,7 +1904,7 @@
       "chapter": 21,
       "chapterHash": "890b2dd39f0490501432987ef0cc19fda4f79c222fda0ad83e19ae395def773c",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "pass",
       "details": null
     },

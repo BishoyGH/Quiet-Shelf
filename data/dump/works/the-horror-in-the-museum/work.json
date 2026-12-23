@@ -129,7 +129,7 @@
       "chapter": 1,
       "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
       "name": "leftovers",
-      "version": 6,
+      "version": 7,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أوه، نعم يا سيد جونز — الثامن والعشرين من الشهر الماضي. أذك"
     },

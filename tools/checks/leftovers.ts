@@ -144,9 +144,19 @@ function foreignPhrases(body: string): string[] {
   return out;
 }
 
+// Markdown shows a line that starts with four spaces or a tab as code, except inside a footnote or a list.
+function shownAsCode(body: string): string | undefined {
+  let inside = false;
+  for (const line of body.split('\n')) {
+    if (/^(?: {4}|\t)\s*\S/.test(line)) {
+      if (!inside) return line.trim();
+    } else if (line.trim()) inside = /^ {0,3}(?:\[\^[^\]]+\]:|[-*+]\s|\d+[.)]\s)/.test(line);
+  }
+}
+
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 6,
+  version: 7,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -186,6 +196,8 @@ export const leftovers: Check = {
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
+    const code = shownAsCode(body);
+    if (code) fail(`A line that starts with four spaces or a tab is shown as code: ${start(code)}`);
     if (bad) fail(`Unmatched « » quotation marks in the paragraph that starts: ${start(bad)}`);
     for (const d of doubts) out.push({ result: 'warn', message: `A quotation ${d.what}: ${start(d.start)}` });
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');
