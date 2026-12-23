@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import Library from '../components/Library.astro';
+import { getShelves, getWorks } from '../data/works';
+
+const works = await getWorks();
+const shelfTitles = Object.fromEntries((await getShelves()).map((x) => [x.shelf.slug, x.shelf.title]));
+---
+<Base title="المكتبة" description="كل الأعمال: ابحث عن عنوان أو مؤلف، أو اختر بالنوع والطول.">
+  <h1>المكتبة</h1>
+  <Library works={works} shelfTitles={shelfTitles} />
+</Base>

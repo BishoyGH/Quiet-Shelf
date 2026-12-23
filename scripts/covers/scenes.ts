@@ -1,6 +1,7 @@
 // The subjects of the covers. Scenes that are not here (sea, city, forest and other landscapes) are drawn in draw.ts.
+
+import { seeded } from '../../src/data/random';
 import type { SceneKind } from '../../src/data/scenes';
-import { seeded } from '../../src/data/scenes';
 import { al, mix, type Scene } from './draw';
 
 const LIT = '#ffd57a'; // a lit window

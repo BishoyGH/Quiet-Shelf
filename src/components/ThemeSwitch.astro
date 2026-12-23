@@ -1,0 +1,15 @@
+---
+// Day, paper or night. The settings page also offers "follow the device".
+import { THEME_LABELS } from '../data/theme';
+---
+<div class="slide" style="--n:3" role="group" aria-label="السمة">
+  {Object.entries(THEME_LABELS).map(([theme, label]) => <button type="button" data-set-theme={theme} aria-pressed="false">{label}</button>)}
+</div>
+<script>
+  import { setTheme, type Theme } from '../data/theme';
+  const buttons = document.querySelectorAll<HTMLElement>('[data-set-theme]');
+  const sync = () => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setTheme === document.documentElement.dataset.theme)));
+  buttons.forEach((b) => b.addEventListener('click', () => setTheme(b.dataset.setTheme as Theme, b)));
+  document.addEventListener('qs-theme-change', sync);
+  sync();
+</script>

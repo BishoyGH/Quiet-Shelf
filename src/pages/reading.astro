@@ -1,19 +1,20 @@
 ---
 // Works the reader has started. Cards for every work are pre-rendered hidden; the script shows and orders them.
 import Base from '../layouts/Base.astro';
+import Cover from '../components/Cover.astro';
 import { getWorks } from '../data/works';
 const works = await getWorks();
 ---
 <Base title="قراءاتي" description="الأعمال التي تقرؤها وما أنهيتَه">
   <div class="page">
     <h1>قراءاتي</h1>
-    <p id="reading-empty" class="meta" hidden>لم تبدأ قراءة أي عمل بعد. <a href="/">تصفّح الرف</a></p>
+    <p id="reading-empty" class="meta" hidden>لم تبدأ قراءة أي عمل بعد. <a href="/library/">تصفّح المكتبة</a></p>
     <section id="now" hidden><h2>أقرأ الآن</h2><ul class="cards"></ul></section>
     <section id="done" hidden><h2>أنهيتُها</h2><ul class="cards"></ul></section>
     <ul hidden id="pool">
       {works.map((w) => (
         <li class="wcard" data-slug={w.slug} data-chapters={JSON.stringify(w.chapters)}>
-          <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span><em>{w.author}</em></a>
+          <a class="cover" href={w.url} tabindex="-1" aria-hidden="true"><Cover slug={w.slug} color={w.color} /></a>
           <div class="cbody">
             <a class="ctitle" href={w.url}>{w.title}</a>
             <div class="meta">{w.author}</div>
@@ -27,29 +28,16 @@ const works = await getWorks();
 </Base>
 <script>
   import { chapLabel } from '../data/labels';
-  import { lsJson, readMap, countRead, workStatus, fraction, resumeUrl } from '../data/progress';
+  import { startedWorks } from '../data/progress';
 
-  const read = readMap();
-  const seen = lsJson<Record<string, number>>('qs-seen', {});
-  const last = lsJson<{ url?: string }>('qs-last', {}).url;
-  // Data saved before qs-seen existed has no times; the last opened page still sorts first.
-  const time = (u: string) => (u === last ? Infinity : seen[u] || 0);
-
-  const started = Array.from(document.querySelectorAll<HTMLElement>('#pool > li')).map((li) => {
-    const chapters: string[] = JSON.parse(li.dataset.chapters!);
-    const latest = chapters.reduce((a, b) => (time(b) > time(a) ? b : a));
-    const at = time(latest);
-    let status = workStatus(chapters, read);
-    if (status === 'new' && at) status = 'reading';
-    return { li, chapters, status, at, opened: at ? latest : undefined };
-  }).filter((w) => w.status !== 'new').sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : 0));
-
-  started.forEach(({ li, chapters, status, opened }) => {
-    const url = status === 'done' ? li.querySelector('a')!.getAttribute('href')! : resumeUrl(chapters, read, opened);
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('#pool > li'), (li) => ({ li, chapters: JSON.parse(li.dataset.chapters!) as string[] }));
+  const started = startedWorks(cards);
+  started.forEach(({ work: { li, chapters }, status, chaptersRead, share, next }) => {
+    const url = status === 'done' ? li.querySelector('a')!.getAttribute('href')! : next;
     li.querySelectorAll('a').forEach((a) => (a.href = url));
-    li.querySelector<HTMLElement>('.cprog i')!.style.width = Math.round(fraction(chapters, read) * 100) + '%';
+    li.querySelector<HTMLElement>('.cprog i')!.style.width = Math.round(share * 100) + '%';
     li.querySelector('.cstate')!.textContent = status === 'done' ? '✓ أنهيتَه'
-      : chapters.length > 1 ? `قرأتَ ${countRead(chapters, read)} من ${chapLabel(chapters.length)}` : 'بدأتَ القراءة';
+      : chapters.length > 1 ? `قرأتَ ${chaptersRead} من ${chapLabel(chapters.length)}` : 'بدأتَ القراءة';
     const section = document.getElementById(status === 'done' ? 'done' : 'now')!;
     section.hidden = false;
     section.querySelector('ul')!.append(li);

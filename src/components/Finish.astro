@@ -1,6 +1,7 @@
 ---
 // End-of-chapter card: next chapter (primary), way back, and, at the end of a work,
 // two suggestions that share a genre or author. Suggestions skip works without text.
+import Cover from './Cover.astro';
 import { getCollection } from 'astro:content';
 import { getBooks } from '../data/catalogue';
 import { workUrl, authorsOf, isMultiChapter } from '../data/site';
@@ -35,7 +36,7 @@ if (last) {
       <h3>قد يعجبك أيضًا</h3>
       <ul>{picks.map((b) => (
         <li><a href={workUrl(b)}>
-          <span class="cover mini" style={`--c:${b.color}`} aria-hidden="true"><span>{b.title}</span></span>
+          <span class="cover mini"><Cover slug={b.slug} color={b.color} /></span>
           <span>{b.title}<small>{b.author}</small></span>
         </a></li>
       ))}</ul>

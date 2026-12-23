@@ -1,7 +1,8 @@
 // Draws the covers of the works on a canvas: sky, sun or moon, clouds and birds, then the scene.
 // Names follow the maths: W and H are the size, U the unit, r() the next random number, c the canvas.
 import { type Canvas, createCanvas, type SKRSContext2D } from '@napi-rs/canvas';
-import { PALETTES, paletteOf, sceneOf, seeded } from '../../src/data/scenes';
+import { seeded } from '../../src/data/random';
+import { PALETTES, paletteOf, sceneOf } from '../../src/data/scenes';
 import { scenes } from './scenes';
 
 export type CoverWork = { slug: string; genres: readonly string[]; russian: boolean };

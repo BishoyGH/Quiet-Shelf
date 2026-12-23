@@ -1,6 +1,7 @@
 ---
 // Desktop-only side panel for reading pages (shown at 70rem+ by CSS; hidden below).
 // Meta info, live progress (filled in by ReaderUi.astro), chapter list and quick actions.
+import Cover from './Cover.astro';
 import { getBooks } from '../data/catalogue';
 import { shelvesOf, worksOf } from '../data/site';
 interface Props {
@@ -18,7 +19,7 @@ const shelves = shelvesOf(b).filter((s) => worksOf(s, books).length >= 2);
 const idx = toc ? toc.findIndex((t) => t.href === current) : -1;
 ---
 <div class="side-card side-work">
-  <a class="cover" href={backHref} style={`--c:${b.color}`} tabindex="-1" aria-hidden="true"><span>{b.title}</span></a>
+  <a class="cover" href={backHref} tabindex="-1" aria-hidden="true"><Cover slug={slug} color={b.color} /></a>
   <div>
     <b>{b.title}</b>
     <div class="meta">{b.author} · {b.year}</div>

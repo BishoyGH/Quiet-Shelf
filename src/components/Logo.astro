@@ -1,0 +1,13 @@
+---
+// "Two windows": an open book whose pages are arched windows. The app icon is the same drawing (scripts/make-icons.ts).
+import { site } from '../data/site';
+interface Props { size?: number }
+const { size = 44 } = Astro.props;
+---
+<a class="logo" href="/" aria-label={site.name}>
+  <svg viewBox="16 22 64 56" width={size} height={Math.round((size * 56) / 64)} aria-hidden="true">
+    <path class="page-a" d="M46.5 75C41 68 31 66 18 66V38a14.25 14.25 0 0 1 28.5 0z" />
+    <path class="page-b" d="M49.5 75C55 68 65 66 78 66V38a14.25 14.25 0 0 0-28.5 0z" />
+  </svg>
+  <span>{site.name}</span>
+</a>

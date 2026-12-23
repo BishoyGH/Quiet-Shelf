@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
 import { getShelves } from '../../data/works';
 import { hoursLabel, chapLabel, formLabel, countLabel } from '../../data/labels';
 export async function getStaticPaths() {
@@ -21,7 +22,7 @@ const { shelf, works, minutes } = Astro.props;
   <ul class="cards">
     {works.map((w) => (
       <li class="wcard" data-chapters={JSON.stringify(w.chapters)}>
-        <a class="cover" href={w.url} style={`--c:${w.color}`} tabindex="-1" aria-hidden="true"><span>{w.title}</span><em>{w.author}</em></a>
+        <a class="cover" href={w.url} tabindex="-1" aria-hidden="true"><Cover slug={w.slug} color={w.color} /></a>
         <div class="cbody">
           <a class="ctitle" href={w.url}>{w.title}</a>
           <div class="meta">{w.author} · {w.year} · {w.kind === 'story' ? 'قصة قصيرة' : formLabel[w.kind] + ' · ' + chapLabel(w.chapters.length)} · {hoursLabel(w.minutes)}</div>

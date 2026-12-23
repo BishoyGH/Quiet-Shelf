@@ -13,3 +13,11 @@ export const countLabel = (n: number) => {
   const r = n % 100;
   return `${n} ${r >= 3 && r <= 10 ? 'أعمال' : r >= 11 ? 'عملًا' : 'عمل'}`;
 };
+// The reading time on a card: exact below an hour, then to the half hour.
+export const minutesLabel = (m: number) => {
+  if (m < 60) return m === 1 ? 'دقيقة' : m === 2 ? 'دقيقتان' : m <= 10 ? `${m} دقائق` : `${m} دقيقة`;
+  const half = Math.round(m / 30);
+  const h = m < 180 ? Math.floor(half / 2) : Math.round(m / 60);
+  const label = h === 1 ? 'ساعة' : h === 2 ? 'ساعتان' : h <= 10 ? `${h} ساعات` : `${h} ساعة`;
+  return m < 180 && half % 2 ? `${label} ونصف` : label;
+};

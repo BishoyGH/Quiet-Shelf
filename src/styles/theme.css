@@ -1,0 +1,66 @@
+/* Colours and shared sizes. Every other stylesheet uses these variables only.
+   The saved theme names are older than the design: "green" is the day theme. */
+:root,
+[data-theme="green"] {
+  --bg: #edf3ef;
+  --card: #fff;
+  --fg: #0d2c25;
+  --muted: #4c655c;
+  --line: #d3dfd8;
+  --ctl: #72897f; /* borders of controls: 3:1 on the background */
+  --acc: #0b4a3d; /* accent as a fill and as text */
+  --on-acc: #fff;
+  --gold: #c79a45; /* lines and ornaments, never text */
+  --gold-text: #7a5912;
+  --panel: #0b4a3d; /* deep green panels, in every theme */
+  --panel-light: #1a6b59;
+  --page: #fff; /* behind the text while reading */
+  --shadow: 0 12px 30px -14px #0d2c2544;
+}
+[data-theme="paper"] {
+  --bg: #f3ead6;
+  --card: #fcf7ea;
+  --fg: #33291a;
+  --muted: #655538;
+  --line: #dfd2b5;
+  --ctl: #8c7c5c;
+  --gold: #b98a34;
+  --gold-text: #75530d;
+  --page: #f8f1e0;
+  --shadow: 0 12px 30px -14px #33291a44;
+}
+[data-theme="night"] {
+  --bg: #05261f;
+  --card: #0a372e;
+  --fg: #f5eeda;
+  --muted: #b3c8bc;
+  --line: #1f5447;
+  --ctl: #6f9c8d;
+  --acc: #dfbd72;
+  --on-acc: #05261f;
+  --gold: #dcb768;
+  --gold-text: #e6c784;
+  --panel: #0c4437;
+  --page: #05261f;
+  --shadow: 0 14px 34px -14px #000a;
+  color-scheme: dark;
+}
+:root {
+  --on-panel: #fbf3dc;
+  --gold-soft: #f1d48f; /* gold text on a panel */
+  --gold-metal: linear-gradient(#f4dda0, #b98a34);
+  --ui: "QS Brackets", "Plex Latin", "Plex Arabic", system-ui, sans-serif;
+  --title: "Aref Ruqaa", "QS Brackets", "Amiri", serif;
+  --read: "QS Brackets", "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --r-sm: 0.6rem;
+  --r-md: 0.9rem;
+  --r-lg: 1.35rem;
+  --t: 0.2s;
+}
+html[data-font="scheherazade"] {
+  --read: "QS Brackets", "Scheherazade New", "Amiri", serif;
+}
+html[data-font="naskh"] {
+  --read: "QS Brackets", "Noto Naskh Arabic", "Amiri", serif;
+}

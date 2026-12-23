@@ -1,28 +1,17 @@
-// Generates the app icons (public/icons/*) from one drawn SVG: a small shelf of books.
-// No fonts are needed, so the result is identical on every machine. Run: bun run icons
+// Generates the app icons (public/icons/*) from the logo, "two windows": an open book whose pages are arched windows
+// (also drawn in src/components/Logo.astro). Run: bun run icons
 // Change the colours or shapes below, then re-run and commit the PNGs.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
 
-const BG = '#F5EFE0'; // paper theme background
-const SHELF = '#3B3328'; // paper theme text colour
-// Everything sits inside the central ~60% so the same artwork is safe for maskable icons.
-const books = [
-  { x: 168, y: 190, w: 42, h: 122, c: '#6b3a2e' },
-  { x: 214, y: 168, w: 38, h: 144, c: '#2f4a3f' },
-  { x: 256, y: 200, w: 46, h: 112, c: '#3d3d5c' },
-  { x: 306, y: 176, w: 40, h: 136, c: '#8a5a2b' },
-];
-const rects = books
-  .map((b) => `<rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="5" fill="${b.c}"/>`)
-  .join('');
-const svg = (
-  size: number,
-  rounded: boolean,
-) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="${rounded ? 112 : 0}" fill="${BG}"/>${rects}
-<rect x="148" y="312" width="216" height="12" rx="6" fill="${SHELF}"/></svg>`;
+const BG = '#0b4a3d'; // the deep green of the panels
+// The drawing stays inside the central circle that maskable icons keep.
+const svg = (size: number, rounded: boolean) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 96 96">
+<rect width="96" height="96" rx="${rounded ? 22 : 0}" fill="${BG}"/>
+<path d="M46.5 75C41 68 31 66 18 66V38a14.25 14.25 0 0 1 28.5 0z" fill="#fbf3dc"/>
+<path d="M49.5 75C55 68 65 66 78 66V38a14.25 14.25 0 0 0-28.5 0z" fill="#dcb768"/></svg>`;
 
 mkdirSync('public/icons', { recursive: true });
 const png = (name: string, size: number) =>

@@ -1,0 +1,402 @@
+/* The home page */
+.date {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 500;
+}
+main > section {
+  margin-bottom: 2.6rem;
+}
+
+/* The green panel with three arched windows */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.5rem;
+  min-height: 28rem;
+  margin-top: 0.9rem;
+  padding: 0 3.6rem;
+  border-radius: 1.75rem;
+  background: var(--panel) radial-gradient(70% 90% at 28% 30%, var(--panel-light), transparent);
+  color: var(--on-panel);
+  box-shadow: var(--shadow);
+}
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1.5px solid #dcb76899;
+  border-radius: 1.1rem;
+  pointer-events: none;
+}
+.hero::after {
+  inset: 17px;
+  border-width: 1px;
+  border-color: #dcb76855;
+  border-radius: 0.9rem;
+}
+.pick {
+  align-self: center;
+  position: relative;
+  z-index: 1;
+  padding: 2.75rem 0;
+}
+.pick > :nth-child(2) {
+  --i: 1;
+}
+.pick > :nth-child(3) {
+  --i: 2;
+}
+.pick > :nth-child(4) {
+  --i: 3;
+}
+.pick > :nth-child(5) {
+  --i: 4;
+}
+.pick small {
+  color: var(--gold-soft);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.pick h2 {
+  font-size: clamp(2.5rem, 4.3vw, 4.25rem);
+  line-height: 1.45;
+  margin-bottom: 0.5rem;
+  color: #fff6dd;
+  text-wrap: balance;
+}
+.pick p {
+  max-width: 29em;
+  margin: 0.25rem 0 1.5rem;
+  font-size: 1.05rem;
+}
+.pick .about {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.pick div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.arches {
+  position: relative;
+  z-index: 1;
+  align-self: end;
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  padding-bottom: 4.6rem;
+}
+/* The gold ledge the arches stand on */
+.arches::before,
+.arches::after {
+  content: "";
+  position: absolute;
+  bottom: 62px;
+  inset-inline: -16px;
+  height: 12px;
+  background: var(--gold-metal);
+}
+.arches::after {
+  bottom: 54px;
+  inset-inline: -26px;
+  height: 5px;
+}
+.arch {
+  position: relative;
+  width: 7rem;
+  height: 13.5rem;
+  padding: 7px;
+  border: 2px solid #dcb768;
+  border-bottom: 0;
+  border-radius: 12.5rem 12.5rem 0 0;
+  background: none;
+  color: var(--gold-soft);
+  cursor: pointer;
+  transition:
+    width 0.55s var(--ease),
+    height 0.55s var(--ease);
+}
+.arch .art {
+  height: 100%;
+  border-radius: inherit;
+}
+/* The picture keeps its size while its arch grows around it */
+.arch .art img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 15.7rem;
+  height: 21.25rem;
+  max-width: none;
+  transform: translate(-50%, -50%);
+}
+.arch .name {
+  position: absolute;
+  top: calc(100% + 1.65rem);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.arch[aria-pressed="true"] {
+  width: 14.75rem;
+  height: 21rem;
+}
+.arch:not([aria-pressed="true"]) .am {
+  display: none;
+}
+
+.rule .slide {
+  box-shadow: var(--shadow);
+}
+
+/* Shelves: a row that scrolls sideways to the edge of the page */
+.shelves {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  margin: 0 -2.4rem;
+  padding: 0.25rem 2.4rem 1.4rem;
+  list-style: none;
+}
+.shelves li {
+  flex: none;
+  scroll-snap-align: start;
+  scroll-margin: 2.4rem;
+}
+.shelves a {
+  position: relative;
+  display: block;
+  width: 20.6rem;
+  height: 13.5rem;
+  overflow: hidden;
+  border-radius: 1.35rem;
+  color: #fff;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+}
+.shelves .art {
+  height: 100%;
+}
+.shelves a > span:last-child {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 4.4rem 1.35rem 0.85rem;
+  background: linear-gradient(transparent, #04150fd9);
+}
+.shelves :is(b, small) {
+  display: block;
+}
+.shelves b {
+  font: 700 1.75rem / 1.5 var(--title);
+}
+.shelves small {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.shelves a:is(:hover, :focus-visible) img {
+  transform: scale(1.05);
+}
+.shelves a:focus-visible {
+  outline-offset: -5px;
+  border-radius: 1.35rem;
+}
+
+.trio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1.35rem;
+}
+.panel {
+  padding: 1.1rem 1.5rem;
+  border-radius: 1.35rem;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.panel h2 {
+  font-size: 1.6rem;
+}
+.panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.panel li a {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+.panel li .art {
+  flex: none;
+  width: 3.1rem;
+  height: 3.9rem;
+  border-radius: 1.6rem 1.6rem 0.3rem 0.3rem;
+}
+.panel li span:not(.art) {
+  min-width: 0;
+}
+.panel li :is(b, small) {
+  display: block;
+}
+.panel li b {
+  font-weight: 600;
+  line-height: 1.5;
+}
+.panel li small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.panel li em {
+  margin-inline-start: auto;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--gold-text);
+  white-space: nowrap;
+}
+.panel li a:hover b {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.author {
+  text-align: center;
+}
+.author h2 {
+  text-align: start;
+}
+.medal {
+  display: block;
+  width: 11rem;
+  height: 11rem;
+  margin: 1rem auto;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+}
+.author h3 {
+  font-size: 1.95rem;
+}
+.author p {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--muted);
+}
+.author a {
+  display: inline-block;
+  padding: 0.5rem;
+  font-weight: 600;
+  color: var(--gold-text);
+}
+.quote {
+  display: flex;
+  flex-direction: column;
+  min-height: 16rem;
+  background: var(--panel);
+  color: var(--on-panel);
+}
+.quote blockquote {
+  margin: auto 0;
+  font: 400 1.6rem / 1.95 var(--read);
+}
+.quote a {
+  padding-block: 0.5rem;
+  font-weight: 600;
+  color: var(--gold-soft);
+}
+
+@media (max-width: 74rem) {
+  .hero {
+    gap: 1.5rem;
+    padding-inline: 2.9rem;
+  }
+  .arch {
+    width: 5.25rem;
+    height: 11.25rem;
+  }
+  .arch[aria-pressed="true"] {
+    width: 11.9rem;
+    height: 18.1rem;
+  }
+}
+@media (max-width: 56rem) {
+  .hero {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0;
+    min-height: 0;
+    padding: 0 1.75rem;
+    border-radius: 1.5rem;
+    text-align: center;
+  }
+  .pick {
+    padding: 0 0 2.3rem;
+  }
+  .pick h2 {
+    font-size: 2.4rem;
+  }
+  .pick p {
+    margin-bottom: 1.1rem;
+    margin-inline: auto;
+    font-size: 1rem;
+  }
+  .pick div {
+    justify-content: center;
+  }
+  .arches {
+    align-self: center;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+    padding: 2.4rem 0 2.1rem;
+  }
+  .arches::before {
+    bottom: 22px;
+    inset-inline: -8px;
+  }
+  .arches::after {
+    bottom: 14px;
+    inset-inline: -14px;
+  }
+  .arch {
+    width: min(4rem, 16vw);
+    height: 8.75rem;
+  }
+  .arch[aria-pressed="true"] {
+    width: min(9.9rem, 38vw);
+    height: 14.5rem;
+  }
+  .arch .art img {
+    width: 10.9rem;
+    height: 14.75rem;
+  }
+  .arch .name {
+    display: none;
+  }
+  .rule .slide {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .shelves {
+    gap: 0.9rem;
+    margin-inline: -1.1rem;
+    padding-inline: 1.1rem;
+  }
+  .shelves li {
+    scroll-margin: 1.1rem;
+  }
+  .shelves a {
+    width: 16.9rem;
+    height: 11.25rem;
+  }
+}
