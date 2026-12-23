@@ -81,7 +81,7 @@ export function parseParagraphs(given: string | undefined, count: number): Set<n
   return out;
 }
 
-// At least 20% of the paragraphs, never fewer than 10, and all of them in a very short chapter.
+// For an audit: at least 20% of the paragraphs, never fewer than 10, and all of them in a very short chapter.
 export function pickSample(count: number, random = Math.random): number[] {
   const left = Array.from({ length: count }, (_, i) => i + 1);
   const size = Math.min(count, Math.max(10, Math.ceil(count / 5)));
@@ -119,7 +119,8 @@ function assertChecked(records: Records) {
   if (bad.length) throw new Error(`The automatic checks do not pass: ${bad.join(', ')}. Run \`qs check <slug>\`.`);
 }
 
-function sampleText(db: Db, r: Records, sample: number[]) {
+// Without `text`, only the numbers: a whole chapter would not fit in the output of one command.
+function sampleText(db: Db, r: Records, sample: number[], text: boolean) {
   const arabic = toParagraphs(r.chapter.body);
   const rows = db
     .select()
@@ -129,9 +130,12 @@ function sampleText(db: Db, r: Records, sample: number[]) {
     .filter(
       (a) => a.chapter === r.chapter.number && a.chapterHash === r.chapter.bodyHash && a.sourceHash === r.sourceHash,
     );
+  const sourceOf = (n: number) => rows.filter((a) => a.arabicParagraphs.includes(n)).flatMap((a) => a.sourceParagraphs);
+  if (!text)
+    return `Arabic paragraph:source paragraph\n${sample.map((n) => `${n}:${sourceOf(n).join('+') || '-'}`).join(' ')}`;
   return sample
     .map((n) => {
-      const source = rows.filter((a) => a.arabicParagraphs.includes(n)).flatMap((a) => a.sourceParagraphs);
+      const source = sourceOf(n);
       return `[${n}]${source.length ? ` source paragraph ${source.join('+')}` : ''}\n${arabic[n - 1]}`;
     })
     .join('\n\n');
@@ -173,7 +177,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
       `${NAMES[stage]} of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
       `Do not open the earlier findings or work.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
       '',
-      sampleText(db, r, sample),
+      sampleText(db, r, sample, stage !== 'verify'),
       alignmentText(r, dir),
     ].join('\n');
 
@@ -209,7 +213,9 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
     if (state === 'approved') throw new Error(`${name} is already approved.`);
   }
   if (!v.model?.trim()) throw new Error('Say which model this session runs: --model <name>.');
-  const sample = stage === 'review' ? null : pickSample(count);
+  // A verification compares every paragraph: a literal phrase once passed because the sample left it out.
+  const all = Array.from({ length: count }, (_, i) => i + 1);
+  const sample = stage === 'review' ? null : stage === 'verify' ? all : pickSample(count);
   db.insert(reviews)
     .values({
       id: Bun.randomUUIDv7(),

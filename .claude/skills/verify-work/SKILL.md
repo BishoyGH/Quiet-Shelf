@@ -1,6 +1,6 @@
 ---
 name: verify-work
-description: Verify a reviewed work against its original with a random sample, then check the findings (session B of the revision mechanism).
+description: Verify every paragraph of a reviewed work with a blind comprehension test against its original, then check the findings (session B of the revision mechanism).
 argument-hint: <slug> [chapter]
 disable-model-invocation: true
 ---
@@ -13,7 +13,7 @@ Do the work yourself in this session, not in subagents. Use the Bash tool for `q
 
 Work without asking questions: nobody may be there to answer. Stay on the current branch. If you have to stop, run `bun run qs dump`, commit the records you made and say why in the result (step 4).
 
-## Blind until the sample is done
+## Blind until every paragraph is compared
 
 Until step 2 is finished, do not open the findings or the review's report. That means no `data/dump/works/<slug>/work.json`, no `qs note list` without `--kind style`, no database queries on `findings`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
 
@@ -23,13 +23,22 @@ Until step 2 is finished, do not open the findings or the review's report. That 
 2. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>`.
 3. `bun run qs note list <slug> --kind style`: the decisions on voice and forms of address.
 4. `bun run qs check <slug>`.
-5. `bun run qs verify start <slug> <n> --model <your model ID>`. It picks the sample and prints the Arabic with the numbers of the matching source paragraphs. If it refuses, say why and stop.
+5. `bun run qs verify start <slug> <n> --model <your model ID>`. It prints which source paragraph belongs to each Arabic one, and the decisions made by hand in the alignment (an audit also prints the text of its random sample). If it refuses, say why and stop.
 
-## 2. Read the Arabic, then compare the sample
+## 2. Test the comprehension, then compare
 
-First read the whole chapter with `bun run qs chapter show <slug> <n>`, without the source, as an Arabic reader would. Note every sentence that sounds translated ("Natural Arabic" in `TASKS.md`), then compare each of those places with the source, also outside the sample.
+The question for every sentence: what does the author mean, imply and want the reader to feel here, and does a reader who knows only Arabic get exactly that? Read "Natural Arabic" in `TASKS.md` first.
 
-For each paragraph of the sample, read the source with `bun run qs source show <slug> --from N --to N`, and enough around it to follow the sense. Compare sentence by sentence, for the meaning in its context and not for matching words: completeness, meaning, speaker, tense, names (`bun run qs glossary find <text> --work <slug>`), simple MSA without dialect, natural and not literal Arabic, grammar, quotation marks. The original is the authority, not an English relay.
+**a. The Arabic alone, the whole chapter.** Do not open the source yet. Read `bun run qs chapter show <slug> <n> --from N --to N` in blocks of about 20 paragraphs, so that no output is cut, as a reader who knows no other language. In a file in the scratchpad, write for **every** paragraph:
+
+- what this reader understands: who does what, why, and in what tone
+- every word or phrase that makes the reader stop: "why this word here?", an odd comparison, a reference with no visible point, an adjective that does not belong to its noun, an unclear pronoun, a sentence that has to be read twice, a sentence that sounds translated
+
+Be a hard reader. That you can guess what the source says is a reason to write the phrase down, not to let it pass. A paragraph without a remark must be one that an Arabic author could have written.
+
+**b. Then the source.** Compare it with your notes, sentence by sentence. Each difference in meaning, implication or tone is a finding, and so is each phrase that made the reader stop, unless the author made it strange on purpose. Doubt counts against the text. That the words match the source is no defence.
+
+**c. The details.** For each paragraph that `start` listed, read the source with `bun run qs source show <slug> --from N --to N`, and enough around it to follow the sense. Compare completeness, meaning, speaker, tense, names (`bun run qs glossary find <text> --work <slug>`), simple MSA without dialect, natural and not literal Arabic, grammar, quotation marks. The original is the authority, not an English relay.
 
 Also judge what `start` printed about the alignment: that the source range holds the whole chapter, and that each decision made by hand hides no omission.
 
@@ -43,7 +52,7 @@ bun run qs verify finding <slug> <n> --paragraph N --category <c> --severity <s>
 - `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, literal translation, dialect, garbled sentence, broken page. `minor`: a phrase that is awkward but not literal, punctuation. Do not lower a severity to let the chapter pass. A minor point does not stop the approval: record it and leave it open. It is fixed when the chapter is next reopened.
 - A literal translation is category `readability`, severity `major`. Name the source phrase it follows in `--source-quote` and a natural wording in `--reason`; without both it is a matter of taste, not a finding.
 
-Then `bun run qs verify sample <slug> <n> --paragraphs <the sample>`. It shows the earlier findings.
+Then `bun run qs verify sample <slug> <n> --paragraphs <those that start listed, or all>`. It shows the earlier findings.
 
 ## 3. Check the fixes
 
@@ -61,6 +70,6 @@ Look for a pattern too: if one error was fixed in one place, search the chapter 
 
 Then:
 
-1. Add a short report: `bun run qs note add --kind report --work <slug> --heading "Verification of chapter <n>, <date>" --file <file>`.
+1. Add a short report, with the number of paragraphs tested, the number with a remark, and what became of the remarks: `bun run qs note add --kind report --work <slug> --heading "Verification of chapter <n>, <date>" --file <file>`.
 2. `bun run qs dump` and commit `data/dump/` on the branch of the revision as `revise: <slug>`, and leave nothing uncommitted. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
 3. End with the result: the state that `finish` printed, what you found, and what comes next.
