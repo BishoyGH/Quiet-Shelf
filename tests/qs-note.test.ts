@@ -14,6 +14,8 @@ test('a note is listed for its work, and a note with no work everywhere', () => 
   const texts = (args: string[]) => JSON.parse(qs(['note', 'list', ...args]).out).map((n: { text: string }) => n.text);
   expect(texts(['the-cats-of-ulthar'])).toEqual(['سؤال', 'قرار عام', 'تقرير عام']);
   expect(texts([])).toEqual(['قرار عام', 'تقرير عام']);
+  expect(texts(['the-cats-of-ulthar', '--kind', 'style'])).toEqual(['قرار عام']);
+  expect(qs(['note', 'list', '--kind', 'memo']).err).toContain('--kind');
 });
 
 test('bad notes are refused', () => {

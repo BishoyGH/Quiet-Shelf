@@ -1,0 +1,85 @@
+---
+name: review-work
+description: Review a translated work line by line against its original (session A of the revision mechanism).
+argument-hint: <slug> [chapter]
+disable-model-invocation: true
+---
+
+# Review a work: $ARGUMENTS
+
+You are session A of the "Revision mechanism" in `TASKS.md`. Compare every paragraph of the chapter with the original, record each problem, fix it, and finish the review. A later session verifies it; you never do.
+
+Do the work yourself in this session. A subagent has the same session ID as its parent, so the records cannot tell them apart.
+
+Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes and redirects. Keep temporary files in the scratchpad.
+
+## 1. Prepare
+
+1. `git status` must be clean. Work on a branch `revise/<slug>`.
+2. `bun run qs work show <slug>`: the metadata and sources. The chapters are the files `data/dump/works/<slug>/chapter-NN.md`. Without a chapter argument, take the first one with no passed review in `reviews` of `work.json` there. A session covers about 6,500 Arabic words; for a long work, do whole chapters and stop there.
+3. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>` (and `--role relay` if there is a relay). If the source changed, stop and tell the user.
+4. `bun run qs note list <slug>`: style decisions, open points and old reports. An old report is a list of weak points, never an approval.
+5. `bun run qs check <slug>`. A failure must be settled before the review can pass.
+6. `bun run qs review start <slug> <n> --model <your model ID>`. If it refuses because this session drafted or changed the chapter, stop: the user needs a fresh session. Note the source range it prints, and judge each decision made by hand in the alignment.
+
+## 2. Compare every paragraph
+
+Read both sides in matching blocks of about 20 paragraphs, one block at a time, until the end:
+
+- `bun run qs source show <slug> --from N --to N` (add `--role relay` only for a difficult place)
+- `bun run qs chapter show <slug> <n> --from N --to N`
+
+The original is the authority. If the work was translated through English, expect errors that the English made; the relay is only a helper. For each paragraph ask:
+
+- **Complete:** is every sentence there, and nothing added? The aligner compares whole paragraphs, so a sentence missing inside one is yours to find.
+- **Meaning:** who speaks, negation, tense, numbers, pronouns, idioms and irony.
+- **Names and terms:** the glossary form (`bun run qs glossary find <text> --work <slug>`). Add new ones with `qs glossary add`.
+- **Language:** simple Modern Standard Arabic, also in speech. No dialect, calques or garbled sentences.
+- **Bible quotations:** word for word from Van Dyck. A paraphrase stays in simple MSA.
+- **Text:** typos, doubled words, agreement, punctuation, nested quotation marks.
+
+Do not skim, sample or trust the checks in place of reading. If you cannot finish the chapter, use `--verdict failed` and say where you stopped.
+
+## 3. Record and fix
+
+Record each problem when you find it, before you fix it:
+
+```sh
+bun run qs review finding <slug> <n> --paragraph N --category <c> --severity <s> --source-quote "..." --before "..."
+```
+
+- Categories: omission, addition, meaning, name, register, dialect, grammar, readability, bug.
+- `critical`: missing or invented passage, reversed meaning, wrong speaker. `major`: wrong meaning, name or tense, dialect, garbled sentence, broken page. `minor`: awkward phrase, calque, punctuation.
+- A missing passage of several paragraphs is a translation task: add it to `TASKS.md` and finish with `failed`.
+
+Fix the text in one file, then save it:
+
+```sh
+bun run --silent qs chapter get <slug> <n> > <scratchpad>/chapter.md
+bun run qs chapter put <slug> <n> --file <scratchpad>/chapter.md
+```
+
+Then close each finding with the words now in the text, or reject it if it was a mistake:
+
+```sh
+bun run qs review finding <slug> <n> --id <id> --status fixed --after "..."
+bun run qs review finding <slug> <n> --id <id> --status rejected --reason "..."
+```
+
+Paragraph numbers move if you split or join paragraphs. Read each changed paragraph again in its place.
+
+## 4. Structure, page and metadata
+
+- Section breaks, footnotes, verse, chapter title and order.
+- The page in `bun run dev`, at phone and desktop width: layout, pictures, alt text, captions and the reader note. If you have no browser, say in the report that the page was not seen.
+- Title, author, year, genres, blurb, and a source link that opens the exact text used.
+- A fault in the site code goes to "Known bugs" in `TASKS.md`. A mistake that is likely to repeat should become an automatic check: search the catalogue for it and tell the user.
+
+## 5. Finish
+
+1. After an edit, align again with the source range from step 1: `bun run qs align <slug> <n> --from N --to N --save` (a story with one chapter has the same range). Settle each gap it lists.
+2. `bun run qs check <slug>`. Accept an exception with `qs allow add` only when the text is right as it is.
+3. `bun run qs review finish <slug> <n> --verdict passed --paragraphs all --score accuracy=N --score completeness=N --score msa=N --score readability=N --score glossary=N`. `--paragraphs` is what you really compared.
+4. Write a short report (what was compared, the main problems, doubts for the verifier) and add it: `bun run qs note add --kind report --work <slug> --heading "Review of chapter <n>, <date>" --file <file>`.
+5. `bun run qs dump`, commit `data/dump/` as `revise: <slug>`, and open or update the pull request if the user wants one. Keep the findings out of the pull request text and the commit message: the verifier must not see them before the sample.
+6. Tell the user the state that `finish` printed, the number of findings by severity, anything left open, and that `/verify-work <slug>` must run in a new session.
