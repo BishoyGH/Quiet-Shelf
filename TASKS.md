@@ -16,8 +16,7 @@ The only task list for this project: platform, quality, revision, launch and And
 These have no unfinished dependencies, in suggested order:
 
 1. **P6.4** Batch B01, the launch set. Every other batch is open too.
-2. **P5.6** Audit records.
-3. **P0** Owner decisions, at any time. Only launch waits for them.
+2. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
 
@@ -143,7 +142,7 @@ Changing one word of the Arabic, or the source, cancels the approval. Scores fro
 
 ### 7. Audit
 
-Every week, 5 random published works are re-read blind in a fresh session. A critical or major finding reopens that work and every work in the same batch.
+Every week, 5 random published works (`qs audit` picks them) are re-read blind, each chapter in a fresh session that had no part in it, with a new sample as in a verification (`qs audit start`). A critical or major finding reopens that work and every work in the same batch.
 
 ### What old reports are worth
 
@@ -311,9 +310,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Done when: editing an approved chapter removes its work from the next production build, and a build with no approved works still succeeds.
   - Result (2026-12-23): `publishedWorks` in `tools/review/published.ts` is the one rule, used by the site (`src/loaders/sqlite.ts`) and by `qs status`. `scripts/drop-unpublished.ts` takes the pictures of the other works out of `dist/`. `QS_DRAFTS=1` builds the whole catalogue for testing, and CI builds and checks both. CI also runs `bun run check:published`, which fails if a pull request takes a published work off the site, unless a failed verification or audit did so. A check with a new version must be run on the published works in the same pull request, or they leave the site.
 
-- [ ] **P5.6 Audit records.** `qs audit` only picks works. Record an audit like a verification (the `audit` stage exists in `reviews`), and when it finds a critical or major problem, reopen every work of the same batch.
+- [x] **P5.6 Audit records.** `qs audit` only picks works. Record an audit like a verification (the `audit` stage exists in `reviews`), and when it finds a critical or major problem, reopen every work of the same batch.
   - Needs: P5.3
   - Done when: tests show that a failed audit takes the approval from the work and from its whole batch.
+  - Result (2026-12-23): `qs audit start|sample|finding|finish <slug> <n>`, the skill `/audit-work` and `bun run session audit <slug> <n>`. An audit works like a verification with a new sample, on approved text only. A failed one needs a critical or major finding; then every chapter of the batch needs a new review and verification. This is calculated from the audit's record (`failedAudits` in `tools/review/state.ts`), so nothing is stored on the other works. A passed audit changes no state. `check:published` accepts works that an audit took down.
 
 - [x] **P5.7 Unattended workflow.** After the plan is approved, Claude works up to the merge without a prompt, and starts the review and verification sessions itself.
   - Needs: P5.2

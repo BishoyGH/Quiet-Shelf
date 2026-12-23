@@ -9,8 +9,9 @@ import { CHECKS } from '../tools/checks';
 import { completeness } from '../tools/checks/completeness';
 import { contextsFor, runOne, store } from '../tools/checks/run';
 import { chapter } from '../tools/commands/chapter';
-import { parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
+import { auditStage, parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
 import { alignCommand, source } from '../tools/commands/source';
+import { work } from '../tools/commands/work';
 import { hashText } from '../tools/db/hash';
 import { lostWorks, publishedWorks } from '../tools/review/published';
 import { recordsFor, stateOf } from '../tools/review/state';
@@ -699,5 +700,215 @@ test('a failed audit may take a work off the site, but a later edit may not hide
   expect(published()).toEqual([WORK]);
   put('C', edited);
   runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]);
+});
+
+const major = ['--category', 'meaning', '--severity', 'major', '--reason', 'wrong'];
+function failAudit(session: string) {
+  start(session, auditStage);
+  as(session, auditStage, 'sample', '--paragraphs', 'all');
+  as(session, auditStage, 'finding', '--paragraph', '1', ...major);
+  return as(session, auditStage, 'finish', '--verdict', 'failed');
+}
+// A copy of the approved work, with its records.
+function copyWork(slug: string, batch: string | null) {
+  withDb((db) => {
+    db.insert(s.works)
+      .values({ ...db.select().from(s.works).where(eq(s.works.slug, WORK)).get()!, slug, batch })
+      .run();
+    for (const table of [s.chapters, s.checks] as const)
+      for (const row of db.select().from(table).where(eq(table.work, WORK)).all())
+        db.insert(table)
+          .values({ ...row, work: slug } as never)
+          .run();
+    db.insert(s.sources)
+      .values({ ...db.select().from(s.sources).where(eq(s.sources.work, WORK)).get()!, id: slug, work: slug })
+      .run();
+    for (const row of db.select().from(s.reviews).where(eq(s.reviews.work, WORK)).orderBy(s.reviews.id).all())
+      db.insert(s.reviews)
+        .values({ ...row, id: Bun.randomUUIDv7(), work: slug })
+        .run();
+  });
+}
+const setBatch = (batch: string) => withDb((db) => db.update(s.works).set({ batch }).run());
+
+test('a failed audit takes the approval from the work and from its whole batch, and from no other', () => {
+  setBatch('B01');
+  passReview('A');
+  passVerify('B');
+  copyWork('same-batch', 'B01');
+  copyWork('other-batch', 'B02');
+  copyWork('no-batch', null);
+  const all = [WORK, 'no-batch', 'other-batch', 'same-batch'];
+  expect(published()).toEqual(all);
+  expect(failAudit('C')).toContain('Every work of its batch is reopened');
+  expect(published()).toEqual(['no-batch', 'other-batch']);
+  expect(withDb((db) => stateOf(recordsFor(db, 'same-batch', 1)))).toBe('checked');
+  expect(lostNow(...all)).toEqual([]); // taken down on purpose
+});
+
+test('after a failed audit, a new review and verification approve the text again', () => {
+  passReview('A');
+  passVerify('B');
+  failAudit('C');
+  expect(() => start('D', verify)).toThrow('not ready');
+  start('D', review);
+  const id = withDb((db) => db.select().from(s.findings).get()!.id);
+  as('D', review, 'finding', '--id', id, '--status', 'rejected', '--reason', 'right as it is');
+  as('D', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  expect(passVerify('E')).toContain('now: approved');
+  put('F', edited);
+  runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]); // the edit took it down, not the old audit
+});
+
+test('a failed audit of a work without a batch leaves the others without one alone', () => {
+  passReview('A');
+  passVerify('B');
+  copyWork('no-batch', null);
+  failAudit('C');
+  expect(published()).toEqual(['no-batch']);
+});
+
+test('a passed audit changes no state', () => {
+  passReview('A');
+  passVerify('B');
+  start('C', auditStage);
+  expect(() => as('C', auditStage, 'finish', '--verdict', 'passed')).toThrow('sample');
+  as('C', auditStage, 'sample', '--paragraphs', 'all');
+  expect(as('C', auditStage, 'finish', '--verdict', 'passed')).toContain('Audit passed');
+  expect(state()).toBe('approved');
+  put('D', edited);
+  runChecks();
+  expect(lostNow(WORK)).toEqual([WORK]);
+});
+
+test('an audit needs approved text, a session that had no part in it, and a serious finding to fail', () => {
+  expect(() => start('X', auditStage)).toThrow('not approved');
+  passReview('A');
+  expect(() => start('X', auditStage)).toThrow('not approved');
+  passVerify('B');
+  for (const session of ['drafter', 'A', 'B']) expect(() => start(session, auditStage)).toThrow('fresh session');
+  expect(start('C', auditStage)).toContain('qs audit sample');
+  as('C', auditStage, 'finding', '--category', 'grammar', '--severity', 'minor', '--reason', 'small');
+  as('C', auditStage, 'sample', '--paragraphs', 'all');
+  expect(() => as('C', auditStage, 'finish', '--verdict', 'failed')).toThrow('critical or major');
+});
+
+test('an unfinished audit has no effect, and one that was disturbed cannot fail', () => {
+  passReview('A');
+  passVerify('B');
+  start('C', auditStage);
+  const id = idOf(as('C', auditStage, 'finding', '--paragraph', '1', ...major));
+  expect(() => as('C', auditStage, 'finish', '--verdict', 'failed')).toThrow('sample');
+  as('C', auditStage, 'sample', '--paragraphs', 'all');
+  expect(() => as('C', auditStage, 'finish', '--verdict', 'passed')).toThrow('are open');
+  expect(state()).toBe('approved');
+  start('R', review);
+  as('R', review, 'finish', '--verdict', 'failed');
+  expect(state()).toBe('approved');
+  // Another session can take over. It cannot fail on the finding of the first, nor pass over it.
+  start('D', auditStage);
+  as('D', auditStage, 'sample', '--paragraphs', 'all');
+  expect(() => as('D', auditStage, 'finish', '--verdict', 'failed')).toThrow('of its own');
+  expect(() => as('D', auditStage, 'finish', '--verdict', 'passed')).toThrow('are open');
+  expect(() => as('D', auditStage, 'finding', '--id', id, '--status', 'fixed', '--reason', 'x')).toThrow(
+    'Only a review',
+  );
+  as('D', auditStage, 'finding', '--id', id, '--status', 'rejected', '--reason', 'right as it is');
+  expect(as('D', auditStage, 'finish', '--verdict', 'passed')).toContain('now: approved');
+  put('E', edited);
+  expect(() => as('C', auditStage, 'finish', '--verdict', 'failed')).toThrow('unfinished');
+});
+
+test('a finding of an abandoned audit counts again after a review: a verifier can reopen it', () => {
+  passReview('A');
+  passVerify('B');
+  start('C', auditStage);
+  const id = idOf(as('C', auditStage, 'finding', '--paragraph', '1', ...major));
+  put('D', edited);
+  runChecks();
+  start('E', review);
+  as('E', review, 'finding', '--id', id, '--status', 'fixed', '--reason', 'removed');
+  as('E', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  start('F', verify);
+  as('F', verify, 'sample', '--paragraphs', 'all');
+  as('F', verify, 'finding', '--id', id, '--status', 'open');
+  expect(() => as('F', verify, 'finish', '--verdict', 'passed')).toThrow('are open');
+  expect(state()).toBe('checked');
+});
+
+test('an audit finding made after a passed review does not count before the audit ends', () => {
+  passReview('A');
+  passVerify('B');
+  start('C', auditStage);
+  passReview('D');
+  Bun.sleepSync(5);
+  as('C', auditStage, 'finding', '--paragraph', '1', ...major);
+  expect(state()).toBe('approved');
+});
+
+test('an audit that failed between a review and its verification took the work down on purpose', () => {
+  passReview('A');
+  passVerify('B');
+  copyWork('same-batch', null);
+  failAudit('C');
+  const at = withDb((db) => {
+    const own = db.select().from(s.reviews).where(eq(s.reviews.work, 'same-batch')).all();
+    return own.find((x) => x.stage === 'review')!.finishedAt as string;
+  });
+  // As if the audit, on another branch, had finished just after the review of the other work.
+  withDb((db) => {
+    db.update(s.reviews)
+      .set({ finishedAt: `${at}+` })
+      .where(eq(s.reviews.stage, 'audit'))
+      .run();
+    db.update(s.reviews).set({ finishedAt: '9999' }).where(eq(s.reviews.stage, 'verify')).run();
+    db.update(s.works).set({ batch: 'B01' }).run();
+  });
+  expect(published()).toEqual([]);
+  expect(lostNow('same-batch')).toEqual([]);
+});
+
+test('an audit does not reopen earlier findings', () => {
+  start('A', review);
+  const id = idOf(as('A', review, 'finding', ...major, '--status', 'fixed'));
+  as('A', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  passVerify('B');
+  start('C', auditStage);
+  expect(as('C', auditStage, 'sample', '--paragraphs', 'all')).toContain(id);
+  expect(() => as('C', auditStage, 'finding', '--id', id, '--status', 'open')).toThrow('of your own');
+});
+
+test('a work cannot leave or join a batch after a failed audit there', () => {
+  setBatch('B01');
+  passReview('A');
+  passVerify('B');
+  copyWork('same-batch', 'B01');
+  copyWork('other-batch', 'B02');
+  failAudit('C');
+  const move = (slug: string, batch: string) => work(['set', slug, '--batch', batch, '--db', path]);
+  expect(() => move('same-batch', 'B02')).toThrow('B01');
+  expect(() => move('other-batch', 'B01')).toThrow('B01');
+  move('other-batch', 'B03');
+  withDb((db) => db.update(s.works).set({ batch: null }).where(eq(s.works.slug, WORK)).run());
+  expect(() => move(WORK, 'B03')).toThrow('cannot change its batch');
+});
+
+test('an old failed audit does not excuse a chapter that was added later', () => {
+  passReview('A');
+  passVerify('B');
+  failAudit('C');
+  start('D', review);
+  const id = withDb((db) => db.select().from(s.findings).get()!.id);
+  as('D', review, 'finding', '--id', id, '--status', 'rejected', '--reason', 'right as it is');
+  as('D', review, 'finish', '--verdict', 'passed', '--paragraphs', 'all');
+  passVerify('E');
+  withDb((db) => {
+    const first = db.select().from(s.chapters).get()!;
+    db.insert(s.chapters)
+      .values({ ...first, number: 2, position: 2 })
+      .run();
+  });
   expect(lostNow(WORK)).toEqual([WORK]);
 });

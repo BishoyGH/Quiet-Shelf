@@ -1,7 +1,7 @@
 import { expect, test } from 'bun:test';
 import { claudeArgs, parse, problems, refusal, type Situation } from '../scripts/session';
 
-test('only the two stages, a slug and a chapter number are accepted', () => {
+test('only the three stages, a slug and a chapter number are accepted', () => {
   expect(parse(['review', 'vanka', '1'])).toEqual({ stage: 'review', slug: 'vanka', chapter: 1 });
   for (const argv of [
     [],
@@ -23,7 +23,7 @@ test('a session gets only the work and the chapter, and never bypasses permissio
   expect(args.join(' ')).not.toContain('skip-permissions');
 });
 
-const ready: Situation = { state: 'checked', branch: 'revise/vanka', changes: '', undumped: [] };
+const ready: Situation = { state: 'checked', branch: 'revise/vanka', changes: '', undumped: [], audits: 0 };
 
 test('a stage starts only on a clean, dumped branch and from the right state', () => {
   expect(refusal('review', ready)).toBeUndefined();
@@ -38,11 +38,20 @@ test('a stage starts only on a clean, dumped branch and from the right state', (
 
 test('a stage succeeded only if its result is committed on the same branch', () => {
   const done: Situation = { ...ready, state: 'reviewed' };
-  expect(problems('review', ready.branch, done)).toEqual([]);
-  expect(problems('verify', ready.branch, { ...ready, state: 'approved' })).toEqual([]);
-  expect(problems('review', ready.branch, ready)).toHaveLength(1);
-  expect(problems('verify', ready.branch, done)).toHaveLength(1);
-  expect(problems('review', 'revise/b05', done).join()).toContain('revise/b05');
-  expect(problems('review', ready.branch, { ...done, changes: '?? x' }).join()).toContain('uncommitted');
-  expect(problems('review', ready.branch, { ...done, undumped: ['works/x'] }).join()).toContain('works/x');
+  expect(problems('review', ready, done)).toEqual([]);
+  expect(problems('verify', ready, { ...ready, state: 'approved' })).toEqual([]);
+  expect(problems('review', ready, ready)).toHaveLength(1);
+  expect(problems('verify', ready, done)).toHaveLength(1);
+  expect(problems('review', { ...ready, branch: 'revise/b05' }, done).join()).toContain('revise/b05');
+  expect(problems('review', ready, { ...done, changes: '?? x' }).join()).toContain('uncommitted');
+  expect(problems('review', ready, { ...done, undumped: ['works/x'] }).join()).toContain('works/x');
+});
+
+test('an audit starts from approved text, and counts only if it was recorded', () => {
+  const approved: Situation = { ...ready, state: 'approved' };
+  expect(refusal('audit', approved)).toBeUndefined();
+  expect(refusal('audit', ready)).toContain('approved');
+  expect(problems('audit', approved, approved)).toEqual(['The session finished no audit.']);
+  expect(problems('audit', approved, { ...approved, audits: 1 })).toEqual([]);
+  expect(problems('audit', approved, { ...ready, audits: 1 })).toEqual([]); // it failed: that is a result
 });

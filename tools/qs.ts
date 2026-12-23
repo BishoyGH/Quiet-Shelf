@@ -7,7 +7,7 @@ import { chapter } from './commands/chapter';
 import { check } from './commands/check';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
-import { review, verify } from './commands/review';
+import { auditStage, review, verify } from './commands/review';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
 import { work } from './commands/work';
@@ -34,9 +34,10 @@ const USAGE = `Usage: bun run qs <command>
   allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
                                   accepted; add takes --check --value --reason [--chapter]
   status [<slug> | <batch>]       chapters in each state, by batch, by work or by chapter
-  audit [--count 5]               pick random published works to read again
+  audit [--count 5]               pick random published works to read again (audit start, below, records one)
   review start|finding|finish <slug> <n>          one session reads the whole chapter
   verify start|sample|finding|finish <slug> <n>   another session checks a sample, then the findings
+  audit start|sample|finding|finish <slug> <n>    the same for approved text; one that fails reopens the whole batch
                                   start: --model; sample, review finish: --paragraphs 1-40|all
                                   finding: --category --severity [--paragraph --source-quote --before --after
                                   --status open|fixed|rejected --reason], or --id <finding> to change one
@@ -57,7 +58,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   review,
   verify,
   status,
-  audit,
+  audit: (argv) => (/^[a-z]/.test(argv[0] ?? '') ? auditStage(argv) : audit(argv)),
 };
 
 // The commit takes what is staged, so a dump that was written but not added would be left behind.
