@@ -296,6 +296,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 - [ ] **P5.4 Project skills.** `/review-work <slug>` and `/verify-work <slug>` guide a session through the mechanism above.
   - Needs: P5.2
   - Done when: a fresh session can review a short story using only the skill.
+  - Progress (2026-12-23): both skills are in `.claude/skills/`, and `qs note list --kind style` gives a verifier the style decisions without the reports. The steps from `review start` to `approved` were tried on a copy of the database. Still to do: a real review in a fresh session, which can be the first work of the pilot (P6.2). Tick this when it worked.
 - [ ] **P5.5 Publishing gate.** The production build includes only approved works. The development site shows the rest with a "draft" banner. CI applies the merge rules under Quality gates.
   - Needs: P5.2, P3.2, P1.5
   - Done when: editing an approved chapter removes its work from the next production build, and a build with no approved works still succeeds.
