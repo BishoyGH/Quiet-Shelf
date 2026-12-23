@@ -190,39 +190,186 @@
   ],
   "alignments": [
     {
+      "chapter": 1,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1: 2:24 3:25 4:26 5:27 6:28 7:29 8:30 9:31 10:32 11:33 12:34 13:35 14:36 15:37 16:38 17:39 18:40 19:41 20:42 21:43 22:44 23:45 24:46 25:47 26:48 27:49 28:50 29:51 30:52 31:53 32:54 33:55 34:56 35:57 36:58 37:59 38:60 39:",
+      "reasons": {
+        "1:": "Not text: a heading.",
+        "39:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 2,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:62 2:63 3:64 4:65 5:66 6:67 7:68 8:69 9:70 10:71 11:72 12:73 13:74 14:75 15:76 16:77 17:78 18:79 19:80 20:81 21:82 22:83 23:84 24:85 25:86 26:87 27:88 28:89 29:90 30:91 31:92 32: 33:93 34:94 35:95 36:96 37:97 38:98 39:99 40:100 41:101 42:102 43:103 44:104 45:105 46:106 47:107 48:108 49:109 50:110 51:111 52:112 53:113 54:114 55:115 56:116 57:117 58:118 59:119 60:120 61: 62:121 63:122 64:123 65:124 66:125 67:126 68:127 69:128 70:129 71:130 72:131 73:132 74:133 75:134 76:135 77:136 78:137 79:138 80:139 81:140 82:141 83:142 84:143 85:144 86:145 87:146 88:147 89:148 90:149 91:150 92:151 93:152 94: 95:153 96:154 97:155 98:156 99:157 100:158 101:159 102:160 103:161 104:162 105:163 106:164 107:165 108:166 109:167 110:168 111:169 112:170 113:171 114:172 115:173 116:174 117:175 118:176 119:177 120:178 121:179 122:180 123:181 124:182 125:183 126:184 127:185 128:186 129:187 130:188 131:189 132:190 133:191 134:192 135:193 136:194 137:195 138:",
+      "reasons": {
+        "32:": "Not text: a footnote, kept apart from the text in the source.",
+        "61:": "Not text: a footnote, kept apart from the text in the source.",
+        "94:": "Not text: a footnote, kept apart from the text in the source.",
+        "138:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
       "chapter": 3,
       "sourceId": "298d09da04fb5782",
       "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
-      "matches": "1:197 2+3:198+199 4+5:200+201 6+7:202+203 8:204 9+10:205+206 11+12:207+208 13+14:209+210 15+16:211+212 17+18:213+214 19+20:215+216 21:217+218 22+23:219 24+25:220+221 26:222 27+28:223 29+30:224 31+32:225+226 33+34:227+228 35+36:229+230 37+38+39:231 40:232+233+234 41+42:235+236 43:237+238 44+45:239+240 46+47:241+242 48+49:243+244 50+51:245+246 52+53:247+248 54+55:249+250 56+57:251+252 58+59:253+254 60+61:255+256 62+63:257+258 64+65:259+260 66+67:261+262 68+69:263+264 70+71:265+266 72:267 73+74:268+269 75+76:270+271 77+78:272+273 79+80:274+275 81+82:276+277 83+84:278+279 85:280 86+87:281+282 88+89:283+284 90+91:285+286 92+93:287+288 94+95:289+290 96:291 97+98:292+293 99+100:294+295 101:296+297 102+103:298 104+105:299+300 106+107:301 108+109:302+303 110+111:304+305 112+113:306+307 114+115:308+309 116+117:310+311 118+119:312+313 120+121:314+315 122:316+317 123+124:318+319 125+126:320 127+128:321+322 129+130:323+324 131+132:325+326 133+134:327+328 135+136:329+330 137+138:331+332 139:333 140+141:334+335 142+143:336+337 144+145:338 146+147:339+340 148:341 149+150:342+343 151+152:344 153:345+346 154+155+156:347 157:348+349+350"
+      "matches": "1:197 2:198 3:199 4:200 5:201 6:202 7:203 8:204 9:205 10:206 11:207 12:208 13:209 14:210 15:211 16:212 17:213 18:214 19:215 20:216 21:217 22:218 23:219 24:220 25:221 26:222 27:223 28:224 29:225 30:226 31:227 32:228 33:229 34:230 35:231 36:232 37:233 38:234 39:235 40: 41:236 42:237 43:238 44:239 45:240 46:241 47:242 48:243 49:244 50:245 51:246 52:247 53:248 54:249 55:250 56:251 57:252 58:253 59:254 60:255 61:256 62:257 63:258 64:259 65:260 66:261 67:262 68:263 69:264 70:265 71:266 72:267 73:268 74:269 75:270 76:271 77:272 78:273 79:274 80:275 81:276 82:277 83:278 84:279 85:280 86:281 87:282 88:283 89:284 90:285 91:286 92:287 93:288 94:289 95:290 96:291 97:292 98:293 99:294 100:295 101: 102:296 103:297 104:298 105:299 106:300 107:301 108:302 109:303 110:304 111:305 112:306 113:307 114:308 115:309 116:310 117:311 118:312 119:313 120:314 121:315 122:316 123:317 124:318 125:319 126:320 127:321 128:322 129:323 130:324 131:325 132:326 133:327 134:328 135:329 136:330 137:331 138:332 139:333 140:334 141:335 142:336 143:337 144:338 145:339 146:340 147:341 148:342 149:343 150:344 151:345 152:346 153:347 154:348 155:349 156:350 157:",
+      "reasons": {
+        "40:": "Not text: a footnote, kept apart from the text in the source.",
+        "101:": "Not text: a footnote, kept apart from the text in the source.",
+        "157:": "Not text: a footnote, kept apart from the text in the source."
+      }
     },
     {
       "chapter": 4,
       "sourceId": "298d09da04fb5782",
       "chapterHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
-      "matches": "1+2:352+353 3+4:354+355 5+6:356+357 7+8:358+359 9:360 10+11:361+362 12:363 13+14:364+365 15+16:366+367 17+18:368+369 19+20:370+371 21+22:372+373 23+24:374+375 25+26:376+377 27:378 28+29:379+380 30+31:381+382 32:383 33+34:384+385 35+36:386+387 37:388 38+39:389+390 40+41:391+392 42+43:393+394 44+45:395+396 46:397 47+48:398+399 49+50:400 51+52:401+402 53+54:403+404 55+56:405+406 57+58:407+408 59+60:409+410 61:411 62+63:412+413 64+65:414+415 66+67:416+417 68+69:418+419 70+71:420+421 72+73:422+423 74+75:424+425 76+77:426+427 78+79:428+429 80:430 81+82:431+432 83+84:433+434 85+86:435+436 87+88:437+438 89+90:439+440 91:441 92+93:442+443 94+95:444+445 96+97:446+447 98+99:448+449 100:450+451 101+102:452 103+104:453 105+106:454+455 107+108:456+457 109+110:458+459 111+112:460 113:461+462 114+115:463+464 116+117:465+466 118+119:467+468 120+121:469+470 122+123:471+472 124+125:473+474 126+127:475+476 128+129:477+478 130+131:479+480 132+133:481+482 134:483 135+136:484+485 137+138:486+487 139+140:488 141+142:489+490 143:491+492 144+145:493 146+147:494+495 148+149:496+497 150+151+152:498 153:499+500+501"
+      "matches": "1:352 2:353 3:354 4:355 5:356 6:357 7:358 8:359 9:360 10:361 11:362 12:363 13:364 14:365 15:366 16:367 17:368 18:369 19:370 20:371 21:372 22:373 23:374 24:375 25:376 26:377 27:378 28:379 29:380 30:381 31:382 32:383 33:384 34:385 35:386 36:387 37:388 38:389 39:390 40:391 41:392 42:393 43:394 44:395 45:396 46:397 47:398 48:399 49:400 50: 51:401 52:402 53:403 54:404 55:405 56:406 57:407 58:408 59:409 60:410 61:411 62:412 63:413 64:414 65:415 66:416 67:417 68:418 69:419 70:420 71:421 72:422 73:423 74:424 75:425 76:426 77:427 78:428 79:429 80:430 81:431 82:432 83:433 84:434 85:435 86:436 87:437 88:438 89:439 90:440 91:441 92:442 93:443 94:444 95:445 96:446 97:447 98:448 99:449 100:450 101: 102:451 103:452 104:453 105:454 106:455 107:456 108:457 109:458 110:459 111:460 112:461 113:462 114:463 115:464 116:465 117:466 118:467 119:468 120:469 121:470 122:471 123:472 124:473 125:474 126:475 127:476 128:477 129:478 130:479 131:480 132:481 133:482 134:483 135:484 136:485 137:486 138:487 139:488 140:489 141:490 142:491 143:492 144:493 145:494 146:495 147:496 148:497 149:498 150:499 151:500 152:501 153:",
+      "reasons": {
+        "50:": "Not text: a footnote, kept apart from the text in the source.",
+        "101:": "Not text: a footnote, kept apart from the text in the source.",
+        "153:": "Not text: a footnote, kept apart from the text in the source."
+      }
     },
     {
       "chapter": 5,
       "sourceId": "298d09da04fb5782",
       "chapterHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
-      "matches": "1+2:503+504 3+4:505+506 5+6:507+508 7+8:509+510 9+10:511+512 11+12:513+514 13+14:515+516 15+16:517+518 17:519 18+19:520+521 20:522 21+22:523+524 23+24:525+526 25+26:527+528 27:529 28+29:530+531 30+31:532+533 32+33:534+535 34+35:536+537 36+37:538+539 38+39:540+541 40:542 41+42:543+544 43+44:545 45+46:546+547 47+48:548+549 49+50:550+551 51+52:552+553 53+54:554+555 55+56:556 57:557+558 58+59+60:559 61:560+561+562"
+      "matches": "1:503 2:504 3:505 4:506 5:507 6:508 7:509 8:510 9:511 10:512 11:513 12:514 13:515 14:516 15:517 16:518 17:519 18:520 19:521 20:522 21:523 22:524 23:525 24:526 25:527 26:528 27:529 28:530 29:531 30:532 31:533 32:534 33:535 34:536 35:537 36:538 37:539 38:540 39:541 40:542 41:543 42:544 43:545 44:546 45:547 46:548 47:549 48:550 49:551 50:552 51:553 52:554 53:555 54:556 55:557 56:558 57:559 58:560 59:561 60:562 61:",
+      "reasons": {
+        "61:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 6,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:564 2:565 3:566 4:567 5:568 6:569 7:570 8:571 9:572 10:573 11:574 12:575 13:576 14:577 15:578 16:579 17:580 18:581 19:582 20:583 21:584 22:585 23:586 24:587 25:588 26:589 27:590 28:591 29:592 30:593 31:594 32:595 33:596 34:597 35:598 36:599 37:600 38:601 39:602 40:603 41:604 42:605 43:606 44:607 45:608 46:609 47:610 48:611 49:612 50:613 51:614 52:",
+      "reasons": {
+        "52:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 7,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:616 2:617 3:618 4:619 5:620 6:621 7:622 8:623 9:624 10:625 11:626 12:627 13:628 14:629 15:630 16:631 17:632 18:633 19:634 20:635 21:636 22:637 23:638 24:639 25:640 26:641 27:642 28:643 29:644 30:645 31:646 32:647 33:648 34:649 35:650 36:651 37:652 38:653 39:654 40:655 41:656 42:657 43:658 44:659 45:660 46:661 47:662 48:663 49:664 50:665 51:666 52:667 53:668 54:669 55:670 56:671 57:672 58:673 59:674 60:675 61:676 62:677 63:678 64:679 65:680 66:681 67:682 68:683 69:684 70:685 71:686 72:687 73:",
+      "reasons": {
+        "73:": "Not text: a footnote, kept apart from the text in the source."
+      }
     },
     {
       "chapter": 8,
       "sourceId": "298d09da04fb5782",
       "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
-      "matches": "1+2:689+690 3+4:691+692 5+6:693+694 7+8:695+696 9+10:697+698 11+12:699+700 13+14:701+702 15:703 16+17:704+705 18+19:706+707 20+21:708+709 22+23:710+711 24:712 25+26:713+714 27+28:715+716 29+30:717 31+32:718+719 33+34:720+721 35+36:722+723 37+38:724+725 39+40:726 41+42:727+728 43+44:729+730 45:731 46+47:732 48+49:733+734 50:735 51:736+737+738"
+      "matches": "1:689 2:690 3:691 4:692 5:693 6:694 7:695 8:696 9:697 10:698 11:699 12:700 13:701 14:702 15:703 16:704 17:705 18:706 19:707 20:708 21:709 22:710 23:711 24:712 25:713 26:714 27:715 28:716 29:717 30:718 31:719 32:720 33:721 34:722 35:723 36:724 37:725 38:726 39:727 40:728 41:729 42:730 43:731 44:732 45:733 46:734 47:735 48:736 49:737 50:738 51:",
+      "reasons": {
+        "51:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 9,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:740 2:741 3:742 4:743 5:744 6:745 7:746 8:747 9:748 10:749 11:750 12:751 13:752 14:753 15:754 16:755 17:756 18:757 19:758 20:759 21:760 22:761 23:762 24:763 25:764 26:765 27:766 28:767 29:768 30:769 31:770 32:771 33:772 34:773 35:774 36:775 37:776 38:777 39:778 40: 41:779 42:780 43:781 44:782 45:783 46:784 47:785 48:786 49:787 50:788 51:789 52:790 53:791 54:792 55:793 56:794 57:795 58:796 59:797 60:798 61:799 62:800 63:801 64:802 65:803 66:804 67:805 68:806 69:807 70:808 71:809 72:810 73:811 74:812 75:813 76:",
+      "reasons": {
+        "40:": "Not text: a footnote, kept apart from the text in the source.",
+        "76:": "Not text: a footnote, kept apart from the text in the source."
+      }
     },
     {
       "chapter": 10,
       "sourceId": "298d09da04fb5782",
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
-      "matches": "1+2:815+816 3+4:817+818 5+6:819+820 7+8:821+822 9:823 10+11:824+825 12:826 13+14:827+828 15+16:829+830 17+18:831+832 19+20:833+834 21+22:835+836 23+24:837+838 25+26:839+840 27+28:841+842 29+30:843 31+32:844 33:845+846 34+35:847 36+37:848 38:849 39+40:850 41+42:851+852 43+44:853+854 45:855 46+47:856+857 48+49:858+859 50:860 51+52:861 53:862 54+55:863+864 56+57:865 58+59:866+867 60+61:868+869 62+63:870+871 64+65:872+873 66+67:874+875 68+69:876+877 70+71:878+879 72+73:880+881 74+75:882+883 76+77:884+885 78+79:886+887 80+81:888+889 82+83:890+891 84+85:892+893 86+87:894+895 88+89:896+897 90:898 91+92:899+900 93+94:901+902 95+96:903+904 97:905 98+99:906+907 100+101:908+909 102+103:910+911 104+105:912+913 106+107:914+915 108+109:916+917 110+111:918 112+113:919+920 114:921"
+      "matches": "1:815 2:816 3:817 4:818 5:819 6:820 7:821 8:822 9:823 10:824 11:825 12:826 13:827 14:828 15:829 16:830 17:831 18:832 19:833 20:834 21:835 22:836 23:837 24:838 25:839 26:840 27:841 28:842 29:843 30: 31:844 32:845 33: 34:846 35:847 36:848 37: 38:849 39: 40:850 41:851 42:852 43:853 44:854 45:855 46:856 47:857 48:858 49: 50:859 51:860 52:861 53:862 54:863 55:864 56: 57:865 58:866 59:867 60:868 61:869 62:870 63:871 64:872 65:873 66:874 67:875 68:876 69:877 70:878 71:879 72:880 73:881 74:882 75:883 76:884 77:885 78:886 79:887 80:888 81:889 82:890 83:891 84:892 85:893 86:894 87:895 88:896 89:897 90:898 91:899 92:900 93:901 94:902 95:903 96:904 97:905 98:906 99:907 100:908 101:909 102:910 103:911 104:912 105:913 106:914 107:915 108:916 109:917 110:918 111: 112:919 113:920 114:921",
+      "reasons": {
+        "30:": "Not text: a footnote, kept apart from the text in the source.",
+        "33:": "Not text: a footnote, kept apart from the text in the source.",
+        "37:": "Not text: a footnote, kept apart from the text in the source.",
+        "39:": "Not text: a footnote, kept apart from the text in the source.",
+        "49:": "Not text: a footnote, kept apart from the text in the source.",
+        "56:": "Not text: a footnote, kept apart from the text in the source.",
+        "111:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 11,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:923 2: 3:924 4: 5:925 6:926 7:927 8:928 9:929 10:930 11:931 12:932 13:933 14:934 15:935 16:936 17:937 18:938 19:939 20:940 21:941 22:942 23:943 24:944 25:945 26:946 27:947 28: 29:948 30:949 31:950 32:951 33:952 34: 35:953 36:954 37:955 38:956 39: 40:957 41:958 42: 43:959 44:960 45: 46:961 47:962 48:963 49:964 50:965 51:966 52:967 53:968 54:969 55:970 56:971 57:972 58:973 59:974 60:975 61: 62:976 63:977 64: 65:978 66:979 67:980 68:981 69: 70:982 71:983 72:984 73:985 74:986 75: 76:987 77:988 78:",
+      "reasons": {
+        "2:": "Not text: a footnote, kept apart from the text in the source.",
+        "4:": "Not text: a footnote, kept apart from the text in the source.",
+        "28:": "Not text: a footnote, kept apart from the text in the source.",
+        "34:": "Not text: a footnote, kept apart from the text in the source.",
+        "39:": "Not text: a footnote, kept apart from the text in the source.",
+        "42:": "Not text: a footnote, kept apart from the text in the source.",
+        "45:": "Not text: a footnote, kept apart from the text in the source.",
+        "61:": "Not text: a footnote, kept apart from the text in the source.",
+        "64:": "Not text: a footnote, kept apart from the text in the source.",
+        "69:": "Not text: a footnote, kept apart from the text in the source.",
+        "75:": "Not text: a footnote, kept apart from the text in the source.",
+        "78:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 12,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:989 2:990 3:991 4:992 5:993 6:994 7: 8:995 9:996 10:997 11:998 12:999",
+      "reasons": {
+        "7:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 13,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:1001 2:1002 3: 4:1003 5:1004 6:1005 7: 8:1006 9:1007 10: 11:1008 12:1009 13:1010 14:1011 15:1012 16: 17:1013 18: 19:1014 20:1015 21: 22:1016 23:1017 24: 25:1018 26: 27:1019 28:1020 29: 30:1021 31: 32:1022 33: 34:1023 35:1024 36:1025 37:1026 38:1027 39:1028 40:1029 41:1030 42:1031 43:1032 44:1033 45:1034 46:1035 47:1036 48:1037 49:1038 50:1039 51:1040 52:1041 53:1042 54:1043 55:1044 56:1045 57:1046",
+      "reasons": {
+        "3:": "Not text: a footnote, kept apart from the text in the source.",
+        "7:": "Not text: a footnote, kept apart from the text in the source.",
+        "10:": "Not text: a footnote, kept apart from the text in the source.",
+        "16:": "Not text: a footnote, kept apart from the text in the source.",
+        "18:": "Not text: a footnote, kept apart from the text in the source.",
+        "21:": "Not text: a footnote, kept apart from the text in the source.",
+        "24:": "Not text: a footnote, kept apart from the text in the source.",
+        "26:": "Not text: a footnote, kept apart from the text in the source.",
+        "29:": "Not text: a footnote, kept apart from the text in the source.",
+        "31:": "Not text: a footnote, kept apart from the text in the source.",
+        "33:": "Not text: a footnote, kept apart from the text in the source."
+      }
+    },
+    {
+      "chapter": 14,
+      "sourceId": "298d09da04fb5782",
+      "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
+      "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
+      "matches": "1:1048 2:1049 3:1050 4:1051 5:1052 6:1053 7:1054 8:1055 9:1056 10:1057 11:1058 12:1059 13: 14:1060 15:1061 16: 17:1062 18: 19:1063 20: 21:1064 22:1065 23: 24:1066 25:1067 26:1068 27:1069 28:1070 29:1071 30:1072 31:1073 32:1074 33: 34:1075 35:1076 36:",
+      "reasons": {
+        "13:": "Not text: a footnote, kept apart from the text in the source.",
+        "16:": "Not text: a footnote, kept apart from the text in the source.",
+        "18:": "Not text: a footnote, kept apart from the text in the source.",
+        "20:": "Not text: a footnote, kept apart from the text in the source.",
+        "23:": "Not text: a footnote, kept apart from the text in the source.",
+        "33:": "Not text: a footnote, kept apart from the text in the source.",
+        "36:": "Not text: a footnote, kept apart from the text in the source."
+      }
     }
   ],
   "alignmentEdits": [
@@ -274,6 +421,111 @@
       "sourceId": "298d09da04fb5782",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:58:55.589Z"
+    },
+    {
+      "id": "01a29e50-fb1e-759e-9317-b7c65528b38e",
+      "chapter": 1,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:57.022Z"
+    },
+    {
+      "id": "01a29e51-005c-7073-8b1f-65fa08e90e47",
+      "chapter": 2,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:58.364Z"
+    },
+    {
+      "id": "01a29e51-03d5-7590-9f6d-9e88431c5a3a",
+      "chapter": 3,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:59.253Z"
+    },
+    {
+      "id": "01a29e51-074c-7305-bf31-6340866b8d68",
+      "chapter": 4,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:00.140Z"
+    },
+    {
+      "id": "01a29e51-08f2-70bf-b295-466ef6faa6ec",
+      "chapter": 5,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:00.562Z"
+    },
+    {
+      "id": "01a29e51-0b41-752c-a20d-4d7de6a0e178",
+      "chapter": 6,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:01.153Z"
+    },
+    {
+      "id": "01a29e51-0d0b-7219-8ab4-cd97c7501b18",
+      "chapter": 7,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:01.611Z"
+    },
+    {
+      "id": "01a29e51-0ef6-7260-88d5-552143c13ce3",
+      "chapter": 8,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:02.102Z"
+    },
+    {
+      "id": "01a29e51-1159-735a-a779-1d73fe8377f5",
+      "chapter": 9,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:02.713Z"
+    },
+    {
+      "id": "01a29e51-1509-7021-9a03-a249596cb86e",
+      "chapter": 10,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:03.657Z"
+    },
+    {
+      "id": "01a29e51-16ea-7461-aea6-62387d1441c9",
+      "chapter": 11,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:04.138Z"
+    },
+    {
+      "id": "01a29e51-1814-7520-afc3-bb67e3b21f39",
+      "chapter": 12,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:04.436Z"
+    },
+    {
+      "id": "01a29e51-19bc-7208-99e4-e95024063ebb",
+      "chapter": 13,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:04.860Z"
+    },
+    {
+      "id": "01a29e51-1b0a-72ca-ac02-291537fb5ea2",
+      "chapter": 14,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:14:05.194Z"
+    },
+    {
+      "id": "01a29e54-7f0f-73b3-ac58-d96e038df4e9",
+      "chapter": 12,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:47.407Z"
     }
   ],
   "checks": [
@@ -290,14 +542,14 @@
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },
@@ -306,8 +558,8 @@
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -322,8 +574,8 @@
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -346,14 +598,14 @@
       "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
       "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «زي» (1×)."
     },
@@ -362,8 +614,8 @@
       "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -378,8 +630,8 @@
       "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
@@ -409,7 +661,7 @@
       "chapter": 3,
       "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «زي» (3×).\nwarn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «خد» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
     },
@@ -465,7 +717,7 @@
       "chapter": 4,
       "chapterHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -521,7 +773,7 @@
       "chapter": 5,
       "chapterHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -570,14 +822,14 @@
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -586,8 +838,8 @@
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
@@ -602,8 +854,8 @@
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
@@ -626,14 +878,14 @@
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -642,8 +894,8 @@
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
@@ -658,8 +910,8 @@
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 7,
@@ -689,7 +941,7 @@
       "chapter": 8,
       "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -738,14 +990,14 @@
       "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 9,
       "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },
@@ -754,8 +1006,8 @@
       "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 9,
@@ -770,8 +1022,8 @@
       "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 9,
@@ -794,14 +1046,14 @@
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: 114 matched Arabic paragraphs against 107 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 10,
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «يعني» (1×)."
     },
@@ -850,14 +1102,14 @@
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 11,
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },
@@ -866,8 +1118,8 @@
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 11,
@@ -882,8 +1134,8 @@
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 11,
@@ -906,14 +1158,14 @@
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 12,
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -922,8 +1174,8 @@
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 12,
@@ -938,8 +1190,8 @@
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 12,
@@ -962,14 +1214,14 @@
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 13,
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -978,8 +1230,8 @@
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 13,
@@ -994,8 +1246,8 @@
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 13,
@@ -1018,14 +1270,14 @@
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 14,
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -1034,8 +1286,8 @@
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 14,
@@ -1050,8 +1302,8 @@
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 14,

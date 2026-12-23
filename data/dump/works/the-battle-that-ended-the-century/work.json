@@ -45,10 +45,27 @@
       "url": "https://en.wikisource.org/wiki/The_Battle_That_Ended_the_Century",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "23d0e2bc25d7ebe6ede26f8ac887bf7f26eaa3922da51f486d007a59cca0fa07"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "622b982351cfdf41",
+      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
+      "sourceHash": "23d0e2bc25d7ebe6ede26f8ac887bf7f26eaa3922da51f486d007a59cca0fa07",
+      "matches": "1+2:6+7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e4e-ff62-77fa-a6f0-1c21191bbd82",
+      "chapter": 1,
+      "sourceId": "622b982351cfdf41",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:11:47.042Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -63,14 +80,14 @@
       "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «دي» (2×)."
     },
@@ -79,8 +96,8 @@
       "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -95,8 +112,8 @@
       "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

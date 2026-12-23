@@ -50,7 +50,10 @@
       "sourceId": "fcb64f4ef13e6695",
       "chapterHash": "1f9dfd011e24a7dcb3b3c48a1b167308b9925b7ecdd5da9ad31ee1b5b3c2799b",
       "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
-      "matches": "1+2:152 3+4:153+154 5+6:155+156 7+8:157+158 9+10:159+160"
+      "matches": "1: 2:152 3:153 4:154 5:155 6:156 7:157 8:158 9:159 10:160",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -60,6 +63,13 @@
       "sourceId": "fcb64f4ef13e6695",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:49.705Z"
+    },
+    {
+      "id": "01a29e50-90dc-73c3-bac2-ba7eca11bc29",
+      "chapter": 1,
+      "sourceId": "fcb64f4ef13e6695",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:29.820Z"
     }
   ],
   "checks": [
@@ -76,14 +86,14 @@
       "chapterHash": "1f9dfd011e24a7dcb3b3c48a1b167308b9925b7ecdd5da9ad31ee1b5b3c2799b",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: 10 matched Arabic paragraphs against 9 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "1f9dfd011e24a7dcb3b3c48a1b167308b9925b7ecdd5da9ad31ee1b5b3c2799b",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },

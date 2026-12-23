@@ -57,7 +57,27 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
+      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
+      "sourceHash": "1eac040a589c838a5ce241dc2c76daf9994a0c79b067b831d61943dcad52dce0",
+      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14+15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36+37",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e53-eccb-7739-a103-95694f5e870c",
+      "chapter": 1,
+      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:09.963Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -73,13 +93,13 @@
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 29 matched Arabic paragraphs against 31 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
       "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },
@@ -88,8 +108,8 @@
       "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -104,8 +124,8 @@
       "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

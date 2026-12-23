@@ -45,7 +45,7 @@
       "url": "https://www.hplovecraft.com/writings/texts/fiction/c.aspx",
       "edition": null,
       "rights": null,
-      "textHash": "9ef5f2596264dd628443a07b3d593ea398253baa71e26007ba08960a48512e8a"
+      "textHash": "a9ba9fe1ff63f3121cb4a3ef979fac684a883df7c5dc28d0261647a3f84de182"
     }
   ],
   "alignments": [
@@ -53,8 +53,11 @@
       "chapter": 1,
       "sourceId": "463c072412e71d7d",
       "chapterHash": "1223d8c0a4f2530a63b65334d5acc474127ab667b6ec9dd90a30f7496e410888",
-      "sourceHash": "9ef5f2596264dd628443a07b3d593ea398253baa71e26007ba08960a48512e8a",
-      "matches": "1+2:18 3+4:19+20 5:21 6+7:22+23 8+9:24+25 10:26 11+12:27+28"
+      "sourceHash": "a9ba9fe1ff63f3121cb4a3ef979fac684a883df7c5dc28d0261647a3f84de182",
+      "matches": "1: 2:18 3:19 4:20 5:21 6:22 7:23 8:24 9:25 10:26 11:27 12:28",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
     }
   ],
   "alignmentEdits": [
@@ -64,6 +67,13 @@
       "sourceId": "463c072412e71d7d",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:32:54.758Z"
+    },
+    {
+      "id": "01a29e4d-6abc-7563-9bd2-1c24d342bdcd",
+      "chapter": 1,
+      "sourceId": "463c072412e71d7d",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:10:03.452Z"
     }
   ],
   "checks": [
@@ -80,14 +90,14 @@
       "chapterHash": "1223d8c0a4f2530a63b65334d5acc474127ab667b6ec9dd90a30f7496e410888",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: 12 matched Arabic paragraphs against 11 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "1223d8c0a4f2530a63b65334d5acc474127ab667b6ec9dd90a30f7496e410888",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (1×)."
     },

@@ -28,7 +28,7 @@
       "position": 1,
       "title": "ملكة البستوني",
       "note": null,
-      "bodyHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "bodyHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "draftSession": null
     }
   ],
@@ -47,6 +47,16 @@
       "id": "01a29d6d-cb1e-724f-a484-778829df9030",
       "chapter": 1,
       "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29e55-85ad-7191-8814-14f717b47328",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e59-48ed-7551-be1e-1161278f84ea",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -70,11 +80,77 @@
       "textHash": null
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
+      "sourceHash": "f88a07c1b97863e92b1d1a1393d778e557760cb63ddc3ace2faa30b932c9ff27",
+      "matches": "1: 2:11+12 3:13 4:14+15+16+17+18+19+20+21+22+23+24+25 5:26 6:27 7:28 8:29 9:30 10:31 11:32 12:33 13:34 14:35 15:36 16:37 17:38+39+40+41+42+43+44 18:45 19+20+21+22:46 23:47 24:48 25:49 26:50 27:51 28:52 29:53 30:54+55 31:56 32:57 33: 34:58 35:59+60+61 36:62 37:63 38:64 39:65 40:66 41:67 42:68 43:69 44:70 45:71 46:72 47:73 48:74 49:75 50:76 51:77 52:78 53:79 54:80 55:81 56:82 57:83 58:84 59:85 60:86 61:87 62:88 63:89 64:90 65:91 66:92 67:93 68:94 69:95 70:96 71:97 72:98 73:99 74:100 75:101 76:102 77:103 78:104 79+80:105+106 81:107 82:108 83:109 84:110 85+86:111 87:112 88:113+114 89:115 90:116 91:117 92:118 93:119 94:120 95:121 96:122 97: 98:123 99:124+125 100:126 101:127 102:128 103+104:129+130 105+106:131 107:132 108:133 109:134 110+111+112:135+136 113:137 114:138 115:139 116:140 117+118+119+120+121:141 122:142 123:143 124:144 125:145 126:146 127:147 128:148 129:149 130:150 131:151 132:152 133:153 134:154 135:155 136:156 137:157 138:158 139:159 140:160 141:161 142:162 143:163 144:164 145:165 146:166+167 147:168 148:169 149:170 150:171 151:172 152:173 153:174 154:175 155:176 156:177 157:178 158:179 159:180 160:181 161:182 162:183 163:184 164:185 165:186 166:187 167:188 168:189 169+170:190+191 171:192 172:193 173:194 174:195 175:196 176:197+198 177:199 178+179+180+181:200 182:201 183:202 184:203 185:204 186:205 187:206 188:207 189:208+209+210 190:211 191:212 192:213 193:214+215 194+195:216 196:217 197:218 198:219 199+200:220 201:221 202:222 203:223 204:224 205:225 206:226 207:227 208:228 209:229 210:230 211:231 212:232+233 213:234 214:235 215:236 216:237 217:238+239+240 218:241 219:242 220:243 221:244 222+223+224:245 225:246 226:247 227:248",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        "33:": "Not text: a footnote, kept apart from the text in the source.",
+        "88:113+114": "source 113 joined by hand to arabic 88",
+        "97:": "Not text: a footnote, kept apart from the text in the source.",
+        "110+111+112:135+136": "arabic 112 joined by hand to source 136"
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e54-702d-7605-970f-7b57e3a902af",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:17:43.597Z"
+    },
+    {
+      "id": "01a29e55-bc5f-76e3-9a51-d364372f250b",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:19:08.639Z"
+    },
+    {
+      "id": "01a29e56-4231-7779-8462-b58f71a66f0a",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:19:42.897Z"
+    },
+    {
+      "id": "01a29e56-42a0-70f6-98cf-fd033fdbea5f",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:19:43.008Z"
+    },
+    {
+      "id": "01a29e59-d8f2-765e-a993-48b9a6e07fb6",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:23:38.098Z"
+    },
+    {
+      "id": "01a29e5a-3183-7245-8772-f1d6214025fd",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:24:00.771Z"
+    },
+    {
+      "id": "01a29e5a-3203-77dd-aaf4-70ae63193dd7",
+      "chapter": 1,
+      "sourceId": "01a2939f-c9b5-70e8-9be5-0b919378e4ed",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:24:00.899Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,31 +158,31 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "details": "warn: 224 matched Arabic paragraphs against 238 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «حاجة» (2×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "leftovers",
       "version": 6,
       "result": "warn",
@@ -114,15 +190,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d57f6de466b8fe348c95447175a06d0d96d922b00316cbb5e0bece05d5441928",
+      "chapterHash": "a670a0196beb10abc1e55abdccbbc55e02db07fcb77e7e3ab4f68871c5848c2c",
       "name": "metadata",
       "version": 1,
       "result": "warn",

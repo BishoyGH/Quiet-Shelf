@@ -2,7 +2,8 @@
 // beside its original and relay sources, paragraph by paragraph, with findings and check results.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { and, eq } from 'drizzle-orm';
+import { and, eq, isNull, or } from 'drizzle-orm';
+import { nameSigns } from '../../tools/checks/terms';
 import { align, type Bead } from '../../tools/source/align';
 import { toParagraphs } from '../../tools/source/fetch';
 import type { Db } from '../db/client';
@@ -35,7 +36,7 @@ export type Comparison = {
 
 const sameSet = (a: number[], b: number[]) => a.some((x) => b.includes(x));
 
-// Beads of one source: the saved alignment when it still fits the text, otherwise a fresh one by length.
+// Beads of one source: the saved alignment when it still fits the text, otherwise a fresh one.
 function beadsFor(
   db: Db,
   chapter: typeof s.chapters.$inferSelect,
@@ -60,7 +61,12 @@ function beadsFor(
     beads.sort((x, y) => (x.arabic[0] ?? 1e9) - (y.arabic[0] ?? 1e9) || (x.source[0] ?? 0) - (y.source[0] ?? 0));
     return { beads, saved: true };
   }
-  return { beads: align(arabic, paragraphs), saved: false };
+  const terms = db
+    .select()
+    .from(s.glossary)
+    .where(or(isNull(s.glossary.work), eq(s.glossary.work, chapter.work)))
+    .all();
+  return { beads: align(arabic, paragraphs, nameSigns(terms)), saved: false };
 }
 
 export function compare(db: Db, slug: string, number: number, sourcesDir = 'data/sources'): Comparison | null {

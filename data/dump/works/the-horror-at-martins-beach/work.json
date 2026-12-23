@@ -54,7 +54,13 @@
       "sourceId": "ae53b61aeaa24383",
       "chapterHash": "43c0cb9e8273613bc9cfc18f9647d62469dc09ac7631683eb24e421b0e02a0f8",
       "sourceHash": "36d4f7b377c5a5a733fcd8886551d82ed5fed6b1ac503c88a4ce2889d092f3c6",
-      "matches": "1:9+10+11 2+3:12+13 4:14 5+6:15+16 7+8:17+18 9+10:19 11+12:20+21 13+14:22+23 15+16:24+25 17+18:26+27 19:28 20+21:29+30 22+23:31 24+25:32+33 26:34 27+28:35 29+30:36+37 31+32:38+39 33+34:40+41 35:42"
+      "matches": "1: 2:12 3:13 4:14 5:15 6:16 7:17 8:18 9:19 10: 11:20 12:21 13:22 14:23 15:24 16:25 17:26 18:27 19:28 20:29 21:30 22: 23:31 24:32 25:33 26:34 27:35 28: 29:36 30:37 31:38 32:39 33:40 34:41 35:42",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        "10:": "Not text: a break between scenes.",
+        "22:": "Not text: a break between scenes.",
+        "28:": "Not text: a break between scenes."
+      }
     }
   ],
   "alignmentEdits": [
@@ -64,6 +70,13 @@
       "sourceId": "ae53b61aeaa24383",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:29.412Z"
+    },
+    {
+      "id": "01a29e4f-79f7-7047-a0ef-2f4531d3155a",
+      "chapter": 1,
+      "sourceId": "ae53b61aeaa24383",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:12:18.423Z"
     }
   ],
   "checks": [
@@ -87,7 +100,7 @@
       "chapter": 1,
       "chapterHash": "43c0cb9e8273613bc9cfc18f9647d62469dc09ac7631683eb24e421b0e02a0f8",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "pass",
       "details": null
     },

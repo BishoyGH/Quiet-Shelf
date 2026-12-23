@@ -45,10 +45,38 @@
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_5/Issue_5/The_Music_of_Erich_Zann",
       "edition": null,
       "rights": null,
-      "textHash": null
+      "textHash": "494eba2633b1fe5d4d115e90d523f8836877471440bfb323fb0ec8942eba6850"
     }
   ],
-  "alignments": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "chapterHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
+      "sourceHash": "494eba2633b1fe5d4d115e90d523f8836877471440bfb323fb0ec8942eba6850",
+      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds.",
+        "29:": "This site's note on where the story first appeared, marked as a note."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29e50-2692-765c-af3f-b7846bf228a4",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:02.610Z"
+    },
+    {
+      "id": "01a29e56-3b82-73f2-a0b4-e599a69b70b8",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:19:41.186Z"
+    }
+  ],
   "checks": [
     {
       "chapter": 1,
@@ -63,14 +91,14 @@
       "chapterHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
       "name": "completeness",
       "version": 2,
-      "result": "warn",
-      "details": "warn: Not aligned with the source: run `qs align <slug> <n> --save`."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
       "name": "dialect",
-      "version": 2,
+      "version": 3,
       "result": "warn",
       "details": "warn: Word that may be colloquial «كمان» (2×)."
     },
@@ -79,8 +107,8 @@
       "chapterHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
       "name": "glossary",
       "version": 4,
-      "result": "warn",
-      "details": "warn: No aligned source text: names in the source were not checked."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
@@ -95,8 +123,8 @@
       "chapterHash": "5dc46b75f883fc2ca6930a31a6d76eb7e86fe5cd0abec587af5a07e160d8cfce",
       "name": "length",
       "version": 2,
-      "result": "warn",
-      "details": "warn: No usable alignment or source text: the length ratio was not measured."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

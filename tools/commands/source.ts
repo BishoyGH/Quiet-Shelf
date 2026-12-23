@@ -2,11 +2,12 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { and, eq } from 'drizzle-orm';
+import { and, eq, isNull, or } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { alignmentEdits, alignments, chapters, sources } from '../../src/db/schema';
+import { alignmentEdits, alignments, chapters, glossary, sources } from '../../src/db/schema';
+import { nameSigns } from '../checks/terms';
 import { hashText } from '../db/hash';
-import { AUTO_REASON, align, gaps, isGap, isJudged } from '../source/align';
+import { AUTO_REASON, align, furniture, gaps, isFurniture, isGap, isJudged } from '../source/align';
 import { type Fetcher, fetchSource, fetchUrl, readSource, toParagraphs } from '../source/fetch';
 import {
   assertReadable,
@@ -208,7 +209,12 @@ export function alignCommand(argv: string[]): string {
     const all = toParagraphs(raw);
     const [from, to] = paragraphRange(values, all.length);
     const arabic = toParagraphs(chapter.body);
-    let beads = align(arabic, all.slice(from - 1, to)).map((b) => ({
+    const terms = db
+      .select()
+      .from(glossary)
+      .where(or(isNull(glossary.work), eq(glossary.work, work.slug)))
+      .all();
+    let beads = align(arabic, all.slice(from - 1, to), nameSigns(terms)).map((b) => ({
       ...b,
       source: b.source.map((x) => x + from - 1),
     }));
@@ -246,10 +252,12 @@ export function alignCommand(argv: string[]): string {
         .map((a) => [gapName(a), a.reason]),
     );
     const nameOf = (b: (typeof beads)[number]) => gapName({ arabicParagraphs: b.arabic, sourceParagraphs: b.source });
+    const known = (b: (typeof beads)[number]) =>
+      b.arabic.length ? furniture('arabic', arabic[b.arabic[0] - 1]) : furniture('source', all[b.source[0] - 1]);
     const reasonOf = (b: (typeof beads)[number]) =>
-      b.arabic.length && b.source.length ? (joins.get(b) ?? null) : (reasons.get(nameOf(b)) ?? AUTO_REASON);
+      b.arabic.length && b.source.length ? (joins.get(b) ?? null) : (reasons.get(nameOf(b)) ?? known(b) ?? AUTO_REASON);
     const kept = new Set(beads.filter((b) => isJudged({ reason: reasonOf(b) })).map(nameOf));
-    const lost = judged.filter((a) => !kept.has(gapName(a)));
+    const lost = judged.filter((a) => !kept.has(gapName(a)) && !isFurniture(a.reason));
     const next = beads.map((b) => ({
       chapterHash: chapter.bodyHash,
       sourceHash: row.textHash as string,
