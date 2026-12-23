@@ -238,6 +238,20 @@
     "text": "Verified by a fresh session (claude-opus-5-6) against Weird Tales, February 1925.\n\n- Sample: paragraphs 1, 4, 6, 10, 16, 22, 24, 28, 30, 37, compared word by word. The rest of the chapter was read once against the source.\n- Alignment: source paragraphs 8 to 43 hold the whole chapter. The one decision by hand (the author's line) hides no omission.\n- Earlier findings: both major ones (paragraphs 3 and 12) are fixed correctly, and the same errors do not occur elsewhere.\n- New findings: no critical or major. Three minor, left open: paragraph 4 (\"would never tell me\"), paragraph 6 (\"immemorial years\"), paragraph 8 (\"tenor\" is lost).\n\nVerdict: passed.\n"
   },
   {
+    "id": "01a2a394-9b3c-7358-824e-8ca8cba32d54",
+    "kind": "style",
+    "origin": "qs",
+    "heading": "Title and festival",
+    "text": "The owner chose the title «العيد» on 2026-12-23. The festival of the story is a secret religious feast, so the text says «العيد» and «إحياء العيد», never «المهرجان», which is a public show.\n"
+  },
+  {
+    "id": "01a2a394-a047-70bf-9a82-b396f52330d6",
+    "kind": "style",
+    "origin": "qs",
+    "heading": "The name of the original's own language",
+    "text": "When a narrator or character names the language he writes, speaks or translates into, and that language is the one of the original (\"such English as I can make\"), leave the name of the language out: «أنقلها بقدر ما أستطيع». Do not write «العربية» in its place. Where the language itself matters to the story (a lesson, an accent, a foreigner who does not understand it), keep its real name. Owner decision, 2026-12-23.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

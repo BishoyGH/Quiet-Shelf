@@ -67,7 +67,7 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.8 Looking-Glass illustrations.** They come from Wikisource/Commons, while the rule in `CLAUDE.md` says Gutenberg only.
   - Needs: nothing
   - Done when: the rule is widened or the images are replaced.
-- [ ] **P0.9 Two wordings that reach beyond one sentence.** (a) The title of `the-festival`: «المهرجان» is a public show, and the story is about a secret religious feast («العيد»). (b) What a narrator says who calls English his own language: The Festival now says that he translates into Arabic.
+- [x] **P0.9 Two wordings that reach beyond one sentence.** (a) The title of `the-festival`: «المهرجان» is a public show, and the story is about a secret religious feast («العيد»). (b) What a narrator says who calls English his own language: The Festival said that he translates into Arabic. The owner decided on 2026-12-23: (a) «العيد»; (b) the name of the language is left out, «أنقلها بقدر ما أستطيع». The by-line of `the-outsider`, which names the title, follows with its revision (P6.4).
   - Needs: nothing
   - Done when: both are recorded as `style` notes, (b) for all works.
 
