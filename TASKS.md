@@ -54,10 +54,10 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.4 Genres.** Check the genre of each work in `src/data/site.ts`; they were first guesses.
   - Needs: nothing
   - Done when: corrections are made, or the list is approved as it is.
-- [ ] **P0.5 Wording questions.** In Jekyll and Hyde, "Mr. Seek" is explained in brackets in the text, and "Queer Street" was «الشارع المريب». Arkham is «أركام», though «أركهام» is closer to the English sound. "Queer Street" is settled (2026-12-23): it is given by its meaning, «ورطة».
+- [x] **P0.5 Wording questions.** In Jekyll and Hyde, "Mr. Seek" is explained in brackets in the text, and "Queer Street" was «الشارع المريب». Arkham is «أركام», though «أركهام» is closer to the English sound. "Queer Street" is settled (2026-12-23): it is given by its meaning, «ورطة». The others were settled the same day: "Mr. Seek" is explained in a footnote, and Arkham stays «أركام», because the h is silent.
   - Needs: nothing
   - Done when: each answer is in the glossary.
-- [ ] **P0.6 Licence note.** `LICENSE-TRANSLATIONS.md` still says to choose between CC0 and CC BY before launch, The site footer already says CC0.
+- [x] **P0.6 Licence note.** `LICENSE-TRANSLATIONS.md` still says to choose between CC0 and CC BY before launch. The site footer already says CC0.
   - Needs: nothing
   - Done when: the note is removed and the file names the right folder.
 - [ ] **P0.7 Rights of "The Challenge from Beyond".** The claim that its 1935 copyright was not renewed comes from Wikisource and was not checked against the Copyright Office records.
@@ -514,3 +514,6 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.7 Gaps inside slanted words.** On a narrow page, a slanted (`_..._`) line that is justified shows gaps between joined letters. Seen at 390 px in Chrome on the first line of `vanka`; the upright text beside it is right.
   - Needs: nothing
   - Done when: slanted Arabic keeps its letters joined at every width (`src/styles/reader.css`).
+- [ ] **BUG.8 English heading over footnotes.** Under a chapter with footnotes, the heading is the English word "Footnotes", and the link back has an English label. Seen on `jekyll-and-hyde` chapter 2; it is the same in the other 16 chapters that have footnotes.
+  - Needs: nothing
+  - Done when: both are Arabic.

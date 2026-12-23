@@ -160,6 +160,14 @@
     "work": "vanka"
   },
   {
+    "id": "01a2a2e3-198b-75b3-8174-568eee4ce2fe",
+    "english": "Mr. Seek",
+    "originalForm": null,
+    "arabic": "السيد سيك",
+    "notes": "Wordplay on Hyde/hide, explained in a footnote in chapter 2 (owner decision, 2026-12-23).",
+    "work": "jekyll-and-hyde"
+  },
+  {
     "id": "01d5586928efba74",
     "english": "Eaglet",
     "originalForm": null,
@@ -12468,7 +12476,7 @@
     "english": "Arkham",
     "originalForm": null,
     "arabic": "أركام",
-    "notes": null,
+    "notes": "Kept by the owner on 2026-12-23: the h is silent, so not «أركهام».",
     "work": null
   },
   {
