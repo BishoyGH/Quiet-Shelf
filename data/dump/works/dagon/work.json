@@ -30,8 +30,15 @@
       "position": 1,
       "title": "داغون",
       "note": null,
-      "bodyHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "bodyHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a358-4892-7392-8e96-abaf78ce80db",
+      "chapter": 1,
+      "session": "fa8387f4-d562-4344-953b-aa1086ef916c"
     }
   ],
   "images": [],
@@ -41,8 +48,8 @@
       "role": "original",
       "language": "en",
       "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_2/Issue_3/Dagon",
-      "edition": null,
-      "rights": null,
+      "edition": "Weird Tales, vol. 2, no. 3 (October 1923)",
+      "rights": "Public domain: published in the United States before 1931; Lovecraft died in 1937.",
       "textHash": "550f0966db800165188f704208188e6693b2ab85b9a83caa9706a2361a66db7a"
     }
   ],
@@ -50,7 +57,7 @@
     {
       "chapter": 1,
       "sourceId": "7526f33da64a2f2e",
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "sourceHash": "550f0966db800165188f704208188e6693b2ab85b9a83caa9706a2361a66db7a",
       "matches": "1: 2:8+9+10+11 3:12 4:13 5:14 6:15 7:16 8:17 9:18 10:19 11: 12:20 13:21 14:22 15:23 16:24 17:25 18:26 19:27 20:28 21: 22:29 23:30 24:31 25:32",
       "reasons": {
@@ -74,12 +81,19 @@
       "sourceId": "7526f33da64a2f2e",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:10:04.642Z"
+    },
+    {
+      "id": "01a2a358-f81a-725e-aa49-ceeca8870412",
+      "chapter": 1,
+      "sourceId": "7526f33da64a2f2e",
+      "session": "fa8387f4-d562-4344-953b-aa1086ef916c",
+      "at": "2026-12-23T14:40:46.618Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -87,7 +101,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -95,7 +109,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -103,7 +117,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -111,7 +125,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -119,7 +133,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -127,14 +141,339 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9548e0f91ba0bd93602451655f5a8d440c903b73da0a642529684df39d0cd9ea",
+      "chapterHash": "99053c664de4b554fc058a6b30421371d851df2d68d5fc59027645a0a6cb594d",
       "name": "metadata",
       "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
+      "result": "pass",
+      "details": null
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "chapter": 1,
+      "stage": "review",
+      "session": "fa8387f4-d562-4344-953b-aa1086ef916c",
+      "model": "claude-opus-5-6",
+      "sourceHash": "550f0966db800165188f704208188e6693b2ab85b9a83caa9706a2361a66db7a",
+      "textHashBefore": "16fc399c752f096e0c1e1bfa3383c8d384a2295c216f9684486df70c87b30a2b",
+      "textHashAfter": "b855090371d3080fe99d16531babeeefb783c28cb5a78abaa7706ec8cbc6fa64",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 4,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:37:20.802Z",
+      "finishedAt": "2026-12-23T14:41:37.141Z",
+      "sample": null,
+      "sampleDoneAt": null
+    }
+  ],
   "bibleQuotes": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "01a2a357-e048-776b-b5d6-2f97e9811cd9",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 3,
+      "sourceQuote": "So liberal, indeed, was the discipline of our captors",
+      "arabicBefore": "وكان انضباط آسرينا متساهلًا إلى حد أنني",
+      "arabicAfter": "بل كان آسرونا متساهلين في حراستنا إلى حد أنني",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-e29d-7458-b9bc-f5278fe1415e",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 5,
+      "sourceQuote": "half sucked into a slimy expanse",
+      "arabicBefore": "وجدت نفسي مغروسًا إلى نصفي في مساحة",
+      "arabicAfter": "وجدت نفسي غائصًا إلى نصفي في مساحة",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-e4bf-7333-9b2c-8d569efa3418",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 8,
+      "sourceQuote": "afforded a slight shade as the sun moved across the heavens",
+      "arabicBefore": "يوفّر ظلًّا طفيفًا كلما انتقلت الشمس في السماء",
+      "arabicAfter": "يوفّر ظلًّا خفيفًا مع انتقال الشمس في السماء",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-e758-7228-a474-9a875f696d52",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 9,
+      "sourceQuote": "I was too much concerned with graver things to mind so slight an evil",
+      "arabicBefore": "لكنني كنت مشغولًا بما هو أخطر من أن أُعير هذا الشرّ الصغير اهتمامي",
+      "arabicAfter": "لكن أمورًا أخطر كانت تشغلني عن الاهتمام بهذا الشرّ الصغير",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-e9d9-75e0-9e27-277e241b8dc0",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 10,
+      "sourceQuote": "why my dreams were so wild that night",
+      "arabicBefore": "جامحة هكذا؛",
+      "arabicAfter": "جامحة إلى هذا الحد؛",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-eb8a-72d9-bd78-58693dd1cc6b",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 10,
+      "sourceQuote": "I saw how unwise I had been to travel by day",
+      "arabicBefore": "رأيت كم كنت غير حكيم في السير نهارًا",
+      "arabicAfter": "أدركت كم أخطأت حين سرت نهارًا",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-ed9d-71a0-965f-3bb3d1d9cf49",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 10,
+      "sourceQuote": "the ascent which had deterred me at sunset",
+      "arabicBefore": "على الصعود الذي صدّني عنه الغروب",
+      "arabicAfter": "على الصعود الذي أحجمت عنه عند الغروب",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-ef82-7044-8d5a-8fb9b7ab6d14",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 13,
+      "sourceQuote": "stood on the gentler slope beneath",
+      "arabicBefore": "ووقفت على المنحدر الألطف تحتها",
+      "arabicAfter": "ووقفت على المنحدر الأقل ميلًا تحتها",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-f183-77c8-ad07-07fb6850ba6c",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 14,
+      "sourceQuote": "gleamed whitely in the newly bestowed rays of the ascending moon",
+      "arabicBefore": "جسم يلمع بياضه في الأشعة الجديدة الممنوحة من القمر الصاعد",
+      "arabicAfter": "جسم يلمع بياضه في الأشعة التي بدأ القمر الصاعد يلقيها عليه",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-f405-74c8-a44b-525821a8681e",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 14,
+      "sourceQuote": "I soon assured myself; but I was conscious of a distinct impression",
+      "arabicBefore": "وقد أقنعتُ نفسي سريعًا أنه مجرد قطعة حجر ضخمة؛ لكنني كنت واعيًا بانطباع واضح أن شكله",
+      "arabicAfter": "وسرعان ما تأكدت من أنه مجرد قطعة حجر ضخمة؛ لكن تكوّن لديّ انطباع واضح بأن شكله",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-f5d6-74a4-9187-f50794ea0473",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 15,
+      "sourceQuote": "Dazed and frightened, yet not without a certain thrill of the scientist’s or archaeologist’s delight, I examined",
+      "arabicBefore": "كنت مذهولًا خائفًا، ولكن لا من دون رعشة طرب كتلك التي تصيب العالِم أو عالم الآثار، رحت أتفحّص",
+      "arabicAfter": "كنت مذهولًا خائفًا، لكنني لم أخلُ من رعشة طرب كتلك التي تصيب العالِم أو عالم الآثار، فرحت أتفحّص",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-f7d9-70d5-87cd-6627b3355e61",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 16,
+      "sourceQuote": "on whose surface I could now trace both inscriptions and crude sculptures",
+      "arabicBefore": "وقد أمكنني الآن أن أتتبع على سطحه",
+      "arabicAfter": "وقد أمكنني الآن أن أتبيّن على سطحه",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-fa30-70d9-b83e-de7ae52e099c",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 17,
+      "sourceQuote": "the mere remembrance makes me grow faint",
+      "arabicBefore": "لأن مجرد التذكّر يكاد يُغشي عليّ",
+      "arabicAfter": "لأن مجرد تذكّرها يكاد يُفقدني الوعي",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-fc2c-72ed-8bf1-2452fe55a920",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 17,
+      "sourceQuote": "other features less pleasant to recall",
+      "arabicBefore": "وسمات أخرى يصعب تذكّرها",
+      "arabicAfter": "وسمات أخرى لا يسرّ المرء أن يتذكّرها",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a357-fecd-73d2-a255-130a8428ed5c",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 17,
+      "sourceQuote": "chiselled badly out of proportion with their scenic background",
+      "arabicBefore": "بدت منحوتة دون تناسب مع خلفيتها",
+      "arabicAfter": "بدت منحوتة دون أي تناسب مع خلفيتها",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-00da-7399-8bbe-b2bf4605e56c",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 17,
+      "sourceQuote": "a whale represented as but little larger than himself",
+      "arabicBefore": "وهو يقتل حوتًا لا يزيد حجمه كثيرًا على حجمه",
+      "arabicAfter": "وهو يقتل حوتًا لا يكبره إلا قليلًا",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-02f0-73fb-bf29-0ad5c23f04cf",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 18,
+      "sourceQuote": "Awestruck at this unexpected glimpse",
+      "arabicBefore": "ومذهولًا أمام هذه اللمحة غير المتوقعة إلى ماضٍ يفوق تصوّر أجرأ علماء الإنسان، وقفتُ أتأمل، والقمر",
+      "arabicAfter": "ووقفتُ أتأمل، مذهولًا أمام هذه اللمحة غير المتوقعة من ماضٍ يفوق تصوّر أجرأ علماء الإنسان، والقمر",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-04ff-7269-b6ce-ef12149eeb2d",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 19,
+      "sourceQuote": "Vast, Polyphemus-like, and loathsome, it darted",
+      "arabicBefore": "ضخم كالعملاق بوليفيموس، بغيض، اندفع كوحش",
+      "arabicAfter": "كان ضخمًا كالعملاق بوليفيموس، بغيضًا، فاندفع كوحش",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-06d9-7719-b39c-700336465b75",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 19,
+      "sourceQuote": "its gigantic scaly arms",
+      "arabicBefore": "بذراعيه الضخمتين المتقشّرتين",
+      "arabicAfter": "بذراعيه الضخمتين المكسوّتين بالحراشف",
+      "category": "meaning",
+      "severity": "major",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-08f2-773b-8e73-2535f3e8f3a7",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 22,
+      "sourceQuote": "a San Francisco hospital; brought thither by the captain",
+      "arabicBefore": "نقلني إليها قبطان",
+      "arabicAfter": "نقلني إليه قبطان",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-0b32-71f3-94f0-9d7405292ba7",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 22,
+      "sourceQuote": "he was hopelessly conventional",
+      "arabicBefore": "أنه تقليدي لا أمل فيه",
+      "arabicAfter": "أنه تقليدي التفكير إلى حد ميؤوس منه",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-0d3d-70a3-bf18-8ff35c214170",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 23,
+      "sourceQuote": "having written a full account",
+      "arabicBefore": "بعد أن كتبت رواية كاملة لإفادة",
+      "arabicAfter": "بعد أن كتبت ما جرى كاملًا لإفادة",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-0fd7-715d-97c4-d4ef7753e5b3",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 23,
+      "sourceQuote": "as I lay sun-stricken and raving in the open boat",
+      "arabicBefore": "وأنا ممدد، مصاب بضربة شمس، هاذٍ في القارب المكشوف",
+      "arabicAfter": "وأنا ممدد أهذي من ضربة شمس في القارب المكشوف",
+      "category": "grammar",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-11bb-70e9-b81d-5b2925b01e55",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 24,
+      "sourceQuote": "ever does there come before me a hideously vivid vision in reply",
+      "arabicBefore": "لكن يأتيني دائمًا جوابًا عليه خيال حيّ بشع",
+      "arabicAfter": "لكن الجواب يأتيني دائمًا في رؤيا شديدة الوضوح والبشاعة",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a358-1395-739e-b1b7-357c85e70da0",
+      "review": "01a2a355-d422-71e0-bcd1-97df1c83d6e6",
+      "paragraph": 24,
+      "sourceQuote": "submarine obelisks of water-soaked granite",
+      "arabicBefore": "على مسلّات تحت الماء من غرانيت نقعه الماء",
+      "arabicAfter": "على مسلّات غارقة من غرانيت مشبع بالماء",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    }
+  ]
 }

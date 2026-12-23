@@ -203,6 +203,13 @@
     "text": "Verifier: claude-opus-5-6, a fresh session that did not draft, change or review the chapter.\n\nSample: 10 of 31 paragraphs (1, 6, 7, 12, 14, 16, 18, 21, 22, 28), compared with Gutenberg #2148 before the earlier findings were opened. The source range 413 to 442 holds the whole story; the only hand decision (the author's line) hides no omission.\n\nOwn findings: 2 minor, left open for the next time the chapter is opened: the passive \"أُشعرَت\" in paragraph 7, and two relative clauses in a row in paragraph 22. No critical or major problem.\n\nFixes: all 15 major findings of the review were checked against the source and the present text. All are right; none was reopened. The emphasis bug (a letter attached to the opening mark) was searched for in the whole chapter and does not occur again.\n\nVerdict: passed.\n"
   },
   {
+    "id": "01a2a359-c144-742d-a35a-7db0ef85c3c9",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 25 paragraphs of the chapter with paragraphs 8 to 32 of the source (Weird Tales, October 1923, Wikisource), sentence by sentence. Nothing is missing or added. Source paragraphs 8 to 10 are the magazine's heading, and 33 is its notice of the series; neither belongs to the story.\n\nFindings: 25, all fixed (3 major, 22 minor). The major ones were wrong meanings: the climb \"which had deterred me at sunset\", \"features less pleasant to recall\", and \"scaly arms\". The minor ones were mostly calques and loose syntax.\n\nStructure: the two breaks between scenes match the spaces and drop initials of the source page, and the italics of \"that hand!\" are in the source. The by-line is added by the site.\n\nPage: seen in full in headless Chrome at 390 and 1280 px, in the dark green theme only. No layout fault, no grey code block. The story has no pictures and no reader note.\n\nMetadata: the edition and rights of the source were added.\n\nOpen points of the old report: \"half sucked into\" was reworded; \"monolith\" stays نُصُب, as in the glossary; \"had know\" is a misprint for \"had known\" and is translated so.\n\nDoubts for the verifier:\n- \"Philistine legend\" is الأسطورة الفلسطينية القديمة, the adjective that the Van Dyck Bible uses for the Philistines and the form in The Shadow over Innsmouth. A reader could take it for the modern word.\n- \"the Fish-God\" is إله السمك (god of fish); الإله السمكة is also possible.\n- The completeness warning (22 against 25) comes from the three heading lines of the source.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
