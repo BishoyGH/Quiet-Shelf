@@ -182,6 +182,20 @@ export function work(argv: string[]): string {
     }
     if (action === 'set') {
       const found = requireWork(db, slug);
+      if (values.batch && values.batch !== found.batch) {
+        // A failed audit counts for the works that are in its batch now, so a move would escape it, or bring it along.
+        const audited = db
+          .select({ slug: s.works.slug, batch: s.works.batch })
+          .from(s.reviews)
+          .innerJoin(s.works, eq(s.reviews.work, s.works.slug))
+          .where(and(eq(s.reviews.stage, 'audit'), eq(s.reviews.verdict, 'failed')))
+          .all()
+          .find((x) => x.slug === slug || x.batch === values.batch || (x.batch && x.batch === found.batch));
+        if (audited)
+          throw new Error(
+            `An audit of ${audited.slug} (batch ${audited.batch ?? 'none'}) failed, so ${slug} cannot change its batch.`,
+          );
+      }
       db.$client.transaction(() => {
         const changes = {
           ...(given as Partial<typeof found>),

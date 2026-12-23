@@ -17,6 +17,7 @@ export type Records = {
   edits: (typeof s.chapterEdits.$inferSelect)[]; // oldest first
   checks: (typeof s.checks.$inferSelect)[];
   reviews: (typeof s.reviews.$inferSelect)[]; // oldest first
+  failedAudits: (typeof s.reviews.$inferSelect)[]; // of any chapter of this work or of its batch
   findings: (typeof s.findings.$inferSelect)[];
   aligned: typeof s.sources.$inferSelect | undefined; // the original, or the relay if only that is aligned
   alignment: (typeof s.alignments.$inferSelect)[]; // with that source
@@ -62,6 +63,20 @@ export function recordsFor(db: Db, work: string, number: number): Records {
     .where(and(eq(s.reviews.work, work), eq(s.reviews.chapter, number)))
     .orderBy(s.reviews.id)
     .all();
+  const batch = db.select({ batch: s.works.batch }).from(s.works).where(eq(s.works.slug, work)).get()?.batch;
+  const failedAudits = db
+    .select({ audit: s.reviews })
+    .from(s.reviews)
+    .innerJoin(s.works, eq(s.reviews.work, s.works.slug))
+    .where(
+      and(
+        eq(s.reviews.stage, 'audit'),
+        eq(s.reviews.verdict, 'failed'),
+        batch ? eq(s.works.batch, batch) : eq(s.works.slug, work),
+      ),
+    )
+    .all()
+    .map((r) => r.audit);
   const findings = db
     .select({ finding: s.findings })
     .from(s.findings)
@@ -87,6 +102,7 @@ export function recordsFor(db: Db, work: string, number: number): Records {
     edits,
     checks,
     reviews,
+    failedAudits,
     findings,
     aligned,
     alignment,
@@ -95,6 +111,20 @@ export function recordsFor(db: Db, work: string, number: number): Records {
 }
 
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';
+
+// The findings that keep the chapter from approval. Those of an unfinished audit do not count: it may never end.
+// They do once a review has passed after them, because that review had to settle them.
+export const blocking = (r: Records) => {
+  const unfinished = new Set(r.reviews.filter((x) => x.stage === 'audit' && !x.verdict).map((x) => x.id));
+  const reviewed = r.reviews
+    .filter((x) => x.stage === 'review' && x.verdict === 'passed')
+    .map((x) => Date.parse(x.finishedAt as string));
+  // A UUIDv7 starts with the time it was made.
+  const madeAt = (id: string) => Number.parseInt(id.replaceAll('-', '').slice(0, 12), 16);
+  return r.findings.filter(
+    (f) => blocks(f) && (!unfinished.has(f.review) || reviewed.some((at) => at >= madeAt(f.id))),
+  );
+};
 
 // The checks that failed, or were not run, on the current text with the current rules.
 export const checkProblems = ({ chapter, checks }: Records): string[] =>
@@ -105,12 +135,13 @@ export const checkProblems = ({ chapter, checks }: Records): string[] =>
 
 export function stateOf(r: Records): State {
   if (checkProblems(r).length) return 'draft';
-  if (r.findings.some(blocks)) return 'checked';
-  // A failed verification or audit sends the chapter back: only later records count.
-  // Sessions can overlap, so it is the time of finishing that counts.
-  const failed = r.reviews
-    .filter((x) => x.stage !== 'review' && x.verdict === 'failed')
-    .reduce((last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last), '');
+  if (blocking(r).length) return 'checked';
+  // A failed verification sends the chapter back, and a failed audit every chapter of the batch: only later records
+  // count. Sessions can overlap, so it is the time of finishing that counts.
+  const failed = [...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed'), ...r.failedAudits].reduce(
+    (last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last),
+    '',
+  );
   const current = r.reviews.filter(
     (x) =>
       x.finishedAt !== null &&

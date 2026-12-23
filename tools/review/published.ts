@@ -34,12 +34,20 @@ export function lostWorks(before: string[], db: Db): string[] {
     const lost = (chapters.get(work) ?? [])
       .map((n) => recordsFor(db, work, n))
       .filter((r) => stateOf(r) !== 'approved');
-    const latest = (r: (typeof lost)[number]) =>
-      r.reviews
-        .filter((x) => x.stage !== 'review' && x.finishedAt !== null)
-        .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
-        .at(-1);
-    return lost.length > 0 && lost.every((r) => latest(r)?.verdict === 'failed');
+    // The last verification failed, or a failed audit of the batch is later than the review or the verification that
+    // the approval rested on. A chapter never verified, such as one added since, had no approval to lose.
+    const onPurpose = (r: (typeof lost)[number]) => {
+      const last = (stage: 'review' | 'verify') =>
+        r.reviews
+          .filter((x) => x.stage === stage && x.finishedAt !== null && (stage === 'verify' || x.verdict === 'passed'))
+          .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
+          .at(-1);
+      const verified = last('verify');
+      if (!verified || verified.verdict === 'failed') return !!verified;
+      const [since] = [last('review')?.finishedAt ?? '', verified.finishedAt as string].sort();
+      return r.failedAudits.some((x) => (x.finishedAt as string) > since);
+    };
+    return lost.length > 0 && lost.every(onPurpose);
   };
   return before.filter((work) => !published.has(work) && !reopened(work)).sort();
 }

@@ -1,10 +1,19 @@
-// qs review start|finding|finish, qs verify start|sample|finding|finish
+// qs review start|finding|finish, qs verify start|sample|finding|finish, qs audit start|sample|finding|finish
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { alignments, CATEGORIES, FINDING_STATUSES, findings, reviews, SEVERITIES, VERDICTS } from '../../src/db/schema';
+import {
+  alignments,
+  CATEGORIES,
+  FINDING_STATUSES,
+  findings,
+  type REVIEW_STAGES,
+  reviews,
+  SEVERITIES,
+  VERDICTS,
+} from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
@@ -12,8 +21,13 @@ import { readSource, toParagraphs } from '../source/fetch';
 import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
-type Stage = 'review' | 'verify';
+type Stage = (typeof REVIEW_STAGES)[number];
 type Finding = Records['findings'][number];
+
+const NAMES: Record<Stage, string> = { review: 'Review', verify: 'Verification', audit: 'Audit' };
+// A failed audit reopens a whole batch, so it is only for a fault in the text, never for an audit that was disturbed.
+const giveUp = (stage: Stage) =>
+  stage === 'audit' ? 'Leave this audit unfinished and use a fresh session.' : 'Finish with --verdict failed.';
 
 const SCORES = ['accuracy', 'completeness', 'msa', 'readability', 'glossary'];
 const text = { type: 'string' } as const;
@@ -156,8 +170,8 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   const dir = v.dir ?? SOURCES;
   const instructions = (sample: number[]) =>
     [
-      `Verification of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
-      `Do not open the review's findings or work.json. Then run: qs verify sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
+      `${NAMES[stage]} of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
+      `Do not open the earlier findings or work.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
       '',
       sampleText(db, r, sample),
       alignmentText(r, dir),
@@ -167,14 +181,14 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   if (own && own.stage === stage && !own.verdict) {
     if (stage === 'review') return `This session is already reviewing ${name}.`;
     if (own.textHashBefore !== r.contentHash)
-      throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+      throw new Error(`The text changed since this session started. ${giveUp(stage)}`);
     return own.sampleDoneAt ? `This session has finished the sample of ${name}.` : instructions(own.sample ?? []);
   }
   if (own) throw new Error(`This session already has a ${own.stage} of ${name}. Use a fresh session.`);
   if (r.editors.has(session))
     throw new Error(`This session drafted or changed ${name}, so it cannot ${stage} it. Use a fresh session.`);
-  if (stage === 'verify' && r.alignmentEdits.some((e) => e.session === session))
-    throw new Error(`This session changed the alignment of ${name}, so it cannot verify it. Use a fresh session.`);
+  if (stage !== 'review' && r.alignmentEdits.some((e) => e.session === session))
+    throw new Error(`This session changed the alignment of ${name}, so it cannot ${stage} it. Use a fresh session.`);
   if (!r.sourceHash)
     throw new Error(
       `The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first, or \`qs source record\` for a text saved by hand.`,
@@ -184,6 +198,8 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
     throw new Error(
       `${file} is missing or is not the recorded source text. Run \`qs source fetch ${chapter.work}\` first.`,
     );
+  if (stage === 'audit' && stateOf(r) !== 'approved')
+    throw new Error(`${name} is not approved. Only approved text is audited.`);
   if (stage === 'verify') {
     assertChecked(r);
     const state = stateOf(r);
@@ -193,7 +209,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
     if (state === 'approved') throw new Error(`${name} is already approved.`);
   }
   if (!v.model?.trim()) throw new Error('Say which model this session runs: --model <name>.');
-  const sample = stage === 'verify' ? pickSample(count) : null;
+  const sample = stage === 'review' ? null : pickSample(count);
   db.insert(reviews)
     .values({
       id: Bun.randomUUIDv7(),
@@ -225,7 +241,7 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
 
 function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
   if (own.textHashBefore !== r.contentHash)
-    throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+    throw new Error(`The text changed since this session started. ${giveUp(own.stage)}`);
   const done = parseParagraphs(v.paragraphs, toParagraphs(r.chapter.body).length);
   const missing = (own.sample ?? []).filter((n) => !done.has(n));
   if (missing.length) throw new Error(`Still to compare from the sample: ${missing.join(', ')}.`);
@@ -251,9 +267,16 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
   const read = (key: 'source-quote' | 'before' | 'after' | 'reason') =>
     v[key] === undefined ? undefined : assertReadable(v[key], `--${key}`);
   const old = v.id === undefined ? undefined : r.findings.find((f) => f.id === v.id);
-  const hidden = own.stage === 'verify' && !own.sampleDoneAt;
+  const hidden = own.stage !== 'review' && !own.sampleDoneAt;
   if (v.id !== undefined && (!old || (hidden && old.review !== own.id)))
     throw new Error(`No finding ${v.id} that this session can change.`);
+  // What an audit that never finished left open is settled by the next one.
+  const abandoned =
+    own.stage === 'audit' &&
+    old?.status === 'open' &&
+    r.reviews.some((x) => x.id === old.review && x.id !== own.id && x.stage === 'audit' && !x.verdict);
+  if (own.stage === 'audit' && old && old.review !== own.id && !abandoned)
+    throw new Error('An audit does not change earlier findings. If one was not fixed, add a finding of your own.');
   const count = toParagraphs(r.chapter.body).length;
   const paragraph = v.paragraph === undefined ? undefined : Number(v.paragraph);
   if (paragraph !== undefined && (!Number.isInteger(paragraph) || paragraph < 1 || paragraph > count))
@@ -273,24 +296,25 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
     reason: read('reason') ?? keep?.reason ?? null,
   };
   if (
-    own.stage === 'verify' &&
+    own.stage !== 'review' &&
     old &&
     old.review !== own.id &&
+    !abandoned &&
     (row.status !== 'open' || row.severity !== old.severity)
   )
     throw new Error(
-      'A verifier can only reopen a finding of an earlier session (--status open), not close or regrade it.',
+      'Only a review closes or regrades a finding of an earlier session. This session can only reopen a finding (--status open).',
     );
-  // A critical or major problem found here sends the chapter back to review, so its finder cannot settle it.
+  // A critical or major problem found by a verification or an audit sends the chapter back to review, so its finder cannot settle it.
   // Only a mistaken finding can be withdrawn, by rejecting it.
-  if (own.stage === 'verify' && (!old || old.review === own.id)) {
+  if (own.stage !== 'review' && (!old || old.review === own.id || abandoned)) {
     if (row.severity !== 'minor' && row.status === 'fixed')
       throw new Error(
-        'A verifier cannot mark a critical or major finding as fixed. Finish with --verdict failed, or reject the finding with a reason if it was a mistake.',
+        'Only a review can mark a critical or major finding as fixed. Finish with --verdict failed, or reject the finding with a reason if it was a mistake.',
       );
     if (old && old.severity !== 'minor' && row.severity === 'minor')
       throw new Error(
-        'A verifier cannot lower a critical or major finding to minor. If it was a mistake, reject it with a reason.',
+        'A critical or major finding cannot be lowered to minor here. If it was a mistake, reject it with a reason.',
       );
   }
   if (row.status === 'rejected' && !row.reason) throw new Error('A rejected finding needs --reason.');
@@ -319,23 +343,28 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   const changed = own.textHashBefore !== r.contentHash;
   const open = r.findings.filter((f) => f.status === 'open');
   const unseen = r.alignmentEdits.some(
-    (e) => e.at > own.startedAt && (own.stage === 'verify' || e.session !== own.session),
+    (e) => e.at > own.startedAt && (own.stage !== 'review' || e.session !== own.session),
   );
+  if (own.stage === 'audit') {
+    if (changed || unseen || own.sourceHash !== r.sourceHash)
+      throw new Error(`The text, source or alignment changed since this audit started. ${giveUp(own.stage)}`);
+    if (!own.sampleDoneAt) throw new Error('Compare the sample first, then run `qs audit sample`.');
+  }
   let coverage: number;
   if (own.stage === 'review') {
     const done = v.paragraphs === undefined && verdict === 'failed' ? 0 : parseParagraphs(v.paragraphs, count).size;
     coverage = count ? done / count : 0;
   } else {
-    if (v.paragraphs !== undefined) throw new Error('A verification reports its paragraphs with `qs verify sample`.');
+    if (v.paragraphs !== undefined) throw new Error(`The paragraphs are reported with \`qs ${own.stage} sample\`.`);
     coverage = own.sampleDoneAt && count ? Math.min(1, (own.sample ?? []).length / count) : 0;
   }
 
   if (verdict === 'passed') {
     if (own.sourceHash !== r.sourceHash)
-      throw new Error('The source changed since this session started. Finish with --verdict failed.');
+      throw new Error(`The source changed since this session started. ${giveUp(own.stage)}`);
     if (unseen)
       throw new Error(
-        'The alignment changed after this session started, so the change was not shown to it. Finish with --verdict failed; a fresh session takes over.',
+        `The alignment changed after this session started, so the change was not shown to it. ${giveUp(own.stage)} A fresh session takes over.`,
       );
     if (own.stage === 'review') {
       if (coverage < 1)
@@ -347,12 +376,15 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
         );
       if (open.length) throw new Error(list('Fix each open finding, or reject it with a reason:', open));
     } else {
-      if (!own.sampleDoneAt) throw new Error('Compare the sample first, then run `qs verify sample`.');
-      if (changed)
-        throw new Error('The text changed since this verification started. Finish it with --verdict failed.');
+      if (!own.sampleDoneAt) throw new Error('Compare the sample first, then report it with the `sample` action.');
+      if (changed) throw new Error(`The text changed since this session started. ${giveUp(own.stage)}`);
       if (open.some(blocks)) throw new Error(list('These findings are open:', open.filter(blocks)));
     }
     assertChecked(r);
+  } else if (own.stage === 'audit' && !open.some((f) => blocks(f) && f.review === own.id)) {
+    throw new Error(
+      'A failed audit reopens the whole batch, so it needs a critical or major finding of its own: add it with `qs audit finding`.',
+    );
   } else if (own.stage === 'verify' && !changed && !unseen && own.sourceHash === r.sourceHash && !open.some(blocks)) {
     throw new Error('A failed verification needs a critical or major finding: add it with `qs verify finding`.');
   }
@@ -366,7 +398,8 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
     throw new Error(
       'The review that this verification started from no longer counts. Leave it unfinished and use a fresh session.',
     );
-  return `${own.stage === 'review' ? 'Review' : 'Verification'} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.`;
+  const batch = own.stage === 'audit' && verdict === 'failed' ? ' Every work of its batch is reopened.' : '';
+  return `${NAMES[own.stage]} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.${batch}`;
 }
 
 function run(stage: Stage, argv: string[]): string {
@@ -395,3 +428,4 @@ function run(stage: Stage, argv: string[]): string {
 
 export const review = (argv: string[]) => run('review', argv);
 export const verify = (argv: string[]) => run('verify', argv);
+export const auditStage = (argv: string[]) => run('audit', argv);
