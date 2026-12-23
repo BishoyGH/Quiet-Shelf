@@ -128,7 +128,7 @@ A second fresh session, neither drafter nor reviewer:
 2. Then checks every critical and major finding and its fix.
 3. Approves, or records new findings.
 
-The chapter goes back to review if session B finds a new critical or major problem, or changes the text. B never approves its own edits.
+The chapter goes back to review if session B finds a new critical or major problem, or changes the text. B never approves its own edits. Minor points that B finds stay open and do not cancel the approval: they are fixed when the chapter is next reopened for another reason (owner decision, 2026-12-23).
 
 ### 6. Approval
 
