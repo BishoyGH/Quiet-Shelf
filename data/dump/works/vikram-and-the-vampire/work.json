@@ -44,7 +44,7 @@
       "position": 2,
       "title": "المقدمة",
       "note": "تنبيه: في هذه المقدمة وصف لعقوبات قاسية ولطقوس نُسك وتعذيب للنفس، وفيها سخرية بيرتون من الأعراف الهندية. وكلها من عبارة بيرتون ومن نظرة عصره، ولا تمثّل رأي هذه الترجمة، وقد نُقلت كما هي.",
-      "bodyHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "bodyHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "draftSession": null
     },
     {
@@ -52,7 +52,7 @@
       "position": 3,
       "title": "القصة الأولى: في رجل خدع امرأة",
       "note": null,
-      "bodyHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "bodyHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "draftSession": null
     },
     {
@@ -92,7 +92,7 @@
       "position": 8,
       "title": "القصة السادسة: في ثلاثة رجال تنازعوا على امرأة",
       "note": null,
-      "bodyHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "bodyHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "draftSession": null
     },
     {
@@ -100,7 +100,7 @@
       "position": 9,
       "title": "القصة السابعة: في فرط حماقة كثير من الحكماء",
       "note": null,
-      "bodyHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "bodyHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "draftSession": null
     },
     {
@@ -154,6 +154,26 @@
       "id": "01a29d3a-01f6-75d8-967a-7560b3d7684f",
       "chapter": 3,
       "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
+    },
+    {
+      "id": "01a29e0b-4cae-715e-ab0f-3c6d8c031c33",
+      "chapter": 2,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e0b-4d45-70d5-9097-7e5b13ba0805",
+      "chapter": 3,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e0b-4dd9-7299-a615-ee767375b69f",
+      "chapter": 8,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e0b-4e68-702f-bd2b-a0c6528fbe68",
+      "chapter": 9,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -172,7 +192,7 @@
     {
       "chapter": 3,
       "sourceId": "298d09da04fb5782",
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
       "matches": "1:197 2+3:198+199 4+5:200+201 6+7:202+203 8:204 9+10:205+206 11+12:207+208 13+14:209+210 15+16:211+212 17+18:213+214 19+20:215+216 21:217+218 22+23:219 24+25:220+221 26:222 27+28:223 29+30:224 31+32:225+226 33+34:227+228 35+36:229+230 37+38+39:231 40:232+233+234 41+42:235+236 43:237+238 44+45:239+240 46+47:241+242 48+49:243+244 50+51:245+246 52+53:247+248 54+55:249+250 56+57:251+252 58+59:253+254 60+61:255+256 62+63:257+258 64+65:259+260 66+67:261+262 68+69:263+264 70+71:265+266 72:267 73+74:268+269 75+76:270+271 77+78:272+273 79+80:274+275 81+82:276+277 83+84:278+279 85:280 86+87:281+282 88+89:283+284 90+91:285+286 92+93:287+288 94+95:289+290 96:291 97+98:292+293 99+100:294+295 101:296+297 102+103:298 104+105:299+300 106+107:301 108+109:302+303 110+111:304+305 112+113:306+307 114+115:308+309 116+117:310+311 118+119:312+313 120+121:314+315 122:316+317 123+124:318+319 125+126:320 127+128:321+322 129+130:323+324 131+132:325+326 133+134:327+328 135+136:329+330 137+138:331+332 139:333 140+141:334+335 142+143:336+337 144+145:338 146+147:339+340 148:341 149+150:342+343 151+152:344 153:345+346 154+155+156:347 157:348+349+350"
     },
@@ -193,7 +213,7 @@
     {
       "chapter": 8,
       "sourceId": "298d09da04fb5782",
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "sourceHash": "27d248622929aaa8d3ca448eec3069dd5547b60743d6533df42f5491616da4d3",
       "matches": "1+2:689+690 3+4:691+692 5+6:693+694 7+8:695+696 9+10:697+698 11+12:699+700 13+14:701+702 15:703 16+17:704+705 18+19:706+707 20+21:708+709 22+23:710+711 24:712 25+26:713+714 27+28:715+716 29+30:717 31+32:718+719 33+34:720+721 35+36:722+723 37+38:724+725 39+40:726 41+42:727+728 43+44:729+730 45:731 46+47:732 48+49:733+734 50:735 51:736+737+738"
     },
@@ -240,6 +260,20 @@
       "sourceId": "298d09da04fb5782",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:58.870Z"
+    },
+    {
+      "id": "01a29e0c-4a76-70f7-9e4e-85625bb736c1",
+      "chapter": 3,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:55.350Z"
+    },
+    {
+      "id": "01a29e0c-4b65-73ac-9c45-6fe95f2e44df",
+      "chapter": 8,
+      "sourceId": "298d09da04fb5782",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:55.589Z"
     }
   ],
   "checks": [
@@ -271,7 +305,7 @@
       "chapter": 1,
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -279,7 +313,7 @@
       "chapter": 1,
       "chapterHash": "f8448be047d5a1e2d94c41fc0a6cb37eadccfc56657fef148c004155c3723c15",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -301,7 +335,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -309,7 +343,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -317,7 +351,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -325,23 +359,23 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «فقد فقد».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: وعادت الزوجة إلى حديثها، وقد قطعه سيل دموع أغزر من المعتاد. \nwarn: A quotation opens again over 12 paragraphs, or a » is missing in it: فأجاب العملاق: «هذا ما أنا بسبيل أن أرويه لك. في أيام أبيك ا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فقال البيتال ساخرًا: «تذكّر المثل القديم يا فيكرام القدير، إ"
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -349,7 +383,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9826e2870c2a3faa5de6b9b40d2b877f6165d5bbe3984ff4fcd3c1c6b9831c23",
+      "chapterHash": "cd46babc0d43d90ad61a2ddbba311d1e42fc8e9bbfceec2925cb0740e4a7f3d6",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -357,7 +391,7 @@
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -365,7 +399,7 @@
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -373,7 +407,7 @@
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -381,23 +415,23 @@
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Yama» is in the source but its glossary form «ياما» is not in the text.\nfail: «shrine» is in the source but its glossary form «المزار» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: فأجاب ابن الوزير: «أجل، قال الحكيم:\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: فصاح الأمير الشاب بتورية كانت ستسرّ بادمافاتي: «ها أنت ذا عل\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: فقال ابن الوزير وهو ينهض لينصرف: «في رأيي المتواضع أن المرأة"
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -405,7 +439,7 @@
     },
     {
       "chapter": 3,
-      "chapterHash": "cfc5520ef6aa304dd7d00fdec42f75a57e286a15259cc4bf0135ee74f7354e66",
+      "chapterHash": "7c9162af00f4920590b6abb7f1d57c406576008d6099b0debf4a838acc7e3072",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -439,7 +473,7 @@
       "chapter": 4,
       "chapterHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -447,7 +481,7 @@
       "chapter": 4,
       "chapterHash": "caab4a162c80ba4079b4c88fe35938c17cec9ed9d4969816e2eee7cabaf93ef2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وتابع الببغاء الكاره للنساء: «يا ملكي، من مثل هذه المحاسن تت"
     },
@@ -495,7 +529,7 @@
       "chapter": 5,
       "chapterHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -503,7 +537,7 @@
       "chapter": 5,
       "chapterHash": "6e04d34a33e3ed1393d9752c99f0244df7b016a31f4d6cec99cd19a3b64f8ce8",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -551,7 +585,7 @@
       "chapter": 6,
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -559,7 +593,7 @@
       "chapter": 6,
       "chapterHash": "50ac3bb7ddabe88008e526bf1beb9b76ede45976c35fc2e90616666d4ac20f62",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -607,7 +641,7 @@
       "chapter": 7,
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -615,7 +649,7 @@
       "chapter": 7,
       "chapterHash": "513a005932534fc6cce3ab618d08a12ad1e844bda19c05e4a4f6164ce7a0a741",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -637,7 +671,7 @@
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -645,7 +679,7 @@
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -653,7 +687,7 @@
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -661,23 +695,23 @@
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Yama» is in the source but its glossary form «ياما» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: وبعد ذلك قال الشبان الثلاثة بعضهم لبعض: «علينا الآن أن نطلب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: وحاول أن ينفي حبه. فقال في نفسه: «لا شك أنه كان بفعل كبريائي"
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -685,7 +719,7 @@
     },
     {
       "chapter": 8,
-      "chapterHash": "37f202ba05a2fce7feedf42f6ca2774312d61819f6054bb50f1e73a5874394c4",
+      "chapterHash": "ba58a782580f4cba8a7bc8723eab00d4b8ef895e78b0a8e9890aaf7d9a965748",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -693,7 +727,7 @@
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -701,7 +735,7 @@
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -709,7 +743,7 @@
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -717,23 +751,23 @@
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الكتب المقدسة مختلفة، والتقليد مختلف. ومن يعطي معنى من عنده"
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -741,7 +775,7 @@
     },
     {
       "chapter": 9,
-      "chapterHash": "16ffd502a42e6a957b833cb20c651cfdf798da98409ea4408e304b9b5efe25cc",
+      "chapterHash": "10ec83918f56df29bf86ed24d4d4f4c36f87f0dc87481b056af18091409ac517",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -775,7 +809,7 @@
       "chapter": 10,
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -783,7 +817,7 @@
       "chapter": 10,
       "chapterHash": "636dad60f9b337fff834534cfaf37f61fd82e85487d15a571dafe99476f443d4",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: فردّ مصّاص الدماء: «لا داعي لأن أفعل ذلك يا فيكرام، وقد فعلت"
     },
@@ -831,7 +865,7 @@
       "chapter": 11,
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -839,7 +873,7 @@
       "chapter": 11,
       "chapterHash": "e4c9b1d158ffb01bf9fecb7971f0fc97c9227111cb1909515039a3f9bd3ed907",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أحمق من يطلب الدوام في هذا العالم،» قال الشاب ماهاساني، «هو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: وقال الخاطب الثاني: «المرأة الصالحة، المرأة من أصل طاهر، هي "
     },
@@ -887,7 +921,7 @@
       "chapter": 12,
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -895,7 +929,7 @@
       "chapter": 12,
       "chapterHash": "3e622293568033d7eac48b1c25cc4af45a4d702d5e894865a4ea5396eea7004b",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وذات يوم بدأ الديوان[^169] يقول للراجا: «أيها الملك العظيم، "
     },
@@ -943,7 +977,7 @@
       "chapter": 13,
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -951,7 +985,7 @@
       "chapter": 13,
       "chapterHash": "27e993acec6527f373ac50a29f7c63a73c718a308e06443030e2fa47cd12a2de",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -999,7 +1033,7 @@
       "chapter": 14,
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -1007,7 +1041,7 @@
       "chapter": 14,
       "chapterHash": "d9ba8cdf092bad5132464689d0c917dc5381d35b0ce9a323404b48ab142446b2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «والآن أصغِ أيها الملك المحارب إلى ما أوشك أن أقوله لك، وتذك"
     },

@@ -18,9 +18,39 @@ function wholeWord(variant: string, ending = ''): RegExp {
   );
 }
 
+const hasTerm = (source: string, term: string) =>
+  new RegExp(`(?<!\\p{L})${escapeRegExp(term)}(?!\\p{L})`, 'u').test(source);
+
+// The text and the forms without markup, vowel marks and the ا of ـًا.
+const clean = (s: string) =>
+  plain(s.replace(/ًا|اً/g, ''))
+    .replace(/<[^<>]*>|[_*«»]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+// One word as grammar may change it: with or without the article and the letters joined to it, ة as ت before an
+// ending («مربيته»), ون as ين, and the endings above. Whole words only: «والتر» is not in «التركي».
+const inflected = (word: string) => {
+  const stem = word.replace(/^ال(?=\p{L}{2})/u, '');
+  const tail = /\p{L}{3}ة$/u.test(stem)
+    ? `${escapeRegExp(stem.slice(0, -1))}(?:ة|ات|ت${ENDING}?)`
+    : /\p{L}{3}ون$/u.test(stem)
+      ? `${escapeRegExp(stem.slice(0, -2))}(?:و|ي)(?:ن|${ENDING})?`
+      : `${escapeRegExp(stem)}(?:${ENDING}|ات|ي?ة)?`;
+  return `(?<!\\p{L})[وف]?[بكل]?(?:ال|ل)?${tail}(?!\\p{L})`;
+};
+
+// The forms that satisfy an entry: any of its alternatives, with or without what is in brackets («(جبل) أولمبوس»).
+const forms = (arabic: string) =>
+  split(arabic)
+    .flatMap((a) => [a, a.replace(/\([^)]*\)/g, ' ')])
+    .map(clean)
+    .filter((a) => /[\p{L}\p{N}]{2}/u.test(a))
+    .map((a) => new RegExp(a.split(' ').map(inflected).join(' '), 'u'));
+
 export const glossary: Check = {
   name: 'glossary',
-  version: 3,
+  version: 4,
   run(ctx) {
     const { rows, stale, text } = currentAlignment(ctx, ctx.chapter.number);
     const used = new Set(rows.filter((a) => !isExplained(a)).flatMap((a) => a.sourceParagraphs));
@@ -33,42 +63,58 @@ export const glossary: Check = {
     const out: ReturnType<Check['run']> = [];
 
     for (const g of ctx.glossary) {
-      // A variant that must not appear: the notes say "not X" or "variant: X".
+      // A variant that must not appear: the notes say "not X" or "variant: X". One in quotes is often an ordinary word,
+      // wrong only for this term («النسبية» for "genealogical"), so it counts only where the source has the term.
+      const inSource = [...split(g.english.replace(/\([^)]*\)/g, ' ')), g.originalForm].some(
+        (t) => !!t?.trim() && source !== null && hasTerm(source, t.trim()),
+      );
       for (const m of g.notes?.matchAll(
-        /(?:\bnot\b|\bnever\b|variants?:?)\s+([\u0600-\u06FF][\u0600-\u06FF ]*[\u0600-\u06FF])/gi,
+        /(?:\bnot\b|\bnever\b|variants?:?)\s+([«"]?)([\u0600-\u06FF][\u0600-\u06FF ]*[\u0600-\u06FF])/gi,
       ) ?? []) {
-        const variant = plain(m[1]);
+        if (m[1] && !inSource) continue;
+        const variant = plain(m[2]);
         const exact = wholeWord(variant).test(body);
-        if ((exact || wholeWord(variant, ENDING).test(body)) && !ctx.allow('glossary', m[1]))
+        if ((exact || wholeWord(variant, ENDING).test(body)) && !ctx.allow('glossary', m[2]))
           out.push({
             result: exact ? 'fail' : 'warn',
-            message: `Known variant «${m[1]}» ${exact ? 'appears' : 'may appear with an ending'} (the glossary form is «${g.arabic}»).`,
-            value: m[1],
+            message: `Known variant «${m[2]}» ${exact ? 'appears' : 'may appear with an ending'} (the glossary form is «${g.arabic}»).`,
+            value: m[2],
           });
       }
-      if (source === null) continue;
-      const terms = [split(g.english)];
-      const arabic = split(g.arabic);
-      const english = terms[0];
-      const pairs: [string, string][] =
-        english.length === arabic.length
-          ? english.map((e, i) => [e, arabic[i]])
-          : english.length === 1
-            ? [[english[0], g.arabic]]
-            : [];
-      for (const [e, a] of pairs) {
-        for (const term of [e, g.originalForm].filter((t): t is string => !!t && !/[()"]/.test(t))) {
-          if ([...term].length < 3) continue;
-          if (!new RegExp(`(?<![\\p{L}])${escapeRegExp(term)}(?![\\p{L}])`, 'u').test(source)) continue;
-          if (!body.includes(plain(a)) && !ctx.allow('glossary', e))
-            out.push({
-              result: 'fail',
-              message: `«${term}» is in the source but its glossary form «${a}» is not in the text.`,
-              value: e,
-            });
-          break;
+    }
+    if (source !== null) {
+      const text = clean(ctx.chapter.body);
+      // One name can belong to several people or places: an entry of the work replaces the general one, and of
+      // several entries at the same level any form is right.
+      const wanted = new Map<string, { value: string; own: boolean; forms: RegExp[]; shown: string[] }>();
+      for (const g of ctx.glossary) {
+        const english = split(g.english);
+        const arabic = split(g.arabic);
+        const pairs: [string, string][] =
+          english.length === arabic.length
+            ? english.map((e, i) => [e, arabic[i]])
+            : english.length === 1
+              ? [[english[0], g.arabic]]
+              : [];
+        for (const [e, a] of pairs) {
+          const term = [e, g.originalForm].find(
+            (t): t is string => !!t && !/[()"]/.test(t) && [...t].length >= 3 && hasTerm(source, t),
+          );
+          if (!term) continue;
+          const own = !!g.work;
+          const old = wanted.get(term);
+          if (old?.own && !own) continue;
+          const kept = old && old.own === own ? old : { value: e, own, forms: [], shown: [] };
+          wanted.set(term, { ...kept, forms: [...kept.forms, ...forms(a)], shown: [...kept.shown, a] });
         }
       }
+      for (const [term, w] of wanted)
+        if (!w.forms.some((x) => x.test(text)) && !ctx.allow('glossary', w.value))
+          out.push({
+            result: 'fail',
+            message: `«${term}» is in the source but its glossary form «${[...new Set(w.shown)].join('» or «')}» is not in the text.`,
+            value: w.value,
+          });
     }
     if (source === null && !out.length)
       return [{ result: 'warn', message: 'No aligned source text: names in the source were not checked.' }];

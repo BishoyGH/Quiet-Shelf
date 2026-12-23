@@ -28,8 +28,15 @@
       "position": 1,
       "title": "عنب الثعلب",
       "note": null,
-      "bodyHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "bodyHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-5009-764c-b60e-badcc8e2a136",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,7 +64,7 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "sourceHash": "9d1ed09a6b76fb73322922158b3d7194051673ebc48f13e4357bcd699b7aaa2e",
       "matches": "1+2:10 3+4:11 5:12+13 6+7:14 8:15+16 9+10:17+18 11+12:19+20 13+14:21+22 15+16:23+24 17+18:25+26 19+20+21:27 22:28+29+30 23:31 24+25:32+33 26+27:34+35 28+29:36 30+31:37+38 32+33:39+40 34+35:41+42 36+37:43+44 38+39:45+46 40:47 41:48+49 42+43+44:50 45+46:51+52 47:53+54 48+49:55+56 50:57 51+52:58+59 53+54:60+61 55+56:62+63 57+58:64+65"
     }
@@ -69,12 +76,19 @@
       "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:10.982Z"
+    },
+    {
+      "id": "01a29e0c-4dc4-700d-b27c-1eb4fb854c4a",
+      "chapter": 1,
+      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:56.196Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +96,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -90,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -98,23 +112,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Алёхин» is in the source but its glossary form «أليوخين» is not in the text.\nfail: «Пелагея» is in the source but its glossary form «بيلاغيا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it: بدأ: «نحن أخوان: أنا، إيفان إيفانيتش، وأخي نيكولاي إيفانيتش،\nwarn: A quotation opens again over 16 paragraphs, or a » is missing in it: تابع إيفان إيفانيتش بعد أن فكّر نصف دقيقة: «بعد موت زوجته بد"
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "aa373f0918fc25243fe1cea264e4ff8b2b631e331672505cdfc02f48c4fd69b2",
+      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
       "name": "metadata",
       "version": 1,
       "result": "warn",

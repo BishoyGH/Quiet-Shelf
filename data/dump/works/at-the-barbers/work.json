@@ -28,8 +28,15 @@
       "position": 1,
       "title": "عند الحلاق",
       "note": null,
-      "bodyHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "bodyHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-52f9-7136-bf26-40d106414909",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,9 +64,9 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-856e-764a-97fa-8b6862ac3c20",
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "sourceHash": "579803d210999845d77dd9d9aa23e2d099234f0b51607d599884538e4e40aa46",
-      "matches": "1+2:8 3+4:9 5+6:10+11 7:12 8+9:13+14 10:15+16 11:17 12+13:18+19 14+15:20+21 16:22 17+18:23+24 19+20:25+26 21+22:27+28 23+24:29+30 25+26:31+32 27+28:33+34 29+30:35+36 31+32:37+38 33+34:39+40 35:41 36+37:42+43 38+39:44+45 40+41:46+47 42+43:48+49 44+45:50+51 46:52 47+48:53"
+      "matches": "1+2:8 3+4:9 5:10 6+7:11+12 8+9:13+14 10:15+16 11:17 12+13:18+19 14+15:20+21 16:22 17+18:23+24 19+20:25+26 21+22:27+28 23+24:29+30 25+26:31+32 27+28:33+34 29+30:35+36 31+32:37+38 33+34:39+40 35:41 36+37:42+43 38+39:44+45 40+41:46+47 42+43:48+49 44+45:50+51 46:52 47+48:53"
     }
   ],
   "alignmentEdits": [
@@ -69,12 +76,19 @@
       "sourceId": "01a2939f-856e-764a-97fa-8b6862ac3c20",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:32:49.961Z"
+    },
+    {
+      "id": "01a29e0c-520d-7300-b76f-6b65f297fe63",
+      "chapter": 1,
+      "sourceId": "01a2939f-856e-764a-97fa-8b6862ac3c20",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:57.293Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +96,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -90,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -98,23 +112,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Макарушка» is in the source but its glossary form «ماكاروشكا» is not in the text."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
-      "name": "leftovers",
-      "version": 5,
+      "version": 4,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
+      "name": "leftovers",
+      "version": 6,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9fdadd1df1035b4ac2fee60146627df44bfc38fbd3638b7e5a29d8c59f8382c4",
+      "chapterHash": "f074e57554b350ecb676b694c571e9a71cc2659cdbacb4854705def6ec90bbea",
       "name": "metadata",
       "version": 1,
       "result": "warn",

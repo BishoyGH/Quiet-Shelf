@@ -100,7 +100,7 @@
       "chapter": 1,
       "chapterHash": "ad40ba5559aee25b5c6a3c4c5359dd46501d0581121f6d1c909e418ad1218610",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -108,7 +108,7 @@
       "chapter": 1,
       "chapterHash": "ad40ba5559aee25b5c6a3c4c5359dd46501d0581121f6d1c909e418ad1218610",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },

@@ -37,7 +37,13 @@ export type Context = {
   }[];
   // The text of each source by paragraph, by source ID, when it was fetched and still matches its hash.
   sourceTexts: Record<string, string[]>;
-  glossary: { english: string; originalForm: string | null; arabic: string; notes: string | null }[];
+  glossary: {
+    english: string;
+    originalForm: string | null;
+    arabic: string;
+    notes: string | null;
+    work?: string | null; // null: applies everywhere
+  }[];
   bibleQuotes: { reference: string; text: string }[];
   allow: (check: string, value: string) => boolean; // accepted exceptions, with their reasons in the table
   images: { file: string; alt: string }[]; // the work's image rows

@@ -87,7 +87,7 @@
       "chapter": 1,
       "chapterHash": "7599fed0c03195f5fed9c03d7016e6aa9131bc8258bb1be6ccc2bcd019a9e7ed",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "7599fed0c03195f5fed9c03d7016e6aa9131bc8258bb1be6ccc2bcd019a9e7ed",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «إلخ إلخ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «آه يا عزيزي، ما ألذّ قدوم الربيع! قلبي يخفق كأنه ينتظر شيئً\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «جلست صوفي إلى المائدة تخيط شيئًا. نظرتُ من النافذة وسلّيتُ "
     },

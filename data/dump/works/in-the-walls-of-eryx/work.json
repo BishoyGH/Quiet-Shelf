@@ -99,7 +99,7 @@
       "chapter": 1,
       "chapterHash": "ca8a83add1bccffd581cb8d5c2e61c6cf59570c19030fa8a39e38616f6cea27f",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -107,7 +107,7 @@
       "chapter": 1,
       "chapterHash": "ca8a83add1bccffd581cb8d5c2e61c6cf59570c19030fa8a39e38616f6cea27f",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «خطوة خطوة»."
     },

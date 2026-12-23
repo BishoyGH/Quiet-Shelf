@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -99,7 +99,7 @@
       "chapter": 1,
       "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «كثيرة كثيرة».\nwarn: Doubled word «وأشتري وأشتري»."
     },

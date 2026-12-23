@@ -32,8 +32,15 @@
       "position": 1,
       "title": "البيت العالي الغريب في الضباب",
       "note": null,
-      "bodyHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "bodyHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-4ae5-7197-bbd7-8e0c4b572a6e",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -76,23 +83,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وأقرب وأقرب»."
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "5b10abd2f3b2e9d93c0a70790c1e4bbaa53a24ae0a83ea5ed535a46d73ce8e76",
+      "chapterHash": "2d4bb0d50663e5039604014b215b26fd4804d2407d6b3b5271b9efcac03898f5",
       "name": "metadata",
       "version": 1,
       "result": "warn",

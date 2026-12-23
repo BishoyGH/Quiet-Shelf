@@ -22,7 +22,7 @@ const USAGE = `Usage: bun run qs <command>
                                   --source-edition --source-rights]
   chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
                                   [--title --note --position --session]
-  glossary find <text> | add      [--english --arabic --original-form --notes --work]
+  glossary find <text> | add | set <id>  [--english --arabic --original-form --notes --work]
   source fetch|record|status|show <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
                                   record takes a text saved there by hand; show numbers the paragraphs [--from --to]
   align <slug> <n>                match a chapter with its source [--role --from --to --save];

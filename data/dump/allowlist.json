@@ -630,5 +630,301 @@
     "check": "leftovers",
     "value": "Malitia vetus",
     "reason": "Latin, translated in brackets at the end of the same speech"
+  },
+  {
+    "id": "01a29e0d-2740-7110-a926-94a260a2dc97",
+    "work": "beyond-the-wall-of-sleep",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "Orion's Sword",
+    "reason": "Reworded inside the sentence: «الجوزاء المتألق عند سيفها»."
+  },
+  {
+    "id": "01a29e0d-2873-74fd-84a8-5aa6a823e6bf",
+    "work": "beyond-the-wall-of-sleep",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "brother of light",
+    "reason": "Inflected with a possessive: «لأخي النور» and «أخوك من النور»."
+  },
+  {
+    "id": "01a29e0d-2aa9-761e-95a9-62ebc692cbb2",
+    "work": "carmilla",
+    "chapter": 13,
+    "check": "glossary",
+    "value": "housekeeper",
+    "reason": "The housekeeper of the General's castle: «مدبّرة القصر»."
+  },
+  {
+    "id": "01a29e0d-2d0c-7575-90f9-1adeff765c2e",
+    "work": "carmilla",
+    "chapter": 16,
+    "check": "glossary",
+    "value": "Inquisition",
+    "reason": "Here it is the official inquiry into the vampire case, not the court: «التحقيق»."
+  },
+  {
+    "id": "01a29e0d-2daa-76c9-bcbe-5671af9e562d",
+    "work": "cool-air",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "pince-nez",
+    "reason": "The adjective stands between: «نظارة قديمة الطراز بلا إطار»."
+  },
+  {
+    "id": "01a29e0d-2e44-746f-87dc-0d76639ea8d1",
+    "work": "dagon",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "super-cargo",
+    "reason": "Reworded as a clause about the narrator's post on the packet."
+  },
+  {
+    "id": "01a29e0d-3999-74a0-89ab-dd303fe70b78",
+    "work": "dorian-gray",
+    "chapter": 17,
+    "check": "glossary",
+    "value": "hansom",
+    "reason": "A second mention, after the vehicle is known: «العربة» is enough."
+  },
+  {
+    "id": "01a29e0d-3eca-7055-a37e-39c205b1278f",
+    "work": "dorian-gray",
+    "chapter": 12,
+    "check": "glossary",
+    "value": "Francis",
+    "reason": "Francis Osborne, the seventeenth-century writer, not the character of the glossary entry: «فرانسيس»."
+  },
+  {
+    "id": "01a29e0d-482b-70aa-9c9c-c105bab03558",
+    "work": "dracula",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "post town",
+    "reason": "Reworded as «البلدة التي ذكرها الكونت دراكولا مقرًّا للبريد»."
+  },
+  {
+    "id": "01a29e0d-51a0-7093-b137-be577119044e",
+    "work": "dracula",
+    "chapter": 2,
+    "check": "glossary",
+    "value": "calèche",
+    "reason": "Named alone: «الكاليش»."
+  },
+  {
+    "id": "01a29e0d-5ec6-7546-8c6e-fef4945cc04a",
+    "work": "dracula",
+    "chapter": 7,
+    "check": "glossary",
+    "value": "tombstone",
+    "reason": "«الشاهد» alone; the seat on it makes the meaning clear."
+  },
+  {
+    "id": "01a29e0d-6b3b-75bb-b643-01ceb7c33396",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "glossary",
+    "value": "mate",
+    "reason": "The carrier's workmate, not a ship's mate: «صاحبي»."
+  },
+  {
+    "id": "01a29e0d-75f0-707b-96bb-bea198651fed",
+    "work": "dracula",
+    "chapter": 18,
+    "check": "glossary",
+    "value": "diligence",
+    "reason": "«العربة» alone, in Van Helsing's summary of chapter 1."
+  },
+  {
+    "id": "01a29e0d-82ad-778a-b4f7-16c1f90c1d9e",
+    "work": "dracula",
+    "chapter": 21,
+    "check": "glossary",
+    "value": "stake",
+    "reason": "The idiom \"at stake\", not a wooden stake: «على المحك»."
+  },
+  {
+    "id": "01a29e0d-8c7c-7546-b545-8877f51fd2d7",
+    "work": "dracula",
+    "chapter": 23,
+    "check": "glossary",
+    "value": "Kukri",
+    "reason": "Inflected: «سكّينه الكبيرة الكوكري»."
+  },
+  {
+    "id": "01a29e0d-af4b-7425-9fa8-2129ac5537f5",
+    "work": "dracula",
+    "chapter": 24,
+    "check": "glossary",
+    "value": "wolf",
+    "reason": "Plural for \"a wolf country\": «بلاد ذئاب»."
+  },
+  {
+    "id": "01a29e0d-c447-7161-988c-3b685fc18292",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "glossary",
+    "value": "Carpathians",
+    "reason": "«الكاربات» without «جبال», after the river in the same sentence."
+  },
+  {
+    "id": "01a29e0d-cdb5-7222-9721-71ba3442c101",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "glossary",
+    "value": "typewriter",
+    "reason": "The brand name stands between: «آلة «المسافر» الكاتبة»."
+  },
+  {
+    "id": "01a29e0d-d23d-7522-9bb6-2eba60dd5a8f",
+    "work": "frankenstein",
+    "chapter": 5,
+    "check": "glossary",
+    "value": "Providence",
+    "reason": "God's providence, not the city: «العناية الإلهية»."
+  },
+  {
+    "id": "01a29e0d-d63a-72e3-b713-de0956ae2c37",
+    "work": "the-king-in-yellow",
+    "chapter": 10,
+    "check": "glossary",
+    "value": "Providence",
+    "reason": "God's providence, not the city: «العناية الإلهية»."
+  },
+  {
+    "id": "01a29e0d-d7e6-7752-9f3d-30414e1a218e",
+    "work": "jekyll-and-hyde",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "theatre",
+    "reason": "The playhouse, not the dissecting theatre: «المسرح»."
+  },
+  {
+    "id": "01a29e0d-d9ad-72dc-991f-1b177430dfe0",
+    "work": "jekyll-and-hyde",
+    "chapter": 9,
+    "check": "glossary",
+    "value": "الخزانة",
+    "reason": "The glazed press marked E inside the cabinet, not the cabinet itself."
+  },
+  {
+    "id": "01a29e0d-da95-71dd-85a3-5dda751d3afd",
+    "work": "medusas-coil",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "ملفوف",
+    "reason": "«شعرها الملفوف» is coiled hair, not a cabbage."
+  },
+  {
+    "id": "01a29e0d-dc94-74c5-90dd-4036e6dd3d47",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 25,
+    "check": "glossary",
+    "value": "Sphinx",
+    "reason": "Inflected as the object: «وأبا الهول»."
+  },
+  {
+    "id": "01a29e0d-dd63-7022-8279-ce5ea3190cc5",
+    "work": "the-challenge-from-beyond",
+    "chapter": 3,
+    "check": "glossary",
+    "value": "worm or centipede",
+    "reason": "The adjective stands between: «دودة عملاقة أو أم أربع وأربعين»."
+  },
+  {
+    "id": "01a29e0d-e00a-70ed-91c9-3741b2597172",
+    "work": "the-island-of-doctor-moreau",
+    "chapter": 15,
+    "check": "glossary",
+    "value": "Inquisition",
+    "reason": "Plural: «محاكم التفتيش»."
+  },
+  {
+    "id": "01a29e0d-e292-75a6-847b-75cd3604999f",
+    "work": "the-island-of-doctor-moreau",
+    "chapter": 17,
+    "check": "glossary",
+    "value": "Other with the Whip",
+    "reason": "Inflected after a preposition: «للآخر ذي السوط»."
+  },
+  {
+    "id": "01a29e0d-e37b-76df-bcae-4ba48029e84b",
+    "work": "the-last-test",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "pince-nez",
+    "reason": "Steel-rimmed, so «بلا إطار» would be wrong here."
+  },
+  {
+    "id": "01a29e0d-e465-76c5-8c7e-fe8e6af5b868",
+    "work": "the-shadow-over-innsmouth",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "R'lyeh",
+    "reason": "Only inside the chants, which stay in Latin letters."
+  },
+  {
+    "id": "01a29e0d-e54e-75a7-9be5-972c754cbd9d",
+    "work": "the-shadow-over-innsmouth",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "Cthulhu fhtagn",
+    "reason": "Only inside the chants, which stay in Latin letters."
+  },
+  {
+    "id": "01a29e0d-e601-71af-83dd-c68ba27ea1b4",
+    "work": "the-trap",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "Sandwich glass",
+    "reason": "Reworded: «الزجاج القديم من طراز ساندويتش»."
+  },
+  {
+    "id": "01a29e0e-1a23-7471-87e5-bbcf36d21de6",
+    "work": "dracula",
+    "chapter": 25,
+    "check": "glossary",
+    "value": "Providence",
+    "reason": "God's providence, not the city: «عناية الله»."
+  },
+  {
+    "id": "01a29e15-3f5c-762a-949c-22af13ec7922",
+    "work": "dracula",
+    "chapter": 19,
+    "check": "glossary",
+    "value": "stake",
+    "reason": "A wager, not a wooden stake: «رهان»."
+  },
+  {
+    "id": "01a29e15-487d-74be-9232-d7c332832d99",
+    "work": "dracula",
+    "chapter": 23,
+    "check": "glossary",
+    "value": "stake",
+    "reason": "The idiom \"at stake\", not a wooden stake: «في الميزان»."
+  },
+  {
+    "id": "01a29e15-4bf3-73f1-aef7-2140b4805e9e",
+    "work": "the-king-in-yellow",
+    "chapter": 2,
+    "check": "glossary",
+    "value": "West",
+    "reason": "The West of the United States, not the character: «الغرب»."
+  },
+  {
+    "id": "01a29e15-4f1e-77df-9dcf-b580fd53968b",
+    "work": "the-king-in-yellow",
+    "chapter": 9,
+    "check": "glossary",
+    "value": "Louis",
+    "reason": "The Île Saint-Louis in Paris, not the cousin Louis: «سان لويس»."
+  },
+  {
+    "id": "01a29e15-4fb3-769d-bfd6-57f515fc1f09",
+    "work": "the-pit-and-the-pendulum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Impia tortorum longos hic turba furores Sanguinis innocui, non satiata, aluit. Sospite nunc patria, fracto nunc funeris antro, Mors ubi dira fuit vita salusque patent",
+    "reason": "The Latin motto; its translation follows Poe's note about it."
   }
 ]

@@ -32,8 +32,15 @@
       "position": 1,
       "title": "السليل",
       "note": "قطعة غير مكتملة، وتوجد فيها إشارة عابرة إلى صاحب دكان يهودي بأوصاف نمطية معادية لليهود، تعبّر عن زمن الكاتب لا عن رأي الموقع. نُقلت بمعناها.",
-      "bodyHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "bodyHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-4bf9-74e0-8c25-2a8c06b0c718",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -52,7 +59,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -60,7 +67,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -68,7 +75,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -76,23 +83,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -100,7 +107,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "dee3faecf6754e221dfaf7a4ac139eee4b46405af19c414ed375ea97f34b1538",
+      "chapterHash": "6fda13a3a43b06cc9a721448be3c797b0cbd999de1270149a08416fffe167a6a",
       "name": "metadata",
       "version": 1,
       "result": "warn",

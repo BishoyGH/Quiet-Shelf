@@ -48,7 +48,7 @@
       "position": 2,
       "title": "مصلح السمعات",
       "note": "تنبيه: يتخيّل الراوي في مطلع هذه القصة أمريكا سنة 1920 بوصفها «مزدهرة»، ويورد من «إنجازاتها» استبعاد اليهود وإنشاء دولة منفصلة للزنوج. وهذا من عقلية العصر ومن هذيان راوٍ مختلّ، ولا يمثّل رأي هذه الترجمة. وقد أُبقي كما ورد في الأصل.",
-      "bodyHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "bodyHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "draftSession": null
     },
     {
@@ -144,6 +144,11 @@
       "id": "01a29d7f-276d-73b5-aae9-9037d34fd3e7",
       "chapter": 11,
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29e0b-48cd-77ac-b13e-da55819063cb",
+      "chapter": 2,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -162,7 +167,7 @@
     {
       "chapter": 2,
       "sourceId": "818b499d8aa2f716",
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "matches": "1+2:23 3:24 4+5:25+26 6+7:27+28 8:29 9+10:30+31 11+12:32+33 13+14:34+35 15+16:36+37 17+18:38+39 19+20:40+41 21+22:42+43 23+24:44+45 25+26:46+47 27+28:48+49 29+30:50+51 31+32:52 33:53+54 34:55 35+36:56+57 37+38:58+59 39+40:60+61 41:62 42+43:63+64 44+45:65+66 46+47:67+68 48:69 49+50:70+71 51+52:72+73 53+54:74+75 55+56:76+77 57:78+79 58+59:80 60:81 61+62:82+83 63:84 64+65:85+86 66+67:87+88 68+69:89+90 70+71:91+92 72+73:93+94 74+75:95+96 76:97 77+78:98 79:99+100 80:101 81+82:102+103 83+84:104+105 85+86:106+107 87+88:108+109 89+90:110+111 91+92:112+113 93+94:114+115 95:116 96+97:117+118 98:119 99+100:120+121 101+102:122+123 103+104:124+125 105+106:126+127 107+108:128+129 109:130 110+111:131+132 112+113:133+134 114+115:135+136 116+117:137+138 118+119:139+140 120+121:141+142 122+123:143+144 124+125:145+146 126+127:147+148 128+129:149+150 130:151 131+132:152+153 133+134:154+155 135+136:156+157 137:158 138+139:159+160 140:161+162 141+142:163 143+144:164+165 145+146:166+167 147+148:168+169 149:170 150+151:171+172 152:173 153+154:174+175 155+156:176+177 157+158:178+179 159:180 160+161:181+182 162+163:183+184 164+165:185+186 166+167:187+188 168+169:189+190 170+171:191+192 172:193 173+174:194+195 175+176:196+197 177+178:198+199 179+180:200+201 181+182:202+203 183+184:204+205 185+186:206+207 187:208 188+189:209+210 190+191:211+212 192+193:213+214 194:215 195+196:216+217 197+198:218+219 199:220+221 200+201:222 202+203:223+224 204:225 205+206:226+227 207+208:228+229 209+210:230+231 211+212:232+233 213+214:234+235 215:236 216+217:237+238 218+219:239+240 220+221:241+242 222:243 223+224:244+245 225+226:246+247 227+228:248+249 229+230:250+251 231+232:252+253 233+234:254+255 235:256 236+237:257+258 238+239:259+260 240+241:261+262 242+243:263+264 244+245:265+266 246+247:267+268 248+249:269+270 250+251:271+272 252+253:273+274 254+255:275+276 256+257:277+278 258+259:279+280 260+261:281+282 262:283 263+264:284+285"
     },
@@ -286,6 +291,13 @@
       "sourceId": "818b499d8aa2f716",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:33:41.997Z"
+    },
+    {
+      "id": "01a29e0c-45ba-72ca-bb04-09f7a28c8a9b",
+      "chapter": 2,
+      "sourceId": "818b499d8aa2f716",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:54.138Z"
     }
   ],
   "checks": [
@@ -317,7 +329,7 @@
       "chapter": 1,
       "chapterHash": "ac8fe070ac6c52424efd57ebf9a423808a50b40234e60d131843a134c79c0380",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -325,7 +337,7 @@
       "chapter": 1,
       "chapterHash": "ac8fe070ac6c52424efd57ebf9a423808a50b40234e60d131843a134c79c0380",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «على الشاطئ تتكسّر أمواج الغيوم، والشمسان التوأمان تغيبان ور"
     },
@@ -347,7 +359,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -355,7 +367,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -363,7 +375,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -371,23 +383,23 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Louis» is in the source but its glossary form «لويس» is not in the text.\nfail: «hussars» is in the source but its glossary form «الهوسار» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وايزوت وايزوت».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيدة س. هاملتون تشستر، من حديقة تشستر، مدينة نيويورك. زار\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «السيد وايلد،» كرّر، «أتعرف ماذا فعل بعد ظهر اليوم؟ نزل إلى \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «فانس،» قرأ بصوت عالٍ، «أوسغود أوزوالد فانس.» وعند سماع اسمه"
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -395,7 +407,7 @@
     },
     {
       "chapter": 2,
-      "chapterHash": "9bafe2710e3e3085aadaf28c18483fd376d0e24d5e8a5773f4e4a405dbbea24d",
+      "chapterHash": "7b9f4b5529b4d0d59e9fe602d197ccff112013a4551b21278c59040fe541b334",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -429,7 +441,7 @@
       "chapter": 3,
       "chapterHash": "597b5b2b39f69a127a71ecc5980374c8c7f71dded6837f340050f4718fb4c4a1",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -437,7 +449,7 @@
       "chapter": 3,
       "chapterHash": "597b5b2b39f69a127a71ecc5980374c8c7f71dded6837f340050f4718fb4c4a1",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وانتظرنا وانتظرنا».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أليك، ما لم يكن عندك خيط لا أعرف شيئًا عنه، فلن تستطيع أن ت"
     },
@@ -485,7 +497,7 @@
       "chapter": 4,
       "chapterHash": "b49f8f4de613255b44545ee71f4fd9d654616b81f7801c58648a696f306a03e4",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -493,7 +505,7 @@
       "chapter": 4,
       "chapterHash": "b49f8f4de613255b44545ee71f4fd9d654616b81f7801c58648a696f306a03e4",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -541,7 +553,7 @@
       "chapter": 5,
       "chapterHash": "b88a1d0b1ea4ce5f6a2e39fb5f78b45edf88f3fcfb303ee449696551f16bdc72",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -549,7 +561,7 @@
       "chapter": 5,
       "chapterHash": "b88a1d0b1ea4ce5f6a2e39fb5f78b45edf88f3fcfb303ee449696551f16bdc72",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «وانتظرت وانتظرت»."
     },
@@ -597,15 +609,15 @@
       "chapter": 6,
       "chapterHash": "c72bae22823d72815ecdbea8eff9ea5101993c663e8b84a9901cb0bcefa7e9ae",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Louis» is in the source but its glossary form «لويس» is not in the text.\nfail: «shrine» is in the source but its glossary form «المزار» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
       "chapterHash": "c72bae22823d72815ecdbea8eff9ea5101993c663e8b84a9901cb0bcefa7e9ae",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ثلاثةٌ هي عجيبةٌ فوقي، وأربعةٌ لا أعرفها:"
     },
@@ -653,7 +665,7 @@
       "chapter": 7,
       "chapterHash": "e8580e794bb0d30ea09fc8a166b685fa34fd064e8bf358162f19ed1c608326db",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -661,7 +673,7 @@
       "chapter": 7,
       "chapterHash": "e8580e794bb0d30ea09fc8a166b685fa34fd064e8bf358162f19ed1c608326db",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «هي هي»."
     },
@@ -709,7 +721,7 @@
       "chapter": 8,
       "chapterHash": "e55a9e9294f820c7d092a8e5b7fced47060e88b58cb86ec3ea757818ff6b51d1",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -717,7 +729,7 @@
       "chapter": 8,
       "chapterHash": "e55a9e9294f820c7d092a8e5b7fced47060e88b58cb86ec3ea757818ff6b51d1",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -765,15 +777,15 @@
       "chapter": 9,
       "chapterHash": "4c1bdab9b901aa17d535cfbefbd22f595f635c776ec2a531b1cbc5a1dbafd63d",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Uhlans» is in the source but its glossary form «الأولان (فرسان الرماح الألمان)» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 9,
       "chapterHash": "4c1bdab9b901aa17d535cfbefbd22f595f635c776ec2a531b1cbc5a1dbafd63d",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «لقمة لقمة».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «عزيزي جاك،\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «ترى، قبل الحصار كانت عندي رسالة تعريف إلى «نموذج» هنا، مصرف"
     },
@@ -821,15 +833,15 @@
       "chapter": 10,
       "chapterHash": "dc447841d128a6ddf01563be2895cf958b279ec20eb5f1e6a7c742cbbd5c87c8",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Providence» is in the source but its glossary form «بروفيدنس» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 10,
       "chapterHash": "dc447841d128a6ddf01563be2895cf958b279ec20eb5f1e6a7c742cbbd5c87c8",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «اثنين اثنين»."
     },
@@ -877,15 +889,15 @@
       "chapter": 11,
       "chapterHash": "6ae1480fd496d99fb3520ca9edb6093cc055f42e26b93dc7dd08e5f394d9efdc",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «massier» is in the source but its glossary form «الماسييه» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 11,
       "chapterHash": "6ae1480fd496d99fb3520ca9edb6093cc055f42e26b93dc7dd08e5f394d9efdc",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «مثنى مثنى».\nwarn: Doubled word «وأخرى وأخرى»."
     },

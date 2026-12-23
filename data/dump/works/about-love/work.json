@@ -28,8 +28,15 @@
       "position": 1,
       "title": "عن الحب",
       "note": null,
-      "bodyHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "bodyHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29e0b-4f7c-77f3-b9aa-dda9c0b6ab88",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [],
@@ -57,7 +64,7 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-bcd0-71a2-b0a1-b65b35047c01",
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "sourceHash": "dba5de5a77e8bb56bf590ce3aeab34e9a6b715da472396f039694a8867230fa9",
       "matches": "1+2:10 3+4:11 5:12 6+7:13+14 8+9+10:15 11+12:16+17 13+14:18+19 15+16:20+21 17+18+19:22 20:23 21:24+25 22:26 23+24:27+28 25+26:29+30 27+28:31+32 29+30:33+34 31+32:35+36 33+34:37+38 35+36:39+40 37+38:41+42 39+40:43 41+42:44 43+44:45+46 45:47+48 46+47:49+50 48:51"
     }
@@ -69,12 +76,19 @@
       "sourceId": "01a2939f-bcd0-71a2-b0a1-b65b35047c01",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T13:32:46.822Z"
+    },
+    {
+      "id": "01a29e0c-4d02-72e4-a81a-7b5251321921",
+      "chapter": 1,
+      "sourceId": "01a2939f-bcd0-71a2-b0a1-b65b35047c01",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:58:56.002Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -82,7 +96,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -90,7 +104,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "dialect",
       "version": 2,
       "result": "pass",
@@ -98,23 +112,23 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Анна Алексеевна» is in the source but its glossary form «آنا ألكسيفنا» is not in the text.\nfail: «Павел Константиныч» is in the source but its glossary form «بافل كونستانتينيتش» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
-      "details": "warn: A quotation opens again over 40 paragraphs, or a » is missing in it: بدأ أليخين: «أعيش في صوفينو وأزرع منذ زمن طويل، منذ غادرت ال"
+      "details": "warn: A quotation opens again over 40 paragraphs, or a » is missing in it: بدأ أليوخين: «أعيش في صوفينو وأزرع منذ زمن طويل، منذ غادرت ا"
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -122,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ce7ac019a55ebcd1ec5425444c1741d7d153af6d42a9a44ce88dbe78cf42f642",
+      "chapterHash": "eff3d322126d5c3fb7f0dbba398b95b783145612687a22caeafa55a2ccc2e0ed",
       "name": "metadata",
       "version": 1,
       "result": "warn",

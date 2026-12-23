@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "b1ff8525a55e4e2baa652c3ee821adf5b7a89b80549f714c6f713181c47447a9",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -103,7 +103,7 @@
       "chapter": 1,
       "chapterHash": "b1ff8525a55e4e2baa652c3ee821adf5b7a89b80549f714c6f713181c47447a9",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «اثنتين اثنتين»."
     },

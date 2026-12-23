@@ -83,7 +83,7 @@
       "chapter": 1,
       "chapterHash": "20d0c69770b87b45ac19a1c76568affce0cb2e2cf8dd5be0d1927c9f5f81190a",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "20d0c69770b87b45ac19a1c76568affce0cb2e2cf8dd5be0d1927c9f5f81190a",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «ومضيا ومضيا».\nwarn: Doubled word «ومضى ومضى»."
     },

@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "1d6fa6aa3fd964be654e67969a4bc8c0aa2bdd2235712f29256ab7497ac8ab55",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -103,7 +103,7 @@
       "chapter": 1,
       "chapterHash": "1d6fa6aa3fd964be654e67969a4bc8c0aa2bdd2235712f29256ab7497ac8ab55",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «كان هنا عدد غير قليل من الروس مبعثرين بين هنا وميفير، جاؤوا"
     },

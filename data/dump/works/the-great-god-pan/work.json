@@ -271,15 +271,15 @@
       "chapter": 1,
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
       "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -327,15 +327,15 @@
       "chapter": 2,
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 2,
       "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «الأشخاص المعنيون بهذا البيان هم هيلين ف.، التي لا بد أنها ا"
     },
@@ -383,7 +383,7 @@
       "chapter": 3,
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -391,7 +391,7 @@
       "chapter": 3,
       "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "pass",
       "details": null
     },
@@ -439,15 +439,15 @@
       "chapter": 4,
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 4,
       "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «رآه رآه».\nwarn: Doubled word «بعيدة بعيدة»."
     },
@@ -495,7 +495,7 @@
       "chapter": 5,
       "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -503,7 +503,7 @@
       "chapter": 5,
       "chapterHash": "48538caccb3c6347c3240227a1c5be570dd0da18952bd2ba26ff89f4fdbbbdc0",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «عزيزي فيليرز: فكّرت في الأمر الذي استشرتني فيه الليلة الماض"
     },
@@ -551,15 +551,15 @@
       "chapter": 6,
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Mayfair» is in the source but its glossary form «ميفير» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 6,
       "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «إلخ إلخ»."
     },
@@ -607,7 +607,7 @@
       "chapter": 7,
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -615,7 +615,7 @@
       "chapter": 7,
       "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سأخبرك قريبًا. لكنني كنت أريد أن أقول إن معلوماتي لا تنتهي "
     },
@@ -663,15 +663,15 @@
       "chapter": 8,
       "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
       "name": "glossary",
-      "version": 3,
-      "result": "fail",
-      "details": "fail: «Robert» is in the source but its glossary form «روبير» is not in the text.\nfail: «Mary» is in the source but its glossary form «ماريا» is not in the text."
+      "version": 4,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 8,
       "chapterHash": "7ac41f10abd45e08bf7d5514b0cd293a22ab6c2907101c1b054b89e7243f3db0",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: A quotation opens again over 9 paragraphs, or a » is missing in it: «لا أدري هل ينتفع العلم بهذه الملاحظات الوجيزة لو نُشرت، لكن"
     },

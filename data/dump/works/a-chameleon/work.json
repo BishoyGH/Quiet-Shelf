@@ -100,7 +100,7 @@
       "chapter": 1,
       "chapterHash": "d30b71a1794ea2b9a003db8075fcc204881d53052a8d86b4d617fd4d4ce4f0c2",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "pass",
       "details": null
     },
@@ -108,7 +108,7 @@
       "chapter": 1,
       "chapterHash": "d30b71a1794ea2b9a003db8075fcc204881d53052a8d86b4d617fd4d4ce4f0c2",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها»."
     },

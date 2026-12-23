@@ -172,6 +172,30 @@ test('glossary: a name in the source needs its Arabic form, and a known variant 
   expect(ending('أكل خوخًا')).toEqual(['خوخ']); // with an ending it warns and can be accepted
   expect(ending('وخوخها')).toEqual(['خوخ']);
   expect(ending('الخوخة')).toEqual([undefined]);
+  // The form may change with grammar, and what is in brackets is optional.
+  const form = (arabic: string, text: string, more: object[] = []) =>
+    results(glossary, text, { ...withSource, glossary: [{ ...g[0], arabic, notes: null }, ...more] as typeof g });
+  expect(form('المربية', 'قالت مربيته.')).toEqual([]);
+  expect(form('فانوس سحري', 'كان يحمل فانوسًا سحريًا.')).toEqual([]);
+  expect(form('الرمزيون', 'ألغاز الرمزيين.')).toEqual([]);
+  expect(form('(جبل) أولمبوس', 'نزل من أولمبوس.')).toEqual([]);
+  expect(form('(جبل) أولمبوس', 'صعد إلى الجبل.')).toEqual(['fail']);
+  expect(form('فقير / زاهد', 'كان زاهدًا.')).toEqual([]);
+  expect(form('لودفيغ', 'كتاب للودفيغ')).toEqual([]);
+  // Not when its letters are only part of another word.
+  expect(form('والتر', 'جاء التركي.')).toEqual(['fail']);
+  expect(form('هارون', 'في وضح النهار.')).toEqual(['fail']);
+  expect(form('هارون', 'قال هارون.')).toEqual([]);
+  // An entry of the work replaces the general one, and one name of two people may have either form.
+  const other = (work: string | null) => [{ ...g[0], arabic: 'ألثار', notes: null, work }];
+  expect(form('أولثار', 'عاش في أولثار.', other('w'))).toEqual(['fail']);
+  expect(form('أولثار', 'عاش في ألثار.', other('w'))).toEqual([]);
+  expect(form('أولثار', 'عاش في أولثار.', other(null))).toEqual([]);
+  // A variant in quotes counts only where the source has the term.
+  const quoted = (english: string) =>
+    form('أولثار', 'عاش في أولثار مع المساعد.', [{ ...g[0], english, arabic: 'مع', notes: 'not «المساعد»' }]);
+  expect(quoted('Ulthar (town)')).toEqual(['fail']);
+  expect(quoted('attendant (asylum)')).toEqual([]);
   // A name that is only in a paragraph left out on purpose is not missing.
   const noted = (reason: string) => ({
     glossary: g,
@@ -305,4 +329,11 @@ test('results are stored once per chapter and check, under the current hash', as
   const dialectRow = rows.find((r) => r.name === 'dialect');
   expect(dialectRow?.result).toBe('fail');
   expect(dialectRow?.chapterHash).toMatch(/^[0-9a-f]{64}$/);
+});
+
+test('leftovers: across a blank line only a paragraph that is all in brackets is a translation', () => {
+  const found = (body: string) => results(leftovers, body);
+  expect(found('He was not there at all.\n\n(قال الرجل ذلك) ثم خرج من البيت.')).toEqual(['fail']);
+  expect(found('He was not there at all.\n\n(لم يكن هناك قط.)\n\nثم خرج.')).toEqual([]);
+  expect(found('He was not there at all.\n\n(«لم يكن هناك قط.») — مور\n\nثم خرج.')).toEqual([]);
 });

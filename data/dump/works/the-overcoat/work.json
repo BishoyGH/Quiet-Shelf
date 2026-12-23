@@ -87,7 +87,7 @@
       "chapter": 1,
       "chapterHash": "34958034729a5ff9be957bb9e8c57ff767c425f7eb3b587d9c15a29f295e1ac5",
       "name": "glossary",
-      "version": 3,
+      "version": 4,
       "result": "warn",
       "details": "warn: No aligned source text: names in the source were not checked."
     },
@@ -95,7 +95,7 @@
       "chapter": 1,
       "chapterHash": "34958034729a5ff9be957bb9e8c57ff767c425f7eb3b587d9c15a29f295e1ac5",
       "name": "leftovers",
-      "version": 5,
+      "version": 6,
       "result": "warn",
       "details": "warn: Doubled word «هو هو»."
     },

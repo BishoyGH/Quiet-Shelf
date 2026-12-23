@@ -14,3 +14,18 @@ test('glossary add then find, by either language', () => {
 test('glossary add needs both terms', () => {
   expect(box.qs(['glossary', 'add', '--english', 'x']).code).toBe(1);
 });
+
+test('glossary set changes only what is given, and an empty value removes it', () => {
+  box.qs(['glossary', 'add', '--english', 'Hatheg', '--arabic', 'هاثيغ', '--notes', 'جبل']);
+  const find = () => JSON.parse(box.qs(['glossary', 'find', 'Hatheg']).out)[0];
+  const { id } = find();
+  expect(box.qs(['glossary', 'set', id, '--arabic', 'حاثغ']).err).toBe('');
+  expect(find()).toMatchObject({ english: 'Hatheg', arabic: 'حاثغ', notes: 'جبل' });
+  box.qs(['glossary', 'set', id, '--notes', '']);
+  expect(find().notes).toBeNull();
+  expect(box.qs(['glossary', 'set', id]).code).toBe(1);
+  expect(box.qs(['glossary', 'set', id, '--arabic', '']).code).toBe(1);
+  expect(box.qs(['glossary', 'set', id, '--work', 'no-such-work']).code).toBe(1);
+  expect(box.qs(['glossary', 'set', 'no-such-id', '--arabic', 'نص']).code).toBe(1);
+  expect(find().arabic).toBe('حاثغ');
+});
