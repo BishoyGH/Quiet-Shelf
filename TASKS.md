@@ -505,3 +505,6 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.5 Indented lines shown as code.** A line that starts with four or more spaces is shown as a grey code block, with its `_` marks visible. Found in `dracula`, chapters 11, 13 and 15 (11 lines); the one in `vanka` is fixed.
   - Needs: nothing
   - Done when: the Dracula lines have no leading spaces and look right on the page, and an automatic check fails on such a line. The text can be fixed in batch B18.
+- [ ] **BUG.6 English text labelled as the original.** For a work translated through English, the source line on its page says «النص الأصلي» but links to the English relay (`src/loaders/sqlite.ts`, `src/components/SourceLink.astro`). Seen on `vanka`.
+  - Needs: nothing
+  - Done when: such a page links to the original under that label, and names the English version separately if it is still shown.

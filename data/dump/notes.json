@@ -133,6 +133,13 @@
     "text": "Verdict: passed. Sample: paragraphs 4, 12, 13, 17, 19, 21, 22, 23, 24, 25 of 28, compared word by word with Gutenberg #43. The rest of the chapter was read against the source as well, less closely.\n\nAlignment: source paragraphs 15 to 42 hold the whole chapter (14 is its heading, 43 the heading of chapter 2), one Arabic paragraph for each source paragraph.\n\nEarlier findings: the four major ones (paragraphs 2, 8 twice, 14) are fixed correctly in the text. None reopened.\n\nNew findings, both minor and left open: paragraph 17 leaves out \"again\" (\"walked on again\"); paragraph 23, «واضح الانشغال بثقل التفكير» is a heavy literal phrase.\n"
   },
   {
+    "id": "01a2a2bd-1a39-7196-87f0-8fa125876d1d",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Second review of chapter 1, 2026-12-23",
+    "text": "**Compared:** all 23 paragraphs, line by line, with the Russian original (source paragraphs 10 to 32). The English relay was not opened. The hand-made join (source 24 and 25 in Arabic 16) is right: nothing is missing there.\n\n**Main problems:** small losses of detail and a few phrases still nearer the English than the Russian. All recorded problems were minor and are fixed.\n\n**Doubts for the verifier**\n- «الأنقليس» for Вьюн (strictly a loach) is the glossary form and was kept.\n- «يطقطق بحلقه» for крякал keeps the play on the crackling frost, but is a little unusual in Arabic.\n- «حكّ رأسه» for почесался: the Russian does not name the head.\n- «المقعد» for скамья (a bench) and «مقرعة خشبية» for колотушка were kept.\n- The credit line names only the English translator, and the page labels the English text as the original (BUG.6 in `TASKS.md`).\n\n**Page:** seen whole in headless Chrome at 1280 px and at an emulated 390 px. No code block, no sideways scrolling. In the phone capture a few letters near the top (credit line and one line of paragraph 4) had small gaps; they were not seen at 1280 px or lower on the page, and the cause was not checked. The address of the Russian source answers.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

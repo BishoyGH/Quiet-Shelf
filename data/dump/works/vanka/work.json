@@ -30,7 +30,7 @@
       "position": 1,
       "title": "فانكا",
       "note": null,
-      "bodyHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "bodyHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "draftSession": null
     }
   ],
@@ -49,6 +49,16 @@
       "id": "01a2a2b0-f28c-7056-9d02-20bce267cf38",
       "chapter": 1,
       "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6"
+    },
+    {
+      "id": "01a2a2ba-3006-77ab-a868-3a0ed6916e69",
+      "chapter": 1,
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62"
+    },
+    {
+      "id": "01a2a2ba-ca97-710e-9457-3ffab13fe84a",
+      "chapter": 1,
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62"
     }
   ],
   "images": [],
@@ -76,7 +86,7 @@
     {
       "chapter": 1,
       "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
       "matches": "1: 2:10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24+25 17:26 18:27 19:28 20:29 21:30 22:31 23:32",
       "reasons": {
@@ -134,12 +144,33 @@
       "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
       "session": "ee0b79fd-c7e3-49f7-90e4-27be043b1ee6",
       "at": "2026-12-23T11:37:17.220Z"
+    },
+    {
+      "id": "01a2a2ba-5b31-723d-8398-3bbd1e82e0a0",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:47:31.761Z"
+    },
+    {
+      "id": "01a2a2ba-d4ee-774b-aab1-9dc0bfec8de7",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:48:02.926Z"
+    },
+    {
+      "id": "01a2a2ba-d8d0-7211-bf50-f8fa36d37160",
+      "chapter": 1,
+      "sourceId": "01a2939f-a4a7-71e9-88a0-647f5dc9e4af",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "at": "2026-12-23T11:48:03.920Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -147,7 +178,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -155,7 +186,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -163,7 +194,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -171,7 +202,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "leftovers",
       "version": 6,
       "result": "pass",
@@ -179,7 +210,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -187,7 +218,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ceb4a16a061b19f6ff5fd7cadbf8053ad90ec6bd69e7ea28ab247abc492632ff",
+      "chapterHash": "d6450e68b73c442203e81341f061426eb2d676d2906060bb68a818e3f6e2a101",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -215,6 +246,29 @@
       "verdict": "passed",
       "startedAt": "2026-12-23T11:31:45.519Z",
       "finishedAt": "2026-12-23T11:36:34.841Z",
+      "sample": null,
+      "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "chapter": 1,
+      "stage": "review",
+      "session": "1aeefd80-10c8-445c-b119-961d4aeb6f62",
+      "model": "claude-opus-5-6",
+      "sourceHash": "109b5a5e48cfc953d303f6cb222f60dc2a3b33839cd187da2978bfaadda690e6",
+      "textHashBefore": "caa6c4b0443f93e72c5f55d4399fa8f3efefbe1ff7e57d610efdf829fe65d9ec",
+      "textHashAfter": "6b3d7030851fe8b534212fa9c020c1d25985ca156f97101c466da961538789e6",
+      "coverage": 1,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T11:46:17.027Z",
+      "finishedAt": "2026-12-23T11:50:30.376Z",
       "sample": null,
       "sampleDoneAt": null
     }
@@ -709,6 +763,150 @@
       "arabicBefore": "وعند الموقد كان الأنقليس يهزّ ذيله.",
       "arabicAfter": "وعند الموقد يمشي الأنقليس ويهزّ ذيله...",
       "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-cdb1-71aa-b2c2-840ffe587680",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 2,
+      "sourceQuote": "отданный три месяца тому назад в ученье к сапожнику Аляхину",
+      "arabicBefore": "تدرّب منذ ثلاثة أشهر عند الإسكافي ألياهين",
+      "arabicAfter": "أُرسل قبل ثلاثة أشهر ليتعلّم الصنعة عند الإسكافي ألياهين",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-d1de-7414-a417-19e56cdeb79f",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "старая Каштанка и кобелек Вьюн",
+      "arabicBefore": "كاشتانكا العجوز والأنقليس، المسمّى كذلك",
+      "arabicAfter": "الكلبة العجوز كاشتانكا والكلب الصغير الأنقليس، المسمّى كذلك",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-d5ed-74ec-87a9-0324bb98cf0a",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "раза два его вешали",
+      "arabicBefore": "وشنقوه مرتين",
+      "arabicAfter": "وشنقوه مرة أو مرتين",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-da2c-7738-95f0-6bd407bb2458",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 4,
+      "sourceQuote": "как на своих, так и на чужих",
+      "arabicBefore": "إلى الغرباء وإلى أسياده",
+      "arabicAfter": "إلى الغرباء وإلى أهل الدار",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-de1a-760a-8f89-6bf11cf56214",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 11,
+      "sourceQuote": "спать мне велят в сенях",
+      "arabicBefore": "وينيمونني في الممرّ",
+      "arabicAfter": "وينيمونني في مدخل البيت",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-e38d-7285-99d6-aa76fceecdf5",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 13,
+      "sourceQuote": "Хотел было пешком на деревню бежать",
+      "arabicBefore": "أردتُ أن أهرب إلى القرية",
+      "arabicAfter": "أردتُ أن أهرب إلى القرية ماشيًا",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-e905-7328-a882-d7a3f850cac3",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 14,
+      "sourceQuote": "на клирос петь никого не пущают",
+      "arabicBefore": "ولا يسمحون لأحد بالدخول في الجوقة",
+      "arabicAfter": "ولا يسمحون لأحد بأن يرتّل مع جوقة الكنيسة",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-ed88-729e-9ec2-04d6b910474b",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 15,
+      "sourceQuote": "Попроси у барышни Ольги Игнатьевны",
+      "arabicBefore": "اسأل الآنسة أولغا إغناتيفنا",
+      "arabicAfter": "اطلبها من الآنسة أولغا إغناتيفنا",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-f213-70dd-b907-8ea3c5117582",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 16,
+      "sourceQuote": "ждут, которой из них помирать?",
+      "arabicBefore": "تنتظر أيّها سيموت",
+      "arabicAfter": "تنتظر لترى أيّها سيموت",
+      "category": "readability",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-f607-713e-ba78-6590835d2764",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 19,
+      "sourceQuote": "свернул вчетверо исписанный лист",
+      "arabicBefore": "طوى فانكا ورقة الكتابة مرتين",
+      "arabicAfter": "طوى فانكا الورقة المكتوبة مرتين",
+      "category": "meaning",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-fa9b-7606-b90e-3af4a9eb159f",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 21,
+      "sourceQuote": "не набрасывая на себя шубейки",
+      "arabicBefore": "دون أن يلبس معطفه الصغير",
+      "arabicAfter": "دون أن يلبس معطف الفرو الصغير",
+      "category": "omission",
+      "severity": "minor",
+      "status": "fixed",
+      "reason": null
+    },
+    {
+      "id": "01a2a2b9-fe34-7672-9ecc-2b661588b94c",
+      "review": "01a2a2b9-3743-7324-9c1b-70c05cefabf6",
+      "paragraph": 23,
+      "sourceQuote": "свесив босые ноги",
+      "arabicBefore": "يدلّي ساقيه العاريتين",
+      "arabicAfter": "يدلّي قدميه الحافيتين",
+      "category": "meaning",
       "severity": "minor",
       "status": "fixed",
       "reason": null
