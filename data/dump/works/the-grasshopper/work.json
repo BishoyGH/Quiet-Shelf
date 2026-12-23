@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «تيك تيك».\nwarn: Doubled word «تيك تيك»."
     },

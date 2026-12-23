@@ -32,8 +32,20 @@
       "position": 1,
       "title": "قضية تشارلز ديكستر وورد",
       "note": null,
-      "bodyHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "bodyHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a29d7f-20c5-7746-b53e-25e1ef8d2a82",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a29d89-d14e-7360-bd3a-9af7c50b261a",
+      "chapter": 1,
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
     }
   ],
   "images": [
@@ -77,7 +89,7 @@
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -85,7 +97,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "completeness",
       "version": 2,
       "result": "warn",
@@ -93,7 +105,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "dialect",
       "version": 2,
       "result": "warn",
@@ -101,7 +113,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "glossary",
       "version": 3,
       "result": "warn",
@@ -109,15 +121,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «of Wisdom».\nfail: Latin sentence left in: «Magna et Ultima».\nfail: Latin sentence left in: «Lapide Philosophico».\nfail: Latin sentence left in: «Per Adonai Eloim, Adonai Jehova, Adonai ».\nfail: Latin sentence left in: «DIES MIES JESCHET BOENE DOESEF DOUVEMA E».\nfail: Latin sentence left in: «ng-'ngah, Yog-Sothoth».\nfail: Latin sentence left in: «Ng'ngah, Yog-Sothoth».\nfail: Latin sentence left in: «cngengah, Yogge-Sothotha».\nfail: Latin sentence left in: «H'EE----L'GEB F'AI' THRODOG».\nfail: Latin sentence left in: «necandus est. Cadaver aq».\nfail: Latin sentence left in: «forti dissolvendum, nec aliq».\nfail: Latin sentence left in: «d retinendum. Tace ut potes».\nfail: Latin sentence left in: «PER ADONAI ELOIM, ADONAI JEHOVA, ADONAI ».\nfail: Latin sentence left in: «OGTHROD AI'F GEB'L----EE''H».\nfail: Latin sentence left in: «NGAH'NG AI'Y».\nwarn: Doubled word «جد جد».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «ويتبسم ويتبسم».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: أما الدكتور ويليت، الذي يرفض أن يؤرخ جنون تشارلز وورد إلى هذ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كنت آتي إلى ذلك»، أجاب المضيف. «ينبغي أن تعلم أنني في حال ش\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لم أخبر أحدًا. فهذه ليست قضية عادية--إنها جنون خارج الزمن و"
+      "version": 5,
+      "result": "warn",
+      "details": "warn: Doubled word «جد جد».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «وصرخ وصرخ».\nwarn: Doubled word «ويتبسم ويتبسم».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: أما الدكتور ويليت، الذي يرفض أن يؤرخ جنون تشارلز وورد إلى هذ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كنت آتي إلى ذلك»، أجاب المضيف. «ينبغي أن تعلم أنني في حال ش\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لم أخبر أحدًا. فهذه ليست قضية عادية--إنها جنون خارج الزمن و"
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "length",
       "version": 2,
       "result": "warn",
@@ -125,7 +137,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1ea4f56d0663a45b7bf5eefd02608255d77915563620e92c6c19ecaabe846d11",
+      "chapterHash": "6f48f50e39f0f8f3216818f414e6af92ab9bec6babba02653310b6b9f39fefdc",
       "name": "metadata",
       "version": 1,
       "result": "warn",

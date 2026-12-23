@@ -110,5 +110,525 @@
     "check": "leftovers",
     "value": "لا لا",
     "reason": "Sung syllables: тру-ла-ла in the source"
+  },
+  {
+    "id": "01a29d80-efa8-7038-9000-9c566922d637",
+    "work": "alices-adventures-in-wonderland",
+    "chapter": 2,
+    "check": "leftovers",
+    "value": "Où est ma chatte",
+    "reason": "French, kept as in the source; its translation follows in the same speech"
+  },
+  {
+    "id": "01a29d80-f0bc-72dc-849c-73eeee85fb8a",
+    "work": "andersens-fairy-tales",
+    "chapter": 2,
+    "check": "leftovers",
+    "value": "Ach! du lieber Augustin, Alles ist weg, weg, weg",
+    "reason": "The German song, kept as in the source; its translation is in brackets under the first occurrence"
+  },
+  {
+    "id": "01a29d80-f1c7-711c-aa2e-4f53b2cfa252",
+    "work": "andersens-fairy-tales",
+    "chapter": 4,
+    "check": "leftovers",
+    "value": "Miserabili, miserabili, excellenza",
+    "reason": "The beggars' Italian cry, repeated; translated in brackets at its first occurrence"
+  },
+  {
+    "id": "01a29d80-f355-718d-aa07-f65af2a1d69a",
+    "work": "andersens-fairy-tales",
+    "chapter": 8,
+    "check": "leftovers",
+    "value": "Asperula odorata",
+    "reason": "Scientific name of a plant, explained in Arabic in the same note"
+  },
+  {
+    "id": "01a29d80-f464-7062-b994-81bb430302a4",
+    "work": "at-the-mountains-of-madness",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Corona Mundi",
+    "reason": "Latin, translated right after it: سقف العالم"
+  },
+  {
+    "id": "01a29d80-f573-7645-957d-a7ef4a95f916",
+    "work": "at-the-mountains-of-madness",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Tekeli-li! Tekeli-li",
+    "reason": "A cry with no meaning, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d80-f60d-7794-b4e1-8fc8768fa203",
+    "work": "carmilla",
+    "chapter": 17,
+    "check": "leftovers",
+    "value": "Magia Posthuma",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d80-f6ea-73a7-a79c-ab8e7325af56",
+    "work": "carmilla",
+    "chapter": 17,
+    "check": "leftovers",
+    "value": "Phlegon de Mirabilibus",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d80-f7d4-74c2-93e0-7b8273990eae",
+    "work": "carmilla",
+    "chapter": 17,
+    "check": "leftovers",
+    "value": "Augustinus de cura pro Mortuis",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d80-f88d-772f-b24d-425820b46359",
+    "work": "carmilla",
+    "chapter": 17,
+    "check": "leftovers",
+    "value": "Philosophicae et Christianae Cogitationes de Vampiris",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d80-f9c1-740f-a5c7-36f10b2a3680",
+    "work": "dorian-gray",
+    "chapter": 16,
+    "check": "leftovers",
+    "value": "trop de zêle",
+    "reason": "French, translated right after it: إفراط في الحماسة"
+  },
+  {
+    "id": "01a29d80-fada-736f-9da2-a56842787bb9",
+    "work": "dorian-gray",
+    "chapter": 16,
+    "check": "leftovers",
+    "value": "trop d’audace",
+    "reason": "French, translated right after it: إفراط في الجرأة"
+  },
+  {
+    "id": "01a29d80-fbf2-74a5-8acb-0979e7b60416",
+    "work": "dorian-gray",
+    "chapter": 16,
+    "check": "leftovers",
+    "value": "Fin de siècle",
+    "reason": "French, translated right after it: نهاية القرن"
+  },
+  {
+    "id": "01a29d80-fced-71e9-954b-b7f6c2299461",
+    "work": "dorian-gray",
+    "chapter": 16,
+    "check": "leftovers",
+    "value": "Fin du globe",
+    "reason": "French, translated right after it: نهاية الكرة الأرضية"
+  },
+  {
+    "id": "01a29d80-fe1f-70c2-99d4-22aba0ded8b1",
+    "work": "dorian-gray",
+    "chapter": 16,
+    "check": "leftovers",
+    "value": "fin du globe",
+    "reason": "French, translated in the line before"
+  },
+  {
+    "id": "01a29d80-ffc6-70d7-8c4d-417d9ac4ff8a",
+    "work": "dracula",
+    "chapter": 8,
+    "check": "leftovers",
+    "value": "O. H",
+    "reason": "Part of the chemical formula C₂HCl₃O. H₂O"
+  },
+  {
+    "id": "01a29d81-01e4-7685-af1d-b9978f6b2f21",
+    "work": "dracula",
+    "chapter": 21,
+    "check": "leftovers",
+    "value": "Acherontia Aitetropos",
+    "reason": "Scientific name of a moth, explained right after it: فراشة رأس الموت"
+  },
+  {
+    "id": "01a29d81-04d4-7721-b34e-048c673e994c",
+    "work": "dracula",
+    "chapter": 22,
+    "check": "leftovers",
+    "value": "en règle",
+    "reason": "French, translated in brackets at its first occurrence in the same sentence"
+  },
+  {
+    "id": "01a29d81-0573-746c-bfd0-12b52345cb72",
+    "work": "ibid",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "x.y.z",
+    "reason": "A mock reference in a footnote, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0633-76ce-a7a0-7142084ec3b0",
+    "work": "the-call-of-cthulhu",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-07c3-7065-941b-a96dd0a2158b",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Turba Philosophorum",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-09aa-76eb-80b8-22f9c683e0bb",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Liber Investigationis",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0ac3-7694-9028-82fa7b912533",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ars Magna et Ultima",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0bd4-71b8-81b7-bde475b5acd7",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Thesaurus Chemicus",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0d21-7224-846d-05f2d74c0ded",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Clavis Alchimiae",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0eae-7446-bef2-2e90ec138574",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "De Lapide Philosophico",
+    "reason": "Latin title of a book, kept as in the source"
+  },
+  {
+    "id": "01a29d81-0fbf-7041-8688-cbfbb212111f",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Per Adonai Eloim, Adonai Jehova, Adonai Sabaoth, Metraton Ou Agla Methon, verbum pythonicum, mysterium salamandrae, conventus sylvorum, antra, gnomorum, daemonia Coeli God, Almonsin, Gibor, Jehosua, Evam, Zariatnatmik, veni, veni, veni",
+    "reason": "Magic formula, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-113a-7782-bf7e-63431edb68c1",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "DIES MIES JESCHET BOENE DOESEF DOUVEMA ENITEMAUS",
+    "reason": "Magic formula, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-1282-7536-8570-91a7c8f2a7c6",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ng-'ngah, Yog-Sothoth",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-13fd-70dd-a7eb-76e4161ac75a",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ng'ngah, Yog-Sothoth",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-1503-7433-b324-27b11e67123a",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Aye, cngengah, Yogge-Sothotha",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-1629-736a-9869-9a9ce449ad51",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "H'EE----L'GEB F'AI' THRODOG",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-1796-7095-a7c6-f365a85bad2c",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Corvinus, necandus est. Cadaver aq",
+    "reason": "Part of a Latin note, translated right after it"
+  },
+  {
+    "id": "01a29d81-1967-7664-ad62-bfd41fb70b10",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "forti dissolvendum, nec aliq",
+    "reason": "Part of a Latin note, translated right after it"
+  },
+  {
+    "id": "01a29d81-1a7d-77f2-80ae-8d1008b1b9c1",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "d retinendum. Tace ut potes",
+    "reason": "Part of a Latin note, translated right after it"
+  },
+  {
+    "id": "01a29d81-1bcc-736b-b451-4957fa80f3fc",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "PER ADONAI ELOIM, ADONAI JEHOVA, ADONAI SABAOTH, METRATON",
+    "reason": "Magic formula, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-1cfa-70e5-a16f-15ae69b1f24f",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "OGTHROD AI'F GEB'L----EE''H",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-1e49-7113-b519-af03eb787bb9",
+    "work": "the-case-of-charles-dexter-ward",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "NGAH'NG AI'Y",
+    "reason": "Formula in an invented language, kept in Latin letters (style note)"
+  },
+  {
+    "id": "01a29d81-1f46-76c2-ba42-49efc7fa12a3",
+    "work": "the-death-of-ivan-ilyich",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "comme il faut",
+    "reason": "French, translated at its first occurrence: على ما ينبغي"
+  },
+  {
+    "id": "01a29d81-2077-7008-9d17-ec27fbf53be7",
+    "work": "the-death-of-ivan-ilyich",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "de gaité de cœur",
+    "reason": "French, translated right after it: عن طيب خاطر"
+  },
+  {
+    "id": "01a29d81-2154-74a0-b894-21e09283fc79",
+    "work": "the-dunwich-horror",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ygnaiih … ygnaiih … thflthkh'ngha … Yog-Sothoth",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-2274-710d-b83c-c285d94489a9",
+    "work": "the-dunwich-horror",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Y'bthnk … h'ehye … n'grkdl'lh",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-232a-7399-a401-5e1f6b59baa4",
+    "work": "the-dunwich-horror",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Eh-ya-ya-ya-yahaah … e'yaya-yayaaaa … ngh'aaaa … ngh'aaaa",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-23cf-77d0-a173-5b2f6e4b2e51",
+    "work": "the-dunwich-horror",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "h'yuh … h'yuh",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-2457-76e4-956c-656b8cef3790",
+    "work": "the-horror-at-red-hook",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "HEL. HELOYM. SOTHER. EMMANVEL. SABOATH. AGLA. TETRAGRAMMATION. AGYROS. OTHEOS. ISCHYROS. ATHANATOS. IEHOVA. VA. ADONAL. SADY. HOMOVSION. MESSIAS. ESCHEREHEYE",
+    "reason": "Magic inscription of divine names, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-250a-7465-ba39-4f377d86ea1f",
+    "work": "the-horror-in-the-museum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Iä! Shub-Niggurath",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-25bb-77b6-a169-c40c0004cbc4",
+    "work": "the-horror-in-the-museum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Iä! Iä",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-266e-72a2-afa2-506207076975",
+    "work": "the-horror-in-the-museum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Wza-y'ei! Wza-y'ei! Y'kaa haa ho-ii, Rhan-Tegoth-Cthulhu fthagn",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-26f7-7374-bd40-469d5191e855",
+    "work": "the-horror-in-the-museum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ei! Ei! Ei! Ei",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-278f-74b5-8011-8c8b44437308",
+    "work": "the-horror-in-the-museum",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Rhan-Tegoth, Rhan-Tegoth, Rhan-Tegoth",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-295a-760a-ac18-8ea2e8c6224a",
+    "work": "the-king-in-yellow",
+    "chapter": 9,
+    "check": "leftovers",
+    "value": "c’est moi",
+    "reason": "French, translated in brackets at the end of the same speech"
+  },
+  {
+    "id": "01a29d81-2bae-706f-af83-f9f28e58223c",
+    "work": "the-king-in-yellow",
+    "chapter": 10,
+    "check": "leftovers",
+    "value": "Mais, madame",
+    "reason": "French, translated in brackets at the end of the same speech"
+  },
+  {
+    "id": "01a29d81-2da9-714e-b669-01165cedfb0c",
+    "work": "the-king-in-yellow",
+    "chapter": 10,
+    "check": "leftovers",
+    "value": "À demain",
+    "reason": "French, translated in brackets in the line before"
+  },
+  {
+    "id": "01a29d81-3153-72c6-96a3-6387a85b8ecb",
+    "work": "the-king-in-yellow",
+    "chapter": 10,
+    "check": "leftovers",
+    "value": "On ferme! on ferme",
+    "reason": "French, translated in brackets at its first occurrence"
+  },
+  {
+    "id": "01a29d81-3224-7306-b9c4-eb189dd489ba",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "DIV . . . OPS . . . MAGNA. MAT",
+    "reason": "Broken Roman inscription, kept as in the source"
+  },
+  {
+    "id": "01a29d81-32d4-7709-bb2c-e2d5a8328f16",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "P. GETAE. PROP . . . TEMP . . . DONA",
+    "reason": "Broken Roman inscription, kept as in the source"
+  },
+  {
+    "id": "01a29d81-3364-7226-bba8-1e5fa069c3c3",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "L. PRAEC . . . VS . . . PONTIFI . . . ATYS",
+    "reason": "Broken Roman inscription, kept as in the source"
+  },
+  {
+    "id": "01a29d81-33e8-73d3-a437-4ab691ed7bb3",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Magna Mater! Magna Mater! . . . Atys . . . Dia ad aghaidh",
+    "reason": "Latin, Gaelic and grunts: the narrator falls back through older languages, kept as in the source"
+  },
+  {
+    "id": "01a29d81-3482-722b-a195-a8a58327cf1a",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "s ad aodaun . . . agus bas dunach ort! Dhonas",
+    "reason": "Latin, Gaelic and grunts: the narrator falls back through older languages, kept as in the source"
+  },
+  {
+    "id": "01a29d81-3512-77ca-9c4d-0d48193db177",
+    "work": "the-rats-in-the-walls",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "s dholas ort, agus leat-sa! . . . Ungl . . . nngl . . . rrrlh . . . chchch",
+    "reason": "Latin, Gaelic and grunts: the narrator falls back through older languages, kept as in the source"
+  },
+  {
+    "id": "01a29d81-35af-70c8-b48e-7bbcff54b0c1",
+    "work": "the-shadow-over-innsmouth",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Iä! Iä! Cthulhu fhtagn! Ph'nglui mglw'nafh Cthulhu R'lyeh wgahnagl fhtagn",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-366d-7627-a0c0-848d6162807b",
+    "work": "the-shadow-over-innsmouth",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Iä-R'lyeh! Cthulhu fhtagn! Iä! Iä",
+    "reason": "Invented language, kept in Latin letters as in the source"
+  },
+  {
+    "id": "01a29d81-36f0-7092-b900-ccc0aace64d7",
+    "work": "the-temple",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Delphinus delphis",
+    "reason": "Scientific name of the dolphin"
+  },
+  {
+    "id": "01a29d81-378a-7005-8121-4577e0743ceb",
+    "work": "the-tomb",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Sedibus ut saltem placidis in morte quiescam",
+    "reason": "Latin epigraph, translated on the line below"
+  },
+  {
+    "id": "01a29d81-382a-735f-8427-39a45b0de93d",
+    "work": "the-very-old-folk",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Malitia vetus",
+    "reason": "Latin, translated in brackets at the end of the same speech"
   }
 ]

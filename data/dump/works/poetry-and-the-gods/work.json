@@ -97,7 +97,7 @@
       "chapter": 1,
       "chapterHash": "308085c901d6c13e78e74cae81847c3eba2c5afeed8aadfd82d4c6bae3fa2154",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أو ليُرَ مصباحي في ساعة منتصف الليل في برج عالٍ جميل، حيث أ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «الألحان المسموعة عذبة، لكن غير المسموعة أعذب: فاستمرّي إذن "
     },

@@ -91,7 +91,7 @@
       "chapter": 1,
       "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «هي هي»."
     },

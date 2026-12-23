@@ -82,7 +82,7 @@
       "chapter": 1,
       "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «تابا تابا»."
     },

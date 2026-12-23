@@ -82,9 +82,9 @@
       "chapter": 1,
       "chapterHash": "95b525fd333da2be84c8647c19baf888157150cccc5b9329f45b1252e058432c",
       "name": "leftovers",
-      "version": 4,
-      "result": "fail",
-      "details": "fail: Latin sentence left in: «Op. Cit».\nfail: Latin sentence left in: «x.y.z»."
+      "version": 5,
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,

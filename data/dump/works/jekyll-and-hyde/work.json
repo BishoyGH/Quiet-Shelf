@@ -165,7 +165,7 @@
       "chapter": 1,
       "chapterHash": "13b2d080d8c1c8eca54f5382e917b21dd41ffb366d24c370695d13d4620376ea",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -221,7 +221,7 @@
       "chapter": 2,
       "chapterHash": "1579b789584a53e4e5e126277c405b55cd6cafa9afed5806565cabc7a0ccffce",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -277,7 +277,7 @@
       "chapter": 3,
       "chapterHash": "e8f23e9e69eb125a65e6627e9c216831929e4697600614b6f97ab16b373faa1c",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -333,7 +333,7 @@
       "chapter": 4,
       "chapterHash": "e79ef93c05985481daec852063725be61b128612895cf612a71476ecf98abeda",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -389,7 +389,7 @@
       "chapter": 5,
       "chapterHash": "7571fd922c9bb58d70206d4823b3fdcf6b910c1ac9515856d5ceaf4521516acd",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -445,7 +445,7 @@
       "chapter": 6,
       "chapterHash": "0ad15163a3c44877dedf65ac01fe9a9687ddc785e15559224825022de6bea311",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -501,7 +501,7 @@
       "chapter": 7,
       "chapterHash": "9ccaeb4499a422bb8733df5ec0253191c0b382fa20348f3647b6e7e53b289d3b",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },
@@ -557,7 +557,7 @@
       "chapter": 8,
       "chapterHash": "2f7360391b6b88eefd41fc37b6011dc86978e69ae20815eba2e5282bf7717bb4",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «عزيزي أوترسون، حين تقع هذه في يدك أكون قد اختفيت، في أي ظرو"
     },
@@ -613,7 +613,7 @@
       "chapter": 9,
       "chapterHash": "a5d7dceb7c6caac6164797e4de8155359401abd7b3085ce3247227137292924d",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «10 ديسمبر 18—."
     },
@@ -669,7 +669,7 @@
       "chapter": 10,
       "chapterHash": "049923692218a484e0787d13ce5f28bb150c807b4ba1db54ffef6dabb20e41fd",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "pass",
       "details": null
     },

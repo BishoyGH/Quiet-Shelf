@@ -86,7 +86,7 @@
       "chapter": 1,
       "chapterHash": "03ceb5b2209ee9516c130d4966b0d3ac041924db9f02c404f977a109c54e0d2a",
       "name": "leftovers",
-      "version": 4,
+      "version": 5,
       "result": "warn",
       "details": "warn: Doubled word «حين حين».\nwarn: Doubled word «فقد فقد».\nwarn: A quotation opens again over 14 paragraphs, or a » is missing in it: «كان ينبغي أن تعلم يا جيمي، إن كان ما زال لديك الحكم الذي جع\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا جيمس، لم أقل لك ما يجب أن يُفعل في كل شيء. امحُ هذه الإد\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يا حبيبتي، أظنه كفّر عن ذنبه. لا بد أنه أشعل الحريق، كما تع"
     },
