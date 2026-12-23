@@ -32,12 +32,13 @@ A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch hold
 
 Bun is the runtime and package manager (version in `packageManager`). Install with `bun install`.
 
-- `bun run dev`: local dev server
-- `bun run build`: Astro build, then generates `dist/sw.js`, then checks Cloudflare's file-count and file-size limits
+- `bun run dev`: local dev server, with all works; those not published have a "draft" banner
+- `bun run build`: Astro build of the published works only, then removes the pictures of the others from `dist/`, generates `dist/sw.js`, and checks Cloudflare's file-count and file-size limits. `QS_DRAFTS=1 bun run build` (Git Bash) builds the whole catalogue, for testing only: never deploy it
 - `bun run preview`: serve the built `dist/` (needed to test the service worker)
 - `bun run images`: compress `image-src/<book>/*` into `public/images/<book>/*.webp`
 - `bun run icons`: regenerate `public/icons/`
 - `bun run covers [slug ...] [--force]`: draw the missing covers into `public/images/covers/` (tall and wide, committed)
+- `bun run check:published <commit>`: fails if a work published in that commit no longer is (CI runs it on pull requests)
 - `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
 
 Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
@@ -75,7 +76,7 @@ The library's added date is the work's `added_at`, set by `work add`. Pages get 
 
 Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
 
-Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). The home page hides a work that has no chapters. The `shelves` and `genres` tables are not read by the site; `site.ts` defines both.
+Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). A work is published when it has chapters and all are approved (`tools/review/published.ts`); every other work is left out of the production build, so a list or shelf can be short or empty. The `shelves` and `genres` tables are not read by the site; `site.ts` defines both.
 
 ### Client side
 

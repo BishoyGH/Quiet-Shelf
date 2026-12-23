@@ -185,9 +185,9 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | When | What must pass |
 |---|---|
 | Pre-commit | Formatting, lint, and the dump matches the database |
-| CI on every pull request | Types, tests, migrations, dump/restore round trip, content checks on changed works, site build, internal links, file limits |
+| CI on every pull request | Types, tests, migrations, dump/restore round trip, content checks on changed works, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
 | Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
-| Production build | Approved chapters only |
+| Production build | Works whose chapters are all approved, and no others (P5.5) |
 | Weekly | The audit above |
 
 ## P1 Tooling base
@@ -306,9 +306,10 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
   - Needs: P5.2
   - Done when: a fresh session can review a short story using only the skill.
   - Progress (2026-12-23): both skills are in `.claude/skills/`, and `qs note list --kind style` gives a verifier the style decisions without the reports. The steps from `review start` to `approved` were tried on a copy of the database. Then `the-cats-of-ulthar` was reviewed and verified in two fresh sessions that had only the skills (P6.2).
-- [ ] **P5.5 Publishing gate.** The production build includes only approved works. The development site shows the rest with a "draft" banner. CI applies the merge rules under Quality gates.
+- [x] **P5.5 Publishing gate.** The production build includes only approved works. The development site shows the rest with a "draft" banner. CI applies the merge rules under Quality gates.
   - Needs: P5.2, P3.2, P1.5
   - Done when: editing an approved chapter removes its work from the next production build, and a build with no approved works still succeeds.
+  - Result (2026-12-23): `publishedWorks` in `tools/review/published.ts` is the one rule, used by the site (`src/loaders/sqlite.ts`) and by `qs status`. `scripts/drop-unpublished.ts` takes the pictures of the other works out of `dist/`. `QS_DRAFTS=1` builds the whole catalogue for testing, and CI builds and checks both. CI also runs `bun run check:published`, which fails if a pull request takes a published work off the site, unless a failed verification or audit did so. A check with a new version must be run on the published works in the same pull request, or they leave the site.
 
 - [ ] **P5.6 Audit records.** `qs audit` only picks works. Record an audit like a verification (the `audit` stage exists in `reviews`), and when it finds a critical or major problem, reopen every work of the same batch.
   - Needs: P5.3
