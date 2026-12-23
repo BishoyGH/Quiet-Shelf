@@ -117,9 +117,12 @@ body:has(.reading) {
 .prose p {
   margin: 0 0 1.1em;
   text-align: justify;
+  /* Chrome puts the space of a justified line inside words where Amiri kerns two words together */
+  font-kerning: none;
 }
 [data-align="start"] .prose p {
   text-align: start;
+  font-kerning: auto;
 }
 .prose :is(h2, h3, h4) {
   margin: 1.6em 0 0.6em;
