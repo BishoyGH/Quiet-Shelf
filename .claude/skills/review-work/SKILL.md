@@ -16,7 +16,7 @@ Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes and r
 ## 1. Prepare
 
 1. `git status` must be clean. Work on a branch `revise/<slug>`.
-2. `bun run qs work show <slug>`: the metadata and sources. The chapters are the files `data/dump/works/<slug>/chapter-NN.md`. Without a chapter argument, take the first one with no passed review in `reviews` of `work.json` there. A session covers about 6,500 Arabic words; for a long work, do whole chapters and stop there.
+2. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `draft` or `checked`. A session covers about 6,500 Arabic words; for a long work, do whole chapters and stop there.
 3. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>` (and `--role relay` if there is a relay). If the source changed, stop and tell the user.
 4. `bun run qs note list <slug>`: style decisions, open points and old reports. An old report is a list of weak points, never an approval.
 5. `bun run qs check <slug>`. A failure must be settled before the review can pass.

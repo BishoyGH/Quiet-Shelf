@@ -66,6 +66,7 @@ export function work(argv: string[]): string {
       'source-language': text,
       'source-edition': text,
       'source-rights': text,
+      batch: text,
     },
   });
   const [action, slug] = positionals;
@@ -82,6 +83,7 @@ export function work(argv: string[]): string {
   if (unknown?.length)
     throw new Error(`Unknown genre: ${unknown.join(', ')}. Add it to GENRES in src/data/site.ts first.`);
 
+  if (values.batch !== undefined && !/^B\d\d$/.test(values.batch)) throw new Error('--batch must be like B01.');
   if (values['added-at'] !== undefined) assertReadable(values['added-at'], 'added-at date');
   if (values.source !== undefined) assertReadable(values.source, 'source');
   const detail = (option: 'source-edition' | 'source-rights') => {
@@ -154,6 +156,7 @@ export function work(argv: string[]): string {
           .values({
             ...(given as Required<typeof given> & { kind: WorkKind }),
             slug,
+            batch: values.batch,
             addedAt: values['added-at'] ?? new Date().toISOString(),
             // New works go to the end of the catalogue.
             position:
@@ -179,6 +182,7 @@ export function work(argv: string[]): string {
         const changes = {
           ...(given as Partial<typeof found>),
           ...(values['added-at'] && { addedAt: values['added-at'] }),
+          ...(values.batch && { batch: values.batch }),
         };
         if (Object.keys(changes).length) db.update(s.works).set(changes).where(eq(s.works.slug, found.slug)).run();
         setLists(db, found.slug);

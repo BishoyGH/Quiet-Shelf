@@ -9,6 +9,7 @@ import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { review, verify } from './commands/review';
 import { alignCommand, source } from './commands/source';
+import { audit, status } from './commands/status';
 import { work } from './commands/work';
 import { difference, dump, restore } from './db/dump';
 
@@ -19,7 +20,7 @@ const USAGE = `Usage: bun run qs <command>
   restore [--force]               rebuild the database from ${DUMP}/
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language
-                                  --source-edition --source-rights]
+                                  --source-edition --source-rights --batch]
   chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
                                   [--title --note --position --session]
   glossary find <text> | add | set <id>  [--english --arabic --original-form --notes --work]
@@ -32,6 +33,8 @@ const USAGE = `Usage: bun run qs <command>
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
                                   accepted; add takes --check --value --reason [--chapter]
+  status [<slug> | <batch>]       chapters in each state, by batch, by work or by chapter
+  audit [--count 5]               pick random published works to read again
   review start|finding|finish <slug> <n>          one session reads the whole chapter
   verify start|sample|finding|finish <slug> <n>   another session checks a sample, then the findings
                                   start: --model; sample, review finish: --paragraphs 1-40|all
@@ -53,6 +56,8 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   allow,
   review,
   verify,
+  status,
+  audit,
 };
 
 // The commit takes what is staged, so a dump that was written but not added would be left behind.

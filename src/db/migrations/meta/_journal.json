@@ -43,6 +43,13 @@
       "when": 1797930031046,
       "tag": "0005_careless_squadron_supreme",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1798011598677,
+      "tag": "0006_furry_warlock",
+      "breakpoints": true
     }
   ]
 }
