@@ -343,6 +343,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
+  - Progress (2026-12-23): `the-tell-tale-heart`, `the-cask-of-amontillado`, `the-masque-of-the-red-death` and `the-black-cat` are approved. The reviews took 5 to 13 minutes each and the verifications 1. They fixed 36 major and 130 minor findings; the old state of all four was "draft only". The verifiers left 7 minor points open. The reviews also found BUG.9.
 - [ ] **P6.5 Batch B02, Lovecraft: tales checked only by structure.** 12 works, about 69,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
