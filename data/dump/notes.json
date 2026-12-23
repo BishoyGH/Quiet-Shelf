@@ -140,6 +140,13 @@
     "text": "**Compared:** all 23 paragraphs, line by line, with the Russian original (source paragraphs 10 to 32). The English relay was not opened. The hand-made join (source 24 and 25 in Arabic 16) is right: nothing is missing there.\n\n**Main problems:** small losses of detail and a few phrases still nearer the English than the Russian. All recorded problems were minor and are fixed.\n\n**Doubts for the verifier**\n- «الأنقليس» for Вьюн (strictly a loach) is the glossary form and was kept.\n- «يطقطق بحلقه» for крякал keeps the play on the crackling frost, but is a little unusual in Arabic.\n- «حكّ رأسه» for почесался: the Russian does not name the head.\n- «المقعد» for скамья (a bench) and «مقرعة خشبية» for колотушка were kept.\n- The credit line names only the English translator, and the page labels the English text as the original (BUG.6 in `TASKS.md`).\n\n**Page:** seen whole in headless Chrome at 1280 px and at an emulated 390 px. No code block, no sideways scrolling. In the phone capture a few letters near the top (credit line and one line of paragraph 4) had small gaps; they were not seen at 1280 px or lower on the page, and the cause was not checked. The address of the Russian source answers.\n"
   },
   {
+    "id": "01a2a2bf-b5b1-706e-acd1-1bd569d5d136",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Model: claude-opus-5-6. Compared with the Russian original (Wikisource, Nauka vol. 5).\n\nSample: paragraphs 1, 2, 6, 9, 13, 14, 15, 16, 18, 20, compared word by word before the earlier findings were seen. The other paragraphs were also read against the source.\n\nAlignment: source paragraphs 10 to 32 hold the whole story. The two decisions made by hand are right: paragraph 1 is the site's author line, and source 25 (the grandfather's cry at the hare) is inside Arabic paragraph 16. Nothing is omitted.\n\nEarlier findings: the 7 major ones (paragraphs 4, 11, 14 and 16) are fixed in the text, and each fix agrees with the Russian. None was reopened.\n\nNew findings, all minor and left open for the next time the chapter is reopened:\n- Paragraph 16: \"долго нюхает табак\" is \"for a long time\", not \"slowly\" (ببطء).\n- Paragraph 18: \"скука\" is dreariness or lonely boredom, not quite \"misery\" (بؤسي).\n- Paragraph 21: \"выбежал на улицу\" is \"ran out\", not \"went out\" (خرج).\n\nThe first two follow the English relay. Names agree with the glossary, and no dialect was found.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
