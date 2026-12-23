@@ -105,40 +105,6 @@
   margin: 0.25rem 0 1.1rem;
 }
 
-/* A wall of covers */
-.wall {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
-  gap: 1.9rem 1.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.book :is(b, small),
-.authors :is(b, small) {
-  display: block;
-}
-.book b,
-.authors b {
-  margin-top: 0.6rem;
-  font: 700 1.3rem / 1.55 var(--title);
-  text-wrap: balance;
-}
-.book small,
-.authors small {
-  color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.55;
-}
-.book .bar {
-  display: block;
-  width: 70%;
-  margin: 0.5rem auto 0;
-}
-.book .state {
-  color: var(--gold-text);
-  font-weight: 600;
-}
 .authors a {
   display: block;
   text-align: center;
@@ -237,14 +203,6 @@
 }
 
 @media (max-width: 56rem) {
-  .wall {
-    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-    gap: 1.4rem 1rem;
-  }
-  .book b,
-  .authors b {
-    font-size: 1.15rem;
-  }
   .authors .medal {
     width: 7.2rem;
     height: 7.2rem;

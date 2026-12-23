@@ -190,7 +190,7 @@ const data = { authors, works: works.map(({ blurb, color, ...w }) => w) };
       const li = document.createElement('li'); const lab = document.createElement('label');
       const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = state.authors.has(a);
       cb.addEventListener('change', () => { cb.checked ? state.authors.add(a) : state.authors.delete(a); render(); });
-      lab.append(cb, ` ${a} `); const c = document.createElement('span'); c.className = 'meta'; c.textContent = `(${n})`; lab.append(c);
+      lab.append(cb, ` ${a} `); const c = document.createElement('span'); c.className = 'muted'; c.textContent = `(${n})`; lab.append(c);
       li.append(lab); ul.append(li);
     });
   }

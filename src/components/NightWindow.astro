@@ -1,0 +1,18 @@
+---
+// A small arched window on the night, for pages with nothing on them yet: no saved reading, offline, not found.
+// It is drawn in the page, so it also shows without a connection.
+---
+<svg class="night-window" viewBox="0 0 120 160" width="150" height="200" aria-hidden="true">
+  <defs>
+    <linearGradient id="nw-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071330" /><stop offset=".6" stop-color="#1b3a6b" /><stop offset="1" stop-color="#5f8fb0" /></linearGradient>
+    <clipPath id="nw-arch"><path d="M14 146V60a46 46 0 0 1 92 0v86z" /></clipPath>
+  </defs>
+  <g clip-path="url(#nw-arch)">
+    <path d="M0 0h120v160H0z" fill="url(#nw-sky)" />
+    <circle cx="76" cy="52" r="13" fill="#fdf3cf" /><circle cx="71" cy="48" r="12" fill="#0f2348" />
+    <path d="M36 42h.01M50 68h.01M30 78h.01M60 34h.01M88 82h.01M46 28h.01" stroke="#fffbe6" stroke-width="2" stroke-linecap="round" />
+    <path d="M0 118q30-22 62-8t58-4v54H0z" fill="#46749a" opacity=".6" /><path d="M0 132q40-16 70-4t50-6v38H0z" fill="#0b1c3a" />
+  </g>
+  <path d="M8 147V60a52 52 0 0 1 104 0v87" fill="none" stroke="#dcb768" stroke-width="2" />
+  <path d="M3 147h114v6H3zM0 155h120v3H0z" fill="#dcb768" />
+</svg>

@@ -209,6 +209,7 @@ body:has(.reading) {
     font-size: 0.95rem;
   }
   aside .art {
+    view-transition-name: cover;
     flex: none;
     width: 7rem;
     height: 9.5rem;

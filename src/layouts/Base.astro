@@ -74,8 +74,32 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
         // Motion follows the device unless the reader chose 'on' or 'off'.
         var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
         d.dataset.motion = g('qs-motion') || (calm && calm.matches ? 'off' : 'on');
-        var skip = function (e) { if (d.dataset.motion === 'off' && e.viewTransition) e.viewTransition.skipTransition(); };
-        addEventListener('pageswap', skip); addEventListener('pagereveal', skip);
+        // Between a card and the page of its work, the cover itself moves. That page's own cover is named in the
+        // styles; here the card gets the name, on the page that the reader came from (or goes back to).
+        var pressed, unname = function () {};
+        addEventListener('click', function (e) { pressed = e.target.closest && e.target.closest('a'); }, true);
+        var morph = function (e, act, leaving) {
+          if (!e.viewTransition) return;
+          if (d.dataset.motion === 'off') return e.viewTransition.skipTransition();
+          unname();
+          if (!act || !act.from || !act.entry) return;
+          var back = act.navigationType === 'traverse' && act.entry.index < act.from.index;
+          var path = new URL((leaving ? act.entry : act.from).url).pathname;
+          var own = Array.from(document.querySelectorAll('.window .art, .reading aside .art')).find(function (a) { return a.getClientRects().length; });
+          var links = Array.from(document.querySelectorAll('a')).filter(function (a) {
+            var r = a.getBoundingClientRect();
+            return a.pathname === path && a.querySelector('.art') && r.width > 0 && r.bottom > 0 && r.top < innerHeight;
+          });
+          var link = links.includes(pressed) ? pressed : links[0];
+          if (!link || (own && leaving === back)) return;
+          var card = link.querySelector('.art');
+          if (own) own.style.viewTransitionName = 'none';
+          card.style.viewTransitionName = 'cover';
+          unname = function () { card.style.viewTransitionName = ''; if (own) own.style.viewTransitionName = ''; };
+          e.viewTransition.finished.then(unname, unname);
+        };
+        addEventListener('pageswap', function (e) { morph(e, e.activation, true); });
+        addEventListener('pagereveal', function (e) { morph(e, window.navigation && navigation.activation, false); });
         if (g('qs-fs')) d.style.setProperty('--fs', g('qs-fs'));
         if (g('qs-lh')) d.style.setProperty('--lh', g('qs-lh'));
         if (g('qs-font')) d.dataset.font = g('qs-font');

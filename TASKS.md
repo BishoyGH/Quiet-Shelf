@@ -463,7 +463,7 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.10 Redesign: reader.** Both reading pages together, with the settings panel, side column and end of chapter.
   - Needs: P7.8
   - Done when: the reader matches the reference, and nothing moves beside the text.
-- [ ] **P7.11 Redesign: my reading, settings and motion.** Reading totals from saved progress, bookmarks, settings with a motion switch (it follows the device by default), offline and 404 pages, and the cover moving into the work page.
+- [x] **P7.11 Redesign: my reading, settings and motion.** Reading totals from saved progress, bookmarks, settings with a motion switch (it follows the device by default), offline and 404 pages, and the cover moving into the work page.
   - Needs: P7.9, P7.10
   - Done when: settings, progress and bookmarks saved by the old design still appear, and contrast, keyboard use and reduced motion have been checked.
 

@@ -33,7 +33,7 @@ button {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--focus, var(--gold-text));
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -74,6 +74,10 @@ button {
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation-duration: 0.22s;
+}
+::view-transition-group(cover) {
+  animation-duration: 0.45s;
+  animation-timing-function: var(--ease);
 }
 /* A theme change opens the new colours as a circle (src/data/theme.ts) */
 .theme-change::view-transition-old(root),
@@ -242,6 +246,9 @@ button {
 .lead {
   max-width: 44rem;
   margin: 0 0 1.6rem;
+  color: var(--muted);
+}
+.muted {
   color: var(--muted);
 }
 .back {

@@ -1,4 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
+import NightWindow from '../components/NightWindow.astro';
+import '../styles/mine.css';
 ---
-<Base title="الصفحة غير موجودة"><h1>الصفحة غير موجودة</h1><p><a href="/">العودة إلى الرف</a></p></Base>
+<Base title="الصفحة غير موجودة">
+  <div class="nothing">
+    <NightWindow />
+    <h1>الصفحة غير موجودة</h1>
+    <p>ربما تغيّر عنوانها. قد تجد ما تبحث عنه في المكتبة.</p>
+    <a class="btn-gold" href="/library/">المكتبة</a>
+  </div>
+</Base>

@@ -54,3 +54,23 @@ export function setTheme(pref: ThemePref, from?: Element) {
     .catch(() => {});
   change.finished.finally(() => root.classList.remove('theme-change'));
 }
+
+export type MotionPref = 'auto' | 'on' | 'off';
+
+export function motionPref(): MotionPref {
+  try {
+    const saved = localStorage.getItem('qs-motion');
+    if (saved === 'on' || saved === 'off') return saved;
+  } catch {}
+  return 'auto';
+}
+
+/** Saves the choice and applies it at once. "auto" follows the device again. */
+export function setMotion(pref: MotionPref) {
+  try {
+    if (pref === 'auto') localStorage.removeItem('qs-motion');
+    else localStorage.setItem('qs-motion', pref);
+  } catch {}
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.dataset.motion = pref === 'auto' ? (calm ? 'off' : 'on') : pref;
+}

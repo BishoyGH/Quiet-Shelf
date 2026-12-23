@@ -47,7 +47,7 @@
 }
 :root {
   --on-panel: #fbf3dc;
-  --gold-soft: #f1d48f; /* gold text on a panel */
+  --gold-soft: #f5dda3; /* gold text on a panel */
   --gold-metal: linear-gradient(#f4dda0, #b98a34);
   --ui: "QS Brackets", "Plex Latin", "Plex Arabic", system-ui, sans-serif;
   --title: "Aref Ruqaa", "QS Brackets", "Amiri", serif;
