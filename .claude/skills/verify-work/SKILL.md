@@ -11,9 +11,11 @@ You are session B of the "Revision mechanism" in `TASKS.md`. You did not draft, 
 
 Do the work yourself in this session, not in subagents. Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes.
 
+Work without asking questions: nobody may be there to answer. Stay on the current branch. If you have to stop, run `bun run qs dump`, commit the records you made and say why in the result (step 4).
+
 ## Blind until the sample is done
 
-Until step 2 is finished, do not open the findings or the review's report. That means no `data/dump/works/<slug>/work.json`, no `qs note list` without `--kind style`, no database queries on `findings`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, tell the user and stop: a fresh session is needed.
+Until step 2 is finished, do not open the findings or the review's report. That means no `data/dump/works/<slug>/work.json`, no `qs note list` without `--kind style`, no database queries on `findings`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
 
 ## 1. Prepare
 
@@ -21,7 +23,7 @@ Until step 2 is finished, do not open the findings or the review's report. That 
 2. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>`.
 3. `bun run qs note list <slug> --kind style`: the decisions on voice and forms of address.
 4. `bun run qs check <slug>`.
-5. `bun run qs verify start <slug> <n> --model <your model ID>`. It picks the sample and prints the Arabic with the numbers of the matching source paragraphs. If it refuses, tell the user why and stop.
+5. `bun run qs verify start <slug> <n> --model <your model ID>`. It picks the sample and prints the Arabic with the numbers of the matching source paragraphs. If it refuses, say why and stop.
 
 ## 2. Compare the sample
 
@@ -57,5 +59,5 @@ Look for a pattern too: if one error was fixed in one place, search the chapter 
 Then:
 
 1. Add a short report: `bun run qs note add --kind report --work <slug> --heading "Verification of chapter <n>, <date>" --file <file>`.
-2. `bun run qs dump` and commit `data/dump/` on the branch of the revision as `revise: <slug>`. Tick a batch in `TASKS.md` only if its "Done when" is true.
-3. Tell the user the state that `finish` printed, what you found, and what comes next.
+2. `bun run qs dump` and commit `data/dump/` on the branch of the revision as `revise: <slug>`, and leave nothing uncommitted. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
+3. End with the result: the state that `finish` printed, what you found, and what comes next.

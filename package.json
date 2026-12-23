@@ -18,6 +18,7 @@
     "prepare": "lefthook install",
     "qs": "bun tools/qs.ts",
     "check:links": "bun scripts/check-links.ts",
+    "session": "bun scripts/session.ts",
     "db:generate": "bun --bun drizzle-kit generate",
     "db:migrate": "bun tools/db/migrate.ts",
     "db:reset": "bun tools/qs.ts restore",

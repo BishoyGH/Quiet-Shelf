@@ -13,14 +13,16 @@ Do the work yourself in this session. A subagent has the same session ID as its 
 
 Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes and redirects. Keep temporary files in the scratchpad.
 
+Work without asking questions: nobody may be there to answer. If you have to stop, run `bun run qs dump`, commit what is done and say why in the result (step 5).
+
 ## 1. Prepare
 
-1. `git status` must be clean. Work on a branch `revise/<slug>`.
+1. `git status` must be clean. Stay on the current branch if it is a `revise/` branch; otherwise work on `revise/<slug>`.
 2. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `draft` or `checked`. A session covers about 6,500 Arabic words; for a long work, do whole chapters and stop there.
-3. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>` (and `--role relay` if there is a relay). If the source changed, stop and tell the user.
+3. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>` (and `--role relay` if there is a relay). If the source changed, stop and say so.
 4. `bun run qs note list <slug>`: style decisions, open points and old reports. An old report is a list of weak points, never an approval.
 5. `bun run qs check <slug>`. A failure must be settled before the review can pass.
-6. `bun run qs review start <slug> <n> --model <your model ID>`. If it refuses because this session drafted or changed the chapter, stop: the user needs a fresh session. Note the source range it prints, and judge each decision made by hand in the alignment.
+6. `bun run qs review start <slug> <n> --model <your model ID>`. If it refuses because this session drafted or changed the chapter, stop: a fresh session is needed. Note the source range it prints, and judge each decision made by hand in the alignment.
 
 ## 2. Compare every paragraph
 
@@ -73,7 +75,7 @@ Paragraph numbers move if you split or join paragraphs. Read each changed paragr
 - Section breaks, footnotes, verse, chapter title and order.
 - The page in `bun run dev`, at phone and desktop width: layout, pictures, alt text, captions and the reader note. If you have no browser, say in the report that the page was not seen.
 - Title, author, year, genres, blurb, and a source link that opens the exact text used.
-- A fault in the site code goes to "Known bugs" in `TASKS.md`. A mistake that is likely to repeat should become an automatic check: search the catalogue for it and tell the user.
+- A fault in the site code goes to "Known bugs" in `TASKS.md`. A mistake that is likely to repeat should become an automatic check: search the catalogue for it and put it in the result.
 
 ## 5. Finish
 
@@ -81,5 +83,5 @@ Paragraph numbers move if you split or join paragraphs. Read each changed paragr
 2. `bun run qs check <slug>`. Accept an exception with `qs allow add` only when the text is right as it is.
 3. `bun run qs review finish <slug> <n> --verdict passed --paragraphs all --score accuracy=N --score completeness=N --score msa=N --score readability=N --score glossary=N`. `--paragraphs` is what you really compared.
 4. Write a short report (what was compared, the main problems, doubts for the verifier) and add it: `bun run qs note add --kind report --work <slug> --heading "Review of chapter <n>, <date>" --file <file>`.
-5. `bun run qs dump`, commit `data/dump/` as `revise: <slug>`, and open or update the pull request if the user wants one. Keep the findings out of the pull request text and the commit message: the verifier must not see them before the sample.
-6. Tell the user the state that `finish` printed, the number of findings by severity, anything left open, and that `/verify-work <slug>` must run in a new session.
+5. `bun run qs dump`, then commit `data/dump/` (and `TASKS.md` if you changed it) as `revise: <slug>`, and leave nothing uncommitted. Keep the findings out of the commit message: the verifier must not see them before the sample. Do not push, open a pull request or merge: the session that started you does that.
+6. End with the result: the state that `finish` printed, the number of findings by severity, whether the page was seen, and anything left open. `/verify-work <slug>` must run in a new session.
