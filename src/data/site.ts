@@ -21,7 +21,8 @@ export interface Book {
   authorOriginal: string;
   authors?: string[]; // each credited author (incl. reviser) as a separate filter entry; defaults to [author]
   year: string;
-  source: string; // URL of the English text the translation was made from
+  source: string; // URL of the original text
+  relay?: string; // URL of the English version, for a work translated through one
   blurb: string;
   genres: string[]; // from GENRES below
   color: string; // cover colour

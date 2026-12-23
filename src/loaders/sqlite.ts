@@ -91,9 +91,9 @@ export const workLoader = (): Loader => ({
           .filter((w) => withDrafts || published.has(w.slug))
           .map((w) => {
             const own = sources.filter((r) => r.work === w.slug);
-            // The page shows the English text used: the relay where there is one.
-            const source = own.find((r) => r.role === 'relay') ?? own.find((r) => r.language === 'en') ?? own[0];
-            if (!source) throw new Error(`${w.slug} has no source. Add one with \`qs work set ${w.slug} --source\`.`);
+            const original = own.find((r) => r.role === 'original');
+            if (!original)
+              throw new Error(`${w.slug} has no original source. Add one with \`qs work set ${w.slug} --source\`.`);
             return {
               id: w.slug,
               data: {
@@ -106,7 +106,8 @@ export const workLoader = (): Loader => ({
                 authorOriginal: w.bylineOriginal,
                 authors: authors.filter((a) => a.work === w.slug).map((a) => a.author),
                 year: w.year,
-                source: source.url,
+                source: original.url,
+                relay: own.find((r) => r.role === 'relay')?.url,
                 blurb: w.blurb,
                 genres: genres.filter((g) => g.work === w.slug).map((g) => g.genre),
                 color: w.color,

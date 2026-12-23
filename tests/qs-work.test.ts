@@ -16,6 +16,12 @@ test('work add stores Arabic exactly, with its lists and source', () => {
   expect(work.sources[0].url).toBe('https://example.org/cats');
 });
 
+test('a work cannot start with only a relay source', () => {
+  const other = addCats.map((a) => (a === 'the-cats-of-ulthar' ? 'only-relay' : a));
+  expect(box.qs([...other, '--source-role', 'relay']).err).toContain('original source first');
+  expect(box.qs(['work', 'show', 'only-relay']).code).toBe(1);
+});
+
 test('work set changes only what is given', () => {
   expect(box.qs(['work', 'set', 'the-cats-of-ulthar', '--title', 'قطط', '--genre', 'خيال']).code).toBe(0);
   const work = show();

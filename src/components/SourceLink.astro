@@ -1,7 +1,17 @@
 ---
-interface Props { url: string }
-const { url } = Astro.props;
-const host = new URL(url).hostname;
-const name = host.endsWith('gutenberg.org') ? 'Project Gutenberg' : host.endsWith('wikisource.org') ? 'Wikisource' : host.replace(/^www\./, '');
+interface Props { url: string; relay?: string }
+const { url, relay } = Astro.props;
+const names: Record<string, string> = {
+  'gutenberg.org': 'Project Gutenberg',
+  'wikisource.org': 'Wikisource',
+  'kb.dk': 'Royal Danish Library',
+  'rvb.ru': 'Russian Virtual Library',
+  'feb-web.ru': 'Fundamental Digital Library (FEB)',
+};
+const nameOf = (link: string) => {
+  const host = new URL(link).hostname;
+  return Object.entries(names).find(([site]) => host === site || host.endsWith(`.${site}`))?.[1] ?? host.replace(/^www\./, '');
+};
 ---
-<p>النص الأصلي: <a href={url} rel="external noopener" target="_blank"><bdi lang="en">{name}</bdi></a></p>
+<p>النص الأصلي: <a href={url} rel="external noopener" target="_blank"><bdi lang="en">{nameOf(url)}</bdi></a></p>
+{relay && <p>الترجمة الإنجليزية الوسيطة: <a href={relay} rel="external noopener" target="_blank"><bdi lang="en">{nameOf(relay)}</bdi></a></p>}
