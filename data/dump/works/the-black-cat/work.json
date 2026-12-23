@@ -173,6 +173,40 @@
       "finishedAt": "2026-12-23T14:29:57.561Z",
       "sample": null,
       "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a34f-f1cd-7082-b322-cbc0e8b0af24",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "859d756b-e1bd-4997-bfca-d44ef351da45",
+      "model": "claude-opus-5-6",
+      "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
+      "textHashBefore": "dc4d86fc166bd7b63deaf1c4ef827534f7081eb4da6fd6a93a2ec748a0abb227",
+      "textHashAfter": "dc4d86fc166bd7b63deaf1c4ef827534f7081eb4da6fd6a93a2ec748a0abb227",
+      "coverage": 0.3225806451612903,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:30:55.181Z",
+      "finishedAt": "2026-12-23T14:31:35.321Z",
+      "sample": [
+        1,
+        6,
+        7,
+        12,
+        14,
+        16,
+        18,
+        21,
+        22,
+        28
+      ],
+      "sampleDoneAt": "2026-12-23T14:31:21.341Z"
     }
   ],
   "bibleQuotes": [],
@@ -968,6 +1002,30 @@
       "severity": "minor",
       "status": "fixed",
       "reason": null
+    },
+    {
+      "id": "01a2a350-445e-70f9-8dd7-21867a949807",
+      "review": "01a2a34f-f1cd-7082-b322-cbc0e8b0af24",
+      "paragraph": 7,
+      "sourceQuote": "My pets, of course, were made to feel the change in my disposition.",
+      "arabicBefore": "وبالطبع أُشعرَت حيواناتي بالتغير في طبعي.",
+      "arabicAfter": null,
+      "category": "readability",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Calque of the English passive; the passive of أشعر is unnatural. Better: وبالطبع أحسّت حيواناتي بتغيّر طبعي."
+    },
+    {
+      "id": "01a2a350-4b5e-7223-95e2-6bf4f088ca89",
+      "review": "01a2a34f-f1cd-7082-b322-cbc0e8b0af24",
+      "paragraph": 22,
+      "sourceQuote": "from the sudden, frequent, and ungovernable outbursts of a fury to which I now blindly abandoned myself",
+      "arabicBefore": "وفي نوبات الغضب المفاجئة المتكررة التي لا تُضبط، التي استسلمتُ لها الآن",
+      "arabicAfter": null,
+      "category": "readability",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Two relative clauses with التي in a row, without a conjunction, read heavily. Better: التي لا تُضبط والتي استسلمتُ لها."
     }
   ]
 }
