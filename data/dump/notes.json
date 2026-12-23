@@ -189,6 +189,13 @@
     "text": "Verdict: passed. Verified by claude-opus-5-6 in a fresh session.\n\n- Sample: paragraphs 1, 2, 4, 5, 6, 7, 11, 12, 13, 15, compared with source paragraphs 512 to 525. The other paragraphs were read against the source too.\n- Alignment: right. 511 is the title and 526 starts the next tale. The only decision by hand is the author's line, which is not in the source.\n- Earlier findings: all 14 major fixes are in the text and agree with the source. There were no critical ones. None was reopened.\n- New findings: two minor ones in paragraph 5, left open: the pronoun in «امتدادها» (should be «امتداده»), and «أبوابه المطوية» for \"folding doors\" (rather «القابلة للطي»).\n"
   },
   {
+    "id": "01a2a34f-1604-71f1-8e1d-1d5cce85162b",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Review of chapter 1, 2026-12-23",
+    "text": "Compared: all 31 Arabic paragraphs with paragraphs 413 to 442 of Project Gutenberg #2148, line by line. Paragraph 1 is the author's line that this site adds. No paragraph or sentence is missing, and nothing of the chapter lies outside the range (412 is the title, 443 starts the next tale).\n\nMain problems, all fixed: 66 findings (15 major, 51 minor). Garbled or calqued phrases, wrong agreement, some places where the meaning had moved, and `_` marks shown on the page where a prefix was joined to a slanted word (BUG.9 in TASKS.md: other works have it too). Outside the chapter text: two mistakes in the blurb were corrected, and the edition and rights of the source, which were missing, are now recorded.\n\nDoubts for the verifier:\n- \"PERVERSENESS\" is العناد المنحرف, two words for one; the capitals are not shown.\n- \"barroques\" is taken as \"strange things\": غريبة أكثر منها رهيبة.\n- \"the red of the cellar\" in the source is a misprint for \"rest\": باقي القبو.\n- \"the wife of my bosom\" is زوجتي الحبيبة; the biblical colour is lost.\n- \"a dozen stout arms\" is kept as twelve arms.\n\nPage: seen whole in the dev server, at 390 px and 1280 px (at 1280 px the related works and footer under the text were not looked at). No fault left. No illustrations, footnotes, verse or section breaks.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
