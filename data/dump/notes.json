@@ -168,6 +168,13 @@
     "text": "Compared: all 90 Arabic paragraphs with paragraphs 527 to 615 of Project Gutenberg #2148 (The Raven Edition, vol. 2). No sentence is missing or added; the author's line is the only text without a partner.\n\nFindings: 29 (3 major, 26 minor), all fixed. The major ones: the thought that reassures the narrator (paragraph 78) was garbled; the reply he listens for (86) read as listening to the words themselves; \"My heart grew sick\" (90) had become nausea, which lost the irony. The minor ones: emphasis on the wrong words, gender agreement, calques, the wine names.\n\nMetadata: edition and rights added to the source. \"Medoc\" added to the glossary (الميدوك). The word «دي» is accepted as part of the wine name De Grâve.\n\nPage: seen in the dev server at 390 px and 1280 px, from the title to the last line. After the fixes, the page's text was checked for every changed phrase and the main changed parts were looked at again.\n\nDoubts for the verifier:\n- \"Nitre\" is نِطرون, as the note on the Poe tales has it. Strictly that is natron; saltpetre is ملح البارود. It was kept as the established term for the crust on the walls, and is not in the glossary.\n- Speech tags follow the speech («...» قال), as in the English. This is kept throughout.\n- The closing Latin (In pace requiescat) is given only in Arabic, while the family motto keeps its Latin with a gloss.\n- The pun on De Grâve / grave cannot be kept in Arabic.\n"
   },
   {
+    "id": "01a2a341-abf0-7619-9fa9-e732328dba33",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Verifier: claude-opus-5-6, a fresh session.\n\n- Sample: 18 of 90 paragraphs (2, 7, 9, 25, 30, 32, 38, 42, 46, 50, 53, 64, 67, 71, 79, 82, 83, 84) compared with Gutenberg #2148. No omission, addition or wrong meaning found.\n- Alignment: source paragraphs 527 to 615 hold the whole story (526 is the title, 616 begins the next tale). The one decision by hand, the author's line, is right.\n- Earlier findings: the three major ones (paragraphs 78, 86, 90) are fixed correctly. The same errors were not found elsewhere in the chapter.\n- Left open, minor: paragraph 82, «أليس الوقت يتأخر؟» is a calque; «ألم يتأخر الوقت؟» is more natural. Fix it when the chapter is next reopened.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",

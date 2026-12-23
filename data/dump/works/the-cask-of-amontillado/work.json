@@ -173,6 +173,48 @@
       "finishedAt": "2026-12-23T14:06:43.379Z",
       "sample": null,
       "sampleDoneAt": null
+    },
+    {
+      "id": "01a2a341-04f9-7075-8694-af74f9005b24",
+      "chapter": 1,
+      "stage": "verify",
+      "session": "ba2f71b5-fe51-4b71-b1df-3caecfeaf3b8",
+      "model": "claude-opus-5-6",
+      "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
+      "textHashBefore": "287615814ad570209ec789b60bd3ba7f9342b88c62d57d2a27cf37b1a0f97a3d",
+      "textHashAfter": "287615814ad570209ec789b60bd3ba7f9342b88c62d57d2a27cf37b1a0f97a3d",
+      "coverage": 0.2,
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "msa": 5,
+        "readability": 4,
+        "glossary": 5
+      },
+      "verdict": "passed",
+      "startedAt": "2026-12-23T14:14:37.050Z",
+      "finishedAt": "2026-12-23T14:15:18.491Z",
+      "sample": [
+        2,
+        7,
+        9,
+        25,
+        30,
+        32,
+        38,
+        42,
+        46,
+        50,
+        53,
+        64,
+        67,
+        71,
+        79,
+        82,
+        83,
+        84
+      ],
+      "sampleDoneAt": "2026-12-23T14:15:10.650Z"
     }
   ],
   "bibleQuotes": [],
@@ -524,6 +566,18 @@
       "severity": "minor",
       "status": "fixed",
       "reason": null
+    },
+    {
+      "id": "01a2a341-82ed-7217-88ed-9beaf6410780",
+      "review": "01a2a341-04f9-7075-8694-af74f9005b24",
+      "paragraph": 82,
+      "sourceQuote": "But is it not getting late?",
+      "arabicBefore": "لكن أليس الوقت يتأخر؟",
+      "arabicAfter": null,
+      "category": "readability",
+      "severity": "minor",
+      "status": "open",
+      "reason": "Calque of the English progressive; more natural: «لكن ألم يتأخر الوقت؟». The meaning is right."
     }
   ]
 }
