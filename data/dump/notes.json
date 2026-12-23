@@ -126,6 +126,13 @@
     "text": "Compared: all 28 paragraphs of chapter 1 with paragraphs 15 to 42 of Gutenberg #43, line by line. Alignment 28 to 28, no gaps, nothing of the chapter outside the range. No sentence is missing or added.\n\nFindings: 23, all fixed: 5 major, 18 minor. The major ones were wrong meanings:\n\n- Paragraph 2: \"set aside occasions of pleasure\" means that they gave pleasures up for the walks, not that they reserved time for them.\n- Paragraph 8: \"took to my heels\" (ran) had an Arabic idiom that suggests turning back; Enfield's \"chambers\" are his rooms, not an office.\n- Paragraph 14: \"bland old bird\" is an old man, not a bird.\n\nThe minor ones were calques, tone and small grammar slips.\n\nDoubts for the verifier:\n\n- Paragraph 8: \"chambers\" is taken as Enfield's home (they breakfast there, and he is a \"man about town\"). For Utterson in paragraph 1 it stays مكتبه.\n- Paragraph 8: الجرّاح for \"Sawbones\" follows the glossary; the slang is lost.\n- Paragraph 12: \"A likely place, isn't it?\" can be read as ironic; the Arabic keeps the question open.\n\nPage: seen in the dev server with headless Chrome, the top of the chapter at 1280 pixels and at phone width (390 and 360), and the work's page at 1280. Layout and title are right. The chapter has no pictures or reader note.\n\nMetadata: title, author, year, genres and blurb are right, and the source link opens. The source has no edition or rights note (a warning, for the whole work).\n"
   },
   {
+    "id": "01a2a2b7-b485-7321-8967-12156e5354ab",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-23",
+    "text": "Verdict: passed. Sample: paragraphs 4, 12, 13, 17, 19, 21, 22, 23, 24, 25 of 28, compared word by word with Gutenberg #43. The rest of the chapter was read against the source as well, less closely.\n\nAlignment: source paragraphs 15 to 42 hold the whole chapter (14 is its heading, 43 the heading of chapter 2), one Arabic paragraph for each source paragraph.\n\nEarlier findings: the four major ones (paragraphs 2, 8 twice, 14) are fixed correctly in the text. None reopened.\n\nNew findings, both minor and left open: paragraph 17 leaves out \"again\" (\"walked on again\"); paragraph 23, «واضح الانشغال بثقل التفكير» is a heavy literal phrase.\n"
+  },
+  {
     "id": "docs/revision-a-chameleon.md#001",
     "kind": "report",
     "origin": "docs/revision-a-chameleon.md",
