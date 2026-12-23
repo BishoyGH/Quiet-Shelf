@@ -116,6 +116,10 @@ export function work(argv: string[]): string {
     if (sourceChange) {
       const role = values['source-role'] ?? 'original';
       if (role !== 'original' && role !== 'relay') throw new Error('--source-role must be original or relay');
+      const originals = and(eq(s.sources.work, slug), eq(s.sources.role, 'original'));
+      // The site links to the original of every work.
+      if (role === 'relay' && !db.select().from(s.sources).where(originals).get())
+        throw new Error('Give the original source first, then add the relay with `qs work set`.');
       const same = and(eq(s.sources.work, slug), eq(s.sources.role, role));
       const old = db.select().from(s.sources).where(same).get();
       const url = values.source ?? old?.url;

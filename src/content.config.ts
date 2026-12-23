@@ -33,7 +33,8 @@ const works = defineCollection({
     authorOriginal: z.string(),
     authors: z.array(z.string()),
     year: z.string(),
-    source: z.string(),
+    source: z.string(), // the original
+    relay: z.string().optional(), // the English version of a work translated through one
     blurb: z.string(),
     genres: z.array(z.string()),
     color: z.string(),

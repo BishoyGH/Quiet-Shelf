@@ -37,7 +37,7 @@ const back = { href: '/library/', label: 'المكتبة' };
   <Finish workSlug={slug!} back={back} />
   <div class="about">
     <p><bdi lang="en" dir="ltr">{b.original}, {b.authorOriginal}</bdi></p>
-    <SourceLink url={b.source} />
+    <SourceLink url={b.source} relay={b.relay} />
     <p><a href={errorReportUrl(b.title, 'قصة كاملة', entry.data.title)}>أبلِغ عن خطأ في هذه القصة</a></p>
   </div>
   <script is:inline define:vars={{ url, title: entry.data.title }}>

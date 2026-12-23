@@ -48,7 +48,7 @@ const chapters = (await getCollection('chapters'))
       </div>
       <div class="facts">
         <p><bdi lang="en" dir="ltr">{b.original}, {b.authorOriginal}</bdi></p>
-        <SourceLink url={b.source} />
+        <SourceLink url={b.source} relay={b.relay} />
         <p>{site.aiLabel}</p>
       </div>
     </div>
