@@ -27,7 +27,8 @@ const USAGE = `Usage: bun run qs <command>
                                   --source-edition --source-rights --batch]
   chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
                                   [--title --note --position --session]; what is left out comes from the outline
-  chapter outline <slug> <n>      what was kept of a chapter whose text was removed
+  chapter outline <slug> <n>      what was kept of a chapter whose text was removed; --note <English text> records what
+                                  the reader may need a note about
   clear <slug>... --reason <text> remove the texts of these works and all records about them, keeping an outline of
                                   each chapter; only on the owner's word
   queue                           the works still to translate, in order, and where each stands

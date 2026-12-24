@@ -141,7 +141,7 @@ export const chapters = sqliteTable(
 
 // What stays of a chapter whose text was removed, for its next translation. A chapter with an outline and no row in
 // `chapters` still has to be translated, and its work is not published without it.
-export type Mark = { after: number | null; text: string }; // Markdown that follows this source paragraph
+export type Mark = { after: number | null; text: string }; // Markdown that follows this source paragraph; of a footnote only its mark, [^1]
 export type Skip = { paragraph: number; reason: string }; // a source paragraph that is not part of the work
 export const chapterOutlines = sqliteTable(
   'chapter_outlines',
@@ -150,7 +150,7 @@ export const chapterOutlines = sqliteTable(
     number: integer('number').notNull(),
     position: integer('position').notNull(),
     title: text('title').notNull(),
-    note: text('note'),
+    note: text('note'), // in English: what the reader may need a note about; never the wording of the old note
     sourceFrom: integer('source_from').notNull(), // paragraphs of the original, as `qs source show` numbers them
     sourceTo: integer('source_to').notNull(),
     sourceHash: text('source_hash').notNull(), // of the text that these numbers belong to

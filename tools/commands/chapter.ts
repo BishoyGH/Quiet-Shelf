@@ -55,6 +55,13 @@ export function chapter(argv: string[]): string {
       .get();
     if (action === 'outline') {
       if (!outline) throw new Error(`${work.slug} has no outline of a chapter ${number}.`);
+      if (note !== undefined) {
+        db.update(chapterOutlines)
+          .set({ note })
+          .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
+          .run();
+        outline.note = note;
+      }
       return JSON.stringify(outline, null, 2);
     }
     if (action !== 'put') {
@@ -81,7 +88,7 @@ export function chapter(argv: string[]): string {
           number,
           position: position ?? outline?.position ?? number,
           title: newTitle,
-          note: note === undefined ? outline?.note : note,
+          note,
           body,
           bodyHash,
           draftSession: session,
@@ -93,7 +100,11 @@ export function chapter(argv: string[]): string {
     // With its last chapter saved, the work is no longer being translated.
     if (work.translatingSince && !missingChapters(db).has(work.slug))
       db.update(works).set({ translatingSince: null }).where(eq(works.slug, work.slug)).run();
-    return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).`;
+    const due =
+      !old && note === undefined && outline?.note
+        ? `\nThe reader may need a note about: ${outline.note}. Write one or two short sentences: --note <text>.`
+        : '';
+    return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).${due}`;
   };
   // One transaction, so that the comparison is with the text that is really replaced.
   return withDb(values.db, (db) => (action === 'put' ? db.$client.transaction(() => run(db)).immediate() : run(db)));

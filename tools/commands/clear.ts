@@ -1,6 +1,6 @@
 // qs clear <slug>... --reason <text>
 import { parseArgs } from 'node:util';
-import { and, eq, inArray, ne } from 'drizzle-orm';
+import { and, eq, inArray, isNotNull, ne } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
@@ -37,7 +37,7 @@ export function outlineOf(
     return text.split(/ (?=\[\^[^\]]+\]:)/).map((one) => {
       const name = one.slice(0, one.indexOf(']') + 1);
       const user = paragraphs.findIndex((p) => !footnote(p) && p.includes(name));
-      return { after: user < 0 ? null : upTo(user + 1), text: one };
+      return { after: user < 0 ? null : upTo(user + 1), text: name }; // its text is translated again from the original
     });
   });
   const skips = rows
@@ -49,7 +49,6 @@ export function outlineOf(
     number: chapter.number,
     position: chapter.position,
     title: chapter.title,
-    note: chapter.note,
     sourceFrom: Math.min(...inSource),
     sourceTo: Math.max(...inSource),
     sourceHash,
@@ -89,6 +88,7 @@ function clearWork(db: Db, slug: string, reason: string): number {
     const outline = outlineOf(c, own, original?.textHash ?? '');
     db.insert(s.chapterOutlines)
       .values(outline)
+      // What an earlier outline says that the reader needs a note about stays.
       .onConflictDoUpdate({ target: [s.chapterOutlines.work, s.chapterOutlines.number], set: outline })
       .run();
   }
@@ -125,8 +125,17 @@ export function clear(argv: string[]): string {
     db.$client
       .transaction(() => {
         const slugs = [...new Set(positionals)].map((slug) => requireWork(db, slug).slug);
+        const noted = db
+          .select()
+          .from(s.chapters)
+          .where(and(inArray(s.chapters.work, slugs), isNotNull(s.chapters.note)))
+          .all()
+          .map(
+            (c) =>
+              `\nIts reader note is gone. If a new text needs one, say about what: qs chapter outline ${c.work} ${c.number} --note <text in English>`,
+          );
         const removed = slugs.reduce((n, slug) => n + clearWork(db, slug, reason), 0);
-        return `Removed the text of ${slugs.length} works (${removed} chapters). Their outlines are kept.`;
+        return `Removed the text of ${slugs.length} works (${removed} chapters). Their outlines are kept.${noted.join('')}`;
       })
       .immediate(),
   );
