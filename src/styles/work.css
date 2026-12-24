@@ -37,7 +37,7 @@
   height: 5px;
 }
 .work h1 {
-  font-size: clamp(2.4rem, 4.6vw, 4.25rem);
+  font-size: clamp(2.1rem, 4vw, 3.75rem);
   text-wrap: balance;
 }
 .by {

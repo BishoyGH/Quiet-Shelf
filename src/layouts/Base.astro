@@ -48,7 +48,7 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
     <meta name="apple-mobile-web-app-title" content="الرف الهادئ" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
-    <link rel="preload" href={reader ? '/fonts/amiri-arabic-400-normal.woff2' : '/fonts/aref-ruqaa-arabic-700-normal.woff2'} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={reader ? '/fonts/amiri-arabic-400-normal.woff2' : '/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2'} as="font" type="font/woff2" crossorigin />
     <meta name="description" content={description} />
     <title>{title === site.name ? title : `${title} — ${site.name}`}</title>
     {/* Inline, because the browser drops the transition if this rule is still loading when the page first needs styles */}
@@ -112,7 +112,7 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
     {reader ? (
     <div class="reading">
       <header class="top" id="top">
-        <a class="tool wide" href={back.href}>→ {back.label}</a>
+        <a class="tool wide" href={back.href} aria-label={back.label}>→<span>&nbsp;{back.label}</span></a>
         <b>{heading}</b>
         {toc && toc.length > 0 && <button type="button" class="tool" id="toc-btn" aria-haspopup="dialog" aria-controls="toc" aria-label="الفصول"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" /></svg></button>}
         <button type="button" class="tool" id="marks-btn" aria-haspopup="dialog" aria-controls="marks" aria-label="علاماتي"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={MORE[0].icon} /></svg></button>
