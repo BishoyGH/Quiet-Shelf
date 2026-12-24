@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 5,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -174,6 +174,17 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a72d-dd80-75dc-9ff3-48d1f2fb6e31",
+      "chapter": 1,
+      "session": "6da062a8-939f-4ef4-b094-3fb178485752",
+      "sourceHash": "09a3916c2ce949637f3e25896931233961830ae11a5e9731e63fd7f259e7093b",
+      "textHash": "e62fa43c75b148f7d5dc52446f8df05183ae07ae748fe29119e6c68978668ed1",
+      "reason": "The owner read all five stories of the batch and approved them with no remarks (2026-12-24).",
+      "at": "2026-12-24T08:32:10.623Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
