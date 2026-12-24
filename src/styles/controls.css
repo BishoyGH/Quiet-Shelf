@@ -36,7 +36,7 @@ dialog::backdrop {
   margin-bottom: 0.5rem;
 }
 .sheet-head b {
-  font: 700 1.5rem / 1.6 var(--title);
+  font: 600 1.3rem / 1.6 var(--title);
 }
 .close {
   flex: none;

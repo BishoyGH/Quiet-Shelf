@@ -11,7 +11,7 @@ main > section {
   text-align: center;
 }
 .nothing h1 {
-  font-size: 2rem;
+  font-size: 1.75rem;
 }
 .nothing p {
   max-width: 28rem;
@@ -42,11 +42,11 @@ main > section {
 .totals dd {
   margin: 0;
   color: var(--gold-text);
-  font: 700 3.75rem / 1.4 var(--title);
+  font: 600 3.3rem / 1.4 var(--title);
 }
 
 .box h2 {
-  font-size: 1.6rem;
+  font-size: 1.4rem;
 }
 .box + .box {
   margin-top: 1.35rem;
@@ -124,7 +124,7 @@ main > section {
     line-height: 1.5;
   }
   .totals dd {
-    font-size: 2.4rem;
+    font-size: 2.1rem;
   }
   .box {
     padding: 1rem 1.1rem;

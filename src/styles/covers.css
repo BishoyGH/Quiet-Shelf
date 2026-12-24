@@ -35,16 +35,13 @@
   display: block;
 }
 .card b {
-  font: 700 1.5rem / 1.65 var(--title);
+  margin: 0.2rem 0 0.1rem;
+  font: 600 1.3rem / 1.45 var(--title);
+  text-wrap: balance;
 }
 .card small {
   color: var(--muted);
   font-size: 0.95rem;
-}
-.card :is(b, small) {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 .card .bar {
   margin-top: 0.55rem;
@@ -59,6 +56,10 @@
   margin: 0;
   padding: 0;
   list-style: none;
+}
+/* A long title takes a second line, and the cards of a row stay equally tall */
+.cards4 > li {
+  display: grid;
 }
 
 /* A book: the cover swings open and shows its pages. The spine is on the right, as in Arabic books. */
@@ -118,11 +119,10 @@
     padding: 0.35rem 0.8rem 0.75rem;
   }
   .card b {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
   }
   .card small {
     font-size: 0.82rem;
-    white-space: normal;
   }
 }
 
@@ -142,7 +142,7 @@
 .book b,
 .authors b {
   margin-top: 0.6rem;
-  font: 700 1.3rem / 1.55 var(--title);
+  font: 600 1.15rem / 1.5 var(--title);
   text-wrap: balance;
 }
 .book small,
@@ -167,7 +167,7 @@
   }
   .book b,
   .authors b {
-    font-size: 1.15rem;
+    font-size: 1rem;
   }
 }
 

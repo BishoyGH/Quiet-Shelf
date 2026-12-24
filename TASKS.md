@@ -516,7 +516,7 @@ For every batch: one work per pull request for long works, several short stories
   - Needs: P7.5
   - Done when: the app is public on Google Play.
 
-Redesign, approved by the owner from mockups on 2026-12-23. The reference is `docs/mockups/redesign.html` (open it in a browser). Day is pale green with white cards, night is emerald and gold, paper stays warm; titles are in Aref Ruqaa. URLs, `qs-*` keys, theme values and offline behaviour do not change. The home page and library must look full with 20 works and stay usable with 215.
+Redesign, approved by the owner from mockups on 2026-12-23. The reference is `docs/mockups/redesign.html` (open it in a browser). Day is pale green with white cards, night is emerald and gold, paper stays warm; titles were in Aref Ruqaa until P7.12. URLs, `qs-*` keys, theme values and offline behaviour do not change. The home page and library must look full with 20 works and stay usable with 215.
 
 - [x] **P7.7 Redesign: artwork.** A drawn cover for every work, tall and wide, made by `bun run covers` (`scripts/covers/`).
   - Needs: nothing
@@ -533,6 +533,9 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.11 Redesign: my reading, settings and motion.** Reading totals from saved progress, bookmarks, settings with a motion switch (it follows the device by default), offline and 404 pages, and the cover moving into the work page.
   - Needs: P7.9, P7.10
   - Done when: settings, progress and bookmarks saved by the old design still appear, and contrast, keyboard use and reduced motion have been checked.
+- [x] **P7.12 Titles in IBM Plex Sans Arabic.** Owner decision, 2026-12-24, after comparing six fonts in the browser: some words were hard to read in Aref Ruqaa. Titles and the site's name use the interface font in weight 600, and long titles take a second line instead of being cut.
+  - Needs: P7.11
+  - Done when: no page uses Aref Ruqaa, and no title is cut on a phone, a tablet or a desktop.
 
 ## P8 Later
 
