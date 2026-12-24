@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.36** The launch set in simple phrasing. P6.33 and the batches wait for its result.
+1. **P7** The tasks that wait only for the launch set. How the rest of the catalogue goes on (P6.5 and later: rewrite like P6.36, or revise) is the owner's decision.
 2. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
@@ -168,6 +168,8 @@ A chapter is approved only if all of these are true for the **current** Arabic h
 - No critical or major finding is open.
 - A verification passed, from a different session than the draft and the review.
 
+For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word. The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
+
 Changing one word of the Arabic, or the source, cancels the approval. Scores from 1 to 5 (accuracy, completeness, MSA, readability, glossary) are kept to show trends. They do not decide anything.
 
 ### 7. Audit
@@ -202,6 +204,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | `alignments` | Paragraph matches between a chapter hash and a source hash, with reasons for gaps |
 | `alignment_edits` | Each change to a chapter's alignment, with its session and time |
 | `checks` | Result per chapter hash, check name and check version |
+| `owner_approvals` | The owner's approval of a chapter: session, source hash, text hash, reason, time |
 | `reviews` | Stage (review, verify, audit), session, model, source hash, text hash before and after, coverage, scores, verdict |
 | `findings` | As described under Review |
 | `notes`, `note_works` | Old reports, open points and style decisions; a note with no work applies everywhere |
@@ -380,20 +383,21 @@ For every batch: one work per pull request for long works, several short stories
   - Needs: nothing
   - Done when: the command and its tests are in `main`, the owner has judged the 10 pairs, and the result is written here. At least 8 of 10 for the new text: plan the rewrite of the catalogue. Fewer: change the method and repeat. Until then the texts in the database do not change, and P6.33 and P6.4 wait.
   - Result (2026-12-24): three blind rounds, new text preferred in 6, 7 and 6 of 10, so the target of 8 was never reached and the whole catalogue is not planned. Joining choppy sentences (round 3) did not help. What the owner asked for is simple phrasing: they confirmed a sample, and then read all of `the-festival` in it and found it easy for the most part, with no sentence marked as unclear. That level is now the rule in `tools/translate/prompts.ts`. The cost was about $0.50 per 1,000 source words at list price. The owner chose to continue with the launch set only: P6.36.
-- [ ] **P6.36 The launch set in simple phrasing.** Translate the 20 works of B01 (45 chapters) again with `qs translate` at the level settled in P6.35. The owner reads them before anything changes in the database.
+- [x] **P6.36 The launch set in simple phrasing.** Translate the 20 works of B01 (45 chapters) again with `qs translate` at the level settled in P6.35. The owner reads them before anything changes in the database.
   - Needs: P6.35
   - Done when: the owner has judged the new texts, the approved ones are in the database and aligned, their glossary terms and the quotations in `src/data/quotes.ts` match them, and how such a text is reviewed and verified is decided and written here. P6.33 and P6.4 wait until then.
-  - Progress (2026-12-24): all 45 chapters are translated, for about $56.50 at list price. The checks left no critical or major remark open. The texts wait for the owner's reading; the database is unchanged.
-- [ ] **P6.33 Redo what was approved before P5.9.** Audit an approved chapter of B01 and `vanka` (B12) under the new rule. A failed audit reopens its batch; review and verify again each chapter that lost its approval.
+  - Progress (2026-12-24): all 45 chapters are translated, for about $56.50 at list price. The checks left no critical or major remark open. The owner then read some of the works, found them easy, and approved the set with one note: a character who does not master the language must sound so at once (the landlady in `cool-air`). That is now a rule of the prompts. The owner chose to let their own approval plus the automatic checks stand for the review and the verification of these 20 works (`qs approve`). Not every work was read by a person, so an audit is the way to find what remains.
+- [ ] **P6.33 Redo what was approved before P5.9.** Audit `vanka` (B12) under the new rule (B01 was translated again in P6.36). A failed audit reopens its batch; review and verify again each chapter that lost its approval.
   - Needs: P5.9
   - Done when: every chapter that was approved before P5.9 is approved under the new rule, or kept its approval because the audits of its batch passed. The number of verifications that failed only for literal translation is written here.
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it in the review of each work.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.
-- [ ] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
+- [x] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
   - Progress (2026-12-23): `the-tell-tale-heart`, `the-cask-of-amontillado`, `the-masque-of-the-red-death` and `the-black-cat` are approved. The reviews took 5 to 13 minutes each and the verifications 1. They fixed 36 major and 130 minor findings; the old state of all four was "draft only". The verifiers left 7 minor points open. The reviews also found BUG.9.
+  - Done by P6.36 (2026-12-24): new translations of all 20 works, approved by the owner.
 - [ ] **P6.5 Batch B02, Lovecraft: tales checked only by structure.** 12 works, about 69,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.

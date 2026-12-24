@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { type Ask, parse, parseIssues, remember, split, translateChapter } from '../tools/translate/run';
+import { type Ask, parse, parseIssues, remember, split, toMarkdown, translateChapter } from '../tools/translate/run';
 
 const p = (n: number, text: string) => `<p n="${n}">${text}</p>`;
 const answer = (...list: string[]) => `<notes>ملاحظات</notes><translation>${list.join('\n')}</translation>`;
@@ -100,4 +100,13 @@ test('an answer in the wrong form is asked for once more', async () => {
   const result = await translateChapter({ about: '', names: '', source: [{ n: 1, text: 'one' }] }, ask);
   expect(result.text).toEqual([{ n: 1, text: 'أ' }]);
   expect(tries).toBe(2);
+});
+
+test('the Markdown keeps the breaks between scenes and opens emphasis only at the start of a word', () => {
+  const text = [
+    { n: 3, text: 'يؤمن بـ_جسده_ و_يخاف_.' },
+    { n: 5, text: 'أنتِ _لي_ اليوم.' },
+    { n: 6, text: 'النهاية' },
+  ];
+  expect(toMarkdown(text, [1, 4, 9])).toBe('يؤمن _بجسده_ _ويخاف_.\n\n* * *\n\nأنتِ _لي_ اليوم.\n\nالنهاية');
 });

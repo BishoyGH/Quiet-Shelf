@@ -34,7 +34,7 @@
       "position": 1,
       "title": "قطط أولثار",
       "note": null,
-      "bodyHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "bodyHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "draftSession": null
     }
   ],
@@ -43,6 +43,16 @@
       "id": "01a2a1f0-2f32-7043-98a1-8884ce26e8b4",
       "chapter": 1,
       "session": "9ed86e4b-6e7e-4f46-a772-01a97473211d"
+    },
+    {
+      "id": "01a2a6cf-7830-7499-98a1-d8ee52ad03e9",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-3d97-7155-9a3e-938976d9f8fc",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -61,7 +71,7 @@
     {
       "chapter": 1,
       "sourceId": "8e0df47e091147f9",
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "sourceHash": "feb81439a17a89968132bfa493ed3ee662846d9da601aecd07a9de0647cc08bd",
       "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18",
       "reasons": {
@@ -90,12 +100,26 @@
       "sourceId": "8e0df47e091147f9",
       "session": "9ed86e4b-6e7e-4f46-a772-01a97473211d",
       "at": "2026-12-23T08:06:46.560Z"
+    },
+    {
+      "id": "01a2a6cf-7900-76aa-87cd-56eb75e4ec28",
+      "chapter": 1,
+      "sourceId": "8e0df47e091147f9",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:04.512Z"
+    },
+    {
+      "id": "01a2a6d1-3ea3-7144-b0bb-5b73ea7ece73",
+      "chapter": 1,
+      "sourceId": "8e0df47e091147f9",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:00.643Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -103,7 +127,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -111,7 +135,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -119,7 +143,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -127,15 +151,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "leftovers",
       "version": 7,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: Doubled word «اثنين اثنين»."
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -143,7 +167,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "9a47bf21bfaa1d1b6cabe1d013e1c37ca52f52495b70bf830b415a54618b8b3a",
+      "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "metadata",
       "version": 1,
       "result": "pass",
@@ -207,6 +231,17 @@
         11
       ],
       "sampleDoneAt": "2026-12-23T08:09:35.571Z"
+    }
+  ],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6e1-f1be-7407-9143-ba4e92738f13",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "feb81439a17a89968132bfa493ed3ee662846d9da601aecd07a9de0647cc08bd",
+      "textHash": "1c766e702f0817217a3c27c6df6a6ecc5d1800f3a85d68f11710ef810e84106a",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T07:09:15.070Z"
     }
   ],
   "bibleQuotes": [],

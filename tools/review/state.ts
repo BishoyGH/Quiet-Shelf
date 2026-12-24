@@ -19,6 +19,7 @@ export type Records = {
   reviews: (typeof s.reviews.$inferSelect)[]; // oldest first
   failedAudits: (typeof s.reviews.$inferSelect)[]; // of any chapter of this work or of its batch
   findings: (typeof s.findings.$inferSelect)[];
+  ownerApprovals: (typeof s.ownerApprovals.$inferSelect)[];
   aligned: typeof s.sources.$inferSelect | undefined; // the original, or the relay if only that is aligned
   alignment: (typeof s.alignments.$inferSelect)[]; // with that source
   alignmentEdits: (typeof s.alignmentEdits.$inferSelect)[]; // of that alignment
@@ -91,6 +92,11 @@ export function recordsFor(db: Db, work: string, number: number): Records {
     .where(and(eq(s.chapterEdits.work, work), eq(s.chapterEdits.chapter, number)))
     .orderBy(s.chapterEdits.id)
     .all();
+  const ownerApprovals = db
+    .select()
+    .from(s.ownerApprovals)
+    .where(and(eq(s.ownerApprovals.work, work), eq(s.ownerApprovals.chapter, number)))
+    .all();
   const editors = new Set(edits.map((e) => e.session));
   if (chapter.draftSession) editors.add(chapter.draftSession);
   const sourceHash = source?.textHash ?? null;
@@ -104,6 +110,7 @@ export function recordsFor(db: Db, work: string, number: number): Records {
     reviews,
     failedAudits,
     findings,
+    ownerApprovals,
     aligned,
     alignment,
     alignmentEdits,
@@ -142,6 +149,16 @@ export function stateOf(r: Records): State {
     (last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last),
     '',
   );
+  // Sessions, or an approval of the owner, before the last change to the alignment did not see it.
+  const alignedAt =
+    r.alignmentEdits
+      .map((e) => e.at)
+      .sort()
+      .at(-1) ?? '';
+  const byOwner = r.ownerApprovals.some(
+    (a) => a.at > failed && a.at >= alignedAt && a.textHash === r.contentHash && a.sourceHash === r.sourceHash,
+  );
+  if (byOwner) return 'approved';
   const current = r.reviews.filter(
     (x) =>
       x.finishedAt !== null &&
@@ -150,12 +167,6 @@ export function stateOf(r: Records): State {
       x.textHashAfter === r.contentHash &&
       x.sourceHash === r.sourceHash,
   );
-  // Sessions before the last change to the alignment did not see it.
-  const alignedAt =
-    r.alignmentEdits
-      .map((e) => e.at)
-      .sort()
-      .at(-1) ?? '';
   const reviewed = current.filter(
     (x) => x.stage === 'review' && x.coverage === 1 && (x.finishedAt as string) >= alignedAt,
   );

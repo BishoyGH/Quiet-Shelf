@@ -34,8 +34,20 @@
       "position": 1,
       "title": "أسطورة سليبي هولو",
       "note": "تصف القصة، بلغة زمنها (1820)، بعض الشخصيات السوداء بعبارات نمطية متعالية. وهي من وضع الكاتب وعصره.",
-      "bodyHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "bodyHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-7b8f-7198-b8c0-13316d01b07b",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-4113-7405-a020-dfd1c129b085",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -54,12 +66,11 @@
     {
       "chapter": 1,
       "sourceId": "a42550ffeac09ad9",
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "sourceHash": "d4ecf65a16ed21e88e20bcae65e486c719fa295d5fa3561e3d0f08113be65f3e",
-      "matches": "1: 2:3 3:4 4:5 5:6 6:7 7:8 8:9 9:10 10:11 11:12 12:13 13:14 14:15 15:16 16:17 17:18 18:19 19:20 20:21 21:22 22:23 23:24 24:25 25:26 26:27 27:28 28:29 29:30 30:31 31:32 32:33 33:34 34:35 35:36 36:37 37:38 38:39 39:40 40:41 41:42 42:43 43:44 44:45 45:46 46:47 47:48 48:49 49:50 50:51 51:52 52:53 53:54 54:55 55:56 56:57 57:58 58:59 59:60 60:61 61:62 62:63 63:64 64:65 65:66 66:67 67:68 68:69 69:70 70:71 71:72 72:73 73:74 74:75 75:76 76:77 77:78 78:79 79:80 80:81 81:82 82:83 83:",
+      "matches": "1: 2:3 3:4 4:5 5:6 6:7 7:8 8:9 9:10 10:11 11:12 12:13 13:14 14:15 15:16 16:17 17:18 18:19 19:20 20:21 21:22 22:23 23:24 24:25 25:26 26:27 27:28 28:29 29:30 30:31 31:32 32:33 33:34 34:35 35:36 36:37 37:38 38:39 39:40 40:41 41:42 42:43 43:44 44:45 45:46 46:47 47:48 48:49 49:50 50:51 51:52 52:53 53:54 54:55 55:56 56:57 57:58 58:59 59:60 60:61 61:62 62:63 63:64 64:65 65:66 66:67 67:68 68:69 69:70 70:71 71:72 72:73 73:74 74:75 75:76 76:77 77:78 78:79 79:80 80:81 81:82 82:83",
       "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "83:": "Not text: \"The End\"."
+        "1:": "Not text: the author's line that this site adds."
       }
     }
   ],
@@ -84,12 +95,26 @@
       "sourceId": "a42550ffeac09ad9",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:17:38.661Z"
+    },
+    {
+      "id": "01a2a6cf-7e56-7727-9498-7643d4fe23ea",
+      "chapter": 1,
+      "sourceId": "a42550ffeac09ad9",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:05.878Z"
+    },
+    {
+      "id": "01a2a6d1-43a5-733e-b637-eb6fe656307e",
+      "chapter": 1,
+      "sourceId": "a42550ffeac09ad9",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:01.925Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -97,7 +122,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -105,7 +130,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -113,7 +138,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -121,15 +146,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
-      "details": "warn: Doubled word «جدة جدة».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أنه ما من حال في الحياة إلا وفيها مزاياها ومتعها، ما دمنا ن"
+      "details": "warn: Doubled word «ويطول ويطول».\nwarn: Doubled word «اثنين اثنين».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أن كل حال في هذه الحياة له فوائده ومتعه، بشرط أن نضحك حين ت"
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -137,7 +162,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "8ecc19a186471cb4dd5063fb90c3610e8a0145b06d15835bfeadd026cb09e9cf",
+      "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -145,6 +170,17 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6e1-ee20-77b6-86b6-918a54a9002c",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "d4ecf65a16ed21e88e20bcae65e486c719fa295d5fa3561e3d0f08113be65f3e",
+      "textHash": "e8e6d4bb98b1abe6d8c1c03f993b6c3726cef66a26f3e68dc36bc42392dc93a4",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T07:09:14.144Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

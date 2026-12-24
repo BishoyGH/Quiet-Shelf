@@ -34,8 +34,20 @@
       "position": 1,
       "title": "الحفرة والبندول",
       "note": null,
-      "bodyHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "bodyHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-86f8-74c1-a106-f5ae69f094d1",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-4c1d-7313-ae92-764d11e00c3c",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -54,12 +66,11 @@
     {
       "chapter": 1,
       "sourceId": "3799f97b183079cb",
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
-      "matches": "1: 2+3:690+691+692 4:693 5:694 6:695 7:696 8:697 9:698 10:699 11:700 12:701 13:702 14:703 15:704 16:705 17:706 18:707 19:708 20:709 21:710 22:711 23:712 24:713 25:714 26:715 27:716 28:717 29:718 30:719 31:720 32:721 33:722 34:723 35:724 36:725 37:726 38:727 39:728 40:729",
+      "matches": "1: 2:690 3:691 4:692 5:693 6:694 7:695 8:696 9:697 10:698 11:699 12:700 13:701 14:702 15:703 16:704 17:705 18:706 19:707 20:708 21:709 22:710 23:711 24:712 25:713 26:714 27:715 28:716 29:717 30:718 31:719 32:720 33:721 34:722 35:723 36:724 37:725 38:726 39:727 40:728 41:729",
       "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2+3:690+691+692": "arabic 2 joined by hand to source 690"
+        "1:": "Not text: the author's line that this site adds."
       }
     }
   ],
@@ -77,12 +88,26 @@
       "sourceId": "3799f97b183079cb",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:42.782Z"
+    },
+    {
+      "id": "01a2a6cf-8861-75cc-807f-6dbba0ed7a84",
+      "chapter": 1,
+      "sourceId": "3799f97b183079cb",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:08.449Z"
+    },
+    {
+      "id": "01a2a6d1-4d82-718f-bc14-3677ae2b2fef",
+      "chapter": 1,
+      "sourceId": "3799f97b183079cb",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:04.450Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -90,7 +115,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -98,7 +123,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -106,7 +131,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -114,15 +139,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "leftovers",
       "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «الطويلة الطويلة»."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -130,7 +155,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "af3fd0e6aa8721751d15f716995849ee322ec5a943bab8bd4d7b8be70e7ca9f5",
+      "chapterHash": "c8f1c285b84a39edfc45af41a474ab0b11929ff7504b6a050cb54d8cff7f3265",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -138,6 +163,17 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6e1-f72d-7513-8cbd-e9008fda32ba",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
+      "textHash": "8d579bf4f0ff4e07e1bfda3d2e19142fae12264059a79477bd556cb4133dc4c4",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T07:09:16.461Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

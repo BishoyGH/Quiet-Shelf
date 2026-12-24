@@ -285,6 +285,27 @@ export const reviews = sqliteTable(
   ],
 );
 
+// The owner's own approval of a new translation, in place of the review and the verification. Like theirs, it counts
+// only for exactly this text and this source, and only while the automatic checks pass.
+export const ownerApprovals = sqliteTable(
+  'owner_approvals',
+  {
+    id: id(),
+    ...chapterColumns(),
+    session: text('session').notNull(), // that recorded it
+    sourceHash: text('source_hash').notNull(),
+    textHash: text('text_hash').notNull(), // contentHash in tools/review/state.ts
+    reason: text('reason').notNull(), // what the owner read and decided
+    at: text('at').notNull(),
+  },
+  (t) => [
+    toChapter(t),
+    check('owner_approvals_source_hash', isHash(t.sourceHash)),
+    check('owner_approvals_text_hash', isHash(t.textHash)),
+    check('owner_approvals_reason', sql`length(trim(${t.reason})) > 0`),
+  ],
+);
+
 export const findings = sqliteTable(
   'findings',
   {

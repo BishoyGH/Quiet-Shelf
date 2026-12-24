@@ -35,6 +35,8 @@ const SIGNS: Sign[] = [
   { source: /^(?:[IVXLCDM]+|\d{1,2})\.?$|^(?:CHAPTER|ГЛАВА)\s/, arabic: [/^#|^\*\*[^*]{1,30}\*\*$/], weight: 4 },
 ];
 
+export const SCENE_BREAK = /^[*\s·•—–-]{1,20}$/;
+
 // Paragraphs that only one side has, because of how the page is made. They are not text that was dropped or added.
 const FURNITURE: { side: 'arabic' | 'source'; text: RegExp; reason: string }[] = [
   {
@@ -47,9 +49,13 @@ const FURNITURE: { side: 'arabic' | 'source'; text: RegExp; reason: string }[] =
   { side: 'arabic', text: /^(?:[*\\\s]{3,}|-{3,})$/, reason: 'Not text: a break between scenes.' },
   { side: 'arabic', text: /^_?(?:النهاية|تمّ?ت)\.?_?$/, reason: 'Not text: "The End".' },
   { side: 'arabic', text: /^\[\^[^\]]+\]:/, reason: 'Not text: a footnote, kept apart from the text in the source.' },
-  { side: 'source', text: /^\[?(?:Illustration|Frontispiece)\b[^\]]*\]?$/i, reason: 'Not text: a picture.' },
+  {
+    side: 'source',
+    text: /^\[?(?:Illustration|Frontispiece)\b[^\]]*\]?$|^\[Picture\b[^\]]*\]$/i,
+    reason: 'Not text: a picture.',
+  },
   { side: 'source', text: /^\[?Transcriber['’]s Note\b/i, reason: 'Not text: a note by the transcriber.' },
-  { side: 'source', text: /^[*\s·•—–-]{1,20}$/, reason: 'Not text: a break between scenes.' },
+  { side: 'source', text: SCENE_BREAK, reason: 'Not text: a break between scenes.' },
   {
     side: 'source',
     text: /^(?:edit|править|modifier|[←→]+)$|^← .*→$|^Опубл\.: /i,

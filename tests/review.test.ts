@@ -8,6 +8,7 @@ import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
 import { completeness } from '../tools/checks/completeness';
 import { contextsFor, runOne, store } from '../tools/checks/run';
+import { approve } from '../tools/commands/approve';
 import { chapter } from '../tools/commands/chapter';
 import { auditStage, parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
 import { alignCommand, source } from '../tools/commands/source';
@@ -914,4 +915,59 @@ test('an old failed audit does not excuse a chapter that was added later', () =>
       .run();
   });
   expect(lostNow(WORK)).toEqual([WORK]);
+});
+
+test("the owner's approval counts for exactly this text, and only while the checks pass", () => {
+  const byOwner = () => as('owner', approve as Command, WORK, '--reason', 'The owner read it.');
+  const approveWork = () => {
+    process.env.CLAUDE_CODE_SESSION_ID = 'owner';
+    return approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+  };
+  expect(byOwner).toThrow('Use: qs approve');
+  withDb((db) => db.delete(s.checks).run());
+  expect(approveWork).toThrow('cannot be approved yet');
+  runChecks();
+  expect(approveWork()).toContain('1 of 1');
+  expect(state()).toBe('approved');
+  expect(approveWork()).toContain('0 of 1');
+  runChecks('fail');
+  expect(state()).toBe('draft');
+  put('drafter', edited);
+  runChecks();
+  expect(state()).toBe('checked');
+});
+
+test("a failed audit takes back the owner's approval", () => {
+  runChecks();
+  process.env.CLAUDE_CODE_SESSION_ID = 'owner';
+  approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+  start('auditor', auditStage);
+  as('auditor', auditStage, 'finding', '--category', 'meaning', '--severity', 'major', '--paragraph', '1');
+  as('auditor', auditStage, 'sample', '--paragraphs', 'all');
+  as('auditor', auditStage, 'finish', '--verdict', 'failed');
+  expect(state()).toBe('checked');
+  expect(withDb((db) => lostWorks([WORK], db))).toEqual([]);
+  // The finding is settled and the owner approves again; then an edit by mistake: the audit is no longer the reason.
+  withDb((db) => db.update(s.findings).set({ status: 'fixed' }).run());
+  approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+  put('drafter', edited);
+  expect(withDb((db) => lostWorks([WORK], db))).toEqual([WORK]);
+});
+
+test("a wrong title stops the owner's approval, and a later change to the alignment cancels it", () => {
+  runChecks();
+  process.env.CLAUDE_CODE_SESSION_ID = 'owner';
+  const run = (title: string) => approve([WORK, '--title', title, '--reason', 'The owner read it.', '--db', path]);
+  expect(() => run('كلاب')).toThrow('«قطط»');
+  run('قطط');
+  expect(state()).toBe('approved');
+  withDb((db) => {
+    const sourceId = db.select().from(s.sources).all()[0]!.id;
+    const at = new Date(Date.now() + 1000).toISOString();
+    db.insert(s.alignmentEdits).values({ id: 'late', work: WORK, chapter: 1, sourceId, session: 'x', at }).run();
+    const a = recordsFor(db, WORK, 1);
+    expect(
+      stateOf({ ...a, alignmentEdits: [{ id: 'late', work: WORK, chapter: 1, sourceId, session: 'x', at }] }),
+    ).toBe('checked');
+  });
 });
