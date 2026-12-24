@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 25,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -27,7 +27,23 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المتمارضون",
+      "note": null,
+      "bodyHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "draftSession": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a843-02ab-7195-8687-db92a85fc30f",
+      "chapter": 1,
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,9 +77,101 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-89e4-7238-b679-a9e6bcd4272f",
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "sourceHash": "f9cd5f76e8187b2adebd014624418fd99f4d45d983c58b09e119c0335a322c87",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a842-a127-758a-8890-bd13e36eb7ea",
+      "chapter": 1,
+      "sourceId": "01a2939f-89e4-7238-b679-a9e6bcd4272f",
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "at": "2026-12-24T13:34:28.647Z"
+    },
+    {
+      "id": "01a2a843-068b-7449-a7c4-d4403b6dc1f9",
+      "chapter": 1,
+      "sourceId": "01a2939f-89e4-7238-b679-a9e6bcd4272f",
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "at": "2026-12-24T13:34:54.603Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "ffa76916bdeb9148cf8d370af28769850de13520d6d8a5a55fcf6b2a94b4a45d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a845-652d-7677-bcd6-10d0523e2b68",
+      "chapter": 1,
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "sourceHash": "f9cd5f76e8187b2adebd014624418fd99f4d45d983c58b09e119c0335a322c87",
+      "textHash": "febb1adfcdae89b584f3d6afc39c54a32cfcb1f3730db3fa92f480dd7ce1a9f9",
+      "reason": "The owner read the whole story in the batch of five and approved it with no remarks",
+      "at": "2026-12-24T13:37:29.900Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
