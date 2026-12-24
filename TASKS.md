@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.5 to P6.30** Translate the works in the order of the queue (`bun run qs queue`), a few at a time. The owner reads some of each group and approves before it is published.
+1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate-batch`, then `/publish-batch`). The owner reads some of each group and approves before it is published.
 2. **P7** The tasks that wait only for the launch set.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -389,6 +389,10 @@ For every batch: one work per pull request for long works, several short stories
   - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
   - Second pass (2026-12-24): also removed the reviews and findings of the replaced launch texts, the old style notes, and the ordinary words in the glossary of the 195 works. Of the glossary, only names stay, and 153 names that were only in the style notes moved into it. `data/dump/works/` still has a folder for each work: for the 195, it holds only `work.json` (metadata, source, outlines).
   - Third pass (2026-12-24, owner decision): the old wording of the 62 reader notes and 200 footnotes is gone too. 42 of the notes described the removed translations, and the footnotes were literal. The outlines keep the place of each footnote and, in English, what a reader note may be needed for. Footnotes are translated from the original together with the work; a reader note is one or two short sentences, only where needed, written after the new text.
+- [x] **P6.38 Translation batches from Claude Code, for few tokens.** The owner runs the batches in Claude Code. Give a session everything it needs from the repository, and keep mechanical work out of the conversation (owner request, 2026-12-24).
+  - Needs: P6.37
+  - Done when: one command takes a work from the queue to a checked text, two skills guide a batch before and after the owner's reading, and `CLAUDE.md` holds only what every session needs.
+  - Result (2026-12-24): `qs draft`, the skills `translate-batch` and `publish-batch`, `docs/qs.md` and `.claude/rules/site.md`; `CLAUDE.md` is half as long. Of the $56.50 of P6.36, about half was input, paid at twice its price for a prompt cache that was never read. Without that cache `the-cats-of-ulthar` cost $0.50 instead of $0.73. A cheaper model for the check of the meaning is not worth it: of 24 errors planted in 5 chapters, Opus found 22, Haiku 20 (with 11 remarks elsewhere) and Sonnet 17.
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.
