@@ -3,9 +3,9 @@
 Free Arabic translations of public-domain works, made with Claude. Astro static site for Cloudflare Workers static assets.
 
 - `bun install && bun run dev`: local site
-- `bun run db:studio`: view the catalogue database in Drizzle Studio (on a new clone, run `bun install` first; see `CLAUDE.md`)
+- `bun run db:studio`: view the catalogue database in Drizzle Studio (on a new clone, run `bun install` first; see `docs/qs.md`)
 - `bun run build`: builds `dist/` and checks the file count (warns at 15,000; limit 20,000)
-- Works, texts, names and terms: in the database, committed as text in `data/dump/`; add and edit them with `bun run qs` (see `CLAUDE.md`)
+- Works, texts, names and terms: in the database, committed as text in `data/dump/`; add and edit them with `bun run qs` (see `docs/qs.md`)
 - Licences: code MIT (`LICENSE`), translations CC0 (`LICENSE-TRANSLATIONS.md`)
 - Not deployed yet; see `TASKS.md` for all planned work
 - Images: only the drawn covers (`bun run covers`); the works have no illustrations

@@ -7,6 +7,7 @@ import { approve } from './commands/approve';
 import { chapter } from './commands/chapter';
 import { check } from './commands/check';
 import { clear } from './commands/clear';
+import { draft } from './commands/draft';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { queue } from './commands/queue';
@@ -39,7 +40,9 @@ const USAGE = `Usage: bun run qs <command>
                                   --save --fresh forgets the decisions made by hand;
                                   --source N | --arabic N settles a gap: --reason says why it has no partner,
                                   --with N joins it to the paragraph on the other side that it belongs to
-  translate <slug> <n>            translate a chapter from its original into data/translations/ [--from --to --model --out];
+  draft <slug>...                 translate the missing chapters of these works, save, align and check them [--chapter N];
+                                  --plan only shows the words, the cost and the names that the translator is given
+  translate <slug> <n>            translate a chapter from its original into data/translations/ [--from --to --model --out --api-key];
                                   the database does not change
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
@@ -56,6 +59,7 @@ const USAGE = `Usage: bun run qs <command>
   approve <slug> --title <its title> --reason <text>  record that the owner approved every chapter of a new translation as it is now,
                                   in place of a review and a verification; only on the owner's word
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
+--api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
 Options for every command: --db <file> (default ${DB}); dump and restore also take
  --dir <folder> (default ${DUMP})`;
 
@@ -70,6 +74,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   allow,
   approve,
   clear,
+  draft: (argv) => draft(argv),
   queue,
   review,
   verify,

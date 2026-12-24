@@ -1,0 +1,149 @@
+// qs draft <slug>...: everything between the queue and the owner's reading, without a session having to look at it:
+// fetch the source, translate each missing chapter, save it, match it with the source and check it.
+import { appendFileSync, existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parseArgs } from 'node:util';
+import { eq } from 'drizzle-orm';
+import { chapterOutlines, glossary, works } from '../../src/db/schema';
+import { missingChapters } from '../review/published';
+import { type Fetcher, fetchUrl } from '../source/fetch';
+import { type Ask, claude, type Usage } from '../translate/run';
+import { chapter } from './chapter';
+import { check } from './check';
+import { currentSession, dbOption, requireWork, withDb } from './shared';
+import { alignCommand, SOURCES, source } from './source';
+import { FOLDER, prepare, translateTo, wordsOf } from './translate';
+
+const USE = 'Use: qs draft <slug>... [--plan] [--chapter N] [--api-key]';
+const RATE = 0.4; // dollars at list price for 1,000 words of the original (P6.38 in TASKS.md)
+const AT_ONCE = 3; // works
+
+const message = (error: unknown) => (error instanceof Error ? error.message : String(error));
+
+export async function draft(
+  argv: string[],
+  makeAsk?: (usage: Usage[]) => Ask,
+  get: Fetcher = fetchUrl,
+): Promise<string> {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: {
+      ...dbOption,
+      plan: { type: 'boolean' },
+      chapter: { type: 'string' },
+      model: { type: 'string', default: 'opus' },
+      dir: { type: 'string', default: SOURCES },
+      out: { type: 'string', default: FOLDER },
+      'api-key': { type: 'boolean' },
+    },
+  });
+  const slugs = [...new Set(positionals)];
+  const only = values.chapter === undefined ? undefined : Number(values.chapter);
+  if (!slugs.length || (only !== undefined && (!Number.isInteger(only) || only < 1 || slugs.length > 1)))
+    throw new Error(USE);
+  // The owner may run this in a terminal, outside a Claude session. That text has an ID of its own.
+  const session = ['--session', currentSession() ?? `terminal-${Bun.randomUUIDv7()}`];
+  // A typing error in the last work stops all of it, before anything is paid for.
+  const missing = withDb(values.db, (db) => {
+    for (const slug of slugs) requireWork(db, slug);
+    return missingChapters(db);
+  });
+  const ask = makeAsk ?? ((usage: Usage[]) => claude(values.model, usage, values['api-key']));
+  const at = ['--db', values.db];
+  const dir = ['--dir', values.dir];
+  let stopped = '';
+
+  const fetched = async (slug: string) => {
+    const status = await source(['status', slug, ...dir, ...at]);
+    if (!status.includes(': ok')) await source(['fetch', slug, ...dir, ...at], get);
+  };
+
+  // What was left to settle, for a session that did not start the translation itself.
+  const reportFile = (slug: string) => join(values.out, slug, 'report.txt');
+  const lastReport = (slug: string) =>
+    existsSync(reportFile(slug)) ? ['Report of the translation:', readFileSync(reportFile(slug), 'utf8').trim()] : [];
+
+  const one = async (slug: string): Promise<string> => {
+    const lines: string[] = [];
+    try {
+      const numbers = (missing.get(slug) ?? []).filter((n) => only === undefined || n === only);
+      if (!numbers.length) return [`${slug}: nothing to translate.`, ...lastReport(slug)].join('\n');
+      await fetched(slug);
+      const inputs = withDb(values.db, (db) => numbers.map((n) => prepare(db, slug, n, { dir: values.dir })));
+      if (values.plan) return planOf(values.db, slug, inputs);
+      withDb(values.db, (db) =>
+        db.update(works).set({ translatingSince: new Date().toISOString() }).where(eq(works.slug, slug)).run(),
+      );
+      let cost = 0;
+      for (const input of inputs) {
+        if (stopped) throw new Error(stopped);
+        const done = await translateTo(values.out, input, ask);
+        cost += done.cost;
+        const n = `${input.number}`;
+        chapter(['put', slug, n, '--file', done.file, ...session, ...at]);
+        const aligned = alignCommand([slug, n, '--save', ...dir, ...session, ...at]);
+        console.error(`${slug} chapter ${n}: saved, $${done.cost.toFixed(2)}.`);
+        const from = lines.length;
+        lines.push(...done.todo.map((t) => `  chapter ${n}: ${t}`));
+        if (input.note)
+          lines.push(
+            `  chapter ${n}: its reader note is about the old translation: write it again from the new text, or remove it`,
+          );
+        if (!aligned.includes('No gaps.')) lines.push(`  ${aligned.split('\n').slice(1).join('\n  ')}`);
+        const left = lines.slice(from);
+        if (left.length) appendFileSync(reportFile(slug), `${left.join('\n')}\n`);
+      }
+      // Dead links are looked for once, in the check before the approval.
+      const checked = await check([slug, '--no-links', ...dir, ...at]).catch(message);
+      lines.push(...checked.split('\n').map((l) => `  ${l}`));
+      return [
+        `${slug}: ${inputs.length} chapters translated and saved, $${cost.toFixed(2)} at list price.`,
+        ...lines,
+      ].join('\n');
+    } catch (error) {
+      const why = message(error);
+      // A limit of the plan or a lost sign-in stops the other works too.
+      if (why.startsWith('claude failed')) stopped = 'not started, because Claude failed in another chapter.';
+      process.exitCode = 1;
+      return [`${slug}: STOPPED: ${why} Run the same command again: it goes on from here.`, ...lines].join('\n');
+    }
+  };
+
+  const reports: string[] = [];
+  const waiting = slugs.map((slug, i) => ({ slug, i }));
+  await Promise.all(
+    Array.from({ length: AT_ONCE }, async () => {
+      for (let next = waiting.shift(); next; next = waiting.shift()) reports[next.i] = await one(next.slug);
+    }),
+  );
+  return reports.join('\n');
+}
+
+// What a session has to settle before the translation, because the translator uses it as it is.
+function planOf(db: string, slug: string, inputs: ReturnType<typeof prepare>[]): string {
+  return withDb(db, (d) => {
+    const total = inputs.reduce((sum, i) => sum + wordsOf(i), 0);
+    const outlines = d.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
+    const used = new Set(inputs.flatMap((i) => i.names.split('\n').filter(Boolean)));
+    const ids = new Map(
+      d
+        .select()
+        .from(glossary)
+        .all()
+        .filter((g) => !g.work || g.work === slug)
+        .flatMap((g) => [g.english, g.originalForm].filter(Boolean).map((form) => [`${form} = ${g.arabic}`, g.id])),
+    );
+    return [
+      `${slug}: ${inputs.length} chapters, ${total.toLocaleString('en-US')} words, about $${((total / 1000) * RATE).toFixed(2)} at list price.`,
+      ...outlines
+        .filter((o) => inputs.some((i) => i.number === o.number))
+        .flatMap((o) => [
+          `  title ${o.number}: ${o.title}`,
+          ...(o.note ? [`  reader note ${o.number}: ${o.note}`] : []),
+        ]),
+      ...[...used].map((name) => `  name: ${name} (${ids.get(name) ?? '?'})`),
+      ...(inputs[0].unknown.length ? [`  names without an original form: ${inputs[0].unknown.join('; ')}`] : []),
+    ].join('\n');
+  });
+}

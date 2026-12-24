@@ -24,6 +24,8 @@ export function reasonToContinue(input: StopInput, repo: Repo, stage: boolean): 
     repo.branch !== 'main' && repo.unmerged ? `${repo.unmerged} commits that are not in origin/main` : '',
   ].filter(Boolean);
   if (!left.length) return;
+  // A batch of translations waits, committed, until the owner has read it (.claude/skills/translate-batch).
+  if (repo.branch.startsWith('text/') && !repo.changes) return;
   return [
     `Branch ${repo.branch || '(none)'} has ${left.join(' and ')}.`,
     'If this is a task the user gave you, continue the "Unattended workflow" in CLAUDE.md now, up to the merge, without asking.',
