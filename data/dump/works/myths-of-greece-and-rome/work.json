@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 194,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "هـ. أ. غيربر",
@@ -5004,6 +5004,278 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a887-a965-7087-905a-f13b8ec0589c",
+      "chapter": 1,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "e6d7c8e0dd18c11bff84c8ad59d3529061c10adbd5ec6c1454253b783fbd27c6",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a970-70d0-9dbc-aeb212527948",
+      "chapter": 2,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "b958dd506b0d4e0c76030420252f985995054383878c7022b362d8dd4f663e9e",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a970-70d1-8100-a17b4b41f468",
+      "chapter": 3,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "0cb786f4ca82477491fd3eb77f7f0dd75a5883233e5ef702f5900a1cf78ff2c5",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a970-70d2-a2c5-b43b7110286d",
+      "chapter": 4,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "0778fba5f4b5aff25de3d4bdd38f87f9bf398efa48f3b747689c390fa0cf5aa7",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a971-723e-a12d-e9e176586dc4",
+      "chapter": 5,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "c7ea72b100b893031c7a63060ef5a348fcda3dce5033a1d0b37ab3df77ceea9b",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a971-723f-99ad-24163cd0e488",
+      "chapter": 6,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "9ce0749cf665d0fd41a37cf2bdb2b1f1649e47d83b2661d2bfb3c1d1f376998e",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a971-7240-9279-a1d99a0e89a1",
+      "chapter": 7,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "6788988cf56090384c53e9e0cf43a5401575973101c72b3d85762f31a400bd47",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a972-7395-b775-c33a1ef354c0",
+      "chapter": 8,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "9f00ef438dfdacecf23911d7537a0d8354768052f0b4f238b0b535de4170a1f4",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a972-7396-8fd2-f6d9bb75d487",
+      "chapter": 9,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "393382942f9fe44f83fa46c48f4d45abe4075da9890ea3dd1f0bc94b70d7d147",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a972-7397-a1bf-b99f43db353d",
+      "chapter": 10,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "2650e3f4cbed4b1f784f47c26496731109cc9a51bc29d6cfa7ab251ded3afae8",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a973-7639-8b0c-7a2e554f17c3",
+      "chapter": 11,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "691f9a6983d0bb521013d078729f4738629b130c207eab4fc5bd6153f31b4d10",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a973-763a-a8ea-228d2f9b898b",
+      "chapter": 12,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "84ec3e1a314a2a54442ea83d7305144a54a113b96ce15e8bc5c1debcc1993581",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a973-763b-b9d7-8446f649e79c",
+      "chapter": 13,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "bdecf5501383cb9f6c8ef3d9388cc42763d95c68b07d61f9c41b67b1d0727d60",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a973-763c-bf4c-09c2485cbc01",
+      "chapter": 14,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "ec7294f015736ee60d82cdf4e6232cb214abd852126bae59c909d9663ddb6b6b",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a973-763d-aa76-5bd5c4b23264",
+      "chapter": 15,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "f2e14041dee2eb5a0d23b2b04b953b8770df46a74d91ce2341bf09c4a0b45e51",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a974-74b7-ba50-0470dd8366fc",
+      "chapter": 16,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "7786ddbe1494c20bfcff0b56ba5642b19945a5ce65fb0dfb429994cc3745f8c9",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a974-74b8-9b42-85001a34ecf1",
+      "chapter": 17,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "4f3763cc991d93a878a48ae789b7f1fef27350025e6b3901b1dab98a9f480cad",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a974-74b9-ab2e-84a0be9ee042",
+      "chapter": 18,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "063866fbddf782bdd9fcc5fc282854f332d9073b9f1a7a682f37bb56d37a17fa",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a974-74ba-8187-d54dbbf7f071",
+      "chapter": 19,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "8ab2da0f76ea0af51d426b3b1be3f29580e87918968bba0eda24074d78f6444e",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a975-71d1-8432-4496223eb442",
+      "chapter": 20,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "59424e1269433449c1715eba292f41405f70f1a3f58577969504fee3ed09e763",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a975-71d2-a631-222e275b1301",
+      "chapter": 21,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "306f945941d16aa6c149cec6c6893b46cdde038cd0c06bed1c697c16a724e6a6",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a975-71d3-9d11-22d70b4f60aa",
+      "chapter": 22,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "9b52a3be25dde6a400e8b9406f145ff534cc6e12de885277f03a00578a7a39e6",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a975-71d4-85ce-1fc42dce4831",
+      "chapter": 23,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "7fa5f19566f18a789063e4be2a1420a4ba7d5f67b3dfd686ff5df73c53c79c32",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a975-71d5-afe6-dbc6604ecbe6",
+      "chapter": 24,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "9315401e8982274a13d3df3854e9cdf42d400d3e09624b7c425fdb325cd0ddb4",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a976-709a-b6ee-57fc0e13e0c3",
+      "chapter": 25,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "83fe8385cac027e34f3ff92e01ffdb176102197e5c258ee7713dd519bf7e3eb5",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a976-709b-8f95-cc7c2ea8d8cd",
+      "chapter": 26,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "eaed10788fd52e85904f2f0b7a261b0779965cb7ad8a676927f9a4ad66649aa6",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a976-709c-bf2d-bb04ed9d46b3",
+      "chapter": 27,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "b337592523a9367a61ad515076c65be5e5d7aa52aeec2e24a6bf0f9b6c1ccb76",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a977-7201-8b12-2def3e7e7a55",
+      "chapter": 28,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "dc7c135f8508f6df1b419e258bc3cf5f4a332a020e3256776c36b5baff6bb7e3",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a977-7202-b483-f71e2e8cb08b",
+      "chapter": 29,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "f7f5649a7f2ea8117acead5c25261557ea48d1f84bfa48da40435f459d7b3110",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    },
+    {
+      "id": "01a2a887-a977-7203-88ae-6e4fff9b8e41",
+      "chapter": 30,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "textHash": "4c77739d0ea3f1b8ff1f7552fb126fa0526e1cdd8c956f793beb489ef38b04f4",
+      "reason": "The owner approved the whole book for publishing on 2026-12-24, in the words: publish complete book. They gave no remarks and did not state how much of the text they had read.",
+      "at": "2026-12-24T14:49:52.740Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

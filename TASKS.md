@@ -478,7 +478,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.27 Batch B24, Vikram and the Vampire.** 1 work, about 53,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
-- [ ] **P6.28 Batch B25, Myths of Greece and Rome.** 1 work, about 77,000 words.
+- [x] **P6.28 Batch B25, Myths of Greece and Rome.** 1 work, about 77,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
 - [ ] **P6.29 Batch B26, Andersen's Fairy Tales.** 1 work, about 39,000 words. The English is Mrs. Paull's 1872 version; check each tale against the Danish for changes she made.
