@@ -30,8 +30,20 @@
       "position": 1,
       "title": "الصورة في البيت",
       "note": null,
-      "bodyHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "bodyHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-855b-74f9-b6a3-8af4eab64831",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-4a90-7272-86c6-47ee9d924062",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -50,12 +62,15 @@
     {
       "chapter": 1,
       "sourceId": "d93c6d211a67766a",
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "sourceHash": "d41e28403f6bcb1f60104866894d5a9e5a681cc7056fa8a7e2c32f7bff44cabf",
-      "matches": "1:3 :4 2: 3:5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32 31:33 32:34 33:35 34:36 35:37 36:38 37:39 38:40 39:41 40:42 41:43 42:44 43:45 44:46",
+      "matches": "1:3 :4 2: 3:5 4:6 5:7 6:8 7:9 8:10 :11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 :22 19:23 20:24 21:25 22:26 23:27 24:28 25:29 26:30 27:31 28:32 29:33 :34 30:35 31:36 32:37 33:38 34:39 35:40 36:41 37:42 38:43 39:44 40:45 41:46",
       "reasons": {
         ":4": "Not text: a note by the transcriber.",
-        "2:": "This site's note to the reader on offensive words of the time."
+        "2:": "This site's note to the reader on offensive words of the time.",
+        ":11": "Not text: a break between scenes.",
+        ":22": "Not text: a break between scenes.",
+        ":34": "Not text: a break between scenes."
       }
     }
   ],
@@ -87,12 +102,33 @@
       "sourceId": "d93c6d211a67766a",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:42.566Z"
+    },
+    {
+      "id": "01a2a6cf-8680-7631-a546-4d8883e51acb",
+      "chapter": 1,
+      "sourceId": "d93c6d211a67766a",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:07.968Z"
+    },
+    {
+      "id": "01a2a6d1-4baf-772f-b30b-29a79a464be1",
+      "chapter": 1,
+      "sourceId": "d93c6d211a67766a",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:03.983Z"
+    },
+    {
+      "id": "01a2a6d2-7f04-707d-98ec-f66c4dfc0cc0",
+      "chapter": 1,
+      "sourceId": "d93c6d211a67766a",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:52:22.660Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -100,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -108,7 +144,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -116,7 +152,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -124,7 +160,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -132,7 +168,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -140,7 +176,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "006d216dcb9fd7a9278c88b6f8cdd8851d57bd8aead7d40c2e96a6e335de7594",
+      "chapterHash": "b34ef89212a6a6905492dd886e2809688e02d6539bfa8c64aba90d9ab2fb54e3",
       "name": "metadata",
       "version": 1,
       "result": "warn",

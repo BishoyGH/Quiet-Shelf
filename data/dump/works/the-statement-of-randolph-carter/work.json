@@ -34,7 +34,7 @@
       "position": 1,
       "title": "إفادة راندولف كارتر",
       "note": null,
-      "bodyHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "bodyHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "draftSession": null
     }
   ],
@@ -43,6 +43,16 @@
       "id": "01a2a363-ace7-718c-9b02-ece757449fb3",
       "chapter": 1,
       "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8"
+    },
+    {
+      "id": "01a2a6cf-8d62-767b-a718-86aef77dd29a",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-5229-7519-afe3-1121036462ef",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -61,7 +71,7 @@
     {
       "chapter": 1,
       "sourceId": "b1db450624536922",
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
       "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43",
       "reasons": {
@@ -90,12 +100,26 @@
       "sourceId": "b1db450624536922",
       "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8",
       "at": "2026-12-23T14:52:39.783Z"
+    },
+    {
+      "id": "01a2a6cf-8e73-7356-9677-2aac1ba5acfa",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:10.003Z"
+    },
+    {
+      "id": "01a2a6d1-531a-7407-aa79-853778745fb3",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:05.887Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -103,7 +127,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -111,7 +135,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -119,7 +143,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -127,7 +151,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -135,7 +159,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -143,7 +167,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "a11ebfbe6a62155db67f95c6b32565bb3d4b299d92f06950bfcf18b8b69307aa",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
       "name": "metadata",
       "version": 1,
       "result": "pass",

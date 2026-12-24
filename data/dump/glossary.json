@@ -179,8 +179,8 @@
     "id": "01a2a359-b9d8-7392-9f24-f618f390d33a",
     "english": "scaly",
     "originalForm": null,
-    "arabic": "الحراشف / حرشفي",
-    "notes": "مكسوّ بالحراشف in the text; never متقشّر, which means peeling",
+    "arabic": "القشور",
+    "notes": null,
     "work": "dagon"
   },
   {
@@ -190,6 +190,14 @@
     "arabic": "العيد",
     "notes": "Title of Lovecraft's story; not «المهرجان» (owner, 2026-12-23)",
     "work": null
+  },
+  {
+    "id": "01a2a6cf-3acc-7704-8020-d67b282a265f",
+    "english": "sal-ammoniac",
+    "originalForm": null,
+    "arabic": "نشادر",
+    "notes": null,
+    "work": "cool-air"
   },
   {
     "id": "01d5586928efba74",
@@ -355,7 +363,7 @@
     "id": "0492e87554ca0ff0",
     "english": "niter",
     "originalForm": null,
-    "arabic": "ملح البارود (النيتر)",
+    "arabic": "الأملاح",
     "notes": null,
     "work": "the-statement-of-randolph-carter"
   },
@@ -468,7 +476,7 @@
     "english": "Bradshaw",
     "originalForm": null,
     "arabic": "برادشو",
-    "notes": "footman = الوصيف (not الخادم: that word is the general \"servant\")",
+    "notes": "the footman",
     "work": "jekyll-and-hyde"
   },
   {
@@ -619,8 +627,8 @@
     "id": "0a0d12cd1a6950b6",
     "english": "nurse (Laura's infancy) / nursery maid / housekeeper",
     "originalForm": null,
-    "arabic": "الحاضنة / الخادمة / مدبّرة البيت",
-    "notes": "fixed in the fresh-session revision; مربّية is reserved for the governesses (Perrodon, De Lafontaine)",
+    "arabic": "المربية / الخادمة / مدبرة البيت",
+    "notes": "the governesses are مربية too",
     "work": "carmilla"
   },
   {
@@ -955,7 +963,7 @@
     "id": "10b6360207ed2c95",
     "english": "burgomaster",
     "originalForm": null,
-    "arabic": "عمدة البلدة",
+    "arabic": "العمدة",
     "notes": null,
     "work": "the-cats-of-ulthar"
   },
@@ -995,7 +1003,7 @@
     "id": "11c0017b572b1a37",
     "english": "bacchanals",
     "originalForm": null,
-    "arabic": "باخوسيات",
+    "arabic": "سكارى",
     "notes": null,
     "work": "the-music-of-erich-zann"
   },
@@ -1195,7 +1203,7 @@
     "id": "14f9c345820087fd",
     "english": "paris-green",
     "originalForm": null,
-    "arabic": "أخضر باريس",
+    "arabic": "سمّ للجرذان",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -1347,7 +1355,7 @@
     "id": "1852b234aeb22204",
     "english": "fakir",
     "originalForm": null,
-    "arabic": "فقير هندي / الزاهد",
+    "arabic": "درويش",
     "notes": null,
     "work": "the-monkeys-paw"
   },
@@ -1483,7 +1491,7 @@
     "id": "1a29291b18ac2d47",
     "english": "ancestor (Baron Vordenburg's)",
     "originalForm": null,
-    "arabic": "سلفي",
+    "arabic": "أحد أجدادي",
     "notes": "not جدّي (grandfather)",
     "work": "carmilla"
   },
@@ -1763,8 +1771,8 @@
     "id": "208b0762ad1ee0d6",
     "english": "schloss",
     "originalForm": null,
-    "arabic": "القلعة (شلوس)",
-    "notes": "first use only: \"قلعة، أو «شلوس»\"; afterwards القلعة or القصر",
+    "arabic": "القصر",
+    "notes": "first use only: «قصرًا، أو «شلوس»»; one word through the whole book",
     "work": "carmilla"
   },
   {
@@ -2707,7 +2715,7 @@
     "id": "32fd1ab67cd1c742",
     "english": "twilit grotto",
     "originalForm": null,
-    "arabic": "المغارة الغسقية",
+    "arabic": "المغارة شبه المظلمة",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -2819,8 +2827,8 @@
     "id": "34ec3bcb8c6b1bef",
     "english": "laboratory / theatre / dissecting rooms",
     "originalForm": null,
-    "arabic": "المختبر / المدرّج / غرف التشريح",
-    "notes": "\"surgical theatre\" = مدرّج الجراحة",
+    "arabic": "المختبر / قاعة التشريح / غرف التشريح",
+    "notes": null,
     "work": "jekyll-and-hyde"
   },
   {
@@ -3651,7 +3659,7 @@
     "id": "435a8d8e9a21e505",
     "english": "talisman / paw",
     "originalForm": null,
-    "arabic": "التميمة / الكفّ",
+    "arabic": "الكفّ المسحورة / الكفّ",
     "notes": null,
     "work": "the-monkeys-paw"
   },
@@ -4675,7 +4683,7 @@
     "id": "545693bef21f2253",
     "english": "nursery",
     "originalForm": null,
-    "arabic": "الحضانة",
+    "arabic": "غرفة الأطفال",
     "notes": "same word in Laura's narrative and in Carmilla's dream",
     "work": "carmilla"
   },
@@ -4987,8 +4995,8 @@
     "id": "57945ef296d8d4d6",
     "english": "garret",
     "originalForm": null,
-    "arabic": "العلّية",
-    "notes": null,
+    "arabic": "الغرفة",
+    "notes": "the room under the peaked roof; said once in full",
     "work": "the-music-of-erich-zann"
   },
   {
@@ -5451,7 +5459,7 @@
     "id": "5ff7da5bf35dedae",
     "english": "seal ring",
     "originalForm": null,
-    "arabic": "خاتم ختمي",
+    "arabic": "خاتم",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -5523,7 +5531,7 @@
     "id": "61104c81060817f4",
     "english": "tumuli",
     "originalForm": null,
-    "arabic": "الأكوام التلّية",
+    "arabic": "تلال القبور",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -5803,7 +5811,7 @@
     "id": "660f892564ce2a04",
     "english": "knife-boy",
     "originalForm": null,
-    "arabic": "غلام السكاكين",
+    "arabic": "الصبي الذي ينظف السكاكين",
     "notes": null,
     "work": "jekyll-and-hyde"
   },
@@ -5891,7 +5899,7 @@
     "id": "67d6946b05196854",
     "english": "sea-raider",
     "originalForm": null,
-    "arabic": "سفينة ألمانية مغيرة",
+    "arabic": "سفينة ألمانية",
     "notes": null,
     "work": "dagon"
   },
@@ -7971,7 +7979,7 @@
     "id": "8af1f0efa1da6185",
     "english": "monolith",
     "originalForm": null,
-    "arabic": "نُصُب (حجري)",
+    "arabic": "عمود حجري / العمود الحجري",
     "notes": null,
     "work": "dagon"
   },
@@ -8379,7 +8387,7 @@
     "id": "9403c955c17b6ec1",
     "english": "necrophagous",
     "originalForm": null,
-    "arabic": "آكل الجثث / آكلة للجثث",
+    "arabic": "تأكل الموتى",
     "notes": null,
     "work": "the-statement-of-randolph-carter"
   },
@@ -9091,8 +9099,8 @@
     "id": "a1138a1d8a036ab6",
     "english": "concierge",
     "originalForm": null,
-    "arabic": "البوّاب",
-    "notes": null,
+    "arabic": "بلاندو",
+    "notes": "the paralytic Blandot keeps the house; the text uses his name",
     "work": "the-music-of-erich-zann"
   },
   {
@@ -9219,7 +9227,7 @@
     "id": "a36c6dd3f7605cc9",
     "english": "gelatinous",
     "originalForm": null,
-    "arabic": "هلامي",
+    "arabic": "لزج كالهلام",
     "notes": null,
     "work": "the-statement-of-randolph-carter"
   },
@@ -10139,7 +10147,7 @@
     "id": "b228abf696ce35ff",
     "english": "hansom",
     "originalForm": null,
-    "arabic": "عربة هانسوم",
+    "arabic": "عربة أجرة / عربة",
     "notes": null,
     "work": "jekyll-and-hyde"
   },
@@ -10155,7 +10163,7 @@
     "id": "b24c3313eb14e607",
     "english": "witches' sabbath",
     "originalForm": null,
-    "arabic": "حفل ساحرات",
+    "arabic": "حفل السحرة",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -11043,7 +11051,7 @@
     "id": "c348ddd95aaa0ee1",
     "english": "cheval-glass",
     "originalForm": null,
-    "arabic": "المرآة القائمة",
+    "arabic": "المرآة الطويلة / مرآة طويلة",
     "notes": null,
     "work": "jekyll-and-hyde"
   },
@@ -11299,7 +11307,7 @@
     "id": "c8990c96eac4d5d2",
     "english": "warming-pan",
     "originalForm": null,
-    "arabic": "سخّانة السرير",
+    "arabic": "وعاء لتدفئة الفراش",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -11723,7 +11731,7 @@
     "id": "ce7c99cdad3074aa",
     "english": "eidolon",
     "originalForm": null,
-    "arabic": "الشبح العفن النازّ",
+    "arabic": "شبحًا عفنًا",
     "notes": "this story only",
     "work": "the-outsider"
   },
@@ -11795,8 +11803,8 @@
     "id": "d09d43acced19f7d",
     "english": "viol",
     "originalForm": null,
-    "arabic": "كمان",
-    "notes": null,
+    "arabic": "الفيول",
+    "notes": "explained at first use as an old string instrument",
     "work": "the-music-of-erich-zann"
   },
   {
@@ -12251,7 +12259,7 @@
     "id": "daa81bcfa9fe8b1d",
     "english": "mountebank",
     "originalForm": null,
-    "arabic": "المشعوذ",
+    "arabic": "المهرّج",
     "notes": "the pedlar with the amulets",
     "work": "carmilla"
   },
@@ -13075,7 +13083,7 @@
     "id": "e98f56f43fb8e29e",
     "english": "Sir William Brinton",
     "originalForm": null,
-    "arabic": "السير ويليام بريتون",
+    "arabic": "السير ويليام برينتون",
     "notes": null,
     "work": "the-rats-in-the-walls"
   },
@@ -13171,7 +13179,7 @@
     "id": "eb979d775343a44c",
     "english": "revenants",
     "originalForm": null,
-    "arabic": "الأموات العائدون",
+    "arabic": "العائدون من القبور / العائدين من الموت",
     "notes": null,
     "work": "carmilla"
   },
@@ -13475,7 +13483,7 @@
     "id": "f0c4cf5e77400a11",
     "english": "hieroglyphics",
     "originalForm": null,
-    "arabic": "الهيروغليفيات",
+    "arabic": "رموز مصورة",
     "notes": null,
     "work": "dagon"
   },
@@ -13683,7 +13691,7 @@
     "id": "f4324d49800e02fc",
     "english": "trap-door",
     "originalForm": null,
-    "arabic": "باب في الأرض",
+    "arabic": "الباب الحجري في الأرض",
     "notes": null,
     "work": "the-outsider"
   },
@@ -13891,8 +13899,8 @@
     "id": "f935b3ee5c76a761",
     "english": "nepenthe",
     "originalForm": null,
-    "arabic": "النيبنثي",
-    "notes": "gloss on first use: دواء النسيان",
+    "arabic": "شراب النسيان",
+    "notes": null,
     "work": "the-outsider"
   },
   {

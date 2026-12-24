@@ -34,8 +34,20 @@
       "position": 1,
       "title": "الغريب",
       "note": null,
-      "bodyHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "bodyHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-83e3-7377-9081-beff826901b3",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-48f1-74ad-ac7a-9a82778947fa",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -54,9 +66,9 @@
     {
       "chapter": 1,
       "sourceId": "9af3e7368fb53495",
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "sourceHash": "998bac7aab23bdcbc40e965b8dc03fde48d3b22b2efc66e74ce6904f9fe6a99f",
-      "matches": "1: 2:8+9+10+11+12 3:13 4:14 5:15 6:16 7:17 8:18 9:19 10:20 11:21 12:22 13:23 14:24 15:25 16:26 17:27 18:28 19:29 20:30 21:31 22:32 23:",
+      "matches": "1: 2:9+10+11+12 3:13 4:14 5:15 6:16 7:17 8:18 9:19 10:20 11:21 12:22 13:23 14:24 15:25 16:26 17:27 18:28 19:29 20:30 21:31 22:32 23:",
       "reasons": {
         "1:": "Not text: the author's line that this site adds.",
         "23:": "This site's note on where the story first appeared, marked as a note."
@@ -77,12 +89,33 @@
       "sourceId": "9af3e7368fb53495",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:41.282Z"
+    },
+    {
+      "id": "01a2a6cf-84eb-7437-aa51-dac1b95f4238",
+      "chapter": 1,
+      "sourceId": "9af3e7368fb53495",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:07.563Z"
+    },
+    {
+      "id": "01a2a6d1-4a23-7751-aa30-f50c274f572b",
+      "chapter": 1,
+      "sourceId": "9af3e7368fb53495",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:03.587Z"
+    },
+    {
+      "id": "01a2a6d2-7eb6-710f-97ad-377eeff0493c",
+      "chapter": 1,
+      "sourceId": "9af3e7368fb53495",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:52:22.582Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -90,15 +123,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "completeness",
       "version": 2,
       "result": "warn",
-      "details": "warn: 21 matched Arabic paragraphs against 25 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
+      "details": "warn: 21 matched Arabic paragraphs against 24 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -106,7 +139,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -114,7 +147,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -122,7 +155,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -130,7 +163,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "b270fe4b891b5603595f6c5ea50b5c46e5e8343a95fbedb7b39eac748fc971ae",
+      "chapterHash": "84deafd6606c0b48eee8d61892a2291c4d2000660194390e1a11858eb9d7074d",
       "name": "metadata",
       "version": 1,
       "result": "warn",

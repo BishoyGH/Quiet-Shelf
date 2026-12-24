@@ -34,8 +34,25 @@
       "position": 1,
       "title": "الهواء البارد",
       "note": null,
-      "bodyHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "bodyHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-609e-75fa-b17d-26a7b5e18b94",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-29b7-73c6-a1f7-96d7ed739b66",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d4-d107-7007-86c2-fcd9ee53d9b4",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [
@@ -61,11 +78,14 @@
     {
       "chapter": 1,
       "sourceId": "72295c65c9c7d731",
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "sourceHash": "7a594030ef41e18f652677651e01ac8abb6fdd922018c5e4663a971e57782446",
-      "matches": "1:3 :4 2:5 3:6 4:7 5:8 6:9 7:10 8:11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 19:22 20:23 21:24 22:25 23:26 24:27 25:28 26:29 27:30 28:31 29:32 30:33 31:34 32:35 33:36",
+      "matches": "1:3 :4 2:5 3:6 4:7 5:8 6:9 7:10 :11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 :20 16:21 17:22 18:23 19:24 20:25 :26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36",
       "reasons": {
-        ":4": "Not text: a note by the transcriber."
+        ":4": "Not text: a note by the transcriber.",
+        ":11": "Not text: a break between scenes.",
+        ":20": "Not text: a break between scenes.",
+        ":26": "Not text: a break between scenes."
       }
     }
   ],
@@ -90,12 +110,33 @@
       "sourceId": "72295c65c9c7d731",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:17:11.267Z"
+    },
+    {
+      "id": "01a2a6cf-61e7-7594-8d66-3ec4b78f0e95",
+      "chapter": 1,
+      "sourceId": "72295c65c9c7d731",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:48:58.599Z"
+    },
+    {
+      "id": "01a2a6d1-2adc-71e6-84b9-c9973185c339",
+      "chapter": 1,
+      "sourceId": "72295c65c9c7d731",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:50:55.580Z"
+    },
+    {
+      "id": "01a2a6d4-d232-7484-8e2b-ccabba058f52",
+      "chapter": 1,
+      "sourceId": "72295c65c9c7d731",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:54:55.026Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -103,7 +144,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -111,7 +152,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -119,7 +160,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -127,15 +168,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "leftovers",
       "version": 7,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: Doubled word «كثير كثير»."
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -143,7 +184,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "f90d193745d4655d75a580223257d66f9b9450038bcc34089fa358467b6eae74",
+      "chapterHash": "ca33eed0978c2a6c4c5fc00e2769ff98708fc96ae1e1c10b5cfd679449cbef20",
       "name": "metadata",
       "version": 1,
       "result": "warn",

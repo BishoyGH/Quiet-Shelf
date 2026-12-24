@@ -34,7 +34,7 @@
       "position": 1,
       "title": "موسيقى إريش زان",
       "note": null,
-      "bodyHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "bodyHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "draftSession": null
     }
   ],
@@ -43,6 +43,16 @@
       "id": "01a2a394-83b3-7608-bd4c-855d1fb52c5f",
       "chapter": 1,
       "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf"
+    },
+    {
+      "id": "01a2a6cf-8251-750a-8835-54fbad072372",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-477d-7514-96be-b1c25802936d",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -61,7 +71,7 @@
     {
       "chapter": 1,
       "sourceId": "cc37a0996203cc51",
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "sourceHash": "494eba2633b1fe5d4d115e90d523f8836877471440bfb323fb0ec8942eba6850",
       "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:",
       "reasons": {
@@ -98,12 +108,33 @@
       "sourceId": "cc37a0996203cc51",
       "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf",
       "at": "2026-12-23T15:48:33.124Z"
+    },
+    {
+      "id": "01a2a6cf-8368-754f-8d11-770caa3c0d18",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:07.176Z"
+    },
+    {
+      "id": "01a2a6d1-488a-70f2-8777-0a11ecb1e602",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:03.178Z"
+    },
+    {
+      "id": "01a2a6d2-7e6c-76f5-be66-8e4b0ef12766",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:52:22.508Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -111,7 +142,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -119,15 +150,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "dialect",
       "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «كمان» (2×)."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -135,7 +166,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -143,7 +174,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -151,7 +182,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "d6fa476f81c8fab20094879dd0202eb43f36161d5cd2886e2bcd599249f605e7",
+      "chapterHash": "4139f598626192643da8b92b7fd1fdf69099b47685e156ce9040bb269054c130",
       "name": "metadata",
       "version": 1,
       "result": "warn",

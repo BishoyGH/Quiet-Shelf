@@ -34,7 +34,7 @@
       "position": 1,
       "title": "الجرذان في الجدران",
       "note": null,
-      "bodyHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "bodyHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "draftSession": null
     }
   ],
@@ -48,6 +48,16 @@
       "id": "01a29e48-0fa4-767c-aae8-60559d2077a2",
       "chapter": 1,
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
+    },
+    {
+      "id": "01a2a6cf-88d8-70dc-af11-cbfd3d93986e",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-4df4-73de-b176-88178e8a7ab6",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -66,22 +76,12 @@
     {
       "chapter": 1,
       "sourceId": "950311e7470e7e0b",
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "sourceHash": "c6bbcf019a81a86fbdc7d0da455ac3af68fe019dbaaa7380d703d73b263bd357",
-      "matches": "1: 2: 3:9 4:10 5:11 6:12 7: 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16: 17:21 18:22 19:23 20:24 21:25 22: 23:26 24:27 25:28 26:29 27: 28:30 29:31 30:32 31:33 32:34 33:35 34:36 35:37 36:38 37:39 38:40 39:41 40: 41:42 42:43 43:44 44:45 45:46 46:47 47:48 48:49 49: 50:50 51:51 52:52 53:53 54:54 55:55 56:56 57:57 58:58 59:59 60:60 61:61 62: 63:62 64:63 65:64 66:65 67:66 68:67 69:68 70:69 71: 72:70 73:71 74:72 75:73 76:74 77:75 78: 79:76 80:77 81:78 82:79 83:80 84:81 85:82 86:83 87: 88:84 89:85",
+      "matches": "1: 2: 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54 49:55 50:56 51:57 52:58 53:59 54:60 55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70 65:71 66:72 67:73 68:74 69:75 70:76 71:77 72:78 73:79 74:80 75:81 76:82 77:83 78:84 79:85",
       "reasons": {
         "1:": "Not text: the author's line that this site adds.",
-        "2:": "This site's note to the reader on an offensive name of the time.",
-        "7:": "Not text: a break between scenes.",
-        "16:": "Not text: a break between scenes.",
-        "22:": "Not text: a break between scenes.",
-        "27:": "Not text: a break between scenes.",
-        "40:": "Not text: a break between scenes.",
-        "49:": "Not text: a break between scenes.",
-        "62:": "Not text: a break between scenes.",
-        "71:": "Not text: a break between scenes.",
-        "78:": "Not text: a break between scenes.",
-        "87:": "Not text: a break between scenes."
+        "2:": "This site's note to the reader on an offensive name of the time."
       }
     }
   ],
@@ -99,12 +99,33 @@
       "sourceId": "950311e7470e7e0b",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:42.668Z"
+    },
+    {
+      "id": "01a2a6cf-8af7-77b0-a6ba-4cd16e8a0774",
+      "chapter": 1,
+      "sourceId": "950311e7470e7e0b",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:09.111Z"
+    },
+    {
+      "id": "01a2a6d1-4fec-73d9-8c32-78bead66c74e",
+      "chapter": 1,
+      "sourceId": "950311e7470e7e0b",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:05.068Z"
+    },
+    {
+      "id": "01a2a6d2-7f53-74dd-85c8-efffc60dc120",
+      "chapter": 1,
+      "sourceId": "950311e7470e7e0b",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:52:22.739Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -112,7 +133,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -120,15 +141,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "dialect",
       "version": 3,
       "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (15×).\nwarn: Word that may be colloquial «يعني» (1×)."
+      "details": "warn: Word that may be colloquial «دي» (13×).\nwarn: Word that may be colloquial «حاجة» (1×)."
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -136,7 +157,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -144,7 +165,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -152,7 +173,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "de5b3f65b89727015918091674ede696064e86b5e5a73c99ee249fef00122a73",
+      "chapterHash": "145a011f51453770902f8e8075e1ada7086aeb06b234a4cb876d7c0e208c4641",
       "name": "metadata",
       "version": 1,
       "result": "warn",

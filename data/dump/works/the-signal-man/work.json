@@ -34,8 +34,20 @@
       "position": 1,
       "title": "عامل الإشارة",
       "note": null,
-      "bodyHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "bodyHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a6cf-8b69-71da-98b5-38fd65d9914d",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-5051-732f-9cd1-a1f6342ef249",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -54,12 +66,11 @@
     {
       "chapter": 1,
       "sourceId": "ad5e5a6da79d25d3",
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "sourceHash": "01dd86bd3a99475078de9fac1cc836a4531b34b021d194648e741e10db63d197",
-      "matches": "1: 2:206 3:207 4:208 5:209 6:210 7:211 8:212 9:213 10:214 11:215 12:216 13:217 14:218 15:219 16:220 17:221 18:222 19:223 20:224 21:225 22:226 23:227 24:228 25:229 26:230 27:231 28:232 :233 29:234 30:235 31:236 32:237 33:238 34:239 35:240 36:241 37:242 38:243 39:244 40:245 41:246 42:247 43:248 44:249 45:250 46:251 47:252 48:253 49:254 50:255 51:256 52:257 53:258 54:259 55:260 56:261 57:262 58:263 59:264 60:265 61:266 62:267 63:268 64:269 65:270 66:271 67:272 68:273 69:274 70:275 71:276 72:277 73:278 74:279 75:280 76:281 77:282 78:283 79:284 80:285 81:286 82:287 83:288 84:289 85:290 86:291 87:292 88:293 89:294 90:295 91:296 92:297 93:298 94:299 95:300 96:301 97:302 98:303 99:304 100:305 101:306 102:307 103:308 104:309 105:310 106:311 107:312 108:313 109:314 110:315 111:316 112:317 113:318 114:319 115:320 116:321 117:322 118:323 119:324 120:325 121:326 122:327 123:328 124:329 125:330 126:331 127:332 128:333 129:334 130:335 131:336 132:337 133:338 134:339",
+      "matches": "1: 2:206 3:207 4:208 5:209 6:210 7:211 8:212 9:213 10:214 11:215 12:216 13:217 14:218 15:219 16:220 17:221 18:222 19:223 20:224 21:225 22:226 23:227 24:228 25:229 26:230 27:231 28:232 29:233 30:234 31:235 32:236 33:237 34:238 35:239 36:240 37:241 38:242 39:243 40:244 41:245 42:246 43:247 44:248 45:249 46:250 47:251 48:252 49:253 50:254 51:255 52:256 53:257 54:258 55:259 56:260 57:261 58:262 59:263 60:264 61:265 62:266 63:267 64:268 65:269 66:270 67:271 68:272 69:273 70:274 71:275 72:276 73:277 74:278 75:279 76:280 77:281 78:282 79:283 80:284 81:285 82:286 83:287 84:288 85:289 86:290 87:291 88:292 89:293 90:294 91:295 92:296 93:297 94:298 95:299 96:300 97:301 98:302 99:303 100:304 101:305 102:306 103:307 104:308 105:309 106:310 107:311 108:312 109:313 110:314 111:315 112:316 113:317 114:318 115:319 116:320 117:321 118:322 119:323 120:324 121:325 122:326 123:327 124:328 125:329 126:330 127:331 128:332 129:333 130:334 131:335 132:336 133:337 134:338 135:339",
       "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":233": "A picture that the site does not have (BUG.4 in TASKS.md); no text is missing."
+        "1:": "Not text: the author's line that this site adds."
       }
     }
   ],
@@ -77,12 +88,26 @@
       "sourceId": "ad5e5a6da79d25d3",
       "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
       "at": "2026-12-22T15:19:43.123Z"
+    },
+    {
+      "id": "01a2a6cf-8cf4-744d-bc10-ee4fdc91a8de",
+      "chapter": 1,
+      "sourceId": "ad5e5a6da79d25d3",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:09.620Z"
+    },
+    {
+      "id": "01a2a6d1-51c4-732d-b28c-76482fd793b3",
+      "chapter": 1,
+      "sourceId": "ad5e5a6da79d25d3",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:05.540Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -90,7 +115,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -98,15 +123,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "dialect",
       "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
+      "result": "pass",
+      "details": null
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -114,7 +139,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -122,7 +147,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -130,7 +155,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "6dc6e0c693f4861b9d7b43281a538707b8f6107ad9ae3db20cea21551ccaadf4",
+      "chapterHash": "432238582b883afefa2480f1ac1bccac88a91e460c47d4706f2bfa9eb56bec12",
       "name": "metadata",
       "version": 1,
       "result": "warn",

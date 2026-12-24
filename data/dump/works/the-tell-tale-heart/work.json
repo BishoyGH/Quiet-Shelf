@@ -34,7 +34,7 @@
       "position": 1,
       "title": "القلب الواشي",
       "note": null,
-      "bodyHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "bodyHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "draftSession": null
     }
   ],
@@ -43,6 +43,16 @@
       "id": "01a2a32e-9c44-7486-b7a3-4291cd97d854",
       "chapter": 1,
       "session": "0c50b68d-24f0-4ba3-8b66-5e1e5bebd939"
+    },
+    {
+      "id": "01a2a6cf-8ef7-716e-9ebc-21731257e757",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-5392-7644-9a43-d3686f7a37c6",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -61,7 +71,7 @@
     {
       "chapter": 1,
       "sourceId": "b29e3ff682624c9c",
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
       "matches": "1: 2:904 3:905 4:906 5:907 6:908 7:909 8:910 9:911 10:912 11:913 12:914 13:915 14:916 15:917 16:918 17:919 18:920 19:921",
       "reasons": {
@@ -83,12 +93,26 @@
       "sourceId": "b29e3ff682624c9c",
       "session": "0c50b68d-24f0-4ba3-8b66-5e1e5bebd939",
       "at": "2026-12-23T13:55:12.813Z"
+    },
+    {
+      "id": "01a2a6cf-8ff0-7205-8a5f-ff580b6d2de4",
+      "chapter": 1,
+      "sourceId": "b29e3ff682624c9c",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:10.384Z"
+    },
+    {
+      "id": "01a2a6d1-5477-7617-84df-8caf08ce089c",
+      "chapter": 1,
+      "sourceId": "b29e3ff682624c9c",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:06.231Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -96,7 +120,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -104,7 +128,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -112,7 +136,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -120,15 +144,15 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "leftovers",
       "version": 7,
-      "result": "pass",
-      "details": null
+      "result": "warn",
+      "details": "warn: Doubled word «شديد شديد».\nwarn: Doubled word «وأعلى وأعلى»."
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -136,7 +160,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "04d5f0835f7e4b277fb713bf2101416ca6051e3dafce94b0702c8848b5e39604",
+      "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "metadata",
       "version": 1,
       "result": "pass",
