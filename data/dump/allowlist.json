@@ -262,5 +262,21 @@
     "check": "dialect",
     "value": "خد",
     "reason": "Standard Arabic: cheek."
+  },
+  {
+    "id": "01a2a75a-7372-709d-a0d9-6b817b958718",
+    "work": "an-enigmatic-nature",
+    "chapter": 1,
+    "check": "glossary",
+    "value": "pince-nez",
+    "reason": "Simply «نظارتها»: that it keeps falling off her nose shows what kind it is."
+  },
+  {
+    "id": "01a2a75a-7914-7383-85bb-696d08009f51",
+    "work": "in-an-hotel",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter, as in the original."
   }
 ]
