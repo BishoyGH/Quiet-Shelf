@@ -166,3 +166,16 @@ test('the plan pays unless the key is asked for, and no unused prompt cache is p
   expect(environment(true, { ANTHROPIC_API_KEY: 'key' }).ANTHROPIC_API_KEY).toBe('key');
   expect(() => environment(true, {})).toThrow('--api-key');
 });
+
+test('a heading in capitals or with a full stop is recognised, and a second one in the same place follows it', () => {
+  const source = ['CHAPTER I.', 'He slept.', 'WHO WAS IT?', 'He woke.'].map((text, i) => ({ n: i + 1, text }));
+  const text = ['الفصل الأول', 'نام.', 'من كان؟', 'استيقظ.'].map((t, i) => ({ n: i + 1, text: t }));
+  const marks = [
+    { after: null, text: '## ١' },
+    { after: null, text: '## العنوان' },
+    { after: 2, text: '## من؟' },
+  ];
+  const done = withMarks(text, source, marks, []);
+  expect(done.text.map((x) => x.text)).toEqual(['## الفصل الأول', '## العنوان', 'نام.', '## من كان؟', 'استيقظ.']);
+  expect(done.old).toEqual(['## العنوان']);
+});

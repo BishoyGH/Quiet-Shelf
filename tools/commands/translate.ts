@@ -143,9 +143,10 @@ export async function translateTo(out: string, input: Prepared, makeAsk: (usage:
     `${name}.json`,
     `${JSON.stringify({ ...result, names: input.names, source: input.source, usage }, null, 2)}\n`,
   );
-  rmSync(steps, { recursive: true }); // only a run that failed needs them
   return {
     file: `${name}.md`,
+    // Only a run that failed needs the answers of its steps. To call when the text is safe.
+    forget: () => rmSync(steps, { recursive: true }),
     paragraphs: result.text.length,
     calls: usage.length,
     cost: usage.reduce((sum, u) => sum + u.cost, 0),
@@ -154,7 +155,7 @@ export async function translateTo(out: string, input: Prepared, makeAsk: (usage:
       ...result.open
         .filter((i) => i.severity !== 'minor')
         .map((i) => `source ${i.n}: a ${i.severity} remark is still open: ${i.note}`),
-      ...marked.old.map((t) => `heading with its old wording: ${t}`),
+      ...marked.old.map((t) => `heading with its old wording (look for a second one beside it): ${t}`),
       ...marked.footnotes.map(
         (f) =>
           `footnote ${f.text.slice(0, f.text.indexOf(']') + 1)} belongs to source ${f.after}: write it from the original`,
@@ -181,6 +182,7 @@ export async function translate(argv: string[]): Promise<string> {
   if (!Number.isInteger(number) || number < 1) throw new Error('Use: qs translate <slug> <chapter>');
   const input = withDb(values.db, (db) => prepare(db, slug, number, values));
   const done = await translateTo(values.out, input, (usage) => claude(values.model, usage, values['api-key']));
+  done.forget();
   return [
     `${done.file}: ${done.paragraphs} paragraphs, ${done.calls} calls, $${done.cost.toFixed(2)} at list price.`,
     `${done.remarks} remarks, repaired.`,

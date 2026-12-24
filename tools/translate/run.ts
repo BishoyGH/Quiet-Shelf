@@ -176,8 +176,14 @@ export const wholeWords = (text: string) =>
 
 const isBreak = (text: string) => SCENE_BREAK.test(text.replaceAll('\\', ''));
 const isNumber = (text: string) => /^(?:[IVXLC]+|\d+)\.?$/.test(text.trim());
-// A short line that does not end as a sentence does.
-const isHeading = (text: string) => isNumber(text) || (words(text) <= 8 && !/[.!?…:;,»"”]$/.test(text.trim()));
+const CHAPTER = /^(?:chapter|part|book|stave|section|глава|часть|kapitel|chapitre|partie|livre)(?!\p{L})/iu;
+// A number, or a short line that is in capitals, starts as a chapter does, or does not end as a sentence does.
+const isHeading = (text: string) => {
+  const line = text.trim();
+  if (isNumber(line)) return true;
+  const capitals = /\p{L}/u.test(line) && line === line.toUpperCase() && !/^[—–\-"“«]/.test(line);
+  return words(line) <= 12 && (capitals || CHAPTER.test(line) || (words(line) <= 8 && !/[.!?…:;,»"”]$/.test(line)));
+};
 
 // Puts back what the outline of the chapter kept: headings and breaks between scenes. A heading that the source has too
 // was translated with it: its new wording stays, with the mark of the old one. `old` are headings with the old wording.
@@ -191,6 +197,7 @@ export function withMarks(
   const allBreaks = [...breaks];
   const old: string[] = [];
   const used = new Set<number>();
+  const last = new Map<number, number>(); // where the last heading after a paragraph went
   for (const { after, text: mark } of marks.filter((m) => !m.text.startsWith('[^'))) {
     const at = after ?? 0;
     const next = source.find((p) => p.n > at && !used.has(p.n));
@@ -202,13 +209,15 @@ export function withMarks(
     const own = next && isHeading(next.text) && out.find((p) => p.n === next.n);
     if (own) {
       used.add(own.n);
+      last.set(at, own.n);
       const [, hashes, bold] = mark.match(/^(?:(#{1,4} )|(\*\*))/) ?? [];
       own.text = isNumber(next.text) ? mark : bold ? `**${own.text}**` : `${hashes ?? ''}${own.text}`;
       continue;
     }
-    // Several headings in one place keep their order.
-    const place = out.findIndex((p) => p.n > at + 0.6);
-    out.splice(place < 0 ? out.length : place, 0, { n: at + 0.6, text: mark });
+    // Several headings in one place keep their order, also after one that the source has.
+    const n = (last.get(at) ?? at) + 0.6;
+    const place = out.findIndex((p) => p.n > n);
+    out.splice(place < 0 ? out.length : place, 0, { n, text: mark });
     old.push(mark);
   }
   const footnotes = marks.filter((m) => m.text.startsWith('[^'));

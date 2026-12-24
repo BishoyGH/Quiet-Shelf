@@ -4,7 +4,7 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
-import { chapterOutlines, glossary, works } from '../../src/db/schema';
+import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
 import { type Fetcher, fetchUrl } from '../source/fetch';
 import { type Ask, claude, type Usage } from '../translate/run';
@@ -64,12 +64,29 @@ export async function draft(
   const lastReport = (slug: string) =>
     existsSync(reportFile(slug)) ? ['Report of the translation:', readFileSync(reportFile(slug), 'utf8').trim()] : [];
 
+  const match = (slug: string, n: string) => {
+    const aligned = alignCommand([slug, n, '--save', ...dir, ...session, ...at]);
+    return aligned.includes('No gaps.') ? [] : [`  chapter ${n}: ${aligned.split('\n').slice(1).join('\n  ')}`];
+  };
+  // Chapters that a run saved, and then stopped before they were matched with the source.
+  const unmatched = (slug: string) =>
+    withDb(values.db, (db) => {
+      const matched = db.select().from(alignments).where(eq(alignments.work, slug)).all();
+      const outlines = db.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
+      const saved = db.select().from(chapters).where(eq(chapters.work, slug)).all();
+      return saved
+        .map((c) => c.number)
+        .filter((n) => outlines.some((o) => o.number === n) && !matched.some((a) => a.chapter === n));
+    });
+
   const one = async (slug: string): Promise<string> => {
     const lines: string[] = [];
     try {
       const numbers = (missing.get(slug) ?? []).filter((n) => only === undefined || n === only);
-      if (!numbers.length) return [`${slug}: nothing to translate.`, ...lastReport(slug)].join('\n');
-      await fetched(slug);
+      const late = values.plan ? [] : unmatched(slug);
+      if (numbers.length || late.length) await fetched(slug);
+      for (const n of late) lines.push(...match(slug, `${n}`));
+      if (!numbers.length) return [`${slug}: nothing to translate.`, ...lines, ...lastReport(slug)].join('\n');
       const inputs = withDb(values.db, (db) => numbers.map((n) => prepare(db, slug, n, { dir: values.dir })));
       if (values.plan) return planOf(values.db, slug, inputs);
       withDb(values.db, (db) =>
@@ -81,18 +98,18 @@ export async function draft(
         const done = await translateTo(values.out, input, ask);
         cost += done.cost;
         const n = `${input.number}`;
-        chapter(['put', slug, n, '--file', done.file, ...session, ...at]);
-        const aligned = alignCommand([slug, n, '--save', ...dir, ...session, ...at]);
-        console.error(`${slug} chapter ${n}: saved, $${done.cost.toFixed(2)}.`);
-        const from = lines.length;
-        lines.push(...done.todo.map((t) => `  chapter ${n}: ${t}`));
+        const left = done.todo.map((t) => `  chapter ${n}: ${t}`);
         if (input.note)
-          lines.push(
+          left.push(
             `  chapter ${n}: its reader note is about the old translation: write it again from the new text, or remove it`,
           );
-        if (!aligned.includes('No gaps.')) lines.push(`  ${aligned.split('\n').slice(1).join('\n  ')}`);
-        const left = lines.slice(from);
+        lines.push(...left);
+        // Before the text is saved: after that the chapter is no longer missing, and the next run passes it by.
         if (left.length) appendFileSync(reportFile(slug), `${left.join('\n')}\n`);
+        chapter(['put', slug, n, '--file', done.file, ...session, ...at]);
+        done.forget();
+        console.error(`${slug} chapter ${n}: saved, $${done.cost.toFixed(2)}.`);
+        lines.push(...match(slug, n));
       }
       // Dead links are looked for once, in the check before the approval.
       const checked = await check([slug, '--no-links', ...dir, ...at]).catch(message);
@@ -138,10 +155,7 @@ function planOf(db: string, slug: string, inputs: ReturnType<typeof prepare>[]):
       `${slug}: ${inputs.length} chapters, ${total.toLocaleString('en-US')} words, about $${((total / 1000) * RATE).toFixed(2)} at list price.`,
       ...outlines
         .filter((o) => inputs.some((i) => i.number === o.number))
-        .flatMap((o) => [
-          `  title ${o.number}: ${o.title}`,
-          ...(o.note ? [`  reader note ${o.number}: ${o.note}`] : []),
-        ]),
+        .map((o) => `  title ${o.number}: ${o.title}`),
       ...[...used].map((name) => `  name: ${name} (${ids.get(name) ?? '?'})`),
       ...(inputs[0].unknown.length ? [`  names without an original form: ${inputs[0].unknown.join('; ')}`] : []),
     ].join('\n');

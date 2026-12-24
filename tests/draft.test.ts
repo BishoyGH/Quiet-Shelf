@@ -124,3 +124,15 @@ test('an unknown work stops the command before anything is paid for', async () =
   expect(draft(['cats', 'birds', ...args], () => translator(steps))).rejects.toThrow('birds');
   expect(steps).toEqual([]);
 });
+
+test('a chapter that was saved but not matched is matched by the next run, without a new translation', async () => {
+  const { args, read } = sample();
+  await draft(['cats', ...args], () => translator([]));
+  const db = openDb(args[1]);
+  db.delete(s.alignments).run();
+  closeDb(db);
+  const steps: string[] = [];
+  expect(await draft(['cats', ...args], () => translator(steps))).toStartWith('cats: nothing to translate.');
+  expect(steps).toEqual([]);
+  expect(read().aligned).toBeGreaterThan(0);
+});
