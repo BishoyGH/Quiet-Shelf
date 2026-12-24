@@ -233,6 +233,17 @@
       "sampleDoneAt": "2026-12-23T08:09:35.571Z"
     }
   ],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6d7-c15d-75f3-915d-b86b1cc824a2",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "feb81439a17a89968132bfa493ed3ee662846d9da601aecd07a9de0647cc08bd",
+      "textHash": "1c766e702f0817217a3c27c6df6a6ecc5d1800f3a85d68f11710ef810e84106a",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.325Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": [
     {

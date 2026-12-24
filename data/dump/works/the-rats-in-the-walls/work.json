@@ -181,6 +181,17 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6d7-c2a0-7396-b4a9-4fd78c146ef7",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "c6bbcf019a81a86fbdc7d0da455ac3af68fe019dbaaa7380d703d73b263bd357",
+      "textHash": "a890ed25d698f7b2c89cb9d8d330150c053e36da0be7cce064af9dd2201964c7",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.647Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

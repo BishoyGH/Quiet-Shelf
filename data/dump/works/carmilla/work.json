@@ -1849,6 +1849,161 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6d7-c061-76f9-a438-8d707d971c13",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "ced84f438a2ef4a1a77011d4124add0e65969e2a70284e61e691605eccd8ec6b",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c062-7153-9280-f39cda8ec462",
+      "chapter": 2,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "607fbbac61d5d9f326cce135f36a77d761e2b0c29a555dacdda6d443d32808fc",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c062-7154-a89a-78fa7801cfcd",
+      "chapter": 3,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "c0ae6e505afcc0499e8c37ead27c4352e8006c4c063a6ca09ee8165643bc15fb",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c062-7155-b98e-d35241165bda",
+      "chapter": 4,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "7f73fc27bc553fe723f101e87688e145b4b93d0202066c56aaefcf8207f0303a",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c062-7156-ab71-8eca73d88e23",
+      "chapter": 5,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "37be3383a851deb0850c31c5f8b60212412d60b88582749dfc0b629856516cab",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74ae-80e7-a72b6dca27e3",
+      "chapter": 6,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "bd76f0dcb995e30b8cf527b2a2e062a083b8aabaad19fca002902d5b999a80b2",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74af-ac99-1f161434a66c",
+      "chapter": 7,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "75864af6a0a22878e3b8d4b2d38bb31b3e38bc2f72ad06c9fb0f81568c6a4779",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b0-9693-7194ea67f363",
+      "chapter": 8,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "e9ab3c6c0b3d595d9aef179d9efbc110f667ecc9acfb07c2a276e8c7bf139e6a",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b1-aed8-49763ab5719b",
+      "chapter": 9,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "cef196bdd44580b3d91a78c124168923968620c9874889c5bba82b0320970727",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b2-8fc2-71aa21e7cee6",
+      "chapter": 10,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "e03c0dedaa7f5977081cbc7369ced22d1202b237d34df7f6ac43f5ee15be94dd",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b3-af1d-2aa044f0106d",
+      "chapter": 11,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "6c3015dac5d7087bbdca16315ac1ff50aeb73d9a5bb3cc8e24830783bac38ef9",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b4-8ddd-7e2d09143ed2",
+      "chapter": 12,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "c57a0bbf13f15611ac6f892b93535e9bf780876d964ec3d0e198ac3c0a864ab9",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b5-95b9-516ed7068f4f",
+      "chapter": 13,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "489ff7fbce3fb2286fa4fff3b02c0a9b8ca2f83cb6bf3f36c5014e525b6c3332",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b6-babe-d23b0d4611f9",
+      "chapter": 14,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "dbd1815eaf13c52df585a59a5db92e261e1146f3457192f989e076edb6d14fe3",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b7-bfc0-da0aa31c74ca",
+      "chapter": 15,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "f78a5055f520d99e63b37bc1ea0685dd836ecb647695fbf6f5bf5422896fb65b",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b8-8b74-e733a6b2569a",
+      "chapter": 16,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "bf5d9af576f69ae26e4ecee574efded341ebdb0901e333f5e1d556d91c89dbca",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    },
+    {
+      "id": "01a2a6d7-c063-74b9-b310-6c47d591976a",
+      "chapter": 17,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
+      "textHash": "0651bc565e1024b154b4a98533e79a0beb79268137393a35e324df711d653be0",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T06:58:07.072Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
