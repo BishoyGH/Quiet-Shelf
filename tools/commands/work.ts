@@ -23,7 +23,7 @@ const list = { type: 'string', multiple: true } as const;
 
 // Keeps the positions in the genres table equal to the order of GENRES, adding the wanted ones.
 // Positions are unique, so the old ones are first moved out of the way.
-function syncGenres(db: Db, wanted: string[]) {
+export function syncGenres(db: Db, wanted: string[]) {
   const order: readonly string[] = GENRES;
   const known = db
     .select()
@@ -177,6 +177,7 @@ export function work(argv: string[]): string {
           .run();
         values.author ??= [given.byline!];
         setLists(db, slug);
+        db.delete(s.candidates).where(eq(s.candidates.slug, slug)).run();
       })();
       return `Added ${slug}.`;
     }

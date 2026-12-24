@@ -71,6 +71,13 @@
       "when": 1798097596709,
       "tag": "0009_smart_beast",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1798099113483,
+      "tag": "0010_good_naoko",
+      "breakpoints": true
     }
   ]
 }

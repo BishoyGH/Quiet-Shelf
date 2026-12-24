@@ -36,6 +36,8 @@ export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
 // What the reports from before the review commands supported. Those reports and their texts are gone (P6.37), so no
 // work has a value any more.
 export const EVIDENCE = ['line by line', 'partial', 'structural', 'draft only', 'no report'] as const;
+// A collection counts as a novel.
+export const TARGET_FORMS = ['story', 'novel', 'book'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
 
 // CHECK constraints: a text `enum` only narrows the TypeScript type, SQLite would take anything.
@@ -96,6 +98,47 @@ export const genres = sqliteTable('genres', {
   name: text('name').notNull().primaryKey(),
   position: integer('position').notNull().unique(),
 });
+
+// Works that could be translated one day (`qs candidate`). They are not in the library: `qs work add` with the same
+// slug takes a work out of this list.
+export const candidates = sqliteTable(
+  'candidates',
+  {
+    slug: text('slug').notNull().primaryKey(),
+    title: text('title').notNull(), // a first Arabic title, settled when the work is added
+    original: text('original').notNull(),
+    byline: text('byline').notNull(),
+    bylineOriginal: text('byline_original').notNull(),
+    year: text('year').notNull(),
+    kind: text('kind', { enum: WORK_KINDS }).notNull(),
+    genre: text('genre')
+      .notNull()
+      .references(() => genres.name),
+    blurb: text('blurb').notNull(),
+    words: integer('words').notNull(), // of the original
+    language: text('language').notNull(),
+    url: text('url').notNull(), // of the original; it can be a book that holds several works
+    rights: text('rights').notNull(),
+  },
+  (t) => [check('candidates_kind', oneOf(t.kind, WORK_KINDS)), check('candidates_words', sql`${t.words} > 0`)],
+);
+
+// How many works the library should have of each form and first genre (`qs candidate target`).
+export const targets = sqliteTable(
+  'targets',
+  {
+    form: text('form', { enum: TARGET_FORMS }).notNull(),
+    genre: text('genre')
+      .notNull()
+      .references(() => genres.name),
+    works: integer('works').notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.form, t.genre] }),
+    check('targets_form', oneOf(t.form, TARGET_FORMS)),
+    check('targets_works', sql`${t.works} > 0`),
+  ],
+);
 
 export const workGenres = sqliteTable(
   'work_genres',

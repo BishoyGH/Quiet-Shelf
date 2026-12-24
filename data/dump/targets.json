@@ -1,0 +1,147 @@
+[
+  {
+    "form": "book",
+    "genre": "أساطير",
+    "works": 1
+  },
+  {
+    "form": "book",
+    "genre": "تاريخ",
+    "works": 34
+  },
+  {
+    "form": "book",
+    "genre": "رحلات",
+    "works": 10
+  },
+  {
+    "form": "book",
+    "genre": "سير ومذكرات",
+    "works": 25
+  },
+  {
+    "form": "book",
+    "genre": "علم نفس",
+    "works": 15
+  },
+  {
+    "form": "book",
+    "genre": "علوم",
+    "works": 20
+  },
+  {
+    "form": "book",
+    "genre": "فلسفة وفكر",
+    "works": 25
+  },
+  {
+    "form": "book",
+    "genre": "مجتمع واقتصاد",
+    "works": 20
+  },
+  {
+    "form": "novel",
+    "genre": "اجتماعي",
+    "works": 20
+  },
+  {
+    "form": "novel",
+    "genre": "حكايات شعبية",
+    "works": 4
+  },
+  {
+    "form": "novel",
+    "genre": "خيال",
+    "works": 11
+  },
+  {
+    "form": "novel",
+    "genre": "خيال علمي",
+    "works": 25
+  },
+  {
+    "form": "novel",
+    "genre": "رعب",
+    "works": 12
+  },
+  {
+    "form": "novel",
+    "genre": "رومانسي",
+    "works": 15
+  },
+  {
+    "form": "novel",
+    "genre": "غموض",
+    "works": 20
+  },
+  {
+    "form": "novel",
+    "genre": "فكاهي",
+    "works": 4
+  },
+  {
+    "form": "novel",
+    "genre": "فلسفي",
+    "works": 6
+  },
+  {
+    "form": "novel",
+    "genre": "قوطي",
+    "works": 8
+  },
+  {
+    "form": "novel",
+    "genre": "مغامرات",
+    "works": 25
+  },
+  {
+    "form": "story",
+    "genre": "أساطير",
+    "works": 45
+  },
+  {
+    "form": "story",
+    "genre": "حكايات شعبية",
+    "works": 90
+  },
+  {
+    "form": "story",
+    "genre": "خيال",
+    "works": 40
+  },
+  {
+    "form": "story",
+    "genre": "خيال علمي",
+    "works": 75
+  },
+  {
+    "form": "story",
+    "genre": "رعب",
+    "works": 110
+  },
+  {
+    "form": "story",
+    "genre": "رومانسي",
+    "works": 60
+  },
+  {
+    "form": "story",
+    "genre": "غموض",
+    "works": 100
+  },
+  {
+    "form": "story",
+    "genre": "فكاهي",
+    "works": 70
+  },
+  {
+    "form": "story",
+    "genre": "فلسفي",
+    "works": 85
+  },
+  {
+    "form": "story",
+    "genre": "قوطي",
+    "works": 25
+  }
+]
