@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:54:01.000Z",
   "position": 118,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 88,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الشيخ المرعب",
       "note": "يصف الراوي اللصوص الثلاثة بأنهم من «سلالة أجنبية جديدة متنافرة» خارج «الدائرة المسحورة» لحياة نيو إنغلند وتقاليدها. هذا تعبير عن تعصّب الكاتب لأبناء بلده الأوائل ضد المهاجرين، لا عن رأي الموقع، ونُقل بمعناه.",
-      "bodyHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "draftSession": null
+      "sourceFrom": 11,
+      "sourceTo": 16,
+      "sourceHash": "d7704ab2b0313a126f368d3c5f98f17f8325d2d81f009a580a4a4e3261df73f7",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "55819c5ea0cd9674",
@@ -46,85 +52,8 @@
       "textHash": "d7704ab2b0313a126f368d3c5f98f17f8325d2d81f009a580a4a4e3261df73f7"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "55819c5ea0cd9674",
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "sourceHash": "d7704ab2b0313a126f368d3c5f98f17f8325d2d81f009a580a4a4e3261df73f7",
-      "matches": "1: 2:11 3:12 4+5:13+14 6:15 7:16",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-9a86-7632-9e03-7f64380b8d9d",
-      "chapter": 1,
-      "sourceId": "55819c5ea0cd9674",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:32.294Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "90226fb2b945e62905b6faee3a827aee28378157fc2659e16784fca65fed3764",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

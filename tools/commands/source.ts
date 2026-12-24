@@ -15,6 +15,7 @@ import {
   clearChecks,
   dbOption,
   numbered,
+  outlineFor,
   paragraphRange,
   readUtf8,
   requireSession,
@@ -207,7 +208,13 @@ export function alignCommand(argv: string[]): string {
     if (!row.textHash || hashText(raw) !== row.textHash)
       throw new Error('The stored source text does not match its recorded hash. Run `qs source fetch` again.');
     const all = toParagraphs(raw);
-    const [from, to] = paragraphRange(values, all.length);
+    // A new text of a chapter whose old one was removed: its place in the original is in the outline.
+    const outline =
+      role === 'original' && values.from === undefined && values.to === undefined
+        ? outlineFor(db, work.slug, number, row.textHash)
+        : undefined;
+    const range = outline ? { from: `${outline.sourceFrom}`, to: `${outline.sourceTo}` } : values;
+    const [from, to] = paragraphRange(range, all.length);
     const arabic = toParagraphs(chapter.body);
     const terms = db
       .select()
@@ -254,8 +261,14 @@ export function alignCommand(argv: string[]): string {
     const nameOf = (b: (typeof beads)[number]) => gapName({ arabicParagraphs: b.arabic, sourceParagraphs: b.source });
     const known = (b: (typeof beads)[number]) =>
       b.arabic.length ? furniture('arabic', arabic[b.arabic[0] - 1]) : furniture('source', all[b.source[0] - 1]);
+    const skipped = (b: (typeof beads)[number]) => {
+      const found = b.source.map((n) => outline?.skips.find((x) => x.paragraph === n)?.reason);
+      return found.every(Boolean) ? found[0] : undefined;
+    };
     const reasonOf = (b: (typeof beads)[number]) =>
-      b.arabic.length && b.source.length ? (joins.get(b) ?? null) : (reasons.get(nameOf(b)) ?? known(b) ?? AUTO_REASON);
+      b.arabic.length && b.source.length
+        ? (joins.get(b) ?? null)
+        : (reasons.get(nameOf(b)) ?? known(b) ?? skipped(b) ?? AUTO_REASON);
     const kept = new Set(beads.filter((b) => isJudged({ reason: reasonOf(b) })).map(nameOf));
     const lost = judged.filter((a) => !kept.has(gapName(a)) && !isFurniture(a.reason));
     const next = beads.map((b) => ({

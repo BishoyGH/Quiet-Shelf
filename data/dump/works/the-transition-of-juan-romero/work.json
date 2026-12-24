@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:54:01.000Z",
   "position": 117,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 109,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,25 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رحيل خوان روميرو",
       "note": "في القصة ألفاظ ازدراء بحق المكسيكيين والهنود الحمر على لسان الراوي بمفردات عصره، تعبّر عن زمن الكاتب لا عن رأي الموقع. نُقلت بمعناها.",
-      "bodyHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 32,
+      "sourceHash": "5423608356adea2f076ce2ec2e607b2cf37ca5f13f72fefd01aa5c32b1890ae1",
+      "marks": [
+        {
+          "after": 32,
+          "text": "---"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "84d6281c0b5ebc1b",
@@ -50,93 +61,8 @@
       "textHash": "5423608356adea2f076ce2ec2e607b2cf37ca5f13f72fefd01aa5c32b1890ae1"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "84d6281c0b5ebc1b",
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "sourceHash": "5423608356adea2f076ce2ec2e607b2cf37ca5f13f72fefd01aa5c32b1890ae1",
-      "matches": "1+2:8+9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26: 27:",
-      "reasons": {
-        "26:": "Not text: a break between scenes.",
-        "27:": "The source's two endnotes, which it prints after the story."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-a035-77aa-8fac-52fc04434582",
-      "chapter": 1,
-      "sourceId": "84d6281c0b5ebc1b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:33.749Z"
-    },
-    {
-      "id": "01a29e56-4461-74a1-bdfc-3fcf24136836",
-      "chapter": 1,
-      "sourceId": "84d6281c0b5ebc1b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:43.457Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6cbf24e406a6875f8469deeae2cbca9df273d41e322d67184ef00dde4057fee6",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

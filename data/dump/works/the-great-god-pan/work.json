@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T01:41:43.000Z",
   "position": 107,
   "batch": "B22",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 175,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "آرثر ماكن",
@@ -28,105 +31,97 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "التجربة",
       "note": "تتضمن الرواية إيحاءات بالعنف الجنسي والانتحار والرعب النفسي، وإن لم تُصوَّر بتفصيل.",
-      "bodyHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 44,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 2,
       "position": 2,
       "title": "مذكرات السيد كلارك",
       "note": null,
-      "bodyHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "draftSession": null
+      "sourceFrom": 46,
+      "sourceTo": 62,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 3,
       "position": 3,
       "title": "مدينة البعث",
       "note": null,
-      "bodyHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "draftSession": null
+      "sourceFrom": 64,
+      "sourceTo": 101,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 4,
       "position": 4,
       "title": "الاكتشاف في شارع بول",
       "note": null,
-      "bodyHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "draftSession": null
+      "sourceFrom": 103,
+      "sourceTo": 136,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 5,
       "position": 5,
       "title": "رسالة النصح",
       "note": null,
-      "bodyHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "draftSession": null
+      "sourceFrom": 138,
+      "sourceTo": 207,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 6,
       "position": 6,
       "title": "المنتحرون",
       "note": null,
-      "bodyHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "draftSession": null
+      "sourceFrom": 209,
+      "sourceTo": 262,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 7,
       "position": 7,
       "title": "اللقاء في سوهو",
       "note": null,
-      "bodyHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "draftSession": null
+      "sourceFrom": 264,
+      "sourceTo": 311,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     },
     {
       "number": 8,
       "position": 8,
       "title": "الشذرات",
       "note": null,
-      "bodyHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "draftSession": null
+      "sourceFrom": 313,
+      "sourceTo": 332,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29d39-e230-75a7-a6f2-0d1279de952f",
-      "chapter": 2,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29d39-e4b9-761a-bc15-ba924f0e6283",
-      "chapter": 5,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29d39-e715-71aa-9998-36645178d655",
-      "chapter": 7,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29d39-e988-7510-a476-9a1fced95298",
-      "chapter": 8,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29e4b-ea36-7437-8196-a84b052c997d",
-      "chapter": 8,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-a917-7697-b09f-3fb546eaf233",
-      "chapter": 5,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "5bdd43d876a73d08",
@@ -138,645 +133,8 @@
       "textHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:6 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27 23:28 24:29 25:30 26:31 27:32 28:33 29:34 30:35 31:36 32:37 33:38 34:39 35:40 36:41 37:42 38:43 39:44"
-    },
-    {
-      "chapter": 2,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:46 2:47 3:48 4:49 5:50 6:51 7:52 8:53 9:54 10:55 11:56 12:57 13:58 14:59 15:60 16:61 17:62"
-    },
-    {
-      "chapter": 3,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:64 2:65 3:66 4:67 5:68 6:69 7:70 8:71 9:72 10:73 11:74 12:75 13:76 14:77 15:78 16:79 17:80 18:81 19:82 20:83 21:84 22:85 23:86 24:87 25:88 26:89 27:90 28:91 29:92 30:93 31:94 32:95 33:96 34:97 35:98 36:99 37:100 38:101"
-    },
-    {
-      "chapter": 4,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:103 2:104 3:105 4:106 5:107 6:108 7:109 8:110 9:111 10:112 11:113 12:114 13:115 14:116 15:117 16:118 17:119 18:120 19:121 20:122 21:123 22:124 23:125 24:126 25:127 26:128 27:129 28:130 29:131 30:132 31:133 32:134 33:135 34:136"
-    },
-    {
-      "chapter": 5,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:138 2:139 3:140 4:141 5:142 6:143 7:144 8:145 9+10:146 11:147 12:148 13:149 14:150 15:151 16:152 17:153 18:154 19:155 20:156 21:157 22:158 23:159 24:160 25:161 26:162 27:163 28:164 29:165 30:166 31:167 32:168 33:169 34:170 35:171 36:172 37:173 38:174 39:175 40:176 41:177 42:178 43:179 44:180 45:181 46:182 47:183 48:184 49:185 50:186 51:187 52:188 53:189 54:190 55:191 56:192 57: 58:193 59:194 60:195 61:196 62:197 63:198 64:199 65:200 66:201 67:202 68:203 69:204 70:205 71:206 72:207",
-      "reasons": {
-        "57:": "The Arabic of the Latin inscription in the paragraph before it."
-      }
-    },
-    {
-      "chapter": 6,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:209 2:210 3:211 4:212 5:213 6:214 7:215 8:216 9:217 10:218 11:219 12:220 13:221 14:222 15:223 16:224 17:225 18:226 19:227 20:228 21:229 22:230 23:231 24:232 25:233 26:234 27:235 28:236 29:237 30:238 31:239 32:240 33:241 34:242 35:243 36:244 37:245 38:246 39:247 40:248 41:249 42:250 43:251 44:252 45:253 46:254 47:255 48:256 49:257 50:258 51:259 52:260 53:261 54:262"
-    },
-    {
-      "chapter": 7,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:264 2:265 3:266 4:267 5:268 6:269 7:270 8:271 9:272 10:273 11:274 12:275 13:276 14:277 15:278 16:279 17:280 18:281 19:282 20:283 21:284 22:285 23:286 24:287 25:288 26:289 27:290 28:291 29:292 30:293 31:294 32:295 33:296 34:297 35:298 36:299 37:300 38:301 39:302 40:303 41:304 42:305 43:306 44:307 45:308 46:309 47:310 48:311"
-    },
-    {
-      "chapter": 8,
-      "sourceId": "5bdd43d876a73d08",
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
-      "matches": "1:313 2:314 3:315 4:316 5:317 6:318 7:319 8:320 9:321 10:322 11:323 12:324 13:325 14:326 15:327 16:328 17:329 18:330 19:331 20:332"
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-fc00-7679-9ea9-9710ec0dd850",
-      "chapter": 1,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:27.936Z"
-    },
-    {
-      "id": "01a29df4-fca7-76c2-943e-a3204bea8337",
-      "chapter": 2,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.103Z"
-    },
-    {
-      "id": "01a29df4-fd65-73b6-ada6-044e50ad235f",
-      "chapter": 3,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.293Z"
-    },
-    {
-      "id": "01a29df4-fe08-7596-9c0b-36787c16cd96",
-      "chapter": 4,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.456Z"
-    },
-    {
-      "id": "01a29df4-fec4-74fa-b061-687595204ddf",
-      "chapter": 5,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.644Z"
-    },
-    {
-      "id": "01a29df4-ff74-7680-9bb8-29d7a9d33bdf",
-      "chapter": 6,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.820Z"
-    },
-    {
-      "id": "01a29df5-0008-762d-98b8-e24ea5f7518a",
-      "chapter": 7,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:28.968Z"
-    },
-    {
-      "id": "01a29df5-00b7-7057-ad51-b1a0c79c206c",
-      "chapter": 8,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:29.143Z"
-    },
-    {
-      "id": "01a29e4f-69f7-72d2-83a3-67a3f824bd3e",
-      "chapter": 1,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:14.327Z"
-    },
-    {
-      "id": "01a29e4f-6b79-7497-a735-930397b636a9",
-      "chapter": 2,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:14.713Z"
-    },
-    {
-      "id": "01a29e4f-6cdf-7437-9907-25df4613fddd",
-      "chapter": 3,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:15.071Z"
-    },
-    {
-      "id": "01a29e4f-6e82-74cf-98df-64f685e68e95",
-      "chapter": 4,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:15.490Z"
-    },
-    {
-      "id": "01a29e4f-7007-71d2-b424-4d40da5e8d81",
-      "chapter": 5,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:15.879Z"
-    },
-    {
-      "id": "01a29e4f-718d-77a6-b2db-cdfa134a3d1d",
-      "chapter": 6,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:16.269Z"
-    },
-    {
-      "id": "01a29e4f-739a-72a8-9d02-745ae4c30485",
-      "chapter": 7,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:16.794Z"
-    },
-    {
-      "id": "01a29e4f-7514-77fa-bea7-2f34c34fd6ee",
-      "chapter": 8,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:17.172Z"
-    },
-    {
-      "id": "01a29e54-4fd4-743b-8c66-5503443c8bf3",
-      "chapter": 5,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:35.316Z"
-    },
-    {
-      "id": "01a29e56-382e-757e-8f3f-c0cdc16eb321",
-      "chapter": 5,
-      "sourceId": "5bdd43d876a73d08",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.334Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f014879fa1a5e92351309bb1f8c68bbf81bde263945863a3c3c9eac211d53525",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «الأشخاص المعنيون بهذا البيان هم هيلين ف.، التي لا بد أنها ا"
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "71dd2c1cc3771a8d44a52eae805809d3dc65545dc07143f50a3ce0a58514e596",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "505951b20806560b8146efa601e2c2c63e0fffbe032ebe43ebfad96d28794c36",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «رآه رآه».\nwarn: Doubled word «بعيدة بعيدة»."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "6e43e25bfd99fc1c60c0384ad981e9487082968894e8ab04a4a37978f92a5077",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «عزيزي فيليرز: فكّرت في الأمر الذي استشرتني فيه الليلة الماض"
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "c6587605acd00a299f88c65f486003b62d0c7c0a0d425641ce466220578e9c81",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «إلخ إلخ»."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "49347fed067de56d775f5d3cac25c60d0e12adf6aa7f1173169e59a13af4784c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سأخبرك قريبًا. لكنني كنت أريد أن أقول إن معلوماتي لا تنتهي "
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "3f011fd0111bc61aa979c0c361b2913f074d01e620a2f33003b6b013fdef5161",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 9 paragraphs, or a » is missing in it: «لا أدري هل ينتفع العلم بهذه الملاحظات الوجيزة لو نُشرت، لكن"
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "8cb1421e7e87cd55f6860eb06bf1fd3d8afa75954ba6f5b46f8fe53a4bd99c0e",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T07:25:26.000Z",
   "position": 15,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 107,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,22 +31,31 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "سعي إيرانون",
       "note": null,
-      "bodyHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "draftSession": null
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "«وراء تلال كارثيان تقع أونَي، مدينة العيدان والرقص.» رسم توضيحي بريشة فيرجل فينلي، «ويرد تيلز».",
-      "caption": "«وراء تلال كارثيان تقع أونَي، مدينة العيدان والرقص.»",
-      "source": null
+      "sourceFrom": 4,
+      "sourceTo": 32,
+      "sourceHash": "ab70dfa61daf8ef46fd582fd783a38f9aa353c1da43f0d0b97cc6de46e67345b",
+      "marks": [
+        {
+          "after": 10,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 20,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 26,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -57,92 +69,8 @@
       "textHash": "ab70dfa61daf8ef46fd582fd783a38f9aa353c1da43f0d0b97cc6de46e67345b"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "18de494ef80c6659",
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "sourceHash": "ab70dfa61daf8ef46fd582fd783a38f9aa353c1da43f0d0b97cc6de46e67345b",
-      "matches": "1: 2:4 3:5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-4509-75cf-8d4c-40b75ca7280b",
-      "chapter": 1,
-      "sourceId": "18de494ef80c6659",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:46.633Z"
-    },
-    {
-      "id": "01a29e50-7090-714f-819e-3cbfdbff4e13",
-      "chapter": 1,
-      "sourceId": "18de494ef80c6659",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:21.552Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «أذكر الشفق والقمر والأغاني الناعمة، والنافذة التي هُدهدت عن\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «ليكن، أيها الصغير؛ إن كان أحد في هذا المكان الحجري يتوق إلى"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b96d1ea41bd7f8404b7776c66aa1ae1d9c541cf228dda9249fe9ff0ed87a7f68",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

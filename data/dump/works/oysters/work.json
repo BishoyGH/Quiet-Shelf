@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T11:43:13.000Z",
   "position": 78,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 28,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "المحار",
       "note": null,
-      "bodyHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 43,
+      "sourceHash": "1937b564256728dedbc91d74fb4b417e7b465ef559cc7560deb9e2811ab1e991",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-ab7a-747e-8cc0-527327816513",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-ab7a-747e-8cc0-527327816513",
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "sourceHash": "1937b564256728dedbc91d74fb4b417e7b465ef559cc7560deb9e2811ab1e991",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-dc74-7656-b4ce-2c6ee16fd82f",
-      "chapter": 1,
-      "sourceId": "01a2939f-ab7a-747e-8cc0-527327816513",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:19.860Z"
-    },
-    {
-      "id": "01a29e4e-f280-73ea-b255-762d743955d5",
-      "chapter": 1,
-      "sourceId": "01a2939f-ab7a-747e-8cc0-527327816513",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:43.744Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ها ها»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "65d6d754577d9e17791c0b6c029d6b7200137682a3f2bf339961a77f7861bdd0",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

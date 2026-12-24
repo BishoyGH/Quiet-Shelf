@@ -57,6 +57,20 @@
       "when": 1798095438373,
       "tag": "0007_unknown_morg",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1798097596442,
+      "tag": "0008_legal_mystique",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1798097596709,
+      "tag": "0009_smart_beast",
+      "breakpoints": true
     }
   ]
 }

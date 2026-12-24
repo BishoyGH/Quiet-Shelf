@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T10:36:13.000Z",
   "position": 24,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 155,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,22 +31,67 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "مطارد الظلام",
       "note": null,
-      "bodyHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "draftSession": null
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "رسم توضيحي من مجلة «ويرد تيلز»: رجل منحنٍ فوق هيكل عظمي جالس إلى جانب جدار متهدم في غرفة قاتمة، وخلفه نقوش وتماثيل غامضة.",
-      "caption": "«كان قد جاء إلى الصرح المهجور بحثًا عن سبق صحفي.»",
-      "source": null
+      "sourceFrom": 5,
+      "sourceTo": 112,
+      "sourceHash": "3559aa1b6fbfd2e5ed975638142645ff027935eed1109eb623e4211652467162",
+      "marks": [
+        {
+          "after": 11,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 18,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 25,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 33,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 40,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 62,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 71,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 80,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 88,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 96,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 100,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 112,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -57,87 +105,8 @@
       "textHash": "3559aa1b6fbfd2e5ed975638142645ff027935eed1109eb623e4211652467162"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "ed85ebdcade53b14",
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "sourceHash": "3559aa1b6fbfd2e5ed975638142645ff027935eed1109eb623e4211652467162",
-      "matches": "1: 2:5 3:6+7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26 23:27 24:28 25:29 26:30 27:31 28:32 29:33 30:34 31:35 32:36 33:37 34:38 35:39 36:40 37:41 38:42 39:43 40:44 41:45 42:46+47+48+49+50+51+52+53 43:54+55+56+57+58+59+60+61+62 44:63 45:64 46:65 47:66 48:67 49:68 50:69 51:70 52:71 53:72 54:73 55:74 56:75 57:76 58:77 59:78 60:79 61:80 62:81 63:82 64:83 65:84 66:85 67:86 68:87 69:88 70:89 71:90 72:91 73:92 74:93 75:94 76:95 77:96 78:97 79:98 80:99 81:100 82:101 83:102 84:103+104+105+106+107+108+109+110+111+112 85: 86:",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "85:": "Not text: a break between scenes.",
-        "86:": "Not text: \"The End\"."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-78b8-7325-9a63-59f5c6add666",
-      "chapter": 1,
-      "sourceId": "ed85ebdcade53b14",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:18.104Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 83 matched Arabic paragraphs against 108 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «الأنوار ما زالت مطفأة، لا بد أن خمس دقائق مرّت الآن. كل شيء"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4e442967b79f10e88e0c3b99b6e4357e2f0076e333e6a75f4cd61f9707bf21c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -46,7 +46,6 @@ export type Context = {
   }[];
   bibleQuotes: { reference: string; text: string }[];
   allow: (check: string, value: string) => boolean; // accepted exceptions, with their reasons in the table
-  images: { file: string; alt: string }[]; // the work's image rows
   linkStatus: Map<string, 'ok' | 'dead' | 'unknown'>; // filled in before the checks run
 };
 

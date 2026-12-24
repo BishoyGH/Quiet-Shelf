@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T08:50:31.000Z",
   "position": 73,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 49,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "تفصيل صغير من الحياة",
       "note": null,
-      "bodyHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 84,
+      "sourceHash": "8368eee48939f81df77dd0d57ddff64d157924b3a50cf5be8efa844daa9bd2a7",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-a67f-73a2-8e2b-53ae14a7bf9b",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-a67f-73a2-8e2b-53ae14a7bf9b",
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "sourceHash": "8368eee48939f81df77dd0d57ddff64d157924b3a50cf5be8efa844daa9bd2a7",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13+14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54 49:55 50:56 51:57 52:58 53:59 54:60 55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70 65:71 66:72 67:73 68:74 69:75 70:76 71:77 72:78 73:79 74:80 75:81 76:82 77:83 78:84",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-5a56-778b-8a6a-e6ef52fd929b",
-      "chapter": 1,
-      "sourceId": "01a2939f-a67f-73a2-8e2b-53ae14a7bf9b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:46.550Z"
-    },
-    {
-      "id": "01a29e4c-e225-7172-9c55-4878bb4cbb26",
-      "chapter": 1,
-      "sourceId": "01a2939f-a67f-73a2-8e2b-53ae14a7bf9b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:28.485Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ها ها»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "95f5e91cee09cfcb96b7450095d8f1f301a79a26e0eca0e9d2e3d65cad9f2b6a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

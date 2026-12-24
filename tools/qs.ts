@@ -6,8 +6,10 @@ import { allow } from './commands/allow';
 import { approve } from './commands/approve';
 import { chapter } from './commands/chapter';
 import { check } from './commands/check';
+import { clear } from './commands/clear';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
+import { queue } from './commands/queue';
 import { auditStage, review, verify } from './commands/review';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
@@ -24,7 +26,12 @@ const USAGE = `Usage: bun run qs <command>
                                   --color [--author]... [--genre]... [--source --source-role --source-language
                                   --source-edition --source-rights --batch]
   chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
-                                  [--title --note --position --session]
+                                  [--title --note --position --session]; what is left out comes from the outline
+  chapter outline <slug> <n>      what was kept of a chapter whose text was removed
+  clear <slug>... --reason <text> remove the texts of these works and all records about them, keeping an outline of
+                                  each chapter; only on the owner's word
+  queue                           the works still to translate, in order, and where each stands
+  queue add|remove <slug>... | start|stop <slug>  add takes [--at N]; start marks a work as being translated
   glossary find <text> | add | set <id>  [--english --arabic --original-form --notes --work]
   source fetch|record|status|show <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
                                   record takes a text saved there by hand; show numbers the paragraphs [--from --to]
@@ -62,6 +69,8 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   align: alignCommand,
   allow,
   approve,
+  clear,
+  queue,
   review,
   verify,
   translate,

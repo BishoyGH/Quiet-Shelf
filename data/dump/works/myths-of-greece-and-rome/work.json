@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T17:35:57.000Z",
   "position": 54,
   "batch": "B25",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 194,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. أ. غيربر",
@@ -24,735 +27,2031 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الفصل الأول: بدء كل شيء",
       "note": null,
-      "bodyHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "draftSession": null
+      "sourceFrom": 136,
+      "sourceTo": 289,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 136,
+          "text": "### أساطير الخلق"
+        },
+        {
+          "after": 146,
+          "text": "### خاوس ونيكس"
+        },
+        {
+          "after": 148,
+          "text": "### إريبوس وإيثر وهيميرا"
+        },
+        {
+          "after": 150,
+          "text": "### خلق غايا وأورانوس"
+        },
+        {
+          "after": 157,
+          "text": "### أسطورة البيضة"
+        },
+        {
+          "after": 161,
+          "text": "### جبل أولمبوس ونهر أوقيانوس"
+        },
+        {
+          "after": 163,
+          "text": "### الهايبربوريون"
+        },
+        {
+          "after": 170,
+          "text": "### الإثيوبيون وجزر المباركين"
+        },
+        {
+          "after": 177,
+          "text": "### أورانوس وغايا"
+        },
+        {
+          "after": 179,
+          "text": "### التيتان والكيكلوب والمئويّو الأيدي"
+        },
+        {
+          "after": 182,
+          "text": "### ثورة التيتان"
+        },
+        {
+          "after": 185,
+          "text": "### كرونوس وريا"
+        },
+        {
+          "after": 189,
+          "text": "### مولد جوبيتر"
+        },
+        {
+          "after": 195,
+          "text": "### طفولة جوبيتر"
+        },
+        {
+          "after": 198,
+          "text": "### سيادة جوبيتر"
+        },
+        {
+          "after": 203,
+          "text": "### حرب العمالقة"
+        },
+        {
+          "after": 212,
+          "text": "### موت تيفويوس"
+        },
+        {
+          "after": 215,
+          "text": "### هزيمة إنسيلادوس"
+        },
+        {
+          "after": 219,
+          "text": "### جوبيتر يقسم مملكته"
+        },
+        {
+          "after": 225,
+          "text": "### قصة بروميثيوس"
+        },
+        {
+          "after": 239,
+          "text": "### قصة إبيميثيوس وباندورا"
+        },
+        {
+          "after": 267,
+          "text": "### العصور الأربعة"
+        },
+        {
+          "after": 274,
+          "text": "### الطوفان"
+        },
+        {
+          "after": 279,
+          "text": "### قصة ديوكاليون وبيرها"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 2,
       "position": 2,
       "title": "الفصل الثاني: جوبيتر",
       "note": null,
-      "bodyHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "draftSession": null
+      "sourceFrom": 293,
+      "sourceTo": 352,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### ألقاب جوبيتر"
+        },
+        {
+          "after": 302,
+          "text": "### خَدَم جوبيتر"
+        },
+        {
+          "after": 315,
+          "text": "### قصة فيليمون وبوكيس"
+        },
+        {
+          "after": 326,
+          "text": "### جوبيتر يخطف أوروبا"
+        },
+        {
+          "after": 333,
+          "text": "### البحث عن أوروبا"
+        },
+        {
+          "after": 339,
+          "text": "### تأسيس طيبة"
+        },
+        {
+          "after": 343,
+          "text": "### عبادة جوبيتر"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 3,
       "position": 3,
       "title": "الفصل الثالث: جونو",
       "note": null,
-      "bodyHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "draftSession": null
+      "sourceFrom": 355,
+      "sourceTo": 372,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### زواج جونو"
+        },
+        {
+          "after": 359,
+          "text": "### قصة كاليستو وأركاس"
+        },
+        {
+          "after": 361,
+          "text": "### خادمة جونو"
+        },
+        {
+          "after": 367,
+          "text": "### عبادة جونو"
+        },
+        {
+          "after": 369,
+          "text": "### قصة كليوبيس وبيتون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 4,
       "position": 4,
       "title": "الفصل الرابع: مينرفا",
       "note": null,
-      "bodyHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "draftSession": null
+      "sourceFrom": 375,
+      "sourceTo": 407,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### مولد مينرفا"
+        },
+        {
+          "after": 384,
+          "text": "### تسمية أثينا"
+        },
+        {
+          "after": 392,
+          "text": "### قصة أراخني"
+        },
+        {
+          "after": 402,
+          "text": "### عبادة مينرفا"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 5,
       "position": 5,
       "title": "الفصل الخامس: أبولو",
       "note": null,
-      "bodyHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "draftSession": null
+      "sourceFrom": 410,
+      "sourceTo": 605,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 415,
+          "text": "### قصة كورونيس"
+        },
+        {
+          "after": 427,
+          "text": "### أسكليبيوس"
+        },
+        {
+          "after": 432,
+          "text": "### أدميتوس وألكستيس"
+        },
+        {
+          "after": 440,
+          "text": "### أسوار طروادة"
+        },
+        {
+          "after": 442,
+          "text": "### أبولو يقتل بايثون"
+        },
+        {
+          "after": 447,
+          "text": "### أبولو وهياكينثوس"
+        },
+        {
+          "after": 451,
+          "text": "### أبولو وكيباريسوس"
+        },
+        {
+          "after": 453,
+          "text": "### أبولو ودافني"
+        },
+        {
+          "after": 464,
+          "text": "### كيفالوس وبروكريس"
+        },
+        {
+          "after": 477,
+          "text": "### كلايتي"
+        },
+        {
+          "after": 482,
+          "text": "### أبولو ومارسياس"
+        },
+        {
+          "after": 494,
+          "text": "### أبولو وبان"
+        },
+        {
+          "after": 503,
+          "text": "### أورفيوس ويوريديس"
+        },
+        {
+          "after": 534,
+          "text": "### قصة أمفيون"
+        },
+        {
+          "after": 539,
+          "text": "### أريون"
+        },
+        {
+          "after": 545,
+          "text": "### قصة فايثون"
+        },
+        {
+          "after": 569,
+          "text": "### الهيليادات"
+        },
+        {
+          "after": 576,
+          "text": "### الربّات التسع"
+        },
+        {
+          "after": 590,
+          "text": "### قصة أورورا وتيثونوس"
+        },
+        {
+          "after": 595,
+          "text": "### عبادة أبولو"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 6,
       "position": 6,
       "title": "الفصل السادس: ديانا",
       "note": null,
-      "bodyHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "draftSession": null
+      "sourceFrom": 608,
+      "sourceTo": 671,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 612,
+          "text": "### قصة نيوبي"
+        },
+        {
+          "after": 626,
+          "text": "### انشغالات ديانا"
+        },
+        {
+          "after": 630,
+          "text": "### قصة إندميون"
+        },
+        {
+          "after": 643,
+          "text": "### قصة أوريون"
+        },
+        {
+          "after": 656,
+          "text": "### قصة أكتايون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 7,
       "position": 7,
       "title": "الفصل السابع: فينوس",
       "note": null,
-      "bodyHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "draftSession": null
+      "sourceFrom": 674,
+      "sourceTo": 844,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### مولد فينوس"
+        },
+        {
+          "after": 690,
+          "text": "### فينوس وفولكان"
+        },
+        {
+          "after": 693,
+          "text": "### قصة ألكتريون"
+        },
+        {
+          "after": 700,
+          "text": "### أبناء فينوس"
+        },
+        {
+          "after": 703,
+          "text": "### فينوس وأدونيس"
+        },
+        {
+          "after": 721,
+          "text": "### فينوس وأنخيسيس"
+        },
+        {
+          "after": 723,
+          "text": "### قصة هيرو وليندر"
+        },
+        {
+          "after": 759,
+          "text": "### بيراموس وثيسبي"
+        },
+        {
+          "after": 768,
+          "text": "### إيكو ونرجس"
+        },
+        {
+          "after": 786,
+          "text": "### بجماليون وجالاتيا"
+        },
+        {
+          "after": 792,
+          "text": "### كيوبيد وبسيشي"
+        },
+        {
+          "after": 821,
+          "text": "### بسيشي المهجورة"
+        },
+        {
+          "after": 828,
+          "text": "### رحلة بسيشي إلى هاديس"
+        },
+        {
+          "after": 836,
+          "text": "### شعر برنيس"
+        },
+        {
+          "after": 838,
+          "text": "### عبادة فينوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 8,
       "position": 8,
       "title": "الفصل الثامن: ميركوري",
       "note": null,
-      "bodyHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "draftSession": null
+      "sourceFrom": 847,
+      "sourceTo": 891,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### مولد ميركوري"
+        },
+        {
+          "after": 853,
+          "text": "### سرقة ميركوري"
+        },
+        {
+          "after": 858,
+          "text": "### عصا ميركوري وقبعته وحذاؤه"
+        },
+        {
+          "after": 866,
+          "text": "### قصة إيو"
+        },
+        {
+          "after": 875,
+          "text": "### مراقبة أرغوس"
+        },
+        {
+          "after": 886,
+          "text": "### وظائف ميركوري وعبادته"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 9,
       "position": 9,
       "title": "الفصل التاسع: مارس",
       "note": null,
-      "bodyHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "draftSession": null
+      "sourceFrom": 894,
+      "sourceTo": 931,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### طبع مارس"
+        },
+        {
+          "after": 899,
+          "text": "### خدم مارس"
+        },
+        {
+          "after": 904,
+          "text": "### قصة أوتوس وإفيالتس"
+        },
+        {
+          "after": 908,
+          "text": "### الأريوباغوس"
+        },
+        {
+          "after": 911,
+          "text": "### أبناء مارس"
+        },
+        {
+          "after": 913,
+          "text": "### رومولوس وريموس"
+        },
+        {
+          "after": 921,
+          "text": "### كويرينوس"
+        },
+        {
+          "after": 924,
+          "text": "### الأنسيل"
+        },
+        {
+          "after": 928,
+          "text": "### عبادة مارس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 10,
       "position": 10,
       "title": "الفصل العاشر: فولكان",
       "note": null,
-      "bodyHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "draftSession": null
+      "sourceFrom": 935,
+      "sourceTo": 964,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### سقوط فولكان"
+        },
+        {
+          "after": 940,
+          "text": "### كير فولكان"
+        },
+        {
+          "after": 945,
+          "text": "### العرش الذهبي"
+        },
+        {
+          "after": 955,
+          "text": "### غراميات فولكان"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 11,
       "position": 11,
       "title": "الفصل الحادي عشر: نبتون",
       "note": null,
-      "bodyHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "draftSession": null
+      "sourceFrom": 967,
+      "sourceTo": 1026,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 972,
+          "text": "### نفي نبتون"
+        },
+        {
+          "after": 979,
+          "text": "### قصة هيسيوني"
+        },
+        {
+          "after": 984,
+          "text": "### منازعات نبتون"
+        },
+        {
+          "after": 986,
+          "text": "### قوة نبتون"
+        },
+        {
+          "after": 992,
+          "text": "### زوجات نبتون"
+        },
+        {
+          "after": 997,
+          "text": "### أمفيتريت"
+        },
+        {
+          "after": 1003,
+          "text": "### قصة إيداس ومارببيسا"
+        },
+        {
+          "after": 1008,
+          "text": "### خدم نبتون"
+        },
+        {
+          "after": 1014,
+          "text": "### بروتيوس"
+        },
+        {
+          "after": 1021,
+          "text": "### عبادة نبتون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 12,
       "position": 12,
       "title": "الفصل الثاني عشر: بلوتو",
       "note": null,
-      "bodyHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "draftSession": null
+      "sourceFrom": 1029,
+      "sourceTo": 1107,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1029,
+          "text": "[^1]: إلى جانب هذا بلوتو، إله العالم السفلي، عبد اليونان أيضًا بلوتوس، ابن سيريس وياسون، الذي لم يكن معروفًا إلا إلهًا للثروة. وقد هُجر في طفولته، فرعته باكس، إلهة السلام، التي كثيرًا ما تُصوَّر وهي تحمله في حجرها. ولما أصرّ بلوتوس على أن يمنح نعمه للفانين الصالحين النبلاء وحدهم، سلبه جوبيتر بصره سريعًا. ومنذ ذلك الحين توزَّع هبات الإله الأعمى بلا تمييز."
+        },
+        {
+          "after": 1031,
+          "text": "### عبادة بلوتو"
+        },
+        {
+          "after": 1033,
+          "text": "### هاديس"
+        },
+        {
+          "after": 1043,
+          "text": "### أنهار هاديس"
+        },
+        {
+          "after": 1052,
+          "text": "### القضاة"
+        },
+        {
+          "after": 1056,
+          "text": "### الإرينيّات"
+        },
+        {
+          "after": 1061,
+          "text": "### الأقدار"
+        },
+        {
+          "after": 1066,
+          "text": "### تارتاروس"
+        },
+        {
+          "after": 1070,
+          "text": "### الدانائيات"
+        },
+        {
+          "after": 1077,
+          "text": "### تانتالوس"
+        },
+        {
+          "after": 1084,
+          "text": "### سيزيف"
+        },
+        {
+          "after": 1088,
+          "text": "### سلمونيوس"
+        },
+        {
+          "after": 1095,
+          "text": "### تيتيوس"
+        },
+        {
+          "after": 1099,
+          "text": "### إكسيون"
+        },
+        {
+          "after": 1104,
+          "text": "### الحقول الإليزية"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 13,
       "position": 13,
       "title": "الفصل الثالث عشر: باخوس",
       "note": null,
-      "bodyHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "draftSession": null
+      "sourceFrom": 1110,
+      "sourceTo": 1185,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1112,
+          "text": "### قصة سيميلي"
+        },
+        {
+          "after": 1127,
+          "text": "### مولد باخوس"
+        },
+        {
+          "after": 1133,
+          "text": "### خدم باخوس"
+        },
+        {
+          "after": 1142,
+          "text": "### باخوس والقراصنة"
+        },
+        {
+          "after": 1149,
+          "text": "### لعنة الذهب"
+        },
+        {
+          "after": 1164,
+          "text": "### ناكسوس"
+        },
+        {
+          "after": 1168,
+          "text": "### باخوس وأريادني"
+        },
+        {
+          "after": 1175,
+          "text": "### قصة بنثيوس"
+        },
+        {
+          "after": 1179,
+          "text": "### عبادة باخوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 14,
       "position": 14,
       "title": "الفصل الرابع عشر: سيريس وبروسربينا",
       "note": null,
-      "bodyHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "draftSession": null
+      "sourceFrom": 1188,
+      "sourceTo": 1272,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### سيريس وبروسربينا"
+        },
+        {
+          "after": 1192,
+          "text": "### بلوتو يخطف بروسربينا"
+        },
+        {
+          "after": 1207,
+          "text": "### بحث سيريس"
+        },
+        {
+          "after": 1215,
+          "text": "### سيريس وتريبتوليموس"
+        },
+        {
+          "after": 1225,
+          "text": "### أريثوسا وألفيوس"
+        },
+        {
+          "after": 1242,
+          "text": "### حداد سيريس"
+        },
+        {
+          "after": 1250,
+          "text": "### بذور الرمان"
+        },
+        {
+          "after": 1256,
+          "text": "### عودة بروسربينا"
+        },
+        {
+          "after": 1259,
+          "text": "### عبادة سيريس"
+        },
+        {
+          "after": 1266,
+          "text": "### قصة إريسيخثون"
+        },
+        {
+          "after": 1270,
+          "text": "### سيريس وستيليو"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 15,
       "position": 15,
       "title": "الفصل الخامس عشر: فستا",
       "note": null,
-      "bodyHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "draftSession": null
+      "sourceFrom": 1275,
+      "sourceTo": 1304,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### عبادة فستا"
+        },
+        {
+          "after": 1281,
+          "text": "### العذارى الفستاليات"
+        },
+        {
+          "after": 1291,
+          "text": "### الاحتفالات"
+        },
+        {
+          "after": 1298,
+          "text": "### اللاريس والمانيس والبيناتيس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 16,
       "position": 16,
       "title": "الفصل السادس عشر: يانوس",
       "note": null,
-      "bodyHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "draftSession": null
+      "sourceFrom": 1307,
+      "sourceTo": 1323,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1310,
+          "text": "### وجها يانوس"
+        },
+        {
+          "after": 1317,
+          "text": "### عبادة يانوس"
+        },
+        {
+          "after": 1321,
+          "text": "### التقسيمات القديمة للزمن"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 17,
       "position": 17,
       "title": "الفصل السابع عشر: سومنوس ومورس",
       "note": null,
-      "bodyHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "draftSession": null
+      "sourceFrom": 1325,
+      "sourceTo": 1349,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### كهف النوم"
+        },
+        {
+          "after": 1327,
+          "text": "### سومنوس ومورفيوس"
+        },
+        {
+          "after": 1332,
+          "text": "### الأحلام والكوابيس"
+        },
+        {
+          "after": 1338,
+          "text": "### قصة كيكس وهالكيوني"
+        },
+        {
+          "after": 1343,
+          "text": "### مورس"
+        },
+        {
+          "after": 1347,
+          "text": "### مورفيوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 18,
       "position": 18,
       "title": "الفصل الثامن عشر: أيولوس",
       "note": null,
-      "bodyHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "draftSession": null
+      "sourceFrom": 1352,
+      "sourceTo": 1366,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1353,
+          "text": "### أبناء أيولوس"
+        },
+        {
+          "after": 1362,
+          "text": "### معبد أيولوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 19,
       "position": 19,
       "title": "الفصل التاسع عشر: هرقل",
       "note": null,
-      "bodyHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "draftSession": null
+      "sourceFrom": 1369,
+      "sourceTo": 1503,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1371,
+          "text": "### جونو تضطهد هرقل"
+        },
+        {
+          "after": 1379,
+          "text": "### اختيار هرقل"
+        },
+        {
+          "after": 1386,
+          "text": "### جنون هرقل"
+        },
+        {
+          "after": 1389,
+          "text": "### هرقل في العبودية"
+        },
+        {
+          "after": 1391,
+          "text": "### الأسد النيمي"
+        },
+        {
+          "after": 1395,
+          "text": "### هيدرا لِرنا"
+        },
+        {
+          "after": 1397,
+          "text": "### أيل كيرينيا"
+        },
+        {
+          "after": 1399,
+          "text": "### خنزير إريمانثوس"
+        },
+        {
+          "after": 1401,
+          "text": "### إسطبلات أوجياس"
+        },
+        {
+          "after": 1408,
+          "text": "### الثور الكريتي"
+        },
+        {
+          "after": 1411,
+          "text": "### خيول ديوميديس"
+        },
+        {
+          "after": 1413,
+          "text": "### حزام هيبوليتي"
+        },
+        {
+          "after": 1421,
+          "text": "### الطيور الستيمفالية"
+        },
+        {
+          "after": 1425,
+          "text": "### ماشية غيريونيس"
+        },
+        {
+          "after": 1427,
+          "text": "### التفاح الهسبيري"
+        },
+        {
+          "after": 1431,
+          "text": "### الأقزام"
+        },
+        {
+          "after": 1438,
+          "text": "### أطلس"
+        },
+        {
+          "after": 1449,
+          "text": "### الألعاب الأولمبية"
+        },
+        {
+          "after": 1453,
+          "text": "### هرقل وأومفالي"
+        },
+        {
+          "after": 1460,
+          "text": "### هرقل وديانيرا"
+        },
+        {
+          "after": 1471,
+          "text": "### قصة نيسوس"
+        },
+        {
+          "after": 1477,
+          "text": "### رداء نيسوس"
+        },
+        {
+          "after": 1482,
+          "text": "### غيرة ديانيرا"
+        },
+        {
+          "after": 1487,
+          "text": "### موت هرقل"
+        },
+        {
+          "after": 1498,
+          "text": "### عبادة هرقل"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 20,
       "position": 20,
       "title": "الفصل العشرون: بيرسيوس",
       "note": null,
-      "bodyHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "draftSession": null
+      "sourceFrom": 1506,
+      "sourceTo": 1563,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### أكريسيوس ودانائي"
+        },
+        {
+          "after": 1509,
+          "text": "### مطر الذهب"
+        },
+        {
+          "after": 1514,
+          "text": "### مولد بيرسيوس"
+        },
+        {
+          "after": 1519,
+          "text": "### دانائي في سيريفوس"
+        },
+        {
+          "after": 1522,
+          "text": "### الغورغونات"
+        },
+        {
+          "after": 1527,
+          "text": "### مسعى بيرسيوس"
+        },
+        {
+          "after": 1531,
+          "text": "### الغراسيات"
+        },
+        {
+          "after": 1534,
+          "text": "### موت ميدوسا"
+        },
+        {
+          "after": 1537,
+          "text": "### مولد الأفاعي"
+        },
+        {
+          "after": 1545,
+          "text": "### أطلس يتحجر"
+        },
+        {
+          "after": 1549,
+          "text": "### قصة أندروميدا"
+        },
+        {
+          "after": 1557,
+          "text": "### فينيوس يتحجر"
+        },
+        {
+          "after": 1560,
+          "text": "### العودة إلى أرغوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 21,
       "position": 21,
       "title": "الفصل الحادي والعشرون: ثيسيوس",
       "note": null,
-      "bodyHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "draftSession": null
+      "sourceFrom": 1566,
+      "sourceTo": 1635,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1568,
+          "text": "### بيريفيتيس"
+        },
+        {
+          "after": 1570,
+          "text": "### سينيس"
+        },
+        {
+          "after": 1573,
+          "text": "### سكيرون"
+        },
+        {
+          "after": 1576,
+          "text": "### كركيون وبروكروستيس"
+        },
+        {
+          "after": 1581,
+          "text": "### جرعة ميديا"
+        },
+        {
+          "after": 1584,
+          "text": "### جزية الميناطور"
+        },
+        {
+          "after": 1588,
+          "text": "### ديدالوس وإيكاروس"
+        },
+        {
+          "after": 1601,
+          "text": "### تالوس"
+        },
+        {
+          "after": 1603,
+          "text": "### خيط أريادني"
+        },
+        {
+          "after": 1607,
+          "text": "### ثيسيوس والميناطور"
+        },
+        {
+          "after": 1612,
+          "text": "### هروب ثيسيوس"
+        },
+        {
+          "after": 1614,
+          "text": "### أريادني المهجورة"
+        },
+        {
+          "after": 1616,
+          "text": "### عقاب ثيسيوس"
+        },
+        {
+          "after": 1621,
+          "text": "### حكم ثيسيوس وزواجه"
+        },
+        {
+          "after": 1624,
+          "text": "### السناطرة واللابيثيون"
+        },
+        {
+          "after": 1626,
+          "text": "### ثيسيوس في هاديس"
+        },
+        {
+          "after": 1631,
+          "text": "### فايدرا وهيبوليتوس"
+        },
+        {
+          "after": 1633,
+          "text": "### موت ثيسيوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 22,
       "position": 22,
       "title": "الفصل الثاني والعشرون: ياسون",
       "note": null,
-      "bodyHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "draftSession": null
+      "sourceFrom": 1638,
+      "sourceTo": 1705,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1640,
+          "text": "### قَسَم ياسون"
+        },
+        {
+          "after": 1646,
+          "text": "### الصندل الواحد"
+        },
+        {
+          "after": 1648,
+          "text": "### فريكسوس وهيلي"
+        },
+        {
+          "after": 1654,
+          "text": "### الصوف الذهبي"
+        },
+        {
+          "after": 1658,
+          "text": "### البلوطة الناطقة"
+        },
+        {
+          "after": 1660,
+          "text": "### أرغو وطاقمها"
+        },
+        {
+          "after": 1664,
+          "text": "### قصة هيلاس"
+        },
+        {
+          "after": 1666,
+          "text": "### فينيوس والهاربيات"
+        },
+        {
+          "after": 1669,
+          "text": "### السيمبليغادات"
+        },
+        {
+          "after": 1671,
+          "text": "### الوصول إلى كولخيس"
+        },
+        {
+          "after": 1673,
+          "text": "### عون ميديا"
+        },
+        {
+          "after": 1680,
+          "text": "### أسر الصوف"
+        },
+        {
+          "after": 1691,
+          "text": "### موت أبسيرتوس"
+        },
+        {
+          "after": 1693,
+          "text": "### خلع بيلياس"
+        },
+        {
+          "after": 1699,
+          "text": "### الوصفة السحرية"
+        },
+        {
+          "after": 1702,
+          "text": "### موت ياسون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 23,
       "position": 23,
       "title": "الفصل الثالث والعشرون: صيد كاليدون",
       "note": null,
-      "bodyHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "draftSession": null
+      "sourceFrom": 1708,
+      "sourceTo": 1735,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### مولد ميلياغر"
+        },
+        {
+          "after": 1710,
+          "text": "### الصيادون"
+        },
+        {
+          "after": 1713,
+          "text": "### ميلياغر يقتل خاليه"
+        },
+        {
+          "after": 1716,
+          "text": "### سباق أتالانتا"
+        },
+        {
+          "after": 1718,
+          "text": "### التفاح الذهبي"
+        },
+        {
+          "after": 1723,
+          "text": "### كاستور وبولوكس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 24,
       "position": 24,
       "title": "الفصل الرابع والعشرون: أوديب",
       "note": null,
-      "bodyHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "draftSession": null
+      "sourceFrom": 1738,
+      "sourceTo": 1810,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1745,
+          "text": "### أوديب يستشير الوحي"
+        },
+        {
+          "after": 1750,
+          "text": "### أوديب يغادر كورنثة"
+        },
+        {
+          "after": 1755,
+          "text": "### موت لايوس"
+        },
+        {
+          "after": 1762,
+          "text": "### أبو الهول"
+        },
+        {
+          "after": 1765,
+          "text": "### اللغز"
+        },
+        {
+          "after": 1771,
+          "text": "### أوديب يتزوج أمه"
+        },
+        {
+          "after": 1773,
+          "text": "### الطاعون"
+        },
+        {
+          "after": 1779,
+          "text": "### موت جوكاستا"
+        },
+        {
+          "after": 1784,
+          "text": "### موت أوديب"
+        },
+        {
+          "after": 1787,
+          "text": "### إتيوكليس وبولينيكيس"
+        },
+        {
+          "after": 1791,
+          "text": "### القادة السبعة أمام طيبة"
+        },
+        {
+          "after": 1799,
+          "text": "### وفاء أنتيغون"
+        },
+        {
+          "after": 1803,
+          "text": "### أنتيغون وهايمون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 25,
       "position": 25,
       "title": "الفصل الخامس والعشرون: بيليروفون",
       "note": null,
-      "bodyHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "draftSession": null
+      "sourceFrom": 1813,
+      "sourceTo": 1843,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1813,
+          "text": "### غدر أنتيا"
+        },
+        {
+          "after": 1817,
+          "text": "### الخيمايرا"
+        },
+        {
+          "after": 1823,
+          "text": "### نصيحة مينرفا"
+        },
+        {
+          "after": 1827,
+          "text": "### بيغاسوس يُلجَم"
+        },
+        {
+          "after": 1830,
+          "text": "### مقتل الخيمايرا"
+        },
+        {
+          "after": 1836,
+          "text": "### سقوط بيليروفون"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 26,
       "position": 26,
       "title": "الفصل السادس والعشرون: الآلهة الصغرى",
       "note": null,
-      "bodyHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "draftSession": null
+      "sourceFrom": 1846,
+      "sourceTo": 1902,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": null,
+          "text": "### النايادات والأوريادات"
+        },
+        {
+          "after": 1850,
+          "text": "### النابايات والدرياديات"
+        },
+        {
+          "after": 1855,
+          "text": "### قصة دريوبي"
+        },
+        {
+          "after": 1873,
+          "text": "### الساتيرات وبان"
+        },
+        {
+          "after": 1878,
+          "text": "### قصة سيرينكس"
+        },
+        {
+          "after": 1884,
+          "text": "### آلهة الغابات"
+        },
+        {
+          "after": 1886,
+          "text": "### فلورا وزفيروس"
+        },
+        {
+          "after": 1891,
+          "text": "### فرتومنوس وبومونا"
+        },
+        {
+          "after": 1894,
+          "text": "### آلهة البحر"
+        },
+        {
+          "after": 1896,
+          "text": "### قصة غلاوكوس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 27,
       "position": 27,
       "title": "الفصل السابع والعشرون: حرب طروادة",
       "note": null,
-      "bodyHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "draftSession": null
+      "sourceFrom": 1905,
+      "sourceTo": 2122,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 1907,
+          "text": "### جوبيتر وثيتيس"
+        },
+        {
+          "after": 1917,
+          "text": "### تفاحة الشقاق"
+        },
+        {
+          "after": 1922,
+          "text": "### باريس وأوينوني"
+        },
+        {
+          "after": 1926,
+          "text": "### حكم باريس"
+        },
+        {
+          "after": 1941,
+          "text": "### عودة باريس إلى طروادة"
+        },
+        {
+          "after": 1944,
+          "text": "### باريس يبحر إلى اليونان"
+        },
+        {
+          "after": 1948,
+          "text": "### خطّاب هيلين"
+        },
+        {
+          "after": 1954,
+          "text": "### اختطاف هيلين"
+        },
+        {
+          "after": 1958,
+          "text": "### الاستعداد للحرب"
+        },
+        {
+          "after": 1960,
+          "text": "### يوليسيس يتظاهر بالجنون"
+        },
+        {
+          "after": 1962,
+          "text": "### أغاممنون يُنصَّب قائدًا"
+        },
+        {
+          "after": 1966,
+          "text": "### صبا أخيل"
+        },
+        {
+          "after": 1974,
+          "text": "### يوليسيس يكتشف أخيل"
+        },
+        {
+          "after": 1979,
+          "text": "### تضحية إيفيجينيا"
+        },
+        {
+          "after": 1985,
+          "text": "### الوصول إلى طروادة"
+        },
+        {
+          "after": 1989,
+          "text": "### بروتيسيلاوس ولاوداميا"
+        },
+        {
+          "after": 1998,
+          "text": "### خريسيس وبريسيس"
+        },
+        {
+          "after": 2010,
+          "text": "### غضب أخيل"
+        },
+        {
+          "after": 2015,
+          "text": "### أغاممنون يُضلَّل"
+        },
+        {
+          "after": 2019,
+          "text": "### مينيلاوس وباريس يتقاتلان"
+        },
+        {
+          "after": 2022,
+          "text": "### هكتور وأندروماخي"
+        },
+        {
+          "after": 2033,
+          "text": "### صدّ اليونانيين"
+        },
+        {
+          "after": 2039,
+          "text": "### باتروكلوس يرتدي درع أخيل"
+        },
+        {
+          "after": 2044,
+          "text": "### موت باتروكلوس"
+        },
+        {
+          "after": 2049,
+          "text": "### حزن أخيل"
+        },
+        {
+          "after": 2056,
+          "text": "### درع أخيل"
+        },
+        {
+          "after": 2063,
+          "text": "### موت هكتور"
+        },
+        {
+          "after": 2067,
+          "text": "### قضاء الآلهة"
+        },
+        {
+          "after": 2071,
+          "text": "### إعادة جثمان هكتور"
+        },
+        {
+          "after": 2074,
+          "text": "### موت بنثيسيليا"
+        },
+        {
+          "after": 2077,
+          "text": "### موت أخيل"
+        },
+        {
+          "after": 2082,
+          "text": "### سهام فيلوكتيتيس"
+        },
+        {
+          "after": 2088,
+          "text": "### موت باريس وأوينوني"
+        },
+        {
+          "after": 2092,
+          "text": "### البالاديوم"
+        },
+        {
+          "after": 2094,
+          "text": "### الحصان الخشبي"
+        },
+        {
+          "after": 2102,
+          "text": "### موت لاوكون"
+        },
+        {
+          "after": 2108,
+          "text": "### سقوط طروادة"
+        },
+        {
+          "after": 2113,
+          "text": "### عودة اليونانيين"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 28,
       "position": 28,
       "title": "الفصل الثامن والعشرون: مغامرات يوليسيس",
       "note": null,
-      "bodyHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "draftSession": null
+      "sourceFrom": 2125,
+      "sourceTo": 2264,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 2125,
+          "text": "### حصار إسماروس"
+        },
+        {
+          "after": 2131,
+          "text": "### آكلو اللوتس"
+        },
+        {
+          "after": 2144,
+          "text": "### بوليفيموس وجالاتيا"
+        },
+        {
+          "after": 2151,
+          "text": "### كهف بوليفيموس"
+        },
+        {
+          "after": 2158,
+          "text": "### يوليسيس يفقأ عين بوليفيموس"
+        },
+        {
+          "after": 2163,
+          "text": "### فرار يوليسيس"
+        },
+        {
+          "after": 2174,
+          "text": "### هدية أيولوس"
+        },
+        {
+          "after": 2181,
+          "text": "### اللايستريغونيون"
+        },
+        {
+          "after": 2184,
+          "text": "### كيركي الساحرة"
+        },
+        {
+          "after": 2191,
+          "text": "### يوليسيس وكيركي"
+        },
+        {
+          "after": 2197,
+          "text": "### يوليسيس يزور كيميريا"
+        },
+        {
+          "after": 2204,
+          "text": "### السيرينات"
+        },
+        {
+          "after": 2208,
+          "text": "### خاريبديس وسكيلا"
+        },
+        {
+          "after": 2218,
+          "text": "### ماشية الشمس"
+        },
+        {
+          "after": 2227,
+          "text": "### يوليسيس وكاليبسو"
+        },
+        {
+          "after": 2230,
+          "text": "### ناوسيكا ويوليسيس"
+        },
+        {
+          "after": 2233,
+          "text": "### السفينة المتحجرة"
+        },
+        {
+          "after": 2238,
+          "text": "### عودة يوليسيس إلى إيثاكا"
+        },
+        {
+          "after": 2245,
+          "text": "### نسيج بنيلوبي"
+        },
+        {
+          "after": 2250,
+          "text": "### قوس يوليسيس"
+        },
+        {
+          "after": 2254,
+          "text": "### موت الخطّاب"
+        },
+        {
+          "after": 2260,
+          "text": "### رحلة يوليسيس الأخيرة"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 29,
       "position": 29,
       "title": "الفصل التاسع والعشرون: مغامرات أينياس",
       "note": null,
-      "bodyHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "draftSession": null
+      "sourceFrom": 2267,
+      "sourceTo": 2387,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 2270,
+          "text": "### أينياس يذهب لإنقاذ بريام"
+        },
+        {
+          "after": 2277,
+          "text": "### فينوس تظهر لأينياس"
+        },
+        {
+          "after": 2280,
+          "text": "### فرار أنخيسيس"
+        },
+        {
+          "after": 2284,
+          "text": "### شبح كرويسا"
+        },
+        {
+          "after": 2288,
+          "text": "### الوصول إلى تراقيا"
+        },
+        {
+          "after": 2291,
+          "text": "### ديلوس وكريت"
+        },
+        {
+          "after": 2296,
+          "text": "### رؤيا أينياس"
+        },
+        {
+          "after": 2300,
+          "text": "### سيلينو، الهاربية"
+        },
+        {
+          "after": 2302,
+          "text": "### إنقاذ أخيمينيدس"
+        },
+        {
+          "after": 2309,
+          "text": "### العاصفة"
+        },
+        {
+          "after": 2314,
+          "text": "### الوصول إلى ليبيا"
+        },
+        {
+          "after": 2317,
+          "text": "### أينياس وديدو"
+        },
+        {
+          "after": 2327,
+          "text": "### موت ديدو"
+        },
+        {
+          "after": 2332,
+          "text": "### ألعاب الجنازة"
+        },
+        {
+          "after": 2336,
+          "text": "### ظهور أنخيسيس"
+        },
+        {
+          "after": 2341,
+          "text": "### عرّافة كوماي"
+        },
+        {
+          "after": 2351,
+          "text": "### الوصول إلى لاتيوم"
+        },
+        {
+          "after": 2355,
+          "text": "### الحرب مع اللاتين"
+        },
+        {
+          "after": 2359,
+          "text": "### قصة كاميلا"
+        },
+        {
+          "after": 2362,
+          "text": "### نيسوس ويوريالوس"
+        },
+        {
+          "after": 2366,
+          "text": "### السلاح"
+        },
+        {
+          "after": 2369,
+          "text": "### وصول أينياس"
+        },
+        {
+          "after": 2371,
+          "text": "### غدر جونو"
+        },
+        {
+          "after": 2373,
+          "text": "### بسالة أينياس"
+        },
+        {
+          "after": 2377,
+          "text": "### جرح أينياس"
+        },
+        {
+          "after": 2380,
+          "text": "### موت تورنوس"
+        },
+        {
+          "after": 2384,
+          "text": "### ذرية أينياس"
+        }
+      ],
+      "skips": []
     },
     {
       "number": 30,
       "position": 30,
       "title": "الفصل الثلاثون: تحليل الأساطير",
       "note": null,
-      "bodyHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "draftSession": null
-    }
-  ],
-  "edits": [
-    {
-      "id": "01a29d68-8b30-76c2-bd94-ba838e332978",
-      "chapter": 28,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29e0b-3cb9-77b7-9052-67ee6965bc8e",
-      "chapter": 7,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0b-3d5a-705a-897a-a6296c2810a7",
-      "chapter": 9,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0b-3e09-7540-8811-35f7256a39ea",
-      "chapter": 15,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0b-3e90-753e-b7be-9859f27bcd7d",
-      "chapter": 22,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0b-3f1a-77a6-a429-8a30deb11500",
-      "chapter": 5,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0b-3fa5-77d6-9cf0-2c558f98abe8",
-      "chapter": 28,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e0d-2418-74f4-bfe8-3a6fcf7c64d5",
-      "chapter": 22,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e4b-dbf5-7439-93bc-a75e8c32773a",
-      "chapter": 7,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e59-51b1-7292-abff-eefcc8fe1321",
-      "chapter": 4,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e59-5335-734e-bbae-7644fc1461ed",
-      "chapter": 6,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e59-54bc-7067-8a97-8e9ab4d5c3a5",
-      "chapter": 27,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e59-566c-75b4-9e77-2ee77655039c",
-      "chapter": 30,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "إيروس (كيوبيد)",
-      "caption": "إيروس (كيوبيد) — مارتن",
-      "source": null
-    },
-    {
-      "file": "illus-02.webp",
-      "alt": "نافورة سيبيل (ريا)",
-      "caption": "نافورة سيبيل (ريا) — مدريد",
-      "source": null
-    },
-    {
-      "file": "illus-03.webp",
-      "alt": "مينرفا وبروميثيوس",
-      "caption": "مينرفا وبروميثيوس — ثورفالدسن (كوبنهاغن)",
-      "source": null
-    },
-    {
-      "file": "illus-04.webp",
-      "alt": "باندورا",
-      "caption": "باندورا — سيشل",
-      "source": null
-    },
-    {
-      "file": "illus-05.webp",
-      "alt": "الأمل",
-      "caption": "الأمل — ثورفالدسن",
-      "source": null
-    },
-    {
-      "file": "illus-06.webp",
-      "alt": "جوبيتر الأولمبي",
-      "caption": "جوبيتر الأولمبي — فلاكسمان",
-      "source": null
-    },
-    {
-      "file": "illus-07.webp",
-      "alt": "غانيميد والنسر",
-      "caption": "غانيميد والنسر — (المتحف الوطني، نابولي)",
-      "source": null
-    },
-    {
-      "file": "illus-08.webp",
-      "alt": "اختطاف أوروبا",
-      "caption": "اختطاف أوروبا — ألباني (قصر أوفيتسي، فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-09.webp",
-      "alt": "يونو",
-      "caption": "يونو — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-10.webp",
-      "alt": "إيريس",
-      "caption": "إيريس — تيتو كونتي",
-      "source": null
-    },
-    {
-      "file": "illus-11.webp",
-      "alt": "مينرفا",
-      "caption": "مينرفا — (المتحف الوطني، نابولي)",
-      "source": null
-    },
-    {
-      "file": "illus-12.webp",
-      "alt": "أبولو بلفيدير",
-      "caption": "أبولو بلفيدير — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-13.webp",
-      "alt": "أبولو ودافني",
-      "caption": "أبولو ودافني — برنيني (فيلا بورغيزي، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-14.webp",
-      "alt": "أورفيوس ويوريديس",
-      "caption": "أورفيوس ويوريديس — بايشلاغ",
-      "source": null
-    },
-    {
-      "file": "illus-15.webp",
-      "alt": "ثور فارنيزي",
-      "caption": "ثور فارنيزي — (المتحف الوطني، نابولي)",
-      "source": null
-    },
-    {
-      "file": "illus-16.webp",
-      "alt": "الفجر (أورورا)",
-      "caption": "الفجر (أورورا) — غيدو ريني (قصر روسبيليوزي، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-17.webp",
-      "alt": "أبولو وربّات الفنون",
-      "caption": "أبولو وربّات الفنون — منغس",
-      "source": null
-    },
-    {
-      "file": "illus-18.webp",
-      "alt": "ديانا فرساي",
-      "caption": "ديانا فرساي — (اللوفر، باريس)",
-      "source": null
-    },
-    {
-      "file": "illus-19.webp",
-      "alt": "نيوبي",
-      "caption": "نيوبي — (قصر أوفيتسي، فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-20.webp",
-      "alt": "فينوس دي ميلو",
-      "caption": "فينوس دي ميلو — (اللوفر، باريس)",
-      "source": null
-    },
-    {
-      "file": "illus-21.webp",
-      "alt": "الساعة الرابعة من الليل",
-      "caption": "الساعة الرابعة من الليل — رافائيل",
-      "source": null
-    },
-    {
-      "file": "illus-22.webp",
-      "alt": "الحب النائم",
-      "caption": "الحب النائم — بيرو",
-      "source": null
-    },
-    {
-      "file": "illus-23.webp",
-      "alt": "هيرو وليندر",
-      "caption": "هيرو وليندر — بودنهاوزن",
-      "source": null
-    },
-    {
-      "file": "illus-24.webp",
-      "alt": "كيوبيد يوقظ سايكي",
-      "caption": "كيوبيد يوقظ سايكي — توما",
-      "source": null
-    },
-    {
-      "file": "illus-25.webp",
-      "alt": "خارون وسايكي",
-      "caption": "خارون وسايكي — نايده",
-      "source": null
-    },
-    {
-      "file": "illus-26.webp",
-      "alt": "ميركوري الطائر",
-      "caption": "ميركوري الطائر — بولونيا (المتحف الوطني، فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-27.webp",
-      "alt": "فينوس دي ميلو ومارس",
-      "caption": "فينوس دي ميلو ومارس",
-      "source": null
-    },
-    {
-      "file": "illus-28.webp",
-      "alt": "مِصهر فولكان",
-      "caption": "مِصهر فولكان — فيلاسكيث (المتحف، مدريد)",
-      "source": null
-    },
-    {
-      "file": "illus-29.webp",
-      "alt": "نافورة نبتون",
-      "caption": "نافورة نبتون — بولونيا (بولونيا)",
-      "source": null
-    },
-    {
-      "file": "illus-30.webp",
-      "alt": "أبو النيل",
-      "caption": "أبو النيل — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-31.webp",
-      "alt": "ربّات الانتقام",
-      "caption": "ربّات الانتقام — بيرن جونز (دراسة لمسرحية «قناع كيوبيد»)",
-      "source": null
-    },
-    {
-      "file": "illus-32.webp",
-      "alt": "الأقدار الثلاث",
-      "caption": "الأقدار الثلاث — توما",
-      "source": null
-    },
-    {
-      "file": "illus-33.webp",
-      "alt": "باخوس",
-      "caption": "باخوس — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-34.webp",
-      "alt": "زواج باخوس وأريادني",
-      "caption": "زواج باخوس وأريادني — تينتوريتو (قصر الدوج، البندقية)",
-      "source": null
-    },
-    {
-      "file": "illus-35.webp",
-      "alt": "اختطاف بروسربينا",
-      "caption": "اختطاف بروسربينا — شوبيلت",
-      "source": null
-    },
-    {
-      "file": "illus-36.webp",
-      "alt": "سيريس",
-      "caption": "سيريس — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-37.webp",
-      "alt": "حورية",
-      "caption": "حورية — كراي",
-      "source": null
-    },
-    {
-      "file": "illus-38.webp",
-      "alt": "مدرسة العذارى الفستاليات",
-      "caption": "مدرسة العذارى الفستاليات — لو رو",
-      "source": null
-    },
-    {
-      "file": "illus-39.webp",
-      "alt": "العذراء الفستالية توكيا",
-      "caption": "العذراء الفستالية توكيا — لو رو",
-      "source": null
-    },
-    {
-      "file": "illus-40.webp",
-      "alt": "عبقري الموت",
-      "caption": "عبقري الموت — كانوفا (ضريح كليمان الثالث عشر، كنيسة القديس بطرس، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-41.webp",
-      "alt": "هرقل طفلًا",
-      "caption": "هرقل طفلًا — (اللوفر، باريس)",
-      "source": null
-    },
-    {
-      "file": "illus-42.webp",
-      "alt": "هرقل والقنطور",
-      "caption": "هرقل والقنطور — بولونيا (فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-43.webp",
-      "alt": "أمازونية على صهوة جوادها في طريقها إلى الصيد",
-      "caption": "أمازونية على صهوة جوادها في طريقها إلى الصيد — ثورفالدسن (كوبنهاغن)",
-      "source": null
-    },
-    {
-      "file": "illus-44.webp",
-      "alt": "هرقل عند قدمي أومفالي",
-      "caption": "هرقل عند قدمي أومفالي — غلير",
-      "source": null
-    },
-    {
-      "file": "illus-45.webp",
-      "alt": "فورتونا",
-      "caption": "فورتونا — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-46.webp",
-      "alt": "هرقل فارنيزي",
-      "caption": "هرقل فارنيزي — (المتحف الوطني، نابولي)",
-      "source": null
-    },
-    {
-      "file": "illus-47.webp",
-      "alt": "برسيوس",
-      "caption": "برسيوس — تشيليني (لوجيا دي لانزي، فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-48.webp",
-      "alt": "برسيوس وأندروميدا",
-      "caption": "برسيوس وأندروميدا — كوابيل",
-      "source": null
-    },
-    {
-      "file": "illus-49.webp",
-      "alt": "ديدالوس وإيكاروس",
-      "caption": "ديدالوس وإيكاروس — فيان",
-      "source": null
-    },
-    {
-      "file": "illus-50.webp",
-      "alt": "أريادني",
-      "caption": "أريادني — راي",
-      "source": null
-    },
-    {
-      "file": "illus-51.webp",
-      "alt": "ثيسيوس",
-      "caption": "ثيسيوس — كانوفا (فولكسغارتن، فيينا)",
-      "source": null
-    },
-    {
-      "file": "illus-52.webp",
-      "alt": "ياسون والتنين",
-      "caption": "ياسون والتنين — سلفاتور روزا",
-      "source": null
-    },
-    {
-      "file": "illus-53.webp",
-      "alt": "ميديا",
-      "caption": "ميديا — سيشل",
-      "source": null
-    },
-    {
-      "file": "illus-54.webp",
-      "alt": "سباق أطلنطة",
-      "caption": "سباق أطلنطة — بوينتر",
-      "source": null
-    },
-    {
-      "file": "illus-55.webp",
-      "alt": "أوديب وأبو الهول",
-      "caption": "أوديب وأبو الهول — أنغر (اللوفر، باريس)",
-      "source": null
-    },
-    {
-      "file": "illus-56.webp",
-      "alt": "أنتيغونه وإسمينه",
-      "caption": "أنتيغونه وإسمينه — تيشندورف",
-      "source": null
-    },
-    {
-      "file": "illus-57.webp",
-      "alt": "الكيميرا",
-      "caption": "الكيميرا — (المتحف المصري، فلورنسا)",
-      "source": null
-    },
-    {
-      "file": "illus-58.webp",
-      "alt": "«فرصة مواتية»",
-      "caption": "«فرصة مواتية» — توما (فيرتومنوس وبومونا)",
-      "source": null
-    },
-    {
-      "file": "illus-59.webp",
-      "alt": "باريس",
-      "caption": "باريس — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-60.webp",
-      "alt": "اختطاف هيلين",
-      "caption": "اختطاف هيلين — دويتش",
-      "source": null
-    },
-    {
-      "file": "illus-61.webp",
-      "alt": "وداع هكتور وأندروماخي",
-      "caption": "وداع هكتور وأندروماخي — مينيان",
-      "source": null
-    },
-    {
-      "file": "illus-62.webp",
-      "alt": "ثيتيس تحمل درع أخيل",
-      "caption": "ثيتيس تحمل درع أخيل — جيرار",
-      "source": null
-    },
-    {
-      "file": "illus-63.webp",
-      "alt": "لاوكون",
-      "caption": "لاوكون — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-64.webp",
-      "alt": "انتصار غالاتيا",
-      "caption": "انتصار غالاتيا — رافائيل",
-      "source": null
-    },
-    {
-      "file": "illus-65.webp",
-      "alt": "أكيس وغالاتيا (المساء)",
-      "caption": "أكيس وغالاتيا (المساء) — كلود لوران (سانت بطرسبرغ)",
-      "source": null
-    },
-    {
-      "file": "illus-66.webp",
-      "alt": "سيرسي ورفاق أوليس",
-      "caption": "سيرسي ورفاق أوليس — ريفيير",
-      "source": null
-    },
-    {
-      "file": "illus-67.webp",
-      "alt": "حورية البحر (سيرين)",
-      "caption": "حورية البحر (سيرين) — (متحف الأكروبوليس، أثينا)",
-      "source": null
-    },
-    {
-      "file": "illus-68.webp",
-      "alt": "بينيلوب",
-      "caption": "بينيلوب — (الفاتيكان، روما)",
-      "source": null
-    },
-    {
-      "file": "illus-69.webp",
-      "alt": "أينياس في بلاط ديدو",
-      "caption": "أينياس في بلاط ديدو — غيران",
-      "source": null
-    },
-    {
-      "file": "illus-70.webp",
-      "alt": "العرّافة الكومية",
-      "caption": "العرّافة الكومية — دومينيكينو (معرض بورغيزي، روما)",
-      "source": null
+      "sourceFrom": 2389,
+      "sourceTo": 2545,
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "marks": [
+        {
+          "after": 2390,
+          "text": "### النظريات المبكرة"
+        },
+        {
+          "after": 2395,
+          "text": "### النظريات الحديثة"
+        },
+        {
+          "after": 2397,
+          "text": "### النظرية الأنثروبولوجية"
+        },
+        {
+          "after": 2400,
+          "text": "### النظرية الفيلولوجية"
+        },
+        {
+          "after": 2414,
+          "text": "### أساطير السماء"
+        },
+        {
+          "after": 2415,
+          "text": "#### أورانوس"
+        },
+        {
+          "after": 2417,
+          "text": "#### جوبيتر"
+        },
+        {
+          "after": 2419,
+          "text": "#### جونو"
+        },
+        {
+          "after": 2421,
+          "text": "#### أرغوس"
+        },
+        {
+          "after": 2423,
+          "text": "### أساطير الشمس والفجر"
+        },
+        {
+          "after": 2424,
+          "text": "#### أوروبا"
+        },
+        {
+          "after": 2426,
+          "text": "#### أبولو"
+        },
+        {
+          "after": 2429,
+          "text": "#### كورونيس"
+        },
+        {
+          "after": 2432,
+          "text": "#### دافني"
+        },
+        {
+          "after": 2434,
+          "text": "#### كيفالوس وبروكريس"
+        },
+        {
+          "after": 2436,
+          "text": "#### أورفيوس ويوريديس"
+        },
+        {
+          "after": 2440,
+          "text": "#### فايثون"
+        },
+        {
+          "after": 2443,
+          "text": "#### إندميون"
+        },
+        {
+          "after": 2446,
+          "text": "#### أدونيس"
+        },
+        {
+          "after": 2448,
+          "text": "#### تانتالوس"
+        },
+        {
+          "after": 2450,
+          "text": "#### سيزيف"
+        },
+        {
+          "after": 2452,
+          "text": "#### إكسيون"
+        },
+        {
+          "after": 2454,
+          "text": "#### هرقل"
+        },
+        {
+          "after": 2456,
+          "text": "#### أيولي"
+        },
+        {
+          "after": 2458,
+          "text": "#### ديانيرا"
+        },
+        {
+          "after": 2461,
+          "text": "#### بيرسيوس"
+        },
+        {
+          "after": 2465,
+          "text": "#### ثيسيوس"
+        },
+        {
+          "after": 2468,
+          "text": "#### الأرغونوتيون"
+        },
+        {
+          "after": 2470,
+          "text": "#### ميديا"
+        },
+        {
+          "after": 2472,
+          "text": "#### غلاوكي"
+        },
+        {
+          "after": 2474,
+          "text": "#### ميلياغر"
+        },
+        {
+          "after": 2476,
+          "text": "#### أوديب"
+        },
+        {
+          "after": 2480,
+          "text": "#### الإرينيّات"
+        },
+        {
+          "after": 2482,
+          "text": "#### بيليروفون"
+        },
+        {
+          "after": 2487,
+          "text": "#### حرب طروادة"
+        },
+        {
+          "after": 2493,
+          "text": "#### يوليسيس"
+        },
+        {
+          "after": 2495,
+          "text": "#### مينرفا"
+        },
+        {
+          "after": 2497,
+          "text": "### أساطير القمر"
+        },
+        {
+          "after": 2498,
+          "text": "#### ديانا وإيو وكيركي"
+        },
+        {
+          "after": 2501,
+          "text": "### أساطير الأرض"
+        },
+        {
+          "after": 2502,
+          "text": "#### غايا وريا"
+        },
+        {
+          "after": 2504,
+          "text": "#### سيريس وبروسربينا"
+        },
+        {
+          "after": 2506,
+          "text": "#### دانائي وسيميلي"
+        },
+        {
+          "after": 2508,
+          "text": "### أساطير البحر"
+        },
+        {
+          "after": 2509,
+          "text": "#### أوقيانوس ونبتون"
+        },
+        {
+          "after": 2511,
+          "text": "#### نيريوس"
+        },
+        {
+          "after": 2513,
+          "text": "### أساطير السحب"
+        },
+        {
+          "after": 2514,
+          "text": "#### خارون"
+        },
+        {
+          "after": 2516,
+          "text": "#### نيوبي"
+        },
+        {
+          "after": 2518,
+          "text": "### أساطير النار"
+        },
+        {
+          "after": 2519,
+          "text": "#### الكيكلوب"
+        },
+        {
+          "after": 2521,
+          "text": "#### التيتان"
+        },
+        {
+          "after": 2523,
+          "text": "#### بروميثيوس"
+        },
+        {
+          "after": 2525,
+          "text": "#### فولكان"
+        },
+        {
+          "after": 2527,
+          "text": "#### فستا"
+        },
+        {
+          "after": 2529,
+          "text": "### أساطير الريح"
+        },
+        {
+          "after": 2530,
+          "text": "#### ميركوري"
+        },
+        {
+          "after": 2532,
+          "text": "#### مارس"
+        },
+        {
+          "after": 2534,
+          "text": "#### أوتوس وإفيالتيس"
+        },
+        {
+          "after": 2536,
+          "text": "#### بان وأيولوس والهاربيات"
+        },
+        {
+          "after": 2538,
+          "text": "### أساطير العالم السفلي"
+        },
+        {
+          "after": 2539,
+          "text": "#### كربروس وبلوتو"
+        },
+        {
+          "after": 2542,
+          "text": "### جدول الأنساب"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -766,2423 +2065,8 @@
       "textHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:136 2:137 3:138 4:139 5:140 6:141 7:142+143 8:144 9:145+146 10:147 11:148 12:149 13:150 14:151 15:152 16:153 17:154 18:155 19:156+157 20:158 21:159 22:160+161 23:162 24:163 25:164 26:165 27:166+167+168+169+170 28:171 29:172 30:173 31:174+175+176+177 32:178 33:179 34:180 35:181 36:182 37:183 38:184 39:185 :186 40: 41:187 42:188 43:189 44:190 45:191 46:192 47:193+194 48:195 49:196 50:197 51:198 52:199 53:200 54:201 55:202+203 56:204 57:205 58:206 59:207+208 60:209 61:210+211 62:212 63:213 64:214 65:215 66:216 67:217 68:218+219 69:220 70:221 71:222 72:223 73:224 74:225 75:226 76:227 :228 77: 78:229 79:230+231 80:232 81:233 82:234 83:235+236+237 84:238 85:239 86:240 87:241 88:242 89:243+244+245+246 90:247 91:248 :249 92: 93:250 94:251 95:252 96:253 97:254 98:255 99:256 100:257 101:258 102:259+260 103:261 104:262 105:263+264 106:265 107:266 108:267 109:268 110:269 111:270 112:271+272 113:273 114:274 115:275 116:276 117:277 118:278+279 119:280 120:281 121:282 122:283+284 123:285 124:286 125:287 126:288 127:289",
-      "reasons": {
-        ":186": "Not text: a picture.",
-        "40:": "Not text: a picture.",
-        ":228": "Not text: a picture.",
-        "77:": "Not text: a picture.",
-        ":249": "Not text: a picture.",
-        "92:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 2,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:293 2:294 3:295+296+297 4:298 5:299 :300 6: 7:301 8:302 9:303 10:304 11:305 12:306+307 13:308 14:309+310 15:311 16:312+313 17:314+315 18:316 19:317 20:318 21:319 22:320+321 23:322 24:323 25:324 26:325+326 27:327 28:328 29:329 30:330+331 31:332 32:333 :334 33: 34:335 35:336 36:337 37:338 38:339 39:340 40:341 41:342 42:343 43:344 44:345 45:346+347 46:348 47:349 48:350+351 49:352",
-      "reasons": {
-        ":300": "Not text: a picture.",
-        "6:": "Not text: a picture.",
-        ":334": "Not text: a picture.",
-        "33:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 3,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:355 2:356 3:357+358 4:359 5:360 6:361 7:362 8:363 9:364+365 10:366 11:367 12:368 13:369 14:370 15:371 16:372"
-    },
-    {
-      "chapter": 4,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:375 2:376 3:377+378 4:379 5:380 :381 6: 7:382+383 8:384 9:385 10:386 11:387 12:388 13:389 14:390+391 15:392 16:393 17:394 18:395 19:396 20:397+398 21:399 22:400+401 23:402 24:403 25:404 26:405+406 27:407",
-      "reasons": {
-        ":381": "Not text: a picture.",
-        "6:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 5,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:410 2:411+412 3:413 4:414 5:415 6:416 7:417 8:418+419 9:420 10:421 11:422+423 12:424 13:425+426+427 14:428 15:429 16:430+431 17:432 18:433 19:434 20:435+436+437 21:438 22:439+440 23:441 24:442 25:443 26:444 :445 27: 28:446 29:447 30:448 31:449 32:450+451 33:452 34:453 35:454 36:455 37:456+457+458 38:459 :460 39: 40:461 41:462+463 42:464 43:465 44:466 45:467 46:468 47:469+470 48:471 49:472 50:473 51:474 52:475 53:476+477 54:478 55:479 56:480 57:481+482 58:483 59:484 60:485+486 61:487 62:488+489+490 63:491 64:492+493 65:494 66:495 67:496 68:497+498 69:499 70:500 71:501+502 72:503 73:504 74:505 75:506+507+508 76:509 77:510 78:511 79:512 80:513 81:514 82:515+516+517 83:518+519 :520 84: 85:521 86:522 87:523 88:524+525 89:526 90:527+528 91:529 92:530 93:531 94:532 95:533+534 96:535 97:536 98:537 99:538 100:539 101:540 102:541 103:542 104:543+544 105:545 106+107:546+547 108:548 109:549 110:550+551 111:552 112:553 113:554+555 114:556 115:557 116:558 117:559+560 118:561 119:562 120:563 121:564 122:565 123:566 124:567+568 125:569 126:570 127+128:571+572 129:573 130:574+575 131:576 132:577 133:578 134:579 135:580 136:581+582 137:583 :584 138: 139:585 140:586 141:587 142:588 143:589+590 144:591 145:592 146:593 147:594+595 148:596 149:597 150:598+599 151:600 152:601 153:602+603 154:604 :605 155:",
-      "reasons": {
-        ":445": "Not text: a picture.",
-        "27:": "Not text: a picture.",
-        ":460": "Not text: a picture.",
-        "39:": "Not text: a picture.",
-        ":520": "Not text: a picture.",
-        "84:": "Not text: a picture.",
-        "124:567+568": "source 567 joined by hand to arabic 124",
-        ":584": "Not text: a picture.",
-        "138:": "Not text: a picture.",
-        ":605": "Not text: a picture.",
-        "155:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 6,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:608 2:609+610 3:611 4:612 5:613 6:614 7:615 8:616 9:617+618 10:619 11:620 12:621+622 13:623+624 14:625 15:626 16:627 17:628 18:629 19:630 20:631 21:632 22:633 23:634 24:635+636 25:637 26:638+639 27:640 28:641 29:642+643 30:644 31:645 32:646 33:647 34:648 35:649+650 36:651 37:652 38:653+654 39:655 40:656 41:657 42:658 43:659 44:660 45:661+662 46:663 47:664 48:665 49:666 50:667 51:668+669 52:670 53:671"
-    },
-    {
-      "chapter": 7,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:674 2:675 3:676+677 4:678 5:679 6:680 7:681 8:682+683 9:684 10:685+686 11:687 12:688+689 13:690 14:691 15:692 16:693 17:694 18:695 19:696 20:697 21:698 22:699+700 23:701 24:702 25:703 26:704 27:705 28:706+707+708+709 29:710 30:711+712 31:713 32:714 33:715+716 34:717 35:718 36:719 37:720+721 38:722 39:723 40:724 41:725 42:726 43:727+728 44:729 45:730 46:731 47:732+733 48:734 49:735 50:736+737 51:738 52:739 53:740+741 54:742 55:743 56:744+745 57:746 58:747 59:748+749 60:750 61:751 :752 62: 63:753 64:754 65:755+756 66:757 67:758 68:759 69:760 70:761 71:762 72:763 73:764 74:765 75:766+767 76:768 77:769 78:770 79:771 80:772 81:773+774 82:775 83:776+777 84:778 85:779 86:780 87:781 88:782 89:783 90:784 91:785+786 92:787 93:788 94:789 95:790+791 96:792 97:793 98:794 99+100:795 101:796 102:797 103:798 104:799 105:800 106:801 107:802 108:803 109:804+805 110:806 111:807+808 112:809 113:810 114:811 :812 115: 116:813 117:814 118:815 119:816+817 120:818 121:819 122:820+821 123:822 124:823 125:824 126:825+826 127:827 128:828 129:829 130:830 131:831 132:832+833 133:834 134:835 135:836 136:837 137:838 138:839 139:840 140:841+842 141:843 142:844",
-      "reasons": {
-        ":752": "Not text: a picture.",
-        "62:": "Not text: a picture.",
-        ":812": "Not text: a picture.",
-        "115:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 8,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:847 2:848 3:849+850 4:851 5:852+853 6:854 7:855 8:856 :857 9: 10:858 11:859 12:860 13:861+862 14:863 15:864+865 16:866 17:867 18:868 19:869 20:870 21:871 22:872 23:873 24:874+875 25:876 26:877 27:878 28:879 29:880 30:881+882 31:883 32:884+885 33:886 34:887 35:888 36:889+890 37:891",
-      "reasons": {
-        ":857": "Not text: a picture.",
-        "9:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 9,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:894 2:895 3:896+897 4:898 5:899 6:900 7:901 8:902 9:903+904 10:905 11:906 12:907 13:908 14:909 15:910 16:911 17:912 18:913 19:914 20:915 :916 21: 22:917 23:918 24:919+920 25:921 26:922 27:923 28:924 29:925 30:926 31:927 32:928 33:929 34:930 35:931",
-      "reasons": {
-        ":916": "Not text: a picture.",
-        "21:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 10,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:935 2:936 3:937 4:938+939 5:940 6:941 7:942 8:943 9:944+945 10:946 11:947 12:948 :949 13: 14:950 15:951 16:952 17:953+954 18:955 19:956 20:957 21:958 22:959 23:960 24:961 25:962+963 26:964",
-      "reasons": {
-        ":949": "Not text: a picture.",
-        "13:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 11,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:967 2:968+969 3:970 4:971+972 :973 5: 6:974 7:975 8:976 9:977+978 10:979 11:980 12:981 13:982 14:983 15:984 16:985 17:986 18:987 19:988 20:989+990 21:991 22:992 23:993 24:994 25:995 26:996 27:997 28:998 29:999 30:1000+1001 31:1002 32:1003 33:1004 34:1005 35:1006 36:1007 37:1008 38:1009 39:1010 40:1011 41:1012 42:1013+1014 43:1015 44:1016 45:1017+1018 46:1019 47:1020 48:1021 49:1022 50:1023 51:1024+1025 52:1026",
-      "reasons": {
-        ":973": "Not text: a picture.",
-        "5:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 12,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1029 2+3:1030+1031 4:1032 5:1033 6:1034 7:1035 8:1036+1037 9:1038 10:1039+1040 11:1041 12:1042+1043 13:1044 14:1045 15:1046+1047 16:1048 17:1049 18:1050 19:1051+1052 20:1053 21:1054 22:1055+1056 23:1057 24:1058 25:1059 26:1060+1061 27:1062 28:1063 29:1064+1065 30:1066 31:1067 32:1068 33:1069+1070 34:1071 35:1072 36:1073 37:1074 38:1075+1076 39:1077 40:1078 41:1079 42:1080 43:1081 44:1082+1083 45:1084 46:1085 47:1086 48:1087+1088 49:1089 50:1090 51:1091+1092 52:1093 53:1094+1095 54:1096 55:1097 56:1098+1099 57:1100 58:1101 59:1102 60:1103+1104 61:1105 62:1106 63:1107"
-    },
-    {
-      "chapter": 13,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1110 2:1111+1112 3:1113 4:1114 5:1115 6:1116+1117 7:1118 8:1119 9:1120 10:1121+1122 11:1123 12:1124 13:1125+1126 14:1127 15:1128 16:1129 17:1130+1131 18:1132 19:1133 20:1134 21:1135 :1136 22: 23:1137+1138 24:1139 25:1140+1141 26:1142 27:1143 28:1144 29:1145 30:1146+1147 31:1148 32:1149 33:1150 34:1151 35:1152+1153 36:1154 37:1155+1156 38:1157 39:1158 40:1159+1160 41:1161 42:1162 43:1163+1164 44:1165 45:1166 46:1167+1168 :1169 47: 48:1170 49:1171 50:1172 51:1173+1174 52:1175 53:1176 54:1177 55:1178 56:1179 57:1180 58:1181 59:1182+1183+1184 60:1185",
-      "reasons": {
-        ":1136": "Not text: a picture.",
-        "22:": "Not text: a picture.",
-        ":1169": "Not text: a picture.",
-        "47:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 14,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1188 2:1189 3:1190 4:1191+1192 5:1193 6:1194 7:1195 8:1196 9:1197 :1198 10: 11:1199+1200 12:1201 13:1202 14:1203 15:1204 16:1205 17:1206+1207 18:1208 19:1209 20:1210+1211 21:1212 22:1213 23:1214+1215 24:1216 25:1217 26:1218 27:1219 28:1220 :1221 29: 30:1222+1223 31:1224 32:1225 33:1226 34:1227 35:1228 36:1229 37:1230 38:1231 39:1232+1233 40:1234 41:1235 42:1236 43:1237+1238 44:1239 45:1240 46:1241+1242 47:1243 48:1244 49:1245 50:1246+1247 51:1248 52:1249+1250 53:1251 54:1252 55:1253 56:1254 57:1255+1256 58:1257 59:1258 60+61:1259 62:1260 63:1261 64:1262+1263 65:1264 66:1265 67:1266 68:1267 69:1268 70:1269 71:1270 72:1271 73:1272",
-      "reasons": {
-        ":1198": "Not text: a picture.",
-        "10:": "Not text: a picture.",
-        ":1221": "Not text: a picture.",
-        "29:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 15,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1275 2:1276 3:1277 4:1278 5:1279 :1280 6: 7:1281 8:1282 9:1283 10:1284 11:1285 12:1286 13:1287 14:1288+1289 15:1290 16:1291 17:1292 18:1293 19:1294 20:1295+1296 21:1297 22:1298 23:1299 24:1300 25:1301 26:1302 27:1303 28:1304",
-      "reasons": {
-        ":1280": "Not text: a picture.",
-        "6:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 16,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1307 2:1308 3:1309+1310 4:1311 5:1312 6:1313 7:1314+1315+1316 8:1317 9:1318 10:1319 11:1320 12:1321 13:1322 14:1323"
-    },
-    {
-      "chapter": 17,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1325+1326 2:1327 3:1328 4:1329 5:1330 6:1331+1332 7:1333 8:1334 9:1335 10:1336+1337 11:1338 12:1339 13:1340 14:1341 15:1342 16:1343 17:1344 18:1345 19:1346 20:1347 21:1348 22:1349",
-      "reasons": {
-        "1:1325+1326": "source 1326 joined by hand to arabic 1"
-      }
-    },
-    {
-      "chapter": 18,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1352 2:1353 3:1354 4:1355 5:1356+1357 6:1358 7:1359 8:1360+1361 9:1362 10:1363 11:1364 12:1365 13:1366"
-    },
-    {
-      "chapter": 19,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1369 2:1370 3:1371 4:1372 5:1373 :1374 6: 7:1375 8:1376 9:1377 10:1378 11:1379 12:1380 13:1381 14:1382 15:1383 16:1384 17:1385 18:1386 19:1387 20:1388 21:1389 22:1390 23:1391 24:1392 25:1393 26:1394 27:1395 28:1396 29:1397 30:1398 31:1399 32:1400 33:1401 34:1402 35:1403 36:1404 :1405 37: 38:1406 39:1407 40:1408 41:1409 42:1410 43:1411 44:1412 45:1413 46:1414 47:1415 48:1416 49:1417 50:1418 51:1419 52:1420 53:1421 54:1422 55:1423 56:1424 57:1425 58:1426 59:1427 60:1428 61:1429 62:1430 63:1431 64:1432 65:1433 66:1434 67:1435 68:1436 69:1437 70:1438 71:1439 72:1440 73:1441 74:1442 75:1443 76:1444 77:1445 78:1446 79:1447 80:1448 81:1449 82:1450 83:1451 84:1452 85:1453 86:1454 87:1455 88:1456 89:1457 90:1458 :1459 91: 92:1460 93:1461 94:1462 95:1463 96:1464 97:1465 98:1466 99:1467 100:1468 101:1469 102:1470 103:1471 104:1472 105:1473 106:1474 107:1475 108:1476 109:1477 110:1478 111:1479 112:1480 113:1481 114:1482 115:1483 116:1484 117:1485 118:1486 119:1487 120:1488 121:1489 :1490 122: 123:1491 124:1492 125:1493 126:1494 127:1495 128:1496 129:1497 130:1498 131:1499 132:1500 133:1501 134:1502 135:1503",
-      "reasons": {
-        ":1374": "Not text: a picture.",
-        "6:": "Not text: a picture.",
-        ":1405": "Not text: a picture.",
-        "37:": "Not text: a picture.",
-        ":1459": "Not text: a picture.",
-        "91:": "Not text: a picture.",
-        ":1490": "Not text: a picture.",
-        "122:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 20,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1506 2:1507 3:1508 4:1509 5:1510 6:1511 7:1512 8:1513 9:1514 10:1515 11:1516 12:1517 13:1518 14:1519 15:1520 16:1521 17+18:1522 19:1523 20:1524 21:1525 22:1526 23:1527 24:1528 25:1529 26:1530 27:1531 28:1532 29:1533 30:1534 31:1535 32:1536 33:1537 34:1538 35:1539 36:1540 37:1541 38:1542 39:1543 40:1544 41:1545 42:1546 43:1547 44:1548 45:1549 46:1550 47:1551 :1552 48: 49:1553 50:1554 51:1555 52:1556 53:1557 54:1558 55:1559 56:1560 57:1561 58:1562 59+60:1563",
-      "reasons": {
-        ":1552": "Not text: a picture.",
-        "48:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 21,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1566 2:1567 3:1568 4:1569 5:1570 6:1571 7:1572 8:1573 9:1574 10:1575 11:1576 12:1577 13:1578 14:1579 15:1580 16:1581 17:1582 18:1583 19:1584 20:1585 21:1586 22:1587 23:1588 :1589 24: 25:1590 26:1591 27:1592 28:1593 29:1594 30:1595 31:1596 32:1597 33:1598 34:1599 35:1600 36:1601 37:1602 38:1603 39:1604 40:1605 41:1606 42:1607 43:1608 44:1609 45:1610 46:1611 47:1612 48:1613 49:1614 50:1615 51:1616 :1617 52: 53:1618 54:1619 55:1620 56:1621 57:1622 58:1623 59:1624 60:1625 61:1626 62:1627 63:1628+1629 :1630 64:1631 65: 66:1632 67:1633 68:1634 69:1635",
-      "reasons": {
-        ":1589": "Not text: a picture.",
-        "24:": "Not text: a picture.",
-        ":1617": "Not text: a picture.",
-        "52:": "Not text: a picture.",
-        ":1630": "Not text: a picture.",
-        "65:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 22,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1638 2:1639 3:1640 4:1641 5:1642 6:1643 7:1644 8:1645 9:1646 10:1647 11:1648 12:1649 13:1650 14:1651 15:1652 16:1653 17:1654 18:1655 19:1656 20:1657 21:1658 22:1659 23:1660 24:1661 25:1662 26:1663 27:1664 28:1665 29:1666 30:1667 31:1668 32:1669 33:1670 34:1671 35:1672 36:1673 37:1674 38:1675 39:1676 40:1677 41:1678 42:1679 43:1680 44:1681 45:1682 46:1683 47:1684 48:1685 :1686 49: 50:1687 51:1688 52:1689 53:1690 54:1691 55:1692 56:1693 :1694 57: 58:1695 59:1696 60:1697 61:1698 62:1699 63:1700 64:1701 65:1702 66:1703 67:1704 68:1705",
-      "reasons": {
-        ":1686": "Not text: a picture.",
-        "49:": "Not text: a picture.",
-        ":1694": "Not text: a picture.",
-        "57:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 23,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1708 2:1709 3:1710 4:1711 5:1712 6:1713 7:1714 8:1715 9:1716 10:1717 11:1718 12:1719 13:1720 14:1721 15:1722 16:1723 17:1724 18:1725 19:1726 20:1727 21:1728 22:1729 23:1730 24:1731 25:1732 26:1733 27:1734 28:1735"
-    },
-    {
-      "chapter": 24,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1738 2:1739 3:1740 4:1741 5:1742 6:1743 7:1744 8:1745 9:1746 10:1747 11:1748 12:1749 13:1750 14:1751 15:1752 16:1753 17:1754 18:1755 19:1756 20:1757 21:1758 22:1759 23:1760 24:1761 25:1762 26:1763 27:1764 28:1765 29:1766 30:1767 31:1768 32:1769 :1770 33: 34:1771 35:1772 36:1773 37:1774 38:1775 39:1776 40:1777 41:1778 42:1779 43:1780 44:1781 45:1782 46:1783 47:1784 48:1785 49:1786 50:1787 51:1788 52:1789 53:1790 54:1791 55:1792 56:1793 57:1794 58:1795 59:1796 60:1797 61:1798 62:1799 63:1800 64:1801 65:1802 66:1803 67:1804 68:1805 :1806 69: 70:1807 71:1808 72:1809 73:1810",
-      "reasons": {
-        ":1770": "Not text: a picture.",
-        "33:": "Not text: a picture.",
-        ":1806": "Not text: a picture.",
-        "69:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 25,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1813 2:1814 3:1815 4:1816 5:1817 6:1818 7:1819 8:1820 9:1821 10:1822 11:1823 12:1824 13:1825 14:1826 15:1827 16:1828 17:1829 18:1830 19:1831 20:1832 21:1833 22:1834 23:1835 24:1836 25:1837 26:1838 27:1839 28:1840 29:1841 30:1842 31:1843"
-    },
-    {
-      "chapter": 26,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1846 2:1847 3:1848 4:1849 5:1850 6:1851 7:1852 8:1853 9:1854 10:1855 11:1856 12:1857 13:1858 14:1859 15:1860 16:1861 17:1862 18:1863 19:1864+1865 20:1866 21:1867 22:1868 23:1869 24:1870 25:1871 26:1872 27:1873 28:1874 29+30:1875 31:1876 32:1877 33:1878 34:1879 35:1880 36:1881 37:1882 38:1883 39:1884 40:1885 41:1886 42:1887 43:1888 :1889 44: 45:1890 46:1891 47:1892 48:1893 49:1894 50:1895 51:1896 52:1897 53:1898 54:1899 55:1900 56:1901 57:1902",
-      "reasons": {
-        ":1889": "Not text: a picture.",
-        "44:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 27,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:1905 2:1906 3:1907 4:1908 5:1909 6:1910 7:1911 8:1912 9:1913 10:1914 11:1915 12:1916 13:1917 14:1918 15:1919 16:1920 17:1921 18:1922 19:1923 20:1924 21:1925 22:1926 23:1927 24:1928 25:1929 26:1930 27:1931 28:1932 29:1933 30:1934 31:1935 32:1936 33:1937 34:1938 35:1939 :1940 36: 37:1941 38:1942 39:1943 40:1944 41:1945 42:1946 43:1947 44:1948 45:1949 46:1950 47:1951 48:1952 49:1953 50:1954 51:1955 52:1956 53:1957 54:1958 55:1959 56:1960 57:1961 58:1962 :1963 59: 60:1964 61:1965+1966 62:1967 63:1968 64:1969 65:1970 66:1971 67:1972 68:1973 69:1974 70:1975 71:1976 72:1977 73:1978 74:1979 75:1980 76:1981 77:1982 78:1983 79:1984 80:1985 81:1986 82:1987 83:1988 84:1989 85:1990 86:1991 87:1992 88:1993 89:1994 90:1995 91:1996 92:1997 93:1998 94:1999 95:2000 96:2001 97:2002 98:2003 99:2004 100:2005 101:2006 102:2007 103:2008 104:2009 105:2010 106:2011 107:2012 108:2013 109:2014 110:2015 111:2016 112:2017 113:2018 114:2019 115:2020 116:2021 117:2022 118:2023 119:2024 120:2025 :2026 121: 122:2027+2028+2029 123:2030 124:2031 125:2032 126:2033 127:2034 128:2035 129:2036 130:2037 131:2038 132:2039 133:2040 134:2041 135:2042 136:2043 137:2044 138:2045 139:2046 140:2047 141:2048 142:2049 143:2050 144:2051 145:2052 146:2053 147:2054 148:2055 149:2056 150:2057 151:2058 :2059 152: 153:2060 154:2061 155:2062 156:2063 157:2064 158:2065 159+160:2066 161:2067 162:2068 163:2069 164:2070 165:2071 166:2072 167:2073 168:2074 169:2075 170:2076 171:2077 172:2078 173:2079 174:2080 175:2081 176:2082 177:2083 178:2084 179:2085 180:2086 181:2087 182:2088 183:2089 184:2090 185:2091 186:2092 187:2093 188:2094 189:2095 190:2096 191:2097 192:2098 193:2099+2100+2101 194:2102 195:2103 196:2104 197:2105 198:2106 :2107 199: 200:2108 201:2109 202:2110 203:2111 204:2112 205:2113 206:2114 207:2115 208:2116 209:2117 210:2118 211:2119 212:2120 213:2121 214:2122",
-      "reasons": {
-        ":1940": "Not text: a picture.",
-        "36:": "Not text: a picture.",
-        ":1963": "Not text: a picture.",
-        "59:": "Not text: a picture.",
-        ":2026": "Not text: a picture.",
-        "121:": "Not text: a picture.",
-        ":2059": "Not text: a picture.",
-        "152:": "Not text: a picture.",
-        ":2107": "Not text: a picture.",
-        "199:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 28,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:2125 2:2126 3:2127 4:2128 5:2129 6:2130 7:2131 8:2132 9:2133 10:2134 11:2135 12:2136 13:2137 14:2138 15:2139 16:2140 17:2141 18:2142 19:2143 20:2144 21:2145 22:2146 23:2147 24:2148 25:2149 26:2150 27:2151 28:2152 29:2153 30:2154 31:2155 32:2156 33:2157 34:2158 35:2159 36:2160 37:2161 38:2162 39:2163 40:2164 41:2165 42:2166 43:2167 44:2168 45:2169 46:2170+2171+2172 47:2173 48:2174 49:2175 50:2176 51:2177 52:2178 53:2179 54:2180 55:2181 56:2182 57:2183 58:2184 59:2185 60:2186 61:2187 62:2188 63:2189 64:2190 65:2191 66:2192 67:2193 68:2194 69:2195 70:2196 71:2197 72:2198 73:2199 74:2200 75:2201 76:2202 77:2203 78:2204 79:2205 80:2206 81:2207 82:2208 83:2209 84:2210 85:2211 86:2212 87:2213 88:2214 89:2215 90:2216 91:2217 92:2218 93:2219 94:2220 95:2221 96:2222 97:2223 98:2224 99:2225 100:2226 101:2227 102:2228 103:2229 104:2230 105:2231 106:2232 107:2233 108:2234 109:2235 110:2236 111:2237 112:2238 113:2239 114:2240 115:2241 116:2242 117:2243 118:2244 119:2245 120:2246 121:2247+2248 122:2249 123:2250 124:2251 125:2252 126:2253 127:2254 128:2255 129:2256 130:2257 131:2258 132:2259 133:2260 134:2261 135:2262 136:2263 137:2264"
-    },
-    {
-      "chapter": 29,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1:2267 2:2268 3:2269 4:2270 5:2271 6:2272 7:2273 8:2274 9:2275 10:2276 11:2277 12:2278 13:2279 14:2280 15:2281 16:2282 17:2283 18:2284 19:2285 20+21:2286 22:2287 23:2288 24:2289 25:2290 26:2291 27:2292 28:2293 29:2294 30:2295 31:2296 32:2297 33:2298 34:2299 35:2300 36:2301 37:2302 38:2303 39:2304 40:2305 41:2306 42:2307 43:2308 44:2309 45:2310 46:2311 47:2312 48:2313 49:2314 50:2315 51:2316 52:2317 53:2318 54:2319+2320 55:2321 56:2322 57:2323 58:2324 :2325 59: 60:2326 61:2327 62:2328 63:2329 64:2330 65:2331 66:2332 67:2333 68:2334 69:2335 70:2336 71:2337 72:2338 73:2339 74:2340 75:2341 76:2342 77:2343 78:2344 79:2345 80:2346 81:2347 82:2348 83:2349 84:2350 85:2351 86:2352 87:2353+2354 88:2355 89:2356 90:2357 91:2358 92:2359 93:2360 94:2361 95:2362 96:2363 97:2364 98:2365 99:2366 100:2367 101:2368 102:2369 103:2370 104:2371 105:2372 106:2373 107:2374 108:2375 109:2376 110:2377 111:2378 112:2379+2380 113:2381 114:2382 115:2383 116:2384 117:2385 118:2386+2387",
-      "reasons": {
-        ":2325": "Not text: a picture.",
-        "59:": "Not text: a picture."
-      }
-    },
-    {
-      "chapter": 30,
-      "sourceId": "5c57e9668474d0f6",
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
-      "matches": "1+2:2389+2390 3:2391 4:2392 5:2393 6:2394 7:2395 8:2396 9:2397 10:2398 11:2399 12:2400 13:2401 14:2402 15:2403 16:2404 17:2405 18:2406 19:2407 20:2408 21:2409 22:2410+2411 23:2412 24:2413 25:2414 26:2415 27:2416 28:2417 29:2418 30:2419 31:2420 32:2421 33:2422 34:2423 35:2424 36:2425 37:2426 38:2427 39:2428 40:2429 41:2430 42:2431 43:2432 44:2433 45:2434 46:2435 47:2436 48:2437 49:2438 50:2439 51:2440 52:2441 53:2442 54:2443 55:2444 56:2445 57:2446 58:2447 59:2448 60:2449 61:2450 62:2451 63:2452 64:2453 65:2454 66:2455 67:2456 68:2457 69:2458 70:2459 71:2460 72:2461 73:2462 74:2463 75:2464 76:2465 77:2466 78:2467 79:2468 80:2469 81:2470 82:2471 83:2472 84:2473 85:2474 86:2475 87:2476 88:2477 89:2478 90:2479 91:2480 92:2481 93:2482 94:2483 95:2484 96:2485 97:2486 98:2487 99:2488 100:2489 101:2490 102:2491 103:2492 104:2493 105:2494 106:2495 107:2496 108:2497 109:2498 110:2499 111:2500 112:2501 113:2502 114:2503 115:2504 116:2505 117:2506 118:2507 119:2508 120:2509 121:2510 122:2511 123:2512 124:2513 125:2514 126:2515 127:2516 128:2517 129:2518 130:2519 131:2520 132:2521 133:2522 134:2523 135:2524 136:2525 137:2526 138:2527 139:2528 140:2529 141:2530 142:2531 143:2532 144:2533 145:2534 146:2535 147:2536 148:2537 149:2538 150:2539 151:2540 152:2541 153:2542 154:2543 155:2544 156: 157:2545",
-      "reasons": {
-        "156:": "This site's line on how to read the table, which stands in place of the source's diagram."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-cfd5-73a2-a5fa-5c6e7c88af36",
-      "chapter": 5,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:16.629Z"
-    },
-    {
-      "id": "01a29df4-d0e1-71c4-9560-e4194866606b",
-      "chapter": 7,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:16.897Z"
-    },
-    {
-      "id": "01a29df4-d18c-7293-9d27-43c3ac371eb7",
-      "chapter": 8,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:17.068Z"
-    },
-    {
-      "id": "01a29df4-d261-741d-bea7-82230655b001",
-      "chapter": 13,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:17.281Z"
-    },
-    {
-      "id": "01a29df4-d344-7055-970b-62fd9ffb6eca",
-      "chapter": 19,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:17.508Z"
-    },
-    {
-      "id": "01a29df4-d41c-7689-99cd-2a6af3bc1a6e",
-      "chapter": 20,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:17.724Z"
-    },
-    {
-      "id": "01a29df4-d4fa-73fe-97cf-dbeac742f232",
-      "chapter": 21,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:17.946Z"
-    },
-    {
-      "id": "01a29df4-d5d2-725c-9f19-8f01e8974abf",
-      "chapter": 22,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:18.162Z"
-    },
-    {
-      "id": "01a29df4-d68d-7760-976a-2872466b01a6",
-      "chapter": 25,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:18.349Z"
-    },
-    {
-      "id": "01a29df4-d7df-7748-a7b3-a639a7f33af9",
-      "chapter": 26,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:18.687Z"
-    },
-    {
-      "id": "01a29df4-d8fb-7778-9468-16f7616273e5",
-      "chapter": 28,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:18.971Z"
-    },
-    {
-      "id": "01a29df4-d9e4-71d1-a542-57768cc4f696",
-      "chapter": 29,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:19.204Z"
-    },
-    {
-      "id": "01a29e0c-316a-72b7-a883-995ff008541a",
-      "chapter": 7,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:48.938Z"
-    },
-    {
-      "id": "01a29e0c-326d-73a4-90cc-70a0fbdeaa41",
-      "chapter": 22,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:49.197Z"
-    },
-    {
-      "id": "01a29e0c-340c-7483-a30f-8c5c558894e6",
-      "chapter": 5,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:49.612Z"
-    },
-    {
-      "id": "01a29e0c-351c-716d-b911-3289f38b0c1f",
-      "chapter": 28,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:49.884Z"
-    },
-    {
-      "id": "01a29e0d-25d1-7228-b27c-264f803232af",
-      "chapter": 22,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:59:51.505Z"
-    },
-    {
-      "id": "01a29e4e-90b6-76ad-8630-a9371537c29f",
-      "chapter": 1,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:18.710Z"
-    },
-    {
-      "id": "01a29e4e-9254-77ba-a0fd-944b583a588b",
-      "chapter": 2,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:19.124Z"
-    },
-    {
-      "id": "01a29e4e-9383-7576-a271-08e8e34de3ad",
-      "chapter": 3,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:19.427Z"
-    },
-    {
-      "id": "01a29e4e-94af-7651-b6f4-cbe9c0a76d4a",
-      "chapter": 4,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:19.727Z"
-    },
-    {
-      "id": "01a29e4e-9aff-75ce-83d1-98dfc4cb1c48",
-      "chapter": 5,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:21.343Z"
-    },
-    {
-      "id": "01a29e4e-9d2e-7287-9648-db97d621b974",
-      "chapter": 6,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:21.902Z"
-    },
-    {
-      "id": "01a29e4e-a1a5-7496-98cf-c724cb52e745",
-      "chapter": 7,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:23.045Z"
-    },
-    {
-      "id": "01a29e4e-a2fe-741c-ac0a-249da55bd27f",
-      "chapter": 8,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:23.390Z"
-    },
-    {
-      "id": "01a29e4e-a45f-7205-9598-d67ef51df7a1",
-      "chapter": 9,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:23.743Z"
-    },
-    {
-      "id": "01a29e4e-a574-7358-acd8-e098a10f1683",
-      "chapter": 10,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:24.020Z"
-    },
-    {
-      "id": "01a29e4e-a6ff-7498-8395-543c298a31b1",
-      "chapter": 11,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:24.415Z"
-    },
-    {
-      "id": "01a29e4e-a96e-7290-bc8b-45dc9462d517",
-      "chapter": 12,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:25.038Z"
-    },
-    {
-      "id": "01a29e4e-ab36-766f-a706-5959c5e53b5c",
-      "chapter": 13,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:25.494Z"
-    },
-    {
-      "id": "01a29e4e-ad98-7184-ae6a-713e6ea7dfca",
-      "chapter": 14,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:26.104Z"
-    },
-    {
-      "id": "01a29e4e-aec2-71f5-9f69-7d9fc125490a",
-      "chapter": 15,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:26.402Z"
-    },
-    {
-      "id": "01a29e4e-afc9-7498-87ce-c538dfdc016f",
-      "chapter": 16,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:26.665Z"
-    },
-    {
-      "id": "01a29e4e-b0ed-77ee-b533-105bb7c668a2",
-      "chapter": 17,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:26.957Z"
-    },
-    {
-      "id": "01a29e4e-b1da-7745-bb5a-2753e3d24cad",
-      "chapter": 18,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:27.194Z"
-    },
-    {
-      "id": "01a29e4e-b543-7150-9775-2be06934b850",
-      "chapter": 19,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:28.067Z"
-    },
-    {
-      "id": "01a29e4e-b70b-778b-8e07-a1b8e3eb5559",
-      "chapter": 20,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:28.523Z"
-    },
-    {
-      "id": "01a29e4e-b980-70a7-9dc0-a6f56d23ed31",
-      "chapter": 21,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:29.152Z"
-    },
-    {
-      "id": "01a29e4e-bb8b-76ab-b91c-1d7cf27062d9",
-      "chapter": 22,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:29.675Z"
-    },
-    {
-      "id": "01a29e4e-bd62-7511-b379-516939ae9111",
-      "chapter": 23,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:30.146Z"
-    },
-    {
-      "id": "01a29e4e-bf1d-7359-b4ac-c4213250b6f1",
-      "chapter": 24,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:30.589Z"
-    },
-    {
-      "id": "01a29e4e-c04f-74b6-a5e2-423c638feba0",
-      "chapter": 25,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:30.895Z"
-    },
-    {
-      "id": "01a29e4e-c259-76a2-aeef-d4d4129e4707",
-      "chapter": 26,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:31.417Z"
-    },
-    {
-      "id": "01a29e4e-caa0-719a-885f-88f186846ea6",
-      "chapter": 27,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:33.536Z"
-    },
-    {
-      "id": "01a29e4e-ce62-7782-8b9d-34cd730a9533",
-      "chapter": 28,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:34.498Z"
-    },
-    {
-      "id": "01a29e4e-d1ed-7702-895e-0289e7dd0a8e",
-      "chapter": 29,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:35.405Z"
-    },
-    {
-      "id": "01a29e4e-ea1d-7050-9402-20be47036ba5",
-      "chapter": 30,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:41.597Z"
-    },
-    {
-      "id": "01a29e55-b148-76cc-9af0-3664e92ef631",
-      "chapter": 28,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:05.800Z"
-    },
-    {
-      "id": "01a29e56-2788-7312-a638-dbedf74e0d70",
-      "chapter": 5,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:36.072Z"
-    },
-    {
-      "id": "01a29e56-27f1-70f4-a8dc-16804d730aa8",
-      "chapter": 17,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:36.177Z"
-    },
-    {
-      "id": "01a29e57-fa3c-7463-983b-40642d2a076b",
-      "chapter": 30,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:21:35.548Z"
-    },
-    {
-      "id": "01a29e59-9db1-7446-ac0a-553330794fae",
-      "chapter": 4,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:22.929Z"
-    },
-    {
-      "id": "01a29e59-9f32-70c6-9a35-b7f81c144ec3",
-      "chapter": 6,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:23.314Z"
-    },
-    {
-      "id": "01a29e59-a75c-7503-abf3-b15de4c0aca1",
-      "chapter": 27,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:25.404Z"
-    },
-    {
-      "id": "01a29e59-b427-711a-845b-f1c287984845",
-      "chapter": 30,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:28.679Z"
-    },
-    {
-      "id": "01a29e5a-310d-772c-8a3b-8997eea86c5d",
-      "chapter": 30,
-      "sourceId": "5c57e9668474d0f6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:24:00.653Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 124 matched Arabic paragraphs against 151 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا آتٍ من أرضٍ في اللُّجّة الساطعة بالشمس،\\ حيث تنبت الحدا\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «جزر المباركين، كما يقولون،\\ جزر المباركين،\\ هادئة سعيدة ليل\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «عن بروميثيوس، كيف بلا خوف\\ على حصون أولمبوس اللامعة\\ وضع قد\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «الإله الصانع الأعرج،\\ الشهير، شكّل من الطين الليّن\\ صورة عذ"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ea1b8f3bbbb5011cd31c2b97da39eaf22626b8b253f6ca0d2923899d124fdd84",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 47 matched Arabic paragraphs against 58 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "fb919dc4ed41bb028528f81ec39ef028b54cb9b20cdab3bb88e4510f29c7b16b",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 16 matched Arabic paragraphs against 18 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "5be2fb3de8a2d1266de9b0c6f19e33caed749fde67d69d8c0a8b5cb804672c7a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 26 matched Arabic paragraphs against 32 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "cbcc03e0ba189940d27281035b2b7977f50aa5ae22b416e1890e106dea3c8119",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 150 matched Arabic paragraphs against 191 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم التفت على الغراب،\\ \"أيها الثرثار الماجن! انظر مصيرك!\\ لن\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «ثم الملك أدميتوس، الذي كان\\ ذا ذوق نقي بحق إلهي،\\ قضى بأن غ\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «خفّفي، أيتها الهاربة الجميلة، خفّفي سرعتك،\\ وأطردي مخاوفك، \nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «أورفيوس بعوده جعل الأشجار،\\ وقمم الجبال المتجمدة،\\ تحني نفس"
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "16ae1075b18cc2629b36635a5922d8aa618c7f52c0bda7eee45ecb2fcc1a78bc",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 53 matched Arabic paragraphs against 64 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×)."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "e2bf47190c2b1522f55b14db57ea01b64cc3c33d6ca3454223e5808795e5ceda",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 140 matched Arabic paragraphs against 169 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «خد» (1×).\nwarn: Word that may be colloquial «دي» (1×)."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «ناب الخنزير الأبيض قد اخترق فخذه البيضاء.\\ * * * * *\\ «يرقد"
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "4566572551c61cbe5f42109b01c84aa1dfab02c6f2efa2f46620e5c7b8ec23ea",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 36 matched Arabic paragraphs against 44 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "daabe5952d6c706795f51aae3caf82df9873397bd1eb9bc83fa12d0daabb4204",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 34 matched Arabic paragraphs against 37 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×)."
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "951080959a3d0f326a0467b68c4fc376b82bc7021c5c42804ab933cc5b795bd3",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 25 matched Arabic paragraphs against 29 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "13ea8e7ee3e364b9448858f397394eb8bd60d1f6f99eb2ce683934e8abd24bde",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 51 matched Arabic paragraphs against 59 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "6cdb88d07e84ca2551fc993d11bd53124251ff0b6a87f6c045a11617e9629066",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 63 matched Arabic paragraphs against 79 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "60587be39ec8ed7b344926b0796050aa5a11824e55646b80c64c3a151423773d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 58 matched Arabic paragraphs against 74 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×)."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "a033892df78b590a1b37022b2b38dbe6f7d5dc6ff2fb489b23f636162862d069",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 71 matched Arabic paragraphs against 83 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "f0b019bbfb98d2503945462d435b81612dd69a2435e5b2b1d9db15dd126496de",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 27 matched Arabic paragraphs against 29 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "86cfbf9a73187ee5391d876bd7b3c3c265479a4b0af93a85021274ef02c8a187",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 14 matched Arabic paragraphs against 17 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again inside its paragraph, or a » is missing in it: «أنا يانوس؛ أقدم الحكام؛\\ أنظر إلى الأمام، وإلى الوراء، وإلى"
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "130eb16bfa1b9f339717a737433fca00c1ca4eb76e5714ca3221dca24381e441",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 22 matched Arabic paragraphs against 25 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "213048527ca899f31c2679014a8a2ac7d456d053b14bd536222ef6ce4482a6c6",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 13 matched Arabic paragraphs against 15 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c612ef809ddb5cbbe69a8f1b76f20776a74abc4e04e5bc6a503022d459c2894d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "de696fe006d947004a9eb234e9ab38dd260018dd8f41188078f92b733b4d0853",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×)."
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "919d10ef56648a93a97cf86c5be849300162da6f4dcc767c2968a81bccb3871a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «آمال» (1×)."
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "bfa5d67b9bbf801f66e431a778850bfd087df3282d53d25d79d12aee8c497b7d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "71b5f49a780b04507510699031d45d9837e964be83092707a0256ba8b8bafd43",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «تميزا تميزا»."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "bf5dad4c811afcdf199b8f718e3d8094e0562108e59dcebbb907bc67b9d4eae0",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "2f9d95f127c3a0e80327a1cc24efb95c1eea7a889291b0261528f7e8108393ca",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "7bc7dbc7baa0898c8b9922228da5470e99a0f641a3a43750828571c7bcadf0ad",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 26,
-      "chapterHash": "07008f5cc7181e11da101f7af4da87a13e664bdc565669552971f582924cf0ca",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «زي» (1×)."
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 27,
-      "chapterHash": "e002b9e5b9cfab384718d694aa93711e858b1f41fd7c640acb36907fa55f3768",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 28,
-      "chapterHash": "93d1f72a6f693540c2e325c5681e0897f54c764992b2ff856af9306ae3f2660c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×)."
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 29,
-      "chapterHash": "d5be26e7d1cdb090b9cbcfe1f1c74de39524d9df7890083cb7cd50d733179aff",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (8×)."
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «مينوس مينوس»."
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 30,
-      "chapterHash": "4ed9bebde8511fb8428edfebe1d28484cd2d3177976755a4b3c52fa70a138f0c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

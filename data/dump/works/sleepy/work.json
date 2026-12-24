@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T11:43:13.000Z",
   "position": 77,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 54,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "النعاس",
       "note": null,
-      "bodyHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 70,
+      "sourceHash": "4a543fced2971c2cd330c0c10320424835a03fc41ba97fcc72243a7e3e94b633",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-aa6f-737c-9b25-6cb136da46d9",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-aa6f-737c-9b25-6cb136da46d9",
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "sourceHash": "4a543fced2971c2cd330c0c10320424835a03fc41ba97fcc72243a7e3e94b633",
-      "matches": "1: 2:9 3:10+11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24 17:25 18:26 19:27 20:28 21:29 22:30 23:31 24:32 25:33 26:34 27:35 28:36 29:37 30:38 31:39 32:40 33:41 34:42 35:43 36:44 37:45 38:46 39:47 40:48 41:49 42:50 43:51 44:52 45:53 46:54 47:55 48:56 49:57+58 50:59 51:60 52:61 53:62 54:63 55:64 56:65 57:66 58:67 59:68 60:69 61:70",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-df8e-77a4-bd91-6f108214dfb9",
-      "chapter": 1,
-      "sourceId": "01a2939f-aa6f-737c-9b25-6cb136da46d9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:20.654Z"
-    },
-    {
-      "id": "01a29e4e-f9b8-7354-af2c-e12fe3a917e7",
-      "chapter": 1,
-      "sourceId": "01a2939f-aa6f-737c-9b25-6cb136da46d9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:45.592Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a4ec12b20ae2ad199e6e38e698a471f93c8e3d69935c6892bc6d82e2e9e1d59b",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

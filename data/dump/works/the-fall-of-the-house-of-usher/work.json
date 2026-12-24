@@ -12,6 +12,9 @@
   "position": 96,
   "batch": "B01",
   "evidence": "draft only",
+  "priority": null,
+  "translatingSince": null,
+  "clearedReason": null,
   "authors": [
     {
       "author": "إدغار آلان بو",
@@ -60,7 +63,6 @@
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "30a14f75c0ebe85b",

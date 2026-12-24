@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:36:21.000Z",
   "position": 105,
   "batch": "B14",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 76,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "ليف تولستوي",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "ثلاثة أسئلة",
       "note": null,
-      "bodyHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "draftSession": null
+      "sourceFrom": 1,
+      "sourceTo": 21,
+      "sourceHash": "4af9b4751beefffb65082beeefa8fd9ce96649f9f52d533038509913de7e867c",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-ce91-767c-8e1d-d0cea34996f0",
@@ -55,85 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-ce91-767c-8e1d-d0cea34996f0",
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "sourceHash": "4af9b4751beefffb65082beeefa8fd9ce96649f9f52d533038509913de7e867c",
-      "matches": "1: 2+3:1 4:2 5:3 6:4 7:5 8:6 9:7 10:8 11+12+13+14+15+16+17+18:9 19:10 20:11 21:12+13+14+15 22:16 23:17 24:18 25:19 26:20 27+28+29+30+31:21",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-db20-7659-a116-a51073d97fc3",
-      "chapter": 1,
-      "sourceId": "01a2939f-ce91-767c-8e1d-d0cea34996f0",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:48.832Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 30 matched Arabic paragraphs against 21 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f52e088827fa2a72ad236a4bea497b79f1f1109070d93154b7eba60c331711f5",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

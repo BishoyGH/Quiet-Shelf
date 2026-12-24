@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:36:21.000Z",
   "position": 104,
   "batch": "B14",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 143,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "ليف تولستوي",
@@ -24,17 +27,69 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "بماذا يحيا الناس",
       "note": null,
-      "bodyHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 279,
+      "sourceHash": "366b37aad954a20c973a2fa695732f12811fae98e6602f266a2504673517cbad",
+      "marks": [
+        {
+          "after": 17,
+          "text": "## ١"
+        },
+        {
+          "after": 25,
+          "text": "## ٢"
+        },
+        {
+          "after": 49,
+          "text": "## ٣"
+        },
+        {
+          "after": 81,
+          "text": "## ٤"
+        },
+        {
+          "after": 120,
+          "text": "## ٥"
+        },
+        {
+          "after": 139,
+          "text": "## ٦"
+        },
+        {
+          "after": 187,
+          "text": "## ٧"
+        },
+        {
+          "after": 209,
+          "text": "## ٨"
+        },
+        {
+          "after": 236,
+          "text": "## ٩"
+        },
+        {
+          "after": 245,
+          "text": "## ١٠"
+        },
+        {
+          "after": 259,
+          "text": "## ١١"
+        },
+        {
+          "after": 268,
+          "text": "## ١٢"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
@@ -55,150 +110,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "sourceHash": "366b37aad954a20c973a2fa695732f12811fae98e6602f266a2504673517cbad",
-      "matches": "1: 2:8 3:9+10+11+12 4:13 5:14 6:15+16 7:17 8: 9:18 10:19 11:20 12:21 13:22+23 14:24 15:25 16:26 :27 17:28 18:29+30 19:31+32+33+34 20:35 21:36 22:37 23:38+39 24:40 25:41 26:42 27:43 28:44 29:45 30:46 31:47+48 32:49 33:50 :51 34:52 35:53 36:54 37:55 38:56 39:57 40:58 41:59 42:60 43:61 44:62 45:63 46:64 47:65 48:66 49:67+68 50:69 51:70 52:71 53:72 54:73 55:74+75 56:76 57:77 58:78 59:79 60:80 61:81 62:82 :83 63:84+85 64:86 65:87+88 66:89 67:90 68:91 69:92 70:93 71:94 72:95+96 73:97 74:98 75:99 76:100 77:101 78:102 79:103 80:104 81:105 82:106 83:107 84:108 85:109 86:110 87:111 88:112 89:113 90:114+115 91:116 92:117 93:118 94:119 95:120 96:121 :122 97:123 98:124+125+126 99:127 100:128 101:129 102:130 103:131 104:132 105:133 106:134 107:135 108:136 109:137 110:138+139 111:140 :141 112:142 113:143 114:144 115:145+146+147+148 116:149 117:150 118:151 119:152 120:153 121:154 122:155 123:156 124:157 125:158+159+160+161 126:162 127:163 128:164 129:165 130:166+167 131:168 132:169 133:170 134:171 135:172 136:173 137:174 138:175 139:176 140:177 141:178 142:179 143:180 144:181+182+183+184 145:185 146:186 147:187 148:188 149:189+190+191 150:192 151:193 152:194 153:195 154:196 155:197 156:198+199 157:200 158:201 159:202 160:203 161:204 162:205 163:206 164:207 165:208+209 166:210 :211 167:212 168:213 169:214 170:215 171:216 172:217 173:218 174:219 175:220 176:221 177:222 178:223 179:224+225+226+227+228 180:229 181:230 182:231+232 183:233 184:234 185:235 186:236 187:237 :238 188:239 189:240 190:241 191:242 192:243+244 193:245 194:246 195:247+248+249+250 196:251 197:252+253+254 198:255 199:256+257+258+259 200:260 201:261+262+263+264 202:265 203:266 204:267 205:268 206:269 :270 207:271 208:272 209:273 210:274 211:275 212:276 213:277 214:278 215:279",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "8:": "Not text: a heading.",
-        "13:22+23": "source 23 joined by hand to arabic 13",
-        ":27": "Not text: a link of the web page.",
-        ":51": "Not text: a link of the web page.",
-        "49:67+68": "source 67 joined by hand to arabic 49",
-        ":83": "Not text: a link of the web page.",
-        "63:84+85": "source 84 joined by hand to arabic 63",
-        "65:87+88": "source 88 joined by hand to arabic 65",
-        "90:114+115": "source 114 joined by hand to arabic 90",
-        ":122": "Not text: a link of the web page.",
-        ":141": "Not text: a link of the web page.",
-        "130:166+167": "source 167 joined by hand to arabic 130",
-        ":211": "Not text: a link of the web page.",
-        ":238": "Not text: a link of the web page.",
-        "192:243+244": "source 243 joined by hand to arabic 192",
-        ":270": "Not text: a link of the web page."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e54-8227-7126-a0c0-3f0be14ee1f6",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:48.199Z"
-    },
-    {
-      "id": "01a29e56-4682-76d6-98eb-e587a33192bd",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.002Z"
-    },
-    {
-      "id": "01a29e56-46f6-74f7-8321-5b555b7e26ff",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.118Z"
-    },
-    {
-      "id": "01a29e56-4780-717b-8f1c-0ff647b4eedb",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.256Z"
-    },
-    {
-      "id": "01a29e56-47e6-708d-9774-bdb64279821b",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.358Z"
-    },
-    {
-      "id": "01a29e56-4864-713e-9fcb-4ef2574ed38c",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.484Z"
-    },
-    {
-      "id": "01a29e56-48d9-71ae-b5b2-bc49032be6d1",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.601Z"
-    },
-    {
-      "id": "01a29e56-494f-7460-8cdf-bfe89434b068",
-      "chapter": 1,
-      "sourceId": "01a2939f-c2fc-717f-8883-cf7ff7dd9ed4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:44.719Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 213 matched Arabic paragraphs against 264 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «يتعلم يتعلم».\nwarn: Doubled word «طق طق».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «مضى نحو ست سنين منذ مات أبوهما وأمهما، كلاهما في أسبوع واحد\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: وفهم سيمون وماتريونا من الذي كان يعيش معهما، ومن الذي كسواه \nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «قد تعلمت أن جميع الناس لا يحيون بعنايتهم بأنفسهم بل بالمحبة"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "360ae4561396d2d9a12861e23624f80d283faf65afee5ab9bda5d0fe023ff865",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

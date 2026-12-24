@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T08:50:31.000Z",
   "position": 75,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 151,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,74 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "اليعسوب",
       "note": null,
-      "bodyHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "draftSession": null
+      "sourceFrom": 5,
+      "sourceTo": 226,
+      "sourceHash": "6730c86e86b8597d0e2cfc195c5bb26e3297da6c772c2a87f00767985d566a15",
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 15,
+          "text": "## ٢"
+        },
+        {
+          "after": 38,
+          "text": "## ٣"
+        },
+        {
+          "after": 56,
+          "text": "## ٤"
+        },
+        {
+          "after": 79,
+          "text": "## ٥"
+        },
+        {
+          "after": 122,
+          "text": "## ٦"
+        },
+        {
+          "after": 155,
+          "text": "## ٧"
+        },
+        {
+          "after": 182,
+          "text": "## ٨"
+        }
+      ],
+      "skips": [
+        {
+          "paragraph": 11,
+          "reason": "Not text: a line of the web page."
+        },
+        {
+          "paragraph": 40,
+          "reason": "Not text: a line of the web page."
+        },
+        {
+          "paragraph": 58,
+          "reason": "Not text: a line of the web page."
+        },
+        {
+          "paragraph": 81,
+          "reason": "Not text: a line of the web page."
+        },
+        {
+          "paragraph": 186,
+          "reason": "Not text: a line of the web page."
+        }
+      ]
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-a88f-7528-aa25-094c8322ec35",
@@ -55,162 +115,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "sourceHash": "6730c86e86b8597d0e2cfc195c5bb26e3297da6c772c2a87f00767985d566a15",
-      "matches": "1: 2: 3:5 4:6 5:7 6:8 7:9 8:10 :11 :12 :13 :14 9:15 10:16 :17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25+26:32 27:33 28:34 29:35 30:36 31:37 32:38 :39 :40 33:41 :42 34:43 35:44 36:45 37:46 38:47 39:48 40:49 41:50 42:51 43:52 44:53 45:54 46:55 47:56 :57 :58 48:59 :60 49:61 50:62 51:63 52:64 53:65 54:66 55:67 56:68 57:69 58:70 59:71 60:72 61+62:73 63:74 64:75 65:76 66:77 67:78 68:79 :80 :81 69:82 70+71:83+84 72:85 73:86 74:87 75:88 76:89 77:90 78:91 79:92 80:93 81:94 82:95 83:96 84:97 85:98 86:99 87:100 88:101 89:102 90:103 91+92:104 93:105 94:106 95:107 96:108 97:109 98:110 99:111 100:112 101:113 102:114 103:115 104:116+117+118+119 :120 :121 105:122 106:123 :124 107:125 108:126 109:127 110+111+112:128 113:129 114:130 115:131 116:132 117:133 118:134 119:135 120+121:136 122:137 123:138 124:139 125:140 126:141 127:142 128:143 129:144 130:145 131:146 132:147 133:148+149+150+151 :152 :153 :154 134:155 135:156 :157 136:158 137:159 138+139:160 140:161 141:162 142:163 143:164 144:165 145:166 146:167 147+148:168 149:169 150:170 151:171 152:172 153:173 154:174 155:175 156:176 157:177 158:178 159:179 160:180+181+182 :183 :184 :185 :186 161:187 :188 162:189 163:190 164:191 165:192 166:193 167:194 168:195 169:196 170:197 171+172:198 173+174:199 175:200 176:201 177:202 178:203 179:204 180:205 181:206 182:207+208 183:209 184:210 185:211 186:212 187:213 188:214 189:215 190:216 191:217 192:218 193:219 194:220 195:221 196:222+223 197:224 198:225 199:226",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a heading.",
-        ":11": "Not text: a line of the web page.",
-        ":12": "Not text: a link of the web page.",
-        ":13": "Not text: a note by the editors of the web page.",
-        ":14": "Not text: a link of the web page.",
-        ":17": "Not text: a link of the web page.",
-        ":39": "Not text: a link of the web page.",
-        ":40": "Not text: a line of the web page.",
-        ":42": "Not text: a link of the web page.",
-        ":57": "Not text: a link of the web page.",
-        ":58": "Not text: a line of the web page.",
-        ":60": "Not text: a link of the web page.",
-        ":80": "Not text: a link of the web page.",
-        ":81": "Not text: a line of the web page.",
-        "91+92:104": "arabic 91 joined by hand to source 104",
-        ":120": "Not text: a note by the editors of the web page.",
-        ":121": "Not text: a link of the web page.",
-        ":124": "Not text: a link of the web page.",
-        ":152": "Not text: a note by the editors of the web page.",
-        ":153": "Not text: a note by the editors of the web page.",
-        ":154": "Not text: a link of the web page.",
-        ":157": "Not text: a link of the web page.",
-        ":183": "Not text: a note by the editors of the web page.",
-        ":184": "Not text: a note by the editors of the web page.",
-        ":185": "Not text: a link of the web page.",
-        ":186": "Not text: a line of the web page.",
-        ":188": "Not text: a link of the web page.",
-        "173+174:199": "arabic 174 joined by hand to source 199"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e54-4e00-744e-b31b-17b046a961af",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:34.848Z"
-    },
-    {
-      "id": "01a29e56-34e4-710a-8042-2d188fad333f",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:39.492Z"
-    },
-    {
-      "id": "01a29e56-3558-703b-91c2-d571d73338a6",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:39.608Z"
-    },
-    {
-      "id": "01a29e56-35d6-71c2-ab7f-2da348b4a3e3",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:39.734Z"
-    },
-    {
-      "id": "01a29e56-3650-7611-813a-8417043f5500",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:39.856Z"
-    },
-    {
-      "id": "01a29e56-36c9-73d7-860b-61148421a508",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:39.977Z"
-    },
-    {
-      "id": "01a29e56-373b-700e-b455-42f8c49451fd",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.091Z"
-    },
-    {
-      "id": "01a29e56-37b5-72ad-a927-e4eef0016d72",
-      "chapter": 1,
-      "sourceId": "01a2939f-a88f-7528-aa25-094c8322ec35",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.213Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «تيك تيك».\nwarn: Doubled word «تيك تيك»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c4ccd47d8a7ddc3a580e914047fee62d06e4d5551e55c38b76c2562ddc6a5eab",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -34,7 +34,6 @@ function ctx(body: string, extra: Partial<Context> = {}): Context {
     sourceTexts: {},
     glossary: [],
     bibleQuotes: [],
-    images: [],
     linkStatus: new Map(),
     allow: () => false,
     ...extra,

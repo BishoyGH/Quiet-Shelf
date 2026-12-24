@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:47:40.000Z",
   "position": 92,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 112,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -32,24 +35,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الفوضى الزاحفة",
       "note": null,
-      "bodyHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 17,
+      "sourceHash": "2054c21c2c78511fa5bac096cfdf0829980153f92628c1a3fb3db5ae07122c13",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-92c6-753d-82e3-b59ba7d2af01",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "1462cff0923713f9",
@@ -61,99 +60,8 @@
       "textHash": "2054c21c2c78511fa5bac096cfdf0829980153f92628c1a3fb3db5ae07122c13"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "1462cff0923713f9",
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "sourceHash": "2054c21c2c78511fa5bac096cfdf0829980153f92628c1a3fb3db5ae07122c13",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-297a-76ec-92ce-009fd5067b91",
-      "chapter": 1,
-      "sourceId": "1462cff0923713f9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:57.818Z"
-    },
-    {
-      "id": "01a29e54-4294-7781-84bd-b829c56dd34c",
-      "chapter": 1,
-      "sourceId": "1462cff0923713f9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:31.924Z"
-    },
-    {
-      "id": "01a29e55-b299-70cc-b066-c7e3d5259765",
-      "chapter": 1,
-      "sourceId": "1462cff0923713f9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:06.137Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "89d055ba96d2244e68843f22164435e686b8630d034a40e1129326c60973306f",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

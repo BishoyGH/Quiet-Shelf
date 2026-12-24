@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:35:32.000Z",
   "position": 86,
   "batch": "B12",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 62,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,24 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "كمان روتشيلد",
       "note": "تتضمن القصة عبارات وصورًا نمطية مسيئة لليهود على ألسنة شخصياتها وفي السرد، كما وردت في الأصل.",
-      "bodyHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "draftSession": null
+      "sourceFrom": 10,
+      "sourceTo": 76,
+      "sourceHash": "5272822782eff05903f04016dc6eefd5184b0f85dbe981d0b38d5dca544d8af1",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-5243-7314-90db-4bb331495241",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-b37c-7457-b361-bf93664c39b1",
@@ -62,107 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-b37c-7457-b361-bf93664c39b1",
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "sourceHash": "5272822782eff05903f04016dc6eefd5184b0f85dbe981d0b38d5dca544d8af1",
-      "matches": "1: 2:10 3:11 4:12 5+6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41+42 35:43 36:44 37:45 38:46 39:47+48 40:49 41:50 42:51 43:52 44:53 45:54 46:55 47:56 48:57 49:58 50:59 51:60 52+53+54+55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70 65:71 66:72 67:73+74 68:75 69:76",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "5+6:13": "arabic 5 joined by hand to source 13"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-de97-76fa-ae29-0fa101223dbf",
-      "chapter": 1,
-      "sourceId": "01a2939f-b37c-7457-b361-bf93664c39b1",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:20.407Z"
-    },
-    {
-      "id": "01a29e0c-5153-75eb-b356-8b8b3feafe94",
-      "chapter": 1,
-      "sourceId": "01a2939f-b37c-7457-b361-bf93664c39b1",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:57.107Z"
-    },
-    {
-      "id": "01a29e4e-f861-7670-a54d-767571ad8010",
-      "chapter": 1,
-      "sourceId": "01a2939f-b37c-7457-b361-bf93664c39b1",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:45.249Z"
-    },
-    {
-      "id": "01a29e56-2b36-73c3-ada6-626b4fce3d38",
-      "chapter": 1,
-      "sourceId": "01a2939f-b37c-7457-b361-bf93664c39b1",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:37.014Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7d5413a8c453b3821fb130eb908673fd86f0f2eb3862fff5b976ae7cb055711",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

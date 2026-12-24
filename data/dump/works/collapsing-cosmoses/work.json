@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:34:54.000Z",
   "position": 160,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 81,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "روبرت هـ. بارلو",
@@ -28,17 +31,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "أكوان تنهار",
       "note": "قطعة هزلية قصيرة غير مكتملة تسخر من قصص حروب الفضاء، تناوب الكاتبان على كتابتها.",
-      "bodyHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 16,
+      "sourceHash": "0d35595c33cd699600aabff74e09debfab4b898e563e8610647040f419685761",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "9fb6832b94cb86d0",
@@ -50,92 +56,8 @@
       "textHash": "0d35595c33cd699600aabff74e09debfab4b898e563e8610647040f419685761"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "9fb6832b94cb86d0",
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "sourceHash": "0d35595c33cd699600aabff74e09debfab4b898e563e8610647040f419685761",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-7b8d-7599-8ca7-0515f9ceae68",
-      "chapter": 1,
-      "sourceId": "9fb6832b94cb86d0",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:55.053Z"
-    },
-    {
-      "id": "01a29e4d-6c30-75b6-ae75-9fb4a04d241d",
-      "chapter": 1,
-      "sourceId": "9fb6832b94cb86d0",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:10:03.824Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c0ad61d571d26103ae3897eab9ccaa7a0ef67b4e76d3d7c687accb3e7931e6e2",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

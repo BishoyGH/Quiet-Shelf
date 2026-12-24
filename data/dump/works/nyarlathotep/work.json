@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:40:11.000Z",
   "position": 48,
   "batch": "B05",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 86,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "نيارلاثوتب",
       "note": null,
-      "bodyHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "draftSession": null
+      "sourceFrom": 1081,
+      "sourceTo": 1087,
+      "sourceHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "362882abe8689338",
@@ -46,85 +52,8 @@
       "textHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "362882abe8689338",
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "sourceHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe",
-      "matches": "1: 2:1081 3:1082 4:1083 5:1084 6:1085 7:1086 8:1087",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-eb54-7669-ae24-f29b9dc13d01",
-      "chapter": 1,
-      "sourceId": "362882abe8689338",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:41.908Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e8b08ad9255f9af4b200c610294e6b3459d4f0cfa66be536a308dcdff4063421",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

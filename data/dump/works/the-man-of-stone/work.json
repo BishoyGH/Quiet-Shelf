@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:45:24.000Z",
   "position": 124,
   "batch": "B07",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 138,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هيزل هيلد",
@@ -28,29 +31,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رجل الحجر",
       "note": "القصة منسوبة إلى هيزل هيلد، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها مشاهد عنف مروّعة وسادية بين زوجين.",
-      "bodyHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 64,
+      "sourceHash": "bacaa087aa61f30f2740742794eeb48fb594b1c7738692a6e763ba42320a032f",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e4b-f9c4-744c-867d-6186a0f75115",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-ad68-72a0-94ca-da327733e0a0",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "bfc42c790a2e8b92",
@@ -62,99 +56,8 @@
       "textHash": "bacaa087aa61f30f2740742794eeb48fb594b1c7738692a6e763ba42320a032f"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "bfc42c790a2e8b92",
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "sourceHash": "bacaa087aa61f30f2740742794eeb48fb594b1c7738692a6e763ba42320a032f",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26 23:27 24:28 25:29 26:30 27:31 28:32 29:33 30:34 31:35 32:36 33:37 34:38 35:39 36:40 37:41 38:42 39:43 40:44 41:45 42:46 43:47 44:48 45:49 46:50 47:51 48:52 49:53 50:54 51:55 52:56 53:57 54:58 55:59 56:60 57:61 58:62 59:63 60:64",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-3be2-72d3-9dd4-245866c85cc8",
-      "chapter": 1,
-      "sourceId": "bfc42c790a2e8b92",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:44.290Z"
-    },
-    {
-      "id": "01a29e50-1f35-7340-aa58-30a95e99aeea",
-      "chapter": 1,
-      "sourceId": "bfc42c790a2e8b92",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:00.725Z"
-    },
-    {
-      "id": "01a29e54-616a-7158-8cc6-67904d22424b",
-      "chapter": 1,
-      "sourceId": "bfc42c790a2e8b92",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:39.818Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «إيه» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: قال لي: «يا جاك، أنت تعرف هنري جاكسون الذي ذهب إلى كوخ وراء \nwarn: A quotation opens again over 19 paragraphs, or a » is missing in it: «٥ نوفمبر. اسمي دانيال موريس. يسمّونني هنا \"دان المجنون\" لأن\nwarn: A quotation opens again over 10 paragraphs, or a » is missing in it: «١٦ مارس، الرابعة صباحًا. هذه إضافة من روز س. موريس، على وشك"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "85bf185fcc731ce388a7f375e9be5008b63ef308cc20fbe786e20de98d2e7b17",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 189,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 42,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "المرآة",
       "note": null,
-      "bodyHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 57,
+      "sourceHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-9138-76fa-8a03-087ac95b892b",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "sourceHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9+10:15 11:16 12:17+18+19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54 48:55 49+50:56 51:57",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-375f-71e0-8ede-b6ab43a266d9",
-      "chapter": 1,
-      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:43.135Z"
-    },
-    {
-      "id": "01a29e50-159a-7321-a2e0-fa42d6b90ed1",
-      "chapter": 1,
-      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:58.266Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «إيه» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6defba11ce593d55cda696a02318e4624e6afef171f9135c046e9537863c000e",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

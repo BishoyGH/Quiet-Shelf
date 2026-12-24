@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T08:02:29.000Z",
   "position": 65,
   "batch": "B13",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 141,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "القبلة",
       "note": null,
-      "bodyHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 110,
+      "sourceHash": "0b99cb03fea02dd9ffc8230e3b48f0ebeac9f46ebed4e71a35791d57feaee415",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-b93a-7777-a8ba-0b9a1f5c78f1",
@@ -55,85 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-b93a-7777-a8ba-0b9a1f5c78f1",
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "sourceHash": "0b99cb03fea02dd9ffc8230e3b48f0ebeac9f46ebed4e71a35791d57feaee415",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27+28:33 29:34 30:35 31:36 32:37 33:38 34:39 35:40 36:41 37:42 38:43 39:44 40:45 41:46 42:47 43:48 44:49 45:50 46:51 47:52 48:53 49:54 50:55 51:56 52:57 53:58 54:59 55:60 56:61 57:62 58:63 59:64 60:65 61:66 62:67 63:68 64:69 65:70 66:71 67:72 68:73 69:74 70:75 71:76 72:77 73:78 74:79 75:80 76:81 77:82 78:83 79:84 80:85 81:86 82:87 83:88 84:89 85:90 86:91 87:92 88:93 89:94 90:95 91:96 92:97 93:98 94:99 95:100 96:101 97+98:102 99:103 100:104 101:105 102:106 103:107 104:108 105:109 106+107:110",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e54-5442-7664-b951-7f84fde57c82",
-      "chapter": 1,
-      "sourceId": "01a2939f-b93a-7777-a8ba-0b9a1f5c78f1",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:36.450Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «خد» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8ae90a0a02e5720c45f4b8a1b7601626199a790bd659e258ad46ec5316555104",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

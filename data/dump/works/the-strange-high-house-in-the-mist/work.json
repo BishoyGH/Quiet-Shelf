@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:43:11.000Z",
   "position": 127,
   "batch": "B05",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 124,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,29 +31,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "البيت العالي الغريب في الضباب",
       "note": null,
-      "bodyHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 30,
+      "sourceHash": "b92f4aca41d501bddf72ce3ff383239e944b1e6b24d3aa898a4bf58fa3f032d4",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-4ae5-7197-bbd7-8e0c4b572a6e",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e4b-ff44-7328-9ab5-c9270dd3e419",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "504ce21ca2222ad6",
@@ -62,85 +56,8 @@
       "textHash": "b92f4aca41d501bddf72ce3ff383239e944b1e6b24d3aa898a4bf58fa3f032d4"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "504ce21ca2222ad6",
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "sourceHash": "b92f4aca41d501bddf72ce3ff383239e944b1e6b24d3aa898a4bf58fa3f032d4",
-      "matches": "1: 2:8 3:9 4:10 5+6:11+12 7:13 8:14 9+10:15+16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-9459-76c2-9412-67213a4d38e1",
-      "chapter": 1,
-      "sourceId": "504ce21ca2222ad6",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:30.713Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «وأقرب وأقرب»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79e0be465bc16e9f1fedaf427c61dbf039a60e1ec937e0e1a79de61985f7151b",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

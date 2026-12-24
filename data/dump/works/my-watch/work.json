@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 195,
   "batch": "B09",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 69,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "مارك توين",
@@ -24,24 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "ساعتي",
       "note": null,
-      "bodyHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "draftSession": null
+      "sourceFrom": 11,
+      "sourceTo": 16,
+      "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-96d1-71bd-8d7c-71bc965a71c9",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "ebbda82acfa23362",
@@ -53,89 +52,8 @@
       "textHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "ebbda82acfa23362",
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
-      "matches": "1+2:11+12 3:13 4:14 5:15 6:16"
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-8c67-73b2-93d6-1e8e33286b5e",
-      "chapter": 1,
-      "sourceId": "ebbda82acfa23362",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:17.607Z"
-    },
-    {
-      "id": "01a29e54-2523-77bf-bbc0-4410c0b1f57f",
-      "chapter": 1,
-      "sourceId": "ebbda82acfa23362",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:24.387Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «قطعة قطعة».\nwarn: Doubled word «قطعة قطعة»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3e57d8c5b6ab30a0a6fe52d97b8fd3c108157526bafe7a2cf3def3e2bd24c910",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

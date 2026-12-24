@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:08:42.000Z",
   "position": 143,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 93,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رجل الدين الشرير",
       "note": null,
-      "bodyHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 26,
+      "sourceHash": "d71494553cce6e0622ec4a5765ee05f920d9a63c8db078673a5d22663d2aeb3d",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "cd102088bd0ddeb7",
@@ -46,85 +52,8 @@
       "textHash": "d71494553cce6e0622ec4a5765ee05f920d9a63c8db078673a5d22663d2aeb3d"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "cd102088bd0ddeb7",
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "sourceHash": "d71494553cce6e0622ec4a5765ee05f920d9a63c8db078673a5d22663d2aeb3d",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-62ce-76a3-9cd6-3f8845fee8f0",
-      "chapter": 1,
-      "sourceId": "cd102088bd0ddeb7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:12.494Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «زي» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «نعم، عاش هنا، لكنني لا أنصحك بفعل أي شيء. إن فضولك يجعلك غي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «إذن لم تتركه وشأنه! آسف. أعرف ما حدث. لقد حدث مرة من قبل، ل"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "87a90d7700a7d6263c972c477fee6b988bada1091926419ed8616b4012a7ca5d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

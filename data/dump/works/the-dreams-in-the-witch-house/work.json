@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:02:02.000Z",
   "position": 110,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 167,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,34 +31,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الأحلام في بيت الساحرة",
       "note": "تحمل القصة ألفاظ عصرها في وصف بعض الشخصيات، وقد أُبقي عليها كما وردت في الأصل.",
-      "bodyHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 115,
+      "sourceHash": "ac04483798cee10f20f4fc473b92df09c25cceb48b2b9e739f65e4f7ce093de2",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e4b-e617-740a-82c6-ddb0440c4a44",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-a6aa-76fb-88a6-1ecd59803f27",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e59-5ac2-72c7-97b0-8a4837e7e870",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "eeeb38f2ffa17447",
@@ -67,96 +56,8 @@
       "textHash": "ac04483798cee10f20f4fc473b92df09c25cceb48b2b9e739f65e4f7ce093de2"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "eeeb38f2ffa17447",
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "sourceHash": "ac04483798cee10f20f4fc473b92df09c25cceb48b2b9e739f65e4f7ce093de2",
-      "matches": "1+2:9+10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24 17:25 18:26 19:27 20:28 21:29 22:30 23:31 24:32 25:33 26:34 27:35 28:36 29:37 30:38 31:39 32:40 33:41 34:42 35:43 36:44 37:45 38:46 39:47 40:48 41:49 42:50 43:51 44:52 45:53 46:54 47:55 48:56 49:57 50:58 51:59 52:60 53:61 54:62 55:63 56:64 57:65 58:66 59:67 60:68 61:69 62:70 63:71 64:72 65:73 66:74 67:75 68:76 69:77 70:78 71:79 72:80 73:81 74:82 75:83 76:84 77:85 78:86 79:87 80:88 81:89 82:90 83:91 84:92 85:93 86:94 87:95 88:96 89:97 90:98 91:99 92:100 93:101 94:102 95:103 96:104 97:105 98:106 99:107 100:108 101:109 102:110 103:111 104:112 105:113 106:114 107:115"
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-5a0b-71b3-ad71-a22c99a3616c",
-      "chapter": 1,
-      "sourceId": "eeeb38f2ffa17447",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:10.251Z"
-    },
-    {
-      "id": "01a29e54-4677-71de-b4ff-43e07c39669a",
-      "chapter": 1,
-      "sourceId": "eeeb38f2ffa17447",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:32.919Z"
-    },
-    {
-      "id": "01a29e59-c937-76a9-99ef-7177fc45bd3e",
-      "chapter": 1,
-      "sourceId": "eeeb38f2ffa17447",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:34.071Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (3×).\nwarn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «إيه» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ecf8b481facb476d300b308b69eefc0296bc4caaf17fbb686350feca56f047",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:08:42.000Z",
   "position": 139,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 84,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,25 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "تاريخ النيكرونوميكون",
       "note": null,
-      "bodyHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 18,
+      "sourceHash": "cfe2de5def745f507c7c5bb2d66feeb780865d96ab41690137bbb6c47409f25c",
+      "marks": [
+        {
+          "after": 9,
+          "text": "**التسلسل الزمني**"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "fa3a57d82e818b54",
@@ -50,85 +61,8 @@
       "textHash": "cfe2de5def745f507c7c5bb2d66feeb780865d96ab41690137bbb6c47409f25c"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "fa3a57d82e818b54",
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "sourceHash": "cfe2de5def745f507c7c5bb2d66feeb780865d96ab41690137bbb6c47409f25c",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-53c1-7446-9857-f82ec288bbac",
-      "chapter": 1,
-      "sourceId": "fa3a57d82e818b54",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:03.105Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6a9665cdf8c8af2e4153d0c3035f2151e91f70f07294b2114d15b4405a6f4e48",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:54:01.000Z",
   "position": 123,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 117,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "مستنقع القمر",
       "note": null,
-      "bodyHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 27,
+      "sourceHash": "d32a23f0cb2c58a3df62c21b2aaaec3401a8ae5854022ef918cb10f6bbe03907",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "29bc93bc663ce527",
@@ -50,92 +56,8 @@
       "textHash": "d32a23f0cb2c58a3df62c21b2aaaec3401a8ae5854022ef918cb10f6bbe03907"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "29bc93bc663ce527",
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "sourceHash": "d32a23f0cb2c58a3df62c21b2aaaec3401a8ae5854022ef918cb10f6bbe03907",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-3ede-751b-8780-243fdd0a1429",
-      "chapter": 1,
-      "sourceId": "29bc93bc663ce527",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:45.054Z"
-    },
-    {
-      "id": "01a29e50-254c-72a4-809d-5505fc25003f",
-      "chapter": 1,
-      "sourceId": "29bc93bc663ce527",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:02.284Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b833eda19bdcaa246f92069c48fe55519c7b3a0bd601985b722293097f043ad7",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

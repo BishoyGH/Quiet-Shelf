@@ -84,11 +84,19 @@ export const workLoader = (): Loader => ({
         const genres = byPosition(db.select().from(s.workGenres).all());
         const sources = db.select().from(s.sources).all();
         const published = publishedWorks(db);
+        // A work whose text was removed has no page to show.
+        const written = new Set(
+          db
+            .select({ work: s.chapters.work })
+            .from(s.chapters)
+            .all()
+            .map((c) => c.work),
+        );
         return db
           .select()
           .from(s.works)
           .all()
-          .filter((w) => withDrafts || published.has(w.slug))
+          .filter((w) => published.has(w.slug) || (withDrafts && written.has(w.slug)))
           .map((w) => {
             const own = sources.filter((r) => r.work === w.slug);
             const original = own.find((r) => r.role === 'original');

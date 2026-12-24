@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T10:36:13.000Z",
   "position": 27,
   "batch": "B03",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 170,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,29 +31,67 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رعب دنويتش",
       "note": null,
-      "bodyHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "draftSession": null
-    }
-  ],
-  "edits": [
-    {
-      "id": "01a29e0b-4439-77e5-a814-613b461a6eb1",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "رسم بالحبر لكتلة ضخمة من الوجوه والعيون المتلوّية على منحدر التل، وفوقها على القمة هيئتان بشريتان صغيرتان",
-      "caption": "«آه، آه، يا إلهي العظيم… ذلك… ذلك.»",
-      "source": null
+      "sourceFrom": 4,
+      "sourceTo": 163,
+      "sourceHash": "dc5650784872fd55236e676e6584bf252674a247813674a1fa8a5d8917859b43",
+      "marks": [
+        {
+          "after": 4,
+          "text": "## ١"
+        },
+        {
+          "after": 14,
+          "text": "## ٢"
+        },
+        {
+          "after": 23,
+          "text": "## ٣"
+        },
+        {
+          "after": 30,
+          "text": "## ٤"
+        },
+        {
+          "after": 47,
+          "text": "## ٥"
+        },
+        {
+          "after": 59,
+          "text": "## ٦"
+        },
+        {
+          "after": 70,
+          "text": "## ٧"
+        },
+        {
+          "after": 81,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 89,
+          "text": "## ٨"
+        },
+        {
+          "after": 103,
+          "text": "## ٩"
+        },
+        {
+          "after": 134,
+          "text": "## ١٠"
+        },
+        {
+          "after": 163,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -64,101 +105,8 @@
       "textHash": "dc5650784872fd55236e676e6584bf252674a247813674a1fa8a5d8917859b43"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "34e612d17d38decd",
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "sourceHash": "dc5650784872fd55236e676e6584bf252674a247813674a1fa8a5d8917859b43",
-      "matches": "1: 2:4 3:5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32 31:33 32:34 33:35 34:36 35:37 36:38 37:39 38:40 39:41 40:42 41:43 42:44 43:45 44:46 45:47 46:48 47:49 48:50 49:51 50:52 51:53 52:54 53:55 54:56 55:57 56:58 57:59 58:60 59:61 60:62 61:63 62:64 63:65 64:66 65:67 66:68 67:69 68:70 69:71 70:72 71:73 72+73:74+75 74:76 75:77 76:78 77:79 78+79:80+81 80:82 81:83 82:84 83:85 84:86 85:87 86:88 87:89 88:90 89:91 90:92 91:93 92:94 93:95 94:96 95:97 96:98 97:99 98:100 99:101 100:102 101:103 102:104 103:105 104:106 105:107 106:108 107:109 108:110 109:111 110:112 111:113 112:114 113:115 114:116 115:117 116:118 117:119 118:120 119:121 120:122 121:123 122:124 123:125 124:126 125:127 126:128 127:129 128:130 129:131 130:132 131:133 132:134 133:135 134:136 135:137 136:138 137:139 138:140 139:141 140:142 141:143 142:144 143:145 144:146 145:147 146:148 147:149 148:150 149:151 150:152 151:153 152:154 153:155 154:156 155:157 156:158 157:159 158:160 159:161 160:162 161:163 162: 163:",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "162:": "Not text: a break between scenes.",
-        "163:": "Not text: \"The End\"."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-f5c1-778e-9fab-6ae393a9de43",
-      "chapter": 1,
-      "sourceId": "34e612d17d38decd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:26.337Z"
-    },
-    {
-      "id": "01a29e0c-3e64-70c8-8dd9-8cd3dc275eb3",
-      "chapter": 1,
-      "sourceId": "34e612d17d38decd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:52.260Z"
-    },
-    {
-      "id": "01a29e4f-5eea-71b6-ab35-e3ef9a9207dc",
-      "chapter": 1,
-      "sourceId": "34e612d17d38decd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:11.498Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×).\nwarn: Word that may be colloquial «حاجة» (4×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «هي هي».\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «نعم يا سيدة كوري،» جاء صوت سالي المرتجف عبر الخط المشترك، «\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «منذ نحو ساعة سمع زيب ويتلي هنا التلفون يرن، وكانت السيدة كو\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لكن _هذه_ ليست المصيبة الآن، هذه كانت البداية فقط. كان زيب \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «علينا أن نتبعه يا شباب.» وجعل صوته مطمئنًا قدر الإمكان. «أع\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «كان… حسنًا، كان في معظمه نوعًا من القوة لا ينتمي إلى جزئنا "
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "8f59788f9b22ae745f85039b6c0c873dd13418d2899b59ecc04d2dae175e24a6",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

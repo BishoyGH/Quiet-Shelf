@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:08:42.000Z",
   "position": 136,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 111,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "العجوز بَغز",
       "note": null,
-      "bodyHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "draftSession": null
+      "sourceFrom": 20,
+      "sourceTo": 48,
+      "sourceHash": "14b8bde45a47796b444d9e9f21d4ce5a14dcc00aa0cf8e32c4f97174d1ab75d1",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "2154f86de0bfd487",
@@ -46,85 +52,8 @@
       "textHash": "14b8bde45a47796b444d9e9f21d4ce5a14dcc00aa0cf8e32c4f97174d1ab75d1"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "2154f86de0bfd487",
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "sourceHash": "14b8bde45a47796b444d9e9f21d4ce5a14dcc00aa0cf8e32c4f97174d1ab75d1",
-      "matches": "1: 2:20 3:21 4:22 5:23 6:24 7:25 8:26 9:27 10:28 11:29 12:30 13:31 14:32 15:33 16:34 17:35 18:36 19:37 20:38 21:39 22:40 23:41 24:42 25:43 26:44 27:45 28:46 29:47 30:48",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-ed80-7282-ba73-4f283f02f62b",
-      "chapter": 1,
-      "sourceId": "2154f86de0bfd487",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:42.464Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «تابا تابا»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4644a71e820e1aef6e2509e5130236338f28ec37b78a84357478c28162d4b328",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

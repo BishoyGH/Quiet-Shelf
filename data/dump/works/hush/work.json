@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 172,
   "batch": "B10",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 16,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,24 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "صمتًا!",
       "note": null,
-      "bodyHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 36,
+      "sourceHash": "5bf011abeeabf1c0278bee1c32a5c34a9e0551aaaa39075029b86024db671518",
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-509c-744a-af30-9487fb02004f",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
@@ -62,107 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "sourceHash": "5bf011abeeabf1c0278bee1c32a5c34a9e0551aaaa39075029b86024db671518",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12+13 8+9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25+26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "20:25+26": "source 26 joined by hand to arabic 20"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-bc29-7038-b4bb-76615abda9ef",
-      "chapter": 1,
-      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:11.593Z"
-    },
-    {
-      "id": "01a29e0c-4e9e-7737-8f09-ff5c5431d978",
-      "chapter": 1,
-      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:56.414Z"
-    },
-    {
-      "id": "01a29e4e-559d-707b-a3e7-3f152b536572",
-      "chapter": 1,
-      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:03.581Z"
-    },
-    {
-      "id": "01a29e56-225b-7056-8014-794078383bf5",
-      "chapter": 1,
-      "sourceId": "01a2939f-82ab-72e3-8d6c-8fc7b31e7b5b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:34.747Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "078baaf43ed0b4f5ed9b7eefc1600c8be5b1774e26e14f0440537b191d470811",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

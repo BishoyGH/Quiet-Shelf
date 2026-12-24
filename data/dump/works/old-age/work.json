@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 200,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 52,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الشيخوخة",
       "note": null,
-      "bodyHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 51,
+      "sourceHash": "126f91a98bc6d47cb70d1ae42ab4dfb96da78152a569decf9fdc793d73db8e85",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-96f9-7133-a32a-8014399a5bac",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-96f9-7133-a32a-8014399a5bac",
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "sourceHash": "126f91a98bc6d47cb70d1ae42ab4dfb96da78152a569decf9fdc793d73db8e85",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16+17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-da8d-7725-8205-49bf67f6a46f",
-      "chapter": 1,
-      "sourceId": "01a2939f-96f9-7133-a32a-8014399a5bac",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:19.373Z"
-    },
-    {
-      "id": "01a29e4e-ec35-76b0-913d-53af253a9837",
-      "chapter": 1,
-      "sourceId": "01a2939f-96f9-7133-a32a-8014399a5bac",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:42.133Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «هي هي»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b41a448789ef93f5cdd5eafdd6c34f3e1a92bfa950a5fddc4c7ffbba1bca4524",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

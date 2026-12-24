@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 194,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 24,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -28,17 +31,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الجورب الوردي",
       "note": null,
-      "bodyHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 37,
+      "sourceHash": "1eac040a589c838a5ce241dc2c76daf9994a0c79b067b831d61943dcad52dce0",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-95db-717b-85db-8a17aa87fe77",
@@ -59,85 +65,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "sourceHash": "1eac040a589c838a5ce241dc2c76daf9994a0c79b067b831d61943dcad52dce0",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14+15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36+37",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e53-eccb-7739-a103-95694f5e870c",
-      "chapter": 1,
-      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:09.963Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 29 matched Arabic paragraphs against 31 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «بين بين»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "05d1b8d391c958796d8b7eabed348a9638ec5b50b0062bf7a35fde86623def00",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -12,6 +12,9 @@
   "position": 3,
   "batch": "B01",
   "evidence": "line by line",
+  "priority": null,
+  "translatingSince": null,
+  "clearedReason": null,
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -34,7 +37,7 @@
       "position": 1,
       "title": "الهواء البارد",
       "note": null,
-      "bodyHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "bodyHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "draftSession": null
     }
   ],
@@ -58,14 +61,11 @@
       "id": "01a2a6de-c5d2-75ca-85d9-c8fa1904420c",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
-    }
-  ],
-  "images": [
+    },
     {
-      "file": "illus-01.webp",
-      "alt": "«خرج متحسسًا طريقه ووجهه مضمّد بإحكام، ولم أرَ عينيه بعد ذلك أبدًا.» رسم توضيحي من نشر القصة في مجلة «ويرد تيلز»، سبتمبر 1939.",
-      "caption": "«خرج متحسسًا طريقه ووجهه مضمّد بإحكام، ولم أرَ عينيه بعد ذلك أبدًا.»",
-      "source": null
+      "id": "01a2a6f8-aa20-7641-b39a-41a6edc4c364",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "sources": [
@@ -83,11 +83,12 @@
     {
       "chapter": 1,
       "sourceId": "72295c65c9c7d731",
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "sourceHash": "7a594030ef41e18f652677651e01ac8abb6fdd922018c5e4663a971e57782446",
-      "matches": "1:3 :4 2:5 3:6 4:7 5:8 6:9 7:10 8:11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 19:22 20:23 21:24 22:25 23:26 24:27 25:28 26:29 27:30 28:31 29:32 30:33 31:34 32:35 33:36",
+      "matches": "1:3 :4 2:5 3:6 4:7 5:8 6:9 7:10 8:11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 19:22 20:23 21:24 22:25 23:26 24:27 :28 25:29 26:30 27:31 28:32 29:33 30:34 31:35 32:36",
       "reasons": {
-        ":4": "Not text: a note by the transcriber."
+        ":4": "Not text: a note by the transcriber.",
+        ":28": "Not text: a picture."
       }
     }
   ],
@@ -140,12 +141,19 @@
       "sourceId": "72295c65c9c7d731",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "at": "2026-12-24T07:05:47.540Z"
+    },
+    {
+      "id": "01a2a6f8-ab49-76fb-87b8-c28c0cd9ec02",
+      "chapter": 1,
+      "sourceId": "72295c65c9c7d731",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:34:04.361Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -153,7 +161,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -161,7 +169,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -169,7 +177,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -177,7 +185,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
@@ -185,7 +193,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -193,7 +201,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "2e35f70e714b35edddb99ba10d2e3dd1c6dc7110d1a568c4ec0be3c8a5394e73",
+      "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -210,6 +218,15 @@
       "textHash": "d182c735c31e0aefa073d4e57b1cee94e92f8783d9b0d48950bc3a30565112fc",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
       "at": "2026-12-24T07:09:14.395Z"
+    },
+    {
+      "id": "01a2a6f8-ac30-74a5-a6b5-e42d9d10d215",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "7a594030ef41e18f652677651e01ac8abb6fdd922018c5e4663a971e57782446",
+      "textHash": "851fc965c7159ce5f6e89b9672cfc76f07519335a5c2e77c0e64f54a84f0de9f",
+      "reason": "The owner approved this text on 2026-12-24 with the launch set, and decided on the same day that no illustrations stay in the works. Only the picture and its caption were removed.",
+      "at": "2026-12-24T07:34:04.591Z"
     }
   ],
   "bibleQuotes": [],

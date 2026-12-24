@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T10:36:13.000Z",
   "position": 21,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 136,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,22 +31,35 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "نموذج بيكمان",
       "note": "في القصة لفظ مهين للمهاجرين الإيطاليين على لسان شخصية الرسام، نُقل بما يقابله في العربية (الطليان).",
-      "bodyHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "draftSession": null
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "«كان قد رسم كائنًا وحشيًا على تلك اللوحة المروّعة.» رسم توضيحي من مجلة «ويرد تيلز».",
-      "caption": "«كان قد رسم كائنًا وحشيًا على تلك اللوحة المروّعة.»",
-      "source": null
+      "sourceFrom": 4,
+      "sourceTo": 54,
+      "sourceHash": "f66d00ce904f4b42ec46deb9bcdb26691982c5dd455e53ba7bce3dc19b9bbafa",
+      "marks": [
+        {
+          "after": 12,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 22,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 47,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -57,110 +73,8 @@
       "textHash": "f66d00ce904f4b42ec46deb9bcdb26691982c5dd455e53ba7bce3dc19b9bbafa"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "0a1c25847d252af7",
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "sourceHash": "f66d00ce904f4b42ec46deb9bcdb26691982c5dd455e53ba7bce3dc19b9bbafa",
-      "matches": "1: 2:4 3:5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16+17:18+19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25+26:27+28 27+28:29+30 29:31 30:32 31:33 32+33:34+35 34:36 35:37 36:38 37:39 38:40 39:41 40:42 41:43 42:44 43:45 44:46 45:47 46:48 47+48:49+50 49+50:51+52 :53 51: 52:54",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:4": "source 4 joined by hand to arabic 2",
-        "31:33": "source 33 joined by hand to arabic 31",
-        ":53": "Not text: a picture.",
-        "51:": "Not text: a picture."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-ddc3-7790-bbe3-4a33589590a2",
-      "chapter": 1,
-      "sourceId": "0a1c25847d252af7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:20.195Z"
-    },
-    {
-      "id": "01a29e4e-f4b7-7371-9a50-9b686d59576d",
-      "chapter": 1,
-      "sourceId": "0a1c25847d252af7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:44.311Z"
-    },
-    {
-      "id": "01a29e56-29d0-70b3-88fc-a5f9b85d8e2a",
-      "chapter": 1,
-      "sourceId": "0a1c25847d252af7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:36.656Z"
-    },
-    {
-      "id": "01a29e56-2a4e-70c3-b189-da7d3f468bf1",
-      "chapter": 1,
-      "sourceId": "0a1c25847d252af7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:36.782Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ويقضم ويقضم».\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «أنت تعرف»، قال، «أن هناك أشياء لا تصلح لشارع مارلبورو، أشيا"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6af4f44d3b453ae3c8b79e535b26f5a97f1cc46bb992b56ca00d59bd99b7be41",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

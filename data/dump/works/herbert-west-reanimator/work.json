@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:00:27.000Z",
   "position": 12,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 163,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,45 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "هربرت ويست، مُعيد الحياة",
       "note": "في القصة لفظ مهين للسود (على لسان الراوي)، ونُقل بما يقابله في العربية (الزنوج). وهي تعبّر عن زمن المؤلف لا عن رأي الموقع.",
-      "bodyHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 126,
+      "sourceHash": "3c04b597d4d669ba5b9d43ea2f91cb3fee18a6b2253ddaf608a916b726ef7fe8",
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١. من الظلام"
+        },
+        {
+          "after": 19,
+          "text": "## ٢. شيطان الطاعون"
+        },
+        {
+          "after": 42,
+          "text": "## ٣. ست طلقات في منتصف الليل"
+        },
+        {
+          "after": 66,
+          "text": "## ٤. صرخة الميت"
+        },
+        {
+          "after": 86,
+          "text": "## ٥. الرعب من الظلال"
+        },
+        {
+          "after": 108,
+          "text": "## ٦. جحافل القبور"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "ad43266f9a81c983",
@@ -50,85 +81,8 @@
       "textHash": "3c04b597d4d669ba5b9d43ea2f91cb3fee18a6b2253ddaf608a916b726ef7fe8"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "ad43266f9a81c983",
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "sourceHash": "3c04b597d4d669ba5b9d43ea2f91cb3fee18a6b2253ddaf608a916b726ef7fe8",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21+22+23+24+25+26+27+28 17:29 18:30 19:31 20:32 21:33 22:34 23:35 24:36 25:37 26:38 27+28:39+40 29:41 30:42 31:43 32:44+45+46+47+48+49+50+51 33:52 34:53 35:54 36:55 37:56 38:57 39:58 40:59 41:60 42:61 43:62 44:63 45:64 46:65 47:66 48:67 49:68+69+70+71+72+73+74+75 50:76 51:77 52:78 53:79 54:80 55:81 56:82 57:83 58:84 59:85 60:86 61:87 62:88+89+90+91+92+93+94+95 63:96 64:97 65:98 66:99 67:100 68:101 69:102 70:103 71:104 72:105 73:106 74:107 75:108 76:109 77:110+111+112+113+114+115+116 78:117 79:118 80:119 81:120 82:121 83:122 84:123 85:124 86:125 87:126",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-52dd-7006-b1f1-7eaf66756d69",
-      "chapter": 1,
-      "sourceId": "ad43266f9a81c983",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:02.877Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 86 matched Arabic paragraphs against 120 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×).\nwarn: Word that may be colloquial «زي» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "633d27a17dff7b4c794fd8c03654469e448744d439c76f67f31633ad99288b0a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

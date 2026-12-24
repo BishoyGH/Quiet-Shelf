@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:54:01.000Z",
   "position": 120,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 98,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,20 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الشارع",
       "note": "هذه القصة أقرب إلى بيان سياسي منها إلى حكاية رعب، وهي مشبعة بكراهية المهاجرين واليهود والأجانب عامةً، وبذعر عصر «الخطر الأحمر» في أمريكا عام 1920، وفيها ألفاظ ازدراء بحق هؤلاء على لسان الراوي. تعبّر عن تعصّب الكاتب في شبابه وعن زمنه لا عن رأي الموقع، وقد أقرّ الكاتب نفسه لاحقًا بسخف كثير من هذه الآراء. نُقلت بمعناها كما هي.",
-      "bodyHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 31,
+      "sourceHash": "10f029a47c1162195f454fb2215b51a14976652de24ba317f61239a035c88e42",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "d874e59ed429e560",
@@ -50,85 +56,8 @@
       "textHash": "10f029a47c1162195f454fb2215b51a14976652de24ba317f61239a035c88e42"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "d874e59ed429e560",
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "sourceHash": "10f029a47c1162195f454fb2215b51a14976652de24ba317f61239a035c88e42",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26+27+28+29+30+31",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-9555-72a1-837d-bf3d56cb9b7a",
-      "chapter": 1,
-      "sourceId": "d874e59ed429e560",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:30.965Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 18 matched Arabic paragraphs against 23 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "46572f449b5c6efea167e87fefa2e994faa16c26190f90f95170e35eccec7557",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

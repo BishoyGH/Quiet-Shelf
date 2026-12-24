@@ -15,8 +15,9 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P7** The tasks that wait only for the launch set. How the rest of the catalogue goes on (P6.5 and later: rewrite like P6.36, or revise) is the owner's decision.
-2. **P0** Owner decisions, at any time. Only launch waits for them.
+1. **P6.5 to P6.30** Translate the works in the order of the queue (`bun run qs queue`), a few at a time. The owner reads some of each group and approves before it is published.
+2. **P7** The tasks that wait only for the launch set.
+3. **P0** Owner decisions, at any time. Only launch waits for them.
 
 ## Decisions
 
@@ -33,9 +34,10 @@ These have no unfinished dependencies, in suggested order:
 | Natural Arabic | Natural but faithful: every idea, image and the author's tone stay, and the sentences are built as an Arabic author would build them. Literal translation always blocks approval (owner decision, 2026-12-23). |
 | Authority | The original language wins. An English translation is only a helper. |
 | Original editions | Public-domain text is enough, including from a later academic edition (for example Chekhov 1974–83, or Dal's Andersen). Only the author's text is used, never notes, variants or commentary, and the edition is recorded. |
-| Scope of revision | All 215 works, including the 131 written in English and those already marked "revised". |
+| Scope | Every work is translated again from its original with `qs translate`. The 20 works of the launch set are done. The old texts of the other 195 were removed on 2026-12-24, so that they cannot influence the new ones (owner decision); they are in git, commit `afbcc89`. |
+| Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). |
 | Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
-| Publishing | Only approved chapters. A work appears when all its chapters are approved. The 84 works translated through another language wait for their original-language revision. |
+| Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
 | Licence | Translations CC0, code MIT. |
 
 ## P0 Owner decisions
@@ -63,9 +65,9 @@ These need the project owner. They block only the tasks that name them. Claude r
 - [ ] **P0.7 Rights of "The Challenge from Beyond".** The claim that its 1935 copyright was not renewed comes from Wikisource and was not checked against the Copyright Office records.
   - Needs: nothing
   - Done when: the result is in a report note, or the work is withdrawn.
-- [ ] **P0.8 Looking-Glass illustrations.** They come from Wikisource/Commons, while the rule in `CLAUDE.md` says Gutenberg only.
+- [x] **P0.8 Looking-Glass illustrations.** They came from Wikisource/Commons, while the rule in `CLAUDE.md` said Gutenberg only. Settled on 2026-12-24: the owner removed all illustrations.
   - Needs: nothing
-  - Done when: the rule is widened or the images are replaced.
+  - Done when: the rule is widened, or the images are replaced or removed.
 - [x] **P0.9 Two wordings that reach beyond one sentence.** (a) The title of `the-festival`: «المهرجان» is a public show, and the story is about a secret religious feast («العيد»). (b) What a narrator says who calls English his own language: The Festival said that he translates into Arabic. The owner decided on 2026-12-23: (a) «العيد»; (b) the name of the language is left out, «أنقلها بقدر ما أستطيع». The by-line of `the-outsider`, which names the title, follows with its revision (P6.4).
   - Needs: nothing
   - Done when: both are recorded as `style` notes, (b) for all works.
@@ -144,7 +146,7 @@ Part of every review, for every work:
 
 - **Text:** typos, doubled or scrambled words, agreement, punctuation and nested quotes, names spelled differently between chapters or related works.
 - **Structure:** section breaks, Markdown, footnotes, verse layout, chapter titles and order.
-- **Page:** how the chapter looks in the reader on phone and desktop, images with alt text and captions, reader notes.
+- **Page:** how the chapter looks in the reader on phone and desktop, reader notes.
 - **Metadata:** title, author, year, genres, blurb, and a source link that opens the exact text used.
 
 A fault in the site code goes to [Known bugs](#known-bugs). A mistake likely to repeat becomes an automatic check (P4), and the whole catalogue is searched for it.
@@ -178,7 +180,7 @@ Every week, 5 random published works (`qs audit` picks them) are re-read blind, 
 
 ### What old reports are worth
 
-No existing report records which text it approved, so none counts as approval. They stay useful as a list of known weak points. All 215 works start as owed. `qs status <batch>` shows what the old report of each work supports:
+No existing report records which text it approved, so none counts as approval. They stay useful as a list of known weak points. All 215 works started as owed. The old reports were removed on 2026-12-24 with the texts they were about. Only the launch set still shows what its old report supported (`qs status B01`):
 
 | Earlier evidence | Meaning |
 |---|---|
@@ -194,11 +196,11 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 | Table | Holds |
 |---|---|
-| `authors`, `works`, `work_authors` | Metadata now in `site.ts`, including each credited author, kind, year, blurb, cover colour and fixed `added_at` |
+| `authors`, `works`, `work_authors` | Metadata now in `site.ts`, including each credited author, kind, year, blurb, cover colour and fixed `added_at`; the place in the translation queue, and why an old text was removed |
 | `genres`, `work_genres`, `shelves` | The fixed genre list and the shelf rules |
 | `chapters` | Order, title, reader note, body, body hash, drafting session |
 | `chapter_edits` | Each change to a chapter's text, title or note, with its session |
-| `images` | File, alt text, caption, source |
+| `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, reader note, its paragraphs in the original, headings, breaks between scenes, footnotes, and source paragraphs to leave out |
 | `glossary` | English, original-language form, Arabic, notes, optional work |
 | `sources` | `original` or `relay`, language, URL, edition, rights note, text hash |
 | `alignments` | Paragraph matches between a chapter hash and a source hash, with reasons for gaps |
@@ -363,7 +365,9 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 Every work belongs to exactly one batch, B01 to B27 (`qs status B01` lists its works). The catalogue is about 1.47 million Arabic words in 537 chapters. At roughly 6,500 Arabic words (8,000 to 10,000 English) per session, that is about 230 review sessions, plus verification.
 
-For every batch: one work per pull request for long works, several short stories together otherwise. Commit as `revise: <slug>`.
+Since 2026-12-24 a batch is translated again, not revised: its old texts are gone (P6.37). "Approved" in its task means as in P6.36, by the owner after reading some of the works, or by a review and a verification. The word counts are those of the old texts. The order of work is the queue (`qs queue`), not the number of the batch: tick a batch when its last work is approved.
+
+For every batch: one work per pull request for long works, several short stories together otherwise. Commit as `translate: <slug>`.
 
 - [x] **P6.1 Remove leftover dialect.** The change to MSA on 2026-12-19 was not complete. On 2026-12-20, Egyptian dialogue was still found in `a-dogs-tale`, `a-happy-ending`, `at-the-barbers`, `darkness`, `gusev`, `minds-in-ferment`, `overdoing-it`, `sorrow` and `what-men-live-by`. Read all the dialogue in each work, not only the matching words, and look for other works the word scan missed. Also found and fixed: `a-daughter-of-albion`, `a-work-of-art`, `boots`, `the-californians-tale`, `the-story-of-the-bad-little-boy` and `alices-adventures-in-wonderland`. Dialect that uses no tell-tale word can still be left; review sessions check for it.
   - Needs: nothing
@@ -387,10 +391,15 @@ For every batch: one work per pull request for long works, several short stories
   - Needs: P6.35
   - Done when: the owner has judged the new texts, the approved ones are in the database and aligned, their glossary terms and the quotations in `src/data/quotes.ts` match them, and how such a text is reviewed and verified is decided and written here. P6.33 and P6.4 wait until then.
   - Progress (2026-12-24): all 45 chapters are translated, for about $56.50 at list price. The checks left no critical or major remark open. The owner then read some of the works, found them easy, and approved the set with one note: a character who does not master the language must sound so at once (the landlady in `cool-air`). That is now a rule of the prompts. The owner chose to let their own approval plus the automatic checks stand for the review and the verification of these 20 works (`qs approve`). Not every work was read by a person, so an audit is the way to find what remains.
-- [ ] **P6.33 Redo what was approved before P5.9.** Audit `vanka` (B12) under the new rule (B01 was translated again in P6.36). A failed audit reopens its batch; review and verify again each chapter that lost its approval.
+- [x] **P6.33 Redo what was approved before P5.9.** Audit `vanka` (B12) under the new rule (B01 was translated again in P6.36).
   - Needs: P5.9
-  - Done when: every chapter that was approved before P5.9 is approved under the new rule, or kept its approval because the audits of its batch passed. The number of verifications that failed only for literal translation is written here.
-- [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it in the review of each work.
+  - Done when: no text that was approved before P5.9 is still published.
+  - Result (2026-12-24): B01 was translated again (P6.36), and the old text of `vanka` was removed instead of audited (P6.37).
+- [x] **P6.37 A clean start for the rest of the catalogue.** Remove the old translations of the 195 works outside the launch set, with the old reports and all illustrations, and keep what the new translations need (owner decision, 2026-12-24).
+  - Needs: P6.36
+  - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
+  - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
+- [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.
 - [x] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
@@ -473,13 +482,12 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: every chapter is approved.
 - [ ] **P6.29 Batch B26, Andersen's Fairy Tales.** 1 work, about 39,000 words. The English is Mrs. Paull's 1872 version; check each tale against the Danish for changes she made.
   - Needs: P6.2, P6.3, P4.5
-  - Note: 58 paragraphs have no partner (`qs check andersens-fairy-tales --verbose` lists them). First sort them: give a reason to those that are not missing text, and if passages are missing, add a translation task here.
   - Done when: every chapter is approved against the original language.
-- [ ] **P6.32 Translate what is missing from The Phantom of the Opera.** The English that the translation follows cut passages of the French. Missing text is a translation task, not a revision.
+- [x] **P6.32 Translate what is missing from The Phantom of the Opera.** The English that the old translation followed cut passages of the French.
   - Needs: P6.3, P4.5
-  - Work: go through the 146 gaps that `qs check the-phantom-of-the-opera --verbose` lists. Translate real cuts from the French. Give a reason to a gap that is not missing text (a chapter subtitle, a footnote, the author's signature). The session that does this cannot review the book.
-  - Done when: `qs check the-phantom-of-the-opera` has no failures.
-- [ ] **P6.30 Batch B27, The Phantom of the Opera.** 1 work, about 59,000 words. The passages that the English cut are translated in P6.32.
+  - Done when: no text with these gaps is left.
+  - Result (2026-12-24): the old text was removed (P6.37). `qs translate` works from the French, so nothing that the English cut can be missing.
+- [ ] **P6.30 Batch B27, The Phantom of the Opera.** 1 work, about 59,000 words.
   - Needs: P6.2, P6.32, P4.5
   - Done when: every chapter is approved against the original language.
 - [ ] **P6.31 Weekly audit.** Run `qs audit` each week once works are published.
@@ -547,19 +555,22 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 
 Faults found outside a review session. Anyone can add one.
 
-- [ ] **BUG.1 Dracula quotation style.** Chapters 21 and 22 use different quotation marks for dialogue from chapters 17 to 20 (noted in the report notes, `qs note list dracula`).
+- [x] **BUG.1 Dracula quotation style.** Chapters 21 and 22 use different quotation marks for dialogue from chapters 17 to 20 (noted in the report notes, `qs note list dracula`).
   - Needs: nothing
-  - Done when: all 27 chapters use one style. Can be fixed in batch B18.
-- [ ] **BUG.2 Myths image positions.** In chapters 19 to 29 of Myths of Greece and Rome, images were placed by section, so some may be a paragraph off.
+  - Done when: the faulty text or pictures are gone.
+  - Result (2026-12-24): removed with the old texts and illustrations (P6.37).
+- [x] **BUG.2 Myths image positions.** In chapters 19 to 29 of Myths of Greece and Rome, images were placed by section, so some may be a paragraph off.
   - Needs: nothing
-  - Done when: each image sits where it does in the source. Can be fixed in batch B25.
-- [ ] **BUG.3 Alice and Looking-Glass lines.** In Alice, "look at the picture" (chapter 9) was translated before the illustrations were added, and a line of the jaws stanza (chapter 5) is awkward. In Looking-Glass, the un-birthday arithmetic is marked doubtful.
+  - Done when: the faulty text or pictures are gone.
+  - Result (2026-12-24): removed with the old texts and illustrations (P6.37).
+- [x] **BUG.3 Alice and Looking-Glass lines.** In Alice, "look at the picture" (chapter 9) was translated before the illustrations were added, and a line of the jaws stanza (chapter 5) is awkward. In Looking-Glass, the un-birthday arithmetic is marked doubtful.
   - Needs: nothing
-  - Done when: the three places are checked and fixed. Can be fixed in batch B23.
-
-- [ ] **BUG.4 Missing illustrations.** The project rule is to include a work's illustrations, but some were skipped: Leech's in `a-christmas-carol`, one each in `the-curse-of-yig` and `the-horror-in-the-burying-ground`, and three in `the-phantom-of-the-opera` (chapters XIII, XX and XXII).
+  - Done when: the faulty text or pictures are gone.
+  - Result (2026-12-24): removed with the old texts and illustrations (P6.37).
+- [x] **BUG.4 Missing illustrations.** The project rule is to include a work's illustrations, but some were skipped: Leech's in `a-christmas-carol`, one each in `the-curse-of-yig` and `the-horror-in-the-burying-ground`, and three in `the-phantom-of-the-opera` (chapters XIII, XX and XXII).
   - Needs: nothing
-  - Done when: each is added as `docs/images.md` describes, or the reason for leaving it out is in the work's report.
+  - Done when: the faulty text or pictures are gone.
+  - Result (2026-12-24): removed with the old texts and illustrations (P6.37).
 - [x] **BUG.5 Indented lines shown as code.** A line that starts with four or more spaces is shown as a grey code block, with its `_` marks visible. Found in `dracula`, chapters 11, 13 and 15 (11 lines), and in `vanka`; all are fixed, and the check "leftovers" fails on such a line.
   - Needs: nothing
   - Done when: the Dracula lines have no leading spaces and look right on the page, and an automatic check fails on such a line. The text can be fixed in batch B18.
@@ -576,6 +587,7 @@ Faults found outside a review session. Anyone can add one.
 - [ ] **BUG.9 Slanted words after a joined prefix.** Markdown does not read `_` as slanting when a letter stands right before it, so a form such as `و_كلمة_` or `لـ_كلمة_` shows its `_` marks on the page. A search on 2026-12-23 found about 95 places in 25 works, most in `the-dunwich-horror`, `the-haunter-of-the-dark`, `the-turn-of-the-screw`, `myths-of-greece-and-rome`, `dracula` and `at-the-mountains-of-madness`.
   - Needs: nothing
   - Done when: an automatic check fails on such a form, and each place is fixed (put the prefix inside the marks: `_وكلمة_`). The text can be fixed in each work's batch.
+  - Note (2026-12-24): the old texts with these places are gone (P6.37), and `qs translate` now puts the prefix inside the marks. The automatic check is still missing.
 - [x] **BUG.10 Short name of the installed app.** Phones showed only «الرف» under the icon, the `short_name` of the manifest (on iPhone, `apple-mobile-web-app-title`).
   - Needs: nothing
   - Done when: both are the full name, «الرف الهادئ».

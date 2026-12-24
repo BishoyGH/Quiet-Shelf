@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T07:25:26.000Z",
   "position": 13,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 122,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,24 +31,33 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "العيد",
       "note": null,
-      "bodyHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "draftSession": null
+      "sourceFrom": 4,
+      "sourceTo": 34,
+      "sourceHash": "ad7d62d823dd0b17bce07e7b32ddea0d4ddde9d29b096c1d813be178e688a878",
+      "marks": [
+        {
+          "after": 11,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 22,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 28,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a2a394-7e5b-76d0-892a-6f06989ff8aa",
-      "chapter": 1,
-      "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "17fe29600cf02d72",
@@ -57,113 +69,8 @@
       "textHash": "ad7d62d823dd0b17bce07e7b32ddea0d4ddde9d29b096c1d813be178e688a878"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "sourceHash": "ad7d62d823dd0b17bce07e7b32ddea0d4ddde9d29b096c1d813be178e688a878",
-      "matches": "1: 2+3:4+5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32 31:33 32:34",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-f84d-742b-9ebe-ab1f6b4b442c",
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:26.989Z"
-    },
-    {
-      "id": "01a29e4f-65b2-76b5-9e9d-ee69ca461dcf",
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:13.234Z"
-    },
-    {
-      "id": "01a2a394-a817-73bb-8fb3-7311af983084",
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf",
-      "at": "2026-12-23T15:45:58.295Z"
-    },
-    {
-      "id": "01a2a396-fbd2-7652-b336-671a222560d0",
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf",
-      "at": "2026-12-23T15:48:30.802Z"
-    },
-    {
-      "id": "01a2a397-007c-76ab-b241-af698ef18538",
-      "chapter": 1,
-      "sourceId": "17fe29600cf02d72",
-      "session": "297cf52b-10fe-4f9d-8322-f2118f3df7bf",
-      "at": "2026-12-23T15:48:31.996Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6c8ab0add1d43ffe29d10b594022b8a801fe9ecbe576a7fc69ab9606ff4f7e3d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

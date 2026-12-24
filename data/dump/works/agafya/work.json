@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T11:43:13.000Z",
   "position": 81,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 61,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,20 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "أغافيا",
       "note": null,
-      "bodyHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 109,
+      "sourceHash": "fbf66d801bbedcd01f46de893842011b6bdefa5c190ab8bceafadeffa0cf3290",
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
@@ -55,92 +61,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "sourceHash": "fbf66d801bbedcd01f46de893842011b6bdefa5c190ab8bceafadeffa0cf3290",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54 49:55 50:56 51:57 52:58 53:59 54:60 55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70 65:71 66:72 67:73 68:74 69:75 70:76 71:77 72:78 73:79 74:80 75:81 76:82 77:83 78:84 79:85 80:86 81:87 82:88 83:89 84:90 85:91 86:92 87:93 88:94 89:95 90:96 91:97 92:98 93:99 94:100 95:101 96:102 97:103 98:104 99:105 100:106 101:107 102:108 103:109",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-5d31-723c-8858-910fc964aa3c",
-      "chapter": 1,
-      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:47.281Z"
-    },
-    {
-      "id": "01a29e4c-e85a-7424-9e7a-a7e3a1f30e23",
-      "chapter": 1,
-      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:30.074Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a3e4a5e8096706e0efb59a2dc12e1804fb0c9691bf3afa65b43bac5644f67993",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

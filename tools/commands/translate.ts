@@ -9,7 +9,7 @@ import { hashText } from '../db/hash';
 import { furniture, SCENE_BREAK } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
 import { claude, remember, toMarkdown, translateChapter, type Usage } from '../translate/run';
-import { dbOption, paragraphRange, requireWork, withDb } from './shared';
+import { dbOption, outlineFor, paragraphRange, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 // Words that start many names and sentences: they do not show that a name is in the text.
@@ -71,6 +71,11 @@ export async function translate(argv: string[]): Promise<string> {
           throw new Error('The source changed after the chapter was aligned with it: align it again.');
         return a.sourceParagraphs;
       });
+    // A chapter whose old text was removed has an outline instead.
+    const given = values.from !== undefined && values.to !== undefined;
+    const outline = given ? undefined : outlineFor(db, work.slug, number, original.textHash);
+    if (!aligned.length && outline) aligned.push(outline.sourceFrom, outline.sourceTo);
+    const skipped = new Set(outline?.skips.map((x) => x.paragraph));
     if (!aligned.length && (!values.from || !values.to)) throw new Error('Give the source range: --from N --to N.');
     const [from, to] = paragraphRange(
       { from: values.from ?? `${Math.min(...aligned)}`, to: values.to ?? `${Math.max(...aligned)}` },
@@ -79,7 +84,7 @@ export async function translate(argv: string[]): Promise<string> {
     const source = all
       .map((t, i) => ({ n: i + 1, text: t }))
       .slice(from - 1, to)
-      .filter((p) => !furniture('source', p.text));
+      .filter((p) => !furniture('source', p.text) && !skipped.has(p.n));
     const whole = source.map((p) => p.text).join('\n');
     // Names only: a phrase in the glossary was worded for the old text. A surname alone is enough for a full name.
     const parts = (t: string) => (t.match(/\p{Lu}[\p{L}\p{M}'’-]{2,}/gu) ?? []).filter((w) => !COMMON.has(w));

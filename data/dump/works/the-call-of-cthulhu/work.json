@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T07:25:26.000Z",
   "position": 17,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 165,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,22 +31,67 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "نداء كثولهو",
       "note": null,
-      "bodyHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "draftSession": null
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "«حلقة العابدين تحرّكت في عربدة لا تنتهي بين حلقة الجثث وحلقة النار.» رسم توضيحي من مجلة «ويرد تيلز».",
-      "caption": "«حلقة العابدين تحرّكت في عربدة لا تنتهي بين حلقة الجثث وحلقة النار.»",
-      "source": null
+      "sourceFrom": 4,
+      "sourceTo": 125,
+      "sourceHash": "833878c8168aac10b4e93a984e91ca11c2b61b641b12871b038d2a0b87310c33",
+      "marks": [
+        {
+          "after": 7,
+          "text": "## ١. الرعب في الطين"
+        },
+        {
+          "after": 15,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 22,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 26,
+          "text": "## ٢. حكاية المفتش لوغراس"
+        },
+        {
+          "after": 40,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 54,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 62,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 72,
+          "text": "## ٣. الجنون من البحر"
+        },
+        {
+          "after": 92,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 95,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 105,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 120,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -57,108 +105,8 @@
       "textHash": "833878c8168aac10b4e93a984e91ca11c2b61b641b12871b038d2a0b87310c33"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "86e636706706f7dd",
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "sourceHash": "833878c8168aac10b4e93a984e91ca11c2b61b641b12871b038d2a0b87310c33",
-      "matches": "1+2+3:4+5+7 4:6 5:8 6:9 7:10 8:11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 19:22 20:23 21:24 22:25 23:26 24:27 25:28 26:29 27:30 28:31 29:32 30:33 31:34 32:35 33:36 34:37 35:38 36:39 37:40 38:41 39:42 40:43 41:44 42:45 43:46 44:47 45:48 46:49 47:50 48:51 49:52 50:53 51:54 52:55 53:56 54:57 55:58 56:59 57:60 58:61 59:62 60:63 61:64 62:65 63:66 64:67 65:68 66:69 67:70 68:71 69:72 70:73 71:74 72:75+76+77 73:78 :79 74:80+81+82+83+84+85+86+87+88+89+90+91+92 75:93 76:94 77:95 78:96 79:97 80:98 81:99 82:100 83:101 84:102 85:103 86:104 87:105 88:106 89:107 90:108 91:109 92:110 93:111 94:112 95:113 96:114 97:115 98:116 99:117 100:118 101:119 102:120 103:121 104:122 105:123 106:124 107:125",
-      "reasons": {
-        "1+2+3:4+5+7": "arabic 3 joined by hand to source 4; source 7 joined by hand to arabic 1",
-        ":79": "Not text: a break between scenes.",
-        "74:80+81+82+83+84+85+86+87+88+89+90+91+92": "source 92 joined by hand to arabic 74"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-0ae8-724f-bdc2-500d9c6d80c7",
-      "chapter": 1,
-      "sourceId": "86e636706706f7dd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:49.992Z"
-    },
-    {
-      "id": "01a29e56-2bb3-728e-9bbe-a313abf69e0f",
-      "chapter": 1,
-      "sourceId": "86e636706706f7dd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:37.139Z"
-    },
-    {
-      "id": "01a29e56-2c2a-7121-a493-83e9ea2d8bcc",
-      "chapter": 1,
-      "sourceId": "86e636706706f7dd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:37.258Z"
-    },
-    {
-      "id": "01a29e56-2ca6-72c0-8360-afa69cd77592",
-      "chapter": 1,
-      "sourceId": "86e636706706f7dd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:37.382Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 107 matched Arabic paragraphs against 121 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a6b6b0f63e49d2c2eb4ecfb7d6adeab8cacf77ca5551f4ef67da2cfe30ac16a9",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []
