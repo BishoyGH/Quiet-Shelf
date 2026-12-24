@@ -2,8 +2,9 @@
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { chapterEdits, chapterOutlines, chapters } from '../../src/db/schema';
+import { chapterEdits, chapterOutlines, chapters, works } from '../../src/db/schema';
 import { hashText } from '../db/hash';
+import { missingChapters } from '../review/published';
 import { toParagraphs } from '../source/fetch';
 import {
   assertReadable,
@@ -89,6 +90,9 @@ export function chapter(argv: string[]): string {
     }
     if (old && changed && session)
       db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }).run();
+    // With its last chapter saved, the work is no longer being translated.
+    if (work.translatingSince && !missingChapters(db).has(work.slug))
+      db.update(works).set({ translatingSince: null }).where(eq(works.slug, work.slug)).run();
     return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).`;
   };
   // One transaction, so that the comparison is with the text that is really replaced.

@@ -63,7 +63,7 @@
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     },
     {
-      "id": "01a2a6f2-8977-7783-8089-f406a5d674f6",
+      "id": "01a2a6f8-aa20-7641-b39a-41a6edc4c364",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
@@ -143,11 +143,11 @@
       "at": "2026-12-24T07:05:47.540Z"
     },
     {
-      "id": "01a2a6f2-8b01-726a-8c92-5f9c9c055b74",
+      "id": "01a2a6f8-ab49-76fb-87b8-c28c0cd9ec02",
       "chapter": 1,
       "sourceId": "72295c65c9c7d731",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
-      "at": "2026-12-24T07:27:22.881Z"
+      "at": "2026-12-24T07:34:04.361Z"
     }
   ],
   "checks": [
@@ -220,13 +220,13 @@
       "at": "2026-12-24T07:09:14.395Z"
     },
     {
-      "id": "01a2a6f2-8c09-72e2-8eb9-7d031e461c4f",
+      "id": "01a2a6f8-ac30-74a5-a6b5-e42d9d10d215",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "7a594030ef41e18f652677651e01ac8abb6fdd922018c5e4663a971e57782446",
       "textHash": "851fc965c7159ce5f6e89b9672cfc76f07519335a5c2e77c0e64f54a84f0de9f",
       "reason": "The owner approved this text on 2026-12-24 with the launch set, and decided on the same day that no illustrations stay in the works. Only the picture and its caption were removed.",
-      "at": "2026-12-24T07:27:23.145Z"
+      "at": "2026-12-24T07:34:04.591Z"
     }
   ],
   "bibleQuotes": [],

@@ -3,6 +3,7 @@
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { withDb } from '../commands/shared';
@@ -35,8 +36,13 @@ export function publishedWorks(db: Db): Set<string> {
   return new Set([...chaptersByWork(db)].filter(approved).map(([work]) => work));
 }
 
+// To call when a chapter was approved. The reason of `qs clear` excuses a work only until it is published again.
+export function endClear(db: Db, work: string) {
+  if (publishedWorks(db).has(work)) db.update(s.works).set({ clearedReason: null }).where(eq(s.works.slug, work)).run();
+}
+
 // Of the works that were published, those that no longer are, except where they were taken down on purpose: `qs clear`
-// removed all the text and its reason is recorded, or a failed verification or audit is the latest one of each chapter
+// removed the text and the new one is not published yet, or a failed verification or audit is the latest one of each chapter
 // that lost its approval.
 export function lostWorks(before: string[], db: Db): string[] {
   const published = publishedWorks(db);
@@ -46,7 +52,7 @@ export function lostWorks(before: string[], db: Db): string[] {
       .select()
       .from(s.works)
       .all()
-      .filter((w) => w.clearedReason && !chapters.has(w.slug))
+      .filter((w) => w.clearedReason)
       .map((w) => w.slug),
   );
   const reopened = (work: string) => {

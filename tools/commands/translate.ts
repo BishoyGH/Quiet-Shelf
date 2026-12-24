@@ -4,12 +4,12 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq, isNull, or } from 'drizzle-orm';
-import { alignments, chapterOutlines, glossary, sources } from '../../src/db/schema';
+import { alignments, glossary, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { furniture, SCENE_BREAK } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
 import { claude, remember, toMarkdown, translateChapter, type Usage } from '../translate/run';
-import { dbOption, paragraphRange, requireWork, withDb } from './shared';
+import { dbOption, outlineFor, paragraphRange, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 // Words that start many names and sentences: they do not show that a name is in the text.
@@ -72,11 +72,8 @@ export async function translate(argv: string[]): Promise<string> {
         return a.sourceParagraphs;
       });
     // A chapter whose old text was removed has an outline instead.
-    const outline = db
-      .select()
-      .from(chapterOutlines)
-      .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
-      .get();
+    const given = values.from !== undefined && values.to !== undefined;
+    const outline = given ? undefined : outlineFor(db, work.slug, number, original.textHash);
     if (!aligned.length && outline) aligned.push(outline.sourceFrom, outline.sourceTo);
     const skipped = new Set(outline?.skips.map((x) => x.paragraph));
     if (!aligned.length && (!values.from || !values.to)) throw new Error('Give the source range: --from N --to N.');

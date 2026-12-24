@@ -2,7 +2,7 @@
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import * as s from '../../src/db/schema';
-import { missingChapters } from '../review/published';
+import { endClear, missingChapters } from '../review/published';
 import { blocking, checkProblems, recordsFor, stateOf } from '../review/state';
 import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
 
@@ -48,6 +48,7 @@ export function approve(argv: string[]): string {
             at,
           })
           .run();
+      endClear(db, work.slug);
     })();
     return `${work.slug}: ${open.length} of ${records.length} chapters approved by the owner.`;
   });

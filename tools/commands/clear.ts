@@ -1,6 +1,6 @@
 // qs clear <slug>... --reason <text>
 import { parseArgs } from 'node:util';
-import { and, eq, inArray } from 'drizzle-orm';
+import { and, eq, inArray, ne } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
@@ -10,11 +10,16 @@ import { assertReadable, dbOption, requireWork, withDb } from './shared';
 type Alignment = Pick<typeof s.alignments.$inferSelect, 'arabicParagraphs' | 'sourceParagraphs' | 'reason'>;
 type Chapter = typeof s.chapters.$inferSelect;
 
-const heading = (p: string) => /^#{1,4} /.test(p);
+// A title of a section is a heading, or a short line that is all bold.
+const heading = (p: string) => /^#{1,4} |^\*\*[^*]{1,80}\*\*$/.test(p);
 const footnote = (p: string) => /^\[\^[^\]]+\]:/.test(p);
 const sceneBreak = (p: string) => SCENE_BREAK.test(p.replaceAll('\\', ''));
 
-export function outlineOf(chapter: Chapter, rows: Alignment[]): typeof s.chapterOutlines.$inferInsert {
+export function outlineOf(
+  chapter: Chapter,
+  rows: Alignment[],
+  sourceHash: string,
+): typeof s.chapterOutlines.$inferInsert {
   const inSource = rows.flatMap((a) => a.sourceParagraphs);
   if (!inSource.length)
     throw new Error(
@@ -47,6 +52,7 @@ export function outlineOf(chapter: Chapter, rows: Alignment[]): typeof s.chapter
     note: chapter.note,
     sourceFrom: Math.min(...inSource),
     sourceTo: Math.max(...inSource),
+    sourceHash,
     marks,
     skips,
   };
@@ -55,6 +61,21 @@ export function outlineOf(chapter: Chapter, rows: Alignment[]): typeof s.chapter
 function clearWork(db: Db, slug: string, reason: string): number {
   const chapters = db.select().from(s.chapters).where(eq(s.chapters.work, slug)).all();
   if (!chapters.length) throw new Error(`${slug} has no text to remove.`);
+  // A failed audit takes the approval from the whole batch. Without its record the other works would have it back.
+  const failed = db
+    .select()
+    .from(s.reviews)
+    .where(and(eq(s.reviews.work, slug), eq(s.reviews.stage, 'audit'), eq(s.reviews.verdict, 'failed')))
+    .get();
+  const batch = db.select().from(s.works).where(eq(s.works.slug, slug)).get()?.batch;
+  const others = db
+    .select({ slug: s.works.slug })
+    .from(s.works)
+    .innerJoin(s.chapters, eq(s.chapters.work, s.works.slug))
+    .where(and(eq(s.works.batch, batch ?? ''), ne(s.works.slug, slug)))
+    .get();
+  if (failed && others)
+    throw new Error(`An audit of ${slug} failed, and other works of its batch (${batch}) still answer for it.`);
   const original = db
     .select()
     .from(s.sources)
@@ -65,7 +86,7 @@ function clearWork(db: Db, slug: string, reason: string): number {
     const own = rows.filter((a) => a.chapter === c.number && a.sourceId === original?.id);
     if (own.some((a) => a.chapterHash !== c.bodyHash || a.sourceHash !== original?.textHash))
       throw new Error(`${slug} chapter ${c.number}: align it again first, its alignment is out of date.`);
-    const outline = outlineOf(c, own);
+    const outline = outlineOf(c, own, original?.textHash ?? '');
     db.insert(s.chapterOutlines)
       .values(outline)
       .onConflictDoUpdate({ target: [s.chapterOutlines.work, s.chapterOutlines.number], set: outline })
@@ -85,7 +106,10 @@ function clearWork(db: Db, slug: string, reason: string): number {
     s.chapters,
   ])
     db.delete(table).where(eq(table.work, slug)).run();
-  db.update(s.works).set({ clearedReason: reason, evidence: null }).where(eq(s.works.slug, slug)).run();
+  db.update(s.works)
+    .set({ clearedReason: reason, evidence: null, translatingSince: null })
+    .where(eq(s.works.slug, slug))
+    .run();
   return chapters.length;
 }
 

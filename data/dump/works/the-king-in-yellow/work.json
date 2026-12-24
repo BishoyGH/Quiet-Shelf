@@ -48,6 +48,7 @@
       "note": null,
       "sourceFrom": 4,
       "sourceTo": 20,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [],
       "skips": []
     },
@@ -58,6 +59,7 @@
       "note": "تنبيه: يتخيّل الراوي في مطلع هذه القصة أمريكا سنة 1920 بوصفها «مزدهرة»، ويورد من «إنجازاتها» استبعاد اليهود وإنشاء دولة منفصلة للزنوج. وهذا من عقلية العصر ومن هذيان راوٍ مختلّ، ولا يمثّل رأي هذه الترجمة. وقد أُبقي كما ورد في الأصل.",
       "sourceFrom": 23,
       "sourceTo": 285,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": null,
@@ -81,6 +83,7 @@
       "note": null,
       "sourceFrom": 287,
       "sourceTo": 405,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 292,
@@ -108,6 +111,7 @@
       "note": null,
       "sourceFrom": 407,
       "sourceTo": 460,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 451,
@@ -123,6 +127,7 @@
       "note": null,
       "sourceFrom": 462,
       "sourceTo": 634,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 462,
@@ -154,6 +159,7 @@
       "note": null,
       "sourceFrom": 636,
       "sourceTo": 769,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 638,
@@ -177,6 +183,7 @@
       "note": null,
       "sourceFrom": 771,
       "sourceTo": 830,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 771,
@@ -220,6 +227,7 @@
       "note": null,
       "sourceFrom": 832,
       "sourceTo": 876,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 832,
@@ -239,6 +247,7 @@
       "note": "تنبيه: تدور القصة في حصار باريس سنة 1870، وفيها مشاهد حرب وجوع ومعاملة قاسية لبعض الشخصيات (مثل هارتمان) وصفًا لا إقرارًا.",
       "sourceFrom": 878,
       "sourceTo": 1260,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 878,
@@ -266,6 +275,7 @@
       "note": null,
       "sourceFrom": 1262,
       "sourceTo": 1773,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 1262,
@@ -282,6 +292,14 @@
         {
           "after": 1462,
           "text": "## الرابع"
+        },
+        {
+          "after": 1507,
+          "text": "**فوكسهول كليفورد**"
+        },
+        {
+          "after": 1508,
+          "text": "**ريتشارد أزبورن إليوت**"
         },
         {
           "after": 1651,
@@ -301,6 +319,7 @@
       "note": null,
       "sourceFrom": 1775,
       "sourceTo": 1974,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
       "marks": [
         {
           "after": 1778,

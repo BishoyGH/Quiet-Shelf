@@ -40,6 +40,7 @@
       "note": null,
       "sourceFrom": 836,
       "sourceTo": 876,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -50,6 +51,7 @@
       "note": null,
       "sourceFrom": 1427,
       "sourceTo": 1492,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -60,6 +62,7 @@
       "note": null,
       "sourceFrom": 413,
       "sourceTo": 419,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -70,6 +73,7 @@
       "note": null,
       "sourceFrom": 1625,
       "sourceTo": 1831,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [
         {
           "after": null,
@@ -82,6 +86,10 @@
         {
           "after": 1693,
           "text": "## ٣. مغامرة الحارس"
+        },
+        {
+          "after": 1698,
+          "text": "**ليتني كنت غنيًّا!**"
         },
         {
           "after": 1720,
@@ -105,6 +113,7 @@
       "note": null,
       "sourceFrom": 2320,
       "sourceTo": 2396,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -115,6 +124,7 @@
       "note": null,
       "sourceFrom": 2398,
       "sourceTo": 2632,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [
         {
           "after": null,
@@ -154,6 +164,7 @@
       "note": null,
       "sourceFrom": 2766,
       "sourceTo": 2783,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -164,6 +175,7 @@
       "note": null,
       "sourceFrom": 3352,
       "sourceTo": 3405,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -174,6 +186,7 @@
       "note": null,
       "sourceFrom": 3639,
       "sourceTo": 3668,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -184,6 +197,7 @@
       "note": null,
       "sourceFrom": 3128,
       "sourceTo": 3190,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -194,6 +208,7 @@
       "note": null,
       "sourceFrom": 3223,
       "sourceTo": 3251,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -204,6 +219,7 @@
       "note": null,
       "sourceFrom": 3254,
       "sourceTo": 3308,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -214,6 +230,7 @@
       "note": null,
       "sourceFrom": 3311,
       "sourceTo": 3339,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -224,6 +241,7 @@
       "note": null,
       "sourceFrom": 3024,
       "sourceTo": 3122,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -234,6 +252,7 @@
       "note": "تنبيه: تنتهي هذه الحكاية بموت طفلة من البرد.",
       "sourceFrom": 3209,
       "sourceTo": 3221,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -244,6 +263,7 @@
       "note": null,
       "sourceFrom": 2997,
       "sourceTo": 3021,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -254,6 +274,7 @@
       "note": null,
       "sourceFrom": 563,
       "sourceTo": 579,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     },
@@ -264,6 +285,7 @@
       "note": null,
       "sourceFrom": 2719,
       "sourceTo": 2764,
+      "sourceHash": "d86272f7d8453c5a1a399931ba993fde7fe7b35ddfe82bdf6c956cf09beb9ff8",
       "marks": [],
       "skips": []
     }

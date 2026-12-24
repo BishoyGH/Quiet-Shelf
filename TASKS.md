@@ -398,7 +398,7 @@ For every batch: one work per pull request for long works, several short stories
 - [x] **P6.37 A clean start for the rest of the catalogue.** Remove the old translations of the 195 works outside the launch set, with the old reports and all illustrations, and keep what the new translations need (owner decision, 2026-12-24).
   - Needs: P6.36
   - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
-  - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 683 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
+  - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.

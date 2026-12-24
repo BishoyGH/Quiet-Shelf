@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq, isNull, or } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { alignmentEdits, alignments, chapterOutlines, chapters, glossary, sources } from '../../src/db/schema';
+import { alignmentEdits, alignments, chapters, glossary, sources } from '../../src/db/schema';
 import { nameSigns } from '../checks/terms';
 import { hashText } from '../db/hash';
 import { AUTO_REASON, align, furniture, gaps, isFurniture, isGap, isJudged } from '../source/align';
@@ -15,6 +15,7 @@ import {
   clearChecks,
   dbOption,
   numbered,
+  outlineFor,
   paragraphRange,
   readUtf8,
   requireSession,
@@ -210,11 +211,7 @@ export function alignCommand(argv: string[]): string {
     // A new text of a chapter whose old one was removed: its place in the original is in the outline.
     const outline =
       role === 'original' && values.from === undefined && values.to === undefined
-        ? db
-            .select()
-            .from(chapterOutlines)
-            .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
-            .get()
+        ? outlineFor(db, work.slug, number, row.textHash)
         : undefined;
     const range = outline ? { from: `${outline.sourceFrom}`, to: `${outline.sourceTo}` } : values;
     const [from, to] = paragraphRange(range, all.length);
@@ -264,8 +261,14 @@ export function alignCommand(argv: string[]): string {
     const nameOf = (b: (typeof beads)[number]) => gapName({ arabicParagraphs: b.arabic, sourceParagraphs: b.source });
     const known = (b: (typeof beads)[number]) =>
       b.arabic.length ? furniture('arabic', arabic[b.arabic[0] - 1]) : furniture('source', all[b.source[0] - 1]);
+    const skipped = (b: (typeof beads)[number]) => {
+      const found = b.source.map((n) => outline?.skips.find((x) => x.paragraph === n)?.reason);
+      return found.every(Boolean) ? found[0] : undefined;
+    };
     const reasonOf = (b: (typeof beads)[number]) =>
-      b.arabic.length && b.source.length ? (joins.get(b) ?? null) : (reasons.get(nameOf(b)) ?? known(b) ?? AUTO_REASON);
+      b.arabic.length && b.source.length
+        ? (joins.get(b) ?? null)
+        : (reasons.get(nameOf(b)) ?? known(b) ?? skipped(b) ?? AUTO_REASON);
     const kept = new Set(beads.filter((b) => isJudged({ reason: reasonOf(b) })).map(nameOf));
     const lost = judged.filter((a) => !kept.has(gapName(a)) && !isFurniture(a.reason));
     const next = beads.map((b) => ({

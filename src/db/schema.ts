@@ -67,7 +67,7 @@ export const works = sqliteTable(
     evidence: text('evidence', { enum: EVIDENCE }), // null for a work added after the review commands
     priority: integer('priority').unique(), // place in the translation queue (`qs queue`); null: not in it
     translatingSince: text('translating_since'), // set by `qs queue start`, until the text is saved
-    clearedReason: text('cleared_reason'), // why its old text was removed on purpose (`qs clear`)
+    clearedReason: text('cleared_reason'), // why its text was removed on purpose (`qs clear`); null again once it is published
   },
   (t) => [
     check('works_kind', oneOf(t.kind, WORK_KINDS)),
@@ -154,12 +154,14 @@ export const chapterOutlines = sqliteTable(
     note: text('note'),
     sourceFrom: integer('source_from').notNull(), // paragraphs of the original, as `qs source show` numbers them
     sourceTo: integer('source_to').notNull(),
+    sourceHash: text('source_hash').notNull(), // of the text that these numbers belong to
     marks: text('marks', { mode: 'json' }).$type<Mark[]>().notNull(), // headings, breaks between scenes and footnotes
     skips: text('skips', { mode: 'json' }).$type<Skip[]>().notNull(),
   },
   (t) => [
     primaryKey({ columns: [t.work, t.number] }),
     unique().on(t.work, t.position),
+    check('chapter_outlines_source_hash', isHash(t.sourceHash)),
     check('chapter_outlines_range', sql`${t.sourceFrom} > 0 and ${t.sourceTo} >= ${t.sourceFrom}`),
   ],
 );

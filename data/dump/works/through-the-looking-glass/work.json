@@ -40,6 +40,7 @@
       "note": null,
       "sourceFrom": 13,
       "sourceTo": 18,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -50,7 +51,13 @@
       "note": null,
       "sourceFrom": 22,
       "sourceTo": 72,
-      "marks": [],
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 62,
+          "text": "**الجَبَرْوَقيّة**"
+        }
+      ],
       "skips": []
     },
     {
@@ -60,6 +67,7 @@
       "note": null,
       "sourceFrom": 74,
       "sourceTo": 158,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -70,6 +78,7 @@
       "note": null,
       "sourceFrom": 160,
       "sourceTo": 244,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [
         {
           "after": 163,
@@ -105,6 +114,7 @@
       "note": null,
       "sourceFrom": 246,
       "sourceTo": 354,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -115,6 +125,7 @@
       "note": null,
       "sourceFrom": 356,
       "sourceTo": 464,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [
         {
           "after": 413,
@@ -150,6 +161,7 @@
       "note": null,
       "sourceFrom": 466,
       "sourceTo": 605,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -160,6 +172,7 @@
       "note": null,
       "sourceFrom": 607,
       "sourceTo": 703,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [
         {
           "after": 698,
@@ -183,6 +196,7 @@
       "note": null,
       "sourceFrom": 705,
       "sourceTo": 818,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [
         {
           "after": 812,
@@ -206,6 +220,7 @@
       "note": null,
       "sourceFrom": 820,
       "sourceTo": 962,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -216,6 +231,7 @@
       "note": null,
       "sourceFrom": 964,
       "sourceTo": 965,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -226,6 +242,7 @@
       "note": null,
       "sourceFrom": 967,
       "sourceTo": 967,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
       "marks": [],
       "skips": []
     },
@@ -236,7 +253,13 @@
       "note": null,
       "sourceFrom": 969,
       "sourceTo": 986,
-      "marks": [],
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 986,
+          "text": "**النهاية**"
+        }
+      ],
       "skips": []
     }
   ],

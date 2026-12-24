@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { and, eq } from 'drizzle-orm';
 import { closeDb, type Db, openDb } from '../../src/db/client';
-import { checks, works } from '../../src/db/schema';
+import { chapterOutlines, checks, works } from '../../src/db/schema';
 import { normalise } from '../db/hash';
 import { DB } from '../db/paths';
 
@@ -33,6 +33,20 @@ export function requireWork(db: Db, slug: string | undefined) {
   const work = db.select().from(works).where(eq(works.slug, slug)).get();
   if (!work) throw new Error(`No work "${slug}".`);
   return work;
+}
+
+// What was kept of a chapter whose text was removed, or undefined. Its paragraph numbers are those of one source text.
+export function outlineFor(db: Db, work: string, chapter: number, sourceHash: string | null) {
+  const outline = db
+    .select()
+    .from(chapterOutlines)
+    .where(and(eq(chapterOutlines.work, work), eq(chapterOutlines.number, chapter)))
+    .get();
+  if (outline && outline.sourceHash !== sourceHash)
+    throw new Error(
+      `The source changed since the outline of ${work} chapter ${chapter} was made, so its paragraph numbers may be wrong. Give the range: --from N --to N.`,
+    );
+  return outline;
 }
 
 // Forgets check results that depended on something other than the chapter's body, such as the source.

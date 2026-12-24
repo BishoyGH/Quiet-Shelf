@@ -51,6 +51,7 @@ function sample(name: string) {
       title: 'قطط أخرى',
       sourceFrom: 3,
       sourceTo: 9,
+      sourceHash: h,
       marks: [{ after: 4, text: '## ٢' }],
       skips: [{ paragraph: 9, reason: 'An advertisement.' }],
     })

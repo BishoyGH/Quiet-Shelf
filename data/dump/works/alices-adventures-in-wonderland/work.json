@@ -40,6 +40,7 @@
       "note": null,
       "sourceFrom": 8,
       "sourceTo": 34,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [
         {
           "after": 24,
@@ -75,6 +76,7 @@
       "note": null,
       "sourceFrom": 39,
       "sourceTo": 64,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -85,6 +87,7 @@
       "note": null,
       "sourceFrom": 66,
       "sourceTo": 113,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -95,6 +98,7 @@
       "note": null,
       "sourceFrom": 115,
       "sourceTo": 156,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -105,6 +109,7 @@
       "note": null,
       "sourceFrom": 158,
       "sourceTo": 235,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [
         {
           "after": 210,
@@ -128,7 +133,13 @@
       "note": null,
       "sourceFrom": 237,
       "sourceTo": 316,
-      "marks": [],
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [
+        {
+          "after": 276,
+          "text": "**الجوقة**"
+        }
+      ],
       "skips": []
     },
     {
@@ -138,6 +149,7 @@
       "note": null,
       "sourceFrom": 318,
       "sourceTo": 422,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -148,6 +160,7 @@
       "note": null,
       "sourceFrom": 424,
       "sourceTo": 494,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -158,6 +171,7 @@
       "note": null,
       "sourceFrom": 496,
       "sourceTo": 587,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -168,6 +182,7 @@
       "note": null,
       "sourceFrom": 589,
       "sourceTo": 669,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -178,6 +193,7 @@
       "note": null,
       "sourceFrom": 671,
       "sourceTo": 744,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     },
@@ -188,6 +204,7 @@
       "note": null,
       "sourceFrom": 746,
       "sourceTo": 816,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
       "marks": [],
       "skips": []
     }

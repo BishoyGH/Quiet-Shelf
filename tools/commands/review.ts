@@ -15,6 +15,7 @@ import {
   VERDICTS,
 } from '../../src/db/schema';
 import { hashText } from '../db/hash';
+import { endClear } from '../review/published';
 import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
@@ -426,7 +427,10 @@ function run(stage: Stage, argv: string[]): string {
         const own = r.reviews.find((x) => x.session === session && x.stage === stage && !x.verdict);
         if (!own) throw new Error(`This session has no open ${stage} here. Run \`qs ${stage} start\` first.`);
         if (action === 'sample') return sampleDone(db, r, own, values);
-        return action === 'finding' ? finding(db, r, own, values) : finish(db, r, own, values);
+        if (action === 'finding') return finding(db, r, own, values);
+        const done = finish(db, r, own, values);
+        endClear(db, r.chapter.work);
+        return done;
       })
       .immediate(),
   );

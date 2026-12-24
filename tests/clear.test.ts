@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { closeDb, type Db, migrateDb, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
+import { approve } from '../tools/commands/approve';
 import { chapter } from '../tools/commands/chapter';
 import { clear, outlineOf } from '../tools/commands/clear';
 import { queue } from '../tools/commands/queue';
@@ -109,7 +110,7 @@ test('clear removes the text and all records about it, and keeps an outline of e
     expect(db.select().from(s.chapterOutlines).all()).toEqual(
       [1, 2].map((number) => ({
         ...{ work: 'cats', number, position: number, title: `فصل ${number}`, note: NOTE },
-        ...{ sourceFrom: 3 * number, sourceTo: 3 * number + 1, marks: [], skips: [] },
+        ...{ sourceFrom: 3 * number, sourceTo: 3 * number + 1, sourceHash: hashText(source), marks: [], skips: [] },
       })),
     );
     expect(db.select().from(s.works).all()[0]!.evidence).toBeNull();
@@ -133,6 +134,7 @@ test('clear changes nothing when one of the works cannot be cleared', () => {
 test('headings, breaks between scenes, footnotes and paragraphs to leave out keep their place in the source', () => {
   const body = [
     '## ١',
+    '**٢. الخطوة الأولى**',
     'أولى[^1] وثانية[^2].',
     '\\* \\* \\*',
     'ثالثة.',
@@ -145,17 +147,19 @@ test('headings, breaks between scenes, footnotes and paragraphs to leave out kee
   const outline = outlineOf(
     { work: 'cats', number: 1, position: 1, title: 'ق', note: null, body, bodyHash: '', draftSession: null },
     [
-      row([1], [], 'Not text: a heading.'),
-      row([2], [4, 5]),
-      row([3], [], 'Not text: a break between scenes.'),
+      row([1, 2], [], 'Not text: a heading.'),
+      row([3], [4, 5]),
+      row([4], [], 'Not text: a break between scenes.'),
       row([], [6], 'An advertisement.'),
       row([], [7], 'No match found by length; a reviewer decides.'),
-      row([4], [8]),
-      row([5, 6], []),
+      row([5], [8]),
+      row([6, 7], []),
     ],
+    hashText(source),
   );
   expect(outline.marks).toEqual([
     { after: null, text: '## ١' },
+    { after: null, text: '**٢. الخطوة الأولى**' },
     { after: 5, text: '\\* \\* \\*' },
     { after: 5, text: '[^1]: شرح أول.' },
     { after: 5, text: '[^2]: شرح ثانٍ.' },
@@ -226,4 +230,65 @@ test('the queue keeps its order, and calculates where each work stands', () => {
   for (const n of ['1', '2']) chapter(['put', 'cats', n, '--file', file, ...session, ...opt]);
   expect(rows()).toEqual(['1 cats ready to read']);
   expect(() => queue(['add', 'birds', ...opt])).toThrow('No work "birds"');
+});
+
+test('a source paragraph that the outline leaves out keeps its reason, and a changed source stops the outline', () => {
+  const { dir, file, read, opt } = sample();
+  clear(['cats', '--reason', 'New translation.', ...opt]);
+  read((db) =>
+    db
+      .update(s.chapterOutlines)
+      .set({ sourceTo: 8, skips: [{ paragraph: 3, reason: 'An advertisement.' }] })
+      .run(),
+  );
+  writeFileSync(file, `${text(1)}\n${text(2)}\n${text(3)}\n${text(4)}\n${text(5)}`);
+  chapter(['put', 'cats', '1', '--file', file, ...session, ...opt]);
+  const align = ['cats', '1', '--save', '--dir', dir, ...session, ...opt];
+  expect(alignCommand(align)).toContain('source 3 (explained: An advertisement.)');
+  read((db) =>
+    db
+      .update(s.chapterOutlines)
+      .set({ sourceHash: hashText('older') })
+      .run(),
+  );
+  expect(() => alignCommand(align)).toThrow('The source changed');
+});
+
+test('a cleared work is excused until it is published again, and no longer', () => {
+  const { dir, file, read, opt } = sample();
+  clear(['cats', '--reason', 'New translation.', ...opt]);
+  queue(['start', 'cats', ...opt]);
+  const lost = () => read((db) => lostWorks(['cats', 'dogs'], db));
+  for (const n of ['1', '2']) {
+    chapter(['put', 'cats', n, '--file', file, ...session, ...opt]);
+    alignCommand(['cats', n, '--save', '--dir', dir, ...session, ...opt]);
+    expect(lost()).toEqual([]);
+  }
+  const work = () => read((db) => db.select().from(s.works).all()[0]!);
+  expect(work().translatingSince).toBeNull();
+  read((db) => {
+    db.delete(s.checks).run();
+    for (const slug of ['cats', 'dogs']) for (const n of [1, 2]) pass(db, slug, n);
+  });
+  approve(['cats', '--title', 'قطط', '--reason', 'Read.', ...session, ...opt]);
+  expect(work().clearedReason).toBeNull();
+  read((db) => db.delete(s.ownerApprovals).run());
+  expect(lost()).toEqual(['cats', 'dogs']);
+});
+
+test('a work whose failed audit holds back its batch is not cleared', () => {
+  const { read, opt } = sample();
+  const h = hashText('x');
+  read((db) =>
+    db
+      .insert(s.reviews)
+      .values({
+        ...{ id: 'r', work: 'cats', chapter: 1, stage: 'audit', session: 'a', model: 'm', verdict: 'failed' },
+        ...{ sourceHash: h, textHashBefore: h, startedAt: '2026-12-25', finishedAt: '2026-12-25' },
+      })
+      .run(),
+  );
+  expect(() => clear(['cats', '--reason', 'x', ...opt])).toThrow('An audit of cats failed');
+  expect(clear(['dogs', '--reason', 'x', ...opt])).toContain('1 works');
+  expect(clear(['cats', '--reason', 'x', ...opt])).toContain('1 works');
 });
