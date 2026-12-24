@@ -1,52 +1,42 @@
 [
   {
     "name": "رعب",
-    "position": 0,
-    "target": 150
+    "position": 0
   },
   {
     "name": "قوطي",
-    "position": 1,
-    "target": 50
+    "position": 1
   },
   {
     "name": "خيال علمي",
-    "position": 2,
-    "target": 100
+    "position": 2
   },
   {
     "name": "غموض",
-    "position": 3,
-    "target": 140
+    "position": 3
   },
   {
     "name": "فلسفي",
-    "position": 4,
-    "target": 120
+    "position": 4
   },
   {
     "name": "أساطير",
-    "position": 5,
-    "target": 80
+    "position": 5
   },
   {
     "name": "رومانسي",
-    "position": 6,
-    "target": 90
+    "position": 6
   },
   {
     "name": "حكايات شعبية",
-    "position": 7,
-    "target": 120
+    "position": 7
   },
   {
     "name": "خيال",
-    "position": 8,
-    "target": 60
+    "position": 8
   },
   {
     "name": "فكاهي",
-    "position": 9,
-    "target": 90
+    "position": 9
   }
 ]

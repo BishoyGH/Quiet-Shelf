@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.5 to P6.30** Translate the works in the order of the queue (`bun run qs queue`), a few at a time. The owner reads some of each group and approves before it is published.
+1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate-batch`, then `/publish-batch`). The owner reads some of each group and approves before it is published.
 2. **P7** The tasks that wait only for the launch set.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -38,7 +38,7 @@ These have no unfinished dependencies, in suggested order:
 | Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). |
 | Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
 | Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
-| Growth | A target of 1,000 works, split by first genre (`qs candidate targets`). New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
+| Growth | A target of 1,000 works, 700 stories, 150 novels and 150 non-fiction books, split by first genre (`qs candidate targets`). It is reached in stages of 50, 100, 250, 500 and 1,000 works, each with all three forms; after each one, the cost and what the owner liked decide the next. Non-fiction whose science or history is outdated gets a short note for the reader. New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
 | Licence | Translations CC0, code MIT. |
 
 ## P0 Owner decisions
@@ -187,10 +187,11 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 |---|---|
 | `authors`, `works`, `work_authors` | Metadata now in `site.ts`, including each credited author, kind, year, blurb, cover colour and fixed `added_at`; the place in the translation queue, and why an old text was removed |
 | `genres`, `work_genres`, `shelves` | The fixed genre list and the shelf rules |
-| `candidates` | Works that could be translated later: title, author, year, genre, length, original text and rights. The target of each genre is in `genres` |
+| `candidates` | Works that could be translated later: title, author, year, genre, length, original text and rights. |
+| `targets` | How many works the library should have of each form and genre |
 | `chapters` | Order, title, reader note, body, body hash, drafting session |
 | `chapter_edits` | Each change to a chapter's text, title or note, with its session |
-| `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, reader note, its paragraphs in the original, headings, breaks between scenes, footnotes, and source paragraphs to leave out |
+| `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, what the reader may need a note about (in English), its paragraphs in the original, headings, breaks between scenes, the places of footnotes, and source paragraphs to leave out |
 | `glossary` | English, original-language form, Arabic, notes, optional work |
 | `sources` | `original` or `relay`, language, URL, edition, rights note, text hash |
 | `alignments` | Paragraph matches between a chapter hash and a source hash, with reasons for gaps |
@@ -390,10 +391,15 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
   - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
   - Second pass (2026-12-24): also removed the reviews and findings of the replaced launch texts, the old style notes, and the ordinary words in the glossary of the 195 works. Of the glossary, only names stay, and 153 names that were only in the style notes moved into it. `data/dump/works/` still has a folder for each work: for the 195, it holds only `work.json` (metadata, source, outlines).
-- [x] **P6.38 Candidates for new works.** Keep a list of works to translate later, apart from the library, and the target of each genre (owner decision, 2026-12-24).
+  - Third pass (2026-12-24, owner decision): the old wording of the 62 reader notes and 200 footnotes is gone too. 42 of the notes described the removed translations, and the footnotes were literal. The outlines keep the place of each footnote and, in English, what a reader note may be needed for. Footnotes are translated from the original together with the work; a reader note is one or two short sentences, only where needed, written after the new text.
+- [x] **P6.38 Translation batches from Claude Code, for few tokens.** The owner runs the batches in Claude Code. Give a session everything it needs from the repository, and keep mechanical work out of the conversation (owner request, 2026-12-24).
   - Needs: P6.37
-  - Done when: `qs candidate` lists the first 100, `qs candidate targets` shows the target of 1,000 works, and nothing of it appears on the site.
-  - Result (2026-12-24): 100 works, about 460,000 words, all with their original text on Project Gutenberg, whose page for each says that it is in the public domain in the USA. The years, and the death year of Yei Theodora Ozaki, are from memory: check them when a work is added. The Arabic titles are first suggestions.
+  - Done when: one command takes a work from the queue to a checked text, two skills guide a batch before and after the owner's reading, and `CLAUDE.md` holds only what every session needs.
+  - Result (2026-12-24): `qs draft`, the skills `translate-batch` and `publish-batch`, `docs/qs.md` and `.claude/rules/site.md`; `CLAUDE.md` is half as long. Of the $56.50 of P6.36, about half was input, paid at twice its price for a prompt cache that was never read. Without that cache `the-cats-of-ulthar` cost $0.50 instead of $0.73. A cheaper model for the check of the meaning is not worth it: of 24 errors planted in 5 chapters, Opus found 22, Haiku 20 (with 11 remarks elsewhere) and Sonnet 17.
+- [x] **P6.39 Candidates for new works.** Keep a list of works to translate later, apart from the library, and the target of each form and genre (owner decision, 2026-12-24).
+  - Needs: P6.37
+  - Done when: `qs candidate` lists the first 150, `qs candidate targets` shows the target of 1,000 works, the nine new genres have shelves and cover scenes, and no candidate appears on the site.
+  - Result (2026-12-24): 100 stories (about 460,000 words), 20 novels and 30 non-fiction books (about 3 million words), all with their original text on Project Gutenberg, whose page for each says that it is in the public domain in the USA. The word counts of the long works are rounded. The years, and the death year of Yei Theodora Ozaki, are from memory: check them when a work is added. The Arabic titles are first suggestions. `flatland`, `the-chemical-history-of-a-candle` and `relativity` need drawings or equations, which the rule on illustrations does not allow: the owner decides before they are added. Whether a non-fiction book still holds up was judged from general knowledge, not by an expert.
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.

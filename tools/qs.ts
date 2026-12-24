@@ -28,16 +28,17 @@ const USAGE = `Usage: bun run qs <command>
                                   --source-edition --source-rights --batch]
   chapter get|show|put <slug> <n> show numbers the paragraphs [--from --to]; put reads --file or standard input
                                   [--title --note --position --session]; what is left out comes from the outline
-  chapter outline <slug> <n>      what was kept of a chapter whose text was removed
+  chapter outline <slug> <n>      what was kept of a chapter whose text was removed; --note <English text> records what
+                                  the reader may need a note about
   clear <slug>... --reason <text> remove the texts of these works and all records about them, keeping an outline of
                                   each chapter; only on the owner's word
   queue                           the works still to translate, in order, and where each stands
   queue add|remove <slug>... | start|stop <slug>  add takes [--at N]; start marks a work as being translated
-  candidate [--genre <genre>]     works that could be translated later, shortest first; they are not in the library
-  candidate add <slug>            --title --original --byline --byline-original --year --genre --blurb --words
-                                  --language --source --rights; \`work add\` with the same slug takes it off the list
+  candidate [--genre --kind]      works that could be translated later, shortest first; they are not in the library
+  candidate add <slug>            --kind --title --original --byline --byline-original --year --genre --blurb
+                                  --words --language --source --rights; \`work add\` with the same slug takes it off the list
   candidate remove <slug>...
-  candidate targets | target <genre> <number>  how many works each genre has, and should have
+  candidate targets | target story|novel|book <genre> <number>  how many works each form and genre has, and should have
   glossary find <text> | add | set <id>  [--english --arabic --original-form --notes --work]
   source fetch|record|status|show <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
                                   record takes a text saved there by hand; show numbers the paragraphs [--from --to]

@@ -67,7 +67,8 @@ export type SceneKind =
 
 type Work = { slug: string; genres: readonly string[] };
 
-// The first pattern that matches the slug decides. A work that matches none gets one of FALLBACK.
+// The first pattern that matches the slug decides. A work that matches none gets a scene of its first genre (BY_GENRE),
+// or one of FALLBACK.
 const BY_SLUG: [RegExp, SceneKind][] = [
   [/signal-man|first-class|champagne|gone-astray$/, 'train'],
   [/night-ocean|martins-beach|high-house|lady-with-the-dog/, 'lighthouse'],
@@ -112,6 +113,17 @@ const BY_SLUG: [RegExp, SceneKind][] = [
   [/meadow|tree|hollow|bog|lurking|fear|pan$|wonderland|glass|ulthar|student|tales|gooseb|fiddle/, 'forest'],
   [/polaris|moon|space|cosmos|azathoth|nyarl|beyond|sleep|hypnos|frankenstein|iranon|oblivion|silver-key/, 'stars'],
 ];
+// For the genres where a random scene would mislead: a history book is not a story about a train.
+const BY_GENRE: Record<string, SceneKind[]> = {
+  مغامرات: ['sea', 'peaks', 'desert', 'forest'],
+  رحلات: ['sea', 'peaks', 'lighthouse', 'snow'],
+  تاريخ: ['ruins', 'castle', 'city'],
+  'سير ومذكرات': ['candle', 'window', 'lamp'],
+  علوم: ['stars', 'planet', 'flowers'],
+  'فلسفة وفكر': ['candle', 'peaks', 'stars'],
+  'علم نفس': ['window', 'corridor', 'lamp'],
+  'مجتمع واقتصاد': ['city', 'bridge', 'lamp'],
+};
 const FALLBACK: SceneKind[] = [
   'lamp',
   'birch',
@@ -153,7 +165,8 @@ const BY_KIND: Partial<Record<SceneKind, PaletteName[]>> = {
 const pick = <T>(list: readonly T[], r: () => number) => list[Math.floor(r() * list.length)] as T;
 
 export const sceneOf = (work: Work): SceneKind =>
-  BY_SLUG.find(([slug]) => slug.test(work.slug))?.[1] ?? pick(FALLBACK, seeded(work.slug + 'kk'));
+  BY_SLUG.find(([slug]) => slug.test(work.slug))?.[1] ??
+  pick(BY_GENRE[work.genres[0] ?? ''] ?? FALLBACK, seeded(work.slug + 'kk'));
 
 export function paletteOf(work: Work, kind = sceneOf(work)): PaletteName {
   const r = seeded(work.slug + 'p');

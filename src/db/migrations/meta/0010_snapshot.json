@@ -1,7 +1,7 @@
 {
   "version": "6",
   "dialect": "sqlite",
-  "id": "aa97a347-690f-45ce-8205-788d8dc9e9c3",
+  "id": "67838b43-9321-4a2a-aff4-00dc407f4609",
   "prevId": "95601ae3-dc8d-46cf-8c31-e0e1b946bc30",
   "tables": {
     "alignment_edits": {
@@ -403,6 +403,13 @@
           "notNull": true,
           "autoincrement": false
         },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
         "genre": {
           "name": "genre",
           "type": "text",
@@ -465,6 +472,10 @@
       "compositePrimaryKeys": {},
       "uniqueConstraints": {},
       "checkConstraints": {
+        "candidates_kind": {
+          "name": "candidates_kind",
+          "value": "\"candidates\".\"kind\" in ('story', 'novel', 'collection', 'book')"
+        },
         "candidates_words": {
           "name": "candidates_words",
           "value": "\"candidates\".\"words\" > 0"
@@ -972,13 +983,6 @@
           "type": "integer",
           "primaryKey": false,
           "notNull": true,
-          "autoincrement": false
-        },
-        "target": {
-          "name": "target",
-          "type": "integer",
-          "primaryKey": false,
-          "notNull": false,
           "autoincrement": false
         }
       },
@@ -1592,6 +1596,68 @@
         "sources_text_hash": {
           "name": "sources_text_hash",
           "value": "length(\"sources\".\"text_hash\") = 64 and \"sources\".\"text_hash\" not glob '*[^0-9a-f]*'"
+        }
+      }
+    },
+    "targets": {
+      "name": "targets",
+      "columns": {
+        "form": {
+          "name": "form",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "genre": {
+          "name": "genre",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "works": {
+          "name": "works",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "targets_genre_genres_name_fk": {
+          "name": "targets_genre_genres_name_fk",
+          "tableFrom": "targets",
+          "tableTo": "genres",
+          "columnsFrom": [
+            "genre"
+          ],
+          "columnsTo": [
+            "name"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "targets_form_genre_pk": {
+          "columns": [
+            "form",
+            "genre"
+          ],
+          "name": "targets_form_genre_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "targets_form": {
+          "name": "targets_form",
+          "value": "\"targets\".\"form\" in ('story', 'novel', 'book')"
+        },
+        "targets_works": {
+          "name": "targets_works",
+          "value": "\"targets\".\"works\" > 0"
         }
       }
     },

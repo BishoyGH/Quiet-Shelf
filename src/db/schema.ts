@@ -36,6 +36,8 @@ export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
 // What the reports from before the review commands supported. Those reports and their texts are gone (P6.37), so no
 // work has a value any more.
 export const EVIDENCE = ['line by line', 'partial', 'structural', 'draft only', 'no report'] as const;
+// A collection counts as a novel.
+export const TARGET_FORMS = ['story', 'novel', 'book'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
 
 // CHECK constraints: a text `enum` only narrows the TypeScript type, SQLite would take anything.
@@ -95,7 +97,6 @@ export const workAuthors = sqliteTable(
 export const genres = sqliteTable('genres', {
   name: text('name').notNull().primaryKey(),
   position: integer('position').notNull().unique(),
-  target: integer('target'), // how many works the library should have with this as their first genre (`qs candidate target`)
 });
 
 // Works that could be translated one day (`qs candidate`). They are not in the library: `qs work add` with the same
@@ -109,6 +110,7 @@ export const candidates = sqliteTable(
     byline: text('byline').notNull(),
     bylineOriginal: text('byline_original').notNull(),
     year: text('year').notNull(),
+    kind: text('kind', { enum: WORK_KINDS }).notNull(),
     genre: text('genre')
       .notNull()
       .references(() => genres.name),
@@ -118,7 +120,24 @@ export const candidates = sqliteTable(
     url: text('url').notNull(), // of the original; it can be a book that holds several works
     rights: text('rights').notNull(),
   },
-  (t) => [check('candidates_words', sql`${t.words} > 0`)],
+  (t) => [check('candidates_kind', oneOf(t.kind, WORK_KINDS)), check('candidates_words', sql`${t.words} > 0`)],
+);
+
+// How many works the library should have of each form and first genre (`qs candidate target`).
+export const targets = sqliteTable(
+  'targets',
+  {
+    form: text('form', { enum: TARGET_FORMS }).notNull(),
+    genre: text('genre')
+      .notNull()
+      .references(() => genres.name),
+    works: integer('works').notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.form, t.genre] }),
+    check('targets_form', oneOf(t.form, TARGET_FORMS)),
+    check('targets_works', sql`${t.works} > 0`),
+  ],
 );
 
 export const workGenres = sqliteTable(
@@ -165,7 +184,7 @@ export const chapters = sqliteTable(
 
 // What stays of a chapter whose text was removed, for its next translation. A chapter with an outline and no row in
 // `chapters` still has to be translated, and its work is not published without it.
-export type Mark = { after: number | null; text: string }; // Markdown that follows this source paragraph
+export type Mark = { after: number | null; text: string }; // Markdown that follows this source paragraph; of a footnote only its mark, [^1]
 export type Skip = { paragraph: number; reason: string }; // a source paragraph that is not part of the work
 export const chapterOutlines = sqliteTable(
   'chapter_outlines',
@@ -174,7 +193,7 @@ export const chapterOutlines = sqliteTable(
     number: integer('number').notNull(),
     position: integer('position').notNull(),
     title: text('title').notNull(),
-    note: text('note'),
+    note: text('note'), // in English: what the reader may need a note about; never the wording of the old note
     sourceFrom: integer('source_from').notNull(), // paragraphs of the original, as `qs source show` numbers them
     sourceTo: integer('source_to').notNull(),
     sourceHash: text('source_hash').notNull(), // of the text that these numbers belong to
