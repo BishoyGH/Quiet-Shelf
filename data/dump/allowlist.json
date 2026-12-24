@@ -318,5 +318,13 @@
     "check": "dialect",
     "value": "يعني",
     "reason": "Standard Arabic verb here: that is to say (некоторым образом)."
+  },
+  {
+    "id": "01a2a855-494e-7572-b0eb-519dfb5dd5fe",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "خطوة خطوة",
+    "reason": "Correct Arabic: step by step."
   }
 ]

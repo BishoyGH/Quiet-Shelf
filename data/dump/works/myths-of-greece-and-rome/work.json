@@ -13,7 +13,7 @@
   "batch": "B25",
   "evidence": null,
   "priority": 194,
-  "translatingSince": null,
+  "translatingSince": "2026-12-24T13:44:58.105Z",
   "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
@@ -27,7 +27,23 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفصل الأول: بدء كل شيء",
+      "note": null,
+      "bodyHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "draftSession": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a855-2fa7-7463-8a92-10d64f3cb098",
+      "chapter": 1,
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -2065,8 +2081,96 @@
       "textHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300"
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "5c57e9668474d0f6",
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "sourceHash": "72ec45f1e0f0bfbc4182cdde2367e9e509cff05c3d2bf69e6fc65a61e5f42300",
+      "matches": "1:136 2:137 3:138 4:139 5:140 6:141 7:142 8:143 9:144 10:145 11:146 12:147 13:148 14:149 15:150 16:151 17:152 18:153 :154 19:155 20:156 21:157 22:158 23:159 24:160 25:161 26:162 27:163 28:164 29:165 30:166 31:167 32:168 33:169 34:170 35:171 36:172 37:173 38:174 39:175 40:176 41:177 42:178 43:179 44:180 45:181 46:182 47:183 48:184 49:185 :186 50:187 51:188 52:189 53:190 54:191 55:192 56:193 57:194 58:195 59:196 60:197 61:198 62:199 63:200 64:201 65:202 66:203 67:204 68:205 69:206 70:207 71:208 72:209 73:210 74:211 75:212 76:213 77:214 78:215 79:216 80:217 81:218 82:219 83:220 84:221 85:222 86:223 87:224 88:225 89:226 90:227 :228 91:229 92:230 93:231 94:232 95:233 96:234 97:235 98:236 99:237 100:238 101:239 102:240 103:241 104:242 105:243 106:244 107:245 108:246 109:247 110:248 :249 111:250 112:251 113:252 114:253 115:254 116:255 117:256 118:257 119:258 120:259 121:260 122:261 123:262 124:263 125:264 :265 126:266 127:267 128:268 129:269 130:270 131:271 132:272 133:273 134:274 135:275 136:276 137:277 138:278 139:279 140:280 141:281 142:282 143:283 144:284 145:285 146:286 147:287 148:288 149:289",
+      "reasons": {
+        ":154": "Not text: a picture.",
+        ":186": "Not text: a picture.",
+        ":228": "Not text: a picture.",
+        ":249": "Not text: a picture.",
+        ":265": "Not text: a picture."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a851-999e-76c3-aced-86b0a03924b7",
+      "chapter": 1,
+      "sourceId": "5c57e9668474d0f6",
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "at": "2026-12-24T13:50:49.758Z"
+    },
+    {
+      "id": "01a2a855-43c7-77f2-a21d-38181e7d3717",
+      "chapter": 1,
+      "sourceId": "5c57e9668474d0f6",
+      "session": "021fe3e9-32d2-403c-82ca-d8d2ad0041ec",
+      "at": "2026-12-24T13:54:49.927Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "24cee2e2e119704fb058a008a86776ae6de5eb765baeb7f7fc6fa1bfc3968ae8",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []
