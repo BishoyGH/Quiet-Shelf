@@ -178,18 +178,6 @@ Changing one word of the Arabic, or the source, cancels the approval. Scores fro
 
 Every week, 5 random published works (`qs audit` picks them) are re-read blind, each chapter in a fresh session that had no part in it, with the comprehension test of a verification on the whole chapter and a random sample of the paragraphs for word-level accuracy: at least 20%, never fewer than 10 (`qs audit start`). A critical or major finding reopens that work and every work in the same batch.
 
-### What old reports are worth
-
-No existing report records which text it approved, so none counts as approval. They stay useful as a list of known weak points. All 215 works started as owed. The old reports were removed on 2026-12-24 with the texts they were about. Only the launch set still shows what its old report supported (`qs status B01`):
-
-| Earlier evidence | Meaning |
-|---|---|
-| line by line | A separate session compared the whole text with the English |
-| partial | Part of the text was compared, or the comparison was not clearly complete |
-| structural | Paragraph counts and sample passages only |
-| draft only | Never revised in a fresh session |
-| no report | Nothing was recorded |
-
 ## Data model
 
 The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-256 of the text after normalising line endings.
@@ -209,7 +197,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | `owner_approvals` | The owner's approval of a chapter: session, source hash, text hash, reason, time |
 | `reviews` | Stage (review, verify, audit), session, model, source hash, text hash before and after, coverage, scores, verdict |
 | `findings` | As described under Review |
-| `notes`, `note_works` | Old reports, open points and style decisions; a note with no work applies everywhere |
+| `notes`, `note_works` | Reports, open points and style decisions; a note with no work applies everywhere |
 | `bible_quotes`, `allowlist` | Quoted verses with references; accepted exceptions with reasons |
 
 **Dump format.** `data/dump/works/<slug>/work.json` holds metadata, sources, reviews and findings. Each chapter is written as its own `chapter-NN.md`, because a chapter stored inside JSON would show in git as one changed line and could not be reviewed. Shared tables get one JSON file each. The alignment of a chapter is one entry with all its matches in one string (`1:1 2+3:2 :4` is Arabic:source), because there are tens of thousands of them. Key order is stable. These Markdown files are generated; the database is the source of truth. Full source texts are not committed. They are fetched again from their URL and compared with the recorded hash.
@@ -399,6 +387,7 @@ For every batch: one work per pull request for long works, several short stories
   - Needs: P6.36
   - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
   - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
+  - Second pass (2026-12-24): also removed the reviews and findings of the replaced launch texts, the old style notes, and the ordinary words in the glossary of the 195 works. Of the glossary, only names stay, and 153 names that were only in the style notes moved into it. `data/dump/works/` still has a folder for each work: for the 195, it holds only `work.json` (metadata, source, outlines).
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.

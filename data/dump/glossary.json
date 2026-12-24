@@ -96,54 +96,6 @@
     "work": "the-shadow-over-innsmouth"
   },
   {
-    "id": "01a29e0b-bb29-71d1-8719-f1cd752d4a21",
-    "english": "the monster",
-    "originalForm": null,
-    "arabic": "الوحش / المسخ",
-    "notes": "«الوحش» is what the text uses",
-    "work": "frankenstein"
-  },
-  {
-    "id": "01a29e0b-bc04-70fd-8bbb-d67f65babff3",
-    "english": "the fiend",
-    "originalForm": null,
-    "arabic": "الشيطان / الشرير",
-    "notes": "the text uses «الشيطان», the same word as for \"the daemon\"; the line-by-line revision decides whether to keep them apart",
-    "work": "frankenstein"
-  },
-  {
-    "id": "01a2a2af-fffb-764f-98a4-7720bd4c310b",
-    "english": "sheat-fish",
-    "originalForm": "сом",
-    "arabic": "سلّور",
-    "notes": null,
-    "work": "vanka"
-  },
-  {
-    "id": "01a2a2b0-03f1-7169-94e5-ebaff260d1c6",
-    "english": "black grouse",
-    "originalForm": "тетерев",
-    "arabic": "الطيهوج الأسود",
-    "notes": null,
-    "work": "vanka"
-  },
-  {
-    "id": "01a2a2b0-0841-73a3-b194-6fd918f4ca32",
-    "english": "hazel grouse",
-    "originalForm": "рябчик",
-    "arabic": "طيهوج البندق",
-    "notes": "Garnett has woodcock",
-    "work": "vanka"
-  },
-  {
-    "id": "01a2a2b0-0d1f-7562-97f8-efda8bdf13ed",
-    "english": "watchman's clapper",
-    "originalForm": "колотушка",
-    "arabic": "مقرعة خشبية",
-    "notes": "Garnett has mallet",
-    "work": "vanka"
-  },
-  {
     "id": "01a2a2b0-115d-7536-a62a-8264342db82c",
     "english": "Alyona, Yegorka",
     "originalForm": "Алена, Егорка",
@@ -208,6 +160,1230 @@
     "work": "dagon"
   },
   {
+    "id": "01a2a6fe-e79d-727b-a84c-37b551459f7f",
+    "english": "Ammi Pierce",
+    "originalForm": null,
+    "arabic": "آمي بيرس",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a0-714c-920a-7329cbaebb28",
+    "english": "Nahum Gardner",
+    "originalForm": null,
+    "arabic": "ناحوم غاردنر",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a1-768e-8bce-e0aa6fda9d49",
+    "english": "Nabby",
+    "originalForm": null,
+    "arabic": "نابي",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a2-70ee-b6f2-d643889b7b78",
+    "english": "Thaddeus",
+    "originalForm": null,
+    "arabic": "ثاديوس",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a4-732f-8b82-cbb4b154d29e",
+    "english": "Merwin",
+    "originalForm": null,
+    "arabic": "ميروين",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a5-76ab-82be-9784a5fa4fe7",
+    "english": "Zenas",
+    "originalForm": null,
+    "arabic": "زيناس",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a6-76b0-b605-49ad07be244e",
+    "english": "Chapman's Brook",
+    "originalForm": null,
+    "arabic": "جدول تشابمان",
+    "notes": null,
+    "work": "the-colour-out-of-space"
+  },
+  {
+    "id": "01a2a6fe-e7a7-76be-824a-92688c1ee75e",
+    "english": "Benefit Street",
+    "originalForm": null,
+    "arabic": "شارع بينيفِت",
+    "notes": null,
+    "work": "the-shunned-house"
+  },
+  {
+    "id": "01a2a6fe-e7a7-76bf-8f11-08404ba624e5",
+    "english": "Elihu Whipple",
+    "originalForm": null,
+    "arabic": "إليهو ويبل",
+    "notes": null,
+    "work": "the-shunned-house"
+  },
+  {
+    "id": "01a2a6fe-e7a8-7731-a6fa-c15a3d323950",
+    "english": "Starry Wisdom",
+    "originalForm": null,
+    "arabic": "حكمة النجوم",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7a9-7030-a4ed-0eec77489bd8",
+    "english": "Shining Trapezohedron",
+    "originalForm": null,
+    "arabic": "المجسّم شبه المنحرف المتألق",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7aa-74c1-9e3a-3ee6fd4e19be",
+    "english": "Federal Hill",
+    "originalForm": null,
+    "arabic": "فيدرال هيل",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7ab-772e-9a8c-1916ff5aa4b8",
+    "english": "Yuggoth",
+    "originalForm": null,
+    "arabic": "يوغوث",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7ac-7249-aaa7-7b2d6fa0e2b5",
+    "english": "Khem",
+    "originalForm": null,
+    "arabic": "خِم",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7ad-76a0-ac84-290bca6517d1",
+    "english": "Aklo",
+    "originalForm": null,
+    "arabic": "أكلو",
+    "notes": null,
+    "work": "the-haunter-of-the-dark"
+  },
+  {
+    "id": "01a2a6fe-e7ae-70eb-ad5f-78e20881407e",
+    "english": "Asenath Waite",
+    "originalForm": null,
+    "arabic": "أسينات ويت",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7af-758f-af26-c9f64ac7bc07",
+    "english": "Edward Pickman Derby",
+    "originalForm": null,
+    "arabic": "إدوارد بيكمان ديربي",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b0-7187-88ff-6a9d0faad36f",
+    "english": "Daniel Upton",
+    "originalForm": null,
+    "arabic": "دانيال أبتون",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b1-704d-a8a7-968cd15d81ca",
+    "english": "Ephraim",
+    "originalForm": null,
+    "arabic": "إفرايم",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b2-77cd-b5a6-ecf11124b30d",
+    "english": "Shoggoth",
+    "originalForm": null,
+    "arabic": "شوغوث",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b2-77ce-98df-cd1558dbe797",
+    "english": "Shub-Niggurath",
+    "originalForm": null,
+    "arabic": "شوب-نيغوراث",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b3-737f-a82a-118410a4f682",
+    "english": "Kamog",
+    "originalForm": null,
+    "arabic": "كاموغ",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b4-7230-9da5-f08338e02a9d",
+    "english": "Hallowmass",
+    "originalForm": null,
+    "arabic": "عيد جميع القديسين",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b5-73ab-bdde-6f8fa6d49e53",
+    "english": "Candlemas",
+    "originalForm": null,
+    "arabic": "عيد الشموع",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b6-768c-a6b9-5d4b5e5a34cb",
+    "english": "Chesuncook",
+    "originalForm": null,
+    "arabic": "تشيسونكوك",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b7-7619-8ff0-c738254a0971",
+    "english": "Crowninshield",
+    "originalForm": null,
+    "arabic": "كراونينشيلد",
+    "notes": null,
+    "work": "the-thing-on-the-doorstep"
+  },
+  {
+    "id": "01a2a6fe-e7b8-7409-8be9-79e18090d418",
+    "english": "Tempest Mountain",
+    "originalForm": null,
+    "arabic": "جبل العاصفة",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7b9-7556-862a-6ca4e5ccb5f4",
+    "english": "Martense",
+    "originalForm": null,
+    "arabic": "مارتنس",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7ba-73a7-8c1a-53a828eb5eef",
+    "english": "Lefferts Corners",
+    "originalForm": null,
+    "arabic": "لفرتس كورنرز",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7ba-73a8-94d9-51e5da68406d",
+    "english": "Catskills",
+    "originalForm": null,
+    "arabic": "جبال كاتسكيل",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7bb-72a7-bd1d-79741623c048",
+    "english": "Jan",
+    "originalForm": null,
+    "arabic": "يان",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7bc-73d0-8d62-c7b5f17aa1b5",
+    "english": "Arthur Munroe",
+    "originalForm": null,
+    "arabic": "آرثر مونرو",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7bd-7177-87c2-34a03b1a780c",
+    "english": "George Bennett",
+    "originalForm": null,
+    "arabic": "جورج بينيت",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7be-72c6-b462-58cf2b4db3db",
+    "english": "William Tobey",
+    "originalForm": null,
+    "arabic": "ويليام توبي",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7bf-727c-b396-fd172590ae4b",
+    "english": "Jonathan Gifford",
+    "originalForm": null,
+    "arabic": "جوناثان غيفورد",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7bf-727d-9e8d-1a98fa22e057",
+    "english": "Cone Mountain",
+    "originalForm": null,
+    "arabic": "جبل المخروط",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7c0-7452-b84d-a8490b9b5115",
+    "english": "Maple Hill",
+    "originalForm": null,
+    "arabic": "تل القيقب",
+    "notes": null,
+    "work": "the-lurking-fear"
+  },
+  {
+    "id": "01a2a6fe-e7c0-7453-bc4e-3dea594a8324",
+    "english": "Dunwich",
+    "originalForm": null,
+    "arabic": "دنويتش",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c1-7219-83b1-f9220b6812d6",
+    "english": "Wilbur Whateley",
+    "originalForm": null,
+    "arabic": "ويلبر ويتلي",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c2-716d-af39-f2c4075b5424",
+    "english": "Lavinia",
+    "originalForm": null,
+    "arabic": "لافينيا",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c2-716e-9f22-76be9efa63cc",
+    "english": "Old Whateley",
+    "originalForm": null,
+    "arabic": "ويتلي العجوز",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c3-7737-a7cf-36313356412b",
+    "english": "Sentinel Hill",
+    "originalForm": null,
+    "arabic": "تل الحارس",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c4-7743-b8c5-02bfa105c1bb",
+    "english": "Dr. Henry Armitage",
+    "originalForm": null,
+    "arabic": "الدكتور هنري أرميتاج",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c4-7744-b9a3-fe599dc48426",
+    "english": "Prof. Warren Rice",
+    "originalForm": null,
+    "arabic": "البروفيسور وارن رايس",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c5-707b-8693-478f9d82fd94",
+    "english": "Dr. Francis Morgan",
+    "originalForm": null,
+    "arabic": "الدكتور فرانسيس مورغان",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c5-707c-8e09-ff1b3f9fad27",
+    "english": "Yog-Sothoth",
+    "originalForm": null,
+    "arabic": "يوغ-سوتوث",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c5-707d-80e7-bc60a0f99c17",
+    "english": "Miskatonic",
+    "originalForm": null,
+    "arabic": "ميسكاتونيك",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c6-73ef-807a-0953dca52cef",
+    "english": "Whippoorwills",
+    "originalForm": null,
+    "arabic": "القبّرات الليلية",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c7-74f1-ad8b-9e252e6ad739",
+    "english": "Bishop's Brook",
+    "originalForm": null,
+    "arabic": "جدول بيشوب",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c7-74f2-842e-7647d6420277",
+    "english": "Frye",
+    "originalForm": null,
+    "arabic": "فراي",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c7-74f3-aa20-59bd62dd644d",
+    "english": "Corey",
+    "originalForm": null,
+    "arabic": "كوري",
+    "notes": null,
+    "work": "the-dunwich-horror"
+  },
+  {
+    "id": "01a2a6fe-e7c8-730d-ad7d-dda7245601e8",
+    "english": "Newburyport",
+    "originalForm": null,
+    "arabic": "نيوبرتبورت",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7c8-730e-a7e5-7a86c6f84e7a",
+    "english": "Manuxet",
+    "originalForm": null,
+    "arabic": "مانوكسِت",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7c9-7684-a505-94cc9e6ab4e7",
+    "english": "Devil Reef",
+    "originalForm": null,
+    "arabic": "شعاب الشيطان",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7c9-7685-a43b-4b1f4f84cbd1",
+    "english": "Gilman House",
+    "originalForm": null,
+    "arabic": "فندق غيلمان",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7ca-756c-9b23-8a59a938e25c",
+    "english": "Obed Marsh",
+    "originalForm": null,
+    "arabic": "أوبد مارش",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cb-7163-b0d9-d5c8b554cffd",
+    "english": "Zadok Allen",
+    "originalForm": null,
+    "arabic": "زادوك ألن",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cb-7164-98e1-da4c7b51871b",
+    "english": "Joe Sargent",
+    "originalForm": null,
+    "arabic": "جو سارجنت",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cd-71f2-b954-cb462997d600",
+    "english": "Anna Tilton",
+    "originalForm": null,
+    "arabic": "آنا تيلتون",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cd-71f3-95c2-e00baf550f94",
+    "english": "Matt Eliot",
+    "originalForm": null,
+    "arabic": "مات إليوت",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7ce-728b-8bc2-b4dde7570f4d",
+    "english": "Esoteric Order of Dagon",
+    "originalForm": null,
+    "arabic": "الطريقة الباطنية لداغون",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cf-749d-a211-11d4c76209f4",
+    "english": "Dagon",
+    "originalForm": null,
+    "arabic": "داغون",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7cf-749e-b379-6cfc768fa6ba",
+    "english": "Deep Ones",
+    "originalForm": null,
+    "arabic": "المخلوقات العميقة",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7d0-7484-b002-b8d46a4b2964",
+    "english": "Y'ha-nthlei",
+    "originalForm": null,
+    "arabic": "يها-نثلي",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7d0-7485-845e-bc03e0959e7d",
+    "english": "Pth'thya-l'yi",
+    "originalForm": null,
+    "arabic": "بثثيا-ليي",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7d1-74b6-a35c-3a5d9342b54c",
+    "english": "Kanakys",
+    "originalForm": null,
+    "arabic": "الكاناكيون",
+    "notes": null,
+    "work": "the-shadow-over-innsmouth"
+  },
+  {
+    "id": "01a2a6fe-e7d1-74b7-862f-0483177304b6",
+    "english": "Dyer",
+    "originalForm": null,
+    "arabic": "دايير",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d2-70c2-8685-5e0af0afba31",
+    "english": "Danforth",
+    "originalForm": null,
+    "arabic": "دانفورث",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d2-70c3-ac52-d6da37e41411",
+    "english": "Lake",
+    "originalForm": null,
+    "arabic": "ليك",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d3-7470-b183-2eaf2d27ed6b",
+    "english": "Pabodie",
+    "originalForm": null,
+    "arabic": "بابودي",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d4-7595-82f1-052c6a88de79",
+    "english": "Gedney",
+    "originalForm": null,
+    "arabic": "جدني",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d4-7596-93d8-fbc1b9718d29",
+    "english": "McTighe",
+    "originalForm": null,
+    "arabic": "ماكتايغ",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d5-723a-b5e0-30a837a65074",
+    "english": "Miskatonic Antarctic Expedition",
+    "originalForm": null,
+    "arabic": "بعثة ميسكاتونيك إلى القطب الجنوبي",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d6-710a-8601-7374eacb7870",
+    "english": "McMurdo Sound",
+    "originalForm": null,
+    "arabic": "مضيق ماكموردو",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d6-710b-8bfd-900191a86b33",
+    "english": "Victoria Land",
+    "originalForm": null,
+    "arabic": "أرض فيكتوريا",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d7-75a6-9c5b-8c45910c9edb",
+    "english": "Old Ones",
+    "originalForm": null,
+    "arabic": "الأقدمون",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d7-75a7-a2f8-8b825f5adafc",
+    "english": "Shoggoth",
+    "originalForm": null,
+    "arabic": "الشوغوث",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d8-75aa-811e-77c3b202713d",
+    "english": "Leng",
+    "originalForm": null,
+    "arabic": "لينغ",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d8-75ab-bab5-44bfa1fd8a90",
+    "english": "Kadath",
+    "originalForm": null,
+    "arabic": "كاداث",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7d9-7382-830a-56a501c2f49a",
+    "english": "Pnakotic Manuscripts",
+    "originalForm": null,
+    "arabic": "مخطوطات بناكوت",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7da-77d6-86fa-36de5740e953",
+    "english": "Mi-Go",
+    "originalForm": null,
+    "arabic": "الميغو",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7da-77d7-b8af-eeb1d8b2f383",
+    "english": "Valusia",
+    "originalForm": null,
+    "arabic": "فالوسيا",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7db-733f-8f8e-70f4e28a0050",
+    "english": "Yog-Sothoth",
+    "originalForm": null,
+    "arabic": "يوغ-سوتوث",
+    "notes": null,
+    "work": "at-the-mountains-of-madness"
+  },
+  {
+    "id": "01a2a6fe-e7dc-724c-9616-a2dcf1ae64c2",
+    "english": "Curwen",
+    "originalForm": null,
+    "arabic": "كورْوين",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7dc-724d-be5d-59e87d073269",
+    "english": "Ward",
+    "originalForm": null,
+    "arabic": "وورد",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7dd-779c-9444-458e3dc07b5e",
+    "english": "Willett",
+    "originalForm": null,
+    "arabic": "ويليت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7de-7290-b36e-c2a14d5d7112",
+    "english": "Waite",
+    "originalForm": null,
+    "arabic": "وايت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7df-708d-9125-d6241b4e8c77",
+    "english": "Lyman",
+    "originalForm": null,
+    "arabic": "ليمان",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e0-7370-a766-82e67822401d",
+    "english": "Allen",
+    "originalForm": null,
+    "arabic": "آلن",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e1-7063-bac9-c4a5d00ad572",
+    "english": "Pawtuxet",
+    "originalForm": null,
+    "arabic": "باوتكسيت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e2-71ec-a9c8-7062a443d921",
+    "english": "Orne",
+    "originalForm": null,
+    "arabic": "أورن",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e3-72aa-9ea7-4bf07ab2cd9c",
+    "english": "Hutchinson",
+    "originalForm": null,
+    "arabic": "هتشنسون",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e4-7784-8194-9dada5e49c7e",
+    "english": "Conanicut Island",
+    "originalForm": null,
+    "arabic": "جزيرة كوناينت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e6-77a2-a70b-3df145a9240a",
+    "english": "Weeden",
+    "originalForm": null,
+    "arabic": "ويدن",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e7-7074-8210-11686d753413",
+    "english": "Smith",
+    "originalForm": null,
+    "arabic": "سميث",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e7-7075-9b03-188ad66f96e3",
+    "english": "Tillinghast",
+    "originalForm": null,
+    "arabic": "تيلينغهاست",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e8-77bb-8085-967c363fb491",
+    "english": "Fenner",
+    "originalForm": null,
+    "arabic": "فينر",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7e9-74fb-8716-507e3443ffb9",
+    "english": "Whipple",
+    "originalForm": null,
+    "arabic": "ويبل",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ea-749f-8a8e-c557d59b7657",
+    "english": "Mathewson",
+    "originalForm": null,
+    "arabic": "ماثيوسون",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7eb-776c-b6ad-28e585ecbc6c",
+    "english": "Gomes",
+    "originalForm": null,
+    "arabic": "غوميز",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ec-7314-9af4-3394073cd8da",
+    "english": "Peck",
+    "originalForm": null,
+    "arabic": "بيك",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ec-7315-9eca-2b151a685111",
+    "english": "Hart",
+    "originalForm": null,
+    "arabic": "هارت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ed-718b-ace1-8a04a20a14b3",
+    "english": "Olney Court",
+    "originalForm": null,
+    "arabic": "ساحة أولني",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ee-758a-a028-cfb17f6401f4",
+    "english": "Prospect Street",
+    "originalForm": null,
+    "arabic": "شارع بروسبكت",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ee-758b-beda-661ee8f8e337",
+    "english": "Barnes Street",
+    "originalForm": null,
+    "arabic": "شارع بارنز",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7ef-76a9-b4a7-653da9020528",
+    "english": "Yog-Sothoth",
+    "originalForm": null,
+    "arabic": "يوغ-سوتوث",
+    "notes": null,
+    "work": "the-case-of-charles-dexter-ward"
+  },
+  {
+    "id": "01a2a6fe-e7f0-728b-8113-960e01feff1d",
+    "english": "Wilmarth",
+    "originalForm": null,
+    "arabic": "ويلمارث",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f1-73c9-bbb9-a62154b9ae3e",
+    "english": "Henry Wentworth Akeley",
+    "originalForm": null,
+    "arabic": "هنري وينتورث أكلي",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f1-73ca-acec-c0e691c8e358",
+    "english": "Noyes",
+    "originalForm": null,
+    "arabic": "نويز",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f2-7221-aacf-6a2d7e121dab",
+    "english": "Walter Brown",
+    "originalForm": null,
+    "arabic": "والتر براون",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f3-7488-a2aa-557ab2f6037f",
+    "english": "Townshend",
+    "originalForm": null,
+    "arabic": "تاونزند",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f4-766f-83bf-48d4c1004560",
+    "english": "Brattleboro",
+    "originalForm": null,
+    "arabic": "براتلبورو",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f6-77b1-9443-0262a68f42ab",
+    "english": "Dark Mountain",
+    "originalForm": null,
+    "arabic": "الجبل المظلم",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f7-7798-99a4-302cea387013",
+    "english": "Round Hill",
+    "originalForm": null,
+    "arabic": "التل المستدير",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f7-7799-b353-89178e6c1e06",
+    "english": "Outer Ones",
+    "originalForm": null,
+    "arabic": "الخارجيون",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f8-7255-9ba9-caf6f51e70e5",
+    "english": "Mi-Go",
+    "originalForm": null,
+    "arabic": "المي-غو",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7f9-771c-b4cf-f83758172a34",
+    "english": "Yuggoth",
+    "originalForm": null,
+    "arabic": "يوغوث",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7fa-779c-81d0-317694dd1ffd",
+    "english": "Shub-Niggurath",
+    "originalForm": null,
+    "arabic": "شوب-نيغوراث",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7fb-7789-8cd3-41d96f02e605",
+    "english": "Nyarlathotep",
+    "originalForm": null,
+    "arabic": "نيارلاثوتب",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7fc-755e-9826-c5e86ee29859",
+    "english": "Tsathoggua",
+    "originalForm": null,
+    "arabic": "تساثوغوا",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7fd-775d-8455-9749d66b0923",
+    "english": "Hounds of Tindalos",
+    "originalForm": null,
+    "arabic": "كلاب تيندالوس",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7fe-72e2-a0e2-f4b0dd01e141",
+    "english": "Klarkash-Ton",
+    "originalForm": null,
+    "arabic": "كلاركاش-تون",
+    "notes": null,
+    "work": "the-whisperer-in-darkness"
+  },
+  {
+    "id": "01a2a6fe-e7ff-7686-861c-fe3c6e2e7f6e",
+    "english": "Walter Gilman",
+    "originalForm": null,
+    "arabic": "والتر غيلمان",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e7ff-7687-928f-2ac3ef26dec7",
+    "english": "Frank Elwood",
+    "originalForm": null,
+    "arabic": "فرانك إلوود",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e800-7094-86af-22c1711ffae4",
+    "english": "Keziah Mason",
+    "originalForm": null,
+    "arabic": "كيزيا مايسون",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e801-72fc-87f8-adf1a72f4c5b",
+    "english": "Brown Jenkin",
+    "originalForm": null,
+    "arabic": "براون جنكين",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e801-72fd-be37-f209105fcb13",
+    "english": "Nahab",
+    "originalForm": null,
+    "arabic": "ناهب",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e802-71ad-9bb5-fb32f4ebae06",
+    "english": "Joe Mazurewicz",
+    "originalForm": null,
+    "arabic": "جو مازوريفيتش",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e804-73ef-af2c-be6a8778c809",
+    "english": "Dombrowski",
+    "originalForm": null,
+    "arabic": "دومبروفسكي",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e805-7421-9962-a1d9977ebd47",
+    "english": "Paul Choynski",
+    "originalForm": null,
+    "arabic": "بول تشوينسكي",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e805-7422-a3b1-7e749580731a",
+    "english": "Desrochers",
+    "originalForm": null,
+    "arabic": "ديروشيه",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e806-7153-ab50-265d5c8f5c52",
+    "english": "Dr. Malkowski",
+    "originalForm": null,
+    "arabic": "الدكتور مالكوفسكي",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e807-71a4-a191-95a1c8c3afd5",
+    "english": "Father Iwanicki",
+    "originalForm": null,
+    "arabic": "الأب إيفانيكي",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e808-75f7-ab4b-0f332ae72e45",
+    "english": "St. Stanislaus'",
+    "originalForm": null,
+    "arabic": "كنيسة القدّيس ستانيسلاف",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e809-77e3-9a1d-4b073237e2e0",
+    "english": "Anastasia Wolejko",
+    "originalForm": null,
+    "arabic": "أناستازيا فوليكو",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80a-75b3-b862-490d3236333b",
+    "english": "Mary Czanek",
+    "originalForm": null,
+    "arabic": "ماري تشانيك",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80b-7349-9a05-b362dd9e32a4",
+    "english": "Pete Stowacki",
+    "originalForm": null,
+    "arabic": "بيت ستوفاتسكي",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80c-74d0-bec8-42eb0554683c",
+    "english": "Professor Upham",
+    "originalForm": null,
+    "arabic": "الأستاذ أوفام",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80d-70fc-99d7-f2067b59e80a",
+    "english": "Professor Ellery",
+    "originalForm": null,
+    "arabic": "الأستاذ إيلري",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80e-71da-8c12-2feb6733962b",
+    "english": "Dr. Waldron",
+    "originalForm": null,
+    "arabic": "الدكتور والدرون",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e80f-7068-b35b-dc79714a3ab7",
+    "english": "Judge Hathorne",
+    "originalForm": null,
+    "arabic": "القاضي هاثورن",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e811-731d-b059-4f814baa0bba",
+    "english": "Walpurgis Night",
+    "originalForm": null,
+    "arabic": "ليلة والبورغيس",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e812-746a-89e9-7ea5b3a7d05d",
+    "english": "Hallowmass",
+    "originalForm": null,
+    "arabic": "عيد جميع القدّيسين",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e812-746b-8c3e-0c03f6bfba40",
+    "english": "Witch-House",
+    "originalForm": null,
+    "arabic": "بيت الساحرة",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e813-77b9-8e5f-07cfc7bc8f44",
+    "english": "Shub-Niggurath",
+    "originalForm": null,
+    "arabic": "شوب-نيغوراث",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e814-7536-b430-407720b4f8eb",
+    "english": "Meadow Hill",
+    "originalForm": null,
+    "arabic": "تلّة المرج",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e814-7537-8d8d-8fddbcd16d21",
+    "english": "Hangman's Brook",
+    "originalForm": null,
+    "arabic": "جدول المشنقة",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e815-72a5-89b3-83332f016c37",
+    "english": "Orne's Gangway",
+    "originalForm": null,
+    "arabic": "ممرّ أورن",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e816-71a8-8a19-4d4431d0ebb9",
+    "english": "Court of Oyer and Terminer",
+    "originalForm": null,
+    "arabic": "محكمة التحقيق والفصل",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e817-7242-95c8-0a189e419c4d",
+    "english": "Haverhill",
+    "originalForm": null,
+    "arabic": "هافرهيل",
+    "notes": null,
+    "work": "the-dreams-in-the-witch-house"
+  },
+  {
+    "id": "01a2a6fe-e818-7782-a9b3-2d0edd8e3982",
+    "english": "Ellston Beach",
+    "originalForm": null,
+    "arabic": "شاطئ إلستون",
+    "notes": null,
+    "work": "the-night-ocean"
+  },
+  {
+    "id": "01a2a6fe-e819-71a3-9b9e-1b27fb5b79b6",
+    "english": "Western Union",
+    "originalForm": null,
+    "arabic": "ويسترن يونيون",
+    "notes": null,
+    "work": "the-night-ocean"
+  },
+  {
+    "id": "01a2a6fe-e81a-7734-8823-057be1c6413f",
+    "english": "Phoebus",
+    "originalForm": null,
+    "arabic": "فيبوس",
+    "notes": null,
+    "work": "the-night-ocean"
+  },
+  {
     "id": "01d5586928efba74",
     "english": "Eaglet",
     "originalForm": null,
@@ -232,14 +1408,6 @@
     "work": null
   },
   {
-    "id": "02132fc9622bb52d",
-    "english": "the Albany",
-    "originalForm": null,
-    "arabic": "«الألباني»",
-    "notes": null,
-    "work": "dorian-gray"
-  },
-  {
     "id": "0253a99207418da6",
     "english": "Royal Anthropological Institute",
     "originalForm": null,
@@ -254,14 +1422,6 @@
     "arabic": "لويدز",
     "notes": null,
     "work": "dracula"
-  },
-  {
-    "id": "029f7f6b88386bbd",
-    "english": "kumiss",
-    "originalForm": "кумыс",
-    "arabic": "الكُمِيس",
-    "notes": "fermented mare's milk",
-    "work": "how-much-land-does-a-man-need"
   },
   {
     "id": "02d224e3dc47a6e0",
@@ -358,14 +1518,6 @@
     "arabic": "مذهب قابيل",
     "notes": null,
     "work": "jekyll-and-hyde"
-  },
-  {
-    "id": "0469ccc4821f87f2",
-    "english": "\"The Attic Window\"",
-    "originalForm": null,
-    "arabic": "«نافذة العلّية»",
-    "notes": "narrator's story",
-    "work": "the-unnamable"
   },
   {
     "id": "0492e87554ca0ff0",
@@ -552,14 +1704,6 @@
     "work": "the-man-in-a-case"
   },
   {
-    "id": "08d8b7c7543c7670",
-    "english": "the banker / the young lawyer",
-    "originalForm": null,
-    "arabic": "المصرفي / المحامي الشاب (ثم «السجين»)",
-    "notes": "\"The Bet\"; unnamed; no forms of address beyond أنت/«عزيزي السجّان» in the letter",
-    "work": "the-bet"
-  },
-  {
     "id": "0917e978e3300903",
     "english": "Mevana / Batta / Gamba / Gobo",
     "originalForm": null,
@@ -582,14 +1726,6 @@
     "arabic": "الدكتور ديفيس",
     "notes": null,
     "work": "in-the-vault"
-  },
-  {
-    "id": "0971c008120b54b7",
-    "english": "nosferatu",
-    "originalForm": null,
-    "arabic": "نوسفيراتو",
-    "notes": "transliterated",
-    "work": "dracula"
   },
   {
     "id": "0972b191cc2503d6",
@@ -688,14 +1824,6 @@
     "work": "dracula"
   },
   {
-    "id": "0bc4a27cf2f0b11a",
-    "english": "the Tank (clerk's cell)",
-    "originalForm": null,
-    "arabic": "الصهريج",
-    "notes": null,
-    "work": "a-christmas-carol"
-  },
-  {
     "id": "0bc6f1adda8d876e",
     "english": "Mnar / Sarnath / Ib",
     "originalForm": null,
@@ -734,22 +1862,6 @@
     "arabic": "ماما فاليريوس",
     "notes": null,
     "work": "the-phantom-of-the-opera"
-  },
-  {
-    "id": "0c357e7e48142d3a",
-    "english": "moors (Yorkshire)",
-    "originalForm": null,
-    "arabic": "الأراضي المرتفعة المكشوفة",
-    "notes": "not «مستنقعات»",
-    "work": "dracula"
-  },
-  {
-    "id": "0c41612d7b6a8ba5",
-    "english": "whiffling, burbled, galumphing, beamish, frabjous, chortled",
-    "originalForm": null,
-    "arabic": "يَهَفْهِفُ، يُغَرْغِرُ، يُبَخْتِزُ، بَشْرِق، فَرْبَهيج، ضَحْخَرَ",
-    "notes": null,
-    "work": "through-the-looking-glass"
   },
   {
     "id": "0c43a4a665c7ab87",
@@ -904,14 +2016,6 @@
     "work": "out-of-the-aeons"
   },
   {
-    "id": "0fa02b5b098f1c60",
-    "english": "the _Demeter_ / Varna",
-    "originalForm": null,
-    "arabic": "_ديميتر_ / فارنا",
-    "notes": "the Russian schooner",
-    "work": "dracula"
-  },
-  {
     "id": "0fb4904824af43bf",
     "english": "Ivan Ionov; Kuzma; Ivan Dementyitch",
     "originalForm": "Иван Ионов; Кузьма; Иван Дементьич",
@@ -1016,14 +2120,6 @@
     "work": "the-music-of-erich-zann"
   },
   {
-    "id": "11d1fa6bd2afb2b7",
-    "english": "trap-door lover",
-    "originalForm": null,
-    "arabic": "عاشق الباب المسحور",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
-  },
-  {
     "id": "11d64d0b24fa4b8f",
     "english": "Archangel / St. Petersburgh",
     "originalForm": null,
@@ -1038,14 +2134,6 @@
     "arabic": "كيريلا",
     "notes": null,
     "work": "darkness"
-  },
-  {
-    "id": "121f67ef45425e17",
-    "english": "pewter soldier",
-    "originalForm": null,
-    "arabic": "جندي القصدير",
-    "notes": null,
-    "work": "andersens-fairy-tales"
   },
   {
     "id": "12713ae043a461a2",
@@ -1080,14 +2168,6 @@
     "work": "the-bet"
   },
   {
-    "id": "12d4f8cdd9cf3115",
-    "english": "bandages / swathings",
-    "originalForm": null,
-    "arabic": "العصابات / اللفائف",
-    "notes": null,
-    "work": "the-invisible-man"
-  },
-  {
     "id": "12e5fb216745080f",
     "english": "Sasha Smirnov; Dr. Koshelkov; Uhov; Shashkin",
     "originalForm": null,
@@ -1112,28 +2192,12 @@
     "work": "the-phantom-of-the-opera"
   },
   {
-    "id": "132e1fd58a8cca39",
-    "english": "governess",
-    "originalForm": null,
-    "arabic": "المربية",
-    "notes": "the narrator is never named; she speaks of herself in the feminine",
-    "work": "the-turn-of-the-screw"
-  },
-  {
     "id": "133ab90a0a05ada9",
     "english": "Sayer of the Law",
     "originalForm": null,
     "arabic": "مُنشِد الشريعة",
     "notes": null,
     "work": "the-island-of-doctor-moreau"
-  },
-  {
-    "id": "13a995ece394d1c1",
-    "english": "torture-chamber",
-    "originalForm": null,
-    "arabic": "غرفة التعذيب",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
   },
   {
     "id": "13ea608d446c755a",
@@ -1256,14 +2320,6 @@
     "work": "dorian-gray"
   },
   {
-    "id": "15d9c860dd681902",
-    "english": "white trash",
-    "originalForm": null,
-    "arabic": "الرعاع البيض",
-    "notes": "the narrator's wording",
-    "work": "beyond-the-wall-of-sleep"
-  },
-  {
     "id": "165eea0d3bf82c25",
     "english": "Deucalion",
     "originalForm": null,
@@ -1376,14 +2432,6 @@
     "work": "winged-death"
   },
   {
-    "id": "18a324bdd3f28f82",
-    "english": "wampyr / stregoica / ordog / pokol",
-    "originalForm": null,
-    "arabic": "ومبير / ستريغويكا / أوردوغ / بوكول",
-    "notes": "transliterated, gloss translated",
-    "work": "dracula"
-  },
-  {
     "id": "18d3d6887fad35cf",
     "english": "Leo Tolstoy",
     "originalForm": "Лев Толстой",
@@ -1446,14 +2494,6 @@
     "arabic": "فريمينسكي",
     "notes": null,
     "work": "ladies"
-  },
-  {
-    "id": "1997b07391d62e8c",
-    "english": "brougham / hansom",
-    "originalForm": null,
-    "arabic": "عربة البروهام / عربة هانسوم",
-    "notes": null,
-    "work": "dorian-gray"
   },
   {
     "id": "19a13240c2b858ee",
@@ -1568,14 +2608,6 @@
     "work": "the-great-god-pan"
   },
   {
-    "id": "1bae06d1ac29e4ab",
-    "english": "the Old Ones (star-headed)",
-    "originalForm": null,
-    "arabic": "الأقدمون",
-    "notes": "as in Mountains of Madness",
-    "work": "the-shadow-out-of-time"
-  },
-  {
     "id": "1bc5146275761bfc",
     "english": "Hotel Royale / Ordnance Survey / British Museum",
     "originalForm": null,
@@ -1664,14 +2696,6 @@
     "work": "a-joke"
   },
   {
-    "id": "1e1a44a866b1047c",
-    "english": "zoöphagous (life-eating) maniac",
-    "originalForm": null,
-    "arabic": "مجنون «آكل الأحياء» (يلتهم الحياة)",
-    "notes": "Renfield",
-    "work": "dracula"
-  },
-  {
     "id": "1e2c1aff66f296a2",
     "english": "Trinity",
     "originalForm": null,
@@ -1726,14 +2750,6 @@
     "arabic": "مافرا",
     "notes": null,
     "work": "the-man-in-a-case"
-  },
-  {
-    "id": "1fa5d8eb4ab01b69",
-    "english": "grisette",
-    "originalForm": null,
-    "arabic": "غريزيت",
-    "notes": "gloss on first use",
-    "work": "the-king-in-yellow"
   },
   {
     "id": "1fcd83292f5c40e0",
@@ -1832,14 +2848,6 @@
     "work": "the-cats-of-ulthar"
   },
   {
-    "id": "215e12a0a5be97b7",
-    "english": "five-man",
-    "originalForm": null,
-    "arabic": "إنسان بخمسة / إنسان بخمس (أصابع)",
-    "notes": "the Ape-man's phrase",
-    "work": "the-island-of-doctor-moreau"
-  },
-  {
     "id": "219f446dcf6f90ac",
     "english": "Hastur",
     "originalForm": null,
@@ -1872,14 +2880,6 @@
     "work": "dracula"
   },
   {
-    "id": "21f780575f41e7cb",
-    "english": "tryparsamide",
-    "originalForm": null,
-    "arabic": "التريبارساميد",
-    "notes": null,
-    "work": "winged-death"
-  },
-  {
     "id": "2292fc6675f66d2b",
     "english": "Prince Prospero",
     "originalForm": null,
@@ -1896,28 +2896,12 @@
     "work": "misery"
   },
   {
-    "id": "22a93554546237da",
-    "english": "dusty miller (= drowsiness)",
-    "originalForm": null,
-    "arabic": "النعاس («الطحان المغبر»)",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "22d82233a11f180a",
     "english": "Frankfort",
     "originalForm": null,
     "arabic": "فرانكفورت",
     "notes": null,
     "work": null
-  },
-  {
-    "id": "2300aa9a087755c6",
-    "english": "chlorate cubes",
-    "originalForm": null,
-    "arabic": "مكعبات الكلورات",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
   },
   {
     "id": "23121cbb2c88ce10",
@@ -2096,14 +3080,6 @@
     "work": "the-turn-of-the-screw"
   },
   {
-    "id": "26508cf4b29b43bf",
-    "english": "\"dark lantern\"",
-    "originalForm": null,
-    "arabic": "فانوس معتّم",
-    "notes": "ch. 16",
-    "work": "dracula"
-  },
-  {
     "id": "26754b864c88ad7d",
     "english": "Alyosha, Sonia",
     "originalForm": "Алёша, Соня",
@@ -2200,14 +3176,6 @@
     "work": "the-invisible-man"
   },
   {
-    "id": "286e5b88646da5c7",
-    "english": "post town",
-    "originalForm": null,
-    "arabic": "بلدة البريد (مقرّ البريد)",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "2872f1cf85a1cec7",
     "english": "Nikolay Ilyitch Belyaev",
     "originalForm": "Николай Ильич Беляев",
@@ -2222,14 +3190,6 @@
     "arabic": "(جبل) أولمبوس",
     "notes": null,
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "28e517d2931d2426",
-    "english": "memory-face",
-    "originalForm": null,
-    "arabic": "وجه الذاكرة",
-    "notes": null,
-    "work": "hypnos"
   },
   {
     "id": "29b3a4ac4ea21612",
@@ -2376,14 +3336,6 @@
     "work": "in-the-vault"
   },
   {
-    "id": "2cf79853106cbd71",
-    "english": "\"co-ack\" (Carlotta's croak)",
-    "originalForm": null,
-    "arabic": "قِعق",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
-  },
-  {
     "id": "2d0207d7d8c2eb05",
     "english": "Sofya",
     "originalForm": "Софья",
@@ -2504,14 +3456,6 @@
     "work": "dracula"
   },
   {
-    "id": "2ef58daea0b2ed50",
-    "english": "van der Heyl",
-    "originalForm": null,
-    "arabic": "فان دير هايل",
-    "notes": "family; Claes / Dirck / Joris / Hendrik / Cornelis / Trintje",
-    "work": "the-diary-of-alonzo-typer"
-  },
-  {
     "id": "2efc712bea3325cd",
     "english": "Murkin",
     "originalForm": "Муркин",
@@ -2550,14 +3494,6 @@
     "arabic": "جزيرة الدكتور مورو",
     "notes": null,
     "work": "the-island-of-doctor-moreau"
-  },
-  {
-    "id": "2f732b47469f8318",
-    "english": "_sonika_",
-    "originalForm": "сонника",
-    "arabic": "سونيكا",
-    "notes": "winning at once; glossed in a footnote",
-    "work": "the-queen-of-spades"
   },
   {
     "id": "2f7b2df9d2f9001f",
@@ -2622,14 +3558,6 @@
     "arabic": "المقصورة الخامسة",
     "notes": null,
     "work": "the-phantom-of-the-opera"
-  },
-  {
-    "id": "316561e4acefbb6f",
-    "english": "gotza / leiter-wagon / Mittel Land",
-    "originalForm": null,
-    "arabic": "غوتزا / عربة «لايتر» / ميتل لاند",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "3175a5f26b1617d3",
@@ -2840,22 +3768,6 @@
     "work": "jekyll-and-hyde"
   },
   {
-    "id": "34f174107b8ec797",
-    "english": "harness / double harness (Quincey's proposal)",
-    "originalForm": null,
-    "arabic": "عدّة الجرّ / مقرونين في عدّة جرّ واحدة",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
-    "id": "3551bd759b70fcfc",
-    "english": "bombardier",
-    "originalForm": null,
-    "arabic": "قاذف قنابل",
-    "notes": null,
-    "work": "the-kiss"
-  },
-  {
     "id": "3574e23727333bcf",
     "english": "Lidochka",
     "originalForm": "Лидочка",
@@ -2870,14 +3782,6 @@
     "arabic": "كيتسالكواتل / كوكولكان",
     "notes": null,
     "work": "the-curse-of-yig"
-  },
-  {
-    "id": "35c9b85f76e05d16",
-    "english": "the creature / the daemon / the wretch",
-    "originalForm": null,
-    "arabic": "المخلوق / الشيطان / البائس",
-    "notes": "keep Shelley's varying words; one Arabic word per English word",
-    "work": "frankenstein"
   },
   {
     "id": "35f6b5227b4ad8d3",
@@ -2936,14 +3840,6 @@
     "work": "the-kiss"
   },
   {
-    "id": "3735df2b3372d9ca",
-    "english": "\"bloofer lady\"",
-    "originalForm": null,
-    "arabic": "«السيدة الدميلة»",
-    "notes": "children's mispronunciation of «الجميلة»; reader note in ch. 13",
-    "work": "dracula"
-  },
-  {
     "id": "374594aded92b9f6",
     "english": "Cyclopes",
     "originalForm": null,
@@ -2958,14 +3854,6 @@
     "arabic": "شارع كرزن",
     "notes": null,
     "work": "dorian-gray"
-  },
-  {
-    "id": "3771c29cb96330b2",
-    "english": "von Junzt, Nameless Cults (Black Book)",
-    "originalForm": null,
-    "arabic": "فون يونتس، «الطوائف المجهولة» («الكتاب الأسود»)",
-    "notes": null,
-    "work": "out-of-the-aeons"
   },
   {
     "id": "377aa2faafa9ed72",
@@ -3024,28 +3912,12 @@
     "work": "a-chameleon"
   },
   {
-    "id": "3884250f3f33cd0f",
-    "english": "lotos (lotus)",
-    "originalForm": null,
-    "arabic": "لوتس",
-    "notes": null,
-    "work": "what-the-moon-brings"
-  },
-  {
     "id": "3887b3a0780e6426",
     "english": "Neffsky Avenue",
     "originalForm": "Невский проспект",
     "arabic": "شارع نيفسكي",
     "notes": "as in other works",
     "work": "the-nose"
-  },
-  {
-    "id": "38c56dfdf3f79a5c",
-    "english": "missal / stake / mallet",
-    "originalForm": null,
-    "arabic": "كتاب القداس / وتد / مطرقة",
-    "notes": "ch. 16",
-    "work": "dracula"
   },
   {
     "id": "38e4e019f4e2e4f9",
@@ -3208,14 +4080,6 @@
     "work": "the-king-in-yellow"
   },
   {
-    "id": "3bb697f84ce41ebc",
-    "english": "the Elder Things (polypous)",
-    "originalForm": null,
-    "arabic": "الغابرون",
-    "notes": "not الأقدمون, which is the star-headed Old Ones of Mountains of Madness",
-    "work": "the-shadow-out-of-time"
-  },
-  {
     "id": "3bf72a6505bc9df7",
     "english": "Karen",
     "originalForm": "Karen",
@@ -3262,14 +4126,6 @@
     "arabic": "تريشكا",
     "notes": "Antichrist figure (author's note kept)",
     "work": "bezhin-meadow"
-  },
-  {
-    "id": "3ce575d48aaf1f47",
-    "english": "model (artist's)",
-    "originalForm": null,
-    "arabic": "العارض / العارضة",
-    "notes": null,
-    "work": "dorian-gray"
   },
   {
     "id": "3d18cfd41f932733",
@@ -3440,14 +4296,6 @@
     "work": "the-bet"
   },
   {
-    "id": "3f759e6d340f2888",
-    "english": "niggers / darkies / negroes",
-    "originalForm": null,
-    "arabic": "الزنج / السود / الزنوج",
-    "notes": "reader note at story top",
-    "work": "medusas-coil"
-  },
-  {
     "id": "3f7a83d256e0e4a9",
     "english": "signal-man",
     "originalForm": null,
@@ -3502,14 +4350,6 @@
     "arabic": "هـ. أ. غيربر",
     "notes": "author",
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "406c7a7ad6c9e713",
-    "english": "the Law",
-    "originalForm": null,
-    "arabic": "الشريعة",
-    "notes": "\"Not to go on all-fours; that is the Law. Are we not Men?\" = «ألّا تمشي على أربع؛ هذه هي الشريعة. ألسنا بشرًا؟»",
-    "work": "the-island-of-doctor-moreau"
   },
   {
     "id": "406c905252a06bac",
@@ -3590,14 +4430,6 @@
     "arabic": "الثريّات",
     "notes": null,
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "423b0f0d34fefbdc",
-    "english": "house on the lake",
-    "originalForm": null,
-    "arabic": "البيت الذي على البحيرة",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
   },
   {
     "id": "426d2a6b6335b63b",
@@ -3776,36 +4608,12 @@
     "work": "dorian-gray"
   },
   {
-    "id": "45491cc64e5b3881",
-    "english": "refractive index",
-    "originalForm": null,
-    "arabic": "معامل الانكسار",
-    "notes": null,
-    "work": "the-invisible-man"
-  },
-  {
-    "id": "4565ee6af21cd60c",
-    "english": "cat's meat (London)",
-    "originalForm": null,
-    "arabic": "طعام القطط",
-    "notes": "meat sold to feed cats; not «لحم القطط» (cats' flesh)",
-    "work": "dracula"
-  },
-  {
     "id": "45c778ebd7bf0acb",
     "english": "Beast Folk / Beast People / Beast Men",
     "originalForm": null,
     "arabic": "أهل البهائم / الناس البهائم / رجال البهائم",
     "notes": null,
     "work": "the-island-of-doctor-moreau"
-  },
-  {
-    "id": "45d878b3c16b1363",
-    "english": "record scroll",
-    "originalForm": null,
-    "arabic": "لفافة التسجيل",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
   },
   {
     "id": "464084d9b6ad04d2",
@@ -3936,14 +4744,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "4707c74f67645dd2",
-    "english": "magah birds / voonith / buopoths",
-    "originalForm": null,
-    "arabic": "طيور الماغا / الفونيث / البوبوث",
-    "notes": null,
-    "work": "the-dream-quest-of-unknown-kadath"
-  },
-  {
     "id": "470b2adbc4aee47b",
     "english": "Petrishtchev (Fyodor Dmitryevitch)",
     "originalForm": "Петрищев",
@@ -4000,14 +4800,6 @@
     "work": "jekyll-and-hyde"
   },
   {
-    "id": "47856c82691b053a",
-    "english": "\"bloody\" / \"bloomin'\" (ch. 24 sailors)",
-    "originalForm": null,
-    "arabic": "«دم» / «زهرة»",
-    "notes": "kept literal, reader note in ch. 24",
-    "work": "dracula"
-  },
-  {
     "id": "47872d07d4ca9081",
     "english": "St. John",
     "originalForm": null,
@@ -4022,14 +4814,6 @@
     "arabic": "ديبيين، بوليني",
     "notes": "the old managers",
     "work": "the-phantom-of-the-opera"
-  },
-  {
-    "id": "47d4ee2bb42d61cb",
-    "english": "reef (Whitby, rocky)",
-    "originalForm": null,
-    "arabic": "حيد صخري",
-    "notes": "not «شعاب مرجانية» (coral)",
-    "work": "dracula"
   },
   {
     "id": "47fab039fabf9cc4",
@@ -4056,22 +4840,6 @@
     "work": "the-strange-high-house-in-the-mist"
   },
   {
-    "id": "482bfe7804843fd4",
-    "english": "curate",
-    "originalForm": null,
-    "arabic": "القسّ المساعد",
-    "notes": "not «الخوري»",
-    "work": "dracula"
-  },
-  {
-    "id": "482c7d165f35a47e",
-    "english": "akmans, skorahs, tukahs, ugrats, darohs",
-    "originalForm": null,
-    "arabic": "الأكمان، السكوراه، التوكاه، الأغرات، الداروه",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
-  },
-  {
     "id": "487fbce5025d97ca",
     "english": "Dr. Morehouse / Simeon Tanner / Fenham",
     "originalForm": null,
@@ -4086,14 +4854,6 @@
     "arabic": "يغور",
     "notes": null,
     "work": "frost"
-  },
-  {
-    "id": "48b45085862c2c6f",
-    "english": "larboard / starboard",
-    "originalForm": null,
-    "arabic": "الميسرة / الميمنة",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "48f459d6372cd49f",
@@ -4158,14 +4918,6 @@
     "arabic": "سيرغي",
     "notes": null,
     "work": "a-slander"
-  },
-  {
-    "id": "49cae8f0c804ed1a",
-    "english": "chrysolite",
-    "originalForm": null,
-    "arabic": "زبرجد",
-    "notes": null,
-    "work": "the-doom-that-came-to-sarnath"
   },
   {
     "id": "49e82a2464c54eb0",
@@ -4238,14 +4990,6 @@
     "arabic": "الشماس ليفيت / الأخ (القس) سيلاس أتوود",
     "notes": null,
     "work": "the-horror-in-the-burying-ground"
-  },
-  {
-    "id": "4bec56a46883fcda",
-    "english": "crucifix / rosary",
-    "originalForm": null,
-    "arabic": "صليب / مسبحة",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "4c08990f28bac3fc",
@@ -4336,22 +5080,6 @@
     "work": "the-silver-key"
   },
   {
-    "id": "4d3def6ffb3c5d91",
-    "english": "the portrait",
-    "originalForm": null,
-    "arabic": "الصورة",
-    "notes": "the painting is \"الصورة\"; \"اللوحة\" is used for the canvas as an object",
-    "work": "dorian-gray"
-  },
-  {
-    "id": "4dcd3fa824dc7bb8",
-    "english": "\"New Woman\"",
-    "originalForm": null,
-    "arabic": "«المرأة الجديدة»",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "4df75fcc1147b287",
     "english": "Erich Zann",
     "originalForm": null,
@@ -4408,30 +5136,6 @@
     "work": "the-lottery-ticket"
   },
   {
-    "id": "4ee04414c1f207c9",
-    "english": "_Holmes, Lowell, and Longfellow Lie Buried in Mount Auburn_",
-    "originalForm": null,
-    "arabic": "_هولمز ولويل ولونغفيلو مدفونون في جبل أوبرن_",
-    "notes": null,
-    "work": "pickmans-model"
-  },
-  {
-    "id": "4f22c9aa4160f459",
-    "english": "slivovitz",
-    "originalForm": null,
-    "arabic": "السليفوفيتس",
-    "notes": "plum brandy, glossed «براندي البرقوق» (plum = برقوق, not خوخ)",
-    "work": "dracula"
-  },
-  {
-    "id": "4f2508016835ac96",
-    "english": "man-lizards",
-    "originalForm": null,
-    "arabic": "السحالي البشرية",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
-  },
-  {
     "id": "4f6da0b9c1bab882",
     "english": "Darlington / George (ch. 16)",
     "originalForm": null,
@@ -4464,52 +5168,12 @@
     "work": null
   },
   {
-    "id": "50634e4e2c9e6011",
-    "english": "recruiting sergeant",
-    "originalForm": null,
-    "arabic": "عريف التجنيد",
-    "notes": "ch. 22",
-    "work": "dracula"
-  },
-  {
-    "id": "507c4427f0bfb0ab",
-    "english": "straitjacket",
-    "originalForm": null,
-    "arabic": "قميص المجانين",
-    "notes": null,
-    "work": "beyond-the-wall-of-sleep"
-  },
-  {
     "id": "5088545f919795b8",
     "english": "Hanwell",
     "originalForm": null,
     "arabic": "هانويل",
     "notes": null,
     "work": "the-rats-in-the-walls"
-  },
-  {
-    "id": "50fbc1e1eef54948",
-    "english": "strait-waistcoat",
-    "originalForm": null,
-    "arabic": "سترة المجانين",
-    "notes": "one form everywhere",
-    "work": "dracula"
-  },
-  {
-    "id": "5123e646461e16b7",
-    "english": "the yellow book (À rebours, never named)",
-    "originalForm": null,
-    "arabic": "الكتاب الأصفر",
-    "notes": null,
-    "work": "dorian-gray"
-  },
-  {
-    "id": "513c7c362dba343b",
-    "english": "chloral",
-    "originalForm": null,
-    "arabic": "الكلورال",
-    "notes": "sedative",
-    "work": "dracula"
   },
   {
     "id": "518250b9112eb4cc",
@@ -4702,14 +5366,6 @@
     "arabic": "جميخوف",
     "notes": null,
     "work": "the-album"
-  },
-  {
-    "id": "54a4f8b8101457f9",
-    "english": "the jade amulet",
-    "originalForm": null,
-    "arabic": "تعويذة اليشم",
-    "notes": "winged hound figure",
-    "work": "the-hound"
   },
   {
     "id": "54c9129d4ee64bd3",
@@ -4936,14 +5592,6 @@
     "work": "the-great-god-pan"
   },
   {
-    "id": "572f860aeb3a6e25",
-    "english": "solar myth",
-    "originalForm": null,
-    "arabic": "أسطورة شمسية",
-    "notes": null,
-    "work": "myths-of-greece-and-rome"
-  },
-  {
     "id": "573f72674d190ecd",
     "english": "Tantalus",
     "originalForm": null,
@@ -5048,14 +5696,6 @@
     "work": "the-nose"
   },
   {
-    "id": "58193a871bae5841",
-    "english": "examining magistrate",
-    "originalForm": null,
-    "arabic": "قاضي التحقيق",
-    "notes": null,
-    "work": "the-death-of-ivan-ilyich"
-  },
-  {
     "id": "582d2cd4550444b4",
     "english": "Yama",
     "originalForm": null,
@@ -5086,14 +5726,6 @@
     "arabic": "ألكسندرا يفغرافوفنا",
     "notes": null,
     "work": "the-kiss"
-  },
-  {
-    "id": "58680618d3659ec5",
-    "english": "school of jurisprudence",
-    "originalForm": null,
-    "arabic": "مدرسة الحقوق",
-    "notes": null,
-    "work": "the-death-of-ivan-ilyich"
   },
   {
     "id": "586dcc8cba4042f0",
@@ -5232,14 +5864,6 @@
     "work": "the-electric-executioner"
   },
   {
-    "id": "5ba659b143fc4177",
-    "english": "brother of light",
-    "originalForm": null,
-    "arabic": "أخو النور",
-    "notes": null,
-    "work": "beyond-the-wall-of-sleep"
-  },
-  {
     "id": "5bfd010e413312da",
     "english": "Martin",
     "originalForm": null,
@@ -5262,14 +5886,6 @@
     "arabic": "إريك، شبح الأوبرا، ش. أ.",
     "notes": "\"O. G.\" = Opera Ghost, rendered ش. أ.",
     "work": "the-phantom-of-the-opera"
-  },
-  {
-    "id": "5c0d0dd47bc0b284",
-    "english": "beaters (ch. 18)",
-    "originalForm": null,
-    "arabic": "الطرّادون",
-    "notes": null,
-    "work": "dorian-gray"
   },
   {
     "id": "5c30c4349cd12652",
@@ -5320,14 +5936,6 @@
     "work": "dracula"
   },
   {
-    "id": "5cf3c9b65f1e2276",
-    "english": "smoking bishop",
-    "originalForm": null,
-    "arabic": "البشب المتصاعد بخارها",
-    "notes": "mulled wine drink, transliterated",
-    "work": "a-christmas-carol"
-  },
-  {
     "id": "5d007dd81392221a",
     "english": "Pond Street / Crane Street",
     "originalForm": null,
@@ -5350,14 +5958,6 @@
     "arabic": "ميشيل موفيه («الشرّير») / شارل لو سورسييه («الساحر»)",
     "notes": null,
     "work": null
-  },
-  {
-    "id": "5d60018f4ab1f504",
-    "english": "chapel (Carfax, castle)",
-    "originalForm": null,
-    "arabic": "مصلّى",
-    "notes": "not «كنيسة صغيرة»; church = كنيسة",
-    "work": "dracula"
   },
   {
     "id": "5dbf58af6914a626",
@@ -5478,14 +6078,6 @@
     "arabic": "لوقا",
     "notes": "the servant who might have taken the letter",
     "work": "the-turn-of-the-screw"
-  },
-  {
-    "id": "601411b4a8fbeed6",
-    "english": "\"the negro\"",
-    "originalForm": null,
-    "arabic": "الزنجي",
-    "notes": "offensive term; reader note on the story",
-    "work": "herbert-west-reanimator"
   },
   {
     "id": "60535a3215521724",
@@ -5632,22 +6224,6 @@
     "work": "the-rats-in-the-walls"
   },
   {
-    "id": "62bea78390e09867",
-    "english": "strawberry leaves",
-    "originalForm": null,
-    "arabic": "أوراق الفراولة",
-    "notes": "the ducal coronet",
-    "work": "dorian-gray"
-  },
-  {
-    "id": "62c3b24c782cfc4c",
-    "english": "the Yellow Sign",
-    "originalForm": null,
-    "arabic": "العلامة الصفراء",
-    "notes": null,
-    "work": "the-king-in-yellow"
-  },
-  {
     "id": "62c5616cfe318816",
     "english": "Nausicaa",
     "originalForm": null,
@@ -5680,14 +6256,6 @@
     "work": "dracula"
   },
   {
-    "id": "63273af652b9bcaa",
-    "english": "\"the lower race\"",
-    "originalForm": null,
-    "arabic": "«الجنس الأدنى»",
-    "notes": "Gurov's phrase for women",
-    "work": "the-lady-with-the-dog"
-  },
-  {
     "id": "6329f7cab9a2d558",
     "english": "Dranfield / Drunstall",
     "originalForm": null,
@@ -5702,14 +6270,6 @@
     "arabic": "غراسيم",
     "notes": "peasant servant, the one honest person",
     "work": "the-death-of-ivan-ilyich"
-  },
-  {
-    "id": "635c6f8e3c1e8902",
-    "english": "district Superintendent (first official Akaki visits)",
-    "originalForm": null,
-    "arabic": "مشرف الحي",
-    "notes": null,
-    "work": "the-overcoat"
   },
   {
     "id": "63c4fa0c785d3040",
@@ -5734,14 +6294,6 @@
     "arabic": "كوفالينكو",
     "notes": null,
     "work": "the-man-in-a-case"
-  },
-  {
-    "id": "647b590a1239cf2b",
-    "english": "the black galleys",
-    "originalForm": null,
-    "arabic": "السفن السود",
-    "notes": null,
-    "work": "the-dream-quest-of-unknown-kadath"
   },
   {
     "id": "64a1a9891c4b9ca0",
@@ -5928,14 +6480,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "6804b9e9c5a77518",
-    "english": "old tabby (Dr. Byram)",
-    "originalForm": null,
-    "arabic": "العجوزة النمّامة",
-    "notes": "Clifford's nickname for him",
-    "work": "the-king-in-yellow"
-  },
-  {
     "id": "6889274b96f446e0",
     "english": "Varka",
     "originalForm": "Варька",
@@ -6006,14 +6550,6 @@
     "arabic": "فيكتور فرانكنشتاين",
     "notes": null,
     "work": "frankenstein"
-  },
-  {
-    "id": "69b117c6dcf08af3",
-    "english": "slack tide",
-    "originalForm": null,
-    "arabic": "هدوء المدّ",
-    "notes": "fixed across ch. 23–25",
-    "work": "dracula"
   },
   {
     "id": "69f231e37e212f6e",
@@ -6224,14 +6760,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "6d4377efb53cd789",
-    "english": "blindman's-buff",
-    "originalForm": null,
-    "arabic": "الأعمى المتخبّط",
-    "notes": null,
-    "work": "a-christmas-carol"
-  },
-  {
     "id": "6d55e3f71688d79a",
     "english": "Edgar Allan Poe",
     "originalForm": null,
@@ -6336,22 +6864,6 @@
     "work": "the-death-of-ivan-ilyich"
   },
   {
-    "id": "6e6d50e27c2bfb66",
-    "english": "\"Coach and Horses\"",
-    "originalForm": null,
-    "arabic": "«العربة والجياد»",
-    "notes": "inn",
-    "work": "the-invisible-man"
-  },
-  {
-    "id": "6e7720574e250e67",
-    "english": "thruff-stean / tombstone",
-    "originalForm": null,
-    "arabic": "ثروف ستين («الحجارة العابرة») / شاهد القبر",
-    "notes": "local word, glossed once in ch. 7",
-    "work": "dracula"
-  },
-  {
     "id": "6ea538471856f653",
     "english": "\"Halloa! Below there!\"",
     "originalForm": null,
@@ -6448,14 +6960,6 @@
     "work": null
   },
   {
-    "id": "7018240ab6008991",
-    "english": "important personage / \"Superintendent\" (the high official)",
-    "originalForm": null,
-    "arabic": "الشخصية الكبيرة / المشرف",
-    "notes": "Field's English is inconsistent; kept as in the source",
-    "work": "the-overcoat"
-  },
-  {
     "id": "7065be4caaa61b3b",
     "english": "Buffon",
     "originalForm": null,
@@ -6512,22 +7016,6 @@
     "work": "dracula"
   },
   {
-    "id": "71500e1c92ffc183",
-    "english": "the Hydes",
-    "originalForm": null,
-    "arabic": "آل هايد",
-    "notes": null,
-    "work": "the-tomb"
-  },
-  {
-    "id": "71658227ef95f32e",
-    "english": "condor",
-    "originalForm": null,
-    "arabic": "كندور",
-    "notes": null,
-    "work": "what-the-moon-brings"
-  },
-  {
     "id": "71af8aa9ee1882e4",
     "english": "Yule / Yuletide",
     "originalForm": null,
@@ -6566,14 +7054,6 @@
     "arabic": "هيلدريد كاستين",
     "notes": "\"The Repairer of Reputations\"",
     "work": "the-king-in-yellow"
-  },
-  {
-    "id": "72060a2327fbb5c8",
-    "english": "robber steak",
-    "originalForm": null,
-    "arabic": "شواء اللصوص",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "720d5a24a7effd14",
@@ -6712,22 +7192,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "74f22470d6475b19",
-    "english": "massier",
-    "originalForm": null,
-    "arabic": "الماسييه",
-    "notes": "gloss on first use: كبير طلاب المرسم",
-    "work": "the-king-in-yellow"
-  },
-  {
-    "id": "75162a4f08786e2d",
-    "english": "night-gaunts",
-    "originalForm": null,
-    "arabic": "الهزيلون الليليون",
-    "notes": null,
-    "work": "the-dream-quest-of-unknown-kadath"
-  },
-  {
     "id": "7527c7feb05c6824",
     "english": "Dr. Raymond",
     "originalForm": null,
@@ -6774,14 +7238,6 @@
     "arabic": "الشبح",
     "notes": null,
     "work": "the-signal-man"
-  },
-  {
-    "id": "767ded77e208bac8",
-    "english": "changeling",
-    "originalForm": null,
-    "arabic": "طفل مستبدَل",
-    "notes": null,
-    "work": "pickmans-model"
   },
   {
     "id": "768f77141f882bc2",
@@ -6886,14 +7342,6 @@
     "arabic": "سانتا كروز / سانت توماس / جزر العذراء",
     "notes": null,
     "work": "the-trap"
-  },
-  {
-    "id": "7865fae8d36dd600",
-    "english": "chancellery",
-    "originalForm": "департамент",
-    "arabic": "ديوان",
-    "notes": null,
-    "work": "the-overcoat"
   },
   {
     "id": "7890538e9002533e",
@@ -7024,14 +7472,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "79cd7bd4180953dd",
-    "english": "skeleton keys",
-    "originalForm": null,
-    "arabic": "المفاتيح العامة",
-    "notes": "ch. 19",
-    "work": "dracula"
-  },
-  {
     "id": "79fbcecd8795d3a0",
     "english": "Dyer / Freeborn / Ashley",
     "originalForm": null,
@@ -7056,28 +7496,12 @@
     "work": "the-death-of-ivan-ilyich"
   },
   {
-    "id": "7a59737fdf6fb23a",
-    "english": "\"Ruins of Empires\" (Volney)",
-    "originalForm": null,
-    "arabic": "«أطلال الإمبراطوريات»",
-    "notes": "the book Felix reads to Safie",
-    "work": "frankenstein"
-  },
-  {
     "id": "7a6c90abeaf7d525",
     "english": "Hudson",
     "originalForm": null,
     "arabic": "الهدسون",
     "notes": null,
     "work": null
-  },
-  {
-    "id": "7a803d4ccda8f57b",
-    "english": "bowie knife",
-    "originalForm": null,
-    "arabic": "سكّين البوي",
-    "notes": "Morris's weapon",
-    "work": "dracula"
   },
   {
     "id": "7a8380d1da7ea3d4",
@@ -7360,14 +7784,6 @@
     "work": "the-trap"
   },
   {
-    "id": "8005be598ff06993",
-    "english": "_vint_",
-    "originalForm": "винт",
-    "arabic": "«فينت»",
-    "notes": "card game",
-    "work": "the-lottery-ticket"
-  },
-  {
     "id": "802017ff751d7624",
     "english": "Doctor Barnard / Fenton",
     "originalForm": null,
@@ -7496,14 +7912,6 @@
     "work": "the-horror-at-red-hook"
   },
   {
-    "id": "82b2d004f3ef9dfb",
-    "english": "door-shutters",
-    "originalForm": null,
-    "arabic": "مغلقو الأبواب",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
-  },
-  {
     "id": "82b45aa0744a3041",
     "english": "Zobna / Zobnarian Fathers",
     "originalForm": null,
@@ -7582,14 +7990,6 @@
     "arabic": "ترنت / ويست / بريث",
     "notes": null,
     "work": "the-king-in-yellow"
-  },
-  {
-    "id": "83da7b383769663c",
-    "english": "faro / punt",
-    "originalForm": "фараон / понтировать",
-    "arabic": "الفارو / يراهن",
-    "notes": "card game; \"ace\" = آص, \"queen of spades\" = ملكة البستوني",
-    "work": "the-queen-of-spades"
   },
   {
     "id": "8416d31f786e62ed",
@@ -7744,14 +8144,6 @@
     "work": "carmilla"
   },
   {
-    "id": "864dfcb32b57befa",
-    "english": "boyar",
-    "originalForm": null,
-    "arabic": "بويار",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "866a22274892ead8",
     "english": "Doctor Torres",
     "originalForm": null,
@@ -7846,14 +8238,6 @@
     "arabic": "القس جويل بايرام / الآنسة سوزي بينغ / مدام ماروت",
     "notes": "her broken English is rendered as marked Arabic with French words",
     "work": "the-king-in-yellow"
-  },
-  {
-    "id": "881fedd67ff2cbee",
-    "english": "trephine (skull)",
-    "originalForm": null,
-    "arabic": "ثقب الجمجمة",
-    "notes": "ch. 21",
-    "work": "dracula"
   },
   {
     "id": "88243094113c6b4e",
@@ -7952,22 +8336,6 @@
     "work": "vikram-and-the-vampire"
   },
   {
-    "id": "8a5b934423334244",
-    "english": "shorthand diary / typewriter",
-    "originalForm": null,
-    "arabic": "يوميات الاختزال / آلة كاتبة",
-    "notes": "Mina, ch. 14",
-    "work": "dracula"
-  },
-  {
-    "id": "8a654627691faa64",
-    "english": "attendant (asylum)",
-    "originalForm": null,
-    "arabic": "الممرض",
-    "notes": "not «المساعد»",
-    "work": "dracula"
-  },
-  {
     "id": "8a71fbcb962f651a",
     "english": "Clarke",
     "originalForm": null,
@@ -7998,14 +8366,6 @@
     "arabic": "شركة بلّور الزهرة، تيرا نوفا",
     "notes": null,
     "work": "in-the-walls-of-eryx"
-  },
-  {
-    "id": "8c3fcac84e68f654",
-    "english": "butler / footman / coachman",
-    "originalForm": null,
-    "arabic": "كبير الخدم / الوصيف / الحوذي",
-    "notes": "as in Jekyll and Hyde",
-    "work": "dorian-gray"
   },
   {
     "id": "8cf535885df46e84",
@@ -8104,14 +8464,6 @@
     "work": "bezhin-meadow"
   },
   {
-    "id": "8f257487b0bef648",
-    "english": "droshky",
-    "originalForm": "дрожки",
-    "arabic": "درشكي",
-    "notes": null,
-    "work": "the-nose"
-  },
-  {
     "id": "8f2c577e2861bc9d",
     "english": "Paulson's primer",
     "originalForm": null,
@@ -8134,14 +8486,6 @@
     "arabic": "الليدي غوندولين",
     "notes": "Lord Henry's sister",
     "work": "dorian-gray"
-  },
-  {
-    "id": "8fc41d24736d2ed0",
-    "english": "rouble / kopeck",
-    "originalForm": "рубль",
-    "arabic": "روبل / كوبيك",
-    "notes": null,
-    "work": "the-overcoat"
   },
   {
     "id": "8ff37f433e7b42ed",
@@ -8536,14 +8880,6 @@
     "work": "the-tomb"
   },
   {
-    "id": "97228fef16e10cda",
-    "english": "missal",
-    "originalForm": null,
-    "arabic": "كتاب القداس",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "975a01b0d89cd85d",
     "english": "Fan",
     "originalForm": null,
@@ -8694,14 +9030,6 @@
     "arabic": "البازار السلافي",
     "notes": "Moscow hotel",
     "work": "the-lady-with-the-dog"
-  },
-  {
-    "id": "9ac760638af4bce1",
-    "english": "memorandum-book",
-    "originalForm": null,
-    "arabic": "دفتر الشروط",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
   },
   {
     "id": "9adfb04e679b62fe",
@@ -8896,14 +9224,6 @@
     "work": "through-the-gates-of-the-silver-key"
   },
   {
-    "id": "9dc1b7095cd3ecb1",
-    "english": "\"disease of language\"",
-    "originalForm": null,
-    "arabic": "«مرض في اللغة»",
-    "notes": "term of the philological school",
-    "work": "myths-of-greece-and-rome"
-  },
-  {
     "id": "9dd4eceb88985b72",
     "english": "Dr. McNeill",
     "originalForm": null,
@@ -9032,14 +9352,6 @@
     "work": "the-huntsman"
   },
   {
-    "id": "9fe95083d0b27cbe",
-    "english": "mate / second mate / steersman",
-    "originalForm": null,
-    "arabic": "المساعد (الأول) / المساعد الثاني / الموجّه (ملّاح الدفة)",
-    "notes": "the ship's crew in the log",
-    "work": "dracula"
-  },
-  {
     "id": "a0375a23607415e1",
     "english": "Orpheus",
     "originalForm": null,
@@ -9054,14 +9366,6 @@
     "arabic": "فيودور فاسيليفيتش",
     "notes": null,
     "work": "the-death-of-ivan-ilyich"
-  },
-  {
-    "id": "a08417f8da99bbfd",
-    "english": "russalka",
-    "originalForm": "русалка",
-    "arabic": "روسالكا (ج. روسالكات)",
-    "notes": null,
-    "work": "bezhin-meadow"
   },
   {
     "id": "a08a135ca92c87ab",
@@ -9176,14 +9480,6 @@
     "work": null
   },
   {
-    "id": "a253b26f36c2dea6",
-    "english": "thimble",
-    "originalForm": null,
-    "arabic": "كشتبان",
-    "notes": null,
-    "work": "alices-adventures-in-wonderland"
-  },
-  {
     "id": "a25d4defa3185107",
     "english": "Daniel Morris (\"Mad Dan\") / Rose",
     "originalForm": null,
@@ -9214,14 +9510,6 @@
     "arabic": "لينغ",
     "notes": "with Necronomicon entries",
     "work": "the-hound"
-  },
-  {
-    "id": "a3002aaa6e8f8643",
-    "english": "chapelle ardente",
-    "originalForm": null,
-    "arabic": "مصلّى ضوء (_chapelle ardente_)",
-    "notes": "kept with the French gloss (ch. 13)",
-    "work": "dracula"
   },
   {
     "id": "a32a2f2b2316eece",
@@ -9270,14 +9558,6 @@
     "arabic": "تل بيكن / كومون بوسطن / دار الولاية",
     "notes": null,
     "work": "the-dream-quest-of-unknown-kadath"
-  },
-  {
-    "id": "a466dbc91177a0dd",
-    "english": "wood-spirit / water-spirit",
-    "originalForm": "леший / водяной",
-    "arabic": "عفريت الغابة / عفريت الماء",
-    "notes": "leshy / vodyanoy",
-    "work": "bezhin-meadow"
   },
   {
     "id": "a49291c70e74178f",
@@ -9368,14 +9648,6 @@
     "work": "the-grasshopper"
   },
   {
-    "id": "a67bd689c01ffa57",
-    "english": "schooner / searchlight / coastguard",
-    "originalForm": null,
-    "arabic": "مركب شراعي / مصباح كاشف / خفير السواحل",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "a67da73e9a836656",
     "english": "S'ngac",
     "originalForm": null,
@@ -9448,14 +9720,6 @@
     "work": null
   },
   {
-    "id": "a7685cb85301e879",
-    "english": "mountain ash",
-    "originalForm": null,
-    "arabic": "الغبيراء الجبلية",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "a76cd4990b260216",
     "english": "Hannah Bixby / Judge Capwell",
     "originalForm": null,
@@ -9520,14 +9784,6 @@
     "work": "the-nose"
   },
   {
-    "id": "a8ffdd1b29533ad2",
-    "english": "my cousin (Elizabeth)",
-    "originalForm": null,
-    "arabic": "ابنة عمي / ابن عمي",
-    "notes": "Victor calls Elizabeth cousin; she calls him \"cousin\" the same way",
-    "work": "frankenstein"
-  },
-  {
     "id": "a90179564cb4643e",
     "english": "Arminius (of Buda-Pesth)",
     "originalForm": null,
@@ -9566,14 +9822,6 @@
     "arabic": "سلمونيوس",
     "notes": null,
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "a9cd349d38f82dd9",
-    "english": "the Evil One / the Devil",
-    "originalForm": "нечистый / чёрт",
-    "arabic": "الشرير / الشيطان",
-    "notes": null,
-    "work": "how-much-land-does-a-man-need"
   },
   {
     "id": "a9e0c26263a75446",
@@ -9638,14 +9886,6 @@
     "arabic": "هنتنغدون",
     "notes": null,
     "work": "facts-concerning-the-late-arthur-jermyn"
-  },
-  {
-    "id": "aab0481818e964c4",
-    "english": "natural philosophy",
-    "originalForm": null,
-    "arabic": "الفلسفة الطبيعية",
-    "notes": "old term for physical science",
-    "work": "frankenstein"
   },
   {
     "id": "aab5f51a7902956c",
@@ -9760,14 +10000,6 @@
     "work": "the-legend-of-sleepy-hollow"
   },
   {
-    "id": "acf2ee32c78d5311",
-    "english": "diligence / coach",
-    "originalForm": null,
-    "arabic": "العربة العامة / العربة",
-    "notes": "stagecoach; one word, consistent",
-    "work": "dracula"
-  },
-  {
     "id": "ad5d6402838fdb90",
     "english": "Hampden / Falkland / Goring / Isis / Charles I",
     "originalForm": null,
@@ -9792,22 +10024,6 @@
     "work": "the-island-of-doctor-moreau"
   },
   {
-    "id": "ad92515664886467",
-    "english": "pitris (ancestors), manes",
-    "originalForm": null,
-    "arabic": "الأسلاف (بيتري)، أرواح الأسلاف",
-    "notes": null,
-    "work": "vikram-and-the-vampire"
-  },
-  {
-    "id": "adcd56a9048696a2",
-    "english": "the Great Race (of Yith)",
-    "originalForm": null,
-    "arabic": "الجنس العظيم (ييث)",
-    "notes": "the cone-shaped beings",
-    "work": "the-shadow-out-of-time"
-  },
-  {
     "id": "add3d69576f400ed",
     "english": "Osip Stepanitch Dymov",
     "originalForm": "Осип Степаныч Дымов",
@@ -9822,14 +10038,6 @@
     "arabic": "شركة تلاشكالا للتعدين",
     "notes": null,
     "work": "the-electric-executioner"
-  },
-  {
-    "id": "ae1f275105e6c22e",
-    "english": "the Honourable (Arthur Holmwood)",
-    "originalForm": null,
-    "arabic": "الأونورابل",
-    "notes": "not «الشرف»",
-    "work": "dracula"
   },
   {
     "id": "ae3727a82d0cdad2",
@@ -9872,14 +10080,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "af295f13f03fe472",
-    "english": "comfits",
-    "originalForm": null,
-    "arabic": "حلوى السكّر",
-    "notes": null,
-    "work": "alices-adventures-in-wonderland"
-  },
-  {
     "id": "af313183e5157c9a",
     "english": "Styria / Upper Styria",
     "originalForm": null,
@@ -9894,22 +10094,6 @@
     "arabic": "الماركيز دي شامو",
     "notes": null,
     "work": "medusas-coil"
-  },
-  {
-    "id": "af61a9fc36403a61",
-    "english": "counting-house",
-    "originalForm": null,
-    "arabic": "مكتب الحسابات",
-    "notes": null,
-    "work": "a-christmas-carol"
-  },
-  {
-    "id": "af8d43f08257dae2",
-    "english": "vorpal, manxome, Tumtum, uffish, tulgey",
-    "originalForm": null,
-    "arabic": "الصَّرْبَت، الغَشْمَشِيّ، الدُّمْدُم، أُفْفِيّ، الدَّكِثَة",
-    "notes": null,
-    "work": "through-the-looking-glass"
   },
   {
     "id": "afa1b7033b74f88e",
@@ -9958,14 +10142,6 @@
     "arabic": "ديدو",
     "notes": null,
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "b05609ed219e49b8",
-    "english": "titular councillor",
-    "originalForm": "титулярный советник",
-    "arabic": "مستشار فخري",
-    "notes": "rank; \"state-councillor\" = مستشار الدولة",
-    "work": "the-overcoat"
   },
   {
     "id": "b0618bbcab6bf040",
@@ -10224,28 +10400,12 @@
     "work": "ward-no-6"
   },
   {
-    "id": "b312e576a52ddf10",
-    "english": "calèche",
-    "originalForm": null,
-    "arabic": "عربة الكاليش",
-    "notes": null,
-    "work": "dracula"
-  },
-  {
     "id": "b34af37cffd6381b",
     "english": "Lord Argentine (Charles Aubernon)",
     "originalForm": null,
     "arabic": "اللورد أرجنتين (تشارلز أوبرنون)",
     "notes": null,
     "work": "the-great-god-pan"
-  },
-  {
-    "id": "b3865e3b31ee9b7c",
-    "english": "the elevated / the subway",
-    "originalForm": null,
-    "arabic": "القطار المرتفع / المترو",
-    "notes": null,
-    "work": "pickmans-model"
   },
   {
     "id": "b3f333c1954813e2",
@@ -10358,14 +10518,6 @@
     "arabic": "أنيسكا",
     "notes": "daughter",
     "work": "misery"
-  },
-  {
-    "id": "b5620d1d976b5c2a",
-    "english": "little pink sloth-creature",
-    "originalForm": null,
-    "arabic": "المخلوق الوردي الصغير الشبيه بالكسلان",
-    "notes": null,
-    "work": "the-island-of-doctor-moreau"
   },
   {
     "id": "b584128f3f92337a",
@@ -10728,28 +10880,12 @@
     "work": null
   },
   {
-    "id": "bce9f1f87e5115dc",
-    "english": "rustic speech",
-    "originalForm": null,
-    "arabic": "simple Modern Standard Arabic",
-    "notes": "only in Slater's quoted shouts",
-    "work": "beyond-the-wall-of-sleep"
-  },
-  {
     "id": "bd089dcf78927a49",
     "english": "Pavel Konstantinych",
     "originalForm": "Павел Константиныч",
     "arabic": "بافل كونستانتينيتش",
     "notes": null,
     "work": "about-love"
-  },
-  {
-    "id": "bd0e1b7de1daabca",
-    "english": "fellahin",
-    "originalForm": null,
-    "arabic": "الفلاحون",
-    "notes": null,
-    "work": "nyarlathotep"
   },
   {
     "id": "bd6462ec57c84aaa",
@@ -10774,14 +10910,6 @@
     "arabic": "صوفيا",
     "notes": null,
     "work": "about-love"
-  },
-  {
-    "id": "bde9a06a41de8f21",
-    "english": "chaplain",
-    "originalForm": null,
-    "arabic": "القسيس",
-    "notes": "English mission church, Buda-Pesth",
-    "work": "dracula"
   },
   {
     "id": "be1f6544fb672dea",
@@ -10814,14 +10942,6 @@
     "arabic": "النوفكيه",
     "notes": null,
     "work": "polaris"
-  },
-  {
-    "id": "be575a1dc2c82ecd",
-    "english": "\"Magnalia\" / \"Wonders of the Invisible World\"",
-    "originalForm": null,
-    "arabic": "«ماغنوليا كريستي أمريكانا» / «عجائب العالم الخفي»",
-    "notes": null,
-    "work": "pickmans-model"
   },
   {
     "id": "be64242592b01e76",
@@ -10920,14 +11040,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "c04b6f5012e071b9",
-    "english": "tapetum",
-    "originalForm": null,
-    "arabic": "الطبقة العاكسة",
-    "notes": null,
-    "work": "the-invisible-man"
-  },
-  {
     "id": "c071698d7f748391",
     "english": "Edward Hyde",
     "originalForm": null,
@@ -11014,14 +11126,6 @@
     "arabic": "أطلنطس",
     "notes": null,
     "work": null
-  },
-  {
-    "id": "c262cd590316b90b",
-    "english": "'Umr at-Tawil, the Prolonged of Life",
-    "originalForm": null,
-    "arabic": "عُمر الطويل، «مديد العمر»",
-    "notes": "the Guide, \"Most Ancient One\" = الأقدم",
-    "work": "through-the-gates-of-the-silver-key"
   },
   {
     "id": "c2b66739e6343c5b",
@@ -11160,22 +11264,6 @@
     "work": "the-phantom-of-the-opera"
   },
   {
-    "id": "c51a49f26f7afd39",
-    "english": "felt boots / sheep-skin coat / shrine / kvas",
-    "originalForm": null,
-    "arabic": "حذاء اللبّاد / معطف الفرو / المزار / الكفاس",
-    "notes": null,
-    "work": "what-men-live-by"
-  },
-  {
-    "id": "c52964a506a45e71",
-    "english": "verst / sazheen / desyatin",
-    "originalForm": "верста / сажень / десятина",
-    "arabic": "فرست / ساجين / ديسياتين",
-    "notes": null,
-    "work": "master-and-man"
-  },
-  {
     "id": "c53a49cf636e6273",
     "english": "Black Mail House",
     "originalForm": null,
@@ -11206,14 +11294,6 @@
     "arabic": "الناكالية / الريليهية",
     "notes": null,
     "work": "through-the-gates-of-the-silver-key"
-  },
-  {
-    "id": "c5f76d96cfbe6422",
-    "english": "mantle / cloak / overcoat",
-    "originalForm": null,
-    "arabic": "المعطف",
-    "notes": "title is المعطف; Field's \"cowl\" = برنس",
-    "work": "the-overcoat"
   },
   {
     "id": "c621e31ffaed4d00",
@@ -11528,14 +11608,6 @@
     "work": "alices-adventures-in-wonderland"
   },
   {
-    "id": "cb528f3c2c8f5138",
-    "english": "acre / mile / yard",
-    "originalForm": null,
-    "arabic": "فدّان / ميل / ياردة",
-    "notes": "Maude's round figures kept",
-    "work": "how-much-land-does-a-man-need"
-  },
-  {
     "id": "cba652fd0efd0f48",
     "english": "Sisyphus",
     "originalForm": null,
@@ -11566,14 +11638,6 @@
     "arabic": "إيفان فيليكوبولسكي",
     "notes": null,
     "work": "the-student"
-  },
-  {
-    "id": "cbf6f4b0600956a0",
-    "english": "_Ghoul Feeding_ / _The Lesson_ / _Subway Accident_",
-    "originalForm": null,
-    "arabic": "_الغول يأكل_ / _الدرس_ / _حادث المترو_",
-    "notes": "paintings",
-    "work": "pickmans-model"
   },
   {
     "id": "cbfd03abdadbd99a",
@@ -11678,14 +11742,6 @@
     "arabic": "ناشت / كامان-ثاه",
     "notes": "priests of the cavern of flame",
     "work": "the-dream-quest-of-unknown-kadath"
-  },
-  {
-    "id": "cdf003a222e0ea9a",
-    "english": "receiving tomb",
-    "originalForm": null,
-    "arabic": "مقبرة الاستقبال",
-    "notes": "vault for winter storage of bodies",
-    "work": "in-the-vault"
   },
   {
     "id": "ce03db0751fe8f16",
@@ -11832,14 +11888,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "d16327cdff46b561",
-    "english": "\"forgive\"/\"forgo\" slip (ch. 12)",
-    "originalForm": null,
-    "arabic": "«اغفري» / «اغفلي»",
-    "notes": "Arabic near-rhyme for the Russian slip",
-    "work": "the-death-of-ivan-ilyich"
-  },
-  {
     "id": "d18be224a5f8ff2c",
     "english": "Satyrs",
     "originalForm": null,
@@ -11920,14 +11968,6 @@
     "work": "an-inquiry"
   },
   {
-    "id": "d34d778dc46efe64",
-    "english": "scorpion / grasshopper",
-    "originalForm": null,
-    "arabic": "العقرب / الجندب",
-    "notes": null,
-    "work": "the-phantom-of-the-opera"
-  },
-  {
     "id": "d389db94bc83fc4d",
     "english": "Euston Road",
     "originalForm": null,
@@ -11950,14 +11990,6 @@
     "arabic": "كامدن تاون / كورنهيل",
     "notes": null,
     "work": "a-christmas-carol"
-  },
-  {
-    "id": "d3d65a90f98d07e6",
-    "english": "the Pit (hell)",
-    "originalForm": null,
-    "arabic": "الهاوية",
-    "notes": "«شياطين الهاوية»",
-    "work": "dracula"
   },
   {
     "id": "d45145fe9266bad8",
@@ -11984,28 +12016,12 @@
     "work": "dorian-gray"
   },
   {
-    "id": "d4a677a83b06ce0a",
-    "english": "farnoth-flies, sificlighs, efjeh-weeds",
-    "originalForm": null,
-    "arabic": "ذباب الفارنوث، السيفيكلي، أعشاب الإفجه",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
-  },
-  {
     "id": "d4c08616cf019db2",
     "english": "Helen Vaughan / Helen V.",
     "originalForm": null,
     "arabic": "هيلين فون",
     "notes": "also Mrs. Herbert (السيدة هربرت), Mrs. Beaumont (السيدة بومونت), Miss Raymond (الآنسة رايموند)",
     "work": "the-great-god-pan"
-  },
-  {
-    "id": "d4dfd1b50629225c",
-    "english": "brillig, slithy, toves, gyre, gimble, wabe",
-    "originalForm": null,
-    "arabic": "العَصْرُواء، اللَّزِنَة، السَّحْلَبات، يَلْوَلِبُ، يَبْرُمُ، الظِّلالة",
-    "notes": "portmanteaus explained in ch. 6",
-    "work": "through-the-looking-glass"
   },
   {
     "id": "d50398b8d19ec353",
@@ -12120,14 +12136,6 @@
     "work": "jekyll-and-hyde"
   },
   {
-    "id": "d74a2a0cf2c928a3",
-    "english": "hussars / Uhlans",
-    "originalForm": null,
-    "arabic": "الهوسار / الأولان (فرسان الرماح الألمان)",
-    "notes": "gloss on first use",
-    "work": "the-king-in-yellow"
-  },
-  {
     "id": "d7514fa715c7f5b1",
     "english": "Calaveras County",
     "originalForm": null,
@@ -12232,22 +12240,6 @@
     "work": "misery"
   },
   {
-    "id": "d9f1522cbd3c9e4f",
-    "english": "mirage-plant",
-    "originalForm": null,
-    "arabic": "نبتة السراب",
-    "notes": null,
-    "work": "in-the-walls-of-eryx"
-  },
-  {
-    "id": "da2fd018ca2bb42c",
-    "english": "the Persian, daroga, Darius",
-    "originalForm": "le Persan, daroga, Darius",
-    "arabic": "الفارسي، الدروغا، داريوس",
-    "notes": "daroga = chief of police (author's footnote)",
-    "work": "the-phantom-of-the-opera"
-  },
-  {
     "id": "da35404437ff201f",
     "english": "Nikolai Gogol",
     "originalForm": "Николай Гоголь",
@@ -12278,14 +12270,6 @@
     "arabic": "إليزابيث لافينزا",
     "notes": null,
     "work": "frankenstein"
-  },
-  {
-    "id": "dafe8fd70e3a7118",
-    "english": "decadents / symbolists / pre-Raphaelites",
-    "originalForm": null,
-    "arabic": "المنحلّون / الرمزيون / ما قبل الرفائيلية",
-    "notes": null,
-    "work": "the-hound"
   },
   {
     "id": "db367352da9a3c0c",
@@ -12344,14 +12328,6 @@
     "work": "the-beggar"
   },
   {
-    "id": "dbc501e915b8cabd",
-    "english": "eikon",
-    "originalForm": null,
-    "arabic": "تمثال",
-    "notes": null,
-    "work": "what-the-moon-brings"
-  },
-  {
     "id": "dbcd0af08cd3c775",
     "english": "hermit",
     "originalForm": null,
@@ -12384,28 +12360,12 @@
     "work": "the-dream-quest-of-unknown-kadath"
   },
   {
-    "id": "dca566f6473613bc",
-    "english": "puma",
-    "originalForm": null,
-    "arabic": "البوما",
-    "notes": null,
-    "work": "the-island-of-doctor-moreau"
-  },
-  {
     "id": "dcc83fa0332e7fb6",
     "english": "St. George's Day (eve)",
     "originalForm": null,
     "arabic": "عيد القديس جورج (عشيته)",
     "notes": "4–5 May",
     "work": "dracula"
-  },
-  {
-    "id": "dcd038f49604bbb4",
-    "english": "the Pallid Mask",
-    "originalForm": null,
-    "arabic": "القناع الشاحب",
-    "notes": null,
-    "work": "the-king-in-yellow"
   },
   {
     "id": "dd017ec8fbd95e71",
@@ -12424,22 +12384,6 @@
     "work": "medusas-coil"
   },
   {
-    "id": "dd058f1f9d0174a5",
-    "english": "worm or centipede",
-    "originalForm": null,
-    "arabic": "دودة أو أم أربع وأربعين",
-    "notes": "\"ذو الأرجل الأربعين\" for the creature as a person",
-    "work": "the-challenge-from-beyond"
-  },
-  {
-    "id": "dd1ecc7b161730b2",
-    "english": "cubit / stadia",
-    "originalForm": null,
-    "arabic": "ذراع / غلوة",
-    "notes": null,
-    "work": "the-doom-that-came-to-sarnath"
-  },
-  {
     "id": "dd4b6b6d04d6e204",
     "english": "Creon",
     "originalForm": null,
@@ -12454,14 +12398,6 @@
     "arabic": "توماس أولني",
     "notes": null,
     "work": "the-strange-high-house-in-the-mist"
-  },
-  {
-    "id": "de0177934618f1c7",
-    "english": "sledge",
-    "originalForm": "сани",
-    "arabic": "مزلجة",
-    "notes": null,
-    "work": "misery"
   },
   {
     "id": "de0d033e5e3734be",
@@ -12704,14 +12640,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "e34d9968f2ddf81f",
-    "english": "crawling chaos",
-    "originalForm": null,
-    "arabic": "الفوضى الزاحفة",
-    "notes": null,
-    "work": "nyarlathotep"
-  },
-  {
     "id": "e3717607d3a1ba55",
     "english": "Babylonian finger on the wall",
     "originalForm": null,
@@ -12728,28 +12656,12 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "e3fe2a99d650d069",
-    "english": "\"screw\" (card game)",
-    "originalForm": null,
-    "arabic": "«الفينت»",
-    "notes": "Russian vint; glossed once as a card game; whist = الويست",
-    "work": "the-death-of-ivan-ilyich"
-  },
-  {
     "id": "e422a0dc83de4246",
     "english": "Zamukhrishin",
     "originalForm": "Замухришин",
     "arabic": "زاموخريشين",
     "notes": null,
     "work": "malingerers"
-  },
-  {
-    "id": "e42c84787273b702",
-    "english": "moon-things / moon-beasts / toad-things",
-    "originalForm": null,
-    "arabic": "أشياء الضفادع / وحوش القمر",
-    "notes": "the toad-like lunar masters; their slaves: العبيد شبه البشر («almost-humans»)",
-    "work": "the-dream-quest-of-unknown-kadath"
   },
   {
     "id": "e4883daa75193ada",
@@ -12840,14 +12752,6 @@
     "work": "frankenstein"
   },
   {
-    "id": "e5991273b0f9e6ad",
-    "english": "state-councillor / Privy Councillor",
-    "originalForm": "коллежский асессор / тайный советник",
-    "arabic": "مستشار دولة / مستشار سرّي",
-    "notes": "the nose's rank",
-    "work": "the-nose"
-  },
-  {
     "id": "e599c8a645cad7e3",
     "english": "Ivan Ivanych",
     "originalForm": "Иван Иваныч",
@@ -12918,14 +12822,6 @@
     "arabic": "نيقولاي",
     "notes": null,
     "work": "a-happy-ending"
-  },
-  {
-    "id": "e6c4b2c7e1755b7f",
-    "english": "the Stuffed Goddess",
-    "originalForm": null,
-    "arabic": "الإلهة المحشوّة",
-    "notes": null,
-    "work": "facts-concerning-the-late-arthur-jermyn"
   },
   {
     "id": "e71463b2e77006a6",
@@ -13128,14 +13024,6 @@
     "work": "carmilla"
   },
   {
-    "id": "ea3011df92da0b26",
-    "english": "mimsy, borogoves, mome raths, outgrabe",
-    "originalForm": null,
-    "arabic": "بائِشَة، النُّفاشيف، الخُضَنِيز التائهة، تَزْعَطِسُ",
-    "notes": null,
-    "work": "through-the-looking-glass"
-  },
-  {
     "id": "ea9858d8b173bcfd",
     "english": "Hero and Leander",
     "originalForm": null,
@@ -13232,14 +13120,6 @@
     "work": "the-darling"
   },
   {
-    "id": "ec4a3ba9629760be",
-    "english": "\"Jolly Cricketers\"",
-    "originalForm": null,
-    "arabic": "«لاعبو الكريكيت المرحون»",
-    "notes": "inn",
-    "work": "the-invisible-man"
-  },
-  {
     "id": "ec9410e28f3686db",
     "english": "North Point",
     "originalForm": null,
@@ -13270,14 +13150,6 @@
     "arabic": "غريفين",
     "notes": null,
     "work": "the-invisible-man"
-  },
-  {
-    "id": "ed9126cbc558f981",
-    "english": "paprika hendl / mamaliga / impletata",
-    "originalForm": null,
-    "arabic": "باباريكا هندل / ماماليغا / إمبليتاتا",
-    "notes": "dishes, transliterated",
-    "work": "dracula"
   },
   {
     "id": "edc983fa92de4408",
@@ -13336,22 +13208,6 @@
     "work": "ladies"
   },
   {
-    "id": "ef1e271bbdef2c67",
-    "english": "landgrave",
-    "originalForm": null,
-    "arabic": "أمير",
-    "notes": null,
-    "work": "the-other-gods"
-  },
-  {
-    "id": "ef394d34507c1082",
-    "english": "\"The Geisha\"",
-    "originalForm": "«Гейша»",
-    "arabic": "«الغيشا»",
-    "notes": "operetta",
-    "work": "the-lady-with-the-dog"
-  },
-  {
     "id": "ef3f7d255d142430",
     "english": "Jim Smiley",
     "originalForm": null,
@@ -13390,14 +13246,6 @@
     "arabic": "الليدي برانكسوم، اللورد بول، اللورد غروتريان",
     "notes": null,
     "work": "dorian-gray"
-  },
-  {
-    "id": "efa55a0c2a101236",
-    "english": "«Cthulhutl fhtaghn! Niguratl-Yig! Yog-Sototl»",
-    "originalForm": null,
-    "arabic": "«كثولهوتل فتاغن! نيغوراتل-ييغ! يوغ-سوتوتل»",
-    "notes": "chant, transliterated as in the story",
-    "work": "the-electric-executioner"
   },
   {
     "id": "efbaa21968e7e873",
@@ -13504,14 +13352,6 @@
     "work": "the-cats-of-ulthar"
   },
   {
-    "id": "f113b07ef56317c3",
-    "english": "the other gods",
-    "originalForm": null,
-    "arabic": "الآلهة الأخرى",
-    "notes": null,
-    "work": "the-other-gods"
-  },
-  {
     "id": "f11707c712bac233",
     "english": "Shapkin",
     "originalForm": "Шапкин",
@@ -13550,14 +13390,6 @@
     "arabic": "الأب نبتون / الطريق المرصوف",
     "notes": "rock formations",
     "work": "the-strange-high-house-in-the-mist"
-  },
-  {
-    "id": "f19694da54591b7d",
-    "english": "rouble",
-    "originalForm": "рубль",
-    "arabic": "روبل",
-    "notes": null,
-    "work": "how-much-land-does-a-man-need"
   },
   {
     "id": "f1e87376f4255592",
@@ -13776,14 +13608,6 @@
     "work": "a-tragic-actor"
   },
   {
-    "id": "f611a10d674940e9",
-    "english": "\"Pop\" (Popular concert)",
-    "originalForm": null,
-    "arabic": "«حفلة شعبية» (بوب)",
-    "notes": "Lucy's slang",
-    "work": "dracula"
-  },
-  {
     "id": "f619baac986a2808",
     "english": "Eltdown Shards",
     "originalForm": null,
@@ -13798,14 +13622,6 @@
     "arabic": "«كارتر وباترسون وشركاهما» / «بيلينغتون وابنه»",
     "notes": null,
     "work": "dracula"
-  },
-  {
-    "id": "f68616d4d11ca0d5",
-    "english": "privateers",
-    "originalForm": null,
-    "arabic": "قراصنة مرخَّص لهم",
-    "notes": null,
-    "work": "pickmans-model"
   },
   {
     "id": "f6cd3ce34233aaa9",
@@ -13864,14 +13680,6 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "f85ae6a93027d113",
-    "english": "the round red god",
-    "originalForm": null,
-    "arabic": "الإله الأحمر المستدير",
-    "notes": null,
-    "work": "the-challenge-from-beyond"
-  },
-  {
     "id": "f8b1bd47ce134a28",
     "english": "Edmund Carter / Goody Fowler",
     "originalForm": null,
@@ -13894,14 +13702,6 @@
     "arabic": "إيثرا",
     "notes": null,
     "work": "myths-of-greece-and-rome"
-  },
-  {
-    "id": "f92de4efa71b87bb",
-    "english": "the new Hedonism",
-    "originalForm": null,
-    "arabic": "مذهب جديد في المتعة",
-    "notes": "Lord Henry's idea; \"مذهب المتعة\" in later mentions",
-    "work": "dorian-gray"
   },
   {
     "id": "f935b3ee5c76a761",
@@ -13984,44 +13784,12 @@
     "work": "myths-of-greece-and-rome"
   },
   {
-    "id": "fabc89bb60e1ffa5",
-    "english": "the Veiled King",
-    "originalForm": null,
-    "arabic": "الملك المحجَّب",
-    "notes": null,
-    "work": "the-dream-quest-of-unknown-kadath"
-  },
-  {
-    "id": "facab30be279649a",
-    "english": "sires-tree (Burton's spelling of the sirisa tree)",
-    "originalForm": null,
-    "arabic": "شجرة السيريس",
-    "notes": "the tree where the corpse hangs; not \"ancestors\"",
-    "work": "vikram-and-the-vampire"
-  },
-  {
     "id": "fad1c6d7376646b1",
     "english": "Miss Mansfield / John Melbourne / Daniel Nugent",
     "originalForm": null,
     "arabic": "الآنسة مانسفيلد / جون ملبورن / دانيال نوجنت",
     "notes": "minor characters",
     "work": "frankenstein"
-  },
-  {
-    "id": "fae27f439e57560e",
-    "english": "domovoy",
-    "originalForm": "домовой",
-    "arabic": "الدوموفوي",
-    "notes": "house spirit, kept transliterated",
-    "work": "bezhin-meadow"
-  },
-  {
-    "id": "fae49a13af93af33",
-    "english": "transfusion / defibrinate",
-    "originalForm": null,
-    "arabic": "نقل الدم / نزع الفيبرين",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "fafb9422ac2ab9ae",
@@ -14078,14 +13846,6 @@
     "arabic": "السيدة فاين",
     "notes": null,
     "work": "dorian-gray"
-  },
-  {
-    "id": "fb8f39c98fa9cc41",
-    "english": "wolf / were-wolf / vampire",
-    "originalForm": null,
-    "arabic": "ذئب / ذئب بشري / مصاص دماء",
-    "notes": null,
-    "work": "dracula"
   },
   {
     "id": "fba6752189272396",
@@ -14222,14 +13982,6 @@
     "arabic": "هاستنغز / كليفورد / إليوت / راودن",
     "notes": "\"The Street of Our Lady of the Fields\"",
     "work": "the-king-in-yellow"
-  },
-  {
-    "id": "ff66a71ba3b5e282",
-    "english": "\"Paradise Lost\" / \"Plutarch's Lives\" / \"Sorrows of Werter\"",
-    "originalForm": null,
-    "arabic": "«الفردوس المفقود» / «سِيَر بلوتارخ» / «آلام فرتر»",
-    "notes": "books the creature reads",
-    "work": "frankenstein"
   },
   {
     "id": "ff7dc5722d095a29",

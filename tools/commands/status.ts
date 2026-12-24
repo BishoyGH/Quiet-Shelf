@@ -76,7 +76,7 @@ export function status(argv: string[]): string {
       const [{ work, chapters, missing }] = statusOf(db, [requireWork(db, which)]);
       const rows = chapters.map((c) => [`${c.number}`, c.words, c.state, c.problems.join(', ') || '-', c.title]);
       return [
-        `${work.slug}: batch ${work.batch ?? NO_BATCH}, earlier evidence: ${work.evidence ?? '-'}.`,
+        `${work.slug}: batch ${work.batch ?? NO_BATCH}.`,
         rows.length ? table(['chapter', 'words', 'state', 'checks', 'title'], rows) : 'It has no text.',
         ...(missing ? [`Still to translate: ${missing} chapters (qs chapter outline ${work.slug} <n>).`] : []),
       ].join('\n');
@@ -92,15 +92,10 @@ export function status(argv: string[]): string {
         return [of('original') ?? '?', of('relay')].filter(Boolean).join(' via ');
       };
       return table(
-        ['work', 'to translate', 'chapters', 'words', ...STATES, 'language', 'earlier evidence'],
+        ['work', 'to translate', 'chapters', 'words', ...STATES, 'language'],
         [
-          ...all.map(({ work, ...rest }) => [
-            work.slug,
-            ...counts([{ work, ...rest }]),
-            languages(work.slug),
-            work.evidence ?? '-',
-          ]),
-          ['total', ...total, '', ''],
+          ...all.map(({ work, ...rest }) => [work.slug, ...counts([{ work, ...rest }]), languages(work.slug)]),
+          ['total', ...total, ''],
         ],
       );
     }

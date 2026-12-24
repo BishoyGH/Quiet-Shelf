@@ -33,9 +33,8 @@ export const CATEGORIES = [
   'bug',
 ] as const;
 export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
-// What the reports from before the review commands support. None of them is an approval ("What old reports are worth"
-// in TASKS.md): line by line, a separate session compared the whole text with the English; partial, part of it;
-// structural, paragraph counts and sample passages; draft only, no revision; no report, nothing was recorded.
+// What the reports from before the review commands supported. Those reports and their texts are gone (P6.37), so no
+// work has a value any more.
 export const EVIDENCE = ['line by line', 'partial', 'structural', 'draft only', 'no report'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
 
