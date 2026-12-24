@@ -27,7 +27,16 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عند الحلاق",
+      "note": null,
+      "bodyHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "draftSession": "ec46fa14-5ee2-4e18-b798-b124c0a16565"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,8 +70,82 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-856e-764a-97fa-8b6862ac3c20",
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "sourceHash": "579803d210999845d77dd9d9aa23e2d099234f0b51607d599884538e4e40aa46",
+      "matches": "1:8 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a817-e9c9-7163-b8de-e47a1b9b5d16",
+      "chapter": 1,
+      "sourceId": "01a2939f-856e-764a-97fa-8b6862ac3c20",
+      "session": "ec46fa14-5ee2-4e18-b798-b124c0a16565",
+      "at": "2026-12-24T12:47:49.193Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "05bae71bb5929dc8120fa6ef04c35758d8f7a11d5754934c5385199c813e5266",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

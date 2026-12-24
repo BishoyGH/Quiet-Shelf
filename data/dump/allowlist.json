@@ -278,5 +278,45 @@
     "check": "leftovers",
     "value": "ها ها",
     "reason": "Laughter, as in the original."
+  },
+  {
+    "id": "01a2a81a-7b0f-76d2-8004-97ce862299fb",
+    "work": "a-tripping-tongue",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "عالية عالية",
+    "reason": "The doubled word of the original (высокие-высокие), in excited speech."
+  },
+  {
+    "id": "01a2a81a-8063-75a5-90bd-bd8578d0fad4",
+    "work": "a-tripping-tongue",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter in speech."
+  },
+  {
+    "id": "01a2a81a-8418-76d2-ba89-9c126490b8f0",
+    "work": "a-tripping-tongue",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "سوداوان سوداوان",
+    "reason": "Doubled for emphasis in excited speech."
+  },
+  {
+    "id": "01a2a81a-8754-74ec-b382-5da5a6740ad4",
+    "work": "small-fry",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic noun here: need, not greed (нужда)."
+  },
+  {
+    "id": "01a2a81a-8cbb-7335-9ca2-af60fb4b19fa",
+    "work": "the-orator",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb here: that is to say (некоторым образом)."
   }
 ]
