@@ -40,7 +40,7 @@ function sample() {
             number,
             position: number,
             title: `فصل ${number}`,
-            note: number === 2 ? 'ملاحظة قديمة' : null,
+            note: number === 2 ? 'The setting' : null,
             sourceHash,
             skips: [],
           },
@@ -98,7 +98,7 @@ test('missing chapters are translated, saved and aligned, and a second run has n
   const count = steps.length;
   const again = await draft(['cats', '--chapter', '2', ...args], () => translator(steps));
   expect(again).toStartWith('cats: nothing to translate.');
-  expect(again).toContain('chapter 2: may need a new reader note');
+  expect(again).toContain('chapter 2: the reader may need a note about');
   expect(steps.length).toBe(count);
 });
 

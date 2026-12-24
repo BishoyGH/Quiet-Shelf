@@ -109,7 +109,7 @@ test('clear removes the text and all records about it, and keeps an outline of e
       ).toEqual(new Set(['dogs']));
     expect(db.select().from(s.chapterOutlines).all()).toEqual(
       [1, 2].map((number) => ({
-        ...{ work: 'cats', number, position: number, title: `فصل ${number}`, note: NOTE },
+        ...{ work: 'cats', number, position: number, title: `فصل ${number}`, note: null },
         ...{ sourceFrom: 3 * number, sourceTo: 3 * number + 1, sourceHash: hashText(source), marks: [], skips: [] },
       })),
     );
@@ -161,8 +161,8 @@ test('headings, breaks between scenes, footnotes and paragraphs to leave out kee
     { after: null, text: '## ١' },
     { after: null, text: '**٢. الخطوة الأولى**' },
     { after: 5, text: '\\* \\* \\*' },
-    { after: 5, text: '[^1]: شرح أول.' },
-    { after: 5, text: '[^2]: شرح ثانٍ.' },
+    { after: 5, text: '[^1]' },
+    { after: 5, text: '[^2]' },
   ]);
   expect(outline.skips).toEqual([{ paragraph: 6, reason: 'An advertisement.' }]);
   expect([outline.sourceFrom, outline.sourceTo]).toEqual([4, 8]);
@@ -170,8 +170,10 @@ test('headings, breaks between scenes, footnotes and paragraphs to leave out kee
 
 test('a new text takes what is left out from the outline, and the work waits for its last chapter', () => {
   const { dir, file, read, opt } = sample();
-  clear(['cats', '--reason', 'New translation.', ...opt]);
-  chapter(['put', 'cats', '2', '--file', file, ...session, ...opt]);
+  expect(clear(['cats', '--reason', 'New translation.', ...opt])).toContain('qs chapter outline cats 2 --note');
+  chapter(['outline', 'cats', '2', '--note', 'cruelty to a cat', ...opt]);
+  // The record is a reminder in English. It must never become the note that readers see.
+  expect(chapter(['put', 'cats', '2', '--file', file, ...session, ...opt])).toContain('about: cruelty to a cat');
   const saved = read((db) =>
     db
       .select()
@@ -179,7 +181,7 @@ test('a new text takes what is left out from the outline, and the work waits for
       .all()
       .find((c) => c.work === 'cats'),
   );
-  expect(saved).toMatchObject({ number: 2, position: 2, title: 'فصل 2', note: NOTE });
+  expect(saved).toMatchObject({ number: 2, position: 2, title: 'فصل 2', note: null });
   expect(alignCommand(['cats', '2', '--save', '--dir', dir, ...session, ...opt])).toContain('2 source paragraphs');
   expect(status(['cats', ...opt])).toContain('Still to translate: 1 chapters');
   read((db) => {

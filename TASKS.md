@@ -188,7 +188,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | `genres`, `work_genres`, `shelves` | The fixed genre list and the shelf rules |
 | `chapters` | Order, title, reader note, body, body hash, drafting session |
 | `chapter_edits` | Each change to a chapter's text, title or note, with its session |
-| `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, reader note, its paragraphs in the original, headings, breaks between scenes, footnotes, and source paragraphs to leave out |
+| `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, what the reader may need a note about (in English), its paragraphs in the original, headings, breaks between scenes, the places of footnotes, and source paragraphs to leave out |
 | `glossary` | English, original-language form, Arabic, notes, optional work |
 | `sources` | `original` or `relay`, language, URL, edition, rights note, text hash |
 | `alignments` | Paragraph matches between a chapter hash and a source hash, with reasons for gaps |
@@ -388,6 +388,7 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
   - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
   - Second pass (2026-12-24): also removed the reviews and findings of the replaced launch texts, the old style notes, and the ordinary words in the glossary of the 195 works. Of the glossary, only names stay, and 153 names that were only in the style notes moved into it. `data/dump/works/` still has a folder for each work: for the 195, it holds only `work.json` (metadata, source, outlines).
+  - Third pass (2026-12-24, owner decision): the old wording of the 62 reader notes and 200 footnotes is gone too. 42 of the notes described the removed translations, and the footnotes were literal. The outlines keep the place of each footnote and, in English, what a reader note may be needed for. Footnotes are translated from the original together with the work; a reader note is one or two short sentences, only where needed, written after the new text.
 - [x] **P6.38 Translation batches from Claude Code, for few tokens.** The owner runs the batches in Claude Code. Give a session everything it needs from the repository, and keep mechanical work out of the conversation (owner request, 2026-12-24).
   - Needs: P6.37
   - Done when: one command takes a work from the queue to a checked text, two skills guide a batch before and after the owner's reading, and `CLAUDE.md` holds only what every session needs.

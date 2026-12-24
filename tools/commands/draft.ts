@@ -99,10 +99,7 @@ export async function draft(
         cost += done.cost;
         const n = `${input.number}`;
         const left = done.todo.map((t) => `  chapter ${n}: ${t}`);
-        if (input.note)
-          left.push(
-            `  chapter ${n}: may need a new reader note, written from the new text. What was kept about the old one: ${input.note}`,
-          );
+        if (input.note) left.push(`  chapter ${n}: the reader may need a note about: ${input.note}`);
         lines.push(...left);
         // Before the text is saved: after that the chapter is no longer missing, and the next run passes it by.
         if (left.length) appendFileSync(reportFile(slug), `${left.join('\n')}\n`);
