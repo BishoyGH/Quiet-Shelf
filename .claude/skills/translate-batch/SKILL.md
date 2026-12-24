@@ -30,8 +30,8 @@ Only what the report names. Look at the paragraphs concerned (`qs chapter show <
 - **A glossary term that is not in the text:** if the word in the text is right, change the glossary to it.
 - **A name in two spellings:** one form, in the text and in the glossary.
 - **A heading with its old wording:** write it again simply, from the original.
-- **A footnote:** the outline (`qs chapter outline <slug> <n>`) shows its place. Write it again from the original in simple Arabic, only if the reader needs it.
-- **A reader note:** it is about the old translation. Write a short one that is true of the new text, or remove it (`--note ""`).
+- **A footnote:** the outline (`qs chapter outline <slug> <n>`) keeps only its place. Translate it from the original with the work, in the same simple Arabic.
+- **A reader note:** one or two short sentences, only when the reader needs it, written from the new text (`qs chapter put ... --note <text>`). What the report says about it is a hint, never the wording. A note of the old translation must not stay (`--note ""`).
 - **A title:** simple and natural, the same on the work and on a story's only chapter (`qs work set <slug> --title`, `--title` of `chapter put`).
 - **Not part of the work:** a magazine's teaser line or the author's line at the top. Remove it.
 - **An exception** (`qs allow add`), only when the text is right as it is.

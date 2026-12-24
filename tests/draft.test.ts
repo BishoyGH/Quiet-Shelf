@@ -98,7 +98,7 @@ test('missing chapters are translated, saved and aligned, and a second run has n
   const count = steps.length;
   const again = await draft(['cats', '--chapter', '2', ...args], () => translator(steps));
   expect(again).toStartWith('cats: nothing to translate.');
-  expect(again).toContain('chapter 2: its reader note is about the old translation');
+  expect(again).toContain('chapter 2: may need a new reader note');
   expect(steps.length).toBe(count);
 });
 

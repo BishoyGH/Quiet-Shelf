@@ -101,7 +101,7 @@ export async function draft(
         const left = done.todo.map((t) => `  chapter ${n}: ${t}`);
         if (input.note)
           left.push(
-            `  chapter ${n}: its reader note is about the old translation: write it again from the new text, or remove it`,
+            `  chapter ${n}: may need a new reader note, written from the new text. What was kept about the old one: ${input.note}`,
           );
         lines.push(...left);
         // Before the text is saved: after that the chapter is no longer missing, and the next run passes it by.
