@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T08:02:29.000Z",
   "position": 67,
   "batch": "B13",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 63,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,24 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "عنب الثعلب",
       "note": null,
-      "bodyHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "draftSession": null
+      "sourceFrom": 10,
+      "sourceTo": 65,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-5009-764c-b60e-badcc8e2a136",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
@@ -62,107 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "sourceHash": "9d1ed09a6b76fb73322922158b3d7194051673ebc48f13e4357bcd699b7aaa2e",
-      "matches": "1: 2:10 3:11 4:12 5:13 6:14 7:15 8:16 9:17 10:18 11:19 12:20 13:21 14:22 15:23 16:24 17:25 18:26 19+20:27+28 21:29 22:30 23:31 24:32 25:33 26:34 27:35 28+29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43+44:50 45:51 46:52 47:53+54 48:55 49:56 50:57 51:58 52:59 53:60 54:61 55:62 56:63 57:64 58:65",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "43+44:50": "arabic 43 joined by hand to source 50"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-b9c6-73e4-bd76-123d645b00a8",
-      "chapter": 1,
-      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:10.982Z"
-    },
-    {
-      "id": "01a29e0c-4dc4-700d-b27c-1eb4fb854c4a",
-      "chapter": 1,
-      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:56.196Z"
-    },
-    {
-      "id": "01a29e4e-4a57-75fa-92d6-d4d95907f003",
-      "chapter": 1,
-      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:00.695Z"
-    },
-    {
-      "id": "01a29e56-2066-75bb-9bc2-519b05107c91",
-      "chapter": 1,
-      "sourceId": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:34.246Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 7 paragraphs, or a » is missing in it: بدأ: «نحن أخوان: أنا، إيفان إيفانيتش، وأخي نيكولاي إيفانيتش،\nwarn: A quotation opens again over 16 paragraphs, or a » is missing in it: تابع إيفان إيفانيتش بعد أن فكّر نصف دقيقة: «بعد موت زوجته بد"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b0f0c520da21eeedde44e1c96779d04fc3accb53d3eee4b029bdfd0b08ead3e4",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

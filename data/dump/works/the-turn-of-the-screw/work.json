@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T20:52:18.000Z",
   "position": 55,
   "batch": "B22",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 182,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هنري جيمس",
@@ -32,231 +35,259 @@
       "position": 2
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "المقدّمة",
       "note": null,
-      "bodyHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 59,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 2,
       "position": 2,
       "title": "الفصل الأول",
       "note": null,
-      "bodyHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "draftSession": null
+      "sourceFrom": 61,
+      "sourceTo": 75,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 3,
       "position": 3,
       "title": "الفصل الثاني",
       "note": null,
-      "bodyHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "draftSession": null
+      "sourceFrom": 77,
+      "sourceTo": 122,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 4,
       "position": 4,
       "title": "الفصل الثالث",
       "note": null,
-      "bodyHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "draftSession": null
+      "sourceFrom": 124,
+      "sourceTo": 141,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 5,
       "position": 5,
       "title": "الفصل الرابع",
       "note": null,
-      "bodyHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "draftSession": null
+      "sourceFrom": 143,
+      "sourceTo": 148,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 6,
       "position": 6,
       "title": "الفصل الخامس",
       "note": null,
-      "bodyHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "draftSession": null
+      "sourceFrom": 150,
+      "sourceTo": 232,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 7,
       "position": 7,
       "title": "الفصل السادس",
       "note": null,
-      "bodyHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "draftSession": null
+      "sourceFrom": 234,
+      "sourceTo": 274,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 8,
       "position": 8,
       "title": "الفصل السابع",
       "note": null,
-      "bodyHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "draftSession": null
+      "sourceFrom": 276,
+      "sourceTo": 340,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 9,
       "position": 9,
       "title": "الفصل الثامن",
       "note": null,
-      "bodyHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "draftSession": null
+      "sourceFrom": 342,
+      "sourceTo": 372,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 10,
       "position": 10,
       "title": "الفصل التاسع",
       "note": null,
-      "bodyHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "draftSession": null
+      "sourceFrom": 374,
+      "sourceTo": 379,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 11,
       "position": 11,
       "title": "الفصل العاشر",
       "note": null,
-      "bodyHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "draftSession": null
+      "sourceFrom": 381,
+      "sourceTo": 391,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 12,
       "position": 12,
       "title": "الفصل الحادي عشر",
       "note": null,
-      "bodyHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "draftSession": null
+      "sourceFrom": 393,
+      "sourceTo": 409,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 13,
       "position": 13,
       "title": "الفصل الثاني عشر",
       "note": null,
-      "bodyHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "draftSession": null
+      "sourceFrom": 411,
+      "sourceTo": 439,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 14,
       "position": 14,
       "title": "الفصل الثالث عشر",
       "note": null,
-      "bodyHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "draftSession": null
+      "sourceFrom": 441,
+      "sourceTo": 444,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 15,
       "position": 15,
       "title": "الفصل الرابع عشر",
       "note": null,
-      "bodyHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "draftSession": null
+      "sourceFrom": 446,
+      "sourceTo": 489,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 16,
       "position": 16,
       "title": "الفصل الخامس عشر",
       "note": null,
-      "bodyHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "draftSession": null
+      "sourceFrom": 491,
+      "sourceTo": 495,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 17,
       "position": 17,
       "title": "الفصل السادس عشر",
       "note": null,
-      "bodyHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "draftSession": null
+      "sourceFrom": 497,
+      "sourceTo": 542,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 18,
       "position": 18,
       "title": "الفصل السابع عشر",
       "note": null,
-      "bodyHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "draftSession": null
+      "sourceFrom": 544,
+      "sourceTo": 589,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 19,
       "position": 19,
       "title": "الفصل الثامن عشر",
       "note": null,
-      "bodyHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "draftSession": null
+      "sourceFrom": 591,
+      "sourceTo": 613,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 20,
       "position": 20,
       "title": "الفصل التاسع عشر",
       "note": null,
-      "bodyHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "draftSession": null
+      "sourceFrom": 615,
+      "sourceTo": 642,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 21,
       "position": 21,
       "title": "الفصل العشرون",
       "note": null,
-      "bodyHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "draftSession": null
+      "sourceFrom": 644,
+      "sourceTo": 652,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 22,
       "position": 22,
       "title": "الفصل الحادي والعشرون",
       "note": null,
-      "bodyHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "draftSession": null
+      "sourceFrom": 654,
+      "sourceTo": 723,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 23,
       "position": 23,
       "title": "الفصل الثاني والعشرون",
       "note": null,
-      "bodyHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "draftSession": null
+      "sourceFrom": 725,
+      "sourceTo": 735,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 24,
       "position": 24,
       "title": "الفصل الثالث والعشرون",
       "note": null,
-      "bodyHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "draftSession": null
+      "sourceFrom": 737,
+      "sourceTo": 763,
+      "marks": [],
+      "skips": []
     },
     {
       "number": 25,
       "position": 25,
       "title": "الفصل الرابع والعشرون",
       "note": null,
-      "bodyHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "draftSession": null
+      "sourceFrom": 765,
+      "sourceTo": 815,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e4c-01ac-754a-9984-2d46034491bc",
-      "chapter": 14,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e4c-0357-7332-a80f-ad3b9b37f6e9",
-      "chapter": 24,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-b36f-7562-a79b-8dfb0ee9053d",
-      "chapter": 2,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-b546-76bf-8548-6bbc02c1fabf",
-      "chapter": 4,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "a002300e460ea104",
@@ -268,1930 +299,8 @@
       "textHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:6 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27 23:28 24:29 25:30 26:31 27:32 28:33 29:34 30:35 31:36 32:37 33:38 34:39 35:40 36:41 37:42 38:43 39:44 40:45 41:46 42:47 43:48 44:49 45:50 46:51 47:52 48:53 49:54 50:55 51:56 52:57 53:58 54:59"
-    },
-    {
-      "chapter": 2,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:61 2:62 3:63 4:64 5:65 6:66 7:67 8:68 9:69 10:70 11:71 12:72 13:73 14:74 15:75"
-    },
-    {
-      "chapter": 3,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:77 2:78 3:79 4:80 5:81 6:82 7:83 8:84 9:85 10:86 11:87 12:88 13:89 14:90 15:91 16:92 17:93 18:94 19:95 20:96 21:97 22:98 23:99 24:100 25:101 26:102 27:103 28:104 29:105 30:106 31:107 32:108 33:109 34:110 35:111 36:112 37:113 38:114 39:115 40:116 41:117 42:118 43:119 44:120 45:121 46:122"
-    },
-    {
-      "chapter": 4,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:124 2:125 3:126 4:127 5:128 6:129 7:130 8:131 9:132 10:133 11:134 12:135 13:136 14:137 15:138 16:139 17:140 18:141"
-    },
-    {
-      "chapter": 5,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:143 2:144 3:145 4:146 5:147 6:148"
-    },
-    {
-      "chapter": 6,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:150 2:151 3:152 4:153 5:154 6:155 7:156 8:157 9:158 10:159 11:160 12:161 13:162 14:163 15:164 16:165 17:166 18:167 19:168 20:169 21:170 22:171 23:172 24:173 25:174 26:175 27:176 28:177 29:178 30:179 31:180 32:181 33:182 34:183 35:184 36:185 37:186 38:187 39:188 40:189 41:190 42:191 43:192 44:193 45:194 46:195 47:196 48:197 49:198 50:199 51:200 52:201 53:202 54:203 55:204 56:205 57:206 58:207 59:208 60:209 61:210 62:211 63:212 64:213 65:214 66:215 67:216 68:217 69:218 70:219 71:220 72:221 73:222 74:223 75:224 76:225 77:226 78:227 79:228 80:229 81:230 82:231 83:232"
-    },
-    {
-      "chapter": 7,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:234 2:235 3:236 4:237 5:238 6:239 7:240 8:241 9:242 10:243 11:244 12:245 13:246 14:247 15:248 16:249 17:250 18:251 19:252 20:253 21:254 22:255 23:256 24:257 25:258 26:259 27:260 28:261 29:262 30:263 31:264 32:265 33:266 34:267 35:268 36:269 37:270 38:271 39:272 40:273 41:274"
-    },
-    {
-      "chapter": 8,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:276 2:277 3:278 4:279 5:280 6:281 7:282 8:283 9:284 10:285 11:286 12:287 13:288 14:289 15:290 16:291 17:292 18:293 19:294 20:295 21:296 22:297 23:298 24:299 25:300 26:301 27:302 28:303 29:304 30:305 31:306 32:307 33:308 34:309 35:310 36:311 37:312 38:313 39:314 40:315 41:316 42:317 43:318 44:319 45:320 46:321 47:322 48:323 49:324 50:325 51:326 52:327 53:328 54:329 55:330 56:331 57:332 58:333 59:334 60:335 61:336 62:337 63:338 64:339 65:340"
-    },
-    {
-      "chapter": 9,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:342 2:343 3:344 4:345 5:346 6:347 7:348 8:349 9:350 10:351 11:352 12:353 13:354 14:355 15:356 16:357 17:358 18:359 19:360 20:361 21:362 22:363 23:364 24:365 25:366 26:367 27:368 28:369 29:370 30:371 31:372"
-    },
-    {
-      "chapter": 10,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:374 2:375 3:376 4:377 5:378 6:379"
-    },
-    {
-      "chapter": 11,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:381 2:382 3:383 4:384 5:385 6:386 7:387 8:388 9:389 10:390 11:391"
-    },
-    {
-      "chapter": 12,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:393 2:394 3:395 4:396 5:397 6:398 7:399 8:400 9:401 10:402 11:403 12:404 13:405 14:406 15:407 16:408 17:409"
-    },
-    {
-      "chapter": 13,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:411 2:412 3:413 4:414 5:415 6:416 7:417 8:418 9:419 10:420 11:421 12:422 13:423 14:424 15:425 16:426 17:427 18:428 19:429 20:430 21:431 22:432 23:433 24:434 25:435 26:436 27:437 28:438 29:439"
-    },
-    {
-      "chapter": 14,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:441 2:442 3:443 4:444"
-    },
-    {
-      "chapter": 15,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:446 2:447 3:448 4:449 5:450 6:451 7:452 8:453 9:454 10:455 11:456 12:457 13:458 14:459 15:460 16:461 17:462 18:463 19:464 20:465 21:466 22:467 23:468 24:469 25:470 26:471 27:472 28:473 29:474 30:475 31:476 32:477 33:478 34:479 35:480 36:481 37:482 38:483 39:484 40:485 41:486 42:487 43:488 44:489"
-    },
-    {
-      "chapter": 16,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:491 2:492 3:493 4:494 5:495"
-    },
-    {
-      "chapter": 17,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:497 2:498 3:499 4:500 5:501 6:502 7:503 8:504 9:505 10:506 11:507 12:508 13:509 14:510 15:511 16:512 17:513 18:514 19:515 20:516 21:517 22:518 23:519 24:520 25:521 26:522 27:523 28:524 29:525 30:526 31:527 32:528 33:529 34:530 35:531 36:532 37:533 38:534 39:535 40:536 41:537 42:538 43:539 44:540 45:541 46:542"
-    },
-    {
-      "chapter": 18,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:544 2:545 3:546 4:547 5:548 6:549 7:550 8:551 9:552 10:553 11:554 12:555 13:556 14:557 15:558 16:559 17:560 18:561 19:562 20:563 21:564 22:565 23:566 24:567 25:568 26:569 27:570 28:571 29:572 30:573 31:574 32:575 33:576 34:577 35:578 36:579 37:580 38:581 39:582 40:583 41:584 42:585 43:586 44:587 45:588 46:589"
-    },
-    {
-      "chapter": 19,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:591 2:592 3:593 4:594 5:595 6:596 7:597 8:598 9:599 10:600 11:601 12:602 13:603 14:604 15:605 16:606 17:607 18:608 19:609 20:610 21:611 22:612 23:613"
-    },
-    {
-      "chapter": 20,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:615 2:616 3:617 4:618 5:619 6:620 7:621 8:622 9:623 10:624 11:625 12:626 13:627 14:628 15:629 16:630 17:631 18:632 19:633 20:634 21:635 22:636 23:637 24:638 25:639 26:640 27:641 28:642"
-    },
-    {
-      "chapter": 21,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:644 2:645 3:646 4:647 5:648 6:649 7:650 8:651 9:652"
-    },
-    {
-      "chapter": 22,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:654 2:655 3:656 4:657 5:658 6:659 7:660 8:661 9:662 10:663 11:664 12:665 13:666 14:667 15:668 16:669 17:670 18:671 19:672 20:673 21:674 22:675 23:676 24:677 25:678 26:679 27:680 28:681 29:682 30:683 31:684 32:685 33:686 34:687 35:688 36:689 37:690 38:691 39:692 40:693 41:694 42:695 43:696 44:697 45:698 46:699 47:700 48:701 49:702 50:703 51:704 52:705 53:706 54:707 55:708 56:709 57:710 58:711 59:712 60:713 61:714 62:715 63:716 64:717 65:718 66:719 67:720 68:721 69:722 70:723"
-    },
-    {
-      "chapter": 23,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:725 2:726 3:727 4:728 5:729 6:730 7:731 8:732 9:733 10:734 11:735"
-    },
-    {
-      "chapter": 24,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:737 2:738 3:739 4:740 5:741 6:742 7:743 8:744 9:745 10:746 11:747 12:748 13:749 14:750 15:751 16:752 17:753 18:754 19:755 20:756 21:757 22:758 23:759 24:760 25:761 26:762 27:763"
-    },
-    {
-      "chapter": 25,
-      "sourceId": "a002300e460ea104",
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "sourceHash": "b36109e0469d8d839e829e242fe0981c9ae483564787f96bcab54310f3356b66",
-      "matches": "1:765 2:766 3:767 4:768 5:769 6:770 7:771 8:772 9:773 10:774 11:775 12:776 13:777 14:778 15:779 16:780 17:781 18:782 19:783 20:784 21:785 22:786 23:787 24:788 25:789 26:790 27:791 28:792 29:793 30:794 31:795 32:796 33:797 34:798 35:799 36:800 37:801 38:802 39:803 40:804 41:805 42:806 43:807 44:808 45:809 46:810 47:811 48:812 49:813 50:814 51:815"
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-5970-77e7-9e2f-266eaf99444b",
-      "chapter": 1,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:51.856Z"
-    },
-    {
-      "id": "01a29df5-5a0a-7594-9dbb-0378d9fcafc7",
-      "chapter": 2,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.010Z"
-    },
-    {
-      "id": "01a29df5-5aaa-73ac-80e5-75c91df85174",
-      "chapter": 3,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.170Z"
-    },
-    {
-      "id": "01a29df5-5b56-7175-ae9d-57388c4851bd",
-      "chapter": 4,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.342Z"
-    },
-    {
-      "id": "01a29df5-5bd8-773d-a3f8-e9070cf52ba5",
-      "chapter": 5,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.472Z"
-    },
-    {
-      "id": "01a29df5-5c6b-71e2-b4eb-172cef0c2ab1",
-      "chapter": 6,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.619Z"
-    },
-    {
-      "id": "01a29df5-5d06-757b-bb21-e31afe176fea",
-      "chapter": 7,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.774Z"
-    },
-    {
-      "id": "01a29df5-5d98-7089-933b-0512a1a3b8eb",
-      "chapter": 8,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:52.920Z"
-    },
-    {
-      "id": "01a29df5-5e1d-76e4-858f-adac8eb74ed8",
-      "chapter": 9,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.053Z"
-    },
-    {
-      "id": "01a29df5-5eaa-74b2-b675-255c69855c8d",
-      "chapter": 11,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.194Z"
-    },
-    {
-      "id": "01a29df5-5f44-76d0-b5a5-a272ac9379f5",
-      "chapter": 12,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.348Z"
-    },
-    {
-      "id": "01a29df5-5ff1-73b6-9012-810e40ecafff",
-      "chapter": 13,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.521Z"
-    },
-    {
-      "id": "01a29df5-609c-7298-a02d-aeb0162847fe",
-      "chapter": 15,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.692Z"
-    },
-    {
-      "id": "01a29df5-610e-71ad-ba6f-b34e56ab86dc",
-      "chapter": 17,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.806Z"
-    },
-    {
-      "id": "01a29df5-61af-74b6-af29-7df95664e261",
-      "chapter": 18,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:53.967Z"
-    },
-    {
-      "id": "01a29df5-623f-74b0-a62e-521018d2ec95",
-      "chapter": 19,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.111Z"
-    },
-    {
-      "id": "01a29df5-62bc-7453-bd0b-b211b040537e",
-      "chapter": 20,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.236Z"
-    },
-    {
-      "id": "01a29df5-6337-74ea-a666-09716c946544",
-      "chapter": 21,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.359Z"
-    },
-    {
-      "id": "01a29df5-63c0-7756-84eb-a50b9bbb4f88",
-      "chapter": 22,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.496Z"
-    },
-    {
-      "id": "01a29df5-645c-7422-acf4-7d39d5207dff",
-      "chapter": 23,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.652Z"
-    },
-    {
-      "id": "01a29df5-64e9-7093-90d3-e4518d8b1330",
-      "chapter": 24,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.793Z"
-    },
-    {
-      "id": "01a29df5-6570-74f1-bb78-5f6730d9ba78",
-      "chapter": 25,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:54.928Z"
-    },
-    {
-      "id": "01a29e50-a7be-77ec-8ca8-4e6a44a2a839",
-      "chapter": 1,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:35.678Z"
-    },
-    {
-      "id": "01a29e50-a8e5-7306-b20f-1a298df19446",
-      "chapter": 2,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:35.973Z"
-    },
-    {
-      "id": "01a29e50-aa05-73d4-91f0-7150eb7dfc1a",
-      "chapter": 3,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:36.261Z"
-    },
-    {
-      "id": "01a29e50-ab2b-77b5-9b7b-e0c7d02cd2d3",
-      "chapter": 4,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:36.555Z"
-    },
-    {
-      "id": "01a29e50-ac42-76f6-8ac0-7d3d55bf981f",
-      "chapter": 5,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:36.834Z"
-    },
-    {
-      "id": "01a29e50-adbb-71e8-b4d4-ed81545ea1f7",
-      "chapter": 6,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:37.211Z"
-    },
-    {
-      "id": "01a29e50-af7c-71eb-abdb-ff09c7319cb2",
-      "chapter": 7,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:37.660Z"
-    },
-    {
-      "id": "01a29e50-b0b5-7614-9b8d-b1ca816a1816",
-      "chapter": 8,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:37.973Z"
-    },
-    {
-      "id": "01a29e50-b209-74fa-9cec-aeab5834cbe0",
-      "chapter": 9,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:38.313Z"
-    },
-    {
-      "id": "01a29e50-b3d4-7087-a2b7-d7cf44f7808a",
-      "chapter": 10,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:38.772Z"
-    },
-    {
-      "id": "01a29e50-b569-710a-9745-b4c643ddb229",
-      "chapter": 11,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:39.177Z"
-    },
-    {
-      "id": "01a29e50-b677-71df-9bce-c7f9afa00e9c",
-      "chapter": 12,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:39.447Z"
-    },
-    {
-      "id": "01a29e50-b78a-70f3-a596-ea42b0e86374",
-      "chapter": 13,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:39.722Z"
-    },
-    {
-      "id": "01a29e50-b8a7-70f4-981b-7c1845a54331",
-      "chapter": 14,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:40.007Z"
-    },
-    {
-      "id": "01a29e50-b979-7499-8bba-0f8c487423ba",
-      "chapter": 15,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:40.217Z"
-    },
-    {
-      "id": "01a29e50-ba9c-72c7-b4c3-0b6d91b5e61e",
-      "chapter": 16,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:40.508Z"
-    },
-    {
-      "id": "01a29e50-bb9a-701e-b14d-861de1ca4d8e",
-      "chapter": 17,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:40.762Z"
-    },
-    {
-      "id": "01a29e50-bcb7-76a8-a294-477baa917f34",
-      "chapter": 18,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:41.047Z"
-    },
-    {
-      "id": "01a29e50-be1b-71f2-b81d-aa711878553e",
-      "chapter": 19,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:41.403Z"
-    },
-    {
-      "id": "01a29e50-bf64-7336-a728-5672a32f5cdf",
-      "chapter": 20,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:41.732Z"
-    },
-    {
-      "id": "01a29e50-c089-7024-9187-90c53947414a",
-      "chapter": 21,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:42.025Z"
-    },
-    {
-      "id": "01a29e50-c1e3-77fd-a265-9197d46b2420",
-      "chapter": 22,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:42.371Z"
-    },
-    {
-      "id": "01a29e50-c3e9-7272-8c46-263c386d52db",
-      "chapter": 23,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:42.889Z"
-    },
-    {
-      "id": "01a29e50-c58b-7461-90bc-79cae4c5c82b",
-      "chapter": 24,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:43.307Z"
-    },
-    {
-      "id": "01a29e50-c702-76e5-b430-85705873d0da",
-      "chapter": 25,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:43.682Z"
-    },
-    {
-      "id": "01a29e54-7ba5-74b8-9078-f850d5fcc03a",
-      "chapter": 2,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:46.533Z"
-    },
-    {
-      "id": "01a29e54-7cb3-7453-ae89-b51e0671de12",
-      "chapter": 4,
-      "sourceId": "a002300e460ea104",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:46.803Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "08f7cc86a9bbbc997c57804b75c7722c1305e6dac4c9397835b0df6f1216f3f9",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «خطوة خطوة»."
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 2,
-      "chapterHash": "e78766e201e557a67c8438a3c0b8fbdd3a713d72d164fdcb9adc71a9364aafe9",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 3,
-      "chapterHash": "e6580b17588fd2caf04df6a1357b7e3a133d91912d28a3961912e266330afee7",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 4,
-      "chapterHash": "63edcecd7a6934bca2ef4e5138c94d85bc0d670c7cc2841f6c42b9269976f35d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 5,
-      "chapterHash": "8878429fd50395740f98b04e365ca809e887766753be4a4baaa90f3a596e6fb6",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 6,
-      "chapterHash": "917ed3e9921a4209b4431b20e2c2401e8b612df1539dbb122a865f0602089606",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 7,
-      "chapterHash": "53852bb18c8710dca4736c6715bce98779e64c1d91aafc7e81515957d187e304",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ضربة ضربة»."
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 8,
-      "chapterHash": "cc84cdd15974b5fe7e06ce003c2d68b8711a50ab7d0fc11c9ac3c58040963d6a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 9,
-      "chapterHash": "7c956235ce009e9a393e1aefe7df2dfc8b882259336c4fca6c3e1b1c3651f95e",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 10,
-      "chapterHash": "2f593026f59cc4a500484d09940f40d4a289815a6bf73e6d41249dad9acf84dd",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 11,
-      "chapterHash": "c1524226c8b96ad5cda10e7ed9bd214c4fd2c3389b92372fc64391171518ca03",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 12,
-      "chapterHash": "aa2207a6caf3ab58339b1ef4532cdb334ab949e70c9c40becc1478abde494469",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 13,
-      "chapterHash": "1cd013076c2cb17a7d6a874c5749e18f96ed25d9b49bfda259444f4f649da960",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 14,
-      "chapterHash": "6c9e1788d9df4b03fc0e988e32cec30ded6b40784022d770ab8ae990de0b1eff",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 15,
-      "chapterHash": "4ed9d070212b03a16d9cae8ce52a7164ca503bfb02c809ce6526203951cfd230",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 16,
-      "chapterHash": "2f2f711ff2e30edd6453e253347436f5199bdc477f640e7959b0edd4fdb81ad8",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «خبز خبز»."
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 17,
-      "chapterHash": "32aeb9d1debcf2a199d84c9efc3a04d55464f480b8ccf7e9bd4041a2ab7aec68",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 18,
-      "chapterHash": "c4333c0f40724f0989e25a3a68a504e99aff0efead40538a4f9c882543b54d0c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 19,
-      "chapterHash": "00ada6e9e05ec6d043bb5efb869844407e8a88271a1961924f4cc9d33ec126e6",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 20,
-      "chapterHash": "f7821a520655a5ff40c766d895d827d970251311200b187faacc38bd3186e53c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 21,
-      "chapterHash": "50dc9ae999473bc0e365449692e4d1cd47e95f1dc6f07b965ced1922e42fd8a1",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 22,
-      "chapterHash": "4a76d5151a1b344bcefcddd0a9d05de16156ec6b9e6418b26b7fa3abe9125167",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 23,
-      "chapterHash": "fb00e83e254b676818f333aff9a9dc6f50008e5a27bd290f6d8548c42eac4b0c",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 24,
-      "chapterHash": "a11610f8f741e5978a10617fe351e6d225c2fb5695d341c3f6ddf4686602fad7",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 25,
-      "chapterHash": "08ba87f8fea478e1ffaaea810a3cc7a74e005fc71d33fc81fa840eeb9abee33f",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T15:00:15.000Z",
   "position": 212,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 53,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الحزن",
       "note": null,
-      "bodyHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 43,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-9f20-77f6-a413-65aa8bf1f95c",
@@ -55,92 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-9f20-77f6-a413-65aa8bf1f95c",
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "sourceHash": "f2195692d9508c65a977050b6ef4b0449a1a5355732cbc48a47c37cd41dfbb0a",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-e153-76e0-ab5a-141f3612da36",
-      "chapter": 1,
-      "sourceId": "01a2939f-9f20-77f6-a413-65aa8bf1f95c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:21.107Z"
-    },
-    {
-      "id": "01a29e4e-fbec-71f1-8686-3144d68c25ca",
-      "chapter": 1,
-      "sourceId": "01a2939f-9f20-77f6-a413-65aa8bf1f95c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:46.156Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "17b0833f9dd58b75bd8bee4b0873724bedc34259610836bf7ea9350a96f9b0c1",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

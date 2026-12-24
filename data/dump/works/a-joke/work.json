@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:35:32.000Z",
   "position": 84,
   "batch": "B12",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 44,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "مزحة",
       "note": null,
-      "bodyHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 44,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-b165-745d-9883-d1f26f180210",
@@ -55,100 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-b165-745d-9883-d1f26f180210",
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "sourceHash": "c537718e4a2b906b04a76aff96d61fa1b5aa7872f99d11481d3466b70bbec6e2",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24+25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27+28+29:34+35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "27+28+29:34+35": "arabic 27 joined by hand to source 34"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-547e-77c9-8cb3-05cea34fa0cf",
-      "chapter": 1,
-      "sourceId": "01a2939f-b165-745d-9883-d1f26f180210",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:45.054Z"
-    },
-    {
-      "id": "01a29e4c-d76d-76b1-bb3e-fb72eb4d959d",
-      "chapter": 1,
-      "sourceId": "01a2939f-b165-745d-9883-d1f26f180210",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:25.741Z"
-    },
-    {
-      "id": "01a29e56-11b3-77b3-bad8-f56195f5bae2",
-      "chapter": 1,
-      "sourceId": "01a2939f-b165-745d-9883-d1f26f180210",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:30.483Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "467137bc4d36e1642671cb0c246b7d492ddf1a4b41d5411c0e17f848c254b796",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -67,7 +67,6 @@ export function contextsFor(
     .all()
     .filter((g) => g.work === null || g.work === slug);
   const quotes = db.select().from(s.bibleQuotes).where(eq(s.bibleQuotes.work, slug)).all();
-  const images = db.select().from(s.images).where(eq(s.images.work, slug)).all();
   const allowRows = db
     .select()
     .from(s.allowlist)
@@ -87,7 +86,6 @@ export function contextsFor(
     sourceTexts,
     glossary,
     bibleQuotes: quotes.filter((q) => q.chapter === chapter.number),
-    images,
     linkStatus: opts.links,
     allow: (check, value) =>
       allowRows.some(

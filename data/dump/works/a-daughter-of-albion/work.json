@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 187,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 31,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,24 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "ابنة ألبيون",
       "note": null,
-      "bodyHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 47,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e59-5dfb-726e-b737-010cb88d1e89",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-9072-76c0-9ddd-a5a8c2a14946",
@@ -62,92 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-9072-76c0-9ddd-a5a8c2a14946",
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "sourceHash": "68c451ef623887e1f48c7e7966dc17a42520c398ca9f37f4ee58690918eab60d",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26 23:27 24:28 25:29 26:30 27:31 28:32 29:33 30:34 31:35 32:36 33:37 34:38 35:39 36:40 37:41 38:42 39:43 40:44 41:45 42:46 43:47",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e53-eb67-7553-ab61-e6280d5e6a06",
-      "chapter": 1,
-      "sourceId": "01a2939f-9072-76c0-9ddd-a5a8c2a14946",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:09.607Z"
-    },
-    {
-      "id": "01a29e59-8fe3-773e-8e42-bd1deb394d8d",
-      "chapter": 1,
-      "sourceId": "01a2939f-9072-76c0-9ddd-a5a8c2a14946",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:19.395Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «إيه» (2×).\nwarn: Word that may be colloquial «زي» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «هي هي».\nwarn: Doubled word «هي هي»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "ad1d758ab81d0f2be6f70fc134699a54db560c54f9863eb5ae9872438efba132",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

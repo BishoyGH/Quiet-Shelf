@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:34:54.000Z",
   "position": 156,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 114,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "س. م. إدي الابن",
@@ -32,17 +35,19 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رماد",
       "note": null,
-      "bodyHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 97,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "7420a6f401e9442d",
@@ -54,92 +59,8 @@
       "textHash": "b0340b02c73ac3f4ab9fe25b3bdcec9e570afbff4a02c5ae0124214db1763b78"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "7420a6f401e9442d",
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "sourceHash": "b0340b02c73ac3f4ab9fe25b3bdcec9e570afbff4a02c5ae0124214db1763b78",
-      "matches": "1: 2:6+7+8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34+35:40 36:41 37:42 38:43 39:44 40:45 41:46 42:47 43:48 44:49 45:50 46:51 47:52 48:53 49:54 50:55 51:56 52:57 53:58 54:59 55:60 56:61 57:62 58:63 59:64 60:65 61:66 62:67 63:68 64:69 65:70 66:71 67:72 68:73 69:74 70:75 71:76 72:77 73:78 74:79 75:80 76:81 77:82 78:83 79:84 80:85 81:86 82:87 83:88 84:89 85:90 86:91 87:92 88:93 89:94 90:95 91:96 92:97",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-66d2-749a-9d38-4c6bca87aea3",
-      "chapter": 1,
-      "sourceId": "7420a6f401e9442d",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:49.746Z"
-    },
-    {
-      "id": "01a29e4d-236e-73d1-8c3f-444a4e686c4b",
-      "chapter": 1,
-      "sourceId": "7420a6f401e9442d",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:45.198Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «بتعرف» (1×).\nwarn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 14 paragraphs, or a » is missing in it: «قبل نحو أربعة أشهر وجدتُ نفسي بلا عمل. وأعلن فان أليستر عن \nwarn: A quotation opens again over 24 paragraphs, or a » is missing in it: «التفت الأستاذ فان أليستر إلينا وعليه سيماء الرضا المطلق. كا\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «وقف العالم ساكنًا لحظة طويلة رهيبة، ثم جننتُ، جننتُ جنونًا \nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «بعد أن خرج مالكولم عصر اليوم، أرسل الأستاذ في طلبي إلى الور"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b8de4ea791e3e4d4c556bb10cc425ec0da334a9584e28b699729b5c4db10abe1",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

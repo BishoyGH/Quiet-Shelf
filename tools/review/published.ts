@@ -19,17 +19,36 @@ function chaptersByWork(db: Db): Map<string, number[]> {
   return works;
 }
 
+// The chapters of each work that still have to be translated: an outline, and no text.
+export function missingChapters(db: Db): Map<string, number[]> {
+  const written = chaptersByWork(db);
+  const missing = new Map<string, number[]>();
+  for (const o of db.select().from(s.chapterOutlines).orderBy(s.chapterOutlines.number).all())
+    if (!written.get(o.work)?.includes(o.number)) missing.set(o.work, [...(missing.get(o.work) ?? []), o.number]);
+  return missing;
+}
+
 export function publishedWorks(db: Db): Set<string> {
+  const missing = missingChapters(db);
   const approved = ([work, chapters]: [string, number[]]) =>
-    chapters.every((n) => stateOf(recordsFor(db, work, n)) === 'approved');
+    !missing.has(work) && chapters.every((n) => stateOf(recordsFor(db, work, n)) === 'approved');
   return new Set([...chaptersByWork(db)].filter(approved).map(([work]) => work));
 }
 
-// Of the works that were published, those that no longer are, except where a failed verification or audit took them
-// down on purpose: it is then the latest one of each chapter that lost its approval.
+// Of the works that were published, those that no longer are, except where they were taken down on purpose: `qs clear`
+// removed all the text and its reason is recorded, or a failed verification or audit is the latest one of each chapter
+// that lost its approval.
 export function lostWorks(before: string[], db: Db): string[] {
   const published = publishedWorks(db);
   const chapters = chaptersByWork(db);
+  const cleared = new Set(
+    db
+      .select()
+      .from(s.works)
+      .all()
+      .filter((w) => w.clearedReason && !chapters.has(w.slug))
+      .map((w) => w.slug),
+  );
   const reopened = (work: string) => {
     const lost = (chapters.get(work) ?? [])
       .map((n) => recordsFor(db, work, n))
@@ -60,7 +79,7 @@ export function lostWorks(before: string[], db: Db): string[] {
     };
     return lost.length > 0 && lost.every(onPurpose);
   };
-  return before.filter((work) => !published.has(work) && !reopened(work)).sort();
+  return before.filter((work) => !published.has(work) && !cleared.has(work) && !reopened(work)).sort();
 }
 
 // Reads the dump, not the database of the project, which another program may be using.

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:42:23.000Z",
   "position": 49,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 121,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,19 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "حقائق تتعلق بالمرحوم آرثر جيرمين وأسرته",
       "note": "تحمل القصة ألفاظ عصرها وتصوّراته العنصرية عن أفريقيا وأهلها، وقد أُبقي عليها كما وردت في الأصل.",
-      "bodyHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 49,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "5bd079b38ba928f4",
@@ -50,85 +55,8 @@
       "textHash": "d38feb0695e52959c60baafb1c5368dccc662000a1b0eaf815deb8450817a08a"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "5bd079b38ba928f4",
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "sourceHash": "d38feb0695e52959c60baafb1c5368dccc662000a1b0eaf815deb8450817a08a",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-185b-7397-8529-15efba9053c6",
-      "chapter": 1,
-      "sourceId": "5bd079b38ba928f4",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:10:47.899Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «حفيد حفيد».\nwarn: Doubled word «حفيد حفيد»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "567e3da76665b8dbfa3d55791727d0acbc1415cfead6fc6125be35915efc234d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

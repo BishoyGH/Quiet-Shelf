@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T20:47:58.000Z",
   "position": 20,
   "batch": "B05",
-  "evidence": "no report",
+  "evidence": null,
+  "priority": 166,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -32,24 +35,84 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "عبر بوابات المفتاح الفضي",
       "note": "في القصة أوصاف عنصرية، منها وصف خادم أسود وتعليقات على أجناس وأعراق مختلفة، وهي من تعصّب المؤلفَين لا من رأي الموقع. نُقلت بمعناها كما هي.",
-      "bodyHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "draftSession": null
+      "sourceFrom": 46,
+      "sourceTo": 209,
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 51,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 56,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 68,
+          "text": "## ٢"
+        },
+        {
+          "after": 75,
+          "text": "## ٣"
+        },
+        {
+          "after": 90,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 100,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 107,
+          "text": "## ٤"
+        },
+        {
+          "after": 120,
+          "text": "## ٥"
+        },
+        {
+          "after": 133,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 139,
+          "text": "## ٦"
+        },
+        {
+          "after": 149,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 156,
+          "text": "## ٧"
+        },
+        {
+          "after": 171,
+          "text": "## ٨"
+        },
+        {
+          "after": 196,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 204,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-41c4-762c-a4e5-7612e91a297a",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "e4da9acef9e44a48",
@@ -61,99 +124,8 @@
       "textHash": "8fedf914fcadbb82bd4572988b17a8a294ac405c19c1dcd7ad084dc2386b7faa"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "e4da9acef9e44a48",
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "sourceHash": "8fedf914fcadbb82bd4572988b17a8a294ac405c19c1dcd7ad084dc2386b7faa",
-      "matches": "1: 2: 3:46 4:47 5:48 6:49 7:50 8:51 9: 10:52 11:53 12:54 13:55 14:56 15: 16:57 17:58 18:59 19:60 20+21:61 22:62 23:63 24:64 25:65 26:66+67 27:68 28:69 :70 29:71 30:72 31:73 32:74 33:75 34:76 :77 35:78 36:79 37:80+81 38:82 39:83 40:84 41:85 42:86 43:87 44:88+89 45:90 46: 47:91 48+49:92+93 50:94 51:95+96 52:97 53:98 54:99 55:100 56: 57:101 58:102 59:103 60:104 61:105 62:106 63:107 64:108 :109 65:110 66+67:111+112 68:113 69:114 70:115 71:116 72:117 73:118 74:119 75:120 76:121 :122 77:123 78:124 79:125 80:126 81:127 82:128 83:129 84:130 85:131 86:132 87:133 88+89+90:134 91:135 92:136 93:137 94:138 95:139 96:140 :141 97:142 98:143 99:144 100:145 101:146 102:147 103:148 104:149 105: 106:150 107:151+152 108:153 109:154 110:155 111:156 112:157 :158 113:159 114:160 115:161 116:162 117:163 118:164 119:165 120:166 121:167 122:168 123:169 124:170 125:171 126:172 :173 127:174 128:175 129:176 130:177 131:178 132:179 133:180 134:181 135:182 136:183 137:184 138:185 139:186 140:187 141:188 142:189 143:190 144:191 145:192 146:193 147:194 148:195 149:196 150: 151:197 152:198 153:199 154:200 155:201 156:202 157:203 158:204 159:205 160:206 161:207+208 162:209",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a heading.",
-        "9:": "Not text: a break between scenes.",
-        "15:": "Not text: a break between scenes.",
-        ":70": "Not text: a link of the web page.",
-        ":77": "Not text: a link of the web page.",
-        "46:": "Not text: a break between scenes.",
-        "56:": "Not text: a break between scenes.",
-        ":109": "Not text: a link of the web page.",
-        ":122": "Not text: a link of the web page.",
-        ":141": "Not text: a link of the web page.",
-        "105:": "Not text: a break between scenes.",
-        ":158": "Not text: a link of the web page.",
-        ":173": "Not text: a link of the web page.",
-        "150:": "Not text: a break between scenes."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-e2c2-70d7-8dee-02359369f4f6",
-      "chapter": 1,
-      "sourceId": "e4da9acef9e44a48",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:50.786Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «زي» (1×).\nwarn: Word that may be colloquial «دي» (27×).\nwarn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «لا، لم أستطع أن أفهم شيئًا من الرق. وهنا السيد فيليبس يستسل\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «راندولف كارتر»، بدا أنه يقول، «لقد أرسلك الأقدمون، تجلياتي \nwarn: A quotation opens again over 7 paragraphs, or a » is missing in it: «أيها السادة»، تابع، «لن أطلب منكم أن تصدقوا هذه الأمور حتى \nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «بطريقة غير مباشرة»، تابع، «حصل كارتر على نسخة جيدة من الرق \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «حمقى! ماذا يثبت هذا؟ إن كان هذا حقًّا المفتاح الذي كان لابن"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a09925e0dc06d25f84d47b5a2887ef796463f2dd2a70df5a3c2a58a3df115673",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

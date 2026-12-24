@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:08:42.000Z",
   "position": 141,
   "batch": "B06",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 108,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "إرمنغارد الحلوة",
       "note": "محاكاة ساخرة هزلية للمسرحيات الميلودرامية الشعبية، كتبها لافكرافت للتسلية نحو عام 1920، وقد نُشرت بعد وفاته. تدور نكاتها حول حظر الخمر في أمريكا (التعديل الثامن عشر) وأمور عصرها، وفيها مزحة عابرة عن اسم يهودي. نُقلت بروح الدعابة نفسها.",
-      "bodyHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 70,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "d90487625c33f281",
@@ -46,92 +51,8 @@
       "textHash": "4d33d253e2b9cf27b1ad9ef3bf548772924901646fae081e8dd35fed5772d8c8"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "d90487625c33f281",
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "sourceHash": "4d33d253e2b9cf27b1ad9ef3bf548772924901646fae081e8dd35fed5772d8c8",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54 49:55 50:56 51:57 52:58 53:59 54:60 55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-fd5a-7276-bc63-cd1ea1c4baa3",
-      "chapter": 1,
-      "sourceId": "d90487625c33f281",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:46.522Z"
-    },
-    {
-      "id": "01a29e54-2ca9-7045-ab8c-2e5028ce10f7",
-      "chapter": 1,
-      "sourceId": "d90487625c33f281",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:26.313Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «جاك، يا ملاكي، أخيرًا، أعني، هذا غير متوقع إطلاقًا وغير مسب"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e83af4a248282a0fe61cc91cc4c4bde577d8d9ae5729ca6990b4a80aa191d0b2",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

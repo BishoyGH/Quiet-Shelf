@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T15:52:23.000Z",
   "position": 4,
   "batch": "B06",
-  "evidence": "no report",
+  "evidence": null,
+  "priority": 149,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -24,17 +27,48 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الرعب في ريد هوك",
       "note": "في القصة أوصاف عنصرية للمهاجرين وأحياء المدينة وسكانها (الأكراد والسوريين والزنوج والآسيويين وغيرهم)، تعبّر عن تعصّب المؤلف لا عن رأي الموقع. نُقلت بمعناها كما هي.",
-      "bodyHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "draftSession": null
+      "sourceFrom": 4,
+      "sourceTo": 61,
+      "marks": [
+        {
+          "after": 6,
+          "text": "## ١"
+        },
+        {
+          "after": 11,
+          "text": "## ٢"
+        },
+        {
+          "after": 17,
+          "text": "## ٣"
+        },
+        {
+          "after": 22,
+          "text": "## ٤"
+        },
+        {
+          "after": 31,
+          "text": "## ٥"
+        },
+        {
+          "after": 39,
+          "text": "## ٦"
+        },
+        {
+          "after": 51,
+          "text": "## ٧"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "826bd655a2e74f3e",
@@ -46,85 +80,8 @@
       "textHash": "f60148c204f5e5be466ca73a1570a65e561454bcedde7a3f85ac675e3f110d19"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "826bd655a2e74f3e",
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "sourceHash": "f60148c204f5e5be466ca73a1570a65e561454bcedde7a3f85ac675e3f110d19",
-      "matches": "1: 2:4+5+6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26 23:27 24:28 25:29 26:30 27:31 28:32 29:33 30:34 31:35 32:36 33:37 34:38 35:39 36:40 37:41 38:42 39:43 40:44 41:45 42:46 43:47 44:48 45:49 46:50 47:51 48:52 49:53 50:54 51:55 52:56 53:57 54:58 55:59 56:60 57:61",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-7ca1-71d6-a0d7-1a8c39242f9b",
-      "chapter": 1,
-      "sourceId": "826bd655a2e74f3e",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:19.105Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×).\nwarn: Word that may be colloquial «حاجة» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "4fd93cfec97e879b73ff45786c30bc79e9a595847f6266f6dd696a5886594400",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

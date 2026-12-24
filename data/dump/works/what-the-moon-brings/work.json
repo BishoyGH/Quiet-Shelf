@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:34:50.000Z",
   "position": 109,
   "batch": "B05",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 83,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,17 +31,19 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "ما يجلبه القمر",
       "note": null,
-      "bodyHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "draftSession": null
+      "sourceFrom": 18,
+      "sourceTo": 26,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "96b8d4813ff1b06b",
@@ -50,85 +55,8 @@
       "textHash": "81b4e4fec27867c2cc78026425cbf5893e44373550e6720d5184d703b2b839f5"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "96b8d4813ff1b06b",
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "sourceHash": "81b4e4fec27867c2cc78026425cbf5893e44373550e6720d5184d703b2b839f5",
-      "matches": "1: 2:18 3:19 4:20 5:21 6:22 7:23 8:24 9:25 10:26",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e51-3329-727c-b451-5d7aef3fb3de",
-      "chapter": 1,
-      "sourceId": "96b8d4813ff1b06b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:14:11.369Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "33f54c528a9fe3c49b050a3c07bfb1e748263d8ec5e5b6868d4afc440c562226",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

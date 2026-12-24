@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T15:00:15.000Z",
   "position": 206,
   "batch": "B09",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 75,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "مارك توين",
@@ -24,17 +27,32 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "حكاية كلبة",
       "note": null,
-      "bodyHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "draftSession": null
+      "sourceFrom": 305,
+      "sourceTo": 340,
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 307,
+          "text": "## ٢"
+        },
+        {
+          "after": 311,
+          "text": "## ٣"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "969c67b556e97a17",
@@ -46,93 +64,8 @@
       "textHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "969c67b556e97a17",
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
-      "matches": "1: 2: 3:305 4:306 5:307 6:308 7:309 8:310 9:311 10:312 11:313 12:314 13:315 14:316 15:317 16:318 17:319 18:320 19:321 20:322 21:323 22:324 23:325 24:326 25:327 26:328 27:329 28:330 29:331 30:332 31:333 32:334 33:335 34:336 35:337 36:338 37:339 38:340",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a heading."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-531f-7412-b093-ef88b5803852",
-      "chapter": 1,
-      "sourceId": "969c67b556e97a17",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:44.703Z"
-    },
-    {
-      "id": "01a29e4c-d4f0-701d-878e-1f48883176a3",
-      "chapter": 1,
-      "sourceId": "969c67b556e97a17",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:25.104Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «وتجادلوا وتجادلوا»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a61723c02fa1ae222e998a07f573031e8c9c1585ab8b936f3cdecd1aa1b8f8f0",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

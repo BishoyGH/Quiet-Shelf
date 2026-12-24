@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T21:20:07.000Z",
   "position": 101,
   "batch": "B16",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 144,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "إيفان تورغينيف",
@@ -28,24 +31,24 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "مرج بيجين",
       "note": null,
-      "bodyHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "draftSession": null
+      "sourceFrom": 12,
+      "sourceTo": 185,
+      "marks": [],
+      "skips": [
+        {
+          "paragraph": 127,
+          "reason": "The author's footnote on a dialect word of the boys' speech; the Arabic has plain words that need no note."
+        }
+      ]
     }
   ],
-  "edits": [
-    {
-      "id": "01a29d3a-0742-72af-9faa-6b617a558d89",
-      "chapter": 1,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-cb94-702e-a65a-e113d09428c3",
@@ -66,109 +69,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-cb94-702e-a65a-e113d09428c3",
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "sourceHash": "831f754346c498e026147e54b62f54e84bb70820be44b2ab5ec6ea3b66d6d95d",
-      "matches": "1: 2:12 3:13 4:14 5:15 6+7:16 8:17 9:18 10:19 11+12:20 13:21 14:22 15:23 16:24 17:25 18+19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33+34+35 27:36 28:37 29:38 30:39 31:40 32:41+42+43 33:44 34:45 35:46 36:47 37:48 38:49 39:50 40:51 41:52 42:53 43:54 44:55 45:56 46:57 47:58 48:59 49:60 50:61 51:62 52:63 53:64 54:65 55:66+67+68 56:69 57:70 58:71 59:72 60:73 61:74 62:75 63:76 64:77 65:78 66:79 67:80 68:81 69:82 70:83 71:84 72:85 73:86 74:87 75:88 76:89 77:90 78:91+92 79:93 80:94 81:95 82:96 83:97 84:98 85:99 86:100 87+88+89:101 90:102 91:103 92:104+105+106+107 93:108+109 94:110 95:111 96:112 97:113 98:114 99:115 100:116 101:117 102:118 103:119 104:120 105:121 106:122 107:123 108:124 109:125 110:126+128 :127 111:129 112:130 113:131 114:132 115:133 116:134 117:135 118:136 119:137 120:138 121:139 122:140 123:141 124:142 125:143 126:144 127:145 128:146 129:147 130:148 131:149 132:150 133:151 134:152 135:153 136:154 137:155 138:156 139:157 140:158 141:159 142:160 143:161 144:162 145:163 146:164 147:165 148:166 149:167 150:168 151:169 152:170 153:171 154:172 155:173 156:174 157:175 158:176 159:177 160:178 161:179 162:180 163:181 164:182 165:183 166:184 167:185",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "93:108+109": "source 109 joined by hand to arabic 93",
-        "110:126+128": "source 128 joined by hand to arabic 110",
-        ":127": "The author's footnote on a dialect word of the boys' speech; the Arabic has plain words that need no note."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4d-536a-7671-8adc-4271ce3da64a",
-      "chapter": 1,
-      "sourceId": "01a2939f-cb94-702e-a65a-e113d09428c3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:57.482Z"
-    },
-    {
-      "id": "01a29e56-16c5-7329-b115-97d9bf32c046",
-      "chapter": 1,
-      "sourceId": "01a2939f-cb94-702e-a65a-e113d09428c3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:31.781Z"
-    },
-    {
-      "id": "01a29e56-1733-7464-9a07-53487a902647",
-      "chapter": 1,
-      "sourceId": "01a2939f-cb94-702e-a65a-e113d09428c3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:31.891Z"
-    },
-    {
-      "id": "01a29e56-179d-75de-8f92-620534a97e19",
-      "chapter": 1,
-      "sourceId": "01a2939f-cb94-702e-a65a-e113d09428c3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:31.997Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «وانتظر وانتظر».\nwarn: Doubled word «طويلة طويلة».\nwarn: Doubled word «بعيد بعيد».\nwarn: Doubled word «صغيرة صغيرة».\nwarn: Doubled word «ويغمز ويغمز».\nwarn: Doubled word «وتبكي وتبكي»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d98a4c3431a8a3a551b73cacfb257ab1a6f5a3ddaed3426d25312c5e1998572d",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

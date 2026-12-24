@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T11:43:13.000Z",
   "position": 80,
   "batch": "B12",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 29,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الجاني",
       "note": null,
-      "bodyHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 65,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-ad6e-72fb-8f5d-e9c853b21f37",
@@ -55,92 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-ad6e-72fb-8f5d-e9c853b21f37",
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "sourceHash": "3deef30f6c4960163d78979a4116aeafac8503cb3b206c6b9fae36b94a591337",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54 48:55 49:56 50:57 51:58 52:59 53:60 54:61 55:62 56:63 57:64 58:65",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-554f-7002-ab97-634ac9672b1b",
-      "chapter": 1,
-      "sourceId": "01a2939f-ad6e-72fb-8f5d-e9c853b21f37",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:45.263Z"
-    },
-    {
-      "id": "01a29e4c-d8b6-76e6-a67c-8866fe276dfe",
-      "chapter": 1,
-      "sourceId": "01a2939f-ad6e-72fb-8f5d-e9c853b21f37",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:09:26.070Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe1a12885e4119e7f292cc1db17b703e5471fd758d0281cb855088b426a9fe30",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

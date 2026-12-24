@@ -2,21 +2,23 @@
 import { parseArgs } from 'node:util';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { allApproved } from '../review/published';
+import { allApproved, missingChapters } from '../review/published';
 import { checkProblems, recordsFor, STATES, type State, stateOf } from '../review/state';
 import { dbOption, requireWork, withDb } from './shared';
 
 type Work = typeof s.works.$inferSelect;
 type ChapterStatus = { number: number; title: string; words: number; state: State; problems: string[] };
-type WorkStatus = { work: Work; chapters: ChapterStatus[] };
+type WorkStatus = { work: Work; chapters: ChapterStatus[]; missing: number };
 
 const NO_BATCH = 'none';
 const inReadingOrder = (a: { position: number }, b: { position: number }) => a.position - b.position;
 
-function statusOf(db: Db, works: Work[]): WorkStatus[] {
+export function statusOf(db: Db, works: Work[]): WorkStatus[] {
+  const missing = missingChapters(db);
   const chapters = db.select().from(s.chapters).all().sort(inReadingOrder);
   return [...works].sort(inReadingOrder).map((work) => ({
     work,
+    missing: missing.get(work.slug)?.length ?? 0,
     chapters: chapters
       .filter((c) => c.work === work.slug)
       .map((c) => {
@@ -27,7 +29,8 @@ function statusOf(db: Db, works: Work[]): WorkStatus[] {
   }));
 }
 
-export const approvedWorks = (all: WorkStatus[]) => all.filter((w) => allApproved(w.chapters.map((c) => c.state)));
+export const approvedWorks = (all: WorkStatus[]) =>
+  all.filter((w) => !w.missing && allApproved(w.chapters.map((c) => c.state)));
 
 export function pick<T>(from: T[], count: number, random = Math.random): T[] {
   const left = [...from];
@@ -37,7 +40,7 @@ export function pick<T>(from: T[], count: number, random = Math.random): T[] {
 }
 
 // Columns padded to the same width. Arabic would upset the alignment, so it only goes into the last one.
-function table(head: string[], rows: (string | number)[][]): string {
+export function table(head: string[], rows: (string | number)[][]): string {
   const cells = [head, ...rows.map((r) => r.map((c) => (typeof c === 'number' ? c.toLocaleString('en-US') : c)))];
   const widths = head.map((_, i) => Math.max(...cells.map((r) => r[i].length)));
   const right = head.map((_, i) => typeof rows[0]?.[i] === 'number');
@@ -52,11 +55,16 @@ function table(head: string[], rows: (string | number)[][]): string {
 }
 
 const sum = (xs: number[]) => xs.reduce((n, x) => n + x, 0);
-const counts = (chapters: ChapterStatus[]) => [
-  chapters.length,
-  sum(chapters.map((c) => c.words)),
-  ...STATES.map((state) => chapters.filter((c) => c.state === state).length),
-];
+// Chapters still to translate, then those with a text.
+const counts = (works: WorkStatus[]) => {
+  const chapters = works.flatMap((w) => w.chapters);
+  return [
+    sum(works.map((w) => w.missing)),
+    chapters.length,
+    sum(chapters.map((c) => c.words)),
+    ...STATES.map((state) => chapters.filter((c) => c.state === state).length),
+  ];
+};
 
 export function status(argv: string[]): string {
   const { values, positionals } = parseArgs({ args: argv, allowPositionals: true, options: dbOption });
@@ -65,17 +73,18 @@ export function status(argv: string[]): string {
   return withDb(values.db, (db) => {
     const works = db.select().from(s.works).all();
     if (which && !/^B\d\d$/.test(which) && which !== NO_BATCH) {
-      const [{ work, chapters }] = statusOf(db, [requireWork(db, which)]);
+      const [{ work, chapters, missing }] = statusOf(db, [requireWork(db, which)]);
       const rows = chapters.map((c) => [`${c.number}`, c.words, c.state, c.problems.join(', ') || '-', c.title]);
       return [
         `${work.slug}: batch ${work.batch ?? NO_BATCH}, earlier evidence: ${work.evidence ?? '-'}.`,
-        rows.length ? table(['chapter', 'words', 'state', 'checks', 'title'], rows) : 'It has no chapters.',
+        rows.length ? table(['chapter', 'words', 'state', 'checks', 'title'], rows) : 'It has no text.',
+        ...(missing ? [`Still to translate: ${missing} chapters (qs chapter outline ${work.slug} <n>).`] : []),
       ].join('\n');
     }
     const chosen = which ? works.filter((w) => (w.batch ?? NO_BATCH) === which) : works;
     if (!chosen.length) throw new Error(which ? `No work in batch ${which}.` : 'There are no works.');
     const all = statusOf(db, chosen);
-    const total = counts(all.flatMap((w) => w.chapters));
+    const total = counts(all);
     if (which) {
       const sources = db.select().from(s.sources).all();
       const languages = (slug: string) => {
@@ -83,11 +92,11 @@ export function status(argv: string[]): string {
         return [of('original') ?? '?', of('relay')].filter(Boolean).join(' via ');
       };
       return table(
-        ['work', 'chapters', 'words', ...STATES, 'language', 'earlier evidence'],
+        ['work', 'to translate', 'chapters', 'words', ...STATES, 'language', 'earlier evidence'],
         [
-          ...all.map(({ work, chapters }) => [
+          ...all.map(({ work, ...rest }) => [
             work.slug,
-            ...counts(chapters),
+            ...counts([{ work, ...rest }]),
             languages(work.slug),
             work.evidence ?? '-',
           ]),
@@ -97,11 +106,11 @@ export function status(argv: string[]): string {
     }
     const batches = [...new Set(all.map((w) => w.work.batch ?? NO_BATCH))].sort();
     return table(
-      ['batch', 'works', 'published', 'chapters', 'words', ...STATES],
+      ['batch', 'works', 'published', 'to translate', 'chapters', 'words', ...STATES],
       [
         ...batches.map((b) => {
           const own = all.filter((w) => (w.work.batch ?? NO_BATCH) === b);
-          return [b, own.length, approvedWorks(own).length, ...counts(own.flatMap((w) => w.chapters))];
+          return [b, own.length, approvedWorks(own).length, ...counts(own)];
         }),
         ['total', all.length, approvedWorks(all).length, ...total],
       ],

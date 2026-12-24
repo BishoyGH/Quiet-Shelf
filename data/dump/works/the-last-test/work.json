@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:08:05.000Z",
   "position": 150,
   "batch": "B07",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 172,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أدولف دي كاسترو",
@@ -28,29 +31,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الاختبار الأخير",
       "note": "القصة منسوبة إلى أدولف دي كاسترو، وقد نقّحها لافكرافت تنقيحًا واسعًا. فيها تجارب وحشية على الحيوان والإنسان ومشاهد موت بالحمّى، وإشارات إلى عرقيات الريف المكسيكي والتبت تعبّر عن زمن الكاتب.",
-      "bodyHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 257,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e4b-f76e-72b7-a8c5-9a3b5c44010c",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e51-abc4-70ef-812d-16e059a1608e",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "76c78c01a3e6efe8",
@@ -62,118 +55,8 @@
       "textHash": "56dc192096466b9a07121227b4b73142807b324c86e3e859c7fcb3eabfe2ec2b"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "sourceHash": "56dc192096466b9a07121227b4b73142807b324c86e3e859c7fcb3eabfe2ec2b",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7+8:14+15+16 9:17 10:18 11:19 12:20 13:21 :22 14:23 15:24 16:25 17:26 18:27 19:28 20:29 21:30 22:31 23:32 24:33 25:34 26:35 27:36 28:37 29:38 30:39 31:40 32:41 33:42 34:43 35:44 36:45 37:46 38:47 39:48 40:49 41:50 42:51 43:52 44:53 45:54 46:55 47:56 48:57 49:58 50:59 51:60 52:61 53:62 54:63+64 55:65 56:66 57:67 58:68 59:69 60:70 61:71 62:72 63:73 64:74 :75 65:76 66:77 67:78 68:79 69:80 70:81 71:82 72:83 73:84 74:85 75:86 76:87 77:88 78:89 79:90 80:91 81:92 82:93 83:94 84:95 85:96 86:97 87:98+99+100 88:101 89:102 90:103 91:104 92:105 93:106+107 94:108 95:109 96:110 97:111 98:112 99:113 100:114 101:115 102:116 103:117 104:118 105:119 106:120 107:121 108:122 109:123 110:124 111:125 112:126 113:127 114:128+129 115:130 116:131 117:132 118:133 119:134 120:135 121:136 122:137 123:138 124:139 125:140 126:141 127:142 128:143 129:144 130:145+146 131:147 132:148 133:149 134:150 135:151 136:152 137:153 138:154 139:155 140:156 141:157+158 142:159 :160 143:161 144:162 145:163 146:164 147:165 148:166 149:167 150:168 151:169 152:170 153:171 154:172 155:173 156:174 157:175 158:176 159:177 160:178 161:179 162:180 163:181 164:182 165:183 166:184 167:185 168:186 169:187 170:188 171:189 172:190 173:191 174:192 175:193 176:194 177:195 178:196 179:197 180:198 181:199 182:200 183:201 184:202 185:203 186:204 187:205 188:206 189:207 190:208+209 191:210 192:211 193:212 194:213 195:214 196:215 197:216 198:217 199:218 200:219 201:220 202:221 203:222 204:223 205:224 206:225 207:226 208:227 209:228 210:229 211:230 212:231 213:232 214:233 215:234 216:235 217:236 218:237 219:238 220:239 221:240 222:241 223:242 224:243 225:244 226:245 227:246 228:247 229:248 230:249 231:250 232:251 233:252 234:253+254 235:255 236:256 237:257",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "7+8:14+15+16": "source 14 joined by hand to arabic 7",
-        ":22": "Not text: a page or note number.",
-        ":75": "Not text: a page or note number.",
-        "114:128+129": "source 129 joined by hand to arabic 114",
-        ":160": "Not text: a page or note number."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-3582-7442-87a4-8088ea1e3d83",
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:42.658Z"
-    },
-    {
-      "id": "01a29e50-1058-7669-816a-1c7a6bf131fb",
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:56.920Z"
-    },
-    {
-      "id": "01a29e54-5966-70ee-9264-5c12997c0ac5",
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:37.766Z"
-    },
-    {
-      "id": "01a29e56-39a9-7164-b29b-0e5d1d8eb1f2",
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.713Z"
-    },
-    {
-      "id": "01a29e56-3a17-742f-8a64-e42328720b32",
-      "chapter": 1,
-      "sourceId": "76c78c01a3e6efe8",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.823Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (1×).\nwarn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «آمال» (1×).\nwarn: Word that may be colloquial «يعني» (3×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «حين حين».\nwarn: Doubled word «فقد فقد».\nwarn: A quotation opens again over 14 paragraphs, or a » is missing in it: «كان ينبغي أن تعلم يا جيمي، إن كان ما زال لديك الحكم الذي جع\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا جيمس، لم أقل لك ما يجب أن يُفعل في كل شيء. امحُ هذه الإد\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يا حبيبتي، أظنه كفّر عن ذنبه. لا بد أنه أشعل الحريق، كما تع"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "527f487dea7ed4b677ea9e734721363b0f364d06f4d7358557c14568c5110ed8",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

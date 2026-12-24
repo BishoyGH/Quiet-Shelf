@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T10:36:13.000Z",
   "position": 18,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 135,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,29 +31,50 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "المعبد",
       "note": "راوي هذه القصة ضابط ألماني متعصّب لقوميته، يشتم أعداءه وبحّارته بألفاظ مهينة. هذه الألفاظ من صنع المؤلف ليرسم بها شخصيةً مغرورة تنهار، وقد نُقلت كما هي.",
-      "bodyHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "draftSession": null
-    }
-  ],
-  "edits": [
-    {
-      "id": "01a29e0b-4b72-77a9-93b0-7d45f8c43cf3",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "رسم افتتاحي من مجلة «ويرد تيلز» تحت عنوان القصة: سبّاحون شبه عراة يندفعون في الماء متجهين إلى مبنى بأعمدة في أسفل الصورة.",
-      "caption": "الرسم الافتتاحي للقصة في «ويرد تيلز»، سبتمبر 1925.",
-      "source": null
+      "sourceFrom": 5,
+      "sourceTo": 49,
+      "marks": [
+        {
+          "after": 10,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 13,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 19,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 24,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 30,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 42,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 46,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -64,100 +88,8 @@
       "textHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "2f35b1dd5bbf9549",
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "sourceHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5",
-      "matches": "1: 2: 3:5 4:6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32 31:33 32:34 33:35 34:36 35:37 36:38 37:39 38:40 39:41 40:42 41:43 42:44 43:45 44:46 45:47 46:48 47:49",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a picture."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-53d7-7238-8233-f4f08eaf8613",
-      "chapter": 1,
-      "sourceId": "2f35b1dd5bbf9549",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:50.423Z"
-    },
-    {
-      "id": "01a29e0c-48d1-758c-a254-1eba1e2a7137",
-      "chapter": 1,
-      "sourceId": "2f35b1dd5bbf9549",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:54.929Z"
-    },
-    {
-      "id": "01a29e50-9948-760e-a0ca-b01dee160c94",
-      "chapter": 1,
-      "sourceId": "2f35b1dd5bbf9549",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:31.976Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "7de112eebc9f7526574b1179fbb133534fe4a89876271be8bef80114c99858e2",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

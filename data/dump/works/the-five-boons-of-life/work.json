@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T15:00:15.000Z",
   "position": 208,
   "batch": "B09",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 68,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "مارك توين",
@@ -24,17 +27,40 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "نِعَم الحياة الخمس",
       "note": null,
-      "bodyHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "draftSession": null
+      "sourceFrom": 1021,
+      "sourceTo": 1047,
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 1025,
+          "text": "## ٢"
+        },
+        {
+          "after": 1030,
+          "text": "## ٣"
+        },
+        {
+          "after": 1036,
+          "text": "## ٤"
+        },
+        {
+          "after": 1042,
+          "text": "## ٥"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "91dbc0be93e242f3",
@@ -46,93 +72,8 @@
       "textHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "91dbc0be93e242f3",
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
-      "matches": "1: 2: 3:1021 4:1022 5:1023 6:1024 7:1025 8:1026 9:1027 10:1028 11:1029 12:1030 13:1031 14:1032 15:1033 16:1034 17:1035 18:1036 19:1037 20:1038 21:1039 22:1040 23:1041 24:1042 25:1043 26:1044 27:1045 28:1046 29:1047",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a heading."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-f97f-7297-b37f-ee1efe883c38",
-      "chapter": 1,
-      "sourceId": "91dbc0be93e242f3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:27.295Z"
-    },
-    {
-      "id": "01a29e4f-6714-7272-a19b-103a3a92bb1d",
-      "chapter": 1,
-      "sourceId": "91dbc0be93e242f3",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:13.588Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «كثيرة كثيرة».\nwarn: Doubled word «وأشتري وأشتري»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6747392a9467c53f23d27fd895f618198e3e32fe75d01f2b64c72358c613773e",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:36:21.000Z",
   "position": 106,
   "batch": "B14",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 77,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "ليف تولستوي",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "مقهى سورات",
       "note": null,
-      "bodyHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "draftSession": null
+      "sourceFrom": 5,
+      "sourceTo": 67,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-c40a-71e9-a80c-96803c477c9c",
@@ -55,100 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-c40a-71e9-a80c-96803c477c9c",
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "sourceHash": "698e7a326208cfdd130961c6eee5f8699d312883c20a7fca58685814ede4316c",
-      "matches": "1: 2:5 3:6+7 4:8 5:9 6:10 7+8:11+12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24+25 21:26 22:27 23:28 24:29 25:30 26:31 27:32 28:33+34+35 29:36 30:37 31:38 32:39+40 33:41 34:42 35:43 36:44 37+38:45 39:46 40:47 41:48 42:49 43:50 44:51+52 45:53 46:54 47:55 48:56 49:57 50:58 51:59 52:60 53:61 54:62 55:63 56:64 57:65 58:66 59:67",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "37+38:45": "arabic 38 joined by hand to source 45"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-ed41-7491-8472-79d70162b0b3",
-      "chapter": 1,
-      "sourceId": "01a2939f-c40a-71e9-a80c-96803c477c9c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:24.161Z"
-    },
-    {
-      "id": "01a29e4f-24b7-7317-9fb0-e4335714b3cc",
-      "chapter": 1,
-      "sourceId": "01a2939f-c40a-71e9-a80c-96803c477c9c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:56.599Z"
-    },
-    {
-      "id": "01a29e56-2f62-72af-a206-bfc1552b7a0f",
-      "chapter": 1,
-      "sourceId": "01a2939f-c40a-71e9-a80c-96803c477c9c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:38.082Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 58 matched Arabic paragraphs against 63 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: وتابع الصيني، تلميذ كونفوشيوس، قائلًا: «وكذلك في أمور الإيما"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "bf3d564cd9f5f794cbd8f7b77b08b1f4b1a5738a2b874877cde3860c4d151512",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

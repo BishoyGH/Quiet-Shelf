@@ -36,8 +36,8 @@ test('status by batch, work and chapter', () => {
       .find((l) => l.startsWith(start))
       ?.split(/\s{2,}/);
   // The checks were not run: a draft of three words.
-  expect(line([], 'B01')).toEqual(['B01', '1', '0', '1', '3', '1', '0', '0', '0']);
-  expect(line(['B01'], 'the-cats')?.slice(0, 4)).toEqual(['the-cats-of-ulthar', '1', '3', '1']);
+  expect(line([], 'B01')).toEqual(['B01', '1', '0', '0', '1', '3', '1', '0', '0', '0']);
+  expect(line(['B01'], 'the-cats')?.slice(0, 4)).toEqual(['the-cats-of-ulthar', '0', '1', '3']);
   expect(line(['the-cats-of-ulthar'], '1 ')?.slice(1, 3)).toEqual(['3', 'draft']);
   expect(qs(['status', 'B02']).err).toContain('No work in batch');
   expect(qs(['status', 'no-such-work']).code).toBe(1);

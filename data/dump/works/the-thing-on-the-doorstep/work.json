@@ -11,7 +11,10 @@
   "addedAt": "2026-12-09T10:36:13.000Z",
   "position": 25,
   "batch": "B02",
-  "evidence": "structural",
+  "evidence": null,
+  "priority": 159,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -28,29 +31,78 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الشيء على عتبة الباب",
       "note": null,
-      "bodyHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "draftSession": null
-    }
-  ],
-  "edits": [
-    {
-      "id": "01a29e0b-40bb-734f-8e78-49ad7822266d",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "رسم أبيض وأسود منقّط: رجل بوجه مكتئب وشعر كثيف كالأفاعي في مقدمة الصورة، وخلفه جسد ممدود الذراع، وصف طويل من أعمدة مدببة تنحدر نحو درج، وكائنات مظلمة تتجمع عند أسفله.",
-      "caption": "«حفرة الشوغوث! نزولًا ست آلاف درجة… رجس الرجاسات.»",
-      "source": null
+      "sourceFrom": 3,
+      "sourceTo": 122,
+      "marks": [
+        {
+          "after": 3,
+          "text": "## ١"
+        },
+        {
+          "after": 13,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 18,
+          "text": "## ٢"
+        },
+        {
+          "after": 24,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 30,
+          "text": "## ٣"
+        },
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 41,
+          "text": "## ٤"
+        },
+        {
+          "after": 52,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 63,
+          "text": "## ٥"
+        },
+        {
+          "after": 74,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 82,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 93,
+          "text": "## ٦"
+        },
+        {
+          "after": 101,
+          "text": "## ٧"
+        },
+        {
+          "after": 108,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 122,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -64,110 +116,8 @@
       "textHash": "6ba009197f34c8313eb3c7fb8b9a24b2661326fa5d601458cd72a4d876f5bcbf"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "104fdc8ae0deae45",
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "sourceHash": "6ba009197f34c8313eb3c7fb8b9a24b2661326fa5d601458cd72a4d876f5bcbf",
-      "matches": "1: 2:3 :4 3: 4:5 5:6 6:7 7:8 8:9 9:10 10:11 11:12 12:13 13:14 14:15 15:16 16:17 17:18 18:19 19:20 20:21 21:22 22:23 23:24 24:25 25:26 26:27 27:28 28:29 29:30 30:31 31:32 32:33 33:34 34:35 35:36 36:37 37:38 38:39 39:40 40:41 41:42 42:43 43:44 44:45 45:46 46:47 47:48 48:49 49:50 50:51 51:52 52:53 53:54 54:55 55:56 56:57 57:58 58:59 59:60 60:61 61:62 62:63 63:64 64:65 65:66 66:67 67:68 68:69 69:70 70:71 71:72 72:73 73:74 74:75 75:76 76:77 77:78 78:79 79:80 80:81 81:82 82:83 83:84 84:85 85:86 86:87 87:88 88:89 89:90 90:91 91:92 92:93 93:94 94:95 95:96 96:97 97:98 98:99 99:100 100:101 101:102 102:103 103:104 104:105 105:106 106:107 107:108 108:109 109:110 110:111 111:112 112:113 113:114+115+116+117+118+119 114:120 115:121 116:122 117: 118:",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":4": "Not text: a note by the transcriber.",
-        "3:": "Not text: a heading.",
-        "117:": "Not text: a break between scenes.",
-        "118:": "Not text: \"The End\"."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-5540-71eb-b3dd-53f1586c786c",
-      "chapter": 1,
-      "sourceId": "104fdc8ae0deae45",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:50.784Z"
-    },
-    {
-      "id": "01a29e0c-399c-7373-931f-c2312c7bc5d7",
-      "chapter": 1,
-      "sourceId": "104fdc8ae0deae45",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:51.036Z"
-    },
-    {
-      "id": "01a29e50-9d21-745a-9b31-e925766b3c87",
-      "chapter": 1,
-      "sourceId": "104fdc8ae0deae45",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:32.961Z"
-    },
-    {
-      "id": "01a29e54-75b7-7707-a43a-e7a83b523885",
-      "chapter": 1,
-      "sourceId": "104fdc8ae0deae45",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:45.015Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «غلوب غلوب».\nwarn: Doubled word «غلوب غلوب».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «دان، دان، ألا تذكره؟ العينان الجامحتان واللحية الأشعث التي \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «آمل أن تنسى نوبتي هناك يا أبتون»، كان يقول. «أنت تعرف حال أ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «رحلت أسينات يا دان. كان لنا حديث طويل ليلة أمس بينما الخدم \nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سدّدت لأولئك الخدم اللعينين هذا الصباح حين عادوا. كانوا بغي\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «سأخبرك بالمزيد فيما بعد، فأنا بحاجة إلى راحة طويلة الآن. سأ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «دماغي! دماغي! يا الله يا دان! إنه يشدّ، من وراء، يطرق، يخدش\nwarn: A quotation opens again inside its paragraph, or a » is missing in it: «دان، اذهب إلى المصحّ واقتله. أبِده. لم يعد إدوارد ديربي. لق"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "04f1b116a070e464e78af5f9c5dbddaf5a00ab28c92dfdf9c60e11a580ae5045",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

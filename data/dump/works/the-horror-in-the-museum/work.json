@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:34:54.000Z",
   "position": 154,
   "batch": "B07",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 161,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هيزل هيلد",
@@ -28,29 +31,28 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "رعب في المتحف",
       "note": "القصة منسوبة إلى هيزل هيلد، وقد كتبها لافكرافت في معظمها. فيها وصف لتعذيب حيوان وقتله.",
-      "bodyHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 143,
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 70,
+          "text": "## ٢"
+        }
+      ],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29d3a-0c2e-77dd-a3e7-754e1b90f79e",
-      "chapter": 1,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    },
-    {
-      "id": "01a29e59-5c74-7126-a17b-0113d6b7b060",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "79a66d74b427bd5c",
@@ -62,94 +64,8 @@
       "textHash": "c1dc2693a59a5fab56c74ed575adf076eb83fdabe6620aaf4f73306b65146b3f"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "79a66d74b427bd5c",
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "sourceHash": "c1dc2693a59a5fab56c74ed575adf076eb83fdabe6620aaf4f73306b65146b3f",
-      "matches": "1: 2: 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54 49:55 50:56 51:57 52:58 53:59 54:60 55:61 56:62 57:63 58:64 59:65 60:66 61:67 62:68 63:69 64:70 65:71 :72 66:73 67:74 68:75 69:76 70:77 71:78 72:79 73:80 74:81 75:82 76:83 77:84 78:85 79:86 80:87 81:88 82:89 83:90 84:91 85:92 86:93 87:94 88:95 89:96 90:97 91:98 92:99 93:100 94:101 95:102 96:103 97:104 98:105 99:106 100:107 101:108 102:109 103:110 104:111 105:112 106:113 107:114 108:115 109:116 110:117 111:118 112:119 113:120 114:121 115:122 116:123 117:124 118:125 119:126 120:127 121:128 122:129 123:130 124:131 125:132 126:133 127:134 128:135 129:136 130:137 131:138 132:139 133:140 134:141 135:142 136:143",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "2:": "Not text: a heading.",
-        ":72": "Not text: a link of the web page."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-824d-7722-8308-d3f7e67ea958",
-      "chapter": 1,
-      "sourceId": "79a66d74b427bd5c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:20.557Z"
-    },
-    {
-      "id": "01a29e59-ccdd-723d-a36f-c976482a84e2",
-      "chapter": 1,
-      "sourceId": "79a66d74b427bd5c",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:23:35.005Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×).\nwarn: Word that may be colloquial «يعني» (2×).\nwarn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: صاح: «أتذكر ما حدّثتك به عن تلك المدينة الخربة في الهند الصي\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «الأمر كله آتٍ من ذلك الطقس الطويل في الشذرة الثامنة من بناك\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أيها الأحمق! يا نسل نوث-يديك ونتن كثون! يا ابن الكلاب التي \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أوه، نعم يا سيد جونز — الثامن والعشرين من الشهر الماضي. أذك"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "c7ad21c788f80b8394f6983fa6443efcf3a50324cb2b5546248f84355b3948ad",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -48,7 +48,9 @@ function seeded() {
 test('migrating an empty database works, and again changes nothing', () => {
   const db = seeded();
   migrateDb(db);
-  expect(db.select().from(s.works).all()).toEqual([{ ...work, batch: null, evidence: null }]);
+  expect(db.select().from(s.works).all()).toEqual([
+    { ...work, batch: null, evidence: null, priority: null, translatingSince: null, clearedReason: null },
+  ]);
   db.insert(s.findings).values(finding).run();
 });
 

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:53:50.000Z",
   "position": 129,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 94,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "سونيا ه. غرين",
@@ -24,24 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الرابعة فجرًا",
       "note": "نُشرت القصة بعد أكثر من ربع قرن من كتابتها (1949)، وتُنسب في المصدر إلى سونيا ه. غرين وحدها. ويُذكر أن لافكرافت، زوجها يومئذ، كان قارئها الأول في حلقتهم الأدبية، لكن النص لا يحمل اسمه.",
-      "bodyHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 15,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-8552-77fe-b1e2-8da350d8dc84",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "e4519166fdd17f10",
@@ -53,99 +51,8 @@
       "textHash": "f35b04efc2ca99d250a06b0ad59f1c8651d0c89dc030f49381cbcec6080d9620"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "e4519166fdd17f10",
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "sourceHash": "f35b04efc2ca99d250a06b0ad59f1c8651d0c89dc030f49381cbcec6080d9620",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-a637-77b8-981e-bd7f8da8ff2e",
-      "chapter": 1,
-      "sourceId": "e4519166fdd17f10",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:05.975Z"
-    },
-    {
-      "id": "01a29e4e-1adc-7555-b525-6cb19d100cc0",
-      "chapter": 1,
-      "sourceId": "e4519166fdd17f10",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:10:48.540Z"
-    },
-    {
-      "id": "01a29e54-1c87-7666-9814-01ecb90c2bc1",
-      "chapter": 1,
-      "sourceId": "e4519166fdd17f10",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:22.183Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "e0c652c9484ccf530897be4be7db18b65f1f543a65c5a478f96fd9313eccf875",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

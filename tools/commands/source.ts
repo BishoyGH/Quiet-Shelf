@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq, isNull, or } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { alignmentEdits, alignments, chapters, glossary, sources } from '../../src/db/schema';
+import { alignmentEdits, alignments, chapterOutlines, chapters, glossary, sources } from '../../src/db/schema';
 import { nameSigns } from '../checks/terms';
 import { hashText } from '../db/hash';
 import { AUTO_REASON, align, furniture, gaps, isFurniture, isGap, isJudged } from '../source/align';
@@ -207,7 +207,17 @@ export function alignCommand(argv: string[]): string {
     if (!row.textHash || hashText(raw) !== row.textHash)
       throw new Error('The stored source text does not match its recorded hash. Run `qs source fetch` again.');
     const all = toParagraphs(raw);
-    const [from, to] = paragraphRange(values, all.length);
+    // A new text of a chapter whose old one was removed: its place in the original is in the outline.
+    const outline =
+      role === 'original' && values.from === undefined && values.to === undefined
+        ? db
+            .select()
+            .from(chapterOutlines)
+            .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
+            .get()
+        : undefined;
+    const range = outline ? { from: `${outline.sourceFrom}`, to: `${outline.sourceTo}` } : values;
+    const [from, to] = paragraphRange(range, all.length);
     const arabic = toParagraphs(chapter.body);
     const terms = db
       .select()

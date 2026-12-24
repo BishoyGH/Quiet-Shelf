@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T20:46:14.000Z",
   "position": 88,
   "batch": "B07",
-  "evidence": "no report",
+  "evidence": null,
+  "priority": 150,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "هنري س. وايتهيد",
@@ -32,17 +35,108 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الفخّ",
       "note": "في القصة وصفٌ للعبدين الأسودين بعبارة «الزنوج»، على لسان الراوي وبمفردات عصره (1932)، وهو يعامل العبودية معاملة الأمر الواقع. نُقل بمعناه كما هو.",
-      "bodyHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "draftSession": null
+      "sourceFrom": 3,
+      "sourceTo": 126,
+      "marks": [
+        {
+          "after": 8,
+          "text": "---"
+        },
+        {
+          "after": 21,
+          "text": "---"
+        },
+        {
+          "after": 27,
+          "text": "---"
+        },
+        {
+          "after": 33,
+          "text": "---"
+        },
+        {
+          "after": 38,
+          "text": "---"
+        },
+        {
+          "after": 42,
+          "text": "---"
+        },
+        {
+          "after": 46,
+          "text": "---"
+        },
+        {
+          "after": 53,
+          "text": "---"
+        },
+        {
+          "after": 57,
+          "text": "---"
+        },
+        {
+          "after": 63,
+          "text": "---"
+        },
+        {
+          "after": 67,
+          "text": "---"
+        },
+        {
+          "after": 71,
+          "text": "---"
+        },
+        {
+          "after": 75,
+          "text": "---"
+        },
+        {
+          "after": 80,
+          "text": "---"
+        },
+        {
+          "after": 84,
+          "text": "---"
+        },
+        {
+          "after": 89,
+          "text": "---"
+        },
+        {
+          "after": 93,
+          "text": "---"
+        },
+        {
+          "after": 99,
+          "text": "---"
+        },
+        {
+          "after": 108,
+          "text": "---"
+        },
+        {
+          "after": 113,
+          "text": "---"
+        },
+        {
+          "after": 118,
+          "text": "---"
+        },
+        {
+          "after": 122,
+          "text": "---"
+        }
+      ],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "3129f48ac49df3d9",
@@ -54,100 +148,8 @@
       "textHash": "fca7556f13a6be9d4d1b0fdd967f6b9f93a909a94e55bf0e2b7ed991e040da88"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "3129f48ac49df3d9",
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "sourceHash": "fca7556f13a6be9d4d1b0fdd967f6b9f93a909a94e55bf0e2b7ed991e040da88",
-      "matches": "1: 2:3 :4 3+4:5+6 5:7 6:8 7:9 8:10 9:11 10:12 11:13 12:14 13:15 14:16 15:17 16:18 17:19 18:20 19:21 20:22 21:23 22:24 23:25 24:26 25:27 26:28 27:29 28:30 29:31 30:32 31:33 32:34 33:35 34:36 35:37 36:38 37:39 38:40 39:41 40:42 41:43 42:44 43:45 44:46 45:47 46:48 47:49 48:50 49:51 50:52 51:53 52:54 53:55 54:56 55:57 56:58 57:59 58:60 59:61 60:62 61:63 62:64 63:65 64:66 65:67 66:68 67:69 68:70 69:71 70:72 71:73 72:74 73:75 74:76 75:77 76:78 77:79 78:80 79:81 80:82 81+82:83+84 83:85 84:86 85:87 86:88 87:89 88:90 89:91 90:92 91:93 92:94 93:95 94:96 95:97 96:98 97:99 98:100 99:101 100:102 101:103 102:104 103:105 104:106 105:107 106:108 107:109 108:110 109:111 110:112 111:113 112:114 113:115 114:116 115:117 116:118 117:119 118:120 119:121 120:122 121:123 122:124 123:125 124:126",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":4": "Not text: a note by the transcriber."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-572c-70d2-9479-7b8a8bdd4c21",
-      "chapter": 1,
-      "sourceId": "3129f48ac49df3d9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:51.276Z"
-    },
-    {
-      "id": "01a29e50-a377-7159-badf-89367325e199",
-      "chapter": 1,
-      "sourceId": "3129f48ac49df3d9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:34.583Z"
-    },
-    {
-      "id": "01a29e54-78fb-72b3-85a5-a46810f66fd8",
-      "chapter": 1,
-      "sourceId": "3129f48ac49df3d9",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:45.851Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «أي أي»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "21888b9a8babcdd3ebe081ab5b881ac7d9cdbae61893d42d206b1ba71cb47620",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

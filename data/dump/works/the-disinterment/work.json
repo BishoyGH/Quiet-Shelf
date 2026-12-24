@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:01:14.000Z",
   "position": 146,
   "batch": "B08",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 130,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "دوِين و. ريمل",
@@ -28,17 +31,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "نبش القبر",
       "note": null,
-      "bodyHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "draftSession": null
+      "sourceFrom": 17,
+      "sourceTo": 56,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "64e27af74271146b",
@@ -50,85 +55,8 @@
       "textHash": "fd7050d893f2433aa6c6127edb5e502f3eef02d8272499688ab79957f682846a"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "64e27af74271146b",
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "sourceHash": "fd7050d893f2433aa6c6127edb5e502f3eef02d8272499688ab79957f682846a",
-      "matches": "1: 2:17+18+19 3:20 4:21 5:22 6:23 7:24 8:25 9:26 10:27 11:28 12:29 13:30 14:31 15:32 16:33 17:34 18:35 19:36 20:37 21:38 22:39 23:40 24:41 25:42 26:43 27:44 28:45 29:46 30:47 31:48 32:49 33:50 34:51 35:52 36:53 37:54 38:55 39:56",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4f-3f24-71fd-bb6a-4c6bf88a8eeb",
-      "chapter": 1,
-      "sourceId": "64e27af74271146b",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:03.364Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «آمال» (1×).\nwarn: Word that may be colloquial «يعني» (1×).\nwarn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "0ba007ae24fca0ad80d4fbd94b2044b4866ed5b9e55dda7a3b26e9f3ba9008de",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

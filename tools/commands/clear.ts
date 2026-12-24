@@ -1,0 +1,109 @@
+// qs clear <slug>... --reason <text>
+import { parseArgs } from 'node:util';
+import { and, eq, inArray } from 'drizzle-orm';
+import type { Db } from '../../src/db/client';
+import * as s from '../../src/db/schema';
+import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
+import { toParagraphs } from '../source/fetch';
+import { assertReadable, dbOption, requireWork, withDb } from './shared';
+
+type Alignment = Pick<typeof s.alignments.$inferSelect, 'arabicParagraphs' | 'sourceParagraphs' | 'reason'>;
+type Chapter = typeof s.chapters.$inferSelect;
+
+const heading = (p: string) => /^#{1,4} /.test(p);
+const footnote = (p: string) => /^\[\^[^\]]+\]:/.test(p);
+const sceneBreak = (p: string) => SCENE_BREAK.test(p.replaceAll('\\', ''));
+
+export function outlineOf(chapter: Chapter, rows: Alignment[]): typeof s.chapterOutlines.$inferInsert {
+  const inSource = rows.flatMap((a) => a.sourceParagraphs);
+  if (!inSource.length)
+    throw new Error(
+      `${chapter.work} chapter ${chapter.number} is not aligned with its original, so its place there would be lost.`,
+    );
+  // The last source paragraph before each Arabic one. A note belongs to the paragraph that refers to it.
+  const partner = new Map(rows.flatMap((a) => a.arabicParagraphs.map((n) => [n, a.sourceParagraphs] as const)));
+  const paragraphs = toParagraphs(chapter.body);
+  const upTo = (n: number) =>
+    Math.max(0, ...paragraphs.slice(0, n).flatMap((_, i) => partner.get(i + 1) ?? [])) || null;
+  const marks = paragraphs.flatMap((text, i) => {
+    if (heading(text) || sceneBreak(text)) return [{ after: upTo(i), text }];
+    if (!footnote(text)) return [];
+    // Notes on lines that follow each other are one paragraph here.
+    return text.split(/ (?=\[\^[^\]]+\]:)/).map((one) => {
+      const name = one.slice(0, one.indexOf(']') + 1);
+      const user = paragraphs.findIndex((p) => !footnote(p) && p.includes(name));
+      return { after: user < 0 ? null : upTo(user + 1), text: one };
+    });
+  });
+  const skips = rows
+    .filter((a) => !a.arabicParagraphs.length && a.reason && a.reason !== AUTO_REASON && !isFurniture(a.reason))
+    .flatMap((a) => a.sourceParagraphs.map((paragraph) => ({ paragraph, reason: a.reason as string })))
+    .sort((a, b) => a.paragraph - b.paragraph);
+  return {
+    work: chapter.work,
+    number: chapter.number,
+    position: chapter.position,
+    title: chapter.title,
+    note: chapter.note,
+    sourceFrom: Math.min(...inSource),
+    sourceTo: Math.max(...inSource),
+    marks,
+    skips,
+  };
+}
+
+function clearWork(db: Db, slug: string, reason: string): number {
+  const chapters = db.select().from(s.chapters).where(eq(s.chapters.work, slug)).all();
+  if (!chapters.length) throw new Error(`${slug} has no text to remove.`);
+  const original = db
+    .select()
+    .from(s.sources)
+    .where(and(eq(s.sources.work, slug), eq(s.sources.role, 'original')))
+    .get();
+  const rows = db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
+  for (const c of chapters) {
+    const own = rows.filter((a) => a.chapter === c.number && a.sourceId === original?.id);
+    if (own.some((a) => a.chapterHash !== c.bodyHash || a.sourceHash !== original?.textHash))
+      throw new Error(`${slug} chapter ${c.number}: align it again first, its alignment is out of date.`);
+    const outline = outlineOf(c, own);
+    db.insert(s.chapterOutlines)
+      .values(outline)
+      .onConflictDoUpdate({ target: [s.chapterOutlines.work, s.chapterOutlines.number], set: outline })
+      .run();
+  }
+  const reviews = db.select({ id: s.reviews.id }).from(s.reviews).where(eq(s.reviews.work, slug));
+  db.delete(s.findings).where(inArray(s.findings.review, reviews)).run();
+  for (const table of [
+    s.reviews,
+    s.ownerApprovals,
+    s.checks,
+    s.alignments,
+    s.alignmentEdits,
+    s.chapterEdits,
+    s.bibleQuotes,
+    s.allowlist, // exceptions for wordings of the removed text
+    s.chapters,
+  ])
+    db.delete(table).where(eq(table.work, slug)).run();
+  db.update(s.works).set({ clearedReason: reason, evidence: null }).where(eq(s.works.slug, slug)).run();
+  return chapters.length;
+}
+
+export function clear(argv: string[]): string {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: { ...dbOption, reason: { type: 'string' } },
+  });
+  if (!positionals.length || values.reason === undefined) throw new Error('Use: qs clear <slug>... --reason <text>');
+  const reason = assertReadable(values.reason, '--reason').trim();
+  return withDb(values.db, (db) =>
+    db.$client
+      .transaction(() => {
+        const slugs = [...new Set(positionals)].map((slug) => requireWork(db, slug).slug);
+        const removed = slugs.reduce((n, slug) => n + clearWork(db, slug, reason), 0);
+        return `Removed the text of ${slugs.length} works (${removed} chapters). Their outlines are kept.`;
+      })
+      .immediate(),
+  );
+}

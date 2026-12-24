@@ -65,6 +65,9 @@ export const works = sqliteTable(
     position: integer('position').notNull().default(0), // catalogue order
     batch: text('batch'), // of the revision, B01 to B27 (P6 in TASKS.md)
     evidence: text('evidence', { enum: EVIDENCE }), // null for a work added after the review commands
+    priority: integer('priority').unique(), // place in the translation queue (`qs queue`); null: not in it
+    translatingSince: text('translating_since'), // set by `qs queue start`, until the text is saved
+    clearedReason: text('cleared_reason'), // why its old text was removed on purpose (`qs clear`)
   },
   (t) => [
     check('works_kind', oneOf(t.kind, WORK_KINDS)),
@@ -137,16 +140,28 @@ export const chapters = sqliteTable(
   ],
 );
 
-export const images = sqliteTable(
-  'images',
+// What stays of a chapter whose text was removed, for its next translation. A chapter with an outline and no row in
+// `chapters` still has to be translated, and its work is not published without it.
+export type Mark = { after: number | null; text: string }; // Markdown that follows this source paragraph
+export type Skip = { paragraph: number; reason: string }; // a source paragraph that is not part of the work
+export const chapterOutlines = sqliteTable(
+  'chapter_outlines',
   {
     work: workRef(),
-    file: text('file').notNull(),
-    alt: text('alt').notNull(),
-    caption: text('caption'),
-    source: text('source'),
+    number: integer('number').notNull(),
+    position: integer('position').notNull(),
+    title: text('title').notNull(),
+    note: text('note'),
+    sourceFrom: integer('source_from').notNull(), // paragraphs of the original, as `qs source show` numbers them
+    sourceTo: integer('source_to').notNull(),
+    marks: text('marks', { mode: 'json' }).$type<Mark[]>().notNull(), // headings, breaks between scenes and footnotes
+    skips: text('skips', { mode: 'json' }).$type<Skip[]>().notNull(),
   },
-  (t) => [primaryKey({ columns: [t.work, t.file] })],
+  (t) => [
+    primaryKey({ columns: [t.work, t.number] }),
+    unique().on(t.work, t.position),
+    check('chapter_outlines_range', sql`${t.sourceFrom} > 0 and ${t.sourceTo} >= ${t.sourceFrom}`),
+  ],
 );
 
 export const glossary = sqliteTable(

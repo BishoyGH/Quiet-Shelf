@@ -11,7 +11,10 @@
   "addedAt": "2026-12-16T16:13:10.000Z",
   "position": 90,
   "batch": "B07",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 168,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "زيليا براون ريد",
@@ -28,29 +31,86 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "لفائف ميدوسا",
       "note": "في القصة ألفاظ وأوصاف عنصرية بحق السود وأصحاب الأصول الأفريقية (منها لفظة «الزنج» على لسان الشخصيات)، وخاتمتها قائمة على فكرة «النسب الملوَّث»، وهي تعبّر عن تعصّب المؤلفين لا عن رأي الموقع. نُقلت بمعناها كما هي.",
-      "bodyHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "draftSession": null
-    }
-  ],
-  "edits": [
-    {
-      "id": "01a29e0b-426e-74e0-b24b-68f0ce04895a",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [
-    {
-      "file": "illus-01.webp",
-      "alt": "رسم توضيحي من نشر القصة في مجلة «ويرد تيلز»، يناير 1939: لفائف شعر سوداء تلتف حول جسد.",
-      "caption": "«رأيتُ تلك اللفائف الوحشية تشتدّ، ورأيتُ فرانك المسكين يُسحق حتى الموت أمام عينيّ.»",
-      "source": null
+      "sourceFrom": 5,
+      "sourceTo": 217,
+      "marks": [
+        {
+          "after": 12,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 31,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 39,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 46,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 57,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 67,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 82,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 102,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 111,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 121,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 133,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 146,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 156,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 168,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 174,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 188,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 202,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
     }
   ],
   "sources": [
@@ -64,101 +124,8 @@
       "textHash": "209dc4906640001c02285b6bc0c9d5fa3dd0c1b8aeb339b1a257f2613effeaab"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "18031746c1b746bd",
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "sourceHash": "209dc4906640001c02285b6bc0c9d5fa3dd0c1b8aeb339b1a257f2613effeaab",
-      "matches": "1: 2:5 3:6 4:7 5:8 6:9 7:10 8:11 9:12 10:13 11:14 12:15 13:16 14:17 15:18 16:19 17:20 18:21 19:22 20:23 21:24 22:25 23:26 24:27 25:28 26:29 27:30 28:31 29:32 30:33 31:34 32:35 33:36 34:37 35:38 36:39 37:40 38:41 39:42 40:43 41:44 42:45 43:46 44:47 45:48 46:49 47:50 48:51 49:52 50:53 51:54 52:55 53:56 54:57 55:58 56:59 57:60 58:61 59:62 60:63 61:64 62:65 63:66 64:67 65:68 66:69 67:70 68:71 69:72 70:73 71:74 72:75 73:76 74:77 75:78 76:79 77:80 78:81 79:82 80:83 81:84 82:85 83:86 84:87 85:88 86:89 87:90 88:91 89:92 90:93 91:94 92:95 93:96 94:97 95:98 96:99 97:100 98:101 99:102 100:103 101:104 102:105 103:106 104:107 105:108 106:109 107:110 108:111 109:112 110:113 111:114 112:115 113:116 114:117 115:118 116:119 117:120 118:121 119:122 120:123 121:124 122:125 123:126 124:127 125:128 126:129 127:130 128:131 129:132 130:133 131:134 132:135 133:136 134:137 135:138 136:139 137:140 138:141 139:142 140:143 141:144 :145 142: 143:146 144:147 145:148 146:149 147:150 148:151 149:152 150:153 151:154 152:155 153:156 154:157 155:158 156:159 157:160 158:161 159:162 160:163 161:164 162:165 163:166 164:167 165:168 166:169 167:170 168:171 169:172 170:173 171:174 172:175 173:176 174:177 175:178 176:179 177:180 178:181 179:182 180:183 181:184 182:185 183:186 184:187 185:188 186:189 187:190 188:191 189:192 190:193 191:194 192:195 193:196 194:197 195:198 196:199 197:200 198:201 199:202 200:203 201:204 202:205 203:206 204:207 205:208 206:209 207:210 208:211 209:212 210:213 211:214 212:215 213:216 214:217",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":145": "Not text: a picture.",
-        "142:": "Not text: a picture."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-ccfd-77ec-a4de-b26119637b60",
-      "chapter": 1,
-      "sourceId": "18031746c1b746bd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:15.901Z"
-    },
-    {
-      "id": "01a29e0c-3b60-73ab-a97a-69b3b81987b9",
-      "chapter": 1,
-      "sourceId": "18031746c1b746bd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:51.488Z"
-    },
-    {
-      "id": "01a29e4e-8912-7228-af55-dba1327832c2",
-      "chapter": 1,
-      "sourceId": "18031746c1b746bd",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:16.754Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (19×).\nwarn: Word that may be colloquial «يعني» (3×).\nwarn: Word that may be colloquial «خد» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «بل عليك أنت أن تعذرني لأنني لم أجب عن طرقك أسرع. أعيش في عز\nwarn: A quotation opens again over 126 paragraphs, or a » is missing in it: «أجل، بُنيت ريفرسايد عام 1816، وولد أبي هنا عام 1828. مات شا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «اركض!» صرخ، «اركض لتنجو بحياتك! أنت لا تعلم ما فعلت! لم أخب\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «تقصد ريفرسايد، مكان الشيخ دي روسي. كانت تجري هناك أشياء غري"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "9f3c73ca6d18dc53d755372d83db5def110ef093e11eac9b1c10ac73f1e8b51a",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

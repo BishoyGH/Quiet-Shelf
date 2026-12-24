@@ -57,6 +57,20 @@
       "when": 1798095438373,
       "tag": "0007_unknown_morg",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1798097187491,
+      "tag": "0008_oval_vertigo",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1798097187782,
+      "tag": "0009_dusty_scrambler",
+      "breakpoints": true
     }
   ]
 }

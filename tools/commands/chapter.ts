@@ -1,8 +1,8 @@
-// qs chapter get|show|put
+// qs chapter get|show|outline|put
 import { parseArgs } from 'node:util';
 import { and, eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
-import { chapterEdits, chapters } from '../../src/db/schema';
+import { chapterEdits, chapterOutlines, chapters } from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { toParagraphs } from '../source/fetch';
 import {
@@ -26,8 +26,12 @@ export function chapter(argv: string[]): string {
   });
   const [action, slug, n] = positionals;
   const number = Number(n);
-  if ((action !== 'get' && action !== 'show' && action !== 'put') || !Number.isInteger(number) || number < 1)
-    throw new Error('Use: qs chapter get|show|put <slug> <number>');
+  if (
+    (action !== 'get' && action !== 'show' && action !== 'outline' && action !== 'put') ||
+    !Number.isInteger(number) ||
+    number < 1
+  )
+    throw new Error('Use: qs chapter get|show|outline|put <slug> <number>');
   if (values.position !== undefined && !/^[1-9]\d*$/.test(values.position))
     throw new Error('--position must be a whole number from 1.');
   const position = values.position === undefined ? undefined : Number(values.position);
@@ -42,6 +46,16 @@ export function chapter(argv: string[]): string {
     const work = requireWork(db, slug);
     const here = and(eq(chapters.work, work.slug), eq(chapters.number, number));
     const old = db.select().from(chapters).where(here).get();
+    // What was kept of the chapter when its old text was removed.
+    const outline = db
+      .select()
+      .from(chapterOutlines)
+      .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
+      .get();
+    if (action === 'outline') {
+      if (!outline) throw new Error(`${work.slug} has no outline of a chapter ${number}.`);
+      return JSON.stringify(outline, null, 2);
+    }
     if (action !== 'put') {
       if (!old) throw new Error(`${work.slug} has no chapter ${number}.`);
       return action === 'get' ? old.body : numbered(toParagraphs(old.body), values);
@@ -58,14 +72,15 @@ export function chapter(argv: string[]): string {
       // The checks look at the title too, but their results are stored by the hash of the body.
       if (changed) clearChecks(db, work.slug, number);
     } else {
-      if (!title) throw new Error('A new chapter needs --title.');
+      const newTitle = title ?? outline?.title;
+      if (!newTitle) throw new Error('A new chapter needs --title.');
       db.insert(chapters)
         .values({
           work: work.slug,
           number,
-          position: position ?? number,
-          title,
-          note,
+          position: position ?? outline?.position ?? number,
+          title: newTitle,
+          note: note === undefined ? outline?.note : note,
           body,
           bodyHash,
           draftSession: session,

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 188,
   "batch": "B11",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 38,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الأسد والشمس",
       "note": null,
-      "bodyHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "draftSession": null
+      "sourceFrom": 7,
+      "sourceTo": 48,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-cda9-7668-85f9-5122cad7d178",
@@ -55,101 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "sourceHash": "040e5ad005c8095a78b96ba17f4d563437135f023e990bc31fce39dee46d2801",
-      "matches": "1: 2:7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15 11:16 12:17 13:18 14:19 15:20 16:21 17:22 18:23 19:24 20:25 21:26 22:27 23:28 24:29+30 25:31 26:32 27:33 28:34 29:35 30:36 31:37+38+39+40+41 32:42 33:43 34:44 35:45 36:46 37:47 38+39:48",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        "24:29+30": "source 30 joined by hand to arabic 24",
-        "38+39:48": "arabic 38 joined by hand to source 48"
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e54-5e25-7749-854f-5a83c39c80e5",
-      "chapter": 1,
-      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:38.981Z"
-    },
-    {
-      "id": "01a29e56-3a8a-75ad-be30-04a50e7270a1",
-      "chapter": 1,
-      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:40.938Z"
-    },
-    {
-      "id": "01a29e56-3b07-77d8-b396-cbb64d6a4a05",
-      "chapter": 1,
-      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:41.063Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "completeness",
-      "version": 2,
-      "result": "warn",
-      "details": "warn: 38 matched Arabic paragraphs against 42 in the source (more than 5% apart): paragraphs were split or merged. Make sure that none was dropped."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "d56834c723941a28f85897457c80a574537f6f5106a948ca6f59104dd7581c52",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T07:01:14.000Z",
   "position": 147,
   "batch": "B08",
-  "evidence": "draft only",
+  "evidence": null,
+  "priority": 125,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "سي. إم. إيدي الابن",
@@ -28,29 +31,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الموتى المحبوبون",
       "note": "قصة مظلمة جدًّا على لسان قاتل متسلسل مهووس بالجثث، وفيها وصف مزعج لانجذابه إليها ولجرائمه، من غير مشاهد تفصيلية. وقد أثارت ضجة عند نشرها في «ويرد تيلز» عام 1924.",
-      "bodyHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 46,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-94aa-7033-9d42-77e17e385145",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    },
-    {
-      "id": "01a29e55-8782-77b1-ac39-5fa5c71bed07",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "e07973ef9e7b3b4a",
@@ -62,99 +55,8 @@
       "textHash": "fc767d5cc27809b3aec65dd8005b475c36bc6374f2476e2c99af1413a6f47af8"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "e07973ef9e7b3b4a",
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "sourceHash": "fc767d5cc27809b3aec65dd8005b475c36bc6374f2476e2c99af1413a6f47af8",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-1869-71ca-8b28-e36148c28294",
-      "chapter": 1,
-      "sourceId": "e07973ef9e7b3b4a",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:58.985Z"
-    },
-    {
-      "id": "01a29e54-5f88-73f1-a0d3-84012159ee44",
-      "chapter": 1,
-      "sourceId": "e07973ef9e7b3b4a",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:39.336Z"
-    },
-    {
-      "id": "01a29e55-b507-72ae-80a1-6fcc5295cf60",
-      "chapter": 1,
-      "sourceId": "e07973ef9e7b3b4a",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:06.759Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "79cf0dbce4aa7fbd156c2f24932c1dfbbf157845a93024a30f0c3fe3265b46e1",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

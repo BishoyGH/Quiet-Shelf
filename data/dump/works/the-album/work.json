@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 168,
   "batch": "B10",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 10,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الألبوم",
       "note": null,
-      "bodyHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 23,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-7dd3-7585-839f-f11f61b4e7f7",
@@ -55,85 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-7dd3-7585-839f-f11f61b4e7f7",
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "sourceHash": "5472c750ad66af791c6848fdb632743e94d525395100eb9ee3d83add232399d9",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e54-2d99-7655-912f-f23ea4e3616b",
-      "chapter": 1,
-      "sourceId": "01a2939f-7dd3-7585-839f-f11f61b4e7f7",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:26.553Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «إيه» (1×).\nwarn: Word that may be colloquial «خد» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «مديدة مديدة».\nwarn: Doubled word «مديدة مديدة»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "b38fbf2a181f63e6886ea32dadf675ecb5f19623f328b85ff6608cde9794fb42",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

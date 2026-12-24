@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:53:50.000Z",
   "position": 131,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 127,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "دوِين و. ريمل",
@@ -32,24 +35,19 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الشجرة على التلّ",
       "note": "في الأصل الإنجليزي ذِكرٌ عابر لقبائل «الهنود» الأمريكيين (النَّزبِرس) بعبارات عصر النص (1934). نُقل بمعناه كما هو.",
-      "bodyHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "draftSession": null
+      "sourceFrom": 10,
+      "sourceTo": 77,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-8b77-7788-8f7a-a22611129bbb",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "be3b1f0afc69349d",
@@ -61,102 +59,8 @@
       "textHash": "bcd742075ae604ac025f2b02bf55cd14fce0faf72746a5953f756c5afd6f2853"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "be3b1f0afc69349d",
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "sourceHash": "bcd742075ae604ac025f2b02bf55cd14fce0faf72746a5953f756c5afd6f2853",
-      "matches": "1: 2:10 :11 3:12 4:13 5:14 6:15 7:16 8:17 9:18 10:19 11:20 12:21 13:22 14:23 15:24 16:25 17:26 18:27 19:28 20:29 :30 21:31 22:32 23:33 24:34 25:35 26:36 27:37 28:38 29:39 30:40 31:41 32:42 33:43 34:44 35:45 36:46 37:47 38:48 39:49 40:50 41:51 42:52 43:53 44:54 45:55 46:56 47:57 48:58 49:59 50:60 51:61 52:62 53:63 54:64 55:65 56:66 :67 57:68 58:69 59:70 60:71 61:72 62:73 63:74 64:75 65:76 66:77",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":11": "Not text: a link of the web page.",
-        ":30": "Not text: a link of the web page.",
-        ":67": "Not text: a link of the web page."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-a65d-70c9-bf85-be30581ee42a",
-      "chapter": 1,
-      "sourceId": "be3b1f0afc69349d",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:35.325Z"
-    },
-    {
-      "id": "01a29e54-7a94-73ae-af8a-cd2b54a73974",
-      "chapter": 1,
-      "sourceId": "be3b1f0afc69349d",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:46.260Z"
-    },
-    {
-      "id": "01a29e55-bf0c-74d8-8d3f-9ecc0091570a",
-      "chapter": 1,
-      "sourceId": "be3b1f0afc69349d",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:19:09.324Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: وتوقف ثيونيس بينما كنت أحدّق مندهشًا. وتكلّم أخيرًا. «الآن ي"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "3da28ecd23921ea2a8d8a52ec5ba8a5630f93ad92304e9b421497c523ef1b6a2",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

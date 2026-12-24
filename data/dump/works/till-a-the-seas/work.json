@@ -11,7 +11,10 @@
   "addedAt": "2026-12-17T06:53:50.000Z",
   "position": 130,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 119,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "روبرت هـ. بارلو",
@@ -32,24 +35,28 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "حتى تجفّ البحار",
       "note": "عنوان القصة من بيت لروبرت بيرنز في «وردتي الحمراء»: «حتى تجفّ البحار كلها يا حبيبتي». والمصدر الإنجليزي منقول من ويكي مصدر دون تحديد طبعته الأصلية.",
-      "bodyHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "draftSession": null
+      "sourceFrom": 8,
+      "sourceTo": 54,
+      "marks": [
+        {
+          "after": 23,
+          "text": "* * *"
+        },
+        {
+          "after": 46,
+          "text": "* * *"
+        }
+      ],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e51-8d8c-74a7-b5be-48ffd22ea4f4",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "00b821d1761491ec",
@@ -61,93 +68,8 @@
       "textHash": "ce068939305e23ea39afb8ebd023621a012908cddebf00d1af3283edd5ab7bf0"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "00b821d1761491ec",
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "sourceHash": "ce068939305e23ea39afb8ebd023621a012908cddebf00d1af3283edd5ab7bf0",
-      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 :30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds.",
-        ":30": "Not text: a link of the web page."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e50-f6bc-705f-ac6e-ff16c38f5a71",
-      "chapter": 1,
-      "sourceId": "00b821d1761491ec",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:13:55.900Z"
-    },
-    {
-      "id": "01a29e54-7dff-73ad-9655-bd93109aa5bc",
-      "chapter": 1,
-      "sourceId": "00b821d1761491ec",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:17:47.135Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "a0c5393f3ec332b7bd9c008b8291a5037b4fef8e6e5b0fa4dcd5337c4282bd26",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

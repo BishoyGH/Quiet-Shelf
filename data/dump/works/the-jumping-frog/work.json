@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 196,
   "batch": "B09",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 73,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "مارك توين",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "الضفدع القافز الشهير في مقاطعة كالافيراس",
       "note": null,
-      "bodyHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "draftSession": null
+      "sourceFrom": 37,
+      "sourceTo": 61,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01ebc427017ecb13",
@@ -46,92 +51,8 @@
       "textHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01ebc427017ecb13",
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
-      "matches": "1: 2:37 3:38 4:39 5:40 6:41 7:42 8:43 9:44 10:45 11:46 12:47 13:48 14:49 15:50 16:51 17:52 18:53 19:54 20:55 21:56 22:57 23:58 24:59 25:60 26:61",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df5-2659-7240-9439-44599531eea1",
-      "chapter": 1,
-      "sourceId": "01ebc427017ecb13",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:38.777Z"
-    },
-    {
-      "id": "01a29e4f-c49f-77bd-ac24-9d19f663c71c",
-      "chapter": 1,
-      "sourceId": "01ebc427017ecb13",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:12:37.535Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: A quotation opens again over 17 paragraphs, or a » is missing in it: «القس ليونيداس و. همم، القس لي... حسنًا، كان هنا رجل ذات يوم"
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "6723e05be65f961303083f217ecffde51c1493a6a4dc6eba6529319010fa1c58",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

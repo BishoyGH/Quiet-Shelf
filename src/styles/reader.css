@@ -132,24 +132,6 @@ body:has(.reading) {
 .prose > :first-child {
   margin-top: 0;
 }
-.prose figure {
-  margin: 1.5rem 0;
-  text-align: center;
-}
-.prose img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 0.25rem;
-}
-[data-theme="night"] .prose img {
-  filter: brightness(0.85);
-}
-.prose figcaption {
-  margin-top: 0.5rem;
-  color: var(--muted);
-  font-size: 0.8em;
-  line-height: 1.8;
-}
 .prose table {
   display: block;
   margin: 1.2rem 0;

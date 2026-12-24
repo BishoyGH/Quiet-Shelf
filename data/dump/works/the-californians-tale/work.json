@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T15:00:15.000Z",
   "position": 207,
   "batch": "B09",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 74,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "مارك توين",
@@ -28,24 +31,19 @@
       "position": 1
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "حكاية الكاليفورني",
       "note": null,
-      "bodyHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "draftSession": null
+      "sourceFrom": 795,
+      "sourceTo": 851,
+      "marks": [],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29d68-954f-736a-b557-8fce8961a366",
-      "chapter": 1,
-      "session": "9bb71103-918c-49be-bb62-bfe3147f402a"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "152170068b219bac",
@@ -57,92 +55,8 @@
       "textHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "152170068b219bac",
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
-      "matches": "1: 2:795 3:796 4:797 5:798 6:799 7:800 8:801 9:802 10:803 11:804 12:805 13:806 14:807 15:808 16:809 17:810 18:811 19:812 20:813 21:814 22:815 23:816 24:817 25:818 26:819 27:820 28:821 29:822 30:823 31:824 32:825 33:826 34:827 35:828 36:829 37:830 38:831 39:832 40:833 41:834 42:835 43:836 44:837 45:838 46:839 47:840 48:841 49:842 50:843 51:844 52:845 53:846 54:847 55:848 56:849 57:850 58:851",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-e66f-77a3-a1a3-c4301983c983",
-      "chapter": 1,
-      "sourceId": "152170068b219bac",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:22.415Z"
-    },
-    {
-      "id": "01a29e4f-06f2-7718-a2bd-68065cd450b8",
-      "chapter": 1,
-      "sourceId": "152170068b219bac",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:48.978Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «كمان» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "fe5a891b289d0c36df012e1db1cdb9f807cd0a04c9d7e48c1da6d7e5617125f4",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

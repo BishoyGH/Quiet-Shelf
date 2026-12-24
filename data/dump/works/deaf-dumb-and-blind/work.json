@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:34:54.000Z",
   "position": 157,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 132,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "س. م. إدي الابن",
@@ -28,24 +31,28 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "أصمّ أبكم أعمى",
       "note": null,
-      "bodyHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "draftSession": null
+      "sourceFrom": 9,
+      "sourceTo": 48,
+      "marks": [
+        {
+          "after": 24,
+          "text": "## المخطوط"
+        },
+        {
+          "after": 46,
+          "text": "---"
+        }
+      ],
+      "skips": []
     }
   ],
-  "edits": [
-    {
-      "id": "01a29e0b-439c-74f0-bc8e-b90ab737774c",
-      "chapter": 1,
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf"
-    }
-  ],
-  "images": [],
   "sources": [
     {
       "id": "ccdbf7ded96832c5",
@@ -57,99 +64,8 @@
       "textHash": "2c6cbbaaff1f7b82b91e9d8214e2c624042ed3a80285665e2d50b32028743d04"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "ccdbf7ded96832c5",
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "sourceHash": "2c6cbbaaff1f7b82b91e9d8214e2c624042ed3a80285665e2d50b32028743d04",
-      "matches": "1: 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32+33 26:34 27:35 28:36 29:37 30:38 31:39 32:40 33:41 34:42 35:43 36:44 37:45 38:46 39:47 40:48",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-7fea-77b4-9809-254cad8bcc87",
-      "chapter": 1,
-      "sourceId": "ccdbf7ded96832c5",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:32:56.170Z"
-    },
-    {
-      "id": "01a29e0c-3d2f-7387-a787-f13e3737464b",
-      "chapter": 1,
-      "sourceId": "ccdbf7ded96832c5",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:58:51.951Z"
-    },
-    {
-      "id": "01a29e4d-7253-7744-b8cb-e473f82d9437",
-      "chapter": 1,
-      "sourceId": "ccdbf7ded96832c5",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:10:05.395Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f14894d922b52bbd2e0b277d7da7fde7c19e434935e05378957008e569da5182",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

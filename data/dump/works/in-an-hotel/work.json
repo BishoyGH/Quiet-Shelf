@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T14:54:43.000Z",
   "position": 173,
   "batch": "B10",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 14,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -24,17 +27,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "في الفندق",
       "note": null,
-      "bodyHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 27,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "01a2939f-83c0-7043-a4ae-47ccd4c35844",
@@ -55,92 +60,8 @@
       "textHash": null
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "01a2939f-83c0-7043-a4ae-47ccd4c35844",
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "sourceHash": "c32da4423344a1df86f4d4046ad8b42df2bbb8f52e1b1b928cb59420f99d7c29",
-      "matches": "1: 2:6 3:7 4:8 5:9 6:10 7:11 8:12 9:13 10:14 11:15 12:16 13:17 14:18 15:19 16:20 17:21 18:22 19:23 20:24 21:25 22:26 23:27",
-      "reasons": {
-        "1:": "Not text: the author's line that this site adds."
-      }
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29df4-be21-7388-b5b3-e689855c91e0",
-      "chapter": 1,
-      "sourceId": "01a2939f-83c0-7043-a4ae-47ccd4c35844",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T13:33:12.097Z"
-    },
-    {
-      "id": "01a29e4e-5b93-7471-89ee-2233d227dd75",
-      "chapter": 1,
-      "sourceId": "01a2939f-83c0-7043-a4ae-47ccd4c35844",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:05.107Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "dialect",
-      "version": 3,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "leftovers",
-      "version": 7,
-      "result": "warn",
-      "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «ها ها»."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "93844db146ca5e277cfac134c77376f19902b2330c96ba1c9085aa8190ea71ff",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The relay source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

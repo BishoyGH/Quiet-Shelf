@@ -9,7 +9,6 @@
     "build": "NODE_ENV=production bun --bun astro build && bun scripts/drop-unpublished.ts && bun scripts/build-sw.ts && bun scripts/check-file-count.ts",
     "check:files": "bun scripts/check-file-count.ts",
     "preview": "bun --bun astro preview",
-    "images": "bun scripts/optimize-images.ts",
     "icons": "bun scripts/make-icons.ts",
     "covers": "bun scripts/covers.ts",
     "typecheck": "bun --bun astro check",

@@ -43,7 +43,18 @@ function sample(name: string) {
   db.insert(s.workAuthors).values({ work, author: 'هـ. ف. لافكرافت', position: 0 }).run();
   db.insert(s.workGenres).values({ work, genre: 'رعب', position: 0 }).run();
   db.insert(s.chapters).values({ work, number: 1, position: 1, title: 'قطط', body, bodyHash: h }).run();
-  db.insert(s.images).values({ work, file: 'a.webp', alt: 'قط' }).run();
+  db.insert(s.chapterOutlines)
+    .values({
+      work,
+      number: 2,
+      position: 2,
+      title: 'قطط أخرى',
+      sourceFrom: 3,
+      sourceTo: 9,
+      marks: [{ after: 4, text: '## ٢' }],
+      skips: [{ paragraph: 9, reason: 'An advertisement.' }],
+    })
+    .run();
   db.insert(s.glossary).values({ id: 'g', english: 'Ulthar', arabic: 'أولثار', work }).run();
   db.insert(s.sources).values({ id: 'o', work, role: 'original', language: 'en', url: 'https://x' }).run();
   db.insert(s.alignments)

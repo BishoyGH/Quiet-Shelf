@@ -12,6 +12,9 @@
   "position": 45,
   "batch": "B01",
   "evidence": "line by line",
+  "priority": null,
+  "translatingSince": null,
+  "clearedReason": null,
   "authors": [
     {
       "author": "هـ. ف. لافكرافت",
@@ -50,7 +53,6 @@
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "9af3e7368fb53495",

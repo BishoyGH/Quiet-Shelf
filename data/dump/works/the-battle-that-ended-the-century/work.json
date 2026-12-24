@@ -11,7 +11,10 @@
   "addedAt": "2026-12-19T08:34:54.000Z",
   "position": 159,
   "batch": "B08",
-  "evidence": "line by line",
+  "evidence": null,
+  "priority": 89,
+  "translatingSince": null,
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
       "author": "روبرت هـ. بارلو",
@@ -28,17 +31,19 @@
       "position": 0
     }
   ],
-  "chapters": [
+  "chapters": [],
+  "outlines": [
     {
       "number": 1,
       "position": 1,
       "title": "المعركة التي ختمت القرن",
       "note": "دعابة خاصة وزّعها كاتباها دون توقيع على أصدقائهما سنة ١٩٣٤. أسماء الشخصيات تحريف هزلي لأسماء أفراد من حلقة مراسلي لافكرافت.",
-      "bodyHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "draftSession": null
+      "sourceFrom": 6,
+      "sourceTo": 15,
+      "marks": [],
+      "skips": []
     }
   ],
-  "images": [],
   "sources": [
     {
       "id": "622b982351cfdf41",
@@ -50,82 +55,8 @@
       "textHash": "23d0e2bc25d7ebe6ede26f8ac887bf7f26eaa3922da51f486d007a59cca0fa07"
     }
   ],
-  "alignments": [
-    {
-      "chapter": 1,
-      "sourceId": "622b982351cfdf41",
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "sourceHash": "23d0e2bc25d7ebe6ede26f8ac887bf7f26eaa3922da51f486d007a59cca0fa07",
-      "matches": "1+2:6+7 3:8 4:9 5:10 6:11 7:12 8:13 9:14 10:15"
-    }
-  ],
-  "alignmentEdits": [
-    {
-      "id": "01a29e4e-ff62-77fa-a6f0-1c21191bbd82",
-      "chapter": 1,
-      "sourceId": "622b982351cfdf41",
-      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
-      "at": "2026-12-22T15:11:47.042Z"
-    }
-  ],
-  "checks": [
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "bible",
-      "version": 1,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "completeness",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "dialect",
-      "version": 3,
-      "result": "warn",
-      "details": "warn: Word that may be colloquial «دي» (2×)."
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "glossary",
-      "version": 4,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "leftovers",
-      "version": 7,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "length",
-      "version": 2,
-      "result": "pass",
-      "details": null
-    },
-    {
-      "chapter": 1,
-      "chapterHash": "f6ca541649727a2aaf6bda9e2a5229c94e85add8b0679495602f2523ad85361b",
-      "name": "metadata",
-      "version": 1,
-      "result": "warn",
-      "details": "warn: The original source has no edition or rights note."
-    }
-  ],
+  "alignments": [],
+  "checks": [],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

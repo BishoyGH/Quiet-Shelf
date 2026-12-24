@@ -33,7 +33,7 @@ const PER_WORK = [
   ['genres', s.workGenres, ['position']],
   ['chapters', s.chapters, ['number']],
   ['edits', s.chapterEdits, ['id']],
-  ['images', s.images, ['file']],
+  ['outlines', s.chapterOutlines, ['number']],
   ['sources', s.sources, ['id']],
   ['alignments', s.alignments, ['id']],
   ['alignmentEdits', s.alignmentEdits, ['id']],
@@ -126,7 +126,7 @@ export function render(db: Db, { verify = true } = {}): Map<string, string> {
     const out: Row = { ...work };
     // Left out when empty: most works have none.
     for (const [name, list] of Object.entries(own))
-      if (!['edits', 'alignmentEdits', 'ownerApprovals'].includes(name) || list.length)
+      if (!['edits', 'outlines', 'alignmentEdits', 'ownerApprovals'].includes(name) || list.length)
         out[name] = name === 'alignments' ? packAlignments(list) : list.map((r) => without(r, 'work', 'body'));
     out.findings = findings.filter((f) => reviews.has(f.review));
     files.set(`works/${slug}/work.json`, json(out));
