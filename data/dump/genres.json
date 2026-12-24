@@ -38,5 +38,41 @@
   {
     "name": "فكاهي",
     "position": 9
+  },
+  {
+    "name": "مغامرات",
+    "position": 10
+  },
+  {
+    "name": "اجتماعي",
+    "position": 11
+  },
+  {
+    "name": "تاريخ",
+    "position": 12
+  },
+  {
+    "name": "سير ومذكرات",
+    "position": 13
+  },
+  {
+    "name": "رحلات",
+    "position": 14
+  },
+  {
+    "name": "علوم",
+    "position": 15
+  },
+  {
+    "name": "فلسفة وفكر",
+    "position": 16
+  },
+  {
+    "name": "علم نفس",
+    "position": 17
+  },
+  {
+    "name": "مجتمع واقتصاد",
+    "position": 18
   }
 ]

@@ -1,5 +1,15 @@
 import { expect, test } from 'bun:test';
-import { type Ask, parse, parseIssues, remember, split, toMarkdown, translateChapter } from '../tools/translate/run';
+import {
+  type Ask,
+  environment,
+  parse,
+  parseIssues,
+  remember,
+  split,
+  toMarkdown,
+  translateChapter,
+  withMarks,
+} from '../tools/translate/run';
 
 const p = (n: number, text: string) => `<p n="${n}">${text}</p>`;
 const answer = (...list: string[]) => `<notes>ملاحظات</notes><translation>${list.join('\n')}</translation>`;
@@ -109,4 +119,63 @@ test('the Markdown keeps the breaks between scenes and opens emphasis only at th
     { n: 6, text: 'النهاية' },
   ];
   expect(toMarkdown(text, [1, 4, 9])).toBe('يؤمن _بجسده_ _ويخاف_.\n\n* * *\n\nأنتِ _لي_ اليوم.\n\nالنهاية');
+});
+
+test('the headings and breaks of the outline are put back, with the new wording where the source has the heading', () => {
+  const source = [
+    { n: 5, text: 'I' },
+    { n: 6, text: 'It was night.' },
+    { n: 7, text: 'The Return' },
+    { n: 8, text: 'He came.' },
+    { n: 10, text: 'He left.' },
+  ];
+  const text = [
+    { n: 5, text: '1' },
+    { n: 6, text: 'كان الليل.' },
+    { n: 7, text: 'العودة' },
+    { n: 8, text: 'جاء.' },
+    { n: 10, text: 'رحل.' },
+  ];
+  const marks = [
+    { after: null, text: '## ١' },
+    { after: 6, text: '## الرجوع' },
+    { after: 6, text: '* * *' },
+    { after: 8, text: '\\* \\* \\*' }, // the source has this one, at 9
+    { after: 8, text: '### خاتمة' }, // the source has no such heading
+    { after: 8, text: '[^1]: هامش' },
+  ];
+  const done = withMarks(text, source, marks, [9]);
+  expect(toMarkdown(done.text, done.breaks).split('\n\n')).toEqual([
+    '## ١',
+    'كان الليل.',
+    '* * *',
+    '## العودة',
+    'جاء.',
+    '### خاتمة',
+    '* * *',
+    'رحل.',
+  ]);
+  expect(done.old).toEqual(['### خاتمة']);
+  expect(done.footnotes.map((f) => f.after)).toEqual([8]);
+});
+
+test('the plan pays unless the key is asked for, and no unused prompt cache is paid for', () => {
+  const env = environment(false, { ANTHROPIC_API_KEY: 'key', PATH: '/bin' });
+  expect(env.ANTHROPIC_API_KEY).toBeUndefined();
+  expect(env).toMatchObject({ DISABLE_PROMPT_CACHING: '1', PATH: '/bin' });
+  expect(environment(true, { ANTHROPIC_API_KEY: 'key' }).ANTHROPIC_API_KEY).toBe('key');
+  expect(() => environment(true, {})).toThrow('--api-key');
+});
+
+test('a heading in capitals or with a full stop is recognised, and a second one in the same place follows it', () => {
+  const source = ['CHAPTER I.', 'He slept.', 'WHO WAS IT?', 'He woke.'].map((text, i) => ({ n: i + 1, text }));
+  const text = ['الفصل الأول', 'نام.', 'من كان؟', 'استيقظ.'].map((t, i) => ({ n: i + 1, text: t }));
+  const marks = [
+    { after: null, text: '## ١' },
+    { after: null, text: '## العنوان' },
+    { after: 2, text: '## من؟' },
+  ];
+  const done = withMarks(text, source, marks, []);
+  expect(done.text.map((x) => x.text)).toEqual(['## الفصل الأول', '## العنوان', 'نام.', '## من كان؟', 'استيقظ.']);
+  expect(done.old).toEqual(['## العنوان']);
 });
