@@ -222,5 +222,45 @@
     "check": "dialect",
     "value": "يعني",
     "reason": "The hesitant speech of the cabman, as in the original; the word is standard Arabic."
+  },
+  {
+    "id": "01a2a73b-43dc-777a-8938-cfb036278162",
+    "work": "a-blunder",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb here: this means nothing."
+  },
+  {
+    "id": "01a2a73b-4768-7434-8f3c-00fa5446c6ce",
+    "work": "fat-and-thin",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The hesitant, servile speech of the thin man, as in the original; the word is standard Arabic."
+  },
+  {
+    "id": "01a2a73b-4b0f-74ee-a5b5-b70a2d8fd53d",
+    "work": "fat-and-thin",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter, as in the original."
+  },
+  {
+    "id": "01a2a73b-5143-750b-9da2-259e1ad2cc6a",
+    "work": "the-album",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The speaker hesitates, as in the original (тово); the word is standard Arabic."
+  },
+  {
+    "id": "01a2a73b-55ac-7502-94a7-b44a66fbd571",
+    "work": "the-album",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "خد",
+    "reason": "Standard Arabic: cheek."
   }
 ]
