@@ -2,6 +2,8 @@
 
 Free Arabic translations of public-domain works, made with Claude. Astro static site for Cloudflare Workers static assets.
 
+**نسيت الأوامر؟ [GUIDE.md](GUIDE.md)** (the owner's guide, in Arabic: set-up, the steps of a batch, and what to do when something stops)
+
 - `bun install && bun run dev`: local site
 - `bun run db:studio`: view the catalogue database in Drizzle Studio (on a new clone, run `bun install` first; see `docs/qs.md`)
 - `bun run build`: builds `dist/` and checks the file count (warns at 15,000; limit 20,000)
