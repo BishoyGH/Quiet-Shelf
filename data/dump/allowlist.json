@@ -326,5 +326,85 @@
     "check": "leftovers",
     "value": "خطوة خطوة",
     "reason": "Correct Arabic: step by step."
+  },
+  {
+    "id": "01a2a87e-c3c5-7113-b284-99df1d11d10e",
+    "work": "myths-of-greece-and-rome",
+    "chapter": null,
+    "check": "leftovers",
+    "value": "قطعة قطعة",
+    "reason": "Correct Arabic: piece by piece."
+  },
+  {
+    "id": "01a2a87e-d5a1-725e-ae6c-61a01165c24a",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 13,
+    "check": "leftovers",
+    "value": "واحدة واحدة",
+    "reason": "Correct Arabic: one by one."
+  },
+  {
+    "id": "01a2a87f-f27c-7171-bbca-742ad85f8daf",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 7,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of a proper name (di Milo, de la Rosa, de Yriarte)."
+  },
+  {
+    "id": "01a2a87f-fd3c-70e4-bb7f-2f870c440e15",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 13,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of a proper name (di Milo, de la Rosa, de Yriarte)."
+  },
+  {
+    "id": "01a2a880-0a1d-747e-9906-7b948940c565",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 29,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of a proper name (di Milo, de la Rosa, de Yriarte)."
+  },
+  {
+    "id": "01a2a880-1444-7231-b1e3-6da9b4d0fb14",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 15,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb: means."
+  },
+  {
+    "id": "01a2a880-2053-709c-8d57-d47c66ff39c4",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 30,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb: means."
+  },
+  {
+    "id": "01a2a880-2953-7183-a5b2-e4edc1e5bd86",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 19,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic noun: need."
+  },
+  {
+    "id": "01a2a880-349b-7711-ac3e-814bb8e841b2",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 24,
+    "check": "leftovers",
+    "value": "فرحا فرحا",
+    "reason": "Verb and cognate object, correct Arabic."
+  },
+  {
+    "id": "01a2a880-3d54-74af-affc-6ccfbeccf966",
+    "work": "myths-of-greece-and-rome",
+    "chapter": 25,
+    "check": "glossary",
+    "value": "Sphinx",
+    "reason": "In the text in the accusative: أبا الهول."
   }
 ]

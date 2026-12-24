@@ -1603,8 +1603,8 @@
     "id": "01a2a853-a08d-70dd-8080-edcdab84bd31",
     "english": "Jove",
     "originalForm": null,
-    "arabic": "جوف",
-    "notes": null,
+    "arabic": "جوبيتر",
+    "notes": "Jove is Jupiter. The form جوف stays only where the name itself is explained.",
     "work": "myths-of-greece-and-rome"
   },
   {
@@ -3172,6 +3172,14 @@
     "english": "Hunt's tr.",
     "originalForm": null,
     "arabic": "عن ترجمة هنت",
+    "notes": null,
+    "work": "myths-of-greece-and-rome"
+  },
+  {
+    "id": "01a2a87c-614b-72f1-aaa6-8fad1d7b415f",
+    "english": "Hecuba",
+    "originalForm": null,
+    "arabic": "هيكوبا",
     "notes": null,
     "work": "myths-of-greece-and-rome"
   },
@@ -13233,9 +13241,9 @@
   },
   {
     "id": "c8f4fffe9f92b780",
-    "english": "Priam, Hecuba",
+    "english": "Priam",
     "originalForm": null,
-    "arabic": "بريام، هيكوبا",
+    "arabic": "بريام",
     "notes": null,
     "work": "myths-of-greece-and-rome"
   },
