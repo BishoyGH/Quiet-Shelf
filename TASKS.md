@@ -168,7 +168,7 @@ A chapter is approved only if all of these are true for the **current** Arabic h
 - No critical or major finding is open.
 - A verification passed, from a different session than the draft and the review.
 
-For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --reason <text>`, only on the owner's word. The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
+For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word. The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
 
 Changing one word of the Arabic, or the source, cancels the approval. Scores from 1 to 5 (accuracy, completeness, MSA, readability, glossary) are kept to show trends. They do not decide anything.
 

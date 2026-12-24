@@ -6,9 +6,9 @@ import { parseArgs } from 'node:util';
 import { and, eq, isNull, or } from 'drizzle-orm';
 import { alignments, glossary, sources } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { furniture } from '../source/align';
+import { furniture, SCENE_BREAK } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
-import { claude, remember, translateChapter, type Usage } from '../translate/run';
+import { claude, remember, toMarkdown, translateChapter, type Usage } from '../translate/run';
 import { dbOption, paragraphRange, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
@@ -100,7 +100,8 @@ export async function translate(argv: string[]): Promise<string> {
     if (unknown.length)
       console.error(`Not given to the translator, no original form in the glossary: ${unknown.join('; ')}`);
     const about = `${work.original}، ${work.bylineOriginal}، ${work.year}`;
-    return { slug: work.slug, about, names, source };
+    const breaks = all.flatMap((t, i) => (SCENE_BREAK.test(t.trim()) ? [i + 1] : []));
+    return { slug: work.slug, about, names, source, breaks };
   });
   const usage: Usage[] = [];
   const folder = join(values.out, input.slug);
@@ -113,7 +114,7 @@ export async function translate(argv: string[]): Promise<string> {
   );
   const result = await translateChapter(input, ask);
   const name = join(folder, `chapter-${String(number).padStart(2, '0')}`);
-  writeFileSync(`${name}.md`, `${result.text.map((p) => p.text).join('\n\n')}\n`);
+  writeFileSync(`${name}.md`, `${toMarkdown(result.text, input.breaks)}\n`);
   writeFileSync(
     `${name}.json`,
     `${JSON.stringify({ ...result, names: input.names, source: input.source, usage }, null, 2)}\n`,

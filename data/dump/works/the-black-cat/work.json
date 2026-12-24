@@ -34,7 +34,7 @@
       "position": 1,
       "title": "القط الأسود",
       "note": null,
-      "bodyHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "bodyHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "draftSession": null
     }
   ],
@@ -58,6 +58,11 @@
       "id": "01a2a6d6-4544-7455-9f1d-179a0063166b",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6de-d91c-70d6-a34a-4f6190acc829",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -76,7 +81,7 @@
     {
       "chapter": 1,
       "sourceId": "8c8c7c8b276934b7",
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
       "matches": "1: 2:413 3:414 4:415 5:416 6:417 7:418 8:419 9:420 10:421 11:422 12:423 13:424 14:425 15:426 16:427 17:428 18:429 19:430 20:431 21:432 22:433 23:434 24:435 25:436 26:437 27:438 28:439 29:440 30:441 31:442",
       "reasons": {
@@ -126,12 +131,19 @@
       "sourceId": "8c8c7c8b276934b7",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "at": "2026-12-24T06:56:30.365Z"
+    },
+    {
+      "id": "01a2a6de-da5e-774e-9a8d-817406c59a3c",
+      "chapter": 1,
+      "sourceId": "8c8c7c8b276934b7",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:05:52.478Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -139,7 +151,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -147,7 +159,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -155,7 +167,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -163,7 +175,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -171,7 +183,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -179,7 +191,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "ab80458651e66f4f4789a86e2f2d5b02b76466efe1162d0dca886dfee773da22",
+      "chapterHash": "efe1060acc16e4d0aa5c4e947f688d33f36d2cb2a613ddd2792ee21d251f87ce",
       "name": "metadata",
       "version": 1,
       "result": "pass",
@@ -247,13 +259,13 @@
   ],
   "ownerApprovals": [
     {
-      "id": "01a2a6d7-c558-73e5-8cd4-da40f6798056",
+      "id": "01a2a6e1-f636-751b-8da6-63ce833833db",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
-      "textHash": "ddaf57878cd3f293ec2411d47653f5beb48174ce948c5ef638d935dce4ab6026",
+      "textHash": "74b202ddb8cee07e14f17dbe15644c3eab14c379a32d8681abbadf002cc4a8f3",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:08.344Z"
+      "at": "2026-12-24T07:09:16.213Z"
     }
   ],
   "bibleQuotes": [],

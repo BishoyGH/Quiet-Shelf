@@ -1,4 +1,4 @@
-// qs approve <slug> --reason <text>
+// qs approve <slug> --title <title> --reason <text>
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import * as s from '../../src/db/schema';
@@ -10,14 +10,16 @@ export function approve(argv: string[]): string {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, reason: { type: 'string' }, session: { type: 'string' } },
+    options: { ...dbOption, title: { type: 'string' }, reason: { type: 'string' }, session: { type: 'string' } },
   });
-  if (positionals.length !== 1 || values.reason === undefined)
-    throw new Error('Use: qs approve <slug> --reason <what the owner read and decided>');
+  if (positionals.length !== 1 || values.reason === undefined || values.title === undefined)
+    throw new Error('Use: qs approve <slug> --title <its Arabic title> --reason <what the owner read and decided>');
   const reason = assertReadable(values.reason, '--reason').trim();
   const session = requireSession(values.session);
   return withDb(values.db, (db) => {
     const work = requireWork(db, positionals[0]);
+    // A wrong slug would publish a text that nobody approved.
+    if (values.title !== work.title) throw new Error(`The title of ${work.slug} is «${work.title}».`);
     const chapters = db.select({ number: s.chapters.number }).from(s.chapters).where(eq(s.chapters.work, work.slug));
     const records = chapters.all().map((c) => recordsFor(db, work.slug, c.number));
     if (!records.length) throw new Error(`${work.slug} has no chapters.`);

@@ -149,8 +149,14 @@ export function stateOf(r: Records): State {
     (last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last),
     '',
   );
+  // Sessions, or an approval of the owner, before the last change to the alignment did not see it.
+  const alignedAt =
+    r.alignmentEdits
+      .map((e) => e.at)
+      .sort()
+      .at(-1) ?? '';
   const byOwner = r.ownerApprovals.some(
-    (a) => a.at > failed && a.textHash === r.contentHash && a.sourceHash === r.sourceHash,
+    (a) => a.at > failed && a.at >= alignedAt && a.textHash === r.contentHash && a.sourceHash === r.sourceHash,
   );
   if (byOwner) return 'approved';
   const current = r.reviews.filter(
@@ -161,12 +167,6 @@ export function stateOf(r: Records): State {
       x.textHashAfter === r.contentHash &&
       x.sourceHash === r.sourceHash,
   );
-  // Sessions before the last change to the alignment did not see it.
-  const alignedAt =
-    r.alignmentEdits
-      .map((e) => e.at)
-      .sort()
-      .at(-1) ?? '';
   const reviewed = current.filter(
     (x) => x.stage === 'review' && x.coverage === 1 && (x.finishedAt as string) >= alignedAt,
   );

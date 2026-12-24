@@ -35,7 +35,8 @@ export function lostWorks(before: string[], db: Db): string[] {
       .map((n) => recordsFor(db, work, n))
       .filter((r) => stateOf(r) !== 'approved');
     // The last verification failed, or a failed audit of the batch is later than the review or the verification that
-    // the approval rested on. A chapter never verified, such as one added since, had no approval to lose.
+    // the approval rested on, or than the owner's. A chapter that never had either, such as one added since, had no
+    // approval to lose.
     const onPurpose = (r: (typeof lost)[number]) => {
       const last = (stage: 'review' | 'verify') =>
         r.reviews
@@ -43,8 +44,18 @@ export function lostWorks(before: string[], db: Db): string[] {
           .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
           .at(-1);
       const verified = last('verify');
-      if (!verified || verified.verdict === 'failed') return !!verified;
-      const [since] = [last('review')?.finishedAt ?? '', verified.finishedAt as string].sort();
+      const owner =
+        r.ownerApprovals
+          .map((a) => a.at)
+          .sort()
+          .at(-1) ?? '';
+      if (verified?.verdict === 'failed' && (verified.finishedAt as string) > owner) return true;
+      const [reviewed] =
+        verified?.verdict === 'passed'
+          ? [last('review')?.finishedAt ?? '', verified.finishedAt as string].sort()
+          : [''];
+      const since = [reviewed, owner].sort().at(-1);
+      if (!since) return false;
       return r.failedAudits.some((x) => (x.finishedAt as string) > since);
     };
     return lost.length > 0 && lost.every(onPurpose);

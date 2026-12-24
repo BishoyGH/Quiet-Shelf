@@ -165,6 +165,23 @@ export async function translateChapter({ about, names, source }: Input, ask: Ask
   return { brief, notes: notes.join('\n\n'), draft, text, issues, open };
 }
 
+// Markdown opens «_» only at the start of a word: a prefix before it («بـ_جسده_») goes inside («_بجسده_»).
+export const wholeWords = (text: string) =>
+  text.replace(
+    /([\p{L}\p{M}ـ]*)_([^_\n]+)_([\p{L}\p{M}]*)/gu,
+    (_, before: string, inside: string, after: string) => `_${before.replace(/ـ+$/, '')}${inside}${after}_`,
+  );
+
+// The chapter as Markdown. A break between scenes is not translated, so it is put back from its place in the source.
+export const toMarkdown = (text: Paragraph[], breaks: number[]) =>
+  text
+    .flatMap((p, i) => {
+      const before = text[i - 1];
+      const broken = before && breaks.some((b) => b > before.n && b < p.n);
+      return [...(broken ? ['* * *'] : []), wholeWords(p.text)];
+    })
+    .join('\n\n');
+
 // The default system prompt and the user's settings would add about 6,000 tokens to every call.
 const COMMAND = [
   ...['claude', '-p', '--system-prompt', 'أنت كاتب ومترجم أدبي عربي.', '--tools', '', '--output-format', 'json'],

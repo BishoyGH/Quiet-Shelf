@@ -66,7 +66,7 @@
       "position": 5,
       "title": "الفصل الرابع: عاداتها — نزهة على الأقدام",
       "note": null,
-      "bodyHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "bodyHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "draftSession": null
     },
     {
@@ -351,6 +351,11 @@
       "id": "01a2a6d2-a6fc-73d8-bc14-3785a8a0ffbd",
       "chapter": 9,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6de-b434-772f-958a-f5e30eec1620",
+      "chapter": 5,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
   ],
   "images": [],
@@ -397,7 +402,7 @@
     {
       "chapter": 5,
       "sourceId": "98f69f8a3f348f46",
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "matches": "1:152 2:153 3:154 4:155 5:156 6:157 7:158 8:159 9:160 10:161 11:162 12:163 13:164 14:165 15:166 16:167 17:168 18:169 19:170 20:171 21:172 22:173 23:174 24:175 25:176 26:177 27:178 28:179 29:180 30:181 31:182 32:183 33:184 34:185 35:186 36:187 37:188 38:189 39:190 40:191 41:192 42:193 43:194 44:195 45:196 46:197 47:198 48:199 49:200 50:201 51:202 52:203 53:204 54:205 55:206 56:207 57:208 58:209 59:210 60:211 61:212 62:213 63:214 64:215 65:216 66:217 67:218 68:219 69:220 70:221 71:222 72:223 73:224 74:225 75:226 76:227 77:228 78:229 79:230 80:231 81:232 82:233 83:234 84:235 85:236 86:237 87:238 88:239 89:240 90:241"
     },
@@ -892,6 +897,13 @@
       "sourceId": "98f69f8a3f348f46",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "at": "2026-12-24T06:52:33.097Z"
+    },
+    {
+      "id": "01a2a6de-b57e-71fa-b5b2-3b3482b69975",
+      "chapter": 5,
+      "sourceId": "98f69f8a3f348f46",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:05:43.038Z"
     }
   ],
   "checks": [
@@ -1121,7 +1133,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -1129,7 +1141,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -1137,7 +1149,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -1145,7 +1157,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -1153,7 +1165,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
@@ -1161,7 +1173,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -1169,7 +1181,7 @@
     },
     {
       "chapter": 5,
-      "chapterHash": "ce0cf0790598f746534cba39314a002808f5ba383dd84b4f770fdc2e37ae291d",
+      "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -1851,157 +1863,157 @@
   "reviews": [],
   "ownerApprovals": [
     {
-      "id": "01a2a6d7-c061-76f9-a438-8d707d971c13",
+      "id": "01a2a6e1-f0ad-75a0-8448-afed820efb84",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "ced84f438a2ef4a1a77011d4124add0e65969e2a70284e61e691605eccd8ec6b",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c062-7153-9280-f39cda8ec462",
+      "id": "01a2a6e1-f0ae-737a-aed4-5993ce793118",
       "chapter": 2,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "607fbbac61d5d9f326cce135f36a77d761e2b0c29a555dacdda6d443d32808fc",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c062-7154-a89a-78fa7801cfcd",
+      "id": "01a2a6e1-f0af-7099-95b8-a821f096a578",
       "chapter": 3,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "c0ae6e505afcc0499e8c37ead27c4352e8006c4c063a6ca09ee8165643bc15fb",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c062-7155-b98e-d35241165bda",
+      "id": "01a2a6e1-f0af-709a-bb9a-74ae54c7a74c",
       "chapter": 4,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "7f73fc27bc553fe723f101e87688e145b4b93d0202066c56aaefcf8207f0303a",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c062-7156-ab71-8eca73d88e23",
+      "id": "01a2a6e1-f0af-709b-84f7-3886dadfa341",
       "chapter": 5,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
-      "textHash": "37be3383a851deb0850c31c5f8b60212412d60b88582749dfc0b629856516cab",
+      "textHash": "2b948bf22a7d9eb4a810bd8376450ba1dfb7ef38d6432f34a6bb7f071a59951a",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74ae-80e7-a72b6dca27e3",
+      "id": "01a2a6e1-f0af-709c-a709-c1d5b3523ee2",
       "chapter": 6,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "bd76f0dcb995e30b8cf527b2a2e062a083b8aabaad19fca002902d5b999a80b2",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74af-ac99-1f161434a66c",
+      "id": "01a2a6e1-f0af-709d-84ff-26a8aeeb3187",
       "chapter": 7,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "75864af6a0a22878e3b8d4b2d38bb31b3e38bc2f72ad06c9fb0f81568c6a4779",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b0-9693-7194ea67f363",
+      "id": "01a2a6e1-f0af-709e-a522-5cb68ca622a6",
       "chapter": 8,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "e9ab3c6c0b3d595d9aef179d9efbc110f667ecc9acfb07c2a276e8c7bf139e6a",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b1-aed8-49763ab5719b",
+      "id": "01a2a6e1-f0af-709f-bda9-b30198b9d965",
       "chapter": 9,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "cef196bdd44580b3d91a78c124168923968620c9874889c5bba82b0320970727",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b2-8fc2-71aa21e7cee6",
+      "id": "01a2a6e1-f0b0-72ae-a411-17392496585e",
       "chapter": 10,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "e03c0dedaa7f5977081cbc7369ced22d1202b237d34df7f6ac43f5ee15be94dd",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b3-af1d-2aa044f0106d",
+      "id": "01a2a6e1-f0b0-72af-bea4-b772a7f13e55",
       "chapter": 11,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "6c3015dac5d7087bbdca16315ac1ff50aeb73d9a5bb3cc8e24830783bac38ef9",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b4-8ddd-7e2d09143ed2",
+      "id": "01a2a6e1-f0b0-72b0-958a-7f83906c3a0c",
       "chapter": 12,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "c57a0bbf13f15611ac6f892b93535e9bf780876d964ec3d0e198ac3c0a864ab9",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b5-95b9-516ed7068f4f",
+      "id": "01a2a6e1-f0b0-72b1-8502-41cea9f49000",
       "chapter": 13,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "489ff7fbce3fb2286fa4fff3b02c0a9b8ca2f83cb6bf3f36c5014e525b6c3332",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b6-babe-d23b0d4611f9",
+      "id": "01a2a6e1-f0b0-72b2-9455-6e5bb3b5f686",
       "chapter": 14,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "dbd1815eaf13c52df585a59a5db92e261e1146f3457192f989e076edb6d14fe3",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b7-bfc0-da0aa31c74ca",
+      "id": "01a2a6e1-f0b0-72b3-af2a-6264be3ff8e8",
       "chapter": 15,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "f78a5055f520d99e63b37bc1ea0685dd836ecb647695fbf6f5bf5422896fb65b",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b8-8b74-e733a6b2569a",
+      "id": "01a2a6e1-f0b0-72b4-a0d5-cfbdbf275d53",
       "chapter": 16,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "bf5d9af576f69ae26e4ecee574efded341ebdb0901e333f5e1d556d91c89dbca",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     },
     {
-      "id": "01a2a6d7-c063-74b9-b310-6c47d591976a",
+      "id": "01a2a6e1-f0b0-72b5-8c13-de3ac993700f",
       "chapter": 17,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892",
       "textHash": "0651bc565e1024b154b4a98533e79a0beb79268137393a35e324df711d653be0",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:07.072Z"
+      "at": "2026-12-24T07:09:14.796Z"
     }
   ],
   "bibleQuotes": [],

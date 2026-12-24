@@ -34,7 +34,7 @@
       "position": 1,
       "title": "سقوط بيت آشر",
       "note": null,
-      "bodyHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "bodyHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "draftSession": null
     }
   ],
@@ -51,6 +51,11 @@
     },
     {
       "id": "01a2a6d1-3f09-732d-827a-89bcbb16b5ba",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6de-ddb4-72ac-9814-ffc0eb765225",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
     }
@@ -71,7 +76,7 @@
     {
       "chapter": 1,
       "sourceId": "30a14f75c0ebe85b",
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
       "matches": "1: 2:444 3:445 4:446 5:447 6:448 7:449 8:450 9:451 10:452 11:453 12:454 13:455 14:456 15:457 16:458 17:459 18:460 19:461 20:462 21:463 22:464 23:465 24:466 25:467 26:468 27:469 28:470 29:471 30:472 31:473 32:474 33:475 34:476 35:477 36:478 37:479 38:480 39:481 40:482 41:483 42:484 43:485 44:486 45:487 46:488 47:489 48:490 49:491 50:492 51:493 52:494 53:495",
       "reasons": {
@@ -100,12 +105,19 @@
       "sourceId": "30a14f75c0ebe85b",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "at": "2026-12-24T06:51:01.161Z"
+    },
+    {
+      "id": "01a2a6de-df59-7552-8ae1-7a45ce1a793c",
+      "chapter": 1,
+      "sourceId": "30a14f75c0ebe85b",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:05:53.753Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -113,7 +125,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -121,7 +133,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -129,7 +141,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -137,7 +149,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
@@ -145,7 +157,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -153,7 +165,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1159c6f921dd75da6844b5ebc2fbfb4b38643848d94d45b33873a585c61e7783",
+      "chapterHash": "abbf168d1f08054d26e0ee79b92bc2874f66ebab62c7e3fe8d53ceb6c82cbfc2",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -163,13 +175,13 @@
   "reviews": [],
   "ownerApprovals": [
     {
-      "id": "01a2a6d7-c48c-72c3-9f82-877a2ba7af42",
+      "id": "01a2a6e1-f548-769c-bd15-b3bf3a127804",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee",
-      "textHash": "0f97fb00f87a625c7c3273a8cba321297b4d532f0b4a3fe821ec21dd984a21bd",
+      "textHash": "578eabf6b3f7cbdfa384cb4f0169004f54954a2f12b45ed6f2bce4ecc70af0f9",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:08.139Z"
+      "at": "2026-12-24T07:09:15.976Z"
     }
   ],
   "bibleQuotes": [],

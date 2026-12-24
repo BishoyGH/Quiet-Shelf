@@ -129,6 +129,20 @@
       "sourceId": "cc37a0996203cc51",
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "at": "2026-12-24T06:52:22.508Z"
+    },
+    {
+      "id": "01a2a6de-e818-764d-ac83-31f43943898d",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:05:55.992Z"
+    },
+    {
+      "id": "01a2a6df-21b6-722d-a9ae-7500368cff0a",
+      "chapter": 1,
+      "sourceId": "cc37a0996203cc51",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T07:06:10.742Z"
     }
   ],
   "checks": [
@@ -192,13 +206,13 @@
   "reviews": [],
   "ownerApprovals": [
     {
-      "id": "01a2a6d7-bfc1-71cd-87b0-01ccafb791a4",
+      "id": "01a2a6e1-f011-7465-98ca-b9b407146456",
       "chapter": 1,
       "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
       "sourceHash": "494eba2633b1fe5d4d115e90d523f8836877471440bfb323fb0ec8942eba6850",
       "textHash": "fa7c01ccc71568d165e9b4e9fa616193c722dc6661bf669e4c2093a72c599feb",
       "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
-      "at": "2026-12-24T06:58:06.913Z"
+      "at": "2026-12-24T07:09:14.640Z"
     }
   ],
   "bibleQuotes": [],
