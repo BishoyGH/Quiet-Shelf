@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 19,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -31,7 +31,16 @@
       "position": 1
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صغار الموظفين",
+      "note": null,
+      "bodyHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "draftSession": "ec46fa14-5ee2-4e18-b798-b124c0a16565"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -65,9 +74,94 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-8c12-770f-a9af-a7fc3de98f56",
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "sourceHash": "5829f67b1f0e4d2a6668073e362564e5824bf411cac3a0e2557664e168137cb7",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a819-cf9c-71cf-be3b-908e8dcf27ba",
+      "chapter": 1,
+      "sourceId": "01a2939f-8c12-770f-a9af-a7fc3de98f56",
+      "session": "ec46fa14-5ee2-4e18-b798-b124c0a16565",
+      "at": "2026-12-24T12:49:53.564Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "9e6c45573acfffac12b150066fae7b14ede5ad81633c48dcc540290d29ed46d2",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2a82e-4151-73ac-8b5e-5372b25bad34",
+      "chapter": 1,
+      "session": "ec46fa14-5ee2-4e18-b798-b124c0a16565",
+      "sourceHash": "5829f67b1f0e4d2a6668073e362564e5824bf411cac3a0e2557664e168137cb7",
+      "textHash": "b0c02d0f605fe85c626dc7164e5f988eee72f3b4b4b64ffaa8a3e7dbe234c719",
+      "reason": "The owner read all five stories of the batch and approved them with no remarks.",
+      "at": "2026-12-24T13:12:13.393Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
