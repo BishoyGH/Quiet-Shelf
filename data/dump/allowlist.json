@@ -190,5 +190,37 @@
     "check": "dialect",
     "value": "دي",
     "reason": "Part of the wine name De Grâve (دي غراف), not the colloquial word."
+  },
+  {
+    "id": "01a2a71d-8bc9-768b-a85c-becba589d4bc",
+    "work": "a-chameleon",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic here: «لا حاجة إلى» means there is no need for."
+  },
+  {
+    "id": "01a2a71d-8f45-766f-84e6-1a3cbaf3aa0d",
+    "work": "a-chameleon",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter, as in the original."
+  },
+  {
+    "id": "01a2a71d-95c4-77bf-9d64-48efbc39f4f2",
+    "work": "misery",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "هو هو",
+    "reason": "Laughter, as in the original: Хи-хо-хо."
+  },
+  {
+    "id": "01a2a71d-d903-7285-b0ce-4e1f7e28d677",
+    "work": "misery",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The hesitant speech of the cabman, as in the original; the word is standard Arabic."
   }
 ]
