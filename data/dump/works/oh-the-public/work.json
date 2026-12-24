@@ -27,7 +27,23 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "يا لهذا الجمهور!",
+      "note": null,
+      "bodyHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "draftSession": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a843-29dd-7214-bb18-78133d5a4538",
+      "chapter": 1,
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,8 +77,89 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-8637-71ea-be4d-bf7feef486ff",
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "sourceHash": "fa2a4355a241b0686253807981832e9dd989ac438ba8c49a087c9c1e1567f9de",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53 48:54"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a840-ae5a-741c-a5de-e31b51c600e0",
+      "chapter": 1,
+      "sourceId": "01a2939f-8637-71ea-be4d-bf7feef486ff",
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "at": "2026-12-24T13:32:20.954Z"
+    },
+    {
+      "id": "01a2a843-2dea-77e5-9f7d-657da8916f7f",
+      "chapter": 1,
+      "sourceId": "01a2939f-8637-71ea-be4d-bf7feef486ff",
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "at": "2026-12-24T13:35:04.682Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "f7d61ec0ec2f9d3d02f84f4d0a689348810db46c75a34fc6e0c89bbf90a280c8",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []

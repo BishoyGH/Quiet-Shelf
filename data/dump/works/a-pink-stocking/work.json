@@ -31,7 +31,16 @@
       "position": 1
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الجورب الوردي",
+      "note": null,
+      "bodyHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "draftSession": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -65,8 +74,82 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "sourceHash": "1eac040a589c838a5ce241dc2c76daf9994a0c79b067b831d61943dcad52dce0",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a842-6388-701d-8fdd-6b006923e355",
+      "chapter": 1,
+      "sourceId": "01a2939f-95db-717b-85db-8a17aa87fe77",
+      "session": "9f97a16a-b926-4557-9c66-9f0f5de8dfb9",
+      "at": "2026-12-24T13:34:12.872Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "bf8fb992c91b5ee506ff827d2d854a196f919d068043bc365c12207096b41db2",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []
