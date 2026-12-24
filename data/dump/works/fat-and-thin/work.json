@@ -27,7 +27,16 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السمين والنحيف",
+      "note": null,
+      "bodyHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "draftSession": "d25c8695-797b-4779-90e9-5f98510dce76"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,8 +70,82 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "sourceHash": "dbcb2d1c161db21dc8df7eb63b4e05296acf8fe73d5129444258bb6eb3c4c859",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2a738-89d5-718c-9a8f-447dbf697b70",
+      "chapter": 1,
+      "sourceId": "01a2939f-b06b-73a3-89b6-e7d57e744dec",
+      "session": "d25c8695-797b-4779-90e9-5f98510dce76",
+      "at": "2026-12-24T08:43:50.101Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b1dcf66c1ad7e7a73e5ac5f097ba52178e35a080b134507011fc6b899545b00a",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
   "bibleQuotes": [],
   "findings": []
