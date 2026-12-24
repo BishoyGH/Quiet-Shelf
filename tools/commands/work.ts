@@ -177,6 +177,7 @@ export function work(argv: string[]): string {
           .run();
         values.author ??= [given.byline!];
         setLists(db, slug);
+        db.delete(s.candidates).where(eq(s.candidates.slug, slug)).run();
       })();
       return `Added ${slug}.`;
     }

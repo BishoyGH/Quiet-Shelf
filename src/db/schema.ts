@@ -95,7 +95,31 @@ export const workAuthors = sqliteTable(
 export const genres = sqliteTable('genres', {
   name: text('name').notNull().primaryKey(),
   position: integer('position').notNull().unique(),
+  target: integer('target'), // how many works the library should have with this as their first genre (`qs candidate target`)
 });
+
+// Works that could be translated one day (`qs candidate`). They are not in the library: `qs work add` with the same
+// slug takes a work out of this list.
+export const candidates = sqliteTable(
+  'candidates',
+  {
+    slug: text('slug').notNull().primaryKey(),
+    title: text('title').notNull(), // a first Arabic title, settled when the work is added
+    original: text('original').notNull(),
+    byline: text('byline').notNull(),
+    bylineOriginal: text('byline_original').notNull(),
+    year: text('year').notNull(),
+    genre: text('genre')
+      .notNull()
+      .references(() => genres.name),
+    blurb: text('blurb').notNull(),
+    words: integer('words').notNull(), // of the original
+    language: text('language').notNull(),
+    url: text('url').notNull(), // of the original; it can be a book that holds several works
+    rights: text('rights').notNull(),
+  },
+  (t) => [check('candidates_words', sql`${t.words} > 0`)],
+);
 
 export const workGenres = sqliteTable(
   'work_genres',

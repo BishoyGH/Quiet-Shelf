@@ -38,6 +38,7 @@ These have no unfinished dependencies, in suggested order:
 | Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). |
 | Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
 | Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
+| Growth | A target of 1,000 works, split by first genre (`qs candidate targets`). New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
 | Licence | Translations CC0, code MIT. |
 
 ## P0 Owner decisions
@@ -186,6 +187,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 |---|---|
 | `authors`, `works`, `work_authors` | Metadata now in `site.ts`, including each credited author, kind, year, blurb, cover colour and fixed `added_at`; the place in the translation queue, and why an old text was removed |
 | `genres`, `work_genres`, `shelves` | The fixed genre list and the shelf rules |
+| `candidates` | Works that could be translated later: title, author, year, genre, length, original text and rights. The target of each genre is in `genres` |
 | `chapters` | Order, title, reader note, body, body hash, drafting session |
 | `chapter_edits` | Each change to a chapter's text, title or note, with its session |
 | `chapter_outlines` | What stays of a chapter whose old text was removed: title, order, reader note, its paragraphs in the original, headings, breaks between scenes, footnotes, and source paragraphs to leave out |
@@ -388,6 +390,10 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: the texts are out of the database and its dump, every removed chapter has an outline, the 20 works of the launch set are still published, and `qs queue` lists the works in the order of translation.
   - Result (2026-12-24): 492 chapters removed with `qs clear`. Kept: metadata, sources, covers, glossary, style notes, and the outlines (62 reader notes, 716 headings, 200 footnotes, scene breaks). The glossary forms of these works come from the old translations: check them with each new text. The titles, reader notes and footnotes in the outlines are old Arabic too: rewrite them simply when they are used.
   - Second pass (2026-12-24): also removed the reviews and findings of the replaced launch texts, the old style notes, and the ordinary words in the glossary of the 195 works. Of the glossary, only names stay, and 153 names that were only in the style notes moved into it. `data/dump/works/` still has a folder for each work: for the 195, it holds only `work.json` (metadata, source, outlines).
+- [x] **P6.38 Candidates for new works.** Keep a list of works to translate later, apart from the library, and the target of each genre (owner decision, 2026-12-24).
+  - Needs: P6.37
+  - Done when: `qs candidate` lists the first 100, `qs candidate targets` shows the target of 1,000 works, and nothing of it appears on the site.
+  - Result (2026-12-24): 100 works, about 460,000 words, all with their original text on Project Gutenberg, whose page for each says that it is in the public domain in the USA. The years, and the death year of Yei Theodora Ozaki, are from memory: check them when a work is added. The Arabic titles are first suggestions.
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.

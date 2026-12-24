@@ -4,6 +4,7 @@ import { parseArgs } from 'node:util';
 import { closeDb, openDb } from '../src/db/client';
 import { allow } from './commands/allow';
 import { approve } from './commands/approve';
+import { candidate } from './commands/candidate';
 import { chapter } from './commands/chapter';
 import { check } from './commands/check';
 import { clear } from './commands/clear';
@@ -32,6 +33,11 @@ const USAGE = `Usage: bun run qs <command>
                                   each chapter; only on the owner's word
   queue                           the works still to translate, in order, and where each stands
   queue add|remove <slug>... | start|stop <slug>  add takes [--at N]; start marks a work as being translated
+  candidate [--genre <genre>]     works that could be translated later, shortest first; they are not in the library
+  candidate add <slug>            --title --original --byline --byline-original --year --genre --blurb --words
+                                  --language --source --rights; \`work add\` with the same slug takes it off the list
+  candidate remove <slug>...
+  candidate targets | target <genre> <number>  how many works each genre has, and should have
   glossary find <text> | add | set <id>  [--english --arabic --original-form --notes --work]
   source fetch|record|status|show <slug>  [--role original|relay] [--accept]; text goes to data/sources/;
                                   record takes a text saved there by hand; show numbers the paragraphs [--from --to]
@@ -69,6 +75,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   align: alignCommand,
   allow,
   approve,
+  candidate,
   clear,
   queue,
   review,
