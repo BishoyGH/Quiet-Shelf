@@ -50,7 +50,7 @@
   --gold-soft: #f5dda3; /* gold text on a panel */
   --gold-metal: linear-gradient(#f4dda0, #b98a34);
   --ui: "QS Brackets", "Plex Latin", "Plex Arabic", system-ui, sans-serif;
-  --title: "Aref Ruqaa", "QS Brackets", "Amiri", serif;
+  --title: var(--ui); /* titles differ from the interface by size and weight (600) */
   --read: "QS Brackets", "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
   --text: 1.3rem; /* the text of a work, before the reader's own size */
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);

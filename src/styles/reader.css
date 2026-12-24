@@ -20,11 +20,9 @@ body:has(.reading) {
 .top > b {
   flex: 1;
   min-width: 0;
-  overflow: hidden;
-  font: 700 1.3rem / 1.7 var(--title);
+  font: 600 1.1rem / 1.4 var(--title);
   text-align: center;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  text-wrap: balance;
 }
 .tool {
   display: grid;
@@ -71,7 +69,7 @@ body:has(.reading) {
   text-align: center;
 }
 .opening h1 {
-  font-size: clamp(2.25rem, 5.5vw, 3rem);
+  font-size: clamp(2rem, 4.8vw, 2.65rem);
   text-wrap: balance;
 }
 .opening p,
@@ -126,7 +124,7 @@ body:has(.reading) {
 }
 .prose :is(h2, h3, h4) {
   margin: 1.6em 0 0.6em;
-  font-size: 1.25em;
+  font-size: 1.1em;
   text-align: center;
 }
 .prose > :first-child {
@@ -153,7 +151,7 @@ body:has(.reading) {
 }
 .finish h2,
 .similar h2 {
-  font-size: 1.7rem;
+  font-size: 1.5rem;
 }
 .finish p {
   margin: 0.25rem 0 1.25rem;
@@ -225,6 +223,13 @@ body:has(.reading) {
   .top {
     gap: 0;
     padding-inline: max(0.5rem, env(safe-area-inset-right)) max(0.5rem, env(safe-area-inset-left));
+  }
+  /* The arrow alone goes back, so that a long title has room for all its words */
+  .top .wide span {
+    display: none;
+  }
+  .top > b {
+    font-size: 1rem;
   }
   .reading main {
     padding: 1.6rem 1.35rem 1rem;

@@ -62,7 +62,7 @@ main > section {
   font-weight: 600;
 }
 .pick h2 {
-  font-size: clamp(2.5rem, 4.3vw, 4.25rem);
+  font-size: clamp(2.2rem, 3.8vw, 3.75rem);
   line-height: 1.45;
   margin-bottom: 0.5rem;
   color: #fff6dd;
@@ -198,7 +198,7 @@ main > section {
   display: block;
 }
 .shelves b {
-  font: 700 1.75rem / 1.5 var(--title);
+  font: 600 1.55rem / 1.5 var(--title);
 }
 .shelves small {
   font-size: 1rem;
@@ -225,7 +225,7 @@ main > section {
   box-shadow: var(--shadow);
 }
 .panel h2 {
-  font-size: 1.6rem;
+  font-size: 1.4rem;
 }
 .panel ul {
   margin: 0;
@@ -278,7 +278,7 @@ main > section {
   text-align: start;
 }
 .author h3 {
-  font-size: 1.95rem;
+  font-size: 1.7rem;
 }
 .author .medal {
   margin-block: 1rem;
@@ -339,7 +339,7 @@ main > section {
     padding: 0 0 2.3rem;
   }
   .pick h2 {
-    font-size: 2.4rem;
+    font-size: 2.1rem;
   }
   .pick p {
     margin-bottom: 1.1rem;
