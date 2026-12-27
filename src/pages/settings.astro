@@ -1,13 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import Band from '../components/Band.astro';
 import SettingsPanel from '../components/SettingsPanel.astro';
 import MotionSetting from '../components/MotionSetting.astro';
 import DownloadAll from '../components/DownloadAll.astro';
 import '../styles/mine.css';
 ---
 <Base title="الإعدادات" description="إعدادات القراءة: السمة والخط وحجمه">
-  <h1>الإعدادات</h1>
-  <p class="lead">تُحفظ على هذا الجهاز وحده.</p>
+  <Band low>
+    <h1>الإعدادات</h1>
+    <p class="lead">تُحفظ على هذا الجهاز وحده.</p>
+  </Band>
   <div class="settings">
     <section class="box"><h2>القراءة</h2><SettingsPanel /></section>
     <div>

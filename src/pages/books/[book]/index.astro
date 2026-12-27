@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
 import { chapLabel, minutesLabel } from '../../../data/labels';
+import { coverPath } from '../../../data/covers';
 import { ambienceOf } from '../../../data/scenes';
 import { isMultiChapter, shelvesOf, site, worksOf } from '../../../data/site';
 import { getWorks, similarTo } from '../../../data/works';
@@ -32,7 +33,7 @@ const chapters = (await getCollection('chapters'))
   <a class="back" href="/library/">→ المكتبة</a>
   <Draft show={b.draft} />
   <div class="work">
-    <div class="window"><div data-ambience={ambienceOf(b)}><Cover slug={b.slug} color={b.color} eager /></div></div>
+    <div class="window"><div class="aura" style={`background-image:url(${coverPath(b.slug, 'wide')})`}></div><div data-ambience={ambienceOf(b)}><Cover slug={b.slug} color={b.color} eager /></div></div>
     <div>
       <h1>{b.title}</h1>
       <p class="by">{b.author}، {b.year}{minutes && ` · ${minutesLabel(minutes)}`}</p>

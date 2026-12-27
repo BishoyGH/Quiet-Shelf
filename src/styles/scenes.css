@@ -38,6 +38,223 @@
   background: var(--gold-metal);
 }
 
+/* Words on a scene, with a soft shade of its sky behind them: the home page, and lower, the title of a page */
+.band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 21rem;
+  margin-bottom: 1.4rem;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  background: var(--sky);
+  color: var(--scene-ink);
+  box-shadow: var(--shadow);
+  --focus: var(--scene-ink);
+}
+.band .scene {
+  position: absolute;
+  inset: 0;
+}
+.band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(75% 120% at 100% 45%, var(--scene-shade) 42%, transparent 80%);
+  pointer-events: none;
+}
+.band .words {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  padding: 1.6rem 2.4rem;
+  text-shadow:
+    0 0 14px var(--scene-shade),
+    0 0 5px var(--scene-shade);
+}
+.band .words :is(a, .lead) {
+  color: inherit;
+}
+.band .lead {
+  max-width: 34rem;
+  margin: 0;
+}
+.band:not(.low) .words > * {
+  max-width: 31rem;
+}
+.band .date {
+  margin: 0;
+  font-weight: 500;
+}
+.band blockquote {
+  margin: 0.4rem 0 0.2rem;
+  font: 400 1.75rem / 1.75 var(--read);
+  text-wrap: balance;
+}
+.band a {
+  display: inline-block;
+  padding-block: 0.4rem;
+  font-weight: 600;
+  text-underline-offset: 0.3em;
+}
+.band button {
+  display: block;
+  min-height: 2.75rem;
+  margin-top: 0.7rem;
+  padding: 0 1.3rem;
+  border: 1.5px solid var(--scene-ink);
+  border-radius: 99px;
+  background: var(--scene-shade);
+  font-weight: 600;
+  cursor: pointer;
+}
+.band.low {
+  min-height: 10.5rem;
+}
+
+/* The scene again on the horizon, above the footer */
+.horizon {
+  height: 15rem;
+  margin: 2.5rem 0 -3.5rem;
+  overflow: hidden;
+  border-radius: 0 0 1.4rem 1.4rem;
+  mask: linear-gradient(transparent, #000 75%);
+}
+.horizon .scene {
+  height: 100%;
+}
+
+/* A moment of calm: the scene over the whole screen */
+.calm {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  overflow: hidden auto;
+  background: var(--sky);
+  color: var(--scene-ink);
+  --focus: var(--scene-ink);
+}
+.calm[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  animation: rise 1.4s ease;
+}
+.calm .scene {
+  position: fixed;
+  inset: 0;
+}
+.calm > :not(.scene) {
+  position: relative;
+}
+.calm .close {
+  position: absolute;
+  top: max(1.2rem, env(safe-area-inset-top));
+  inset-inline-end: 1.2rem;
+  z-index: 1;
+  border-radius: 50%;
+  background: var(--scene-shade);
+}
+.calm-words {
+  flex: 1 0 auto;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 6vh 1.5rem 1.6rem;
+  text-align: center;
+  text-shadow:
+    0 0 18px var(--scene-shade),
+    0 0 6px var(--scene-shade);
+}
+/* A soft cloud of the scene's shade behind the words */
+.calm blockquote::before {
+  content: "";
+  position: absolute;
+  inset: -1.8rem -3rem;
+  z-index: -1;
+  border-radius: 4rem;
+  background: var(--scene-shade);
+  filter: blur(1.2rem);
+}
+.calm blockquote {
+  position: relative;
+  isolation: isolate;
+  max-width: 21em;
+  margin: 0;
+  font: 400 clamp(1.3rem, 2.4vw, 2rem) / 1.8 var(--read);
+  text-wrap: balance;
+}
+.breath {
+  display: grid;
+  place-items: center;
+  width: 9.5rem;
+  height: 9.5rem;
+  font: 600 1.15rem var(--ui);
+}
+.breath > * {
+  grid-area: 1 / 1;
+}
+.breath i {
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--scene-ink);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--scene-shade) 45%, transparent 72%);
+  animation: breath 10s ease-in-out infinite;
+}
+.breath b {
+  animation: breath-word 10s ease-in-out infinite;
+}
+.breath b + b {
+  animation-delay: -5s;
+}
+[data-motion="off"] .breath b + b {
+  display: none;
+}
+.calm .themes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 1rem max(1.2rem, env(safe-area-inset-bottom));
+  padding: 0.35rem 0.6rem;
+  border-radius: 2rem;
+  background: var(--scene-shade);
+}
+@keyframes breath {
+  0%,
+  100% {
+    transform: scale(0.62);
+  }
+  45%,
+  55% {
+    transform: scale(1.08);
+  }
+}
+@keyframes breath-word {
+  0%,
+  38% {
+    opacity: 1;
+  }
+  50%,
+  88% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* The parts of a scene follow the pointer, the nearer the further (src/data/near.ts) */
+[data-near] .scene svg > * {
+  translate: calc(var(--px, 0) * var(--depth, 0) * -17px) calc(var(--py, 0) * var(--depth, 0) * -8px);
+  transition: translate 1.4s ease-out;
+}
+
 .themes {
   display: grid;
   grid-template-columns: repeat(4, 2.75rem);
@@ -334,5 +551,43 @@
   to {
     transform: translateX(40px) scaleY(1.15) skewX(7deg);
     opacity: 1;
+  }
+}
+
+@media (max-width: 56rem) {
+  .band {
+    align-items: flex-start;
+    min-height: 19rem;
+    border-radius: 1.4rem;
+  }
+  .band.low {
+    align-items: center;
+    min-height: 7.5rem;
+  }
+  .band .words {
+    padding: 1.1rem 1.3rem;
+  }
+  .band::before {
+    background: linear-gradient(var(--scene-shade) 60%, transparent 92%);
+  }
+  .band.low::before {
+    background: linear-gradient(270deg, var(--scene-shade) 60%, transparent);
+  }
+  .band blockquote {
+    font-size: 1.3rem;
+    line-height: 1.7;
+  }
+  .horizon {
+    height: 10rem;
+  }
+}
+@media (max-height: 34rem) {
+  .calm-words {
+    gap: 0.8rem;
+    padding-block: 0.8rem;
+  }
+  .breath {
+    width: 5.5rem;
+    height: 5.5rem;
   }
 }

@@ -31,6 +31,8 @@ No UI framework. The styles are plain CSS in `src/styles/`, joined by `global.cs
 
 A theme is a block in `theme.css`, a label and a browser colour in `src/data/theme.ts`, and a scene in `src/data/themeScenes/` (one file per theme, drawn from `parts.ts`, moved by the classes in `scenes.css`). `tests/themes.test.ts` checks all of them and the contrast. `qs-theme` may also be `auto` (the device) or `time` (the hour: `DAY_THEMES`, used by `theme.ts` and the inline script in `Base.astro`). `Scene.astro` shows the scene of the chosen theme; with motion off it is paused, not stopped.
 
+`Band.astro` puts words on a scene (the home page, and `low` for page titles); `Base.astro` adds the scene above the footer, but never on reading pages. `src/data/near.ts` tells the styles where the pointer is (`--px`, `--py`): scenes shift, cards tilt. Parts of a page below the screen fade in (`.soon`, set only by the script).
+
 The home page (`src/pages/index.astro`) holds lists chosen at build time, and its scripts pick from them by the reader's date. Quotations are copied from the translations into `src/data/quotes.ts`; one that no longer matches its text is left out.
 
 Behaviour is plain scripts in `src/components/`, and reader state lives only in `localStorage` under `qs-*` keys (settings, per-page scroll position `qs-pos:<url>`, `qs-last`). `/reading/`, `/bookmarks/` and `/settings/` are built from that state; reading pages also write `qs-seen` (url → last opened, for ordering). Shared progress logic is in `src/data/progress.ts`. Saved settings are applied by an inline script in `src/layouts/Base.astro` before first paint. Keep existing key names so readers' saved data survives.

@@ -3,6 +3,8 @@
 // A section with too little to show is left out.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Band from '../components/Band.astro';
+import Calm from '../components/Calm.astro';
 import NoWorks from '../components/NoWorks.astro';
 import Cover from '../components/Cover.astro';
 import WorkCard from '../components/WorkCard.astro';
@@ -68,8 +70,13 @@ const start = arches[first]?.works[0];
     if (location.hash === '#all-marks') location.replace('/bookmarks/');
     else if (/^#(q|genres|forms|authors|shelves|status|length|sort)=/.test(location.hash)) location.replace('/library/' + location.hash);
   </script>
-  <p class="date" id="date">&nbsp;</p>
-  <h1 id="greeting">قراءة اليوم</h1>
+  <Band>
+    <h1 class="unseen">قراءة اليوم</h1>
+    <p class="date" id="date">&nbsp;</p>
+    {quotes.length > 0 && <><blockquote id="quote">{quotes[0].text}</blockquote><a id="quote-from" href={quotes[0].url}>{quotes[0].from}</a></>}
+    <button type="button" data-calm aria-haspopup="dialog">لحظة هدوء</button>
+  </Band>
+  <Calm />
   {works.length === 0 && <NoWorks />}
   {start && (
   <section class="hero" id="hero" aria-label="اختيارات اليوم">
@@ -94,13 +101,16 @@ const start = arches[first]?.works[0];
   <script is:inline>
     // Runs before the first paint, so the works of another day never flash.
     (function () {
-      var now = new Date(), hour = now.getHours();
+      var now = new Date(), day = Math.floor((now - now.getTimezoneOffset() * 60000) / 86400000);
       document.getElementById('date').textContent = now.toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
-      document.getElementById('greeting').textContent = hour < 5 || hour >= 17 ? 'مساء القراءة' : 'صباح القراءة';
+      var data = JSON.parse(document.getElementById('home-data').textContent);
+      var quote = data.quotes[day % data.quotes.length], from = document.getElementById('quote-from');
+      if (quote) {
+        document.getElementById('quote').textContent = quote.text;
+        from.textContent = quote.from; from.href = quote.url;
+      }
       var hero = document.getElementById('hero');
       if (!hero) return;
-      var data = JSON.parse(document.getElementById('home-data').textContent);
-      var day = Math.floor((now - now.getTimezoneOffset() * 60000) / 86400000);
       var buttons = hero.querySelectorAll('.arch'), pick = document.getElementById('pick');
       var today = data.arches.map(function (a) { return a.works[day % a.works.length]; });
       function show(i) {
@@ -164,12 +174,6 @@ const start = arches[first]?.works[0];
       <a href={authors[0].url}>كل الأعمال</a>
     </section>
     )}
-    {quotes.length > 0 && (
-    <section class="panel quote" id="quote" aria-label="اقتباس اليوم">
-      <blockquote>{quotes[0].text}</blockquote>
-      <a href={quotes[0].url}>{quotes[0].from}</a>
-    </section>
-    )}
   </div>
   <template id="card"><WorkCard /></template>
   <template id="row"><li><a><span class="art" aria-hidden="true"><img alt="" width="480" height="650" loading="lazy" decoding="async" /></span><span><b></b><small></small></span><em></em></a></li></template>
@@ -186,10 +190,9 @@ const start = arches[first]?.works[0];
   type Data = {
     works: Work[];
     authors: { name: string; cover: string; about: string; url: string }[];
-    quotes: { text: string; from: string; url: string }[];
   };
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-  const { works, authors, quotes } = JSON.parse($('home-data').textContent!) as Data;
+  const { works, authors } = JSON.parse($('home-data').textContent!) as Data;
   const now = new Date();
   const day = Math.floor((now.getTime() - now.getTimezoneOffset() * 60000) / 86400000);
   /** The same choice all day, another one tomorrow, with as many authors as there are. */
@@ -253,11 +256,5 @@ const start = arches[first]?.works[0];
     $('author').querySelector('h3')!.textContent = author.name;
     $('author').querySelector('p')!.textContent = author.about;
     $('author').querySelector('a')!.href = author.url;
-  }
-  const quote = quotes[day % quotes.length];
-  if (quote) {
-    $('quote').querySelector('blockquote')!.textContent = quote.text;
-    $('quote').querySelector('a')!.textContent = quote.from;
-    $('quote').querySelector('a')!.href = quote.url;
   }
 </script>

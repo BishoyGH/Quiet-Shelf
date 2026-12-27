@@ -1,11 +1,26 @@
 /* The page of a work: its cover in an arched window on a gold ledge, and the chapters */
 .work {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: 20.5rem minmax(0, 1fr);
   gap: 3.5rem;
   align-items: center;
   max-width: 66rem;
   margin: 1rem auto 3rem;
+}
+/* A glow in the colours of the cover, around the window only: the words beside it keep their contrast */
+.window > .aura {
+  position: absolute;
+  inset: -4rem -3.5rem;
+  z-index: -1;
+  padding: 0;
+  border: 0;
+  background: center / cover;
+  filter: blur(28px) saturate(1.2);
+  opacity: 0.5;
+  pointer-events: none;
+  mask: radial-gradient(closest-side, #000 45%, transparent);
 }
 .window {
   position: relative;

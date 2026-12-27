@@ -1,6 +1,7 @@
 ---
 // What the reader has started and finished, with totals. All of it is calculated on the device from the saved progress.
 import Base from '../layouts/Base.astro';
+import Band from '../components/Band.astro';
 import Scene from '../components/Scene.astro';
 import WorkCard from '../components/WorkCard.astro';
 import { COVERS } from '../data/covers';
@@ -10,7 +11,7 @@ const works = (await getWorks()).map(({ slug, url, title, author, authors, minut
 const tall = COVERS[0];
 ---
 <Base title="قراءاتي" description="الأعمال التي تقرؤها وما أنهيتَه">
-  <h1>قراءاتي</h1>
+  <Band low><h1>قراءاتي</h1></Band>
   <div id="reading-empty" class="nothing" hidden>
     <Scene />
     <p>لم تبدأ قراءة أي عمل بعد.</p>

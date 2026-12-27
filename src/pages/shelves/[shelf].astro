@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Band from '../../components/Band.astro';
 import BookCard from '../../components/BookCard.astro';
 import { countLabel, hoursLabel } from '../../data/labels';
 import { getShelves } from '../../data/works';
@@ -12,8 +13,10 @@ const { shelf, works, minutes } = Astro.props;
 ---
 <Base title={shelf.title} description={shelf.blurb}>
   <a class="back" href="/shelves/">→ الأرفف</a>
-  <h1>{shelf.title}</h1>
-  <p class="lead">{shelf.blurb} {countLabel(works.length)}، {hoursLabel(minutes)}.</p>
+  <Band low>
+    <h1>{shelf.title}</h1>
+    <p class="lead">{shelf.blurb} {countLabel(works.length)}، {hoursLabel(minutes)}.</p>
+  </Band>
   <div id="shelf-progress" class="progress-box" hidden>
     <span class="bar"><i></i></span>
     <p id="sp-text"></p>

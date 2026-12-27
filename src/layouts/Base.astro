@@ -7,6 +7,7 @@ import Marks from '../components/Marks.astro';
 import Logo from '../components/Logo.astro';
 import ThemeSwitch from '../components/ThemeSwitch.astro';
 import Footer from '../components/Footer.astro';
+import Scene from '../components/Scene.astro';
 import { site } from '../data/site';
 import { DAY_THEMES, THEME_COLORS } from '../data/theme';
 interface TocItem { href: string; title: string }
@@ -152,6 +153,7 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
           <button type="button" id="night-btn" aria-label="الوضع الليلي" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={MOON} /></svg></button>
         </div>
         <main id="main"><slot /></main>
+        <div class="horizon"><Scene shape="wide" /></div>
         <Footer />
       </div>
       <nav class="tabs" aria-label="التنقل الرئيسي">
@@ -177,15 +179,24 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
     <Pwa />
     <script>
       // Things that draw themselves when they come into view, and the phone's night button.
-      import { setTheme, themeBeforeNight } from '../data/theme';
+      import '../data/near';
+      import { motionOn, setTheme, themeBeforeNight } from '../data/theme';
       const seen = new IntersectionObserver((entries) => {
         for (const { target, isIntersecting } of entries) {
           if (!isIntersecting) continue;
           target.classList.add('in');
+          target.classList.remove('soon');
           seen.unobserve(target);
         }
       });
       document.querySelectorAll('[data-reveal]').forEach((el) => seen.observe(el));
+      // The parts of a page below the screen fade in. Only this script hides them, so without it nothing is missing.
+      if (motionOn())
+        document.querySelectorAll('.shell main > :is(section, ul, .trio)').forEach((el) => {
+          if (el.getBoundingClientRect().top < innerHeight) return;
+          el.classList.add('soon');
+          seen.observe(el);
+        });
 
       const night = document.getElementById('night-btn');
       const isNight = () => document.documentElement.dataset.theme === 'night';

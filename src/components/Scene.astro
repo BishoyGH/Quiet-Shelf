@@ -1,8 +1,12 @@
 ---
-// The scene of the chosen theme in an arched window on a gold ledge. It is drawn in the browser
-// (src/data/themeScenes/); until then, and without scripts, the window shows the colour of its sky.
+// The scene of the chosen theme: "window" is an arch on a gold ledge, "wide" fills its parent. It is drawn in the
+// browser (src/data/themeScenes/); until then, and without scripts, it shows the colour of its sky.
+interface Props { shape?: 'window' | 'wide' }
+const { shape = 'window' } = Astro.props;
 ---
-<div class="scene-window" aria-hidden="true"><div><div class="scene" data-shape="window"></div></div></div>
+{shape === 'window'
+  ? <div class="scene-window" aria-hidden="true"><div><div class="scene" data-shape="window"></div></div></div>
+  : <div class="scene" data-shape="wide" aria-hidden="true"></div>}
 <script>
   import { keepScene } from '../data/themeScenes';
   document.querySelectorAll<HTMLElement>('.scene[data-shape]').forEach(keepScene);

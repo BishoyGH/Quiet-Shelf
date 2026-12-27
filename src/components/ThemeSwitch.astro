@@ -1,9 +1,11 @@
 ---
 // A circle in the colours of each theme. The settings page also offers "follow the device" and "with the hour".
 import { THEME_LABELS } from '../data/theme';
+interface Props { named?: boolean }
+const { named = true } = Astro.props;
 ---
 <div class="themes" role="group" aria-label="السمة">
-  <p aria-hidden="true">السمة: <span id="theme-name"></span></p>
+  {named && <p aria-hidden="true">السمة: <span id="theme-name"></span></p>}
   {Object.entries(THEME_LABELS).map(([theme, label]) => <button type="button" data-set-theme={theme} aria-pressed="false" aria-label={label} title={label}><i data-theme={theme}></i></button>)}
 </div>
 <script>
