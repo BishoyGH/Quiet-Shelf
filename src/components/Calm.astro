@@ -1,0 +1,28 @@
+---
+// "A moment of calm": the scene over the whole screen, with a circle to breathe with, the quotation of the day and the
+// themes. Opened by the button with data-calm. The scene is drawn the first time it is opened.
+import ThemeSwitch from './ThemeSwitch.astro';
+---
+<dialog id="calm" class="calm" aria-label="لحظة هدوء" data-near>
+  <div class="scene" aria-hidden="true"></div>
+  <button type="button" class="close" aria-label="إغلاق">×</button>
+  <div class="calm-words">
+    <div class="breath" role="img" aria-label="تنفّس ببطء"><i></i><b>شهيق</b><b>زفير</b></div>
+    <blockquote></blockquote>
+  </div>
+  <ThemeSwitch named={false} />
+</dialog>
+<script>
+  import { keepScene } from '../data/themeScenes';
+  const calm = document.getElementById('calm') as HTMLDialogElement;
+  const scene = calm.querySelector<HTMLElement>('.scene')!;
+  document.querySelector('[data-calm]')?.addEventListener('click', () => {
+    calm.querySelector('blockquote')!.textContent = document.querySelector('.band blockquote')?.textContent ?? '';
+    if (!scene.dataset.shape) {
+      scene.dataset.shape = 'wide';
+      keepScene(scene);
+    }
+    calm.showModal();
+  });
+  calm.querySelector('.close')!.addEventListener('click', () => calm.close());
+</script>

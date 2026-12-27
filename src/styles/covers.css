@@ -49,6 +49,31 @@
 .card:is(:hover, :focus-visible) img {
   transform: scale(1.05);
 }
+/* It leans towards the pointer (src/data/near.ts), with a soft light on it */
+.card,
+.shelves a {
+  position: relative;
+  transition: transform 0.6s var(--ease);
+}
+[data-motion="on"] :is(.card, .shelves a):hover {
+  transform: perspective(1000px) rotateX(calc(var(--py, 0) * -3deg)) rotateY(calc(var(--px, 0) * 4deg)) translateY(-5px);
+}
+:is(.card, .shelves a) .art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(
+    circle at calc(50% + var(--px, 0) * 50%) calc(50% + var(--py, 0) * 50%),
+    #ffffff40,
+    transparent 45%
+  );
+  transition: opacity 0.5s;
+  pointer-events: none;
+}
+:is(.card, .shelves a):hover .art::after {
+  opacity: 1;
+}
 .cards4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

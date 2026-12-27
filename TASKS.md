@@ -542,7 +542,7 @@ Living scenes, approved by the owner from a mockup on 2026-12-27. The reference 
 - [x] **P7.13 Twelve themes, each with a scene.** Nine new themes, «مع الوقت» (the theme follows the hour), a drawn scene for each theme, and pickers that show them. The scene stands in an arched window at the end of a text and on pages with nothing to show.
   - Needs: P7.12
   - Done when: every theme passes the contrast test, themes saved before still work, and the scenes are still with motion off.
-- [ ] **P7.14 The richer interface.** On the home page a wide scene with the date and a quote of the day in place of the greeting, and «لحظة هدوء»; a low scene behind page titles and on the horizon above the footer; a glow behind a work's page; cards that tilt; sections that fade in.
+- [x] **P7.14 The richer interface.** On the home page a wide scene with the date and a quote of the day in place of the greeting, and «لحظة هدوء»; a low scene behind page titles and on the horizon above the footer; a glow behind a work's page; cards that tilt; sections that fade in.
   - Needs: P7.13
   - Done when: the quote is readable on every scene, the owner has the list of quotes in the pull request, and the home page runs at 55 frames per second or more on the owner's PC.
 - [ ] **P7.15 The cover engine.** Covers drawn in the browser from layers, with subtle motion, particles and parallax, by the same code that draws the still files (`src/covers/`).

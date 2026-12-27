@@ -1,0 +1,7 @@
+---
+// Words on the scene of the theme. "low" is the title of a page.
+import Scene from './Scene.astro';
+interface Props { low?: boolean }
+const { low = false } = Astro.props;
+---
+<div class:list={['band', low && 'low']} data-near><Scene shape="wide" /><div class="words"><slot /></div></div>
