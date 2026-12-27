@@ -11,7 +11,6 @@ import WorkCard from '../components/WorkCard.astro';
 import { countLabel, minutesLabel } from '../data/labels';
 import { coverPath } from '../data/covers';
 import { QUOTES } from '../data/quotes';
-import { ambienceOf } from '../data/scenes';
 import { site } from '../data/site';
 import { authorsWithWorks, getShelves, getWorks, shuffle, type WorkData } from '../data/works';
 import '../styles/home.css';
@@ -37,7 +36,7 @@ const arches = [
         cover: coverPath(w.slug),
         start: w.chapters[0],
         contents: w.kind === 'story' ? '' : w.url,
-        ambience: ambienceOf(w),
+        plan: w.plan,
       })),
   }))
   .filter((a) => a.works.length > 0);
@@ -60,7 +59,7 @@ const quotes = QUOTES.flatMap(({ slug, text }) => {
   return found ? [{ text: `«${text}»`, from: `من «${work.title}»، ${work.author}`, url: work.url }] : [];
 });
 
-const small = ({ slug, url, title, author, minutes, color, chapters }: WorkData) => ({ slug, url, title, author, minutes, color, chapters });
+const small = ({ slug, url, title, author, minutes, color, plan, chapters }: WorkData) => ({ slug, url, title, author, minutes, color, plan, chapters });
 const data = { arches, first, authors, quotes, works: works.map(small) };
 const start = arches[first]?.works[0];
 ---
@@ -123,7 +122,7 @@ const start = arches[first]?.works[0];
       }
       buttons.forEach(function (b, i) {
         b.querySelector('img').src = today[i].cover;
-        b.dataset.ambience = today[i].ambience;
+        b.querySelector('.art').dataset.cover = today[i].plan;
         b.setAttribute('aria-label', data.arches[i].label + ': ' + today[i].title);
         b.addEventListener('click', function () {
           show(i);
@@ -154,7 +153,7 @@ const start = arches[first]?.works[0];
     <div class="rule" data-reveal><h2>الأرفف</h2><a href="/shelves/">كل الأرفف</a></div>
     <ul class="shelves">
       {shelves.map(({ shelf, cover, works: own }) => (
-        <li><a href={`/shelves/${shelf.slug}/`}><Cover slug={cover.slug} color={cover.color} shape="wide" /><span><b>{shelf.title}</b><small>{countLabel(own.length)}</small></span></a></li>
+        <li><a href={`/shelves/${shelf.slug}/`}><Cover slug={cover.slug} color={cover.color} plan={cover.plan} shape="wide" /><span><b>{shelf.title}</b><small>{countLabel(own.length)}</small></span></a></li>
       ))}
     </ul>
   </section>
@@ -179,7 +178,6 @@ const start = arches[first]?.works[0];
   <template id="row"><li><a><span class="art" aria-hidden="true"><img alt="" width="480" height="650" loading="lazy" decoding="async" /></span><span><b></b><small></small></span><em></em></a></li></template>
 </Base>
 <script>
-  import { addAmbience } from '../data/ambience';
   import { type CardWork, cardOf } from '../data/card';
   import { coverPath } from '../data/covers';
   import { minutesLabel } from '../data/labels';
@@ -203,10 +201,6 @@ const start = arches[first]?.works[0];
     const turns = new Map(order.map((w, i) => [w, turn(w, i)]));
     return order.sort((a, b) => turns.get(a)! - turns.get(b)!).slice(0, count);
   };
-
-  document.querySelectorAll<HTMLElement>('.arch').forEach((arch) =>
-    addAmbience(arch.querySelector('.art')!, arch.dataset.ambience as Parameters<typeof addAmbience>[1]),
-  );
 
   // Works that fill the time: as close to it as leaves four to choose from
   const card = $<HTMLTemplateElement>('card');

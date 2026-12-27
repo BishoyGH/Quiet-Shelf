@@ -2,10 +2,8 @@
 import { expect, test } from 'bun:test';
 import { existsSync, readdirSync } from 'node:fs';
 import sharp from 'sharp';
-import { dumpedWorks } from '../scripts/covers';
-import { drawCover } from '../scripts/covers/draw';
+import { drawCover, dumpedWorks } from '../scripts/covers';
 import { COVERS, coverPath } from '../src/data/covers';
-import { sceneOf } from '../src/data/scenes';
 
 const works = dumpedWorks();
 const expected = works.flatMap((w) => COVERS.map((c) => coverPath(w.slug, c.name)));
@@ -26,7 +24,7 @@ test('covers have the sizes that the pages declare', async () => {
 });
 
 test('every kind of scene draws, and the same work always gives the same picture', () => {
-  const one = [...new Map(works.map((w) => [sceneOf(w), w])).values()];
+  const one = [...new Map(works.map((w) => [w.kind, w])).values()];
   for (const w of one)
     expect(
       drawCover(w, 48, 65)

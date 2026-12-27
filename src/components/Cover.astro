@@ -1,9 +1,10 @@
 ---
 // The drawn cover of a work (made by scripts/covers.ts). It fills the width it is given; the page sets the height.
-// It says nothing that the title beside it does not say, so it is hidden from screen readers.
+// It says nothing that the title beside it does not say, so it is hidden from screen readers. With `plan` it may move
+// (src/covers/watch.ts).
 import { COVERS, coverPath, type CoverShape } from '../data/covers';
-interface Props { slug: string; color?: string; shape?: CoverShape; eager?: boolean }
-const { slug, color, shape = 'tall', eager = false } = Astro.props;
+interface Props { slug: string; color?: string; plan?: string; shape?: CoverShape; eager?: boolean }
+const { slug, color, plan, shape = 'tall', eager = false } = Astro.props;
 const { width, height } = COVERS.find((c) => c.name === shape)!;
 ---
-<span class="art" style={color && `--c:${color}`} aria-hidden="true"><img src={coverPath(slug, shape)} alt="" width={width} height={height} loading={eager ? 'eager' : 'lazy'} decoding="async" /></span>
+<span class="art" data-cover={plan} style={color && `--c:${color}`} aria-hidden="true"><img src={coverPath(slug, shape)} alt="" width={width} height={height} loading={eager ? 'eager' : 'lazy'} decoding="async" /></span>

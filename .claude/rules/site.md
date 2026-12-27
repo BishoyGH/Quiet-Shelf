@@ -4,7 +4,6 @@ paths:
   - "public/**"
   - "scripts/build-sw.ts"
   - "scripts/covers.ts"
-  - "scripts/covers/**"
 ---
 
 # The site
@@ -34,6 +33,10 @@ A theme is a block in `theme.css`, a label and a browser colour in `src/data/the
 `Band.astro` puts words on a scene (the home page, and `low` for page titles); `Base.astro` adds the scene above the footer, but never on reading pages. `src/data/near.ts` tells the styles where the pointer is (`--px`, `--py`): scenes shift, cards tilt. Parts of a page below the screen fade in (`.soon`, set only by the script).
 
 The home page (`src/pages/index.astro`) holds lists chosen at build time, and its scripts pick from them by the reader's date. Quotations are copied from the translations into `src/data/quotes.ts`; one that no longer matches its text is left out.
+
+Covers are drawn by `src/covers/`, for the files (`scripts/covers.ts`) and again in the browser, where their parts move. A scene (`scenes/`, one file per kind, put together from `parts/`) draws on `x.c` and calls `x.lay(name, depth, motion)` before each part that moves by itself: depth 0 is the sky, 1.3 the front. In the files `lay` does nothing, so a change to a scene that only divides it must not change a pixel. Rules for a scene: a new layer after a glow if something stands in front of it, and `x.cover()` before a wall that hides the sky. A motion is a class in `live.css`, a member of `Motion` and a worth in `stack.ts`: `join` joins the layers that lose least until a cover has 8 canvases (6 on a phone).
+
+`watch.ts` moves only covers on the screen that are at least 90 px wide, 6 at a time (3 on a phone), never on reading pages. A cover carries its scene and colours in `data-cover` (`plan.ts`), so the script names no unpublished work. What clips a cover has `overflow: clip`, since `hidden` would stop the movement with the scroll. Look at all scenes in `/dev/covers/` and `/dev/covers/wide/` (dev server only, motion switched on in the settings).
 
 Behaviour is plain scripts in `src/components/`, and reader state lives only in `localStorage` under `qs-*` keys (settings, per-page scroll position `qs-pos:<url>`, `qs-last`). `/reading/`, `/bookmarks/` and `/settings/` are built from that state; reading pages also write `qs-seen` (url → last opened, for ordering). Shared progress logic is in `src/data/progress.ts`. Saved settings are applied by an inline script in `src/layouts/Base.astro` before first paint. Keep existing key names so readers' saved data survives.
 

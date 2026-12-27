@@ -1,12 +1,17 @@
 import { getCollection } from 'astro:content';
+import { writePlan } from '../covers/plan';
 import { getBooks } from './catalogue';
 import { seeded } from './random';
-import { authorsOf, isMultiChapter, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
+import { planOf } from './scenes';
+import { authorsOf, isMultiChapter, isRussian, type Shelf, shelves, shelvesOf, worksOf, workUrl } from './site';
 
 // Per-work data shared by the home library and the shelf pages: chapter URLs, reading time
 // from the real text, shelf membership. Entries whose text is not on this branch are skipped.
 const WPM = 180; // quiet Arabic reading speed; only used for the length labels
 const words = (t: string) => (t.match(/\S+/g) || []).length;
+
+/** How the cover is drawn, for Cover.astro. */
+export const planOfBook = (b: Parameters<typeof isRussian>[0]) => writePlan(planOf({ ...b, russian: isRussian(b) }));
 
 let built: ReturnType<typeof readWorks> | undefined;
 /** The works with text. Counting their words is slow, so a build does it once; the dev server follows changes. */
@@ -40,6 +45,7 @@ async function readWorks() {
       year: b.year,
       genres: b.genres,
       color: b.color,
+      plan: planOfBook(b),
       blurb: b.blurb,
       shelves: shelvesOf(b).map((s) => s.slug),
       chapters: isMultiChapter(b) ? own.map((c) => `/books/${c.id}/`) : [workUrl(b)],

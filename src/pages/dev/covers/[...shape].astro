@@ -1,0 +1,43 @@
+---
+// Development only: every kind of cover scene, all moving. /dev/covers/ is tall, /dev/covers/wide/ wide.
+import Base from '../../../layouts/Base.astro';
+import Cover from '../../../components/Cover.astro';
+import { getBooks } from '../../../data/catalogue';
+import { KINDS, paletteOf } from '../../../data/scenes';
+import { planOfBook } from '../../../data/works';
+import '../../../styles/library.css';
+
+export const getStaticPaths = () => (import.meta.env.DEV ? [{ params: { shape: undefined } }, { params: { shape: 'wide' } }] : []);
+const shape = Astro.params.shape === 'wide' ? 'wide' : 'tall';
+const books = await getBooks();
+// A kind that no work has yet is drawn as if for the first work
+const covers = KINDS.map((kind) => {
+  const own = books.find((b) => planOfBook(b).startsWith(`${kind} `));
+  const { slug, color, genres } = own ?? books[0];
+  return { kind, slug, color, plan: own ? planOfBook(own) : `${kind} ${paletteOf({ slug, genres }, kind)}` };
+});
+---
+<Base title="الأغلفة المتحركة">
+  <h1>الأغلفة المتحركة</h1>
+  <ul class={shape === 'wide' ? 'cards4' : 'wall'}>
+    {covers.map(({ kind, slug, color, plan }) => (
+      <li><a class={shape === 'wide' ? 'card' : 'book'} href={shape === 'wide' ? '/dev/covers/' : '/dev/covers/wide/'} data-plan={plan} data-slug={slug}>
+        <Cover slug={slug} color={color} shape={shape} eager /><b dir="ltr">{kind}</b><small></small>
+      </a></li>
+    ))}
+  </ul>
+</Base>
+<script>
+  // All at once, unlike on the other pages (covers/watch.ts), with the names of the layers and the time to draw them.
+  import { raise } from '../../../covers/live';
+  import { readPlan } from '../../../covers/plan';
+  for (const link of document.querySelectorAll<HTMLElement>('[data-plan]')) {
+    await new Promise((next) => setTimeout(next, 30));
+    const art = link.querySelector<HTMLElement>('.art')!;
+    const start = performance.now();
+    raise(art, readPlan(link.dataset.slug!, link.dataset.plan!));
+    const layers = [...art.querySelectorAll<HTMLElement>('.layer')].map((l) => l.dataset.name);
+    link.querySelector('small')!.textContent = `${layers.length} · ${Math.round(performance.now() - start)} ms`;
+    link.title = layers.join('\n');
+  }
+</script>

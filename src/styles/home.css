@@ -144,9 +144,6 @@ main > section {
   width: 14.75rem;
   height: 21rem;
 }
-.arch:not([aria-pressed="true"]) .am {
-  display: none;
-}
 
 .rule .slide {
   box-shadow: var(--shadow);

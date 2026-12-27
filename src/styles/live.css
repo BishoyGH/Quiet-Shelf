@@ -1,0 +1,375 @@
+/* The moving covers (src/covers/live.ts): a stack of layers over the still picture. --d is the depth of a layer, from 0
+   for the sky to about 1.3 for what is in front. Every layer is a little larger than the picture, the nearer the more, so
+   that its edge never shows. Motions: transform and opacity only. */
+.stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  scale: 1.06;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  pointer-events: none;
+}
+.stage.up {
+  opacity: 1;
+}
+[data-motion="off"] .stage {
+  display: none;
+}
+.stage :is(span, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+/* The camera moves slowly from side to side, follows the pointer, and comes closer to a cover that is pointed at */
+.stage .layer {
+  translate: calc(var(--px, 0) * var(--d) * -2.2%) calc(var(--py, 0) * var(--d) * -1.4%);
+  scale: calc(1.02 + var(--d) * 0.08);
+  transition:
+    translate 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    scale 1.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  animation: live-camera 19s ease-in-out infinite alternate;
+}
+:is(a, button, .window):is(:hover, :focus-visible) .layer {
+  scale: calc(1.03 + var(--d) * 0.14);
+}
+.stage .moves {
+  animation: 0s ease-in-out infinite alternate;
+  animation-delay: calc(var(--n) * -1.7s);
+}
+.stage .next {
+  top: -100%;
+}
+.stage .lit {
+  animation: live-lit 4.4s ease-in-out infinite;
+  animation-delay: calc(var(--n, 1) * -0.9s);
+}
+/* While the page scrolls, the picture moves a little behind its frame */
+@supports (animation-timeline: view()) {
+  .stage {
+    animation: live-scroll linear both;
+    animation-timeline: view();
+  }
+}
+.stage .twinkle {
+  animation-name: live-twinkle;
+  animation-duration: 4.5s;
+}
+.stage :is(.glow, .haze, .rays) {
+  animation-name: live-glow;
+  animation-duration: 7s;
+}
+.stage .drift {
+  animation-name: live-drift;
+  animation-duration: 38s;
+}
+.stage .birds {
+  animation-name: live-birds;
+  animation-duration: 46s;
+}
+.stage .sway {
+  transform-origin: 50% 100%;
+  animation-name: live-sway;
+  animation-duration: 6.5s;
+}
+.stage .sway-top {
+  transform-origin: 50% 0;
+  animation-name: live-sway;
+  animation-duration: 7.5s;
+}
+.stage :is(.curtain, .curtain2) {
+  transform-origin: 50% 0;
+  animation-name: live-curtain;
+  animation-duration: 9s;
+}
+.stage .shimmer {
+  animation-name: live-shimmer;
+  animation-duration: 3.6s;
+}
+.stage .ripple {
+  animation-name: live-ripple;
+  animation-duration: 7s;
+}
+.stage .bob {
+  transform-origin: 50% 72%;
+  animation-name: live-bob;
+  animation-duration: 5.5s;
+}
+.stage .breathe {
+  transform-origin: 50% 100%;
+  animation-name: live-breathe;
+  animation-duration: 4.8s;
+}
+.stage .float {
+  animation-name: live-float;
+  animation-duration: 11s;
+}
+.stage .flame {
+  animation-name: live-flame;
+  animation-duration: 2.2s;
+}
+.stage .beam {
+  animation-name: live-beam;
+  animation-duration: 9s;
+}
+.stage .tail {
+  animation-name: live-tail;
+  animation-duration: 3.8s;
+}
+.stage .smoke {
+  animation-name: live-smoke;
+  animation-duration: 9s;
+}
+.stage .rumble {
+  animation-name: live-rumble;
+  animation-duration: 1.3s;
+}
+.stage .swim {
+  animation-name: live-swim;
+  animation-duration: 17s;
+}
+.stage .dust {
+  animation-name: live-dust;
+  animation-duration: 15s;
+}
+.stage .spin {
+  animation: spin 46s linear infinite;
+}
+.stage .blink {
+  animation: live-blink 6s linear infinite;
+}
+.stage .meteor {
+  animation: live-meteor 13s ease-in infinite;
+}
+.stage .fall {
+  animation: live-fall 26s linear infinite;
+}
+.stage .rain {
+  animation: live-fall 2.6s linear infinite;
+}
+.stage .rise {
+  animation: live-fall 24s linear infinite reverse;
+}
+.stage .petals {
+  animation: live-fall 34s linear infinite;
+}
+@keyframes live-scroll {
+  from {
+    transform: translateY(1.8%);
+  }
+  to {
+    transform: translateY(-1.8%);
+  }
+}
+@keyframes live-camera {
+  from {
+    transform: translate(calc(var(--d) * -1.5%), calc(var(--d) * .6%));
+  }
+  to {
+    transform: translate(calc(var(--d) * 1.5%), calc(var(--d) * -.6%));
+  }
+}
+@keyframes live-twinkle {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes live-glow {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes live-drift {
+  from {
+    transform: translateX(-5%);
+  }
+  to {
+    transform: translateX(5%);
+  }
+}
+@keyframes live-birds {
+  from {
+    transform: translate(16%, 3%);
+  }
+  to {
+    transform: translate(-16%, -5%);
+  }
+}
+@keyframes live-sway {
+  from {
+    transform: skewX(-0.8deg);
+  }
+  to {
+    transform: skewX(0.8deg);
+  }
+}
+@keyframes live-curtain {
+  from {
+    transform: skewX(-0.5deg);
+  }
+  to {
+    transform: skewX(0.9deg) scaleX(1.01);
+  }
+}
+@keyframes live-shimmer {
+  from {
+    opacity: 0.35;
+    transform: translateX(-.6%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(.6%);
+  }
+}
+@keyframes live-ripple {
+  from {
+    transform: translateX(-2%);
+  }
+  to {
+    transform: translateX(2%);
+  }
+}
+@keyframes live-bob {
+  from {
+    transform: translateY(-.5%) rotate(-0.9deg);
+  }
+  to {
+    transform: translateY(.7%) rotate(0.9deg);
+  }
+}
+@keyframes live-breathe {
+  from {
+    transform: none;
+  }
+  to {
+    transform: scale(1.004, 1.014);
+  }
+}
+@keyframes live-float {
+  from {
+    transform: translateY(-1.3%);
+  }
+  to {
+    transform: translateY(1.3%);
+  }
+}
+@keyframes live-flame {
+  0% {
+    transform: scale(1) skewX(-2deg);
+  }
+  45% {
+    transform: scale(0.93, 1.09) skewX(1deg);
+  }
+  100% {
+    transform: scale(1.05, 0.95) skewX(3deg);
+  }
+}
+@keyframes live-beam {
+  from {
+    transform: rotate(-3deg);
+    opacity: 0.6;
+  }
+  to {
+    transform: rotate(3deg);
+    opacity: 1;
+  }
+}
+@keyframes live-tail {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: rotate(6deg);
+  }
+}
+@keyframes live-blink {
+  0%,
+  94%,
+  100% {
+    transform: none;
+  }
+  97% {
+    transform: scaleY(0.08);
+  }
+}
+@keyframes live-smoke {
+  from {
+    transform: none;
+    opacity: 1;
+  }
+  to {
+    transform: translate(1.5%, -1.8%);
+    opacity: 0.65;
+  }
+}
+@keyframes live-rumble {
+  from {
+    transform: translateY(-.08%);
+  }
+  to {
+    transform: translateY(.12%);
+  }
+}
+@keyframes live-swim {
+  from {
+    transform: translateX(9%);
+  }
+  to {
+    transform: translateX(-9%);
+  }
+}
+@keyframes live-fall {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes live-lit {
+  0%,
+  100% {
+    opacity: 0.78;
+  }
+  22% {
+    opacity: 1;
+  }
+  38% {
+    opacity: 0.86;
+  }
+  64% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.83;
+  }
+}
+@keyframes live-meteor {
+  0%,
+  90% {
+    opacity: 0;
+    transform: translate(14%, -9%);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-22%, 14%);
+  }
+}
+@keyframes live-dust {
+  from {
+    transform: translate(-2%, 2%);
+    opacity: 0.4;
+  }
+  to {
+    transform: translate(2%, -3%);
+    opacity: 1;
+  }
+}

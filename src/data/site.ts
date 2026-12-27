@@ -203,3 +203,6 @@ export const inShelf = (s: Shelf, b: Book): boolean =>
 
 export const worksOf = <T extends Book>(s: Shelf, list: T[]): T[] => list.filter((b) => inShelf(s, b));
 export const shelvesOf = (b: Book): Shelf[] => shelves.filter((s) => inShelf(s, b));
+
+/** A Russian work gets onion domes on its cover. */
+export const isRussian = (b: Book) => shelvesOf(b).some((s) => s.slug === 'russian-literature');

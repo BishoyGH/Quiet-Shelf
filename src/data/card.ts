@@ -2,7 +2,15 @@
 import { type CoverShape, coverPath } from './covers';
 import { minutesLabel } from './labels';
 
-export type CardWork = { slug: string; url: string; title: string; author: string; minutes: number; color: string };
+export type CardWork = {
+  slug: string;
+  url: string;
+  title: string;
+  author: string;
+  minutes: number;
+  color: string;
+  plan: string;
+};
 type Options = {
   href?: string;
   /** How much is read, from 0 to 1: adds a progress bar */
@@ -16,7 +24,9 @@ export function cardOf(template: HTMLTemplateElement, work: CardWork, options: O
   const li = document.createElement('li');
   li.append(template.content.cloneNode(true));
   li.querySelector('a')!.href = href;
-  li.querySelector<HTMLElement>('.art')!.style.setProperty('--c', work.color);
+  const art = li.querySelector<HTMLElement>('.art')!;
+  art.style.setProperty('--c', work.color);
+  art.dataset.cover = work.plan;
   li.querySelector('img')!.src = coverPath(work.slug, shape);
   li.querySelector('b')!.textContent = work.title;
   li.querySelector('small')!.textContent = `${work.author} · ${minutesLabel(work.minutes)}`;

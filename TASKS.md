@@ -518,7 +518,7 @@ For every batch: one work per pull request for long works, several short stories
 
 Redesign, approved by the owner from mockups on 2026-12-23. The reference is `docs/mockups/redesign.html` (open it in a browser). Day is pale green with white cards, night is emerald and gold, paper stays warm; titles were in Aref Ruqaa until P7.12. URLs, `qs-*` keys, theme values and offline behaviour do not change. The home page and library must look full with 20 works and stay usable with 215.
 
-- [x] **P7.7 Redesign: artwork.** A drawn cover for every work, tall and wide, made by `bun run covers` (`scripts/covers/`).
+- [x] **P7.7 Redesign: artwork.** A drawn cover for every work, tall and wide, made by `bun run covers` (`src/covers/`).
   - Needs: nothing
   - Done when: every work has both covers, and a test fails if one is missing.
 - [x] **P7.8 Redesign: foundation, logo and home.** Theme variables and styles split by area, sidebar and bottom tab bar, the "two windows" logo and icons, a `Cover` component, and the new home page (three arches, pick by time, continue reading, shelves).
@@ -545,7 +545,7 @@ Living scenes, approved by the owner from a mockup on 2026-12-27. The reference 
 - [x] **P7.14 The richer interface.** On the home page a wide scene with the date and a quote of the day in place of the greeting, and «لحظة هدوء»; a low scene behind page titles and on the horizon above the footer; a glow behind a work's page; cards that tilt; sections that fade in.
   - Needs: P7.13
   - Done when: the quote is readable on every scene, the owner has the list of quotes in the pull request, and the home page runs at 55 frames per second or more on the owner's PC.
-- [ ] **P7.15 The cover engine.** Covers drawn in the browser from layers, with subtle motion, particles and parallax, by the same code that draws the still files (`src/covers/`).
+- [x] **P7.15 The cover engine.** Covers drawn in the browser from layers, with subtle motion, particles and parallax, by the same code that draws the still files (`src/covers/`).
   - Needs: P7.14
   - Done when: no still file changed, all scenes move in the gallery without gaps, and the library runs at 55 frames per second or more on the owner's PC.
 - [ ] **P7.16 New cover scenes.** Library, waterfall, balloon, harbour and Nile, given only to works that they suit better than their present scene.

@@ -17,7 +17,7 @@ const list = await getShelves();
   <ul class="shelf-grid">
     {list.map(({ shelf, works, minutes, cover }) => (
       <li><a class="card" href={`/shelves/${shelf.slug}/`}>
-        <Cover slug={cover.slug} color={cover.color} shape="wide" />
+        <Cover slug={cover.slug} color={cover.color} plan={cover.plan} shape="wide" />
         <span class="body"><b>{shelf.title}</b><small>{countLabel(works.length)} · {hoursLabel(minutes)}</small><span class="blurb">{shelf.blurb}</span></span>
       </a></li>
     ))}
