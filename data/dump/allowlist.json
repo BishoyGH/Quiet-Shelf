@@ -454,5 +454,21 @@
     "check": "leftovers",
     "value": "ها ها",
     "reason": "Laughter in direct speech, as in the original (Ха-ха, Хе-хе)."
+  },
+  {
+    "id": "01a2b760-f1dc-705b-ad8e-e76d1681e0f1",
+    "work": "dracula",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic: لا حاجة إليه"
+  },
+  {
+    "id": "01a2b760-fa98-7220-8a42-9129413d271c",
+    "work": "dracula",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "German article 'die' in the quoted line, in Arabic letters"
   }
 ]

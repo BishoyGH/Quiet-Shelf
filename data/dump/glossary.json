@@ -3184,6 +3184,118 @@
     "work": "myths-of-greece-and-rome"
   },
   {
+    "id": "01a2b761-02d0-733e-8a45-954ce28717cc",
+    "english": "Dacians",
+    "originalForm": null,
+    "arabic": "الداقيون",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-098f-7708-ad6c-8fd4f88bca2f",
+    "english": "Huns",
+    "originalForm": null,
+    "arabic": "الهون",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-0eae-77bd-9622-7b631b871042",
+    "english": "Mittel Land",
+    "originalForm": null,
+    "arabic": "ميتل لاند",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-1324-7728-924e-2387929c09ef",
+    "english": "Hampstead Heath",
+    "originalForm": null,
+    "arabic": "هامبستد هيث",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-1838-72b4-a963-9fc41e3a4cee",
+    "english": "Westminster Gazette",
+    "originalForm": null,
+    "arabic": "صحيفة «وستمنستر غازيت»",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-1cc6-7576-ad37-977dd72aaa65",
+    "english": "Pall Mall Gazette",
+    "originalForm": null,
+    "arabic": "صحيفة «بال مال غازيت»",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-2117-744c-826e-83576fb28e97",
+    "english": "Dailygraph",
+    "originalForm": null,
+    "arabic": "صحيفة «الدايلي غراف»",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-275d-76ca-bd7a-c07d8d8d7435",
+    "english": "bloofer lady",
+    "originalForm": null,
+    "arabic": "السيدة «الدميلة»",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-2b59-76db-a4b5-ed43a82949b7",
+    "english": "Vampire",
+    "originalForm": null,
+    "arabic": "مصاص دماء",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-2f38-71a6-a9cb-6f428daae1c9",
+    "english": "King Laugh",
+    "originalForm": null,
+    "arabic": "الملك ضحك",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-32d4-70bf-a7d6-e7ac87e7d11e",
+    "english": "Smollet",
+    "originalForm": null,
+    "arabic": "سموليت",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-3701-7632-a66f-290ceb008a49",
+    "english": "Thomas Snelling",
+    "originalForm": null,
+    "arabic": "توماس سنيلينغ",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-3b43-7477-8a75-e5ac940089d4",
+    "english": "Sam Bloxam",
+    "originalForm": null,
+    "arabic": "سام بلوكسام",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
+    "id": "01a2b761-3f92-7183-947d-2f4c23f055e0",
+    "english": "Geordie",
+    "originalForm": null,
+    "arabic": "جوردي",
+    "notes": null,
+    "work": "dracula"
+  },
+  {
     "id": "01d5586928efba74",
     "english": "Eaglet",
     "originalForm": null,
