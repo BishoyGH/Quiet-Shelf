@@ -6,7 +6,7 @@ import type { CoverPlan } from './plan';
 import { type Canvas2D, join, layered } from './stack';
 
 /** Motions that go on and on: a second copy follows the first. */
-const ENDLESS = new Set(['fall', 'petals', 'rain', 'rise']);
+const ENDLESS = new Set(['fall', 'petals', 'rain', 'rise', 'water']);
 
 const canvasOf = (width: number, height: number) => {
   const canvas = document.createElement('canvas');

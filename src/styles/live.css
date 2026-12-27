@@ -146,6 +146,9 @@
 .stage .fall {
   animation: live-fall 26s linear infinite;
 }
+.stage .water {
+  animation: live-fall 5s linear infinite;
+}
 .stage .rain {
   animation: live-fall 2.6s linear infinite;
 }
