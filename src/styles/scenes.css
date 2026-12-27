@@ -295,7 +295,7 @@
 }
 
 /* Motions: transform and opacity only. Many parts set their own duration and start in the markup. */
-.scene :is(.sway, .tail, .hang, .bob, .breathe, .glow, .flame, .flap, .spin, .ring, .aurora, .fall > *) {
+.scene :is(.sway, .tail, .hang, .bob, .breathe, .glow, .flame, .flap, .spin, .ring, .aurora, .pulse, .step, .fall > *) {
   transform-box: fill-box;
 }
 .scene .sway {
@@ -372,9 +372,104 @@
 .scene .meteor {
   animation: meteor 17s ease-in infinite;
 }
+.scene .bubble {
+  animation: bubble 12s ease-in infinite;
+}
+.scene .cross {
+  animation: cross 60s linear infinite;
+}
+.scene .float {
+  animation: drift 16s ease-in-out infinite alternate;
+}
+.scene .gust {
+  animation: gust 10s ease-in-out infinite;
+}
+.scene .pulse {
+  transform-origin: 50% 100%;
+  animation: pulse 3s ease-in-out infinite alternate;
+}
+.scene .ray {
+  animation: ray 9s ease-in-out infinite alternate;
+}
+.scene .step {
+  transform-origin: 50% 100%;
+  animation: step 2.2s ease-in-out infinite alternate;
+}
 .scene .fall > * {
   transform-origin: 50% 50%;
   animation: turn 5s ease-in-out infinite alternate;
+}
+@keyframes bubble {
+  0% {
+    opacity: 0;
+    transform: translate(0, 20px);
+  }
+  12% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(9px, -180px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-7px, -400px);
+  }
+}
+@keyframes cross {
+  from {
+    transform: translateX(1150px);
+  }
+  to {
+    transform: translateX(-420px);
+  }
+}
+@keyframes drift {
+  from {
+    transform: translateY(-7px);
+  }
+  to {
+    transform: translateY(8px);
+  }
+}
+@keyframes gust {
+  0%,
+  45% {
+    opacity: 0;
+    transform: translateX(-90px);
+  }
+  70% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(170px);
+  }
+}
+@keyframes pulse {
+  from {
+    transform: scale(1.06, 0.92);
+  }
+  to {
+    transform: scale(0.9, 1.1);
+  }
+}
+@keyframes ray {
+  from {
+    opacity: 0.35;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(14px);
+  }
+}
+@keyframes step {
+  from {
+    transform: rotate(-1.2deg);
+  }
+  to {
+    transform: translateY(-2px) rotate(1.2deg);
+  }
 }
 @keyframes sway {
   from {

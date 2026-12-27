@@ -10,11 +10,15 @@ const LOAD: Record<Theme, () => Promise<{ default: SceneArt }>> = {
   lilac: () => import('./lilac'),
   autumn: () => import('./autumn'),
   snow: () => import('./snow'),
+  forest: () => import('./forest'),
+  sand: () => import('./sand'),
   paper: () => import('./paper'),
   dusk: () => import('./dusk'),
   rain: () => import('./rain'),
   cairo: () => import('./cairo'),
   aurora: () => import('./aurora'),
+  deep: () => import('./deep'),
+  space: () => import('./space'),
   night: () => import('./night'),
 };
 const loaded = new Map<Theme, SceneArt>();
@@ -40,6 +44,7 @@ export async function drawScene(box: HTMLElement, theme: Theme, shape: SceneShap
   box.dataset.scene = theme;
   const art = loaded.get(theme);
   if (art) return paint(box, art, shape);
+  box.replaceChildren(); // the plain sky, and not the scene of another theme, while it loads
   try {
     const late = await loadScene(theme);
     if (box.dataset.scene === theme) paint(box, late, shape);

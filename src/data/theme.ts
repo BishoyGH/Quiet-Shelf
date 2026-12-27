@@ -8,11 +8,15 @@ export const THEME_LABELS = {
   lilac: 'خزامى',
   autumn: 'خريف',
   snow: 'ثلج',
+  forest: 'غابة',
+  sand: 'رمال',
   paper: 'ورق',
   dusk: 'غروب',
   rain: 'مطر',
   cairo: 'فوانيس',
   aurora: 'شفق',
+  deep: 'أعماق',
+  space: 'فضاء',
   night: 'ليل',
 };
 export type Theme = keyof typeof THEME_LABELS;
@@ -28,11 +32,15 @@ export const THEME_COLORS: Record<Theme, string> = {
   lilac: '#f0ecf7',
   autumn: '#f9eedd',
   snow: '#edf3f8',
+  forest: '#e9eedb',
+  sand: '#f8e6da',
   paper: '#f3ead6',
   dusk: '#2a1726',
   rain: '#0d1626',
   cairo: '#1a1430',
   aurora: '#071c26',
+  deep: '#062746',
+  space: '#101014',
   night: '#05261f',
 };
 /** The theme of each part of the day, with the hour at which it ends. Base.astro uses the same list. */
