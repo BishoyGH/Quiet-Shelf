@@ -598,3 +598,6 @@ Faults found outside a review session. Anyone can add one.
 - [x] **BUG.11 Hover on the current page in the side menu.** The hover style replaced the background of the current page and kept its text colour: dark green on dark green at night, white on white by day.
   - Needs: nothing
   - Done when: the current page keeps its own colours on hover, and no other link or button has unreadable text on hover in any theme.
+- [x] **BUG.12 Poems run together.** The lines of a stanza are plain line breaks in the text, and the page showed them as spaces, so a poem read as one paragraph of prose.
+  - Needs: nothing
+  - Done when: each line of a poem starts on a line of its own, and prose looks as before.

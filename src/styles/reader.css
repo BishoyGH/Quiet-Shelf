@@ -113,6 +113,7 @@ body:has(.reading) {
   overflow-wrap: break-word;
 }
 .prose p {
+  white-space: pre-line; /* a line break in a text is one of a poem */
   margin: 0 0 1.1em;
   text-align: justify;
   /* Chrome puts the space of a justified line inside words where Amiri kerns two words together */
