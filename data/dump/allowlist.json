@@ -454,5 +454,85 @@
     "check": "leftovers",
     "value": "ها ها",
     "reason": "Laughter in direct speech, as in the original (Ха-ха, Хе-хе)."
+  },
+  {
+    "id": "01a2b75b-2f0b-7253-bdce-a9141d3fa2a0",
+    "work": "a-daughter-of-albion",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "هه هه",
+    "reason": "Laughter in direct speech, as in the original (Хе-хе-хе)."
+  },
+  {
+    "id": "01a2b75b-3493-75de-b50d-f2952f06eb25",
+    "work": "a-work-of-art",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "لا لا",
+    "reason": "Repeated refusal in direct speech, as in the original (Ни-ни-ни)."
+  },
+  {
+    "id": "01a2b75b-37e5-75aa-89eb-f6a6174959a4",
+    "work": "nerves",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "was wollen Sie",
+    "reason": "German in the original: the governess speaks it, and the context makes the meaning clear."
+  },
+  {
+    "id": "01a2b75b-3bef-727c-bd40-468ee694e3aa",
+    "work": "nerves",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Was wollen Sie doch",
+    "reason": "German in the original: the governess speaks it, and the context makes the meaning clear."
+  },
+  {
+    "id": "01a2b75b-40df-7523-9f9a-f6ad9890663b",
+    "work": "nerves",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Was wollen Sie noch",
+    "reason": "German in the original: the governess speaks it, and the context makes the meaning clear."
+  },
+  {
+    "id": "01a2b75b-4497-7024-a056-0f54c3fc414b",
+    "work": "nerves",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "Ich will",
+    "reason": "German in the original: Vaksin tries to speak it, and says it in Arabic straight after."
+  },
+  {
+    "id": "01a2b75b-48b7-7158-b64c-0ae0b7aabb47",
+    "work": "nerves",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Hesitation in broken-off speech; the standard verb, not dialect."
+  },
+  {
+    "id": "01a2b75b-97f7-7723-9dda-88619bfd4afc",
+    "work": "a-daughter-of-albion",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "زي",
+    "reason": "The standard noun for a costume (в костюме Адама), not the dialect word."
+  },
+  {
+    "id": "01a2b75b-9bd3-75de-aaa0-8176d53ca3f1",
+    "work": "boots",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The standard verb (it means), not dialect."
+  },
+  {
+    "id": "01a2b75b-9fad-7173-a784-88275beb4e50",
+    "work": "a-happy-ending",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The standard verb (that means), and hesitation in broken-off speech; not dialect."
   }
 ]

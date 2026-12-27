@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 35,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -31,7 +31,16 @@
       "position": 1
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "خاتمة سعيدة",
+      "note": null,
+      "bodyHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "draftSession": "b2754d6c-6a7f-4964-b1e5-dac579ad9250"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -65,9 +74,94 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-930e-75f6-a37a-1f8ca1d40bf8",
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "sourceHash": "21abd6f1699daa6439b126650f38a1b9bc88f6e9a05e7cfe512b972b9f4adb6a",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49 44:50 45:51 46:52 47:53"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2b75a-96e3-73e8-b7a1-a30f9725f816",
+      "chapter": 1,
+      "sourceId": "01a2939f-930e-75f6-a37a-1f8ca1d40bf8",
+      "session": "b2754d6c-6a7f-4964-b1e5-dac579ad9250",
+      "at": "2026-12-27T11:54:57.123Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "b210086286bbb83106cd4da07d12187e61dcf4f2f35d0fe1fca3ad14878b9d15",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2b75e-a329-707b-a9a8-d56f5310bf28",
+      "chapter": 1,
+      "session": "b2754d6c-6a7f-4964-b1e5-dac579ad9250",
+      "sourceHash": "21abd6f1699daa6439b126650f38a1b9bc88f6e9a05e7cfe512b972b9f4adb6a",
+      "textHash": "389aa6dc995986ce43eaabe7477d63fc4e9f2bdef891c264fa5d42bd4c61ee86",
+      "reason": "The owner was asked which of the five works of the batch they approve, and answered all on 2026-12-27, without remarks. They did not say if they read every text in full.",
+      "at": "2026-12-27T11:59:22.408Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

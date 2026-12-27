@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 32,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -27,7 +27,16 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "تحفة فنية",
+      "note": null,
+      "bodyHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "draftSession": "b2754d6c-6a7f-4964-b1e5-dac579ad9250"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,9 +70,94 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-b283-755a-a683-82075dd65d3b",
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "sourceHash": "c77ec02b6b7ff7b8b9c794d94abb7abe4f836849a1170a4bf776be86ccc6f7d2",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48 43:49"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2b757-f5c6-7310-95fe-0368f24b53b6",
+      "chapter": 1,
+      "sourceId": "01a2939f-b283-755a-a683-82075dd65d3b",
+      "session": "b2754d6c-6a7f-4964-b1e5-dac579ad9250",
+      "at": "2026-12-27T11:52:04.806Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "96355bc169eea3fde9633d5362aa8d801a2e0b178d783c5ef8756e31fe198158",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2b75e-7ef7-76e4-9b48-a6a87804c0c1",
+      "chapter": 1,
+      "session": "b2754d6c-6a7f-4964-b1e5-dac579ad9250",
+      "sourceHash": "c77ec02b6b7ff7b8b9c794d94abb7abe4f836849a1170a4bf776be86ccc6f7d2",
+      "textHash": "bc7cd00ee26de7bc31a2507bd5393a9dac9a91a9bc3040d3de8148e189b25b30",
+      "reason": "The owner was asked which of the five works of the batch they approve, and answered all on 2026-12-27, without remarks. They did not say if they read every text in full.",
+      "at": "2026-12-27T11:59:13.142Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
