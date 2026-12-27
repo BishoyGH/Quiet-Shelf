@@ -72,6 +72,61 @@ dialog::backdrop {
 .set-row .slide button {
   padding-inline: 0.25rem;
 }
+.set-row .help {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+/* A small picture of each theme's scene */
+.scenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr));
+  gap: 0.9rem 0.75rem;
+}
+.scenes button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.thumb {
+  display: block;
+  height: 7.4rem;
+  margin-bottom: 0.3rem;
+  overflow: hidden;
+  border-radius: 9rem 9rem 0.6rem 0.6rem;
+  background: var(--sky);
+  transition: transform 0.4s var(--ease);
+}
+.scenes button:hover .thumb {
+  transform: translateY(-4px);
+}
+.scenes button:is([aria-pressed="true"], :focus-visible) {
+  font-weight: 600;
+}
+/* The ring of the chosen one is drawn by the button, in the colours of the page and not of the pictured theme */
+.scenes button {
+  position: relative;
+}
+.scenes [aria-pressed="true"]::before {
+  content: "";
+  position: absolute;
+  inset: -4px -4px auto;
+  height: calc(7.4rem + 8px);
+  border: 3px solid var(--acc);
+  border-radius: 9rem 9rem 0.85rem 0.85rem;
+}
+.scenes [aria-pressed="true"]:hover .thumb {
+  transform: none;
+}
+.by-auto {
+  background: linear-gradient(115deg, #e4f1df 50%, #0b4543 50%);
+}
+.by-time {
+  background: linear-gradient(#0b4543, #fad7c8 30%, #e4f1df 52%, #a84f63 76%, #33245f);
+}
 .f-amiri {
   font-family: "Amiri", serif;
 }

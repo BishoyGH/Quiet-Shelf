@@ -1,5 +1,6 @@
 /* Colours and shared sizes. Every other stylesheet uses these variables only.
-   The saved theme names are older than the design: "green" is the day theme. */
+   The saved theme names are older than the design: "green" is the day theme.
+   A theme may be set on any element, such as a picture that chooses it, so each one sets every colour. */
 :root,
 [data-theme="green"] {
   --bg: #edf3ef;
@@ -12,10 +13,108 @@
   --on-acc: #fff;
   --gold: #c79a45; /* lines and ornaments, never text */
   --gold-text: #7a5912;
-  --panel: #0b4a3d; /* deep green panels, in every theme */
+  --panel: #0b4a3d; /* deep panels, dark in every theme */
   --panel-light: #1a6b59;
   --page: #fff; /* behind the text while reading */
+  --sky: #e4f1df; /* of the theme's scene, until it is drawn */
+  --scene-ink: #0d2c25; /* words on the scene */
+  --scene-shade: #fffc; /* and the shade behind them */
   --shadow: 0 12px 30px -14px #0d2c2544;
+}
+[data-theme="sea"] {
+  --bg: #e7f1f6;
+  --card: #fff;
+  --fg: #0f2a3d;
+  --muted: #46606f;
+  --line: #cbdde7;
+  --ctl: #6a8595;
+  --acc: #124a6b;
+  --on-acc: #fff;
+  --gold: #c79a45;
+  --gold-text: #735410;
+  --panel: #124a6b;
+  --panel-light: #2272a0;
+  --page: #fbfdfe;
+  --shadow: 0 12px 30px -14px #0f2a3d44;
+  --sky: #d9eef4;
+  --scene-ink: #0f2a3d;
+  --scene-shade: #fffc;
+}
+[data-theme="rose"] {
+  --bg: #faecea;
+  --card: #fffafa;
+  --fg: #3b1f27;
+  --muted: #74505a;
+  --line: #edd3d0;
+  --ctl: #9a7078;
+  --acc: #8a3350;
+  --on-acc: #fff;
+  --gold: #c79a55;
+  --gold-text: #7a4f12;
+  --panel: #7a2e48;
+  --panel-light: #a8506b;
+  --page: #fff8f6;
+  --shadow: 0 12px 30px -14px #3b1f2744;
+  --sky: #fad7c8;
+  --scene-ink: #3b1f27;
+  --scene-shade: #fff2eecc;
+}
+[data-theme="lilac"] {
+  --bg: #f0ecf7;
+  --card: #fff;
+  --fg: #2a2140;
+  --muted: #5f5477;
+  --line: #dcd4ea;
+  --ctl: #81769b;
+  --acc: #55408c;
+  --on-acc: #fff;
+  --gold: #c29a50;
+  --gold-text: #735212;
+  --panel: #463575;
+  --panel-light: #6f59ab;
+  --page: #fcfaff;
+  --shadow: 0 12px 30px -14px #2a214044;
+  --sky: #e6d9f0;
+  --scene-ink: #2a2140;
+  --scene-shade: #f7f2ffcc;
+}
+[data-theme="autumn"] {
+  --bg: #f9eedd;
+  --card: #fffaf0;
+  --fg: #3a2012;
+  --muted: #6f5040;
+  --line: #ecd8bb;
+  --ctl: #94705a;
+  --acc: #9a4318;
+  --on-acc: #fff;
+  --gold: #c08a35;
+  --gold-text: #7a4f0c;
+  --panel: #7c3412;
+  --panel-light: #a8521f;
+  --page: #fff9ee;
+  --shadow: 0 12px 30px -14px #3a201244;
+  --sky: #f9dfb2;
+  --scene-ink: #3a2012;
+  --scene-shade: #fff3dccc;
+}
+[data-theme="snow"] {
+  --bg: #edf3f8;
+  --card: #fff;
+  --fg: #1b2c42;
+  --muted: #50647a;
+  --line: #d3dfea;
+  --ctl: #6c8197;
+  --acc: #2d5680;
+  --on-acc: #fff;
+  --gold: #c79a45;
+  --gold-text: #735410;
+  --panel: #274a70;
+  --panel-light: #3f6d99;
+  --page: #fcfdff;
+  --shadow: 0 12px 30px -14px #1b2c4244;
+  --sky: #dbe8f3;
+  --scene-ink: #1b2c42;
+  --scene-shade: #ffffffcc;
 }
 [data-theme="paper"] {
   --bg: #f3ead6;
@@ -24,10 +123,97 @@
   --muted: #655538;
   --line: #dfd2b5;
   --ctl: #8c7c5c;
+  --acc: #0b4a3d;
+  --on-acc: #fff;
   --gold: #b98a34;
   --gold-text: #75530d;
+  --panel: #0b4a3d;
+  --panel-light: #1a6b59;
   --page: #f8f1e0;
+  --sky: #e3c998;
+  --scene-ink: #33291a;
+  --scene-shade: #fdf3dccc;
   --shadow: 0 12px 30px -14px #33291a44;
+}
+[data-theme="dusk"] {
+  --bg: #2a1726;
+  --card: #3b2235;
+  --fg: #fbeadb;
+  --muted: #d6b8b8;
+  --line: #5a384f;
+  --ctl: #ab8595;
+  --acc: #f0a878;
+  --on-acc: #2a1726;
+  --gold: #e8b878;
+  --gold-text: #f0c48c;
+  --panel: #4f2742;
+  --panel-light: #8a4558;
+  --page: #2a1726;
+  --shadow: 0 14px 34px -14px #000a;
+  --sky: #a84f63;
+  --scene-ink: #fff0dc;
+  --scene-shade: #3a1a38;
+  color-scheme: dark;
+}
+[data-theme="rain"] {
+  --bg: #0d1626;
+  --card: #17243c;
+  --fg: #e9eef8;
+  --muted: #adbbd2;
+  --line: #2b3d5d;
+  --ctl: #7489aa;
+  --acc: #a9c8f0;
+  --on-acc: #0d1626;
+  --gold: #d9b973;
+  --gold-text: #e6cb8c;
+  --panel: #182c4f;
+  --panel-light: #2d4e82;
+  --page: #0d1626;
+  --shadow: 0 14px 34px -14px #000a;
+  --sky: #263f66;
+  --scene-ink: #e9eef8;
+  --scene-shade: #0d1626cc;
+  color-scheme: dark;
+}
+[data-theme="cairo"] {
+  --bg: #1a1430;
+  --card: #282044;
+  --fg: #f6ecd9;
+  --muted: #c3b6d2;
+  --line: #42366a;
+  --ctl: #8d7db4;
+  --acc: #f0c26a;
+  --on-acc: #1a1430;
+  --gold: #e8bd66;
+  --gold-text: #f2cf86;
+  --panel: #332659;
+  --panel-light: #5c4590;
+  --page: #1a1430;
+  --shadow: 0 14px 34px -14px #000a;
+  --sky: #33245f;
+  --scene-ink: #f6ecd9;
+  --scene-shade: #1a1430dd;
+  color-scheme: dark;
+}
+[data-theme="aurora"] {
+  --bg: #071c26;
+  --card: #0f2c38;
+  --fg: #e8f6f2;
+  --muted: #a9c9c9;
+  --line: #1f4a56;
+  --ctl: #6c9ca3;
+  --acc: #7fe0c0;
+  --on-acc: #071c26;
+  --gold: #d9c27a;
+  --gold-text: #e6d391;
+  --panel: #0e3c48;
+  --panel-light: #1d6a72;
+  --page: #071c26;
+  --shadow: 0 14px 34px -14px #000a;
+  --sky: #0a2c3c;
+  --scene-ink: #e8f6f2;
+  --scene-shade: #071c26;
+  color-scheme: dark;
 }
 [data-theme="night"] {
   --bg: #05261f;
@@ -41,7 +227,11 @@
   --gold: #dcb768;
   --gold-text: #e6c784;
   --panel: #0c4437;
+  --panel-light: #1a6b59;
   --page: #05261f;
+  --sky: #0b4543;
+  --scene-ink: #f5eeda;
+  --scene-shade: #05261fcc;
   --shadow: 0 14px 34px -14px #000a;
   color-scheme: dark;
 }

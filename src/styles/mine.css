@@ -17,9 +17,6 @@ main > section {
   max-width: 28rem;
   margin: 0 0 1rem;
 }
-.night-window {
-  margin-bottom: 1rem;
-}
 
 .totals {
   display: grid;

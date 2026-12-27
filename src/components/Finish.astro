@@ -1,6 +1,7 @@
 ---
 // The end of a chapter: the next chapter, or at the end of a work the way back and works like it.
 import Ornament from './Ornament.astro';
+import Scene from './Scene.astro';
 import WorkCard from './WorkCard.astro';
 import { getWorks, similarTo } from '../data/works';
 interface Props { workSlug: string; next?: { href: string; title: string }; back: { href: string; label: string } }
@@ -10,6 +11,7 @@ const work = works.find((w) => w.slug === workSlug);
 const similar = work ? similarTo(work, works).slice(0, 2) : [];
 ---
 <section class="finish" id="finish" aria-label={next ? 'نهاية الفصل' : 'نهاية العمل'}>
+  <Scene />
   <Ornament />
   <h2>{next ? 'انتهى الفصل' : 'انتهت القراءة'}</h2>
   <p>{next ? `التالي: ${next.title}` : 'أحسنتَ، وصلتَ إلى النهاية.'}</p>

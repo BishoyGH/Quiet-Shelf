@@ -35,7 +35,7 @@ These have no unfinished dependencies, in suggested order:
 | Authority | The original language wins. An English translation is only a helper. |
 | Original editions | Public-domain text is enough, including from a later academic edition (for example Chekhov 1974–83, or Dal's Andersen). Only the author's text is used, never notes, variants or commentary, and the edition is recorded. |
 | Scope | Every work is translated again from its original with `qs translate`. The 20 works of the launch set are done. The old texts of the other 195 were removed on 2026-12-24, so that they cannot influence the new ones (owner decision); they are in git, commit `afbcc89`. |
-| Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). |
+| Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). The scene of a theme may appear around a work, such as at its end, never beside or between its text (owner decision, 2026-12-27). |
 | Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
 | Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
 | Growth | A target of 1,000 works, 700 stories, 150 novels and 150 non-fiction books, split by first genre (`qs candidate targets`). It is reached in stages of 50, 100, 250, 500 and 1,000 works, each with all three forms; after each one, the cost and what the owner liked decide the next. Non-fiction whose science or history is outdated gets a short note for the reader. New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
@@ -536,6 +536,21 @@ Redesign, approved by the owner from mockups on 2026-12-23. The reference is `do
 - [x] **P7.12 Titles in IBM Plex Sans Arabic.** Owner decision, 2026-12-24, after comparing six fonts in the browser: some words were hard to read in Aref Ruqaa. Titles and the site's name use the interface font in weight 600, and long titles take a second line instead of being cut.
   - Needs: P7.11
   - Done when: no page uses Aref Ruqaa, and no title is cut on a phone, a tablet or a desktop.
+
+Living scenes, approved by the owner from a mockup on 2026-12-27. The reference is `docs/mockups/scenes/` (`bun docs/mockups/scenes/serve.ts` shows it over the pages of a build). Every motion is slow, uses only `transform` and `opacity`, rests off screen and stops with the motion setting. Nothing moves beside the text while reading.
+
+- [x] **P7.13 Twelve themes, each with a scene.** Nine new themes, «مع الوقت» (the theme follows the hour), a drawn scene for each theme, and pickers that show them. The scene stands in an arched window at the end of a text and on pages with nothing to show.
+  - Needs: P7.12
+  - Done when: every theme passes the contrast test, themes saved before still work, and the scenes are still with motion off.
+- [ ] **P7.14 The richer interface.** On the home page a wide scene with the date and a quote of the day in place of the greeting, and «لحظة هدوء»; a low scene behind page titles and on the horizon above the footer; a glow behind a work's page; cards that tilt; sections that fade in.
+  - Needs: P7.13
+  - Done when: the quote is readable on every scene, the owner has the list of quotes in the pull request, and the home page runs at 55 frames per second or more on the owner's PC.
+- [ ] **P7.15 The cover engine.** Covers drawn in the browser from layers, with subtle motion, particles and parallax, by the same code that draws the still files (`src/covers/`).
+  - Needs: P7.14
+  - Done when: no still file changed, all scenes move in the gallery without gaps, and the library runs at 55 frames per second or more on the owner's PC.
+- [ ] **P7.16 New cover scenes.** Library, waterfall, balloon, harbour and Nile, given only to works that they suit better than their present scene.
+  - Needs: P7.15
+  - Done when: the pull request shows each changed cover before and after.
 
 ## P8 Later
 
