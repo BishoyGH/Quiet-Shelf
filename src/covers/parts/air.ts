@@ -53,15 +53,29 @@ export function particles(s: Scene) {
       c.fillRect(x - R, y - R, R * 2, R * 2);
     }
   };
-  if (/library|window|candle|corridor|stage|chess/.test(kind)) {
+  if (/library|clock|mirror|samovar|violin|cave|window|candle|corridor|stage|chess/.test(kind)) {
     s.lay('dust', 1.3, 'dust');
     dots(12, '#ffe6b0', 0.012, 0.1);
     dots(8, '#fff2d0', 0.02, 0.1);
-  } else if (/field|forest|house|flowers|castle|graves|shroom/.test(kind)) {
+  } else if (/field|forest|house|flowers|castle|graves|shroom|swamp|pond/.test(kind)) {
     const colour = night ? '#ffe98a' : '#fffbe0';
     s.lay('fireflies', 1.3, 'dust');
     dots(9, colour, 0.018, 0.5);
     dots(7, colour, 0.028, 0.5);
+  }
+  if (kind === 'campfire') {
+    s.lay('sparks', 1.1, 'rise');
+    for (let i = 0; i < 26; i++) {
+      c.fillStyle = al(i % 3 ? '#ffb03c' : '#fff0b0', 0.4 + r() * 0.5);
+      c.beginPath();
+      c.arc(W / 2 + (r() - 0.5) * U * 0.34, r() * H, U * (0.002 + r() * 0.003), 0, 7);
+      c.fill();
+    }
+  }
+  if (/castle|graves/.test(kind)) {
+    s.lay('bats', 0.5, 'bats');
+    c.fillStyle = s.near;
+    for (let i = 0; i < 5; i++) bat(c, W * (0.3 + r() * 0.4), s.hz * (0.25 + r() * 0.4), U * (0.018 + r() * 0.014));
   }
   if (/flowers|birch|ruins/.test(kind)) {
     s.lay('petals', 1.35, 'petals');
@@ -73,3 +87,16 @@ export function particles(s: Scene) {
     }
   }
 }
+
+const bat = (c: Scene['c'], x: number, y: number, s: number) => {
+  c.beginPath();
+  c.moveTo(x, y + s * 0.4);
+  for (const d of [1, -1]) {
+    if (d < 0) c.moveTo(x, y + s * 0.4);
+    c.quadraticCurveTo(x + d * s * 0.4, y - s * 0.1, x + d * s * 0.9, y + s * 0.35);
+    c.quadraticCurveTo(x + d * s * 1.1, y, x + d * s * 1.7, y + s * 0.1);
+    c.quadraticCurveTo(x + d * s * 1.1, y - s * 0.75, x + d * s * 0.2, y - s * 0.1);
+    c.lineTo(x, y - s * 0.3);
+  }
+  c.fill();
+};

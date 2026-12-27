@@ -10,6 +10,7 @@ export type Motion =
   | 'beam'
   | 'birds'
   | 'blink'
+  | 'bats'
   | 'bob'
   | 'breathe'
   | 'curtain'
@@ -25,6 +26,8 @@ export type Motion =
   | 'petals'
   | 'rain'
   | 'rays'
+  | 'ride'
+  | 'ring'
   | 'ripple'
   | 'rise'
   | 'rumble'
@@ -34,6 +37,7 @@ export type Motion =
   | 'sway'
   | 'sway-top'
   | 'swim'
+  | 'swing'
   | 'tail'
   | 'twinkle'
   | 'water';
@@ -127,9 +131,31 @@ const planes = (layers: Layer[]) => layers.reduce((sum, l) => sum + Number(!!l.c
 
 /** What a scene loses when a motion stops: most for the parts that it is about, little for the air around them. */
 const WORTH: Record<Motion, number> = {
-  ...{ beam: 3, blink: 3, flame: 3, spin: 3, tail: 3, water: 3 },
-  ...{ fall: 1.5, petals: 1.5, rain: 1.5, rise: 1.5, bob: 1.2, curtain: 1.2, curtain2: 1.2, smoke: 1.2, swim: 1.2 },
-  ...{ twinkle: 0.9, breathe: 0.6, float: 0.6, rays: 0.5, shimmer: 0.5, sway: 0.5, 'sway-top': 0.5, dust: 0.5 },
+  ...{ beam: 3, blink: 3, flame: 3, spin: 3, swing: 3, tail: 3, water: 3 },
+  ...{
+    fall: 1.5,
+    petals: 1.5,
+    rain: 1.5,
+    rise: 1.5,
+    bob: 1.2,
+    curtain: 1.2,
+    curtain2: 1.2,
+    smoke: 1.2,
+    swim: 1.2,
+    ride: 1.2,
+  },
+  ...{
+    twinkle: 0.9,
+    breathe: 0.6,
+    bats: 0.9,
+    ring: 0.8,
+    float: 0.6,
+    rays: 0.5,
+    shimmer: 0.5,
+    sway: 0.5,
+    'sway-top': 0.5,
+    dust: 0.5,
+  },
   ...{ meteor: 0.4, birds: 0.3, ripple: 0.3, rumble: 0.3, drift: 0.2, glow: 0.2, haze: 0.1, '': 0 },
 };
 

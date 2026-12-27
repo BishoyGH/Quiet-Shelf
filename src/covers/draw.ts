@@ -75,7 +75,7 @@ export function draw(w: CoverPlan, W: number, H: number, stack: Stack) {
   mountains(s);
   s.lay('ground', 0.3);
   (scenes[w.kind] ?? landscape)(s);
-  if (w.kind === 'snow' || (w.kind === 'birch' && w.colours === 'snow')) snow(s);
+  if (w.kind === 'snow' || w.kind === 'sleigh' || (w.kind === 'birch' && w.colours === 'snow')) snow(s);
   if (s.live) particles(s);
 }
 

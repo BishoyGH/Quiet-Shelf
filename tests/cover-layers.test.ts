@@ -29,11 +29,15 @@ const ALWAYS = [
   'rain',
   'rise',
   'smoke',
+  'ride',
   'spin',
   'swim',
+  'swing',
   'tail',
   'water',
 ];
+
+const INDOORS = 'candle cave clock corridor library mirror samovar stage under violin'.split(' ');
 
 for (const most of [6, 8])
   test(`a cover of ${most} layers keeps the motions that it is about`, () => {
@@ -48,7 +52,7 @@ for (const most of [6, 8])
   }, 30_000); // every cover is drawn
 
 test('an indoor scene leaves out the sky that its wall hides', () => {
-  for (const plan of works.filter((w) => ['candle', 'corridor', 'library', 'stage', 'under'].includes(w.kind)))
+  for (const plan of works.filter((w) => INDOORS.includes(w.kind)))
     expect(
       layersOf(plan).some((l) => l.motion === 'drift' || l.motion === 'birds'),
       plan.slug,

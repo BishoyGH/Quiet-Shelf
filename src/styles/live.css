@@ -143,6 +143,20 @@
 .stage .meteor {
   animation: live-meteor 13s ease-in infinite;
 }
+.stage .bats {
+  animation: live-bats 21s ease-in-out infinite;
+}
+.stage .ride {
+  animation-name: live-ride;
+  animation-duration: 1.9s;
+}
+.stage .ring {
+  animation: live-ring 4.5s ease-out infinite;
+}
+.stage .swing {
+  animation-name: live-swing;
+  animation-duration: 1.7s;
+}
 .stage .fall {
   animation: live-fall 26s linear infinite;
 }
@@ -327,6 +341,47 @@
   }
   to {
     transform: translateX(-9%);
+  }
+}
+@keyframes live-bats {
+  0%,
+  100% {
+    transform: translate(-9%, 4%) scale(0.96);
+  }
+  30% {
+    transform: translate(2%, -5%);
+  }
+  60% {
+    transform: translate(10%, 2%) scale(1.04);
+  }
+  80% {
+    transform: translate(1%, 6%);
+  }
+}
+@keyframes live-ride {
+  from {
+    transform: translate(-.4%, .15%) rotate(-0.25deg);
+  }
+  to {
+    transform: translate(.5%, -.35%) rotate(0.3deg);
+  }
+}
+@keyframes live-ring {
+  from {
+    transform: scale(0.3);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+@keyframes live-swing {
+  from {
+    transform: rotate(-6deg);
+  }
+  to {
+    transform: rotate(6deg);
   }
 }
 @keyframes live-fall {

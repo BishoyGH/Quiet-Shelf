@@ -551,6 +551,12 @@ Living scenes, approved by the owner from a mockup on 2026-12-27. The reference 
 - [x] **P7.16 New cover scenes.** Library, waterfall, balloon, harbour and Nile, given only to works that they suit better than their present scene.
   - Needs: P7.15
   - Done when: the pull request shows each changed cover before and after.
+- [x] **P7.17 Nine more cover scenes.** Campfire, violin, mirror, clock, cave, swamp, samovar, sleigh and pond, for works whose present scene says nothing about them; bats over castles and graves. Asked for by the owner on 2026-12-27.
+  - Needs: P7.16
+  - Done when: the pull request shows each changed cover before and after.
+- [ ] **P7.18 Four more themes.** Sand, forest, the deep sea and space, each with its own scene and new motions. Asked for by the owner on 2026-12-27.
+  - Needs: P7.13
+  - Done when: every theme passes the contrast test, the pickers fit on a phone and on a low desktop window, and the quote is readable on every scene.
 
 ## P8 Later
 
