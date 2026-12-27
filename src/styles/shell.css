@@ -20,7 +20,15 @@
 .logo .page-a {
   fill: var(--acc);
 }
-:is([data-theme="dusk"], [data-theme="rain"], [data-theme="cairo"], [data-theme="aurora"], [data-theme="night"])
+:is(
+    [data-theme="dusk"],
+    [data-theme="rain"],
+    [data-theme="cairo"],
+    [data-theme="aurora"],
+    [data-theme="deep"],
+    [data-theme="space"],
+    [data-theme="night"]
+  )
   .logo
   .page-a {
   fill: var(--fg);
@@ -281,5 +289,20 @@ footer p {
 @media (display-mode: standalone) {
   body {
     overscroll-behavior-y: none;
+  }
+}
+/* Sixteen circles take four rows, which a low window has no room for */
+@media (max-height: 46rem) {
+  .side .themes {
+    grid-template-columns: repeat(6, 2rem);
+    gap: 0.3rem 0;
+  }
+  .side .themes button {
+    width: 2rem;
+    height: 2rem;
+  }
+  .side .themes i {
+    width: 1.45rem;
+    height: 1.45rem;
   }
 }
