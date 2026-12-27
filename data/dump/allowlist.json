@@ -406,5 +406,53 @@
     "check": "glossary",
     "value": "Sphinx",
     "reason": "In the text in the accusative: أبا الهول."
+  },
+  {
+    "id": "01a2b745-757e-74ba-8481-cac057efecea",
+    "work": "oysters",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Hesitation in broken-off speech; the standard verb, not dialect."
+  },
+  {
+    "id": "01a2b745-78be-76a5-b835-b072927b4991",
+    "work": "oysters",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter in direct speech, as in the original (Ха-ха, Хе-хе)."
+  },
+  {
+    "id": "01a2b745-7c2f-753a-b9e7-9bbad45e4572",
+    "work": "a-malefactor",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb here: that is to say (стало быть)."
+  },
+  {
+    "id": "01a2b745-7f44-7397-8b89-6570a64621ed",
+    "work": "a-slander",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Hesitation in broken-off speech; the standard verb, not dialect."
+  },
+  {
+    "id": "01a2b745-82f9-761f-82d9-504e81715d2c",
+    "work": "a-slander",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "هه هه",
+    "reason": "Laughter in direct speech, as in the original (Ха-ха, Хе-хе)."
+  },
+  {
+    "id": "01a2b745-863f-73ca-8a5f-f9ea29a609dd",
+    "work": "a-slander",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter in direct speech, as in the original (Ха-ха, Хе-хе)."
   }
 ]
