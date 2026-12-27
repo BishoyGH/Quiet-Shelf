@@ -65,7 +65,7 @@ button {
   animation: rise 0.46s var(--ease) backwards;
   animation-delay: calc(var(--i, 0) * 38ms);
 }
-[data-motion="off"] *,
+[data-motion="off"] :not(.scene *),
 [data-motion="off"] *::before,
 [data-motion="off"] *::after {
   animation: none !important;

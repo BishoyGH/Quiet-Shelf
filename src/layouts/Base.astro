@@ -8,7 +8,7 @@ import Logo from '../components/Logo.astro';
 import ThemeSwitch from '../components/ThemeSwitch.astro';
 import Footer from '../components/Footer.astro';
 import { site } from '../data/site';
-import { THEME_COLORS } from '../data/theme';
+import { DAY_THEMES, THEME_COLORS } from '../data/theme';
 interface TocItem { href: string; title: string }
 interface Props {
   title: string;
@@ -53,24 +53,34 @@ const { title, description = site.tagline, reader = false, toc, heading = '', ba
     <title>{title === site.name ? title : `${title} — ${site.name}`}</title>
     {/* Inline, because the browser drops the transition if this rule is still loading when the page first needs styles */}
     <style is:inline>@view-transition { navigation: auto; }</style>
-    <script is:inline define:vars={{ TC: THEME_COLORS }}>
+    <script is:inline define:vars={{ TC: THEME_COLORS, DAY: DAY_THEMES }}>
       // Apply saved settings before paint (no flash). Keys: qs-theme, qs-fs, qs-lh, qs-font, qs-align, qs-motion.
       try {
         var d = document.documentElement, g = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
         var t = g('qs-theme');
         var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
-        // 'auto' (or nothing saved) follows the system; paper/night/green are explicit choices.
-        var auto = !t || t === 'auto';
-        var shown = auto ? (dark && dark.matches ? 'night' : 'green') : t;
-        d.dataset.theme = shown; d.dataset.themePref = auto ? 'auto' : t;
+        // 'auto' (or nothing saved) follows the system, 'time' the hour; the others are explicit choices.
+        var themeFor = function (pref) {
+          if (pref === 'time') return DAY.find(function (part) { return new Date().getHours() < part[0]; })[1];
+          if (pref === 'auto') return dark && dark.matches ? 'night' : 'green';
+          return Object.hasOwn(TC, pref) ? pref : 'green';
+        };
+        d.dataset.themePref = t || 'auto';
+        d.dataset.theme = themeFor(d.dataset.themePref);
         var m = document.querySelector('meta[name=theme-color]');
-        if (m) m.content = TC[shown] || TC.green;
-        if (auto && dark && dark.addEventListener) dark.addEventListener('change', function (e) {
-          var cur = g('qs-theme');
-          if (cur && cur !== 'auto') return;
-          var n = e.matches ? 'night' : 'green'; d.dataset.theme = n; if (m) m.content = TC[n];
+        if (m) m.content = TC[d.dataset.theme];
+        // Both of the first two may change while the page is open.
+        var again = function () {
+          if (document.hidden) return;
+          // The choice may have been changed in another tab.
+          var pref = g('qs-theme') || d.dataset.themePref, n = themeFor(pref);
+          if (n === d.dataset.theme && pref === d.dataset.themePref) return;
+          d.dataset.themePref = pref; d.dataset.theme = n; if (m) m.content = TC[n];
           document.dispatchEvent(new Event('qs-theme-change'));
-        });
+        };
+        if (dark && dark.addEventListener) dark.addEventListener('change', again);
+        document.addEventListener('visibilitychange', again);
+        addEventListener('pageshow', again);
         // Motion follows the device unless the reader chose 'on' or 'off'.
         var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
         d.dataset.motion = g('qs-motion') || (calm && calm.matches ? 'off' : 'on');

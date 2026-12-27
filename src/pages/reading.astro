@@ -1,7 +1,7 @@
 ---
 // What the reader has started and finished, with totals. All of it is calculated on the device from the saved progress.
 import Base from '../layouts/Base.astro';
-import NightWindow from '../components/NightWindow.astro';
+import Scene from '../components/Scene.astro';
 import WorkCard from '../components/WorkCard.astro';
 import { COVERS } from '../data/covers';
 import { getWorks } from '../data/works';
@@ -12,7 +12,7 @@ const tall = COVERS[0];
 <Base title="قراءاتي" description="الأعمال التي تقرؤها وما أنهيتَه">
   <h1>قراءاتي</h1>
   <div id="reading-empty" class="nothing" hidden>
-    <NightWindow />
+    <Scene />
     <p>لم تبدأ قراءة أي عمل بعد.</p>
     <a class="btn-gold" href="/">اختر قصة لهذا اليوم</a>
   </div>

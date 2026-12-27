@@ -1,7 +1,7 @@
 ---
 // Every bookmark and highlight on this device (the qs-marks format is described in Marks.astro).
 import Base from '../layouts/Base.astro';
-import NightWindow from '../components/NightWindow.astro';
+import Scene from '../components/Scene.astro';
 import { coverPath } from '../data/covers';
 import { getWorks } from '../data/works';
 import '../styles/mine.css';
@@ -10,7 +10,7 @@ const works = (await getWorks()).map(({ slug, title, chapters }) => ({ cover: co
 <Base title="علاماتي" description="العلامات والتظليلات المحفوظة على هذا الجهاز">
     <h1>علاماتي</h1>
     <div id="marks-empty" class="nothing" hidden>
-      <NightWindow />
+      <Scene />
       <p>لا علامات بعد. حدّد نصًّا أثناء القراءة لتظليله أو لحفظ علامة.</p>
       <a class="btn-gold" href="/library/">المكتبة</a>
     </div>

@@ -20,7 +20,9 @@
 .logo .page-a {
   fill: var(--acc);
 }
-[data-theme="night"] .logo .page-a {
+:is([data-theme="dusk"], [data-theme="rain"], [data-theme="cairo"], [data-theme="aurora"], [data-theme="night"])
+  .logo
+  .page-a {
   fill: var(--fg);
 }
 .logo .page-b {
@@ -80,7 +82,7 @@
 .side .less a[aria-current] {
   color: var(--on-acc);
 }
-.side .slide {
+.side .themes {
   margin-top: auto;
 }
 .icon {

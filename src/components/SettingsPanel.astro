@@ -3,16 +3,18 @@
 // Settings are saved in localStorage (qs-theme, qs-font, qs-fs, qs-lh, qs-align, qs-wake) and
 // applied before paint by the inline script in Base.astro.
 import { THEME_LABELS } from '../data/theme';
-const THEMES = { auto: 'تلقائي', ...THEME_LABELS };
+const PREFS = { auto: 'تلقائي', time: 'مع الوقت' };
 ---
 <div class="set-preview" aria-hidden="true">
   <p>في المساء الهادئ، جلس القارئ قرب النافذة، وفتح كتابًا قديمًا، ونسي أن الوقت يمضي حتى بدأت الأضواء تضيء في الشارع.</p>
 </div>
 
 <div class="set-row"><span class="set-label" id="lbl-theme">السمة</span>
-  <div class="slide" style="--n:4" role="group" aria-labelledby="lbl-theme">
-    {Object.entries(THEMES).map(([theme, label]) => <button type="button" data-theme-pick={theme}>{label}</button>)}
-  </div></div>
+  <div class="scenes" role="group" aria-labelledby="lbl-theme" aria-describedby="theme-help">
+    {Object.entries(PREFS).map(([pref, label]) => <button type="button" data-theme-pick={pref}><span class={`thumb by-${pref}`}></span>{label}</button>)}
+    {Object.entries(THEME_LABELS).map(([theme, label]) => <button type="button" data-theme-pick={theme}><span class="thumb" data-theme={theme}><span class="scene still" aria-hidden="true"></span></span>{label}</button>)}
+  </div>
+  <p id="theme-help" class="help">«تلقائي» يتبع جهازك، و«مع الوقت» يتغيّر بين الفجر والنهار والغروب والليل.</p></div>
 
 <div class="set-row"><span class="set-label" id="lbl-font">الخط</span>
   <div class="slide" style="--n:3" role="group" aria-labelledby="lbl-font">
@@ -35,7 +37,8 @@ const THEMES = { auto: 'تلقائي', ...THEME_LABELS };
 
 <div class="set-row" id="wake-row" hidden><label class="check"><input type="checkbox" id="set-wake" /> إبقاء الشاشة مضاءة أثناء القراءة</label></div>
 <script>
-  import { setTheme, type ThemePref } from '../data/theme';
+  import { setTheme, type Theme, type ThemePref } from '../data/theme';
+  import { drawScene } from '../data/themeScenes';
   const d = document.documentElement;
   const get = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
   const set = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} };
@@ -56,6 +59,15 @@ const THEMES = { auto: 'تلقائي', ...THEME_LABELS };
   }
   document.querySelectorAll<HTMLElement>('[data-theme-pick]').forEach((b) => b.addEventListener('click', () => setTheme(b.dataset.themePick as ThemePref, b)));
   document.addEventListener('qs-theme-change', sync);
+  // The pictures are drawn when the panel is first seen: in the reader it is closed at first.
+  const seen = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      seen.unobserve(target);
+      drawScene(target as HTMLElement, target.parentElement!.dataset.theme as Theme, 'window');
+    }
+  });
+  document.querySelectorAll('.thumb .scene').forEach((el) => seen.observe(el));
   document.querySelectorAll<HTMLElement>('[data-font-pick]').forEach((b) => b.addEventListener('click', () => {
     d.dataset.font = b.dataset.fontPick!; set('qs-font', b.dataset.fontPick!); sync();
   }));

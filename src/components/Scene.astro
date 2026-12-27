@@ -1,0 +1,9 @@
+---
+// The scene of the chosen theme in an arched window on a gold ledge. It is drawn in the browser
+// (src/data/themeScenes/); until then, and without scripts, the window shows the colour of its sky.
+---
+<div class="scene-window" aria-hidden="true"><div><div class="scene" data-shape="window"></div></div></div>
+<script>
+  import { keepScene } from '../data/themeScenes';
+  document.querySelectorAll<HTMLElement>('.scene[data-shape]').forEach(keepScene);
+</script>
