@@ -8,7 +8,7 @@ interface Props { work: WorkData }
 const { work: w } = Astro.props;
 ---
 <a class="book" href={w.url}>
-  <Cover slug={w.slug} color={w.color} />
+  <Cover slug={w.slug} color={w.color} plan={w.plan} />
   <b>{w.title}</b>
   <small>{w.author}</small>
   <small>{w.kind === 'story' ? '' : `${formLabel[w.kind]} · `}{minutesLabel(w.minutes)}</small>

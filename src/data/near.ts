@@ -1,8 +1,8 @@
 // Where the pointer is over a scene or a card, for the styles: --px and --py go from -1 to 1. Scenes shift by depth
-// (scenes.css), cards tilt (covers.css). A finger does not hover, so nothing happens on a phone.
+// (scenes.css), cards tilt (covers.css), and the layers of a moving cover shift (live.css). A finger does not hover, so nothing happens on a phone.
 import { motionOn } from './theme';
 
-const NEAR = '[data-near], .card, .shelves a';
+const NEAR = '[data-near], .card, .shelves a, .arch, .book, .window';
 let over: HTMLElement | null = null;
 
 function leave() {

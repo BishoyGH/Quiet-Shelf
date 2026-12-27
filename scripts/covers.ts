@@ -1,22 +1,47 @@
 // Draws the covers of the works: bun run covers [slug ...] [--force]
 // Writes public/images/covers/<slug>.webp (tall) and <slug>-wide.webp for every work in data/dump/ that has none
-// yet. With slugs or --force it draws again. The files are committed; after a change to scripts/covers/ or
+// yet. With slugs or --force it draws again. The files are committed; after a change to src/covers/ or
 // src/data/scenes.ts, run it with --force and look at the result.
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { type Canvas, createCanvas } from '@napi-rs/canvas';
 import sharp from 'sharp';
+import { draw, grain } from '../src/covers/draw';
+import type { CoverPlan } from '../src/covers/plan';
+import { type Canvas2D, flat } from '../src/covers/stack';
 import { COVERS, coverPath } from '../src/data/covers';
-import { type Book, shelvesOf } from '../src/data/site';
-import { type CoverWork, drawCover } from './covers/draw';
+import { planOf } from '../src/data/scenes';
+import { type Book, isRussian } from '../src/data/site';
 
 const OUT = 'public';
 
-export function dumpedWorks(): CoverWork[] {
+export function dumpedWorks(): CoverPlan[] {
   return readdirSync('data/dump/works').map((slug) => {
     const row = JSON.parse(readFileSync(`data/dump/works/${slug}/work.json`, 'utf8'));
     const genres = row.genres.map((g: { genre: string }) => g.genre);
     const book = { ...row, author: row.byline, authors: row.authors.map((a: { author: string }) => a.author), genres };
-    return { slug, genres, russian: shelvesOf(book as Book).some((s) => s.slug === 'russian-literature') };
+    return planOf({ slug, genres, russian: isRussian(book as Book) });
   });
+}
+
+let paper: Canvas | undefined;
+function grained() {
+  if (paper) return paper;
+  paper = createCanvas(160, 160);
+  const c = paper.getContext('2d');
+  const dots = c.createImageData(160, 160);
+  grain(160, dots.data);
+  c.putImageData(dots, 0, 0);
+  return paper;
+}
+
+export function drawCover(plan: CoverPlan, width: number, height: number): Canvas {
+  const canvas = createCanvas(width, height);
+  const c = canvas.getContext('2d');
+  draw(plan, width, height, flat(c as unknown as Canvas2D));
+  c.globalCompositeOperation = 'overlay';
+  c.fillStyle = c.createPattern(grained(), 'repeat') as CanvasPattern;
+  c.fillRect(0, 0, width, height);
+  return canvas;
 }
 
 if (import.meta.main) {

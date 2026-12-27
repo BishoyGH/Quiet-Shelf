@@ -4,9 +4,8 @@ import Base from '../../../layouts/Base.astro';
 import { getBooks } from '../../../data/catalogue';
 import { chapLabel, minutesLabel } from '../../../data/labels';
 import { coverPath } from '../../../data/covers';
-import { ambienceOf } from '../../../data/scenes';
 import { isMultiChapter, shelvesOf, site, worksOf } from '../../../data/site';
-import { getWorks, similarTo } from '../../../data/works';
+import { getWorks, planOfBook, similarTo } from '../../../data/works';
 import Draft from '../../../components/Draft.astro';
 import Cover from '../../../components/Cover.astro';
 import SourceLink from '../../../components/SourceLink.astro';
@@ -33,7 +32,7 @@ const chapters = (await getCollection('chapters'))
   <a class="back" href="/library/">→ المكتبة</a>
   <Draft show={b.draft} />
   <div class="work">
-    <div class="window"><div class="aura" style={`background-image:url(${coverPath(b.slug, 'wide')})`}></div><div data-ambience={ambienceOf(b)}><Cover slug={b.slug} color={b.color} eager /></div></div>
+    <div class="window"><div class="aura" style={`background-image:url(${coverPath(b.slug, 'wide')})`}></div><div><Cover slug={b.slug} color={b.color} plan={planOfBook(b)} eager /></div></div>
     <div>
       <h1>{b.title}</h1>
       <p class="by">{b.author}، {b.year}{minutes && ` · ${minutesLabel(minutes)}`}</p>
@@ -68,11 +67,8 @@ const chapters = (await getCollection('chapters'))
   )}
 </Base>
 <script>
-  import { addAmbience } from '../../../data/ambience';
   import { startedWorks } from '../../../data/progress';
 
-  const art = document.querySelector<HTMLElement>('[data-ambience]')!;
-  addAmbience(art.querySelector('.art')!, art.dataset.ambience as Parameters<typeof addAmbience>[1]);
 
   const items = Array.from(document.querySelectorAll<HTMLElement>('li[data-url]'));
   const chapters = items.map((li) => li.dataset.url!);

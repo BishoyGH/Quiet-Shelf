@@ -7,7 +7,7 @@ import WorkCard from '../components/WorkCard.astro';
 import { COVERS } from '../data/covers';
 import { getWorks } from '../data/works';
 import '../styles/mine.css';
-const works = (await getWorks()).map(({ slug, url, title, author, authors, minutes, color, chapters }) => ({ slug, url, title, author, authors, minutes, color, chapters }));
+const works = (await getWorks()).map(({ slug, url, title, author, authors, minutes, color, plan, chapters }) => ({ slug, url, title, author, authors, minutes, color, plan, chapters }));
 const tall = COVERS[0];
 ---
 <Base title="قراءاتي" description="الأعمال التي تقرؤها وما أنهيتَه">

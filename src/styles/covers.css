@@ -2,7 +2,7 @@
 .art {
   display: block;
   position: relative;
-  overflow: hidden;
+  overflow: clip; /* not hidden: that would make it a scroller of its own for live.css */
   background: linear-gradient(160deg, color-mix(in srgb, var(--c, #456) 80%, #fff), var(--c, #456));
 }
 .art img {
@@ -16,7 +16,7 @@
 /* A wide card: picture above, title and author below. The scene moves a little closer. */
 .card {
   display: block;
-  overflow: hidden;
+  overflow: clip;
   border-radius: 1.25rem;
   background: var(--card);
   box-shadow: var(--shadow);
@@ -207,78 +207,4 @@
   border-radius: 50%;
   outline: 1px solid var(--gold);
   outline-offset: 4px;
-}
-
-/* What moves in front of a scene (src/data/ambience.ts) */
-.am {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.am i {
-  position: absolute;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: #fffbe6;
-  box-shadow: 0 0 6px 1px #fff3c4aa;
-  animation: twinkle 5s ease-in-out infinite;
-}
-.am s {
-  position: absolute;
-  left: 0;
-  height: 9px;
-  border-radius: 99px;
-  background: linear-gradient(90deg, transparent, #ffffff3d 30%, #ffffff3d 70%, transparent);
-  filter: blur(2.5px);
-  animation: drift 50s linear infinite;
-}
-.am u {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 58%, #ffd98a55, transparent 48%);
-  mix-blend-mode: screen;
-  animation: flicker 4.5s ease-in-out infinite;
-}
-.am.still * {
-  animation-play-state: paused;
-}
-[data-motion="off"] .am {
-  display: none;
-}
-@keyframes twinkle {
-  0%,
-  100% {
-    opacity: 0.1;
-  }
-  50% {
-    opacity: 1;
-  }
-}
-@keyframes drift {
-  from {
-    transform: translateX(-120%);
-  }
-  to {
-    transform: translateX(330%);
-  }
-}
-@keyframes flicker {
-  0%,
-  100% {
-    opacity: 0.35;
-  }
-  22% {
-    opacity: 0.8;
-  }
-  38% {
-    opacity: 0.5;
-  }
-  64% {
-    opacity: 1;
-  }
-  80% {
-    opacity: 0.6;
-  }
 }
