@@ -43,7 +43,7 @@ export function sky(s: Scene) {
     c.restore();
   }
   const sk = seeded(s.w.slug + 'sky')(),
-    moon = /library|lamp|window|candle|corridor|stage|under|chess|cat/.test(kind)
+    moon = /library|cave|clock|mirror|samovar|violin|lamp|window|candle|corridor|stage|under|chess|cat/.test(kind)
       ? 'none'
       : kind === 'stars'
         ? 'full'
