@@ -548,7 +548,7 @@ Living scenes, approved by the owner from a mockup on 2026-12-27. The reference 
 - [x] **P7.15 The cover engine.** Covers drawn in the browser from layers, with subtle motion, particles and parallax, by the same code that draws the still files (`src/covers/`).
   - Needs: P7.14
   - Done when: no still file changed, all scenes move in the gallery without gaps, and the library runs at 55 frames per second or more on the owner's PC.
-- [ ] **P7.16 New cover scenes.** Library, waterfall, balloon, harbour and Nile, given only to works that they suit better than their present scene.
+- [x] **P7.16 New cover scenes.** Library, waterfall, balloon, harbour and Nile, given only to works that they suit better than their present scene.
   - Needs: P7.15
   - Done when: the pull request shows each changed cover before and after.
 

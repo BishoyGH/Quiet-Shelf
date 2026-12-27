@@ -53,7 +53,7 @@ export function particles(s: Scene) {
       c.fillRect(x - R, y - R, R * 2, R * 2);
     }
   };
-  if (/window|candle|corridor|stage|chess/.test(kind)) {
+  if (/library|window|candle|corridor|stage|chess/.test(kind)) {
     s.lay('dust', 1.3, 'dust');
     dots(12, '#ffe6b0', 0.012, 0.1);
     dots(8, '#fff2d0', 0.02, 0.1);

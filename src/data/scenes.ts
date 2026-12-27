@@ -4,6 +4,7 @@ import type { CoverPlan } from '../covers/plan';
 import { seeded } from './random';
 
 export const KINDS = [
+  'balloon',
   'birch',
   'bridge',
   'candle',
@@ -17,9 +18,12 @@ export const KINDS = [
   'flowers',
   'forest',
   'graves',
+  'harbour',
   'house',
   'lamp',
+  'library',
   'lighthouse',
+  'nile',
   'peaks',
   'planet',
   'ruins',
@@ -30,6 +34,7 @@ export const KINDS = [
   'stars',
   'train',
   'under',
+  'waterfall',
   'window',
 ] as const;
 export type SceneKind = (typeof KINDS)[number];
@@ -39,8 +44,12 @@ type Work = { slug: string; genres: readonly string[] };
 // The first pattern that matches the slug decides. A work that matches none gets a scene of its first genre (BY_GENRE),
 // or one of FALLBACK.
 const BY_SLUG: [RegExp, SceneKind][] = [
+  [/history-of-the-necro|^the-book$|^ibid$|descendant|samuel-johnson/, 'library'],
+  [/terrible-old-man|the-festival|lady-with-the-dog/, 'harbour'],
+  [/coffee-house/, 'nile'],
+  [/^memory$|man-of-stone/, 'waterfall'],
   [/signal-man|first-class|champagne|gone-astray$/, 'train'],
-  [/night-ocean|martins-beach|high-house|lady-with-the-dog/, 'lighthouse'],
+  [/night-ocean|martins-beach|high-house/, 'lighthouse'],
   [/^white-nights|the-nose|the-overcoat|government-clerk|queen-of/, 'bridge'],
   [/huntsman|agafya|darling|trifle|avenger|malefactor|sorrow$/, 'birch'],
   [/how-much-land|gooseb|country-cottage|bezhin|student|happy-ending|jumping-frog|agricult/, 'field'],
@@ -84,12 +93,12 @@ const BY_SLUG: [RegExp, SceneKind][] = [
 ];
 // For the genres where a random scene would mislead: a history book is not a story about a train.
 const BY_GENRE: Record<string, SceneKind[]> = {
-  مغامرات: ['sea', 'peaks', 'desert', 'forest'],
-  رحلات: ['sea', 'peaks', 'lighthouse', 'snow'],
-  تاريخ: ['ruins', 'castle', 'city'],
+  مغامرات: ['sea', 'peaks', 'desert', 'forest', 'waterfall', 'balloon'],
+  رحلات: ['sea', 'peaks', 'lighthouse', 'snow', 'harbour', 'nile', 'balloon'],
+  تاريخ: ['ruins', 'castle', 'city', 'library'],
   'سير ومذكرات': ['candle', 'window', 'lamp'],
   علوم: ['stars', 'planet', 'flowers'],
-  'فلسفة وفكر': ['candle', 'peaks', 'stars'],
+  'فلسفة وفكر': ['candle', 'peaks', 'stars', 'library'],
   'علم نفس': ['window', 'corridor', 'lamp'],
   'مجتمع واقتصاد': ['city', 'bridge', 'lamp'],
 };
@@ -111,6 +120,11 @@ const FALLBACK: SceneKind[] = [
 ];
 
 const BY_KIND: Partial<Record<SceneKind, PaletteName[]>> = {
+  library: ['ember', 'dusk', 'violet', 'gold'],
+  waterfall: ['teal', 'mint', 'lilac', 'ice'],
+  balloon: ['ice', 'coral', 'day', 'gold'],
+  harbour: ['dusk', 'night', 'winter', 'violet'],
+  nile: ['gold', 'dusk', 'coral'],
   under: ['teal', 'ice', 'mint'],
   birch: ['coral', 'gold', 'mint', 'olive', 'snow'],
   field: ['gold', 'mint', 'day', 'coral', 'olive', 'lilac'],
