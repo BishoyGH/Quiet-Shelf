@@ -496,14 +496,6 @@
     "reason": "Means two by two"
   },
   {
-    "id": "01a2bb8a-be1a-772b-a9f6-b0d2ee9c5e57",
-    "work": "dracula",
-    "chapter": 14,
-    "check": "leftovers",
-    "value": "وكبر وكبر",
-    "reason": "Repeated for emphasis: grew and grew"
-  },
-  {
     "id": "01a2bb8a-dbcb-701f-b28a-ab52294dd1f6",
     "work": "dracula",
     "chapter": 5,
@@ -515,14 +507,6 @@
     "id": "01a2bb8a-f497-74ca-bd79-e0ad4c5d9601",
     "work": "dracula",
     "chapter": 7,
-    "check": "dialect",
-    "value": "حاجة",
-    "reason": "Standard Arabic word, used correctly here"
-  },
-  {
-    "id": "01a2bb8b-0e1c-76dc-910a-40b9b7ae547f",
-    "work": "dracula",
-    "chapter": 9,
     "check": "dialect",
     "value": "حاجة",
     "reason": "Standard Arabic word, used correctly here"
@@ -622,14 +606,6 @@
     "check": "dialect",
     "value": "حاجة",
     "reason": "Standard Arabic word, used correctly here"
-  },
-  {
-    "id": "01a2bb96-8be7-7040-a377-23b9532a0c73",
-    "work": "dracula",
-    "chapter": 22,
-    "check": "leftovers",
-    "value": "الكبير الكبير",
-    "reason": "Van Helsing's broken speech"
   },
   {
     "id": "01a2bb96-98a1-74d6-abab-e83207daba21",
