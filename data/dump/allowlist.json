@@ -590,5 +590,13 @@
     "check": "dialect",
     "value": "آمال",
     "reason": "Standard Arabic word, used correctly here: hopes"
+  },
+  {
+    "id": "01a2bb8c-8229-7287-9301-288a03fe5426",
+    "work": "dracula",
+    "chapter": 19,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
   }
 ]
