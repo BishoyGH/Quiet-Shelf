@@ -460,7 +460,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.20 Batch B17, Frankenstein.** 1 work, about 52,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
-- [ ] **P6.21 Batch B18, Dracula.** 1 work, about 115,000 words.
+- [x] **P6.21 Batch B18, Dracula.** 1 work, about 115,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
 - [ ] **P6.22 Batch B19, The Picture of Dorian Gray.** 1 work, about 57,000 words.
