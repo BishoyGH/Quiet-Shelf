@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 195,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "برام ستوكر",
@@ -3873,6 +3873,251 @@
     }
   ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2bbb4-a51c-76cc-bba1-6c4bfc24a508",
+      "chapter": 1,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "e032d4878331415cea34aecd38d7452bcddfb36d0bff79f74be1e751fb699db7",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a51f-74f0-8937-5b34bc6b4b54",
+      "chapter": 2,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "661471977e04e8a364e8ea6c7f571e7723cd936c890021cd322c8bfb85bb18db",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a51f-74f1-986a-6b2511c1866a",
+      "chapter": 3,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "6be03903c1aa1966dea7f24480e93de79a88a67b47472b202f0b2a85f8e8be0f",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a51f-74f2-85ca-2c2a710cdf2a",
+      "chapter": 4,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "1af7e98ec86f2ffa1407aa7ca11b2552ff0c83edfc475cbb2ee28f7f92d0fe2c",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a520-77e6-8256-f0e16d7b48a5",
+      "chapter": 5,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "08082119cb6e9fbfa6e0c2eb5783af171117426f03ce7e796c1086d391374200",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a520-77e7-b861-396d83009afa",
+      "chapter": 6,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "b537e251844cd04da3ee8f2ec3c189d7a8f4cb93fe22ce8e1be7d57be7ae843d",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a520-77e8-8390-5cea95985f91",
+      "chapter": 7,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "5dc9efd5523d26970969ee0d6a3f9d65b0a40285fa35102f5ac2818bf9a271dc",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a521-74e9-a3e2-1f4eb2a04fc7",
+      "chapter": 8,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "e2d49f351d7d95b31f6d647245d4d556c882517bd968fccb148324f5229fe1bc",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a521-74ea-b74b-a1c4414e23db",
+      "chapter": 9,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "264c3b8bc2952ca9fedc27c87539aa7b71a5952f4880965d3edcf2e46ef2a2bd",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a521-74eb-b1fc-70e3f510cf5c",
+      "chapter": 10,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "8ae941824bae9618a5d07305968afaacc6a0af4708dfcdb8437a5bb137aa043c",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a522-7596-b774-3e19e57c8767",
+      "chapter": 11,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "b84717d1e3b6b238f309e15a5b74a17d2556ab1904e5c303c4fa6b229a7b44ce",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a522-7597-a5dd-af96949c3255",
+      "chapter": 12,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "202ad5874cfbcf32b31d2c714857bf723d93762bf6b96cbe34066bd582733052",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a522-7598-9210-448aa342256e",
+      "chapter": 13,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "8500f0f92f7ef67465f17f90e02a3a24355e91276de2be83fca24d71423c1294",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a522-7599-8840-980b6b846398",
+      "chapter": 14,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "60587751616e89e2394c50c216587b2e29f8ba31cc0e1b60a147517ddd7a1d06",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a522-759a-89de-6ba5d84fec82",
+      "chapter": 15,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "98fd25bc097d2682dd45f2e2ddd6c5a46bf37dc3a12b858edf33218032fdae29",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a523-75f5-b38f-7e75b56f05f3",
+      "chapter": 16,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "af4fd75e9b6e1f94c1305c287904bc968928cb1cf1647ac67fd6bb11c585451a",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a523-75f6-bdd8-3b167799325d",
+      "chapter": 17,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "d0435b30b4b502f693036dbb1d83fe03c11f77fbc16c42bc47afc24c912dfa9a",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a523-75f7-b398-7c3606c508d3",
+      "chapter": 18,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "83a61069dbd274118412b9b6aa5688782ee338b902fe5da62a5c1664282a9fd8",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a523-75f8-ae6c-98f64b790595",
+      "chapter": 19,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "9de9c9e393cd9a14ce18634dbc3ff4359b54966bbf020ca9de8ac795736560f5",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a524-767c-b7e3-f319f8c90e22",
+      "chapter": 20,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "2707b82f1d56e4bb0f3a7f7311b9fc88726195ec3998fb3c2b8cbf42e480cd5a",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a524-767d-9a31-6a83c5281c8e",
+      "chapter": 21,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "69e4c767ecaaa372d7a920d7292bcbfcb249ce77b2c24c7e6b7d2f52a22664d7",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a524-767e-a8f9-e113034fdf33",
+      "chapter": 22,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "864b75375577e214dcedd53607a2bea1c5ccaae46186e413adc2bb95888fc7a6",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a525-75bf-bdde-c8127aa3f26d",
+      "chapter": 23,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "890ea4daf2bfd62901cde4999a2cc6239b87bc61ad032b4b471ba9661c99f82f",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a525-75c0-a432-2427317579fe",
+      "chapter": 24,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "eff39c73dc6f7971d67fdc612cba236d1de661ff3bde4c058fd0a381d4380607",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a526-74bc-920f-1675c737162b",
+      "chapter": 25,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "e3751450202c655e8e4c2580400f656c03d2ee63f76db9a7961fbe2fd4f183ba",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a526-74bd-8aa1-f77637e07124",
+      "chapter": 26,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "eb2158cecfe4267d69df47a468c78e4657c8f14efeb861c1e987817dea7de313",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    },
+    {
+      "id": "01a2bbb4-a526-74be-b996-743a11f7beb1",
+      "chapter": 27,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "textHash": "dac715af55e7f378c349bcdc77f9e8bd3ab919faebc398eed432c6dab46a0574",
+      "reason": "The owner was given all 27 chapters to read, asked for titles in words and for broken speech in correct simple Arabic, and after both were done gave the word to publish the book, without further remarks.",
+      "at": "2026-12-28T08:11:47.867Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
