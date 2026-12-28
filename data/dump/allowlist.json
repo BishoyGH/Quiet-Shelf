@@ -534,5 +534,205 @@
     "check": "dialect",
     "value": "يعني",
     "reason": "The standard verb (that means), and hesitation in broken-off speech; not dialect."
+  },
+  {
+    "id": "01a2b760-f1dc-705b-ad8e-e76d1681e0f1",
+    "work": "dracula",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic: لا حاجة إليه"
+  },
+  {
+    "id": "01a2b760-fa98-7220-8a42-9129413d271c",
+    "work": "dracula",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "German article 'die' in the quoted line, in Arabic letters"
+  },
+  {
+    "id": "01a2bb8a-71ce-752a-af81-2b67aaca5184",
+    "work": "dracula",
+    "chapter": 2,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter"
+  },
+  {
+    "id": "01a2bb8a-7fde-7109-a72c-b4abecaff740",
+    "work": "dracula",
+    "chapter": 13,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter"
+  },
+  {
+    "id": "01a2bb8a-9c97-725a-9673-d420c5d773f3",
+    "work": "dracula",
+    "chapter": 7,
+    "check": "leftovers",
+    "value": "اثنين اثنين",
+    "reason": "Means two by two"
+  },
+  {
+    "id": "01a2bb8a-dbcb-701f-b28a-ab52294dd1f6",
+    "work": "dracula",
+    "chapter": 5,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8a-f497-74ca-bd79-e0ad4c5d9601",
+    "work": "dracula",
+    "chapter": 7,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-33bb-74fe-a8c9-35339e3b5da0",
+    "work": "dracula",
+    "chapter": 12,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-4027-77de-9849-4af050af5b0f",
+    "work": "dracula",
+    "chapter": 13,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-4ff1-759a-af1e-57a8c2a52aa4",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-5a39-77f5-844a-c7fa0d0e0abc",
+    "work": "dracula",
+    "chapter": 9,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-629f-776f-bad4-e76f89be53c3",
+    "work": "dracula",
+    "chapter": 11,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-6d6c-702e-9e86-6e2df022cba0",
+    "work": "dracula",
+    "chapter": 12,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-76ae-758d-8cfd-726c108b8c7f",
+    "work": "dracula",
+    "chapter": 15,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-8a1b-7730-84cf-23ba6214d7a2",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "dialect",
+    "value": "آمال",
+    "reason": "Standard Arabic word, used correctly here: hopes"
+  },
+  {
+    "id": "01a2bb8c-8229-7287-9301-288a03fe5426",
+    "work": "dracula",
+    "chapter": 19,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-3ece-73a5-9ea5-fb192c8b5a35",
+    "work": "dracula",
+    "chapter": 20,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-53b9-734b-b9e1-47b6d8a65a02",
+    "work": "dracula",
+    "chapter": 20,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of the name Count de Ville"
+  },
+  {
+    "id": "01a2bb96-76cf-70fe-a237-bdcbfa252103",
+    "work": "dracula",
+    "chapter": 25,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-98a1-74d6-abab-e83207daba21",
+    "work": "dracula",
+    "chapter": 23,
+    "check": "leftovers",
+    "value": "خطوة خطوة",
+    "reason": "Means step by step"
+  },
+  {
+    "id": "01a2bb96-a4c5-730a-b5df-b2b6ae820ec1",
+    "work": "dracula",
+    "chapter": 25,
+    "check": "glossary",
+    "value": "Providence",
+    "reason": "God's providence here, not the city"
+  },
+  {
+    "id": "01a2bb98-b295-739d-96fc-256384ae492c",
+    "work": "dracula",
+    "chapter": 24,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-c0c9-7744-b548-3225d69330e9",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-ce46-7729-8f74-981c78300bf8",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-db60-74ad-b654-dac4fcab3e12",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of the name Count de Ville"
   }
 ]

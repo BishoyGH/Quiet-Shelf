@@ -28,7 +28,7 @@ These have no unfinished dependencies, in suggested order:
 | Database access | Drizzle ORM (`drizzle-orm/bun-sqlite`), with the schema in `src/db/schema.ts` and generated migrations. Drizzle Studio for viewing. |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
 | Android | First a Bubblewrap TWA of the PWA on Google Play (own domain, $25 fee accepted). Later a native Kotlin app under the same listing. |
-| Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child, foreign-accented or uneducated speech uses simpler or broken MSA. Egyptian month names (يناير، مايو، أغسطس). |
+| Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child or uneducated speech uses simpler MSA. Broken speech is written in correct, simple MSA without deliberate mistakes, and a short phrase of the narrator («بإنجليزيته المكسّرة») tells the reader, once per chapter and above what the character writes (owner decision, 2026-12-28). Egyptian month names (يناير، مايو، أغسطس). |
 | Bible quotations | Word for word from Van Dyck (1865), with the reference recorded. Paraphrases and allusions stay in simple MSA. |
 | Names and terms | The glossary form only. |
 | Natural Arabic | Natural but faithful: every idea, image and the author's tone stay, and the sentences are built as an Arabic author would build them. Literal translation always blocks approval (owner decision, 2026-12-23). |
@@ -105,7 +105,7 @@ A translation is **literal** when its wording or structure follows the source la
 - irony or humour that is lost, or a tone that does not fit the speaker
 - a connector or pronoun whose reference is unclear, and a word that first reads as another word
 
-Not literal: repetition or strangeness that the author intended, an image of the author's that works in Arabic, the broken speech of a character, Van Dyck quotations, glossary forms, and real things under their own names (a person, a place, a religious order, a myth that the story tells). A wording that a `style` note records as the owner's choice stays.
+Not literal: repetition or strangeness that the author intended, an image of the author's that works in Arabic, the phrase that says a character speaks brokenly ("Language" above), Van Dyck quotations, glossary forms, and real things under their own names (a person, a place, a religious order, a myth that the story tells). A wording that a `style` note records as the owner's choice stays.
 
 A finding of literal translation names the source phrase that was followed and gives a natural wording. Without both it is a matter of taste, not a finding.
 
@@ -403,6 +403,9 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.34 "Stygian".** «ستيجي» stands for "Stygian" (pitch dark) in `at-the-mountains-of-madness`, `imprisoned-with-the-pharaohs`, `the-case-of-charles-dexter-ward`, `the-festival` and `the-rats-in-the-walls`. An Arabic reader does not know the word. Settle it when each work is translated.
   - Needs: P5.9
   - Done when: none of the five uses it as a figure of speech.
+- [ ] **P6.40 Broken speech in published works.** Find every character in a published work whose speech has deliberate mistakes (`cool-air` is known) and write it in correct, simple Arabic, with a short phrase of the narrator once per chapter that says the language is broken (owner decision, 2026-12-28, under "Language").
+  - Needs: nothing; best after Dracula is published, which shows the owner's judgement of the result.
+  - Done when: no published work has deliberate mistakes in speech, the owner has read the changed passages, and they are published.
 - [x] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
@@ -457,7 +460,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.20 Batch B17, Frankenstein.** 1 work, about 52,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
-- [ ] **P6.21 Batch B18, Dracula.** 1 work, about 115,000 words.
+- [x] **P6.21 Batch B18, Dracula.** 1 work, about 115,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
 - [ ] **P6.22 Batch B19, The Picture of Dorian Gray.** 1 work, about 57,000 words.

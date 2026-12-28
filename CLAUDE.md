@@ -69,7 +69,7 @@ The database (`data/quiet-shelf.sqlite`, git-ignored) is the source of truth, an
 A batch is a few works of the queue (`bun run qs queue`) on one branch `text/<name>`, in two sessions: `/translate-batch` ends when the texts are ready to read, and `/publish-batch` starts when the owner has read them. The branch waits for the owner in between, and nothing is merged.
 
 - **Simple phrasing comes first** (owner decision): common words and short, connected sentences, clear at the first reading, even where the author writes heavily. Simplify the language, not the story: every event, image and joke stays, and nothing is added or explained. The level and its example are in `tools/translate/prompts.ts`.
-- Modern Standard Arabic everywhere, also in speech. No dialect. A character who speaks the language badly must sound so at once.
+- Modern Standard Arabic everywhere, also in speech. No dialect. A character who speaks the language badly speaks correct, simple Arabic, and a short phrase of the narrator says once per chapter that the language is broken (owner decision, 2026-12-28).
 - Natural, never literal: write what the author means in this scene, as an Arabic author would. The full rule is "Natural Arabic" in `TASKS.md`.
 - The original language is the authority. An English version of a Russian, Danish or French work is only a helper.
 - The glossary fixes names and terms (`qs glossary find <text> --work <slug>`). Its forms for works not yet translated again come from the old translations: check them before use.
