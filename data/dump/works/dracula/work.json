@@ -117,7 +117,7 @@
       "position": 11,
       "title": "الفصل 11: يوميات لوسي وستنرا",
       "note": null,
-      "bodyHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "bodyHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     },
     {
@@ -141,7 +141,7 @@
       "position": 14,
       "title": "الفصل 14: يوميات مينا هاركر",
       "note": null,
-      "bodyHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "bodyHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     },
     {
@@ -369,6 +369,16 @@
     {
       "id": "01a2bb96-c0f7-76ff-8332-191e529cbbf5",
       "chapter": 11,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "id": "01a2bb97-2a30-7438-a1a8-af0cc2ed3258",
+      "chapter": 11,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "id": "01a2bb97-37f5-7124-ace7-ea67a42acd15",
+      "chapter": 14,
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     }
   ],
@@ -1378,7 +1388,7 @@
     {
       "chapter": 11,
       "sourceId": "8b873b09f8c9ea40",
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
       "matches": ":696 :697 1:698 2:699 3:700 4:701 5:702 6:703 7:704 8:705 9:706 10:707 11:708 12:709 13:710 14:711 15:712 16:713 17:714 18:715 19:716 20:717 21:718 22:719 23:720 24:721 25:722 26:723 27:724 28:725 29:726 30:727 31:728 32:729 33:730 34:731 35:732 36:733 37:734 38:735 39:736 40:737 41:738 42:739 43:740 44:741 45:742 46:743 47:744 48:745 49:746 50:747 51:748 52:749 53:750 54:751 55:752 56:753 57:754 58:755 59:756 60:757 61:758 62:759 63:760 64:761 65:762 66:763 67:764 68:765 69:766 70:767 71:768 72:769 73:770 74:771 75:772 76:773",
       "reasons": {
@@ -1403,7 +1413,7 @@
     {
       "chapter": 14,
       "sourceId": "8b873b09f8c9ea40",
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
       "matches": "1:995+996+997 2:998 3:999 4:1000 5:1001 6:1002 7:1003 8+9:1004+1005 10:1006 11:1007 12:1008 13:1009 14:1010 15:1011 16:1012 17:1013 18:1014 19:1015 20:1016 21:1017 22:1018 23:1019 24:1020 25:1021 26:1022 27:1023 28:1024 29:1025 30:1026 31:1027 32:1028 33:1029 34:1030 35:1031 36:1032 37:1033 38:1034 39:1035 40:1036 41:1037 42:1038 43:1039 44:1040 45:1041 46:1042 47:1043 48:1044 49:1045 50:1046 51:1047 52:1048 53:1049 54:1050 55:1051 56:1052 57:1053 58:1054 59:1055 60:1056 61:1057 62:1058 63:1059 64:1060 65:1061 66:1062 67:1063 68:1064 69:1065 70:1066 71:1067 72:1068 73:1069 74:1070 75:1071 76:1072 77:1073 78:1074 79:1075 80:1076 81:1077 82:1078 83:1079 84:1080 85:1081 86:1082 87:1083 88:1084 89:1085 90:1086 91:1087 92:1088 93:1089 94:1090 95:1091 96:1092 97:1093 98:1094 99:1095 100:1096 101:1097 102:1098 103:1099 104:1100 105:1101 106:1102 107:1103 108:1104 109:1105 110:1106 111:1107",
       "reasons": {
@@ -1893,6 +1903,41 @@
       "sourceId": "8b873b09f8c9ea40",
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
       "at": "2026-12-28T07:39:14.804Z"
+    },
+    {
+      "id": "01a2bb97-3311-70d2-b26e-16a769308347",
+      "chapter": 11,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:39:38.129Z"
+    },
+    {
+      "id": "01a2bb97-4e4b-71fa-b1ef-507162fd9cf2",
+      "chapter": 14,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:39:45.099Z"
+    },
+    {
+      "id": "01a2bb97-5228-72b0-8b8f-8e0b54ab5525",
+      "chapter": 11,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:39:46.088Z"
+    },
+    {
+      "id": "01a2bb97-562a-7523-82cc-75bbb0ba905f",
+      "chapter": 11,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:39:47.114Z"
+    },
+    {
+      "id": "01a2bb97-5989-70b5-a1ef-43630535826a",
+      "chapter": 14,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:39:47.977Z"
     }
   ],
   "checks": [
@@ -2458,7 +2503,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -2466,7 +2511,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -2474,7 +2519,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -2482,7 +2527,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -2490,7 +2535,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
@@ -2498,7 +2543,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -2506,7 +2551,7 @@
     },
     {
       "chapter": 11,
-      "chapterHash": "e8a4e0e07e042246b45cea745b688e5f70393bebf80fdc9f708484a103b126d0",
+      "chapterHash": "74e68f4d0d0e1f48ab8c0f2ff7b66993032468b9fbeb6434dcbf41e10ddcfdae",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -2626,7 +2671,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -2634,7 +2679,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -2642,7 +2687,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "dialect",
       "version": 3,
       "result": "pass",
@@ -2650,7 +2695,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -2658,7 +2703,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "leftovers",
       "version": 7,
       "result": "warn",
@@ -2666,7 +2711,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -2674,7 +2719,7 @@
     },
     {
       "chapter": 14,
-      "chapterHash": "454529b7564ea5b68c5d32c07da713e97436acc86711e9e54e6f08e80f8f191b",
+      "chapterHash": "60e9a142350e60897b0e239c7eed35e927550d34bf283c13bf1fc0896f411141",
       "name": "metadata",
       "version": 1,
       "result": "warn",
