@@ -13,7 +13,7 @@
   "batch": "B18",
   "evidence": null,
   "priority": 195,
-  "translatingSince": "2026-12-28T07:36:20.403Z",
+  "translatingSince": "2026-12-28T07:40:09.491Z",
   "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
@@ -217,11 +217,27 @@
       "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     },
     {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل 24: يوميات الدكتور سيوارد الفونوغرافية بصوت فان هيلسينغ",
+      "note": null,
+      "bodyHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
       "number": 25,
       "position": 25,
       "title": "الفصل 25: يوميات الدكتور سيوارد",
       "note": null,
       "bodyHash": "5ec4f4a538ebe7e36f48b8e8559a7f7c43805b24086de90b68e8df46ddc50273",
+      "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل 26: يوميات الدكتور سيوارد",
+      "note": "وصف التاجر هيلدسهايم في هذا الفصل فيه عداء لليهود، وهو من لغة زمن الرواية (1897).",
+      "bodyHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
       "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     }
   ],
@@ -379,6 +395,16 @@
     {
       "id": "01a2bb97-37f5-7124-ace7-ea67a42acd15",
       "chapter": 14,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "id": "01a2bb98-74ef-7762-b6a1-18c73401df4b",
+      "chapter": 24,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "id": "01a2bb98-7846-7091-92ff-909e781c4577",
+      "chapter": 26,
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     }
   ],
@@ -1487,6 +1513,16 @@
       }
     },
     {
+      "chapter": 24,
+      "sourceId": "8b873b09f8c9ea40",
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "matches": ":1814 1:1815 2:1816 3:1817 4:1818 5:1819 6:1820 7:1821 8:1822 9:1823 10:1824 11:1825 12:1826 13:1827 14:1828 15:1829 16:1830 17:1831 18:1832 19:1833 20:1834 21:1835 22:1836 23:1837 24:1838 25:1839 26:1840 27:1841 28:1842 29:1843 30:1844 31:1845 32:1846 33:1847 34:1848 35:1849 36:1850 37:1851 38:1852 39:1853 40:1854 41:1855 42:1856 43:1857 44:1858 45:1859 46:1860 47:1861 48:1862 49:1863 50:1864 51:1865 52:1866 53:1867 54:1868 55:1869 56:1870 57:1871 58:1872 59:1873 60:1874 61:1875 62:1876 63:1877 64:1878 65:1879 66:1880 67:1881 68:1882 69:1883 70:1884 71:1885 72:1886 73:1887 74:1888",
+      "reasons": {
+        ":1814": "Chapter heading, already the title of the chapter"
+      }
+    },
+    {
       "chapter": 25,
       "sourceId": "8b873b09f8c9ea40",
       "chapterHash": "5ec4f4a538ebe7e36f48b8e8559a7f7c43805b24086de90b68e8df46ddc50273",
@@ -1494,6 +1530,16 @@
       "matches": ":1890 1:1891 2:1892 3:1893 4:1894 5:1895 6:1896 7:1897 8:1898 9:1899 10:1900 11:1901 12:1902 13:1903 14:1904 15:1905 16:1906 17:1907 18:1908 19:1909 20:1910 21:1911 22:1912 23:1913 24:1914 25:1915 26:1916 27:1917 28:1918 29:1919 30:1920 31:1921 32:1922 33:1923 34:1924 35:1925 36:1926 37:1927 38:1928 39:1929 40:1930 41:1931 42:1932 43:1933 44:1934 45:1935 46:1936 47:1937 48:1938 49:1939 50:1940 51:1941 52:1942 53+54:1943+1944 55:1945 56:1946 57:1947 58:1948 59:1949 60:1950 61:1951 62:1952 63:1953 64:1954 65:1955 66:1956 67:1957 68:1958 69:1959 70:1960 71:1961 72:1962 73:1963 74:1964 75:1965 76:1966 77:1967 78:1968 79:1969 80:1970 81:1971 82:1972 83:1973 84:1974 85:1975 86:1976",
       "reasons": {
         ":1890": "Chapter heading, already the title of the chapter"
+      }
+    },
+    {
+      "chapter": 26,
+      "sourceId": "8b873b09f8c9ea40",
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "matches": ":1978 1:1979 2:1980 3:1981 4:1982 5:1983 6:1984 7:1985 8:1986 9:1987 10:1988 11:1989 12:1990 13:1991 14:1992 15:1993 16:1994 17:1995 18:1996 19:1997 20:1998 21:1999 22:2000 23:2001 24:2002 25:2003 26:2004 27:2005 28:2006 29:2007 30:2008 31:2009 32:2010 33:2011 34:2012 35:2013 36:2014 37:2015 38:2016 39:2017 40:2018 41:2019 42:2020 43:2021 44:2022 45:2023 46:2024 47:2025 48:2026 49:2027 50:2028 51:2029 52:2030 53:2031 54:2032 55:2033 56:2034 57:2035 58:2036 59:2037 60:2038 61:2039 62:2040 63:2041 64:2042 65:2043 66:2044 67:2045 68:2046 69:2047 70:2048 71:2049 72:2050 73:2051 74:2052 75:2053 76:2054 77:2055 78:2056 79:2057 80:2058 81:2059 82:2060 83:2061 84:2062 85:2063 86:2064 87:2065 88:2066 89:2067 90:2068 91:2069 92:2070 93:2071 94:2072 95:2073 96:2074 97:2075 98:2076 99:2077 100:2078 101:2079 102:2080 103:2081 104:2082",
+      "reasons": {
+        ":1978": "Chapter heading, already the title of the chapter"
       }
     }
   ],
@@ -1938,6 +1984,48 @@
       "sourceId": "8b873b09f8c9ea40",
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
       "at": "2026-12-28T07:39:47.977Z"
+    },
+    {
+      "id": "01a2bb97-9730-76a6-9c61-a18f85b6ed25",
+      "chapter": 24,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:40:03.760Z"
+    },
+    {
+      "id": "01a2bb97-e896-7093-a57b-0af6c0aab69f",
+      "chapter": 26,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:40:24.598Z"
+    },
+    {
+      "id": "01a2bb98-8a08-7367-91d5-2b31db7c0b31",
+      "chapter": 24,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:41:05.928Z"
+    },
+    {
+      "id": "01a2bb98-9c2b-7551-8967-847f15bbb2ce",
+      "chapter": 26,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:41:10.571Z"
+    },
+    {
+      "id": "01a2bb98-9ffb-7598-b752-9d435c7ebd56",
+      "chapter": 24,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:41:11.547Z"
+    },
+    {
+      "id": "01a2bb98-a375-74a4-b7ab-e002c9705ccf",
+      "chapter": 26,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:41:12.437Z"
     }
   ],
   "checks": [
@@ -3230,6 +3318,62 @@
       "details": "warn: The original source has no edition or rights note."
     },
     {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "leftovers",
+      "version": 7,
+      "result": "warn",
+      "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «كنت أعرف أنه يريد الرجوع إلى ترانسيلفانيا، فكنت متأكدًا أنه"
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 24,
+      "chapterHash": "58dd44f89e5e1debb0b3dcb2c3be1527222ee49190756dd5953db985258acb07",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
       "chapter": 25,
       "chapterHash": "5ec4f4a538ebe7e36f48b8e8559a7f7c43805b24086de90b68e8df46ddc50273",
       "name": "bible",
@@ -3280,6 +3424,62 @@
     {
       "chapter": 25,
       "chapterHash": "5ec4f4a538ebe7e36f48b8e8559a7f7c43805b24086de90b68e8df46ddc50273",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 26,
+      "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
       "name": "metadata",
       "version": 1,
       "result": "warn",

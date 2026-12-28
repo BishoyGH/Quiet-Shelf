@@ -646,5 +646,37 @@
     "check": "glossary",
     "value": "Providence",
     "reason": "God's providence here, not the city"
+  },
+  {
+    "id": "01a2bb98-b295-739d-96fc-256384ae492c",
+    "work": "dracula",
+    "chapter": 24,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-c0c9-7744-b548-3225d69330e9",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-ce46-7729-8f74-981c78300bf8",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb98-db60-74ad-b654-dac4fcab3e12",
+    "work": "dracula",
+    "chapter": 26,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of the name Count de Ville"
   }
 ]
