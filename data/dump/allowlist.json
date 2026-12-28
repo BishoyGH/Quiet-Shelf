@@ -470,5 +470,125 @@
     "check": "dialect",
     "value": "دي",
     "reason": "German article 'die' in the quoted line, in Arabic letters"
+  },
+  {
+    "id": "01a2bb8a-71ce-752a-af81-2b67aaca5184",
+    "work": "dracula",
+    "chapter": 2,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter"
+  },
+  {
+    "id": "01a2bb8a-7fde-7109-a72c-b4abecaff740",
+    "work": "dracula",
+    "chapter": 13,
+    "check": "leftovers",
+    "value": "ها ها",
+    "reason": "Laughter"
+  },
+  {
+    "id": "01a2bb8a-9c97-725a-9673-d420c5d773f3",
+    "work": "dracula",
+    "chapter": 7,
+    "check": "leftovers",
+    "value": "اثنين اثنين",
+    "reason": "Means two by two"
+  },
+  {
+    "id": "01a2bb8a-be1a-772b-a9f6-b0d2ee9c5e57",
+    "work": "dracula",
+    "chapter": 14,
+    "check": "leftovers",
+    "value": "وكبر وكبر",
+    "reason": "Repeated for emphasis: grew and grew"
+  },
+  {
+    "id": "01a2bb8a-dbcb-701f-b28a-ab52294dd1f6",
+    "work": "dracula",
+    "chapter": 5,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8a-f497-74ca-bd79-e0ad4c5d9601",
+    "work": "dracula",
+    "chapter": 7,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-0e1c-76dc-910a-40b9b7ae547f",
+    "work": "dracula",
+    "chapter": 9,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-33bb-74fe-a8c9-35339e3b5da0",
+    "work": "dracula",
+    "chapter": 12,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-4027-77de-9849-4af050af5b0f",
+    "work": "dracula",
+    "chapter": 13,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-4ff1-759a-af1e-57a8c2a52aa4",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-5a39-77f5-844a-c7fa0d0e0abc",
+    "work": "dracula",
+    "chapter": 9,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-629f-776f-bad4-e76f89be53c3",
+    "work": "dracula",
+    "chapter": 11,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-6d6c-702e-9e86-6e2df022cba0",
+    "work": "dracula",
+    "chapter": 12,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-76ae-758d-8cfd-726c108b8c7f",
+    "work": "dracula",
+    "chapter": 15,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb8b-8a1b-7730-84cf-23ba6214d7a2",
+    "work": "dracula",
+    "chapter": 17,
+    "check": "dialect",
+    "value": "آمال",
+    "reason": "Standard Arabic word, used correctly here: hopes"
   }
 ]
