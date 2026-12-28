@@ -598,5 +598,53 @@
     "check": "dialect",
     "value": "حاجة",
     "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-3ece-73a5-9ea5-fb192c8b5a35",
+    "work": "dracula",
+    "chapter": 20,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-53b9-734b-b9e1-47b6d8a65a02",
+    "work": "dracula",
+    "chapter": 20,
+    "check": "dialect",
+    "value": "دي",
+    "reason": "Part of the name Count de Ville"
+  },
+  {
+    "id": "01a2bb96-76cf-70fe-a237-bdcbfa252103",
+    "work": "dracula",
+    "chapter": 25,
+    "check": "dialect",
+    "value": "حاجة",
+    "reason": "Standard Arabic word, used correctly here"
+  },
+  {
+    "id": "01a2bb96-8be7-7040-a377-23b9532a0c73",
+    "work": "dracula",
+    "chapter": 22,
+    "check": "leftovers",
+    "value": "الكبير الكبير",
+    "reason": "Van Helsing's broken speech"
+  },
+  {
+    "id": "01a2bb96-98a1-74d6-abab-e83207daba21",
+    "work": "dracula",
+    "chapter": 23,
+    "check": "leftovers",
+    "value": "خطوة خطوة",
+    "reason": "Means step by step"
+  },
+  {
+    "id": "01a2bb96-a4c5-730a-b5df-b2b6ae820ec1",
+    "work": "dracula",
+    "chapter": 25,
+    "check": "glossary",
+    "value": "Providence",
+    "reason": "God's providence here, not the city"
   }
 ]
