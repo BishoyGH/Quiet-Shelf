@@ -13,7 +13,7 @@
   "batch": "B18",
   "evidence": null,
   "priority": 195,
-  "translatingSince": "2026-12-28T07:40:09.491Z",
+  "translatingSince": null,
   "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
@@ -239,6 +239,14 @@
       "note": "وصف التاجر هيلدسهايم في هذا الفصل فيه عداء لليهود، وهو من لغة زمن الرواية (1897).",
       "bodyHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
       "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل 27: يوميات مينا هاركر",
+      "note": null,
+      "bodyHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "draftSession": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     }
   ],
   "edits": [
@@ -405,6 +413,11 @@
     {
       "id": "01a2bb98-7846-7091-92ff-909e781c4577",
       "chapter": 26,
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
+    },
+    {
+      "id": "01a2bb9a-d324-7692-a33b-f5e3e788c5cd",
+      "chapter": 27,
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0"
     }
   ],
@@ -1541,6 +1554,17 @@
       "reasons": {
         ":1978": "Chapter heading, already the title of the chapter"
       }
+    },
+    {
+      "chapter": 27,
+      "sourceId": "8b873b09f8c9ea40",
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "matches": ":2084 1:2085 2:2086 3:2087 4:2088 5:2089 6:2090 7:2091 8:2092 9:2093 10:2094 11:2095 12:2096 13:2097 14:2098 15:2099 16:2100 17:2101 18:2102 19:2103 20:2104 21:2105 22:2106 23:2107 24:2108 25:2109 26:2110 27:2111 28:2112 29:2113 30:2114 31:2115 32:2116 33:2117 34:2118 35:2119 36:2120 37:2121 38:2122 39:2123 40:2124 41:2125 42:2126 43:2127 44:2128 45:2129 46:2130 47:2131 48:2132 49:2133 50:2134 51:2135 52:2136 53:2137 54:2138 55:2139 56:2140 57:2141 58:2142 59:2143 60:2144 61:2145 62:2146 63:2147 64:2148 65:2149 66:2150 67:2151 68:2152 69:2153 70:2154 71:2155 72:2156 73:2157 74: 75:2158 76:2159 77:2160 78:2161 79:2162 80:2163",
+      "reasons": {
+        ":2084": "Chapter heading, already the title of the chapter",
+        "74:": "Not text: a break between scenes."
+      }
     }
   ],
   "alignmentEdits": [
@@ -2026,6 +2050,27 @@
       "sourceId": "8b873b09f8c9ea40",
       "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
       "at": "2026-12-28T07:41:12.437Z"
+    },
+    {
+      "id": "01a2bb9a-7187-7295-93d5-ec3b708092f3",
+      "chapter": 27,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:43:10.727Z"
+    },
+    {
+      "id": "01a2bb9a-da18-72bf-9233-be33482209f0",
+      "chapter": 27,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:43:37.496Z"
+    },
+    {
+      "id": "01a2bb9a-ddd1-728d-bbf2-a302b0e272d8",
+      "chapter": 27,
+      "sourceId": "8b873b09f8c9ea40",
+      "session": "b9947c8a-1d45-4fe4-a12a-c479b92f78b0",
+      "at": "2026-12-28T07:43:38.449Z"
     }
   ],
   "checks": [
@@ -3480,6 +3525,62 @@
     {
       "chapter": 26,
       "chapterHash": "e8eab79f81b5f323af47001fe2d82ad9bc56bb858a5e65712ce3b7e5e8608ea7",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The original source has no edition or rights note."
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 27,
+      "chapterHash": "1088edf618b30b951af056132d9fe0c0c449eecbca3f6eeb7c3ec4edc7eba1a6",
       "name": "metadata",
       "version": 1,
       "result": "warn",
