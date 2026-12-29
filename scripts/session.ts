@@ -27,6 +27,11 @@ export function parse(argv: string[]): { stage: Stage; slug: string; chapter: nu
 export const claudeArgs = (stage: Stage, slug: string, chapter: number) => [
   '-p',
   `/${stage}-work ${slug} ${chapter}`,
+  // Not the user's defaults: a weaker model misses errors (P6.38 in TASKS.md).
+  '--model',
+  'opus',
+  '--effort',
+  'high',
   '--permission-mode',
   'auto',
   '--permission-prompts',

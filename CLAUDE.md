@@ -6,8 +6,8 @@ This file is in every session, so it holds only what every session needs. Read t
 
 | Work | Where |
 |---|---|
-| Translate the next works | `/translate-batch` |
-| Publish them after the owner has read them | `/publish-batch` |
+| Translate the next works and publish them | `/translate`, typed by the owner |
+| Correct what the owner noticed in a text | `/correct <remarks>`, typed by the owner |
 | The database, `qs`, sources, alignment, checks, reviews | `docs/qs.md`; `bun run qs` lists the options |
 | Pages, styles, scripts, service worker | `.claude/rules/site.md` (loads by itself with files in `src/`) |
 | Tasks and owner decisions | `TASKS.md` |
@@ -29,7 +29,7 @@ The user gives a task, and approving its plan is the only checkpoint. After that
 1. **Plan.** Research first, and ask every question here. An owner decision (P0 in `TASKS.md`) works the same way: find the facts, show the sources, what is uncertain and a recommendation, and decide with the user. The verdict goes in the plan; after approval, record it where the task says. If a task depends on an open P0 decision, settle that in the same plan.
 2. **Work** on a new branch from an up-to-date `main`, one pull request per task. If another Claude session is working in this folder (`ListAgents`), use a git worktree of your own: a branch switch or a database change would reach that session too. For a small open choice, take the sensible option and note it in the pull request.
 3. **Check:** `bun run check`, `bun run build`, `bun run check:links`. Fix and repeat until they pass.
-4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the owner reads it ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or the database and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
+4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the standing approval ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or the database and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
 5. **Commit, push and open the pull request.** Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
 6. **Wait for every check** (`gh pr checks <n> --watch`), including the Cloudflare build. If one fails, fix it and push again.
 7. **Merge** with `gh pr merge <n> --merge --match-head-commit <sha>` when all checks are green and the checklist is complete. Then update local `main`, and run `bun run db:reset` only if `bun run qs dump --check` finds a difference. If the database file is busy, another program has it open: find out which, and never stop one that you did not start.
@@ -66,7 +66,7 @@ The database (`data/quiet-shelf.sqlite`, git-ignored) is the source of truth, an
 
 ## Translation work
 
-A batch is a few works of the queue (`bun run qs queue`) on one branch `text/<name>`, in two sessions: `/translate-batch` ends when the texts are ready to read, and `/publish-batch` starts when the owner has read them. The branch waits for the owner in between, and nothing is merged.
+A batch is a few works of the queue (`bun run qs queue`) on one branch `text/<name>`. `/translate` takes it from the queue to the merge in one turn, and `/correct` applies what the owner notices later. Both set their own model, which works only when the owner types them: if they ask in other words, give them the command to type.
 
 - **Simple phrasing comes first** (owner decision): common words and short, connected sentences, clear at the first reading, even where the author writes heavily. Simplify the language, not the story: every event, image and joke stays, and nothing is added or explained. The level and its example are in `tools/translate/prompts.ts`.
 - Modern Standard Arabic everywhere, also in speech. No dialect. A character who speaks the language badly speaks correct, simple Arabic, and a short phrase of the narrator says once per chapter that the language is broken (owner decision, 2026-12-28).
@@ -74,7 +74,7 @@ A batch is a few works of the queue (`bun run qs queue`) on one branch `text/<na
 - The original language is the authority. An English version of a Russian, Danish or French work is only a helper.
 - The glossary fixes names and terms (`qs glossary find <text> --work <slug>`). Its forms for works not yet translated again come from the old translations: check them before use.
 - The old translations were removed on purpose. Do not look for them in git history.
-- Only the owner's word approves a text (`qs approve`), or a review and a verification by two other sessions. A session never approves on its own judgement.
+- Standing approval (owner decision, 2026-12-29): a new translation made with `qs draft` is approved (`qs approve`) and published without the owner's reading if its checks pass and no critical or major remark is open. The reason says that the owner did not read it. Any other text needs the owner's word, or a review and a verification by two other sessions. What does not meet the conditions stays unpublished and is reported.
 - Bible quotations are copied word for word from Van Dyck (1865), with the reference in a report note.
 - Source texts are Project Gutenberg where available, otherwise a period printing, never a modern edited edition. An original in another language may come from a later academic edition, using the author's text only.
 - No illustrations inside the works, only the drawn covers.
