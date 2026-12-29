@@ -10,15 +10,17 @@ import * as s from '../db/schema';
 // and so has a test build with QS_DRAFTS=1.
 const withDrafts = import.meta.env.DEV || process.env.QS_DRAFTS === '1';
 
-let prepared = false;
+let preparing: Promise<void> | undefined;
+
+async function prepare() {
+  // Edits not yet dumped are the newest text, so they are built as they are.
+  if (await hasUnsavedChanges(DB, DUMP)) console.warn(`Building from ${DB}, which has changes not yet in ${DUMP}/.`);
+  else await restore(DB, DUMP);
+}
 
 async function read<T>(run: (db: Db) => Promise<T>): Promise<T> {
-  if (!prepared) {
-    // Edits not yet dumped are the newest text, so they are built as they are.
-    if (await hasUnsavedChanges(DB, DUMP)) console.warn(`Building from ${DB}, which has changes not yet in ${DUMP}/.`);
-    else await restore(DB, DUMP);
-    prepared = true;
-  }
+  preparing ??= prepare();
+  await preparing;
   const db = openDb(DB);
   try {
     return await run(db);

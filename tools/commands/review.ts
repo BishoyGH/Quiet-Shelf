@@ -15,7 +15,7 @@ import {
   VERDICTS,
 } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { endClear, missingChapters, published } from '../review/published';
+import { endClear, publishedWorks } from '../review/published';
 import { blocks, checkProblems, loadRecords, type Records, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
@@ -343,14 +343,7 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
   };
 }
 
-function finish(
-  db: Db,
-  r: Records,
-  others: Records[],
-  missing: boolean,
-  own: Records['reviews'][number],
-  v: Values,
-): Outcome {
+function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values): Outcome {
   const verdict = choice(v.verdict, VERDICTS, '--verdict');
   const scores = parseScores(v.score);
   const count = toParagraphs(r.chapter.body).length;
@@ -424,8 +417,6 @@ function finish(
     );
   const batch = own.stage === 'audit' && verdict === 'failed' ? ' Every work of its batch is reopened.' : '';
   const writes: Write[] = [db.update(reviews).set(done).where(eq(reviews.id, own.id))];
-  if (!missing && published(others.map((x) => (x.chapter.number === r.chapter.number ? after : x))))
-    writes.push(endClear(db, r.chapter.work));
   return {
     out: `${NAMES[own.stage]} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.${batch}`,
     writes,
@@ -453,7 +444,7 @@ async function run(stage: Stage, argv: string[]): Promise<string> {
       if (!own) throw new Error(`This session has no open ${stage} here. Run \`qs ${stage} start\` first.`);
       if (action === 'sample') return sampleDone(db, r, own, values);
       if (action === 'finding') return finding(db, r, own, values);
-      return finish(db, r, all, (await missingChapters(db)).has(work), own, values);
+      return finish(db, r, own, values);
     };
     const result = await act();
     if (typeof result === 'string') return result;
@@ -470,6 +461,8 @@ async function run(stage: Stage, argv: string[]): Promise<string> {
           : []),
         ...result.writes,
       ]);
+    // Read again after the write: another session may have finished the last other chapter meanwhile.
+    if (action === 'finish' && (await publishedWorks(db)).has(work)) await endClear(db, work);
     return result.out;
   });
 }

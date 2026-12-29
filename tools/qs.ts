@@ -1,7 +1,7 @@
 // The `qs` command: `bun run qs <command>`.
 import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { closeDb, openDb } from '../src/db/client';
+import { closeDb, messageOf, openDb } from '../src/db/client';
 import { allow } from './commands/allow';
 import { approve } from './commands/approve';
 import { candidate } from './commands/candidate';
@@ -163,7 +163,6 @@ async function main(argv: string[]) {
 try {
   await main(Bun.argv.slice(2));
 } catch (e) {
-  // Drizzle puts the database's own message in the cause of a failed query.
-  console.error(((e as Error).cause as Error | undefined)?.message ?? (e as Error).message);
+  console.error(messageOf(e));
   process.exit(1);
 }

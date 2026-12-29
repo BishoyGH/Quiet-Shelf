@@ -4,7 +4,6 @@ import { and, eq, sql } from 'drizzle-orm';
 import { type Db, guard, type Write, write } from '../../src/db/client';
 import { chapterEdits, chapterOutlines, chapters, works } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { missingChapters } from '../review/published';
 import { toParagraphs } from '../source/fetch';
 import {
   assertReadable,
@@ -110,9 +109,17 @@ export async function chapter(argv: string[]): Promise<string> {
         db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }),
       );
     // With its last chapter saved, the work is no longer being translated.
-    const left = (await missingChapters(db)).get(work.slug) ?? [];
-    if (work.translatingSince && left.every((n) => n === number))
-      writes.push(db.update(works).set({ translatingSince: null }).where(eq(works.slug, work.slug)));
+    writes.push(
+      db
+        .update(works)
+        .set({ translatingSince: null })
+        .where(
+          and(
+            eq(works.slug, work.slug),
+            sql`not exists (select 1 from chapter_outlines o where o.work = ${work.slug} and not exists (select 1 from chapters c where c.work = o.work and c.number = o.number))`,
+          ),
+        ),
+    );
     await write(db, writes);
     const due =
       !old && note === undefined && outline?.note

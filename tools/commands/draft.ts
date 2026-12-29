@@ -4,6 +4,7 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
+import { messageOf } from '../../src/db/client';
 import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
 import { type Fetcher, fetchUrl } from '../source/fetch';
@@ -17,8 +18,6 @@ import { FOLDER, type Prepared, prepare, translateTo, wordsOf } from './translat
 const USE = 'Use: qs draft <slug>... [--plan] [--chapter N] [--api-key]';
 const RATE = 0.4; // dollars at list price for 1,000 words of the original (P6.38 in TASKS.md)
 const AT_ONCE = 3; // works
-
-const message = (error: unknown) => (error instanceof Error ? error.message : String(error));
 
 export async function draft(
   argv: string[],
@@ -111,14 +110,14 @@ export async function draft(
         lines.push(...(await match(slug, n)));
       }
       // Dead links are looked for once, in the check before the approval.
-      const checked = await check([slug, '--no-links', ...dir, ...at]).catch(message);
+      const checked = await check([slug, '--no-links', ...dir, ...at]).catch(messageOf);
       lines.push(...checked.split('\n').map((l) => `  ${l}`));
       return [
         `${slug}: ${inputs.length} chapters translated and saved, $${cost.toFixed(2)} at list price.`,
         ...lines,
       ].join('\n');
     } catch (error) {
-      const why = message(error);
+      const why = messageOf(error);
       // A limit of the plan or a lost sign-in stops the other works too.
       if (why.startsWith('claude failed')) stopped = 'not started, because Claude failed in another chapter.';
       process.exitCode = 1;

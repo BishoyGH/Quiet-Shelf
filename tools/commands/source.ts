@@ -110,6 +110,20 @@ function recordEdit(db: Db, work: string, chapter: number, sourceId: string, ses
   ];
 }
 
+// The saved alignment must still be the one that was read: a change builds on it.
+function sameRows(db: Db, work: string, chapter: number, sourceId: string, rows: Alignment[]) {
+  const seen = rows
+    .toSorted((a, b) => (a.id < b.id ? -1 : 1))
+    .map((a) =>
+      [a.id, JSON.stringify(a.arabicParagraphs), JSON.stringify(a.sourceParagraphs), a.reason ?? ''].join(' '),
+    )
+    .join('\n');
+  return guard(
+    db,
+    sql`(select coalesce(group_concat(id || ' ' || arabic_paragraphs || ' ' || source_paragraphs || ' ' || coalesce(reason, ''), char(10)), '') from (select * from alignments where work = ${work} and chapter = ${chapter} and source_id = ${sourceId} order by id)) = ${seen}`,
+  );
+}
+
 // The text of the chapter that the alignment is about must still be there.
 const sameText = (db: Db, work: string, chapter: number, hash: string) =>
   guard(db, sql`exists (select 1 from chapters where work = ${work} and number = ${chapter} and body_hash = ${hash})`);
@@ -138,8 +152,7 @@ async function settleGap(
   if (!gap) throw new Error(`The saved alignment has no gap at ${name}.`);
   const writes = [
     sameText(db, gap.work, gap.chapter, current.chapterHash),
-    // Another session may have settled or replaced it.
-    guard(db, sql`exists (select 1 from alignments where id = ${gap.id})`),
+    sameRows(db, gap.work, gap.chapter, gap.sourceId, saved),
     ...recordEdit(db, gap.work, gap.chapter, gap.sourceId, session),
   ];
   const next = `Run \`qs check ${gap.work}\` again.`;
@@ -297,6 +310,7 @@ export async function alignCommand(argv: string[]): Promise<string> {
       const session = requireSession(values.session);
       await write(db, [
         sameText(db, work.slug, number, chapter.bodyHash),
+        sameRows(db, work.slug, number, row.id, saved),
         db.delete(alignments).where(ofChapter),
         ...next.map((a) =>
           db

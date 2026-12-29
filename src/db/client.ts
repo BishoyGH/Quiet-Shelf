@@ -43,6 +43,11 @@ export function closeDb(db: Db) {
   db.$client.close(true);
 }
 
+// What to show of an error. Drizzle puts the database's own message in the cause of a failed query, and its own
+// repeats the statement with every parameter.
+export const messageOf = (e: unknown): string =>
+  e instanceof Error ? ((e.cause as Error | undefined)?.message ?? e.message) : String(e);
+
 // A query that has not run yet, for a batch.
 export type Write = BatchItem<'sqlite'>;
 

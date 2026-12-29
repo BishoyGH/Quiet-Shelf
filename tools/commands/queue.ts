@@ -11,15 +11,14 @@ type Work = typeof works.$inferSelect;
 const queued = async (db: Db) =>
   (await db.select().from(works).all())
     .filter((w) => w.priority !== null)
-    .sort((a, b) => (a.priority as number) - (b.priority as number))
-    .map((w) => w.slug);
+    .sort((a, b) => (a.priority as number) - (b.priority as number));
 
 // The places as they are, to tell whether another session changed them.
 const places = sql`(select coalesce(group_concat(slug || ':' || priority, ','), '') from (select slug, priority from works where priority is not null order by priority))`;
 
 // Places are 1, 2, 3… without holes. They are unique, so all are emptied first.
-function save(db: Db, before: string[], order: string[]) {
-  const seen = before.map((slug, i) => `${slug}:${i + 1}`).join(',');
+function save(db: Db, before: Work[], order: string[]) {
+  const seen = before.map((w) => `${w.slug}:${w.priority}`).join(',');
   return write(db, [
     guard(db, sql`${places} = ${seen}`),
     db.update(works).set({ priority: null }),
@@ -51,7 +50,8 @@ export async function queue(argv: string[]): Promise<string> {
   if (action && (!['add', 'remove', 'start', 'stop'].includes(action) || !slugs.length)) throw new Error(use);
   if (values.at !== undefined && (action !== 'add' || !/^[1-9]\d*$/.test(values.at))) throw new Error(use);
   const run = async (db: Db): Promise<string> => {
-    const order = await queued(db);
+    const before = await queued(db);
+    const order = before.map((w) => w.slug);
     if (!action) {
       const all = await statusOf(db, await db.select().from(works).all());
       const published = new Set(approvedWorks(all).map((w) => w.work.slug));
@@ -86,7 +86,7 @@ export async function queue(argv: string[]): Promise<string> {
     }
     const rest = order.filter((slug) => !names.includes(slug));
     if (action === 'add') rest.splice(values.at === undefined ? rest.length : Number(values.at) - 1, 0, ...names);
-    await save(db, order, rest);
+    await save(db, before, rest);
     return `The queue has ${rest.length} works.`;
   };
   return withDb(values.db, run);

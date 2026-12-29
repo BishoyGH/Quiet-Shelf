@@ -1,6 +1,6 @@
 // qs clear <slug>... --reason <text>
 import { parseArgs } from 'node:util';
-import { and, eq, inArray, isNotNull, ne, sql } from 'drizzle-orm';
+import { and, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
 import { type Db, guard, type Write, write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
@@ -57,7 +57,12 @@ export function outlineOf(
   };
 }
 
-async function clearWork(db: Db, slug: string, reason: string): Promise<{ writes: Write[]; chapters: number }> {
+async function clearWork(
+  db: Db,
+  slug: string,
+  reason: string,
+  together: string[],
+): Promise<{ writes: Write[]; chapters: number }> {
   const chapters = await db.select().from(s.chapters).where(eq(s.chapters.work, slug)).all();
   if (!chapters.length) throw new Error(`${slug} has no text to remove.`);
   // A failed audit takes the approval from the whole batch. Without its record the other works would have it back.
@@ -71,7 +76,7 @@ async function clearWork(db: Db, slug: string, reason: string): Promise<{ writes
     .select({ slug: s.works.slug })
     .from(s.works)
     .innerJoin(s.chapters, eq(s.chapters.work, s.works.slug))
-    .where(and(eq(s.works.batch, batch ?? ''), ne(s.works.slug, slug)))
+    .where(and(eq(s.works.batch, batch ?? ''), notInArray(s.works.slug, together)))
     .get();
   if (failed && others)
     throw new Error(`An audit of ${slug} failed, and other works of its batch (${batch}) still answer for it.`);
@@ -81,7 +86,13 @@ async function clearWork(db: Db, slug: string, reason: string): Promise<{ writes
     .where(and(eq(s.sources.work, slug), eq(s.sources.role, 'original')))
     .get();
   const rows = await db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
+  // Nothing may have been added since: it would go without an outline.
+  const count = (table: string) => sql`(select count(*) from ${sql.raw(table)} where work = ${slug})`;
   const writes: Write[] = [];
+  for (const table of ['chapters', 'reviews', 'alignments', 'owner_approvals']) {
+    const [row] = await db.all<[number]>(sql`select ${count(table)}`);
+    writes.push(guard(db, sql`${count(table)} = ${row![0]}`));
+  }
   for (const c of chapters) {
     const own = rows.filter((a) => a.chapter === c.number && a.sourceId === original?.id);
     if (own.some((a) => a.chapterHash !== c.bodyHash || a.sourceHash !== original?.textHash))
@@ -91,7 +102,7 @@ async function clearWork(db: Db, slug: string, reason: string): Promise<{ writes
       // The outline is of this text.
       guard(
         db,
-        sql`exists (select 1 from chapters where work = ${slug} and number = ${c.number} and body_hash = ${c.bodyHash})`,
+        sql`exists (select 1 from chapters where work = ${slug} and number = ${c.number} and body_hash = ${c.bodyHash} and title = ${c.title} and note is ${c.note})`,
       ),
       db
         .insert(s.chapterOutlines)
@@ -145,7 +156,7 @@ export async function clear(argv: string[]): Promise<string> {
         `\nIts reader note is gone. If a new text needs one, say about what: qs chapter outline ${c.work} ${c.number} --note <text in English>`,
     );
     const cleared = [];
-    for (const slug of slugs) cleared.push(await clearWork(db, slug, reason));
+    for (const slug of slugs) cleared.push(await clearWork(db, slug, reason, slugs));
     await write(
       db,
       cleared.flatMap((c) => c.writes),
