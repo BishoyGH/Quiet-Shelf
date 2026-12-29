@@ -11,7 +11,7 @@ You are session B of the "Revision mechanism" in `TASKS.md`. You did not draft, 
 
 Do the work yourself in this session, not in subagents. Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes.
 
-Work without asking questions: nobody may be there to answer. Stay on the current branch. If you have to stop, run `bun run qs dump`, commit the records you made and say why in the result (step 4).
+Work without asking questions: nobody may be there to answer. Stay on the current branch. If you have to stop, say why in the result (step 4).
 
 ## Blind until every paragraph is compared
 
@@ -71,5 +71,5 @@ Look for a pattern too: if one error was fixed in one place, search the chapter 
 Then:
 
 1. Add a short report, with the number of paragraphs tested, the number with a remark, and what became of the remarks: `bun run qs note add --kind report --work <slug> --heading "Verification of chapter <n>, <date>" --file <file>`.
-2. `bun run qs dump` and commit `data/dump/` on the branch of the revision as `revise: <slug>`, and leave nothing uncommitted. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
-3. End with the result: the state that `finish` printed, what you found, and what comes next.
+2. Your records are in the database: take no snapshot, and leave nothing uncommitted. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
+3. End with the result: the state that `finish` printed, what you found, and what comes next. Say that `bun run qs snapshot` and a commit of `data/dump/` are due, also after a failure.

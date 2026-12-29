@@ -103,8 +103,7 @@ export async function migrateD1(db: Db, migrationsFolder = migrations()) {
 
 // Foreign keys are off while migrating: a migration that rebuilds a table drops the old one,
 // and the PRAGMA it contains for this has no effect inside Drizzle's transaction.
-// The check for orphans comes after the commit, so for a database worth keeping use migrateFile
-// (tools/db/migrate.ts), which works on a copy.
+// The check for orphans comes after the commit, so this is only for throwaway files and tests.
 // import.meta.url, not Bun's import.meta.dir: Vite loads this file during the site build.
 export function migrateDb(db: Db, migrationsFolder = migrations()) {
   db.$client.run('PRAGMA foreign_keys = OFF');

@@ -13,7 +13,7 @@ Do the work yourself in this session. A subagent has the same session ID as its 
 
 Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes and redirects. Keep temporary files in the scratchpad.
 
-Work without asking questions: nobody may be there to answer. If you have to stop, run `bun run qs dump`, commit what is done and say why in the result (step 5).
+Work without asking questions: nobody may be there to answer. If you have to stop, commit what is done and say why in the result (step 5).
 
 ## 1. Prepare
 
@@ -98,5 +98,5 @@ Do all of this before step 5: any edit after `finish`, even of one space, cancel
 2. `bun run qs check <slug>`. Accept an exception with `qs allow add` only when the text is right as it is.
 3. `bun run qs review finish <slug> <n> --verdict passed --paragraphs all --score accuracy=N --score completeness=N --score msa=N --score readability=N --score glossary=N`. `--paragraphs` is what you really compared.
 4. Write a short report (what was compared, how many sentences were rewritten for their meaning in context, the main problems, doubts for the verifier) and add it: `bun run qs note add --kind report --work <slug> --heading "Review of chapter <n>, <date>" --file <file>`.
-5. `bun run qs dump`, then commit `data/dump/` (and `TASKS.md` if you changed it) as `revise: <slug>`, and leave nothing uncommitted. Keep the findings out of the commit message: the verifier must not see them before the sample. Do not push, open a pull request or merge: the session that started you does that.
+5. Your records are in the database: take no snapshot. If you changed a file, such as `TASKS.md`, commit it as `revise: <slug>`, and leave nothing uncommitted. Keep the findings out of the commit message: the verifier must not see them before the sample. Do not push, open a pull request or merge: the session that started you does that.
 6. End with the result: the state that `finish` printed, the number of findings by severity, whether the page was seen, and anything left open. `/verify-work <slug>` must run in a new session.

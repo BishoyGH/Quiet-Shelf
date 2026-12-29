@@ -1,5 +1,5 @@
 // The database behind the catalogue. Primary keys are natural or stored text IDs, never
-// auto-increment numbers, so that a restore from data/dump/ gives back the same rows.
+// auto-increment numbers, so that a database filled from data/dump/ has the same rows.
 // After a change here, run `bun run db:generate` and commit the new migration.
 import { type SQL, sql } from 'drizzle-orm';
 import {

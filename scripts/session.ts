@@ -50,7 +50,7 @@ export function refusal(stage: Stage, { state, branch, changes }: Situation): st
     return `The chapter is "${state}"; ${stage} starts from ${STAGES[stage].before.join(' or ')}.`;
 }
 
-// What is wrong after the stage. A record that is not in a commit of the caller's branch would be lost in the merge.
+// What is wrong after the stage. The stage commits what it changed in the folder, on the caller's branch.
 export function problems(stage: Stage, before: Situation, now: Situation): string[] {
   return [
     (STAGES[stage].after as State[]).includes(now.state) ? '' : `The chapter did not reach ${STAGES[stage].after}.`,

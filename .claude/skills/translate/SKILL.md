@@ -21,9 +21,9 @@ Without slugs: run `bun run --silent qs queue`, take the first 5 that are `waiti
 
 ## 2. Prepare
 
-1. `git status` must be clean. Update `main` and make the branch `text/<first slug>`; if an unmerged one from an earlier run holds these works, go on there. The database does not follow a branch: once on the right one, and before any change, run `bun run db:reset` if `bun run qs dump --check` finds a difference.
+1. `git status` must be clean. Update `main` and make the branch `text/<first slug>` (if an unmerged one from an earlier run holds these works, go on there), in a worktree of your own if another session works in this folder. Claim the works: `bun run --silent qs queue start <slugs>`. If it says that one is already started, another session may have it: take the next one instead. When this batch is one that you go on with, leave out this command. `qs queue stop <slug>` for a work that you give up before its text is saved.
 2. `bun run --silent qs draft <slugs> --plan`. The translator uses these names exactly as they are, and they come from the old translations. Correct a name only if it is wrong, hard to read, or spelled in two ways, with `bun run qs glossary set <id> --arabic <name>`; use the usual Arabic form of a well-known name. A work with several chapters: translate chapter 1 first (`--chapter 1`), and add its new names with `qs glossary add` before the rest.
-3. Commit a change to the glossary (`bun run qs dump` first).
+3. Commit a change to the glossary (`bun run qs snapshot` first).
 
 ## 3. Translate
 
@@ -69,7 +69,7 @@ A work that does not meet this stays unpublished in the same pull request. Never
 
 1. If a quotation in `src/data/quotes.ts` comes from one of these works, copy its new wording. At most one new line for the whole batch.
 2. Tick a batch in `TASKS.md` only when its last work is approved.
-3. `bun run qs dump`, commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the standing approval stands in place of the review and the verification. Look at one page of the batch at phone width before the merge.
+3. `bun run qs snapshot`, commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the standing approval stands in place of the review and the verification. Look at one page of the batch at phone width before the merge.
 
 If no work was approved, leave the pull request open and say why.
 
