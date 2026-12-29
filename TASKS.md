@@ -270,7 +270,7 @@ Design:
 
 - [x] **P2.7 Spike on a scratch D1 database.**
   - Done when: batches, the proxy driver, the migrations, Studio, the token and the time and rows of a full read are tried, and the results are written here.
-  - Result (2026-12-29), on `quiet-shelf-spike` (WEUR):
+  - Result (2026-12-29), on `quiet-shelf-spike` (WEUR, deleted the same day):
     - A batch with a failing statement left no row: batches are atomic over REST. Arabic came back unchanged.
     - `sqlite-proxy` worked: get (also of a missing row), batch, update with returning.
     - All migrations applied (11 s). Importing the 13,690 rows took 12 s and wrote 38,884 rows (free limit 100,000 a day).
@@ -283,7 +283,7 @@ Design:
 - [ ] **P2.9 Cutover to D1.** Create `quiet-shelf` with `wrangler d1 create`, apply the migrations, import the dump, make D1 the default, add the copy step of the build and `qs snapshot`.
   - Needs: P2.8, and no other session working in this project
   - Done when: `qs snapshot` equals the old dump byte for byte, the built site has the same pages, two sessions write different works at once, two `queue start` of one work give one success, and Studio stays open while `qs` writes.
-- [ ] **P2.10 Remove the old machinery and update the rules.** `db:reset`, the `.synced` marker, the dump check of the pre-commit hook and of CI, the undumped checks of `scripts/session.ts`; adapt `scripts/stop-hook.ts`, `CLAUDE.md`, `docs/qs.md`, the skills and "Decisions" above. Delete the database `quiet-shelf-spike`.
+- [ ] **P2.10 Remove the old machinery and update the rules.** `db:reset`, the `.synced` marker, the dump check of the pre-commit hook and of CI, the undumped checks of `scripts/session.ts`; adapt `scripts/stop-hook.ts`, `CLAUDE.md`, `docs/qs.md`, the skills and "Decisions" above.
   - Needs: P2.9
   - Done when: no document or script tells anyone to dump or restore in normal work.
 
