@@ -43,16 +43,17 @@ test('an exception is accepted for one chapter, listed, and removed', () => {
 test('a new exception cancels the stored results of its check only', async () => {
   const { closeDb, openDb } = await import('../src/db/client');
   const { checks } = await import('../src/db/schema');
-  const stored = () => {
+  const stored = async () => {
     const db = openDb(join(dir, 'test.sqlite'));
-    const rows = db.select().from(checks).all();
+    const rows = await db.select().from(checks).all();
     closeDb(db);
     return rows.map((r) => `${r.chapter} ${r.name}`);
   };
   expect(failures()).toContain(`${WORK} 1 leftovers: fail`);
-  const before = stored();
+  const before = await stored();
   qs(['allow', 'add', WORK, '--check', 'leftovers', '--value', latin, '--reason', 'Latin.', '--chapter', '2']);
-  expect(before.filter((r) => !stored().includes(r))).toEqual(['2 leftovers']);
+  const now = await stored();
+  expect(before.filter((r) => !now.includes(r))).toEqual(['2 leftovers']);
 });
 
 test('a source link can be accepted only when it is dead', async () => {

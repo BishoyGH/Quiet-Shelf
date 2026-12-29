@@ -28,7 +28,7 @@ try {
   if (!existsSync(join(dir, RULE))) console.log(`${commit} is older than the publishing gate: nothing to compare.`);
   else {
     const before: string[] = JSON.parse(run([process.execPath, RULE], { cwd: dir }).toString());
-    const lost = withDump((db) => lostWorks(before, db));
+    const lost = await withDump((db) => lostWorks(before, db));
     console.log(`Works published in ${commit}: ${before.length}. Lost since: ${lost.length}.`);
     if (lost.length) {
       console.error(`${lost.join('\n')}\nReview and verify them again before merging (\`bun run qs status <slug>\`).`);

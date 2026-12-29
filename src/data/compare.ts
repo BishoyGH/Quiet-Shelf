@@ -37,31 +37,32 @@ export type Comparison = {
 const sameSet = (a: number[], b: number[]) => a.some((x) => b.includes(x));
 
 // Beads of one source: the saved alignment when it still fits the text, otherwise a fresh one.
-function beadsFor(
+async function beadsFor(
   db: Db,
   chapter: typeof s.chapters.$inferSelect,
   source: typeof s.sources.$inferSelect,
   arabic: string[],
   paragraphs: string[],
-): { beads: Bead[]; saved: boolean } {
-  const saved = db
-    .select()
-    .from(s.alignments)
-    .where(
-      and(
-        eq(s.alignments.work, chapter.work),
-        eq(s.alignments.chapter, chapter.number),
-        eq(s.alignments.sourceId, source.id),
-      ),
-    )
-    .all()
-    .filter((a) => a.chapterHash === chapter.bodyHash && a.sourceHash === source.textHash);
+): Promise<{ beads: Bead[]; saved: boolean }> {
+  const saved = (
+    await db
+      .select()
+      .from(s.alignments)
+      .where(
+        and(
+          eq(s.alignments.work, chapter.work),
+          eq(s.alignments.chapter, chapter.number),
+          eq(s.alignments.sourceId, source.id),
+        ),
+      )
+      .all()
+  ).filter((a) => a.chapterHash === chapter.bodyHash && a.sourceHash === source.textHash);
   if (saved.length) {
     const beads = saved.map((a) => ({ arabic: a.arabicParagraphs, source: a.sourceParagraphs, cost: 0 }));
     beads.sort((x, y) => (x.arabic[0] ?? 1e9) - (y.arabic[0] ?? 1e9) || (x.source[0] ?? 0) - (y.source[0] ?? 0));
     return { beads, saved: true };
   }
-  const terms = db
+  const terms = await db
     .select()
     .from(s.glossary)
     .where(or(isNull(s.glossary.work), eq(s.glossary.work, chapter.work)))
@@ -69,8 +70,13 @@ function beadsFor(
   return { beads: align(arabic, paragraphs, nameSigns(terms)), saved: false };
 }
 
-export function compare(db: Db, slug: string, number: number, sourcesDir = 'data/sources'): Comparison | null {
-  const chapter = db
+export async function compare(
+  db: Db,
+  slug: string,
+  number: number,
+  sourcesDir = 'data/sources',
+): Promise<Comparison | null> {
+  const chapter = await db
     .select()
     .from(s.chapters)
     .where(and(eq(s.chapters.work, slug), eq(s.chapters.number, number)))
@@ -80,14 +86,14 @@ export function compare(db: Db, slug: string, number: number, sourcesDir = 'data
   const sides: Side[] = [];
   const missing: string[] = [];
   const beads: Record<string, Bead[]> = {};
-  for (const source of db.select().from(s.sources).where(eq(s.sources.work, slug)).all()) {
+  for (const source of await db.select().from(s.sources).where(eq(s.sources.work, slug)).all()) {
     const file = join(sourcesDir, slug, `${source.role}.txt`);
     if (!existsSync(file)) {
       missing.push(`${source.role}: bun run qs source fetch ${slug} --role ${source.role}`);
       continue;
     }
     const paragraphs = toParagraphs(readFileSync(file, 'utf8'));
-    const result = beadsFor(db, chapter, source, arabic, paragraphs);
+    const result = await beadsFor(db, chapter, source, arabic, paragraphs);
     beads[source.role] = result.beads;
     sides.push({ role: source.role, language: source.language, url: source.url, paragraphs, saved: result.saved });
   }
@@ -101,35 +107,31 @@ export function compare(db: Db, slug: string, number: number, sourcesDir = 'data
       : b.source,
     gap: !b.arabic.length || (!b.source.length && !!beads.original) || b.cost > 3,
   }));
-  const reviews = db
-    .select()
-    .from(s.reviews)
+  const found = await db
+    .select({ finding: s.findings, stage: s.reviews.stage })
+    .from(s.findings)
+    .innerJoin(s.reviews, eq(s.findings.review, s.reviews.id))
     .where(and(eq(s.reviews.work, slug), eq(s.reviews.chapter, number)))
+    .orderBy(s.reviews.id, s.findings.id)
     .all();
-  const findings = reviews.flatMap((r) =>
-    db
+  const findings = found.map(({ finding: f, stage }) => ({
+    id: f.id,
+    stage,
+    paragraph: f.paragraph,
+    category: f.category,
+    severity: f.severity,
+    status: f.status,
+    sourceQuote: f.sourceQuote,
+    before: f.arabicBefore,
+    after: f.arabicAfter,
+    reason: f.reason,
+  }));
+  const checks = (
+    await db
       .select()
-      .from(s.findings)
-      .where(eq(s.findings.review, r.id))
+      .from(s.checks)
+      .where(and(eq(s.checks.work, slug), eq(s.checks.chapter, number), eq(s.checks.chapterHash, chapter.bodyHash)))
       .all()
-      .map((f) => ({
-        id: f.id,
-        stage: r.stage,
-        paragraph: f.paragraph,
-        category: f.category,
-        severity: f.severity,
-        status: f.status,
-        sourceQuote: f.sourceQuote,
-        before: f.arabicBefore,
-        after: f.arabicAfter,
-        reason: f.reason,
-      })),
-  );
-  const checks = db
-    .select()
-    .from(s.checks)
-    .where(and(eq(s.checks.work, slug), eq(s.checks.chapter, number), eq(s.checks.chapterHash, chapter.bodyHash)))
-    .all()
-    .map(({ name, version, result, details }) => ({ name, version, result, details }));
+  ).map(({ name, version, result, details }) => ({ name, version, result, details }));
   return { work: slug, chapter: number, title: chapter.title, arabic, sides, missing, rows, checks, findings };
 }

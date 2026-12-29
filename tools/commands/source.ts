@@ -2,8 +2,8 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { and, eq, isNull, or } from 'drizzle-orm';
-import type { Db } from '../../src/db/client';
+import { and, eq, isNull, or, sql } from 'drizzle-orm';
+import { type Db, guard, type Write, write } from '../../src/db/client';
 import { alignmentEdits, alignments, chapters, glossary, sources } from '../../src/db/schema';
 import { nameSigns } from '../checks/terms';
 import { hashText } from '../db/hash';
@@ -27,9 +27,9 @@ export const SOURCES = 'data/sources';
 const text = { type: 'string' } as const;
 export const sourceFile = (slug: string, role: string) => join(SOURCES, slug, `${role}.txt`);
 
-function findSource(db: Db, slug: string | undefined, role: string) {
-  const work = requireWork(db, slug);
-  const row = db
+async function findSource(db: Db, slug: string | undefined, role: string) {
+  const work = await requireWork(db, slug);
+  const row = await db
     .select()
     .from(sources)
     .where(and(eq(sources.work, work.slug), eq(sources.role, role as 'original' | 'relay')))
@@ -52,7 +52,7 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
     );
   const dir = values.dir ?? SOURCES;
   const file = join(dir, slug ?? '', `${role}.txt`);
-  const { row } = withDb(values.db, (db) => findSource(db, slug, role));
+  const { row } = await withDb(values.db, (db) => findSource(db, slug, role));
 
   if (action === 'status') {
     if (!existsSync(file)) return `${slug} ${role}: not fetched (${row.url}).`;
@@ -86,11 +86,11 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
     writeFileSync(file, body);
   }
   if (row.textHash !== hash)
-    withDb(values.db, (db) =>
-      db.$client.transaction(() => {
-        db.update(sources).set({ textHash: hash }).where(eq(sources.id, row.id)).run();
-        clearChecks(db, row.work); // they looked at the old source
-      })(),
+    await withDb(values.db, (db) =>
+      write(db, [
+        db.update(sources).set({ textHash: hash }).where(eq(sources.id, row.id)),
+        clearChecks(db, row.work), // they looked at the old source
+      ]),
     );
   const count = toParagraphs(body).length;
   return `${action === 'fetch' ? 'Saved' : 'Recorded'} ${file}: ${count} paragraphs (${hash.slice(0, 12)})${row.textHash === hash ? ', unchanged' : row.textHash ? ', change accepted' : ''}.`;
@@ -101,21 +101,27 @@ const gapName = (a: { arabicParagraphs: number[]; sourceParagraphs: number[] }) 
   a.sourceParagraphs.length ? `source ${a.sourceParagraphs.join('+')}` : `arabic ${a.arabicParagraphs.join('+')}`;
 
 // After a change to the alignment of one chapter with one source.
-function recordEdit(db: Db, work: string, chapter: number, sourceId: string, session: string) {
-  db.insert(alignmentEdits)
-    .values({ id: Bun.randomUUIDv7(), work, chapter, sourceId, session, at: new Date().toISOString() })
-    .run();
-  clearAlignmentChecks(db, work, chapter);
+function recordEdit(db: Db, work: string, chapter: number, sourceId: string, session: string): Write[] {
+  return [
+    db
+      .insert(alignmentEdits)
+      .values({ id: Bun.randomUUIDv7(), work, chapter, sourceId, session, at: new Date().toISOString() }),
+    ...clearAlignmentChecks(db, work, chapter),
+  ];
 }
+
+// The text of the chapter that the alignment is about must still be there.
+const sameText = (db: Db, work: string, chapter: number, hash: string) =>
+  guard(db, sql`exists (select 1 from chapters where work = ${work} and number = ${chapter} and body_hash = ${hash})`);
 
 // Settles a gap of the saved alignment by hand: --reason says why the paragraph has no partner, and --with
 // joins it to its real partner, a paragraph on the other side that the aligner did not match it with.
-function settleGap(
+async function settleGap(
   db: Db,
   saved: Alignment[],
   given: { source?: string; arabic?: string; reason?: string; with?: string; session?: string },
   current: { chapterHash: string; sourceHash: string | null },
-): string {
+): Promise<string> {
   if (
     (given.source === undefined) === (given.arabic === undefined) ||
     (given.reason === undefined) === (given.with === undefined)
@@ -130,12 +136,17 @@ function settleGap(
   const name = given.source === undefined ? `arabic ${Number(given.arabic)}` : `source ${Number(given.source)}`;
   const gap = saved.find((a) => isGap(a) && gapName(a) === name);
   if (!gap) throw new Error(`The saved alignment has no gap at ${name}.`);
-  recordEdit(db, gap.work, gap.chapter, gap.sourceId, session);
+  const writes = [
+    sameText(db, gap.work, gap.chapter, current.chapterHash),
+    // Another session may have settled or replaced it.
+    guard(db, sql`exists (select 1 from alignments where id = ${gap.id})`),
+    ...recordEdit(db, gap.work, gap.chapter, gap.sourceId, session),
+  ];
   const next = `Run \`qs check ${gap.work}\` again.`;
 
   if (given.reason !== undefined) {
     const reason = assertReadable(given.reason, '--reason').trim();
-    db.update(alignments).set({ reason }).where(eq(alignments.id, gap.id)).run();
+    await write(db, [...writes, db.update(alignments).set({ reason }).where(eq(alignments.id, gap.id))]);
     return `Recorded the reason for ${name}. ${next}`;
   }
   const other = given.source === undefined ? 'sourceParagraphs' : 'arabicParagraphs';
@@ -144,22 +155,22 @@ function settleGap(
   if (!partner) throw new Error(`The saved alignment has no ${otherName}.`);
   const joined = `${name} joined by hand to ${otherName}`;
   const sorted = (a: number[], b: number[]) => [...a, ...b].sort((x, y) => x - y);
-  db.delete(alignments).where(eq(alignments.id, gap.id)).run();
-  db.update(alignments)
+  const join = db
+    .update(alignments)
     .set({
       arabicParagraphs: sorted(partner.arabicParagraphs, gap.arabicParagraphs),
       sourceParagraphs: sorted(partner.sourceParagraphs, gap.sourceParagraphs),
       // A reason why the partner had none is no longer true.
       reason: !isGap(partner) && isJudged(partner) ? `${partner.reason}; ${joined}` : joined,
     })
-    .where(eq(alignments.id, partner.id))
-    .run();
+    .where(eq(alignments.id, partner.id));
+  await write(db, [...writes, db.delete(alignments).where(eq(alignments.id, gap.id)), join]);
   return `Recorded: ${joined}. ${next}`;
 }
 
 // qs align <slug> <n> [--role] [--from <paragraph>] [--to <paragraph>] [--save [--fresh]]
 // qs align <slug> <n> [--role] --source <paragraph> | --arabic <paragraph>, --reason <text> | --with <paragraph>
-export function alignCommand(argv: string[]): string {
+export async function alignCommand(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -184,9 +195,9 @@ export function alignCommand(argv: string[]): string {
     throw new Error('Use: qs align <slug> <chapter> [--from N --to N] [--save]');
   const role = values.role ?? 'original';
   const file = join(values.dir ?? SOURCES, slug ?? '', `${role}.txt`);
-  const run = (db: Db): string => {
-    const { work, row } = findSource(db, slug, role);
-    const chapter = db
+  const run = async (db: Db): Promise<string> => {
+    const { work, row } = await findSource(db, slug, role);
+    const chapter = await db
       .select()
       .from(chapters)
       .where(and(eq(chapters.work, work.slug), eq(chapters.number, number)))
@@ -197,7 +208,7 @@ export function alignCommand(argv: string[]): string {
       eq(alignments.chapter, number),
       eq(alignments.sourceId, row.id),
     );
-    const saved = db.select().from(alignments).where(ofChapter).all();
+    const saved = await db.select().from(alignments).where(ofChapter).all();
     if ([values.source, values.arabic, values.reason, values.with].some((v) => v !== undefined)) {
       if (values.save || values.fresh || values.from !== undefined || values.to !== undefined)
         throw new Error('Settle a gap on its own, without --save, --fresh, --from or --to.');
@@ -211,12 +222,12 @@ export function alignCommand(argv: string[]): string {
     // A new text of a chapter whose old one was removed: its place in the original is in the outline.
     const outline =
       role === 'original' && values.from === undefined && values.to === undefined
-        ? outlineFor(db, work.slug, number, row.textHash)
+        ? await outlineFor(db, work.slug, number, row.textHash)
         : undefined;
     const range = outline ? { from: `${outline.sourceFrom}`, to: `${outline.sourceTo}` } : values;
     const [from, to] = paragraphRange(range, all.length);
     const arabic = toParagraphs(chapter.body);
-    const terms = db
+    const terms = await db
       .select()
       .from(glossary)
       .where(or(isNull(glossary.work), eq(glossary.work, work.slug)))
@@ -284,12 +295,16 @@ export function alignCommand(argv: string[]): string {
     // Saving the same alignment again changes nothing, so it must not cancel a review.
     if (values.save && !same) {
       const session = requireSession(values.session);
-      db.delete(alignments).where(ofChapter).run();
-      for (const a of next)
-        db.insert(alignments)
-          .values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, sourceId: row.id, ...a })
-          .run();
-      recordEdit(db, work.slug, number, row.id, session);
+      await write(db, [
+        sameText(db, work.slug, number, chapter.bodyHash),
+        db.delete(alignments).where(ofChapter),
+        ...next.map((a) =>
+          db
+            .insert(alignments)
+            .values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, sourceId: row.id, ...a }),
+        ),
+        ...recordEdit(db, work.slug, number, row.id, session),
+      ]);
     }
     const chars = (ps: string[]) => ps.reduce((n, p) => n + p.length, 0);
     const shorter = chars(all.slice(from - 1, to)) < chars(arabic) * 0.3;
@@ -314,8 +329,5 @@ export function alignCommand(argv: string[]): string {
       .filter(Boolean)
       .join('\n');
   };
-  // A change reads and writes in one transaction: a parallel run must not work from the rows as they were
-  // before this one. Only looking takes no lock.
-  const changes = values.save || values.source !== undefined || values.arabic !== undefined;
-  return withDb(values.db, (db) => (changes ? db.$client.transaction(() => run(db)).immediate() : run(db)));
+  return withDb(values.db, run);
 }

@@ -1,5 +1,6 @@
 // The state of a chapter, always calculated from the stored records ("Revision mechanism" in TASKS.md).
 import { and, eq } from 'drizzle-orm';
+import type { AnySQLiteColumn } from 'drizzle-orm/sqlite-core';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { CHECKS } from '../checks';
@@ -29,92 +30,94 @@ export type Records = {
 export const contentHash = (c: { title: string; note: string | null; body: string }) =>
   hashText(JSON.stringify([c.title, c.note ?? '', normalise(c.body)]));
 
-export function recordsFor(db: Db, work: string, number: number): Records {
-  const chapter = db
-    .select()
-    .from(s.chapters)
-    .where(and(eq(s.chapters.work, work), eq(s.chapters.number, number)))
-    .get();
-  if (!chapter) throw new Error(`${work} has no chapter ${number}.`);
-  const sources = db.select().from(s.sources).where(eq(s.sources.work, work)).all();
-  const source = sources.find((x) => x.role === 'original');
-  const rows = db
-    .select()
-    .from(s.alignments)
-    .where(and(eq(s.alignments.work, work), eq(s.alignments.chapter, number)))
-    .orderBy(s.alignments.id)
-    .all();
-  const aligned = alignedSource(sources, rows);
-  const alignment = rows.filter((a) => a.sourceId === aligned?.id);
-  const alignmentEdits = db
-    .select()
-    .from(s.alignmentEdits)
-    .where(and(eq(s.alignmentEdits.work, work), eq(s.alignmentEdits.chapter, number)))
-    .all()
-    .filter((e) => e.sourceId === aligned?.id);
-  const checks = db
-    .select()
-    .from(s.checks)
-    .where(and(eq(s.checks.work, work), eq(s.checks.chapter, number)))
-    .all();
-  // IDs are UUIDv7, so their order is the order in which the sessions started.
-  const reviews = db
-    .select()
-    .from(s.reviews)
-    .where(and(eq(s.reviews.work, work), eq(s.reviews.chapter, number)))
-    .orderBy(s.reviews.id)
-    .all();
-  const batch = db.select({ batch: s.works.batch }).from(s.works).where(eq(s.works.slug, work)).get()?.batch;
-  const failedAudits = db
-    .select({ audit: s.reviews })
-    .from(s.reviews)
-    .innerJoin(s.works, eq(s.reviews.work, s.works.slug))
-    .where(
-      and(
-        eq(s.reviews.stage, 'audit'),
-        eq(s.reviews.verdict, 'failed'),
-        batch ? eq(s.works.batch, batch) : eq(s.works.slug, work),
-      ),
-    )
-    .all()
-    .map((r) => r.audit);
-  const findings = db
-    .select({ finding: s.findings })
-    .from(s.findings)
-    .innerJoin(s.reviews, eq(s.findings.review, s.reviews.id))
-    .where(and(eq(s.reviews.work, work), eq(s.reviews.chapter, number)))
-    .orderBy(s.findings.id)
-    .all()
-    .map((r) => r.finding);
-  const edits = db
-    .select()
-    .from(s.chapterEdits)
-    .where(and(eq(s.chapterEdits.work, work), eq(s.chapterEdits.chapter, number)))
-    .orderBy(s.chapterEdits.id)
-    .all();
-  const ownerApprovals = db
-    .select()
-    .from(s.ownerApprovals)
-    .where(and(eq(s.ownerApprovals.work, work), eq(s.ownerApprovals.chapter, number)))
-    .all();
-  const editors = new Set(edits.map((e) => e.session));
-  if (chapter.draftSession) editors.add(chapter.draftSession);
-  const sourceHash = source?.textHash ?? null;
-  return {
-    chapter,
-    contentHash: contentHash(chapter),
-    sourceHash,
-    editors,
-    edits,
-    checks,
-    reviews,
-    failedAudits,
-    findings,
-    ownerApprovals,
-    aligned,
-    alignment,
-    alignmentEdits,
-  };
+// The records of every chapter of one work, or of all works, read in one batch: a query per chapter is too slow
+// over a network.
+export async function loadRecords(db: Db, only?: string): Promise<Map<string, Map<number, Records>>> {
+  const own = (column: AnySQLiteColumn) => (only === undefined ? undefined : eq(column, only));
+  const [chapters, sources, alignments, alignmentEdits, checks, reviews, works, audits, findings, edits, approvals] =
+    await db.batch([
+      db.select().from(s.chapters).where(own(s.chapters.work)).orderBy(s.chapters.work, s.chapters.number),
+      db.select().from(s.sources).where(own(s.sources.work)),
+      db.select().from(s.alignments).where(own(s.alignments.work)).orderBy(s.alignments.id),
+      db.select().from(s.alignmentEdits).where(own(s.alignmentEdits.work)),
+      db.select().from(s.checks).where(own(s.checks.work)),
+      // IDs are UUIDv7, so their order is the order in which the sessions started.
+      db.select().from(s.reviews).where(own(s.reviews.work)).orderBy(s.reviews.id),
+      db.select({ slug: s.works.slug, batch: s.works.batch }).from(s.works).where(own(s.works.slug)),
+      db
+        .select({ audit: s.reviews, batch: s.works.batch })
+        .from(s.reviews)
+        .innerJoin(s.works, eq(s.reviews.work, s.works.slug))
+        .where(and(eq(s.reviews.stage, 'audit'), eq(s.reviews.verdict, 'failed'))),
+      db
+        .select({ finding: s.findings, work: s.reviews.work, chapter: s.reviews.chapter })
+        .from(s.findings)
+        .innerJoin(s.reviews, eq(s.findings.review, s.reviews.id))
+        .where(own(s.reviews.work))
+        .orderBy(s.findings.id),
+      db.select().from(s.chapterEdits).where(own(s.chapterEdits.work)).orderBy(s.chapterEdits.id),
+      db.select().from(s.ownerApprovals).where(own(s.ownerApprovals.work)),
+    ]);
+
+  const byWork = <T extends { work: string }>(rows: T[]) => grouped(rows, (r) => r.work);
+  const byChapter = <T extends { work: string; chapter: number }>(rows: T[]) =>
+    grouped(rows, (r) => `${r.work}/${r.chapter}`);
+  const sourcesOf = byWork(sources);
+  const rowsOf = byChapter(alignments);
+  const alignmentEditsOf = byChapter(alignmentEdits);
+  const checksOf = byChapter(checks);
+  const reviewsOf = byChapter(reviews);
+  const findingsOf = byChapter(findings);
+  const editsOf = byChapter(edits);
+  const approvalsOf = byChapter(approvals);
+  const batchOf = new Map(works.map((w) => [w.slug, w.batch]));
+
+  const result = new Map<string, Map<number, Records>>();
+  for (const chapter of chapters) {
+    const { work, number } = chapter;
+    const key = `${work}/${number}`;
+    const workSources = sourcesOf.get(work) ?? [];
+    const rows = rowsOf.get(key) ?? [];
+    const aligned = alignedSource(workSources, rows);
+    const chapterEdits = editsOf.get(key) ?? [];
+    const editors = new Set(chapterEdits.map((e) => e.session));
+    if (chapter.draftSession) editors.add(chapter.draftSession);
+    const batch = batchOf.get(work);
+    const records: Records = {
+      chapter,
+      contentHash: contentHash(chapter),
+      sourceHash: workSources.find((x) => x.role === 'original')?.textHash ?? null,
+      editors,
+      edits: chapterEdits,
+      checks: checksOf.get(key) ?? [],
+      reviews: reviewsOf.get(key) ?? [],
+      failedAudits: audits.filter((a) => (batch ? a.batch === batch : a.audit.work === work)).map((a) => a.audit),
+      findings: (findingsOf.get(key) ?? []).map((r) => r.finding),
+      ownerApprovals: approvalsOf.get(key) ?? [],
+      aligned,
+      alignment: rows.filter((a) => a.sourceId === aligned?.id),
+      alignmentEdits: (alignmentEditsOf.get(key) ?? []).filter((e) => e.sourceId === aligned?.id),
+    };
+    const ofWork = result.get(work) ?? new Map<number, Records>();
+    result.set(work, ofWork.set(number, records));
+  }
+  return result;
+}
+
+function grouped<T>(rows: T[], key: (row: T) => string): Map<string, T[]> {
+  const groups = new Map<string, T[]>();
+  for (const row of rows) {
+    const list = groups.get(key(row));
+    if (list) list.push(row);
+    else groups.set(key(row), [row]);
+  }
+  return groups;
+}
+
+export async function recordsFor(db: Db, work: string, number: number): Promise<Records> {
+  const records = (await loadRecords(db, work)).get(work)?.get(number);
+  if (!records) throw new Error(`${work} has no chapter ${number}.`);
+  return records;
 }
 
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';

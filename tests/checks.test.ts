@@ -327,7 +327,7 @@ test('qs check runs every check, stores results by text hash, and fails on a fai
 
 test('results are stored once per chapter and check, under the current hash', async () => {
   const db = openDb(join(box.dir, 'test.sqlite'));
-  const rows = db.select().from(checks).all();
+  const rows = await db.select().from(checks).all();
   closeDb(db);
   expect(rows.length).toBe(7);
   const dialectRow = rows.find((r) => r.name === 'dialect');

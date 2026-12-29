@@ -17,10 +17,10 @@ test('the comparison pairs Arabic paragraphs with source paragraphs and lists th
   const dbPath = join(box.dir, 'test.sqlite');
   const dir = join(box.dir, 'sources');
   const db = openDb(dbPath);
-  const none = compare(db, 'the-cats-of-ulthar', 1, dir);
+  const none = await compare(db, 'the-cats-of-ulthar', 1, dir);
   expect(none?.sides).toEqual([]);
   expect(none?.missing[0]).toContain('qs source fetch the-cats-of-ulthar');
-  expect(compare(db, 'the-cats-of-ulthar', 9, dir)).toBeNull();
+  expect(await compare(db, 'the-cats-of-ulthar', 9, dir)).toBeNull();
   closeDb(db);
 
   const body = 'A fairly long first paragraph here.\n\nSecond one.\n';
@@ -29,9 +29,9 @@ test('the comparison pairs Arabic paragraphs with source paragraphs and lists th
     type: 'text/plain',
   }));
   process.env.CLAUDE_CODE_SESSION_ID ??= 'test-session'; // CI has none
-  alignCommand(['the-cats-of-ulthar', '1', '--save', '--db', dbPath, '--dir', dir]);
+  await alignCommand(['the-cats-of-ulthar', '1', '--save', '--db', dbPath, '--dir', dir]);
   const again = openDb(dbPath);
-  const c = compare(again, 'the-cats-of-ulthar', 1, dir);
+  const c = await compare(again, 'the-cats-of-ulthar', 1, dir);
   closeDb(again);
   expect(c?.sides[0].saved).toBe(true);
   expect(c?.rows.flatMap((r) => r.arabic)).toEqual([1, 2]);

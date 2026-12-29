@@ -1,6 +1,7 @@
 // qs check <slug> | --all
 import { parseArgs } from 'node:util';
 import { asc } from 'drizzle-orm';
+import { type Write, write } from '../../src/db/client';
 import { sources, works } from '../../src/db/schema';
 import { CHECKS } from '../checks';
 import { type ChapterResult, contextsFor, fetchLinker, type Linker, linkStatuses, runOne, store } from '../checks/run';
@@ -26,32 +27,26 @@ export async function check(argv: string[], linker: Linker = fetchLinker): Promi
   const checks = values.only ? CHECKS.filter((c) => c.name === values.only) : CHECKS;
   if (!checks.length) throw new Error(`No check "${values.only}". Checks: ${CHECKS.map((c) => c.name).join(', ')}.`);
 
-  const slugs = withDb(values.db, (db) => {
-    if (!values.all) return [requireWork(db, slug).slug];
-    return db
-      .select({ slug: works.slug })
-      .from(works)
-      .orderBy(asc(works.position), asc(works.slug))
-      .all()
-      .map((w) => w.slug);
+  const slugs = await withDb(values.db, async (db) => {
+    if (!values.all) return [(await requireWork(db, slug)).slug];
+    return (await db.select({ slug: works.slug }).from(works).orderBy(asc(works.position), asc(works.slug)).all()).map(
+      (w) => w.slug,
+    );
   });
-  const urls = withDb(values.db, (db) =>
-    db
-      .select({ url: sources.url })
-      .from(sources)
-      .all()
-      .map((r) => r.url),
+  const urls = await withDb(values.db, async (db) =>
+    (await db.select({ url: sources.url }).from(sources).all()).map((r) => r.url),
   );
   const links = await linkStatuses(slugs.length ? urls : [], values['no-links'] ? null : linker);
 
   const lines: string[] = [];
   const tally = { pass: 0, warn: 0, fail: 0 };
   let chapterCount = 0;
-  withDb(values.db, (db) => {
+  await withDb(values.db, async (db) => {
     for (const s of slugs) {
-      for (const ctx of contextsFor(db, s, { sourcesDir: values.dir ?? SOURCES, links })) {
+      const results: Write[] = [];
+      for (const ctx of await contextsFor(db, s, { sourcesDir: values.dir ?? SOURCES, links })) {
         const result: ChapterResult = runOne(ctx, checks);
-        store(db, ctx, result, checks);
+        results.push(...store(db, ctx, result, checks));
         chapterCount++;
         for (const r of result.checks) {
           tally[r.result]++;
@@ -61,6 +56,7 @@ export async function check(argv: string[], linker: Linker = fetchLinker): Promi
           if (r.findings.length > 5 && !values.verbose) lines.push(`  … and ${r.findings.length - 5} more`);
         }
       }
+      await write(db, results);
     }
   });
   const summary = `${chapterCount} chapters, ${checks.length} checks: ${tally.pass} passed, ${tally.warn} warnings, ${tally.fail} failed.`;

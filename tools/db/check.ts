@@ -5,7 +5,7 @@ import { chapters } from '../../src/db/schema';
 import { hashText } from './hash';
 import { DB } from './paths';
 
-export function problems(db: Db): string[] {
+export async function problems(db: Db): Promise<string[]> {
   const found: string[] = [];
   const query = <T>(sql: string) => db.$client.query(sql).all() as T[];
   for (const r of query<{ integrity_check: string }>('PRAGMA integrity_check'))
@@ -13,7 +13,7 @@ export function problems(db: Db): string[] {
   // Studio and other tools may write with foreign keys off, so look for orphans.
   for (const r of query<{ table: string; rowid: number; parent: string }>('PRAGMA foreign_key_check'))
     found.push(`foreign key: ${r.table} row ${r.rowid} points to nothing in ${r.parent}`);
-  for (const c of db.select().from(chapters).all())
+  for (const c of await db.select().from(chapters).all())
     if (hashText(c.body) !== c.bodyHash) found.push(`hash: ${c.work} chapter ${c.number} does not match its text`);
   return found;
 }
@@ -24,7 +24,7 @@ if (import.meta.main) {
     process.exit(1);
   }
   const db = openDb(DB);
-  const found = problems(db);
+  const found = await problems(db);
   closeDb(db);
   console.log(found.join('\n') || 'Database is sound.');
   process.exit(found.length ? 1 : 0);

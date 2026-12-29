@@ -1,10 +1,27 @@
-import { Database, type Statement } from 'bun:sqlite';
+import { Database, type SQLQueryBindings } from 'bun:sqlite';
 import { fileURLToPath } from 'node:url';
-import { drizzle } from 'drizzle-orm/bun-sqlite';
+import { type SQL, sql } from 'drizzle-orm';
+import type { BatchItem } from 'drizzle-orm/batch';
+import { drizzle as direct } from 'drizzle-orm/bun-sqlite';
 import { migrate } from 'drizzle-orm/bun-sqlite/migrator';
+import { drizzle } from 'drizzle-orm/sqlite-proxy';
 import * as schema from './schema';
 
-const statements = new WeakMap<Database, Statement[]>();
+type Method = 'run' | 'all' | 'values' | 'get';
+
+// One statement, in the shape that drizzle's proxy driver expects: rows as arrays of values.
+// It is finalized at once, because Windows keeps the file locked until every statement is.
+function execute(sqlite: Database, text: string, params: unknown[], method: Method) {
+  const statement = sqlite.prepare(text);
+  try {
+    const bound = params as SQLQueryBindings[];
+    if (method === 'run') return { rows: [], changes: statement.run(...bound).changes };
+    const rows = statement.values(...bound) ?? [];
+    return { rows: (method === 'get' ? rows[0] : rows) as unknown[] };
+  } finally {
+    statement.finalize();
+  }
+}
 
 // Opens (or creates) a database file, or ':memory:'. SQLite leaves foreign keys off unless
 // each connection asks for them. Close with closeDb.
@@ -12,24 +29,42 @@ export function openDb(path: string) {
   const sqlite = new Database(path, { create: true, strict: true });
   sqlite.run('PRAGMA foreign_keys = ON');
   sqlite.run('PRAGMA busy_timeout = 5000'); // wait for another `qs` that is writing
-  // Drizzle never finalizes what it prepares, and Windows keeps the file locked until
-  // every statement is finalized, so keep hold of them.
-  const open: Statement[] = [];
-  const prepare = sqlite.prepare.bind(sqlite);
-  sqlite.prepare = ((...args: Parameters<typeof prepare>) => {
-    const statement = prepare(...args);
-    open.push(statement);
-    return statement;
-  }) as typeof sqlite.prepare;
-  statements.set(sqlite, open);
-  return drizzle(sqlite, { schema });
+  const db = drizzle(
+    async (text, params, method) => execute(sqlite, text, params, method),
+    async (queries) =>
+      sqlite.transaction(() => queries.map((q) => execute(sqlite, q.sql, q.params, q.method))).immediate(),
+    { schema },
+  );
+  return Object.assign(db, { $client: sqlite });
 }
 export type Db = ReturnType<typeof openDb>;
 
 export function closeDb(db: Db) {
-  for (const statement of statements.get(db.$client) ?? []) statement.finalize();
   db.$client.close(true);
 }
+
+// A query that has not run yet, for a batch.
+export type Write = BatchItem<'sqlite'>;
+
+const CHANGED = 'malformed JSON';
+
+// All of the statements, or none. There are no interactive transactions, so a write that rests on what was read
+// before starts with a guard.
+export async function write(db: Db, statements: Write[]): Promise<void> {
+  if (!statements.length) return;
+  try {
+    await db.batch(statements as [Write, ...Write[]]);
+  } catch (e) {
+    const messages = [e, (e as Error).cause].map((x) => (x as Error | undefined)?.message ?? '');
+    if (messages.some((m) => m.includes(CHANGED)))
+      throw new Error('The database changed while this ran, so nothing was written. Run the command again.');
+    throw e;
+  }
+}
+
+// Fails the whole batch unless the condition still holds: `json` refuses a word that is not JSON.
+export const guard = (db: Db, condition: SQL): Write =>
+  db.all(sql`select json(case when ${condition} then '1' else 'changed' end)`);
 
 // Foreign keys are off while migrating: a migration that rebuilds a table drops the old one,
 // and the PRAGMA it contains for this has no effect inside Drizzle's transaction.
@@ -39,7 +74,7 @@ export function closeDb(db: Db) {
 export function migrateDb(db: Db, migrationsFolder = fileURLToPath(new URL('./migrations', import.meta.url))) {
   db.$client.run('PRAGMA foreign_keys = OFF');
   try {
-    migrate(db, { migrationsFolder });
+    migrate(direct(db.$client), { migrationsFolder });
     const orphans = db.$client.query('PRAGMA foreign_key_check').all();
     if (orphans.length) throw new Error(`The migration left ${orphans.length} rows pointing to nothing.`);
   } finally {

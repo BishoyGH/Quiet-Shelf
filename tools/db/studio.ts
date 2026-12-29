@@ -5,7 +5,7 @@ import { restore } from './dump';
 import { DB, DUMP } from './paths';
 
 if (!existsSync(DB)) {
-  restore(DB, DUMP);
+  await restore(DB, DUMP);
   console.log(`Restored ${DB} from ${DUMP}/.`);
 }
 const studio = Bun.spawn([process.execPath, '--bun', 'run', 'drizzle-kit', 'studio', ...Bun.argv.slice(2)], {
