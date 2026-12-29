@@ -136,7 +136,7 @@ export async function render(db: Db, { verify = true } = {}): Promise<Map<string
   if (stale.length)
     throw new Error(
       `The stored hash does not match the text of: ${stale.join(', ')}. ` +
-        'Was it edited directly in Studio? Save chapters with `qs chapter put`.',
+        'Was it edited directly in the dashboard? Save chapters with `qs chapter put`.',
     );
   return files;
 }

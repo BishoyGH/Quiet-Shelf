@@ -18,7 +18,7 @@ async function prepare() {
   const remote = openDb(DB);
   await build(LOCAL, await render(remote));
   if (import.meta.env.DEV) return;
-  // A work that was published must not leave the site by mistake, for example through an edit in Studio.
+  // A work that was published must not leave the site by mistake, for example through an edit in the dashboard.
   const before = await withDump(publishedWorks);
   const copy = openDb(LOCAL);
   try {
