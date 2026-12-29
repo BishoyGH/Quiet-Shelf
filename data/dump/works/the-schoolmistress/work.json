@@ -13,7 +13,7 @@
   "batch": "B12",
   "evidence": null,
   "priority": 59,
-  "translatingSince": null,
+  "translatingSince": "2026-12-29T15:33:19.046Z",
   "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
   "authors": [
     {
