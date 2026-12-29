@@ -19,6 +19,7 @@ test('only the three stages, a slug and a chapter number are accepted', () => {
 test('a session gets only the work and the chapter, and never bypasses permissions', () => {
   const args = claudeArgs('verify', 'vanka', 1);
   expect(args.slice(0, 2)).toEqual(['-p', '/verify-work vanka 1']);
+  expect(args.join(' ')).toContain('--model opus --effort high');
   expect(args.join(' ')).toContain('--permission-mode auto --permission-prompts none');
   expect(args.join(' ')).not.toContain('skip-permissions');
 });

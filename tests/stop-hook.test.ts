@@ -31,7 +31,7 @@ test('waiting for a command is not stopping, but a running server is no excuse',
   expect(reasonToContinue(task('bun run dev'), unmerged)).toBeDefined();
 });
 
-test('a committed batch of translations waits for the owner to read it', () => {
-  expect(reasonToContinue({}, { ...unmerged, branch: 'text/vanka' })).toBeUndefined();
+test('a committed batch of translations goes on to the merge', () => {
+  expect(reasonToContinue({}, { ...unmerged, branch: 'text/vanka' })).toContain('1 commits');
   expect(reasonToContinue({}, { ...dirty, branch: 'text/vanka' })).toContain('uncommitted');
 });

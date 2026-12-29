@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate-batch`, then `/publish-batch`). The owner reads some of each group and approves before it is published.
+1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate`). A work is published under the standing approval (P6.41); the owner's later remarks go in with `/correct`.
 2. **P7** The tasks that wait only for the launch set.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -171,7 +171,7 @@ A chapter is approved only if all of these are true for the **current** Arabic h
 - No critical or major finding is open.
 - A verification passed, from a different session than the draft and the review.
 
-For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word. The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
+For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word, or under the standing approval of 2026-12-29 for new translations made with `qs draft` (P6.41). The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
 
 Changing one word of the Arabic, or the source, cancels the approval. Scores from 1 to 5 (accuracy, completeness, MSA, readability, glossary) are kept to show trends. They do not decide anything.
 
@@ -356,7 +356,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 Every work belongs to exactly one batch, B01 to B27 (`qs status B01` lists its works). The catalogue is about 1.47 million Arabic words in 537 chapters. At roughly 6,500 Arabic words (8,000 to 10,000 English) per session, that is about 230 review sessions, plus verification.
 
-Since 2026-12-24 a batch is translated again, not revised: its old texts are gone (P6.37). "Approved" in its task means as in P6.36, by the owner after reading some of the works, or by a review and a verification. The word counts are those of the old texts. The order of work is the queue (`qs queue`), not the number of the batch: tick a batch when its last work is approved.
+Since 2026-12-24 a batch is translated again, not revised: its old texts are gone (P6.37). "Approved" in its task means as in P6.36, by the owner after reading some of the works, or by a review and a verification, and since 2026-12-29 also by the standing approval (P6.41). The word counts are those of the old texts. The order of work is the queue (`qs queue`), not the number of the batch: tick a batch when its last work is approved.
 
 For every batch: one work per pull request for long works, several short stories together otherwise. Commit as `translate: <slug>`.
 
@@ -406,6 +406,10 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.40 Broken speech in published works.** Find every character in a published work whose speech has deliberate mistakes (`cool-air` is known) and write it in correct, simple Arabic, with a short phrase of the narrator once per chapter that says the language is broken (owner decision, 2026-12-28, under "Language").
   - Needs: nothing; best after Dracula is published, which shows the owner's judgement of the result.
   - Done when: no published work has deliberate mistakes in speech, the owner has read the changed passages, and they are published.
+- [x] **P6.41 One command for a batch.** Translate and publish with one command, on a fixed model, without the owner's reading (owner decision, 2026-12-29: the owner saw samples, trusts the quality and no longer reads every text).
+  - Needs: P6.38
+  - Done when: `/translate` takes works from the queue to the merge, `/correct` applies later remarks, and the rules on approval say the same everywhere.
+  - Result (2026-12-29): a work is published if its checks pass and no critical or major remark is open; otherwise it stays unpublished and is reported. Without titles, `/translate` takes the next 5 works, up to about $10 at list price. Tested: the model of a skill holds for the whole turn when the user types it, but not after a wait in the background, and not when Claude calls the skill itself. So both skills wait inside the turn, and only the owner can start them. `bun run session` always uses Opus at high effort.
 - [x] **P6.4 Batch B01, Launch set: English, short or well checked already.** 20 works, about 95,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.

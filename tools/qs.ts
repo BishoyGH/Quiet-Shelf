@@ -64,7 +64,8 @@ const USAGE = `Usage: bun run qs <command>
                                   --status open|fixed|rejected --reason], or --id <finding> to change one
                                   finish: --verdict passed|failed [--score accuracy=4]...
   approve <slug> --title <its title> --reason <text>  record that the owner approved every chapter of a new translation as it is now,
-                                  in place of a review and a verification; only on the owner's word
+                                  in place of a review and a verification; only on the owner's word,
+                                  or under the standing approval (CLAUDE.md)
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
 --api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
 Options for every command: --db <file> (default ${DB}); dump and restore also take
