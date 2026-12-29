@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 38,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -27,7 +27,16 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الأسد والشمس",
+      "note": null,
+      "bodyHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "draftSession": "ba95732b-cb05-459b-a05a-bbccfd9d559a"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,9 +70,94 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "sourceHash": "040e5ad005c8095a78b96ba17f4d563437135f023e990bc31fce39dee46d2801",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47 42:48"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2c151-3ab2-75e5-b972-248705dcbd0d",
+      "chapter": 1,
+      "sourceId": "01a2939f-cda9-7668-85f9-5122cad7d178",
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a",
+      "at": "2026-12-29T10:20:55.858Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "dialect",
+      "version": 3,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (2×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2c155-4faf-74ab-8408-037d7a07191b",
+      "chapter": 1,
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a",
+      "sourceHash": "040e5ad005c8095a78b96ba17f4d563437135f023e990bc31fce39dee46d2801",
+      "textHash": "b0e5147d371ae469fefe721f3f5cf773ec7e1979f7ddd95efcc1766dbe28e470",
+      "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
+      "at": "2026-12-29T10:25:23.375Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 40,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -27,7 +27,23 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الطالب",
+      "note": null,
+      "bodyHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "draftSession": "ba95732b-cb05-459b-a05a-bbccfd9d559a"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2c154-953e-7279-bfb3-fe0652df6c5d",
+      "chapter": 1,
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,9 +77,101 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-bdd3-7223-a08b-f67bbf14aff3",
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "sourceHash": "ad5bdae5caf9da7e9be0f386c37be52540bc9df2372e73203a14df28031a96bc",
+      "matches": "1:10 2:11 3:12 4:13 5:14 6:15 7:16 8:17 9:18 10:19 11:20 12:21 13:22 14:23 15:24 16:25 17:26 18:27 19:28 20:29"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2c153-178b-71dd-aeef-da5df796266f",
+      "chapter": 1,
+      "sourceId": "01a2939f-bdd3-7223-a08b-f67bbf14aff3",
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a",
+      "at": "2026-12-29T10:22:57.931Z"
+    },
+    {
+      "id": "01a2c154-9f92-70b1-86b3-8c6e71dda71a",
+      "chapter": 1,
+      "sourceId": "01a2939f-bdd3-7223-a08b-f67bbf14aff3",
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a",
+      "at": "2026-12-29T10:24:38.290Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "dialect",
+      "version": 3,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "leftovers",
+      "version": 7,
+      "result": "warn",
+      "details": "warn: Doubled word «هادئ هادئ».\nwarn: Doubled word «مظلم مظلم»."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2c155-5a73-75aa-ad3e-36722190a5be",
+      "chapter": 1,
+      "session": "ba95732b-cb05-459b-a05a-bbccfd9d559a",
+      "sourceHash": "ad5bdae5caf9da7e9be0f386c37be52540bc9df2372e73203a14df28031a96bc",
+      "textHash": "089c1787f9c7c8ccc9accfb62f0f703cafaa1edf1d518b5c3c512d8334a6da0c",
+      "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
+      "at": "2026-12-29T10:25:26.130Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }
