@@ -13,17 +13,18 @@ import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { queue } from './commands/queue';
 import { auditStage, review, verify } from './commands/review';
+import { withDb } from './commands/shared';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
 import { translate } from './commands/translate';
 import { work } from './commands/work';
-import { difference, dump, restore } from './db/dump';
+import { difference, dump, importDump, restore } from './db/dump';
 
 import { DB, DUMP } from './db/paths';
 
 const USAGE = `Usage: bun run qs <command>
-  dump [--check] [--if-present] [--staged]   write the database to ${DUMP}/, or only compare the two
-  restore [--force]               rebuild the database from ${DUMP}/
+  snapshot [--check]              write the text of the database to ${DUMP}/, or only compare the two
+  restore [--force]               fill an empty D1 database, or rebuild a --db file, from ${DUMP}/
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language
                                   --source-edition --source-rights --batch]
@@ -68,7 +69,7 @@ const USAGE = `Usage: bun run qs <command>
                                   or under the standing approval (CLAUDE.md)
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
 --api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
-Options for every command: --db <file> (default ${DB}); dump and restore also take
+Options for every command: --db <file> instead of D1; snapshot and restore also take
  --dir <folder> (default ${DUMP})`;
 
 const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
@@ -132,14 +133,14 @@ async function main(argv: string[]) {
   const [command] = positionals;
 
   if (command === 'restore') {
-    await restore(values.db, values.dir, { force: values.force });
+    if (values.db === DB) await withDb(DB, (db) => importDump(db, values.dir));
+    else await restore(values.db, values.dir, { force: values.force });
     console.log(`Restored ${values.db} from ${values.dir}/.`);
-  } else if (command === 'dump') {
+  } else if (command === 'snapshot' || command === 'dump') {
     if (values.staged) assertStaged(values.dir);
-    if (!existsSync(values.db)) {
-      if (values['if-present']) return;
-      throw new Error(`No database at ${values.db}. Run \`bun run qs restore\` first.`);
-    }
+    // The pre-commit hook asks only about a local file: D1 is ahead of the snapshot until it is taken.
+    if (values['if-present'] && !existsSync(values.db)) return;
+    if (values.db !== DB && !existsSync(values.db)) throw new Error(`No database at ${values.db}.`);
     const db = openDb(values.db);
     try {
       if (values.check) {
@@ -147,10 +148,12 @@ async function main(argv: string[]) {
         if (changed.length)
           throw new Error(
             `The database and ${values.dir}/ differ:\n  ${changed.join('\n  ')}\n` +
-              'Run `bun run qs dump` to keep the database, or `bun run qs restore` to keep the files.',
+              'Run `bun run qs snapshot` to take the database into the files.',
           );
       } else {
-        console.log(`Wrote ${(await dump(db, values.dir, values.db)).length} changed files to ${values.dir}/.`);
+        console.log(
+          `Wrote ${(await dump(db, values.dir, values.db === DB ? undefined : values.db)).length} changed files to ${values.dir}/.`,
+        );
       }
     } finally {
       closeDb(db);

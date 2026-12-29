@@ -1,6 +1,6 @@
 // qs queue [add|remove|start|stop]: the order in which works are translated
 import { parseArgs } from 'node:util';
-import { eq, sql } from 'drizzle-orm';
+import { eq, inArray, sql } from 'drizzle-orm';
 import { type Db, guard, write } from '../../src/db/client';
 import { sources, works } from '../../src/db/schema';
 import { dbOption, requireWork, withDb } from './shared';
@@ -76,12 +76,19 @@ export async function queue(argv: string[]): Promise<string> {
     const chosen = await Promise.all([...new Set(slugs)].map((slug) => requireWork(db, slug)));
     const names = chosen.map((w) => w.slug);
     if (action === 'start' || action === 'stop') {
-      for (const w of chosen)
-        await db
-          .update(works)
-          .set({ translatingSince: action === 'start' ? new Date().toISOString() : null })
-          .where(eq(works.slug, w.slug))
-          .run();
+      const start = action === 'start';
+      const taken = start ? chosen.filter((w) => w.translatingSince) : [];
+      if (taken.length)
+        throw new Error(
+          `Already started: ${taken.map((w) => `${w.slug} (${w.translatingSince})`).join(', ')}. ` +
+            'Another session may have it; if not, `qs queue stop <slug>` first.',
+        );
+      const at = start ? new Date().toISOString() : null;
+      const free = sql`not exists (select 1 from works where ${inArray(works.slug, names)} and translating_since is not null)`;
+      await write(db, [
+        ...(start ? [guard(db, free)] : []),
+        ...names.map((slug) => db.update(works).set({ translatingSince: at }).where(eq(works.slug, slug))),
+      ]);
       return `${action === 'start' ? 'Started' : 'Stopped'}: ${names.join(', ')}.`;
     }
     const rest = order.filter((slug) => !names.includes(slug));

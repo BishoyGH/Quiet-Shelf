@@ -23,8 +23,8 @@ jobs:
       - run: bun run check
       - name: Dump round trip # restore then dump must change no file
         run: |
-          bun run qs restore
-          bun run qs dump
+          bun run qs restore --db data/ci.sqlite
+          bun run qs snapshot --db data/ci.sqlite
           git status --porcelain data/dump
           test -z "$(git status --porcelain data/dump)"
       - name: Published works stay published

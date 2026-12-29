@@ -19,7 +19,7 @@ export function requireSession(given: string | undefined): string {
 }
 
 export async function withDb<T>(path: string, run: (db: Db) => T | Promise<T>): Promise<T> {
-  if (!existsSync(path)) throw new Error(`No database at ${path}. Run \`bun run db:reset\` first.`);
+  if (path !== DB && !existsSync(path)) throw new Error(`No database at ${path}.`);
   const db = openDb(path);
   try {
     return await run(db);

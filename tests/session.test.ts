@@ -24,15 +24,14 @@ test('a session gets only the work and the chapter, and never bypasses permissio
   expect(args.join(' ')).not.toContain('skip-permissions');
 });
 
-const ready: Situation = { state: 'checked', branch: 'revise/vanka', changes: '', undumped: [], audits: 0 };
+const ready: Situation = { state: 'checked', branch: 'revise/vanka', changes: '', audits: 0 };
 
-test('a stage starts only on a clean, dumped branch and from the right state', () => {
+test('a stage starts only on a clean branch and from the right state', () => {
   expect(refusal('review', ready)).toBeUndefined();
   expect(refusal('verify', { ...ready, state: 'reviewed' })).toBeUndefined();
   expect(refusal('review', { ...ready, branch: 'main' })).toContain('branch');
   expect(refusal('review', { ...ready, branch: '' })).toContain('branch');
   expect(refusal('review', { ...ready, changes: ' M TASKS.md' })).toContain('TASKS.md');
-  expect(refusal('review', { ...ready, undumped: ['works/vanka/work.json'] })).toContain('qs dump');
   expect(refusal('verify', ready)).toContain('checked');
   expect(refusal('review', { ...ready, state: 'approved' })).toContain('approved');
 });
@@ -45,7 +44,6 @@ test('a stage succeeded only if its result is committed on the same branch', () 
   expect(problems('verify', ready, done)).toHaveLength(1);
   expect(problems('review', { ...ready, branch: 'revise/b05' }, done).join()).toContain('revise/b05');
   expect(problems('review', ready, { ...done, changes: '?? x' }).join()).toContain('uncommitted');
-  expect(problems('review', ready, { ...done, undumped: ['works/x'] }).join()).toContain('works/x');
 });
 
 test('an audit starts from approved text, and counts only if it was recorded', () => {

@@ -281,9 +281,10 @@ Design:
   - Needs: P2.7
   - Done when: the checks and the build pass, and nothing behaves differently.
   - Result (2026-12-29): `src/db/client.ts` runs `drizzle-orm/sqlite-proxy` on `bun:sqlite`. Transactions are batches (`write`), and a write that rests on a read starts with `guard`, which fails the batch if the data changed. `loadRecords` reads all chapters in one batch.
-- [ ] **P2.9 Cutover to D1.** Create `quiet-shelf` with `wrangler d1 create`, apply the migrations, import the dump, make D1 the default, add the copy step of the build and `qs snapshot`.
+- [x] **P2.9 Cutover to D1.** Create `quiet-shelf` with `wrangler d1 create`, apply the migrations, import the dump, make D1 the default, add the copy step of the build and `qs snapshot`.
   - Needs: P2.8, and no other session working in this project
   - Done when: `qs snapshot` equals the old dump byte for byte, the built site has the same pages, two sessions write different works at once, two `queue start` of one work give one success, and Studio stays open while `qs` writes.
+  - Result (2026-12-29): the database is `quiet-shelf` in D1 (`tools/db/paths.ts`). After the import `qs snapshot` changed no file, and the build from D1 and the one from the snapshot had the same pages. Two `queue start` of one work at once gave one success, two of different works both succeeded, and Studio showed a write of `qs` while open. A `qs` command takes 5 to 8 seconds. `db:migrate` applies migrations to D1, which may only add. Studio keeps the sign-in it started with, under an hour: for longer, put `CLOUDFLARE_API_TOKEN` in `.env`.
 - [ ] **P2.10 Remove the old machinery and update the rules.** `db:reset`, the `.synced` marker, the dump check of the pre-commit hook and of CI, the undumped checks of `scripts/session.ts`; adapt `scripts/stop-hook.ts`, `CLAUDE.md`, `docs/qs.md`, the skills and "Decisions" above.
   - Needs: P2.9
   - Done when: no document or script tells anyone to dump or restore in normal work.
