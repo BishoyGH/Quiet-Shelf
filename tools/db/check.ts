@@ -10,7 +10,7 @@ export async function problems(db: Db): Promise<string[]> {
   // quick_check, because D1 does not allow integrity_check.
   for (const [result] of await db.values<[string]>(sql`PRAGMA quick_check`))
     if (result !== 'ok') found.push(`integrity: ${result}`);
-  // Studio and other tools may write with foreign keys off, so look for orphans.
+  // The dashboard and other tools may write with foreign keys off, so look for orphans.
   for (const [table, rowid, parent] of await db.values<[string, number, string]>(sql`PRAGMA foreign_key_check`))
     found.push(`foreign key: ${table} row ${rowid} points to nothing in ${parent}`);
   for (const c of await db.select().from(chapters).all())

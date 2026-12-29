@@ -15,7 +15,7 @@ export type StopInput = {
 export type Repo = { branch: string; changes: number; unmerged: number };
 
 // Servers run until they are stopped: they are not work that Claude waits for.
-const SERVER = /\b(bun run (dev|preview|db:studio)|astro (dev|preview))\b/;
+const SERVER = /\b(bun run (dev|preview)|astro (dev|preview))\b/;
 
 export function reasonToContinue(input: StopInput, repo: Repo, stage: boolean): string | undefined {
   if (stage || input.stop_hook_active || input.permission_mode === 'plan') return;
