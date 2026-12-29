@@ -3,6 +3,7 @@
 // The new session has its own ID, so `qs review`, `qs verify` and `qs audit` can tell the stages apart (P5.1 in TASKS.md).
 // It is told only the work and the chapter: a verifier or auditor must not hear about the findings from here.
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { messageOf } from '../src/db/client';
 import { withDb } from '../tools/commands/shared';
 import { difference } from '../tools/db/dump';
 import { DB, DUMP } from '../tools/db/paths';
@@ -101,20 +102,20 @@ async function main(argv: string[]): Promise<number> {
   const { stage, slug, chapter } = parse(argv);
   const claude = Bun.which('claude');
   if (!claude) throw new Error('The `claude` command is not on the PATH.');
-  const look = (): Situation =>
-    withDb(DB, (db) => {
-      const records = recordsFor(db, slug, chapter);
+  const look = (): Promise<Situation> =>
+    withDb(DB, async (db) => {
+      const records = await recordsFor(db, slug, chapter);
       return {
         state: stateOf(records),
         branch: git('branch', '--show-current'),
         changes: git('status', '--porcelain'),
-        undumped: difference(db, DUMP),
+        undumped: await difference(db, DUMP),
         audits: records.reviews.filter((x) => x.stage === 'audit' && x.verdict !== null).length,
       };
     });
   const held = lock();
   try {
-    const before = look();
+    const before = await look();
     const problem = refusal(stage, before);
     if (problem) throw new Error(problem);
     // QS_STAGE tells scripts/stop-hook.ts that this session does one stage and does not merge.
@@ -128,7 +129,7 @@ async function main(argv: string[]): Promise<number> {
     for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => child.kill());
     const code = await child.exited;
     // What the database says counts, not what the session said.
-    const now = look();
+    const now = await look();
     const wrong = problems(stage, before, now);
     console.log(`\n${slug} chapter ${chapter} after ${stage}: ${now.state} (claude exit code ${code}).`);
     if (wrong.length) console.log(wrong.join('\n'));
@@ -142,7 +143,7 @@ if (import.meta.main) {
   try {
     process.exitCode = await main(process.argv.slice(2));
   } catch (error) {
-    console.error(error instanceof Error ? error.message : error);
+    console.error(messageOf(error));
     process.exitCode = 1;
   }
 }

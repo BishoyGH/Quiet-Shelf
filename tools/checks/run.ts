@@ -2,7 +2,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { and, asc, eq } from 'drizzle-orm';
-import type { Db } from '../../src/db/client';
+import type { Db, Write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { hashText } from '../db/hash';
 import { readSource, toParagraphs } from '../source/fetch';
@@ -51,27 +51,24 @@ function sourceText(dir: string, slug: string, src: Context['sources'][number]):
   return src.textHash && hashText(raw) === src.textHash ? toParagraphs(raw) : null;
 }
 
-export function contextsFor(
+export async function contextsFor(
   db: Db,
   slug: string,
   opts: { sourcesDir: string; links: Map<string, 'ok' | 'dead' | 'unknown'> },
-): Context[] {
-  const work = db.select().from(s.works).where(eq(s.works.slug, slug)).get();
+): Promise<Context[]> {
+  const work = await db.select().from(s.works).where(eq(s.works.slug, slug)).get();
   if (!work) throw new Error(`No work "${slug}".`);
-  const chapters = db.select().from(s.chapters).where(eq(s.chapters.work, slug)).orderBy(asc(s.chapters.number)).all();
-  const sources = db.select().from(s.sources).where(eq(s.sources.work, slug)).all();
-  const alignments = db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
-  const glossary = db
+  const chapters = await db
     .select()
-    .from(s.glossary)
-    .all()
-    .filter((g) => g.work === null || g.work === slug);
-  const quotes = db.select().from(s.bibleQuotes).where(eq(s.bibleQuotes.work, slug)).all();
-  const allowRows = db
-    .select()
-    .from(s.allowlist)
-    .all()
-    .filter((a) => a.work === null || a.work === slug);
+    .from(s.chapters)
+    .where(eq(s.chapters.work, slug))
+    .orderBy(asc(s.chapters.number))
+    .all();
+  const sources = await db.select().from(s.sources).where(eq(s.sources.work, slug)).all();
+  const alignments = await db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
+  const glossary = (await db.select().from(s.glossary).all()).filter((g) => g.work === null || g.work === slug);
+  const quotes = await db.select().from(s.bibleQuotes).where(eq(s.bibleQuotes.work, slug)).all();
+  const allowRows = (await db.select().from(s.allowlist).all()).filter((a) => a.work === null || a.work === slug);
   const sourceTexts: Context['sourceTexts'] = {};
   for (const src of sources) {
     const text = sourceText(opts.sourcesDir, slug, src);
@@ -106,24 +103,19 @@ export function runOne(ctx: Context, checks: Check[] = CHECKS): ChapterResult {
 }
 
 // Results are kept for the chapter's current text and the current rules only: anything older is checked again anyway.
-export function store(db: Db, ctx: Context, result: ChapterResult, checks: Check[] = CHECKS) {
-  db.$client.transaction(() => {
-    for (const r of result.checks) {
-      const version = checks.find((c) => c.name === r.name)?.version ?? 1;
-      db.delete(s.checks)
-        .where(and(eq(s.checks.work, result.work), eq(s.checks.chapter, result.chapter), eq(s.checks.name, r.name)))
-        .run();
-      db.insert(s.checks)
-        .values({
-          work: result.work,
-          chapter: result.chapter,
-          chapterHash: ctx.chapter.bodyHash,
-          name: r.name,
-          version,
-          result: r.result,
-          details: r.findings.length ? r.findings.map((f) => `${f.result}: ${f.message}`).join('\n') : null,
-        })
-        .run();
-    }
-  })();
+export function store(db: Db, ctx: Context, result: ChapterResult, checks: Check[] = CHECKS): Write[] {
+  return result.checks.flatMap((r) => [
+    db
+      .delete(s.checks)
+      .where(and(eq(s.checks.work, result.work), eq(s.checks.chapter, result.chapter), eq(s.checks.name, r.name))),
+    db.insert(s.checks).values({
+      work: result.work,
+      chapter: result.chapter,
+      chapterHash: ctx.chapter.bodyHash,
+      name: r.name,
+      version: checks.find((c) => c.name === r.name)?.version ?? 1,
+      result: r.result,
+      details: r.findings.length ? r.findings.map((f) => `${f.result}: ${f.message}`).join('\n') : null,
+    }),
+  ]);
 }

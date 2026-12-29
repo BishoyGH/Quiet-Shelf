@@ -18,26 +18,26 @@ export function requireSession(given: string | undefined): string {
   return session;
 }
 
-export function withDb<T>(path: string, run: (db: Db) => T): T {
+export async function withDb<T>(path: string, run: (db: Db) => T | Promise<T>): Promise<T> {
   if (!existsSync(path)) throw new Error(`No database at ${path}. Run \`bun run db:reset\` first.`);
   const db = openDb(path);
   try {
-    return run(db);
+    return await run(db);
   } finally {
     closeDb(db);
   }
 }
 
-export function requireWork(db: Db, slug: string | undefined) {
+export async function requireWork(db: Db, slug: string | undefined) {
   if (!slug) throw new Error('Which work? Give its slug.');
-  const work = db.select().from(works).where(eq(works.slug, slug)).get();
+  const work = await db.select().from(works).where(eq(works.slug, slug)).get();
   if (!work) throw new Error(`No work "${slug}".`);
   return work;
 }
 
 // What was kept of a chapter whose text was removed, or undefined. Its paragraph numbers are those of one source text.
-export function outlineFor(db: Db, work: string, chapter: number, sourceHash: string | null) {
-  const outline = db
+export async function outlineFor(db: Db, work: string, chapter: number, sourceHash: string | null) {
+  const outline = await db
     .select()
     .from(chapterOutlines)
     .where(and(eq(chapterOutlines.work, work), eq(chapterOutlines.number, chapter)))
@@ -51,22 +51,21 @@ export function outlineFor(db: Db, work: string, chapter: number, sourceHash: st
 
 // Forgets check results that depended on something other than the chapter's body, such as the source.
 export function clearChecks(db: Db, work?: string, chapter?: number, name?: string) {
-  db.delete(checks)
+  return db
+    .delete(checks)
     .where(
       and(
         work === undefined ? undefined : eq(checks.work, work),
         chapter === undefined ? undefined : eq(checks.chapter, chapter),
         name === undefined ? undefined : eq(checks.name, name),
       ),
-    )
-    .run();
+    );
 }
 
 // After a change to one chapter's alignment. Its length ratio moves the median of the work, which every chapter
 // is compared with, so the length results of the other chapters go too.
 export function clearAlignmentChecks(db: Db, work: string, chapter: number) {
-  clearChecks(db, work, chapter);
-  clearChecks(db, work, undefined, 'length');
+  return [clearChecks(db, work, chapter), clearChecks(db, work, undefined, 'length')];
 }
 
 // --from and --to as paragraph numbers, or all paragraphs.

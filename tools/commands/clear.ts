@@ -1,7 +1,7 @@
 // qs clear <slug>... --reason <text>
 import { parseArgs } from 'node:util';
-import { and, eq, inArray, isNotNull, ne } from 'drizzle-orm';
-import type { Db } from '../../src/db/client';
+import { and, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
+import { type Db, guard, type Write, write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
 import { toParagraphs } from '../source/fetch';
@@ -57,43 +57,62 @@ export function outlineOf(
   };
 }
 
-function clearWork(db: Db, slug: string, reason: string): number {
-  const chapters = db.select().from(s.chapters).where(eq(s.chapters.work, slug)).all();
+async function clearWork(
+  db: Db,
+  slug: string,
+  reason: string,
+  together: string[],
+): Promise<{ writes: Write[]; chapters: number }> {
+  const chapters = await db.select().from(s.chapters).where(eq(s.chapters.work, slug)).all();
   if (!chapters.length) throw new Error(`${slug} has no text to remove.`);
   // A failed audit takes the approval from the whole batch. Without its record the other works would have it back.
-  const failed = db
+  const failed = await db
     .select()
     .from(s.reviews)
     .where(and(eq(s.reviews.work, slug), eq(s.reviews.stage, 'audit'), eq(s.reviews.verdict, 'failed')))
     .get();
-  const batch = db.select().from(s.works).where(eq(s.works.slug, slug)).get()?.batch;
-  const others = db
+  const batch = (await db.select().from(s.works).where(eq(s.works.slug, slug)).get())?.batch;
+  const others = await db
     .select({ slug: s.works.slug })
     .from(s.works)
     .innerJoin(s.chapters, eq(s.chapters.work, s.works.slug))
-    .where(and(eq(s.works.batch, batch ?? ''), ne(s.works.slug, slug)))
+    .where(and(eq(s.works.batch, batch ?? ''), notInArray(s.works.slug, together)))
     .get();
   if (failed && others)
     throw new Error(`An audit of ${slug} failed, and other works of its batch (${batch}) still answer for it.`);
-  const original = db
+  const original = await db
     .select()
     .from(s.sources)
     .where(and(eq(s.sources.work, slug), eq(s.sources.role, 'original')))
     .get();
-  const rows = db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
+  const rows = await db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
+  // Nothing may have been added since: it would go without an outline.
+  const count = (table: string) => sql`(select count(*) from ${sql.raw(table)} where work = ${slug})`;
+  const writes: Write[] = [];
+  for (const table of ['chapters', 'reviews', 'alignments', 'owner_approvals']) {
+    const [row] = await db.all<[number]>(sql`select ${count(table)}`);
+    writes.push(guard(db, sql`${count(table)} = ${row![0]}`));
+  }
   for (const c of chapters) {
     const own = rows.filter((a) => a.chapter === c.number && a.sourceId === original?.id);
     if (own.some((a) => a.chapterHash !== c.bodyHash || a.sourceHash !== original?.textHash))
       throw new Error(`${slug} chapter ${c.number}: align it again first, its alignment is out of date.`);
     const outline = outlineOf(c, own, original?.textHash ?? '');
-    db.insert(s.chapterOutlines)
-      .values(outline)
-      // What an earlier outline says that the reader needs a note about stays.
-      .onConflictDoUpdate({ target: [s.chapterOutlines.work, s.chapterOutlines.number], set: outline })
-      .run();
+    writes.push(
+      // The outline is of this text.
+      guard(
+        db,
+        sql`exists (select 1 from chapters where work = ${slug} and number = ${c.number} and body_hash = ${c.bodyHash} and title = ${c.title} and note is ${c.note})`,
+      ),
+      db
+        .insert(s.chapterOutlines)
+        .values(outline)
+        // What an earlier outline says that the reader needs a note about stays.
+        .onConflictDoUpdate({ target: [s.chapterOutlines.work, s.chapterOutlines.number], set: outline }),
+    );
   }
   const reviews = db.select({ id: s.reviews.id }).from(s.reviews).where(eq(s.reviews.work, slug));
-  db.delete(s.findings).where(inArray(s.findings.review, reviews)).run();
+  writes.push(db.delete(s.findings).where(inArray(s.findings.review, reviews)));
   for (const table of [
     s.reviews,
     s.ownerApprovals,
@@ -105,15 +124,17 @@ function clearWork(db: Db, slug: string, reason: string): number {
     s.allowlist, // exceptions for wordings of the removed text
     s.chapters,
   ])
-    db.delete(table).where(eq(table.work, slug)).run();
-  db.update(s.works)
-    .set({ clearedReason: reason, evidence: null, translatingSince: null })
-    .where(eq(s.works.slug, slug))
-    .run();
-  return chapters.length;
+    writes.push(db.delete(table).where(eq(table.work, slug)));
+  writes.push(
+    db
+      .update(s.works)
+      .set({ clearedReason: reason, evidence: null, translatingSince: null })
+      .where(eq(s.works.slug, slug)),
+  );
+  return { writes, chapters: chapters.length };
 }
 
-export function clear(argv: string[]): string {
+export async function clear(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -121,22 +142,26 @@ export function clear(argv: string[]): string {
   });
   if (!positionals.length || values.reason === undefined) throw new Error('Use: qs clear <slug>... --reason <text>');
   const reason = assertReadable(values.reason, '--reason').trim();
-  return withDb(values.db, (db) =>
-    db.$client
-      .transaction(() => {
-        const slugs = [...new Set(positionals)].map((slug) => requireWork(db, slug).slug);
-        const noted = db
-          .select()
-          .from(s.chapters)
-          .where(and(inArray(s.chapters.work, slugs), isNotNull(s.chapters.note)))
-          .all()
-          .map(
-            (c) =>
-              `\nIts reader note is gone. If a new text needs one, say about what: qs chapter outline ${c.work} ${c.number} --note <text in English>`,
-          );
-        const removed = slugs.reduce((n, slug) => n + clearWork(db, slug, reason), 0);
-        return `Removed the text of ${slugs.length} works (${removed} chapters). Their outlines are kept.${noted.join('')}`;
-      })
-      .immediate(),
-  );
+  return withDb(values.db, async (db) => {
+    const slugs: string[] = [];
+    for (const slug of new Set(positionals)) slugs.push((await requireWork(db, slug)).slug);
+    const noted = (
+      await db
+        .select()
+        .from(s.chapters)
+        .where(and(inArray(s.chapters.work, slugs), isNotNull(s.chapters.note)))
+        .all()
+    ).map(
+      (c) =>
+        `\nIts reader note is gone. If a new text needs one, say about what: qs chapter outline ${c.work} ${c.number} --note <text in English>`,
+    );
+    const cleared = [];
+    for (const slug of slugs) cleared.push(await clearWork(db, slug, reason, slugs));
+    await write(
+      db,
+      cleared.flatMap((c) => c.writes),
+    );
+    const removed = cleared.reduce((n, c) => n + c.chapters, 0);
+    return `Removed the text of ${slugs.length} works (${removed} chapters). Their outlines are kept.${noted.join('')}`;
+  });
 }

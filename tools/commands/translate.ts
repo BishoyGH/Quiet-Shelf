@@ -43,14 +43,14 @@ const COMMON = new Set([
 export const FOLDER = 'data/translations'; // git-ignored
 
 // What the translator is given for a chapter.
-export function prepare(
+export async function prepare(
   db: Db,
   slug: string | undefined,
   number: number,
   values: { from?: string; to?: string; dir?: string } = {},
 ) {
-  const work = requireWork(db, slug);
-  const original = db
+  const work = await requireWork(db, slug);
+  const original = await db
     .select()
     .from(sources)
     .where(and(eq(sources.work, work.slug), eq(sources.role, 'original')))
@@ -63,19 +63,20 @@ export function prepare(
     throw new Error(`${file} is not the recorded source. Fetch it again: qs source fetch ${work.slug}`);
   const all = toParagraphs(raw);
   // Without --from and --to, the range that the chapter was aligned with: its numbers only, not its text.
-  const aligned = db
-    .select()
-    .from(alignments)
-    .where(and(eq(alignments.work, work.slug), eq(alignments.chapter, number), eq(alignments.sourceId, original.id)))
-    .all()
-    .flatMap((a) => {
-      if (a.sourceHash !== original.textHash)
-        throw new Error('The source changed after the chapter was aligned with it: align it again.');
-      return a.sourceParagraphs;
-    });
+  const aligned = (
+    await db
+      .select()
+      .from(alignments)
+      .where(and(eq(alignments.work, work.slug), eq(alignments.chapter, number), eq(alignments.sourceId, original.id)))
+      .all()
+  ).flatMap((a) => {
+    if (a.sourceHash !== original.textHash)
+      throw new Error('The source changed after the chapter was aligned with it: align it again.');
+    return a.sourceParagraphs;
+  });
   // A chapter whose old text was removed has an outline instead.
   const given = values.from !== undefined && values.to !== undefined;
-  const outline = given ? undefined : outlineFor(db, work.slug, number, original.textHash);
+  const outline = given ? undefined : await outlineFor(db, work.slug, number, original.textHash);
   if (!aligned.length && outline) aligned.push(outline.sourceFrom, outline.sourceTo);
   const skipped = new Set(outline?.skips.map((x) => x.paragraph));
   if (!aligned.length && (!values.from || !values.to)) throw new Error('Give the source range: --from N --to N.');
@@ -91,12 +92,13 @@ export function prepare(
   // Names only: a phrase in the glossary was worded for the old text. A surname alone is enough for a full name.
   const parts = (t: string) => (t.match(/\p{Lu}[\p{L}\p{M}'’-]{2,}/gu) ?? []).filter((w) => !COMMON.has(w));
   const inSource = new Set(parts(whole));
-  const entries = db
-    .select()
-    .from(glossary)
-    .where(or(eq(glossary.work, work.slug), isNull(glossary.work)))
-    .all()
-    .map((g) => ({ ...g, form: original.language === 'en' ? g.english : (g.originalForm ?? '') }));
+  const entries = (
+    await db
+      .select()
+      .from(glossary)
+      .where(or(eq(glossary.work, work.slug), isNull(glossary.work)))
+      .all()
+  ).map((g) => ({ ...g, form: original.language === 'en' ? g.english : (g.originalForm ?? '') }));
   const own = new Set(entries.filter((g) => g.work).map((g) => g.form));
   const named = entries.filter((g) => /^\p{Lu}/u.test(g.form) && (g.work || !own.has(g.form)));
   const names = named
@@ -119,7 +121,7 @@ export function prepare(
   };
 }
 
-export type Prepared = ReturnType<typeof prepare>;
+export type Prepared = Awaited<ReturnType<typeof prepare>>;
 export const wordsOf = (input: Prepared) => words(input.source.map((p) => p.text).join(' '));
 
 // Translates the chapter into `out`. `todo` is what a person or a session still has to look at.
@@ -180,7 +182,7 @@ export async function translate(argv: string[]): Promise<string> {
   const [slug, n] = positionals;
   const number = Number(n);
   if (!Number.isInteger(number) || number < 1) throw new Error('Use: qs translate <slug> <chapter>');
-  const input = withDb(values.db, (db) => prepare(db, slug, number, values));
+  const input = await withDb(values.db, (db) => prepare(db, slug, number, values));
   const done = await translateTo(values.out, input, (usage) => claude(values.model, usage, values['api-key']));
   done.forget();
   return [

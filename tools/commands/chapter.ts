@@ -1,10 +1,9 @@
 // qs chapter get|show|outline|put
 import { parseArgs } from 'node:util';
-import { and, eq } from 'drizzle-orm';
-import type { Db } from '../../src/db/client';
+import { and, eq, sql } from 'drizzle-orm';
+import { type Db, guard, type Write, write } from '../../src/db/client';
 import { chapterEdits, chapterOutlines, chapters, works } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { missingChapters } from '../review/published';
 import { toParagraphs } from '../source/fetch';
 import {
   assertReadable,
@@ -19,7 +18,7 @@ import {
 
 const text = { type: 'string' } as const;
 
-export function chapter(argv: string[]): string {
+export async function chapter(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -43,12 +42,12 @@ export function chapter(argv: string[]): string {
   const body = action === 'put' ? readText(values.file) : '';
   const bodyHash = hashText(body);
 
-  const run = (db: Db): string => {
-    const work = requireWork(db, slug);
+  const run = async (db: Db): Promise<string> => {
+    const work = await requireWork(db, slug);
     const here = and(eq(chapters.work, work.slug), eq(chapters.number, number));
-    const old = db.select().from(chapters).where(here).get();
+    const old = await db.select().from(chapters).where(here).get();
     // What was kept of the chapter when its old text was removed.
-    const outline = db
+    const outline = await db
       .select()
       .from(chapterOutlines)
       .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
@@ -56,7 +55,8 @@ export function chapter(argv: string[]): string {
     if (action === 'outline') {
       if (!outline) throw new Error(`${work.slug} has no outline of a chapter ${number}.`);
       if (note !== undefined) {
-        db.update(chapterOutlines)
+        await db
+          .update(chapterOutlines)
           .set({ note })
           .where(and(eq(chapterOutlines.work, work.slug), eq(chapterOutlines.number, number)))
           .run();
@@ -75,15 +75,24 @@ export function chapter(argv: string[]): string {
       (note !== undefined && old.note !== note);
     // A change must say whose it is: that session can no longer review or verify the chapter.
     const session = changed || values.session !== undefined ? requireSession(values.session) : undefined;
+    // The text that is replaced must still be the one that was compared.
+    const writes: Write[] = [
+      guard(
+        db,
+        old
+          ? sql`exists (select 1 from chapters where work = ${work.slug} and number = ${number} and body_hash = ${old.bodyHash} and title = ${old.title} and note is ${old.note})`
+          : sql`not exists (select 1 from chapters where work = ${work.slug} and number = ${number})`,
+      ),
+    ];
     if (old) {
-      db.update(chapters).set({ body, bodyHash, title, note, position }).where(here).run();
+      writes.push(db.update(chapters).set({ body, bodyHash, title, note, position }).where(here));
       // The checks look at the title too, but their results are stored by the hash of the body.
-      if (changed) clearChecks(db, work.slug, number);
+      if (changed) writes.push(clearChecks(db, work.slug, number));
     } else {
       const newTitle = title ?? outline?.title;
       if (!newTitle) throw new Error('A new chapter needs --title.');
-      db.insert(chapters)
-        .values({
+      writes.push(
+        db.insert(chapters).values({
           work: work.slug,
           number,
           position: position ?? outline?.position ?? number,
@@ -92,20 +101,31 @@ export function chapter(argv: string[]): string {
           body,
           bodyHash,
           draftSession: session,
-        })
-        .run();
+        }),
+      );
     }
     if (old && changed && session)
-      db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }).run();
+      writes.push(
+        db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }),
+      );
     // With its last chapter saved, the work is no longer being translated.
-    if (work.translatingSince && !missingChapters(db).has(work.slug))
-      db.update(works).set({ translatingSince: null }).where(eq(works.slug, work.slug)).run();
+    writes.push(
+      db
+        .update(works)
+        .set({ translatingSince: null })
+        .where(
+          and(
+            eq(works.slug, work.slug),
+            sql`not exists (select 1 from chapter_outlines o where o.work = ${work.slug} and not exists (select 1 from chapters c where c.work = o.work and c.number = o.number))`,
+          ),
+        ),
+    );
+    await write(db, writes);
     const due =
       !old && note === undefined && outline?.note
         ? `\nThe reader may need a note about: ${outline.note}. Write one or two short sentences: --note <text>.`
         : '';
     return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).${due}`;
   };
-  // One transaction, so that the comparison is with the text that is really replaced.
-  return withDb(values.db, (db) => (action === 'put' ? db.$client.transaction(() => run(db)).immediate() : run(db)));
+  return withDb(values.db, run);
 }

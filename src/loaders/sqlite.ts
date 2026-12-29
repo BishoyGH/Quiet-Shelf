@@ -10,18 +10,20 @@ import * as s from '../db/schema';
 // and so has a test build with QS_DRAFTS=1.
 const withDrafts = import.meta.env.DEV || process.env.QS_DRAFTS === '1';
 
-let prepared = false;
+let preparing: Promise<void> | undefined;
 
-function read<T>(run: (db: Db) => T): T {
-  if (!prepared) {
-    // Edits not yet dumped are the newest text, so they are built as they are.
-    if (hasUnsavedChanges(DB, DUMP)) console.warn(`Building from ${DB}, which has changes not yet in ${DUMP}/.`);
-    else restore(DB, DUMP);
-    prepared = true;
-  }
+async function prepare() {
+  // Edits not yet dumped are the newest text, so they are built as they are.
+  if (await hasUnsavedChanges(DB, DUMP)) console.warn(`Building from ${DB}, which has changes not yet in ${DUMP}/.`);
+  else await restore(DB, DUMP);
+}
+
+async function read<T>(run: (db: Db) => Promise<T>): Promise<T> {
+  preparing ??= prepare();
+  await preparing;
   const db = openDb(DB);
   try {
-    return run(db);
+    return await run(db);
   } finally {
     closeDb(db);
   }
@@ -47,23 +49,15 @@ async function fill(
 // Stories are served by slug, the chapters of longer works as <slug>/chapter-NN.
 export const textLoader = (which: 'stories' | 'chapters'): Loader => ({
   name: `sqlite-${which}`,
-  load: (context) =>
+  load: async (context) =>
     fill(
       context,
-      read((db) => {
-        const published = publishedWorks(db);
+      await read(async (db) => {
+        const published = await publishedWorks(db);
         const stories = new Set(
-          db
-            .select()
-            .from(s.works)
-            .all()
-            .filter((w) => w.kind === 'story')
-            .map((w) => w.slug),
+          (await db.select().from(s.works).all()).filter((w) => w.kind === 'story').map((w) => w.slug),
         );
-        return db
-          .select()
-          .from(s.chapters)
-          .all()
+        return (await db.select().from(s.chapters).all())
           .filter((c) => stories.has(c.work) === (which === 'stories') && (withDrafts || published.has(c.work)))
           .map((c) => ({
             id: which === 'stories' ? c.work : `${c.work}/chapter-${String(c.number).padStart(2, '0')}`,
@@ -76,26 +70,17 @@ export const textLoader = (which: 'stories' | 'chapters'): Loader => ({
 
 export const workLoader = (): Loader => ({
   name: 'sqlite-works',
-  load: (context) =>
+  load: async (context) =>
     fill(
       context,
-      read((db) => {
-        const authors = byPosition(db.select().from(s.workAuthors).all());
-        const genres = byPosition(db.select().from(s.workGenres).all());
-        const sources = db.select().from(s.sources).all();
-        const published = publishedWorks(db);
+      await read(async (db) => {
+        const authors = byPosition(await db.select().from(s.workAuthors).all());
+        const genres = byPosition(await db.select().from(s.workGenres).all());
+        const sources = await db.select().from(s.sources).all();
+        const published = await publishedWorks(db);
         // A work whose text was removed has no page to show.
-        const written = new Set(
-          db
-            .select({ work: s.chapters.work })
-            .from(s.chapters)
-            .all()
-            .map((c) => c.work),
-        );
-        return db
-          .select()
-          .from(s.works)
-          .all()
+        const written = new Set((await db.select({ work: s.chapters.work }).from(s.chapters).all()).map((c) => c.work));
+        return (await db.select().from(s.works).all())
           .filter((w) => published.has(w.slug) || (withDrafts && written.has(w.slug)))
           .map((w) => {
             const own = sources.filter((r) => r.work === w.slug);

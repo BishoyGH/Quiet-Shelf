@@ -9,14 +9,14 @@ export async function getStaticPaths() {
   if (!import.meta.env.DEV) return [];
   const db = openDb(DB);
   try {
-    return db.select().from(chapters).all().map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
+    return (await db.select().from(chapters).all()).map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
   } finally {
     closeDb(db);
   }
 }
 const { slug, n } = Astro.params;
 const db = openDb(DB);
-const data = (() => { try { return compare(db, slug!, Number(n)); } finally { closeDb(db); } })();
+const data = await (async () => { try { return await compare(db, slug!, Number(n)); } finally { closeDb(db); } })();
 const lang = (role: string) => data?.sides.find((x) => x.role === role);
 const show = (side: 'original' | 'relay', nums: number[]) =>
   nums.map((i) => lang(side)?.paragraphs[i - 1] ?? '');

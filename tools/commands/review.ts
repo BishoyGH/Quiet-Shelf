@@ -2,8 +2,8 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { eq } from 'drizzle-orm';
-import type { Db } from '../../src/db/client';
+import { eq, sql } from 'drizzle-orm';
+import { type Db, guard, type Write, write } from '../../src/db/client';
 import {
   alignments,
   CATEGORIES,
@@ -15,8 +15,8 @@ import {
   VERDICTS,
 } from '../../src/db/schema';
 import { hashText } from '../db/hash';
-import { endClear } from '../review/published';
-import { blocks, checkProblems, type Records, recordsFor, stateOf } from '../review/state';
+import { endClear, publishedWorks } from '../review/published';
+import { blocks, checkProblems, loadRecords, type Records, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
 import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
@@ -121,16 +121,11 @@ function assertChecked(records: Records) {
 }
 
 // Without `text`, only the numbers: a whole chapter would not fit in the output of one command.
-function sampleText(db: Db, r: Records, sample: number[], text: boolean) {
+async function sampleText(db: Db, r: Records, sample: number[], text: boolean) {
   const arabic = toParagraphs(r.chapter.body);
-  const rows = db
-    .select()
-    .from(alignments)
-    .where(eq(alignments.work, r.chapter.work))
-    .all()
-    .filter(
-      (a) => a.chapter === r.chapter.number && a.chapterHash === r.chapter.bodyHash && a.sourceHash === r.sourceHash,
-    );
+  const rows = (await db.select().from(alignments).where(eq(alignments.work, r.chapter.work)).all()).filter(
+    (a) => a.chapter === r.chapter.number && a.chapterHash === r.chapter.bodyHash && a.sourceHash === r.sourceHash,
+  );
   const sourceOf = (n: number) => rows.filter((a) => a.arabicParagraphs.includes(n)).flatMap((a) => a.sourceParagraphs);
   if (!text)
     return `Arabic paragraph:source paragraph\n${sample.map((n) => `${n}:${sourceOf(n).join('+') || '-'}`).join(' ')}`;
@@ -168,17 +163,19 @@ function alignmentText(r: Records, dir: string): string {
   return `${range}\nDecided by hand in the alignment. Check that each is right; one that hides an omission is a finding:\n${lines.join('\n')}`;
 }
 
-function start(db: Db, stage: Stage, r: Records, session: string, v: Values): string {
+type Outcome = string | { out: string; writes: Write[] };
+
+async function start(db: Db, stage: Stage, r: Records, session: string, v: Values): Promise<Outcome> {
   const { chapter } = r;
   const name = `${chapter.work} chapter ${chapter.number}`;
   const count = toParagraphs(chapter.body).length;
   const dir = v.dir ?? SOURCES;
-  const instructions = (sample: number[]) =>
+  const instructions = async (sample: number[]) =>
     [
       `${NAMES[stage]} of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
       `Do not open the earlier findings or work.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
       '',
-      sampleText(db, r, sample, stage !== 'verify'),
+      await sampleText(db, r, sample, stage !== 'verify'),
       alignmentText(r, dir),
     ].join('\n');
 
@@ -217,23 +214,21 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   // A verification compares every paragraph: a literal phrase once passed because the sample left it out.
   const all = Array.from({ length: count }, (_, i) => i + 1);
   const sample = stage === 'review' ? null : stage === 'verify' ? all : pickSample(count);
-  db.insert(reviews)
-    .values({
-      id: Bun.randomUUIDv7(),
-      work: chapter.work,
-      chapter: chapter.number,
-      stage,
-      session,
-      model: v.model.trim(),
-      sourceHash: r.sourceHash,
-      textHashBefore: r.contentHash,
-      startedAt: new Date().toISOString(),
-      sample,
-    })
-    .run();
-  if (sample) return instructions(sample);
+  const added = db.insert(reviews).values({
+    id: Bun.randomUUIDv7(),
+    work: chapter.work,
+    chapter: chapter.number,
+    stage,
+    session,
+    model: v.model.trim(),
+    sourceHash: r.sourceHash,
+    textHashBefore: r.contentHash,
+    startedAt: new Date().toISOString(),
+    sample,
+  });
+  if (sample) return { out: await instructions(sample), writes: [added] };
   const others = r.reviews.filter((x) => x.stage === 'review' && !x.verdict).length;
-  return [
+  const out = [
     `Review of ${name} started: compare all ${count} paragraphs with the original.`,
     others ? `Note: ${others} other session(s) started a review of it and did not finish.` : '',
     list(
@@ -244,18 +239,20 @@ function start(db: Db, stage: Stage, r: Records, session: string, v: Values): st
   ]
     .filter(Boolean)
     .join('\n');
+  return { out, writes: [added] };
 }
 
-function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Values): Outcome {
   if (own.textHashBefore !== r.contentHash)
     throw new Error(`The text changed since this session started. ${giveUp(own.stage)}`);
   const done = parseParagraphs(v.paragraphs, toParagraphs(r.chapter.body).length);
   const missing = (own.sample ?? []).filter((n) => !done.has(n));
   if (missing.length) throw new Error(`Still to compare from the sample: ${missing.join(', ')}.`);
-  if (!own.sampleDoneAt)
-    db.update(reviews).set({ sampleDoneAt: new Date().toISOString() }).where(eq(reviews.id, own.id)).run();
+  const writes = own.sampleDoneAt
+    ? []
+    : [db.update(reviews).set({ sampleDoneAt: new Date().toISOString() }).where(eq(reviews.id, own.id))];
   const earlier = r.findings.filter((f) => f.review !== own.id);
-  return [
+  const out = [
     'Sample done. Now check every critical and major finding and its fix.',
     list(
       'Critical and major:',
@@ -268,9 +265,10 @@ function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Valu
   ]
     .filter(Boolean)
     .join('\n');
+  return { out, writes };
 }
 
-function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values): Outcome {
   const read = (key: 'source-quote' | 'before' | 'after' | 'reason') =>
     v[key] === undefined ? undefined : assertReadable(v[key], `--${key}`);
   const old = v.id === undefined ? undefined : r.findings.find((f) => f.id === v.id);
@@ -333,17 +331,19 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
       throw new Error('The --after text is not in the chapter. Save the fix with `qs chapter put` first.');
   }
   if (old) {
-    db.update(findings).set(row).where(eq(findings.id, old.id)).run();
-    return `Changed finding ${old.id} (${row.severity}, ${row.status}).`;
+    return {
+      out: `Changed finding ${old.id} (${row.severity}, ${row.status}).`,
+      writes: [db.update(findings).set(row).where(eq(findings.id, old.id))],
+    };
   }
   const id = Bun.randomUUIDv7();
-  db.insert(findings)
-    .values({ id, review: own.id, ...row })
-    .run();
-  return `Added finding ${id} (${row.severity}, ${row.status}).`;
+  return {
+    out: `Added finding ${id} (${row.severity}, ${row.status}).`,
+    writes: [db.insert(findings).values({ id, review: own.id, ...row })],
+  };
 }
 
-function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values): string {
+function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values): Outcome {
   const verdict = choice(v.verdict, VERDICTS, '--verdict');
   const scores = parseScores(v.score);
   const count = toParagraphs(r.chapter.body).length;
@@ -395,21 +395,35 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   } else if (own.stage === 'verify' && !changed && !unseen && own.sourceHash === r.sourceHash && !open.some(blocks)) {
     throw new Error('A failed verification needs a critical or major finding: add it with `qs verify finding`.');
   }
-  db.update(reviews)
-    .set({ verdict, scores, coverage, textHashAfter: r.contentHash, finishedAt: new Date().toISOString() })
-    .where(eq(reviews.id, own.id))
-    .run();
-  const state = stateOf(recordsFor(db, r.chapter.work, r.chapter.number));
+  const done = {
+    verdict,
+    scores: scores ?? null,
+    coverage,
+    textHashAfter: r.contentHash,
+    finishedAt: new Date().toISOString(),
+  };
+  // The records as they will be, to tell the state before writing.
+  const ended = { ...own, ...done };
+  const after: Records = {
+    ...r,
+    reviews: r.reviews.map((x) => (x.id === own.id ? ended : x)),
+    failedAudits: own.stage === 'audit' && verdict === 'failed' ? [...r.failedAudits, ended] : r.failedAudits,
+  };
+  const state = stateOf(after);
   // For example, another verification failed and the chapter was reviewed again in the meantime.
   if (own.stage === 'verify' && verdict === 'passed' && state !== 'approved')
     throw new Error(
       'The review that this verification started from no longer counts. Leave it unfinished and use a fresh session.',
     );
   const batch = own.stage === 'audit' && verdict === 'failed' ? ' Every work of its batch is reopened.' : '';
-  return `${NAMES[own.stage]} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.${batch}`;
+  const writes: Write[] = [db.update(reviews).set(done).where(eq(reviews.id, own.id))];
+  return {
+    out: `${NAMES[own.stage]} ${verdict}. ${r.chapter.work} chapter ${r.chapter.number} is now: ${state}.${batch}`,
+    writes,
+  };
 }
 
-function run(stage: Stage, argv: string[]): string {
+async function run(stage: Stage, argv: string[]): Promise<string> {
   const { values, positionals } = parse(argv);
   const [action = '', slug, n] = positionals;
   const actions = stage === 'review' ? ['start', 'finding', 'finish'] : ['start', 'sample', 'finding', 'finish'];
@@ -419,21 +433,38 @@ function run(stage: Stage, argv: string[]): string {
   const extra = Object.keys(values).filter((k) => !['db', 'session', ...ALLOWED[action]].includes(k));
   if (extra.length) throw new Error(`\`${stage} ${action}\` does not take --${extra.join(', --')}.`);
   const session = requireSession(values.session);
-  return withDb(values.db, (db) =>
-    db.$client
-      .transaction(() => {
-        const r = recordsFor(db, requireWork(db, slug).slug, number);
-        if (action === 'start') return start(db, stage, r, session, values);
-        const own = r.reviews.find((x) => x.session === session && x.stage === stage && !x.verdict);
-        if (!own) throw new Error(`This session has no open ${stage} here. Run \`qs ${stage} start\` first.`);
-        if (action === 'sample') return sampleDone(db, r, own, values);
-        if (action === 'finding') return finding(db, r, own, values);
-        const done = finish(db, r, own, values);
-        endClear(db, r.chapter.work);
-        return done;
-      })
-      .immediate(),
-  );
+  return withDb(values.db, async (db) => {
+    const work = (await requireWork(db, slug)).slug;
+    const all = [...((await loadRecords(db, work)).get(work)?.values() ?? [])];
+    const r = all.find((x) => x.chapter.number === number);
+    if (!r) throw new Error(`${work} has no chapter ${number}.`);
+    const own = r.reviews.find((x) => x.session === session && x.stage === stage && !x.verdict);
+    const act = async (): Promise<Outcome> => {
+      if (action === 'start') return start(db, stage, r, session, values);
+      if (!own) throw new Error(`This session has no open ${stage} here. Run \`qs ${stage} start\` first.`);
+      if (action === 'sample') return sampleDone(db, r, own, values);
+      if (action === 'finding') return finding(db, r, own, values);
+      return finish(db, r, own, values);
+    };
+    const result = await act();
+    if (typeof result === 'string') return result;
+    const { chapter } = r;
+    if (result.writes.length)
+      await write(db, [
+        // What the session judged must still be there, and its review still open.
+        guard(
+          db,
+          sql`exists (select 1 from chapters where work = ${work} and number = ${number} and body_hash = ${chapter.bodyHash} and title = ${chapter.title} and note is ${chapter.note})`,
+        ),
+        ...(action !== 'start' && own
+          ? [guard(db, sql`exists (select 1 from reviews where id = ${own.id} and verdict is null)`)]
+          : []),
+        ...result.writes,
+      ]);
+    // Read again after the write: another session may have finished the last other chapter meanwhile.
+    if (action === 'finish' && (await publishedWorks(db)).has(work)) await endClear(db, work);
+    return result.out;
+  });
 }
 
 export const review = (argv: string[]) => run('review', argv);

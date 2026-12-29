@@ -4,6 +4,7 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
+import { messageOf } from '../../src/db/client';
 import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
 import { type Fetcher, fetchUrl } from '../source/fetch';
@@ -12,13 +13,11 @@ import { chapter } from './chapter';
 import { check } from './check';
 import { currentSession, dbOption, requireWork, withDb } from './shared';
 import { alignCommand, SOURCES, source } from './source';
-import { FOLDER, prepare, translateTo, wordsOf } from './translate';
+import { FOLDER, type Prepared, prepare, translateTo, wordsOf } from './translate';
 
 const USE = 'Use: qs draft <slug>... [--plan] [--chapter N] [--api-key]';
 const RATE = 0.4; // dollars at list price for 1,000 words of the original (P6.38 in TASKS.md)
 const AT_ONCE = 3; // works
-
-const message = (error: unknown) => (error instanceof Error ? error.message : String(error));
 
 export async function draft(
   argv: string[],
@@ -45,8 +44,8 @@ export async function draft(
   // The owner may run this in a terminal, outside a Claude session. That text has an ID of its own.
   const session = ['--session', currentSession() ?? `terminal-${Bun.randomUUIDv7()}`];
   // A typing error in the last work stops all of it, before anything is paid for.
-  const missing = withDb(values.db, (db) => {
-    for (const slug of slugs) requireWork(db, slug);
+  const missing = await withDb(values.db, async (db) => {
+    for (const slug of slugs) await requireWork(db, slug);
     return missingChapters(db);
   });
   const ask = makeAsk ?? ((usage: Usage[]) => claude(values.model, usage, values['api-key']));
@@ -64,16 +63,16 @@ export async function draft(
   const lastReport = (slug: string) =>
     existsSync(reportFile(slug)) ? ['Report of the translation:', readFileSync(reportFile(slug), 'utf8').trim()] : [];
 
-  const match = (slug: string, n: string) => {
-    const aligned = alignCommand([slug, n, '--save', ...dir, ...session, ...at]);
+  const match = async (slug: string, n: string) => {
+    const aligned = await alignCommand([slug, n, '--save', ...dir, ...session, ...at]);
     return aligned.includes('No gaps.') ? [] : [`  chapter ${n}: ${aligned.split('\n').slice(1).join('\n  ')}`];
   };
   // Chapters that a run saved, and then stopped before they were matched with the source.
   const unmatched = (slug: string) =>
-    withDb(values.db, (db) => {
-      const matched = db.select().from(alignments).where(eq(alignments.work, slug)).all();
-      const outlines = db.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
-      const saved = db.select().from(chapters).where(eq(chapters.work, slug)).all();
+    withDb(values.db, async (db) => {
+      const matched = await db.select().from(alignments).where(eq(alignments.work, slug)).all();
+      const outlines = await db.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
+      const saved = await db.select().from(chapters).where(eq(chapters.work, slug)).all();
       return saved
         .map((c) => c.number)
         .filter((n) => outlines.some((o) => o.number === n) && !matched.some((a) => a.chapter === n));
@@ -83,13 +82,15 @@ export async function draft(
     const lines: string[] = [];
     try {
       const numbers = (missing.get(slug) ?? []).filter((n) => only === undefined || n === only);
-      const late = values.plan ? [] : unmatched(slug);
+      const late = values.plan ? [] : await unmatched(slug);
       if (numbers.length || late.length) await fetched(slug);
-      for (const n of late) lines.push(...match(slug, `${n}`));
+      for (const n of late) lines.push(...(await match(slug, `${n}`)));
       if (!numbers.length) return [`${slug}: nothing to translate.`, ...lines, ...lastReport(slug)].join('\n');
-      const inputs = withDb(values.db, (db) => numbers.map((n) => prepare(db, slug, n, { dir: values.dir })));
+      const inputs = await withDb(values.db, (db) =>
+        Promise.all(numbers.map((n) => prepare(db, slug, n, { dir: values.dir }))),
+      );
       if (values.plan) return planOf(values.db, slug, inputs);
-      withDb(values.db, (db) =>
+      await withDb(values.db, (db) =>
         db.update(works).set({ translatingSince: new Date().toISOString() }).where(eq(works.slug, slug)).run(),
       );
       let cost = 0;
@@ -103,20 +104,20 @@ export async function draft(
         lines.push(...left);
         // Before the text is saved: after that the chapter is no longer missing, and the next run passes it by.
         if (left.length) appendFileSync(reportFile(slug), `${left.join('\n')}\n`);
-        chapter(['put', slug, n, '--file', done.file, ...session, ...at]);
+        await chapter(['put', slug, n, '--file', done.file, ...session, ...at]);
         done.forget();
         console.error(`${slug} chapter ${n}: saved, $${done.cost.toFixed(2)}.`);
-        lines.push(...match(slug, n));
+        lines.push(...(await match(slug, n)));
       }
       // Dead links are looked for once, in the check before the approval.
-      const checked = await check([slug, '--no-links', ...dir, ...at]).catch(message);
+      const checked = await check([slug, '--no-links', ...dir, ...at]).catch(messageOf);
       lines.push(...checked.split('\n').map((l) => `  ${l}`));
       return [
         `${slug}: ${inputs.length} chapters translated and saved, $${cost.toFixed(2)} at list price.`,
         ...lines,
       ].join('\n');
     } catch (error) {
-      const why = message(error);
+      const why = messageOf(error);
       // A limit of the plan or a lost sign-in stops the other works too.
       if (why.startsWith('claude failed')) stopped = 'not started, because Claude failed in another chapter.';
       process.exitCode = 1;
@@ -135,16 +136,13 @@ export async function draft(
 }
 
 // What a session has to settle before the translation, because the translator uses it as it is.
-function planOf(db: string, slug: string, inputs: ReturnType<typeof prepare>[]): string {
-  return withDb(db, (d) => {
+async function planOf(db: string, slug: string, inputs: Prepared[]): Promise<string> {
+  return withDb(db, async (d) => {
     const total = inputs.reduce((sum, i) => sum + wordsOf(i), 0);
-    const outlines = d.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
+    const outlines = await d.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
     const used = new Set(inputs.flatMap((i) => i.names.split('\n').filter(Boolean)));
     const ids = new Map(
-      d
-        .select()
-        .from(glossary)
-        .all()
+      (await d.select().from(glossary).all())
         .filter((g) => !g.work || g.work === slug)
         .flatMap((g) => [g.english, g.originalForm].filter(Boolean).map((form) => [`${form} = ${g.arabic}`, g.id])),
     );

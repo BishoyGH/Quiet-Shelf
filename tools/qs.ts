@@ -1,7 +1,7 @@
 // The `qs` command: `bun run qs <command>`.
 import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { closeDb, openDb } from '../src/db/client';
+import { closeDb, messageOf, openDb } from '../src/db/client';
 import { allow } from './commands/allow';
 import { approve } from './commands/approve';
 import { candidate } from './commands/candidate';
@@ -89,7 +89,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   verify,
   translate,
   status,
-  audit: (argv) => (/^[a-z]/.test(argv[0] ?? '') ? auditStage(argv) : audit(argv)),
+  audit: async (argv) => (/^[a-z]/.test(argv[0] ?? '') ? await auditStage(argv) : await audit(argv)),
 };
 
 // The commit takes what is staged, so a dump that was written but not added would be left behind.
@@ -132,7 +132,7 @@ async function main(argv: string[]) {
   const [command] = positionals;
 
   if (command === 'restore') {
-    restore(values.db, values.dir, { force: values.force });
+    await restore(values.db, values.dir, { force: values.force });
     console.log(`Restored ${values.db} from ${values.dir}/.`);
   } else if (command === 'dump') {
     if (values.staged) assertStaged(values.dir);
@@ -143,14 +143,14 @@ async function main(argv: string[]) {
     const db = openDb(values.db);
     try {
       if (values.check) {
-        const changed = difference(db, values.dir);
+        const changed = await difference(db, values.dir);
         if (changed.length)
           throw new Error(
             `The database and ${values.dir}/ differ:\n  ${changed.join('\n  ')}\n` +
               'Run `bun run qs dump` to keep the database, or `bun run qs restore` to keep the files.',
           );
       } else {
-        console.log(`Wrote ${dump(db, values.dir, values.db).length} changed files to ${values.dir}/.`);
+        console.log(`Wrote ${(await dump(db, values.dir, values.db)).length} changed files to ${values.dir}/.`);
       }
     } finally {
       closeDb(db);
@@ -163,6 +163,6 @@ async function main(argv: string[]) {
 try {
   await main(Bun.argv.slice(2));
 } catch (e) {
-  console.error((e as Error).message);
+  console.error(messageOf(e));
   process.exit(1);
 }

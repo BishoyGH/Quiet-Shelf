@@ -3,7 +3,7 @@ import { parseArgs } from 'node:util';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { allApproved, missingChapters } from '../review/published';
-import { checkProblems, recordsFor, STATES, type State, stateOf } from '../review/state';
+import { checkProblems, loadRecords, STATES, type State, stateOf } from '../review/state';
 import { dbOption, requireWork, withDb } from './shared';
 
 type Work = typeof s.works.$inferSelect;
@@ -13,16 +13,16 @@ type WorkStatus = { work: Work; chapters: ChapterStatus[]; missing: number };
 const NO_BATCH = 'none';
 const inReadingOrder = (a: { position: number }, b: { position: number }) => a.position - b.position;
 
-export function statusOf(db: Db, works: Work[]): WorkStatus[] {
-  const missing = missingChapters(db);
-  const chapters = db.select().from(s.chapters).all().sort(inReadingOrder);
+export async function statusOf(db: Db, works: Work[]): Promise<WorkStatus[]> {
+  const missing = await missingChapters(db);
+  const records = await loadRecords(db);
   return [...works].sort(inReadingOrder).map((work) => ({
     work,
     missing: missing.get(work.slug)?.length ?? 0,
-    chapters: chapters
-      .filter((c) => c.work === work.slug)
-      .map((c) => {
-        const r = recordsFor(db, work.slug, c.number);
+    chapters: [...(records.get(work.slug)?.values() ?? [])]
+      .sort((a, b) => inReadingOrder(a.chapter, b.chapter))
+      .map((r) => {
+        const c = r.chapter;
         const words = c.body.match(/\S+/g)?.length ?? 0;
         return { number: c.number, title: c.title, words, state: stateOf(r), problems: checkProblems(r) };
       }),
@@ -66,14 +66,14 @@ const counts = (works: WorkStatus[]) => {
   ];
 };
 
-export function status(argv: string[]): string {
+export async function status(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({ args: argv, allowPositionals: true, options: dbOption });
   const [which] = positionals;
   if (positionals.length > 1) throw new Error('Use: qs status [<slug> | <batch>]');
-  return withDb(values.db, (db) => {
-    const works = db.select().from(s.works).all();
+  return withDb(values.db, async (db) => {
+    const works = await db.select().from(s.works).all();
     if (which && !/^B\d\d$/.test(which) && which !== NO_BATCH) {
-      const [{ work, chapters, missing }] = statusOf(db, [requireWork(db, which)]);
+      const [{ work, chapters, missing }] = await statusOf(db, [await requireWork(db, which)]);
       const rows = chapters.map((c) => [`${c.number}`, c.words, c.state, c.problems.join(', ') || '-', c.title]);
       return [
         `${work.slug}: batch ${work.batch ?? NO_BATCH}.`,
@@ -83,10 +83,10 @@ export function status(argv: string[]): string {
     }
     const chosen = which ? works.filter((w) => (w.batch ?? NO_BATCH) === which) : works;
     if (!chosen.length) throw new Error(which ? `No work in batch ${which}.` : 'There are no works.');
-    const all = statusOf(db, chosen);
+    const all = await statusOf(db, chosen);
     const total = counts(all);
     if (which) {
-      const sources = db.select().from(s.sources).all();
+      const sources = await db.select().from(s.sources).all();
       const languages = (slug: string) => {
         const of = (role: string) => sources.find((x) => x.work === slug && x.role === role)?.language;
         return [of('original') ?? '?', of('relay')].filter(Boolean).join(' via ');
@@ -113,12 +113,12 @@ export function status(argv: string[]): string {
   });
 }
 
-export function audit(argv: string[]): string {
+export async function audit(argv: string[]): Promise<string> {
   const { values } = parseArgs({ args: argv, options: { ...dbOption, count: { type: 'string', default: '5' } } });
   const count = Number(values.count);
   if (!Number.isInteger(count) || count < 1) throw new Error('--count must be a whole number from 1.');
-  return withDb(values.db, (db) => {
-    const published = approvedWorks(statusOf(db, db.select().from(s.works).all()));
+  return withDb(values.db, async (db) => {
+    const published = approvedWorks(await statusOf(db, await db.select().from(s.works).all()));
     if (!published.length) return 'Nothing to audit: no work has all its chapters approved.';
     const chosen = pick(published, count);
     return [

@@ -2,7 +2,7 @@
 import { parseArgs } from 'node:util';
 import { and, eq, inArray } from 'drizzle-orm';
 import { GENRES, WORK_KINDS, type WorkKind } from '../../src/data/site';
-import type { Db } from '../../src/db/client';
+import { type Db, write } from '../../src/db/client';
 import { candidates, genres, TARGET_FORMS, targets, workGenres, works } from '../../src/db/schema';
 import { assertArabic, assertReadable, dbOption, withDb } from './shared';
 import { table } from './status';
@@ -27,10 +27,11 @@ const FIELDS = {
 const ARABIC = ['title', 'byline', 'blurb'];
 
 // Also puts the genre into the table, which has only those that something uses.
-function requireGenre(db: Db, name: string) {
+async function requireGenre(db: Db, name: string) {
   if (!(GENRES as readonly string[]).includes(name))
     throw new Error(`Unknown genre: ${name}. Use one of: ${GENRES.join(', ')}.`);
-  if (!db.select().from(genres).where(eq(genres.name, name)).get()) syncGenres(db, [name]);
+  if (!(await db.select().from(genres).where(eq(genres.name, name)).get()))
+    await write(db, await syncGenres(db, [name]));
 }
 
 function requireKind(name: string): WorkKind {
@@ -42,33 +43,14 @@ function requireKind(name: string): WorkKind {
 const formOf = (kind: WorkKind) => (kind === 'collection' ? 'novel' : kind);
 
 // Every work is counted once, by its form and its first genre.
-function progress(db: Db): string {
+async function progress(db: Db): Promise<string> {
   const key = (form: string, genre: string) => `${form}|${genre}`;
-  const kinds = new Map(
-    db
-      .select()
-      .from(works)
-      .all()
-      .map((w) => [w.slug, w.kind]),
+  const kinds = new Map((await db.select().from(works).all()).map((w) => [w.slug, w.kind]));
+  const have = (await db.select().from(workGenres).where(eq(workGenres.position, 0)).all()).map((g) =>
+    key(formOf(kinds.get(g.work) as WorkKind), g.genre),
   );
-  const have = db
-    .select()
-    .from(workGenres)
-    .where(eq(workGenres.position, 0))
-    .all()
-    .map((g) => key(formOf(kinds.get(g.work) as WorkKind), g.genre));
-  const listed = db
-    .select()
-    .from(candidates)
-    .all()
-    .map((c) => key(formOf(c.kind), c.genre));
-  const goals = new Map(
-    db
-      .select()
-      .from(targets)
-      .all()
-      .map((t) => [key(t.form, t.genre), t.works]),
-  );
+  const listed = (await db.select().from(candidates).all()).map((c) => key(formOf(c.kind), c.genre));
+  const goals = new Map((await db.select().from(targets).all()).map((t) => [key(t.form, t.genre), t.works]));
   const count = (list: string[], k: string) => list.filter((x) => x === k).length;
   const rows = TARGET_FORMS.flatMap((form) =>
     GENRES.map((genre) => {
@@ -90,7 +72,7 @@ function progress(db: Db): string {
   );
 }
 
-export function candidate(argv: string[]): string {
+export async function candidate(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -111,15 +93,12 @@ export function candidate(argv: string[]): string {
     },
   });
   const [action, ...rest] = positionals;
-  return withDb(values.db, (db) => {
+  return withDb(values.db, async (db) => {
     if (!action) {
       if (values.genre !== undefined && !(GENRES as readonly string[]).includes(values.genre))
         throw new Error(`Unknown genre: ${values.genre}. Use one of: ${GENRES.join(', ')}.`);
       if (values.kind !== undefined) requireKind(values.kind);
-      const rows = db
-        .select()
-        .from(candidates)
-        .all()
+      const rows = (await db.select().from(candidates).all())
         .filter((c) => values.genre === undefined || c.genre === values.genre)
         .filter((c) => values.kind === undefined || c.kind === values.kind)
         .sort((a, b) => a.words - b.words || (a.slug < b.slug ? -1 : 1));
@@ -134,13 +113,15 @@ export function candidate(argv: string[]): string {
       const [form, genre, number] = rest as [(typeof TARGET_FORMS)[number], string, string];
       if (!TARGET_FORMS.includes(form)) throw new Error(`The form must be one of: ${TARGET_FORMS.join(', ')}.`);
       if (!/^\d+$/.test(number)) throw new Error('The target must be a whole number.');
-      requireGenre(db, genre);
+      await requireGenre(db, genre);
       if (Number(number) === 0)
-        db.delete(targets)
+        await db
+          .delete(targets)
           .where(and(eq(targets.form, form), eq(targets.genre, genre)))
           .run();
       else
-        db.insert(targets)
+        await db
+          .insert(targets)
           .values({ form, genre, works: Number(number) })
           .onConflictDoUpdate({ target: [targets.form, targets.genre], set: { works: Number(number) } })
           .run();
@@ -161,21 +142,22 @@ export function candidate(argv: string[]): string {
       ) as Record<(typeof FIELDS)[keyof typeof FIELDS], string>;
       const kind = requireKind(given.kind);
       if (!/^[1-9]\d*$/.test(given.words)) throw new Error('--words must be a whole number.');
-      if (db.select().from(works).where(eq(works.slug, slug)).get())
+      if (await db.select().from(works).where(eq(works.slug, slug)).get())
         throw new Error(`${slug} is already in the library.`);
-      if (db.select().from(candidates).where(eq(candidates.slug, slug)).get())
+      if (await db.select().from(candidates).where(eq(candidates.slug, slug)).get())
         throw new Error(`${slug} is already a candidate.`);
-      requireGenre(db, given.genre);
-      db.insert(candidates)
+      await requireGenre(db, given.genre);
+      await db
+        .insert(candidates)
         .values({ ...given, kind, slug, words: Number(given.words) })
         .run();
       return `Added the candidate ${slug}.`;
     }
     if (action === 'remove' && rest.length) {
-      const known = db.select().from(candidates).where(inArray(candidates.slug, rest)).all();
+      const known = await db.select().from(candidates).where(inArray(candidates.slug, rest)).all();
       const unknown = rest.filter((slug) => !known.some((c) => c.slug === slug));
       if (unknown.length) throw new Error(`Not a candidate: ${unknown.join(', ')}.`);
-      db.delete(candidates).where(inArray(candidates.slug, rest)).run();
+      await db.delete(candidates).where(inArray(candidates.slug, rest)).run();
       return `Removed: ${rest.join(', ')}.`;
     }
     throw new Error(

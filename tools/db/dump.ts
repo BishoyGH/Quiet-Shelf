@@ -12,7 +12,7 @@ import {
   writeFileSync,
 } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { closeDb, type Db, migrateDb, openDb } from '../../src/db/client';
+import { closeDb, type Db, migrateDb, openDb, type Write, write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { hashText, normalise } from './hash';
 
@@ -55,12 +55,12 @@ const compare = (keys: readonly string[]) => (a: Row, b: Row) => {
   }
   return 0;
 };
-const rows = (db: Db, table: unknown, keys: readonly string[]) =>
+const rows = async (db: Db, table: unknown, keys: readonly string[]) =>
   (
-    db
+    (await db
       .select()
       .from(table as typeof s.authors)
-      .all() as Row[]
+      .all()) as Row[]
   ).sort(compare(keys));
 const without = (row: Row, ...keys: string[]) =>
   Object.fromEntries(Object.entries(row).filter(([k]) => !keys.includes(k)));
@@ -108,14 +108,15 @@ function unpackAlignment({ matches, reasons, ...keys }: Packed): Row[] {
 const chapterFile = (number: unknown) => `chapter-${String(number).padStart(2, '0')}.md`;
 
 // Every dump file as path (relative to the dump folder) → content.
-export function render(db: Db, { verify = true } = {}): Map<string, string> {
+export async function render(db: Db, { verify = true } = {}): Promise<Map<string, string>> {
   const files = new Map<string, string>();
-  for (const [name, table, keys] of SHARED) files.set(`${name}.json`, json(rows(db, table, keys)));
+  for (const [name, table, keys] of SHARED) files.set(`${name}.json`, json(await rows(db, table, keys)));
 
-  const lists = PER_WORK.map(([name, table, keys]) => [name, rows(db, table, keys)] as const);
-  const findings = rows(db, s.findings, ['id']);
+  const lists: (readonly [string, Row[]])[] = [];
+  for (const [name, table, keys] of PER_WORK) lists.push([name, await rows(db, table, keys)]);
+  const findings = await rows(db, s.findings, ['id']);
   const stale: string[] = [];
-  for (const work of rows(db, s.works, ['slug'])) {
+  for (const work of await rows(db, s.works, ['slug'])) {
     const slug = work.slug as string;
     const own: Record<string, Row[]> = {};
     for (const [name, all] of lists) own[name] = all.filter((r) => r.work === slug);
@@ -155,8 +156,8 @@ export function readDump(dir: string): Map<string, string> {
 }
 
 // Paths that differ between the database and the files.
-export function difference(db: Db, dir: string): string[] {
-  const want = render(db);
+export async function difference(db: Db, dir: string): Promise<string[]> {
+  const want = await render(db);
   const have = readDump(dir);
   return [...new Set([...want.keys(), ...have.keys()])].filter((p) => want.get(p) !== have.get(p)).sort();
 }
@@ -187,9 +188,9 @@ const digest = (files: Map<string, string>) =>
     .update(JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : 1))))
     .digest('hex');
 
-export function dump(db: Db, dir: string, dbPath?: string): string[] {
-  const changed = difference(db, dir);
-  const files = render(db);
+export async function dump(db: Db, dir: string, dbPath?: string): Promise<string[]> {
+  const changed = await difference(db, dir);
+  const files = await render(db);
   for (const path of changed) {
     const full = join(dir, path);
     const content = files.get(path);
@@ -206,12 +207,12 @@ export function dump(db: Db, dir: string, dbPath?: string): string[] {
 }
 
 // True when the database holds changes that neither the last dump nor the files have.
-export function hasUnsavedChanges(dbPath: string, dir: string): boolean {
+export async function hasUnsavedChanges(dbPath: string, dir: string): Promise<boolean> {
   if (!existsSync(dbPath)) return false;
   const db = openDb(dbPath);
   try {
     if (isSynced(db, dbPath)) return false;
-    return digest(render(db, { verify: false })) !== digest(readDump(dir));
+    return digest(await render(db, { verify: false })) !== digest(readDump(dir));
   } catch {
     return true; // unreadable, so assume there is something to lose
   } finally {
@@ -219,50 +220,46 @@ export function hasUnsavedChanges(dbPath: string, dir: string): boolean {
   }
 }
 
-function load(db: Db, files: Map<string, string>) {
+async function load(db: Db, files: Map<string, string>) {
   const parse = (path: string) => JSON.parse(files.get(path) ?? '[]');
-  const insert = (table: unknown, row: Row) =>
-    db
-      .insert(table as typeof s.authors)
-      .values(row as never)
-      .run();
+  const writes: Write[] = [];
+  const insert = (table: unknown, row: Row) => writes.push(db.insert(table as typeof s.authors).values(row as never));
   const works = [...files.keys()]
     .filter((p) => p.endsWith('/work.json'))
     .sort()
     .map((p) => ({ slug: p.split('/')[1]!, data: parse(p) as Row & Record<string, Row[]> }));
   const lists = [...PER_WORK.map(([name]) => name), 'findings'];
 
-  db.$client.transaction(() => {
-    for (const [name, table] of SHARED.slice(0, 3)) for (const row of parse(`${name}.json`)) insert(table, row);
-    for (const { slug, data } of works) {
-      if ((data.slug as unknown) !== slug) throw new Error(`works/${slug}/work.json is for "${data.slug}"`);
-      insert(s.works, without(data, ...lists));
-    }
-    for (const [name, table] of SHARED.slice(3)) for (const row of parse(`${name}.json`)) insert(table, row);
-    for (const { slug, data } of works) {
-      for (const [name, table] of PER_WORK) {
-        const list = data[name] ?? [];
-        for (const row of name === 'alignments' ? (list as Packed[]).flatMap(unpackAlignment) : list) {
-          if (name !== 'chapters') {
-            insert(table, { ...row, work: slug });
-            continue;
-          }
-          const path = `works/${slug}/${chapterFile(row.number)}`;
-          const body = files.get(path);
-          if (body === undefined) throw new Error(`${path} is missing`);
-          if (hashText(body) !== row.bodyHash) throw new Error(`${path} does not match the hash in work.json`);
-          insert(table, { ...row, work: slug, body });
+  for (const [name, table] of SHARED.slice(0, 3)) for (const row of parse(`${name}.json`)) insert(table, row);
+  for (const { slug, data } of works) {
+    if ((data.slug as unknown) !== slug) throw new Error(`works/${slug}/work.json is for "${data.slug}"`);
+    insert(s.works, without(data, ...lists));
+  }
+  for (const [name, table] of SHARED.slice(3)) for (const row of parse(`${name}.json`)) insert(table, row);
+  for (const { slug, data } of works) {
+    for (const [name, table] of PER_WORK) {
+      const list = data[name] ?? [];
+      for (const row of name === 'alignments' ? (list as Packed[]).flatMap(unpackAlignment) : list) {
+        if (name !== 'chapters') {
+          insert(table, { ...row, work: slug });
+          continue;
         }
+        const path = `works/${slug}/${chapterFile(row.number)}`;
+        const body = files.get(path);
+        if (body === undefined) throw new Error(`${path} is missing`);
+        if (hashText(body) !== row.bodyHash) throw new Error(`${path} does not match the hash in work.json`);
+        insert(table, { ...row, work: slug, body });
       }
-      for (const row of data.findings ?? []) insert(s.findings, row);
     }
-  })();
+    for (const row of data.findings ?? []) insert(s.findings, row);
+  }
+  await write(db, writes);
 }
 
 // Rebuilds the database file from the dump. Builds beside it first, so that a broken dump
 // leaves the existing database as it was.
-export function restore(dbPath: string, dir: string, { force = false } = {}) {
-  if (!force && hasUnsavedChanges(dbPath, dir))
+export async function restore(dbPath: string, dir: string, { force = false } = {}) {
+  if (!force && (await hasUnsavedChanges(dbPath, dir)))
     throw new Error(
       `${dbPath} holds changes that were never dumped. Run \`qs dump\` first, or add --force to lose them.`,
     );
@@ -273,8 +270,8 @@ export function restore(dbPath: string, dir: string, { force = false } = {}) {
   const db = openDb(next);
   try {
     migrateDb(db);
-    load(db, files);
-    render(db); // refuses a dump whose hashes do not agree
+    await load(db, files);
+    await render(db); // refuses a dump whose hashes do not agree
   } catch (e) {
     closeDb(db);
     rmSync(next, { force: true });

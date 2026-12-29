@@ -277,9 +277,10 @@ Design:
     - A read of every table: 6 s, 13,682 rows (free limit 5 million a day). One query takes about 230 ms, so commands must not query per chapter.
     - Drizzle Studio with `d1-http` and the `wrangler` token showed the data.
     - **A migration cannot rebuild a table that others refer to:** dropping it fails on the foreign keys, also with `PRAGMA defer_foreign_keys` or `foreign_keys=OFF`, and the batch is rolled back. Over D1, make only additive changes; for anything else, import the changed data into a new database.
-- [ ] **P2.8 Async database code, still on the local file.** Client, `tools/`, the site loader, `scripts/` and `tests/`. `recordsFor` loads all chapters at once.
+- [x] **P2.8 Async database code, still on the local file.** Client, `tools/`, the site loader, `scripts/` and `tests/`. `recordsFor` loads all chapters at once.
   - Needs: P2.7
   - Done when: the checks and the build pass, and nothing behaves differently.
+  - Result (2026-12-29): `src/db/client.ts` runs `drizzle-orm/sqlite-proxy` on `bun:sqlite`. Transactions are batches (`write`), and a write that rests on a read starts with `guard`, which fails the batch if the data changed. `loadRecords` reads all chapters in one batch.
 - [ ] **P2.9 Cutover to D1.** Create `quiet-shelf` with `wrangler d1 create`, apply the migrations, import the dump, make D1 the default, add the copy step of the build and `qs snapshot`.
   - Needs: P2.8, and no other session working in this project
   - Done when: `qs snapshot` equals the old dump byte for byte, the built site has the same pages, two sessions write different works at once, two `queue start` of one work give one success, and Studio stays open while `qs` writes.

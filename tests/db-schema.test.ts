@@ -36,26 +36,26 @@ const finding = {
   status: 'open' as const,
 };
 
-function seeded() {
+async function seeded() {
   const db = openDb(':memory:');
   migrateDb(db);
-  db.insert(s.works).values(work).run();
-  db.insert(s.chapters).values(chapter).run();
-  db.insert(s.reviews).values(review).run();
+  await db.insert(s.works).values(work).run();
+  await db.insert(s.chapters).values(chapter).run();
+  await db.insert(s.reviews).values(review).run();
   return db;
 }
 
-test('migrating an empty database works, and again changes nothing', () => {
-  const db = seeded();
+test('migrating an empty database works, and again changes nothing', async () => {
+  const db = await seeded();
   migrateDb(db);
-  expect(db.select().from(s.works).all()).toEqual([
+  expect(await db.select().from(s.works).all()).toEqual([
     { ...work, batch: null, evidence: null, priority: null, translatingSince: null, clearedReason: null },
   ]);
-  db.insert(s.findings).values(finding).run();
+  await db.insert(s.findings).values(finding).run();
 });
 
 // Each entry is a write the database itself must refuse.
-const invalid: [string, (db: ReturnType<typeof seeded>) => unknown, RegExp][] = [
+const invalid: [string, (db: Awaited<ReturnType<typeof seeded>>) => unknown, RegExp][] = [
   [
     'unknown kind',
     (db) =>
@@ -150,9 +150,13 @@ const invalid: [string, (db: ReturnType<typeof seeded>) => unknown, RegExp][] = 
   ],
   [
     'unmatched paragraph with no reason',
-    (db) => {
-      db.insert(s.sources).values({ id: 'o', work: 'w', role: 'original', language: 'en', url: 'https://x' }).run();
-      db.insert(s.alignments)
+    async (db) => {
+      await db
+        .insert(s.sources)
+        .values({ id: 'o', work: 'w', role: 'original', language: 'en', url: 'https://x' })
+        .run();
+      await db
+        .insert(s.alignments)
         .values({
           id: 'a',
           work: 'w',
@@ -170,19 +174,24 @@ const invalid: [string, (db: ReturnType<typeof seeded>) => unknown, RegExp][] = 
   ['deleting a work that has chapters', (db) => db.delete(s.works).run(), /FOREIGN KEY/],
 ];
 
-test.each(invalid)('refuses %s', (_name, write, error) => {
-  expect(() => write(seeded())).toThrow(error);
+test.each(invalid)('refuses %s', async (_name, write, error) => {
+  const db = await seeded();
+  const reason = await Promise.resolve(write(db)).then(
+    () => undefined,
+    (e: Error) => (e.cause as Error).message,
+  );
+  expect(reason).toMatch(error);
 });
 
-test('notes have a known kind and link only to works that exist', () => {
-  const db = seeded();
+test('notes have a known kind and link only to works that exist', async () => {
+  const db = await seeded();
   const note = { id: 'n', kind: 'style' as const, origin: 'qs', text: 'x' };
-  expect(() =>
+  await expect(
     db
       .insert(s.notes)
       .values({ ...note, kind: 'memo' as never })
       .run(),
-  ).toThrow();
-  db.insert(s.notes).values(note).run();
-  expect(() => db.insert(s.noteWorks).values({ note: 'n', work: 'none' }).run()).toThrow();
+  ).rejects.toThrow();
+  await db.insert(s.notes).values(note).run();
+  await expect(db.insert(s.noteWorks).values({ note: 'n', work: 'none' }).run()).rejects.toThrow();
 });
