@@ -25,7 +25,7 @@ These have no unfinished dependencies, in suggested order:
 |---|---|
 | Runtime | Bun everywhere (local, CI, Cloudflare build). |
 | Source of truth | One database, `quiet-shelf` in Cloudflare D1, shared by all sessions. Git holds a snapshot of its text in `data/dump/` (`qs snapshot`), for history and recovery (owner decision, 2026-12-29). |
-| Database access | Drizzle ORM (`drizzle-orm/sqlite-proxy`): D1 over its REST API, and `bun:sqlite` for tests and the build's copy. Schema in `src/db/schema.ts`, generated migrations that only add. Drizzle Studio for viewing. |
+| Database access | Drizzle ORM (`drizzle-orm/sqlite-proxy`): D1 over its REST API, and `bun:sqlite` for tests and the build's copy. Schema in `src/db/schema.ts`, generated migrations that only add. Viewing in the Cloudflare dashboard; Drizzle Studio was removed (owner decision, 2026-12-29). |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
 | Android | First a Bubblewrap TWA of the PWA on Google Play (own domain, $25 fee accepted). Later a native Kotlin app under the same listing. |
 | Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child or uneducated speech uses simpler MSA. Broken speech is written in correct, simple MSA without deliberate mistakes, and a short phrase of the narrator («بإنجليزيته المكسّرة») tells the reader, once per chapter and above what the character writes (owner decision, 2026-12-28). Egyptian month names (يناير، مايو، أغسطس). |

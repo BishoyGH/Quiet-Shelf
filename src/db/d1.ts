@@ -1,4 +1,4 @@
-// Cloudflare D1 over its REST API, for `qs`, Studio and local builds.
+// Cloudflare D1 over its REST API, for `qs` and local builds.
 import { D1_ACCOUNT, D1_DATABASE } from '../../tools/db/paths';
 
 export type Statement = { sql: string; params: unknown[] };
@@ -25,7 +25,7 @@ async function readToken(): Promise<string> {
   throw new Error('No sign-in to Cloudflare. Run `bunx wrangler login`.');
 }
 
-export const d1Token = () => {
+const d1Token = () => {
   cached ??= readToken().catch((e) => {
     cached = undefined;
     throw e;

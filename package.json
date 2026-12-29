@@ -22,7 +22,6 @@
     "session": "bun scripts/session.ts",
     "db:generate": "bun --bun drizzle-kit generate",
     "db:migrate": "bun tools/db/migrate.ts",
-    "db:studio": "bun tools/db/studio.ts",
     "db:check": "bun tools/db/check.ts"
   },
   "dependencies": {
@@ -33,7 +32,6 @@
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-satteri": "0.4.10",
     "@biomejs/biome": "^2.6.11",
-    "@libsql/client": "0.18.0",
     "@napi-rs/canvas": "^1.2.1",
     "@types/bun": "^1.5.0",
     "drizzle-kit": "0.31.11",
