@@ -1,7 +1,7 @@
 {
   "slug": "the-requiem",
   "kind": "story",
-  "title": "صلاة الراحة",
+  "title": "صلاة الموتى",
   "original": "The Requiem",
   "byline": "أنطون تشيخوف",
   "bylineOriginal": "Anton Chekhov",
@@ -14,7 +14,7 @@
   "evidence": null,
   "priority": 51,
   "translatingSince": null,
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
@@ -27,7 +27,23 @@
       "position": 0
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صلاة الموتى",
+      "note": null,
+      "bodyHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "draftSession": "f205a8e2-184c-4e23-8acf-b5f4999ed92d"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2c195-1aa6-714c-bb9d-7681b26681a4",
+      "chapter": 1,
+      "session": "f205a8e2-184c-4e23-8acf-b5f4999ed92d"
+    }
+  ],
   "outlines": [
     {
       "number": 1,
@@ -61,9 +77,94 @@
       "textHash": null
     }
   ],
-  "alignments": [],
-  "checks": [],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-9bc2-7192-a989-47004bae80f4",
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "sourceHash": "49f547af25e72ac4f7040b9cdb3fb99e2bb031fbf250fa96ef37356c848d82ec",
+      "matches": "1:7 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43 38:44 39:45 40:46 41:47"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2c193-2427-7141-bb74-73b28cce3138",
+      "chapter": 1,
+      "sourceId": "01a2939f-9bc2-7192-a989-47004bae80f4",
+      "session": "f205a8e2-184c-4e23-8acf-b5f4999ed92d",
+      "at": "2026-12-29T11:32:55.463Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "098e2609bb4c42247c0c8e956b8e630dc06b4953f5db7964665d511563f71d11",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
   "reviews": [],
+  "ownerApprovals": [
+    {
+      "id": "01a2c196-1f5e-7039-a7d9-0f5655b938bc",
+      "chapter": 1,
+      "session": "f205a8e2-184c-4e23-8acf-b5f4999ed92d",
+      "sourceHash": "49f547af25e72ac4f7040b9cdb3fb99e2bb031fbf250fa96ef37356c848d82ec",
+      "textHash": "5d10ad19a966d0bb50ba9057d6da77fbdc5c7b39bb118ffefcc4e3338f53d2aa",
+      "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
+      "at": "2026-12-29T11:36:10.846Z"
+    }
+  ],
   "bibleQuotes": [],
   "findings": []
 }

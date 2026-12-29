@@ -734,5 +734,37 @@
     "check": "dialect",
     "value": "دي",
     "reason": "Part of the name Count de Ville"
+  },
+  {
+    "id": "01a2c195-0155-73b9-b4a2-7551d18ba042",
+    "work": "old-age",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "Standard Arabic verb here: this means that she could not bear it (значит)."
+  },
+  {
+    "id": "01a2c195-2b2a-75dc-9cb6-a72a8b9d1535",
+    "work": "old-age",
+    "chapter": 1,
+    "check": "leftovers",
+    "value": "هه هه",
+    "reason": "Laughter in direct speech, as in the original (Хе-хе)."
+  },
+  {
+    "id": "01a2c195-4707-7575-8cbd-1af4a35bdaaa",
+    "work": "sorrow",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The hesitant speech of the turner, as in the original (тово, это самое); the word is standard Arabic."
+  },
+  {
+    "id": "01a2c195-5e04-7466-a466-8828ec8d9ca9",
+    "work": "the-requiem",
+    "chapter": 1,
+    "check": "dialect",
+    "value": "يعني",
+    "reason": "The hesitant speech of the shopkeeper, as in the original (тово); the word is standard Arabic."
   }
 ]
