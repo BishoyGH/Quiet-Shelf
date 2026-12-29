@@ -405,7 +405,7 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: none of the five uses it as a figure of speech.
 - [ ] **P6.40 Broken speech in published works.** Find every character in a published work whose speech has deliberate mistakes (`cool-air` is known) and write it in correct, simple Arabic, with a short phrase of the narrator once per chapter that says the language is broken (owner decision, 2026-12-28, under "Language").
   - Needs: nothing; best after Dracula is published, which shows the owner's judgement of the result.
-  - Done when: no published work has deliberate mistakes in speech, the owner has read the changed passages, and they are published.
+  - Done when: no published work has deliberate mistakes in speech, and the changed passages are published. The standing approval (P6.41) covers them: the owner does not read them first (owner decision, 2026-12-29).
 - [x] **P6.41 One command for a batch.** Translate and publish with one command, on a fixed model, without the owner's reading (owner decision, 2026-12-29: the owner saw samples, trusts the quality and no longer reads every text).
   - Needs: P6.38
   - Done when: `/translate` takes works from the queue to the merge, `/correct` applies later remarks, and the rules on approval say the same everywhere.

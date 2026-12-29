@@ -74,7 +74,7 @@ A batch is a few works of the queue (`bun run qs queue`) on one branch `text/<na
 - The original language is the authority. An English version of a Russian, Danish or French work is only a helper.
 - The glossary fixes names and terms (`qs glossary find <text> --work <slug>`). Its forms for works not yet translated again come from the old translations: check them before use.
 - The old translations were removed on purpose. Do not look for them in git history.
-- Standing approval (owner decision, 2026-12-29): a new translation made with `qs draft` is approved (`qs approve`) and published without the owner's reading if its checks pass and no critical or major remark is open. The reason says that the owner did not read it. Any other text needs the owner's word, or a review and a verification by two other sessions. What does not meet the conditions stays unpublished and is reported.
+- Standing approval (owner decision, 2026-12-29): a new translation made with `qs draft` is approved (`qs approve`) and published without the owner's reading if its checks pass and no critical or major remark is open. The reason says that the owner did not read it. It also covers the corrections of P6.40, on the same conditions. Any other text needs the owner's word, or a review and a verification by two other sessions. What does not meet the conditions stays unpublished and is reported.
 - Bible quotations are copied word for word from Van Dyck (1865), with the reference in a report note.
 - Source texts are Project Gutenberg where available, otherwise a period printing, never a modern edited edition. An original in another language may come from a later academic edition, using the author's text only.
 - No illustrations inside the works, only the drawn covers.
