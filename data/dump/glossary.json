@@ -6113,9 +6113,9 @@
   },
   {
     "id": "3e70647a10b5f738",
-    "english": "Pelagea / Nikanor (\"the Snout\")",
-    "originalForm": null,
-    "arabic": "بيلاغيا / نيكانور («الخَطْم»)",
+    "english": "Pelagea; Nikanor (the ugly mug)",
+    "originalForm": "Пелагея; Никанор (мурло)",
+    "arabic": "بيلاغيا؛ نيكانور («القبيح»)",
     "notes": null,
     "work": "about-love"
   },
@@ -7339,7 +7339,7 @@
     "id": "5564841f00a31eb4",
     "english": "Nizhneye Gorodistche; Vyazovye",
     "originalForm": "Нижнее Городище; Вязовье",
-    "arabic": "نيجنيي غوروديشتشي؛ فيازوفيه",
+    "arabic": "نيجني غوروديشه؛ فيازوفيه",
     "notes": "villages",
     "work": "the-schoolmistress"
   },
@@ -15202,7 +15202,7 @@
   {
     "id": "f01338b68bd1e688",
     "english": "Alyokhin",
-    "originalForm": "Алёхин",
+    "originalForm": "Алехин",
     "arabic": "أليوخين",
     "notes": null,
     "work": "about-love"

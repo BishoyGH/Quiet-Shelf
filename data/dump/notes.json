@@ -84,6 +84,13 @@
     "text": "The text was translated again from the original with qs translate in simple phrasing (P6.36). The older style decisions on literary register and the older revision reports describe the text that it replaced. Glossary forms of ordinary words were simplified with it; names did not change."
   },
   {
+    "id": "01a2c279-9d29-70f1-925f-4b9489bca86d",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Bible quotation",
+    "text": "Paragraph 11, «тайна сия велика есть»: Ephesians 5:32, «هذا السر عظيم», in the words of Van Dyck (1865)."
+  },
+  {
     "id": "glossary.md#001",
     "kind": "style",
     "origin": "glossary.md",
