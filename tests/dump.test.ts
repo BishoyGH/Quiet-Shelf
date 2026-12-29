@@ -1,10 +1,10 @@
 import { afterAll, expect, test } from 'bun:test';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { closeDb, migrateDb, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
-import { difference, dump, markSynced, readDump, restore } from '../tools/db/dump';
+import { build, difference, dump, readDump } from '../tools/db/dump';
 import { hashText } from '../tools/db/hash';
 
 const root = mkdtempSync(join(tmpdir(), 'qs-dump-'));
@@ -103,15 +103,15 @@ async function sample(name: string) {
   return { db, dbPath, dir };
 }
 
-test('dump, restore and dump again give the same files', async () => {
-  const { db, dbPath, dir } = await sample('round');
-  await dump(db, dir, dbPath);
+test('dump, build and dump again give the same files', async () => {
+  const { db, dir } = await sample('round');
+  await dump(db, dir);
   const first = readDump(dir);
   expect(first.get('works/the-cats-of-ulthar/chapter-01.md')).toBe(body);
   closeDb(db);
 
   const copy = join(root, 'copy.sqlite');
-  await restore(copy, dir);
+  await build(copy, readDump(dir));
   const restored = openDb(copy);
   expect(await difference(restored, dir)).toEqual([]);
   expect(await dump(restored, dir)).toEqual([]);
@@ -119,8 +119,8 @@ test('dump, restore and dump again give the same files', async () => {
   closeDb(restored);
 });
 
-test('an alignment is dumped as one entry, and restored in the same order with its reasons', async () => {
-  const { db, dbPath, dir } = await sample('aligned');
+test('an alignment is dumped as one entry, and built in the same order with its reasons', async () => {
+  const { db, dir } = await sample('aligned');
   const h = hashText(body);
   const at = { work: 'the-cats-of-ulthar', chapter: 1, sourceId: 'o', chapterHash: h, sourceHash: h };
   const match = (id: string, arabicParagraphs: number[], sourceParagraphs: number[], reason: string | null = null) =>
@@ -134,14 +134,14 @@ test('an alignment is dumped as one entry, and restored in the same order with i
   const all = async (from: typeof db) =>
     (await from.select().from(s.alignments).orderBy(s.alignments.id).all()).map(({ id: _, ...rest }) => rest);
   const before = await all(db);
-  await dump(db, dir, dbPath);
+  await dump(db, dir);
   closeDb(db);
   const work = JSON.parse(readDump(dir).get('works/the-cats-of-ulthar/work.json') ?? '');
   expect(work.alignments).toHaveLength(1);
   expect(work.alignments[0].matches).toBe('1:1+2 :3 2+3:4 4:');
 
   const copy = join(root, 'aligned-copy.sqlite');
-  await restore(copy, dir);
+  await build(copy, readDump(dir));
   const restored = openDb(copy);
   expect(await all(restored)).toEqual(before);
   expect(await difference(restored, dir)).toEqual([]);
@@ -155,44 +155,13 @@ test('dump refuses a chapter edited without its hash', async () => {
   closeDb(db);
 });
 
-test('restore refuses to lose changes that were never dumped', async () => {
-  const { db, dbPath, dir } = await sample('unsaved');
-  await dump(db, dir, dbPath);
-  await db.update(s.works).set({ title: 'عنوان جديد' }).run();
-  closeDb(db);
-  await expect(restore(dbPath, dir)).rejects.toThrow(/never dumped/);
-  await restore(dbPath, dir, { force: true });
-});
-
-test('restore takes newer files over an unchanged database', async () => {
-  const { db, dbPath, dir } = await sample('pulled');
-  await dump(db, dir, dbPath);
-  closeDb(db);
-  const file = join(dir, 'authors.json');
-  writeFileSync(file, readFileSync(file, 'utf8').replace('[', '[\n  { "name": "مؤلف" },'));
-  await restore(dbPath, dir);
-  const after = openDb(dbPath);
-  expect(await after.select().from(s.authors).all()).toHaveLength(2);
-  closeDb(after);
-});
-
 test('a chapter file that does not match its hash is refused, and the database is kept', async () => {
   const { db, dbPath, dir } = await sample('broken');
-  await dump(db, dir, dbPath);
+  await dump(db, dir);
   closeDb(db);
   writeFileSync(join(dir, 'works/the-cats-of-ulthar/chapter-01.md'), 'نص آخر');
-  await expect(restore(dbPath, dir)).rejects.toThrow(/does not match/);
+  await expect(build(dbPath, readDump(dir))).rejects.toThrow(/does not match/);
   const kept = openDb(dbPath);
   expect(await kept.select().from(s.works).all()).toHaveLength(1);
   closeDb(kept);
-});
-
-test('an untouched database older than the schema can still be restored', async () => {
-  const { db, dbPath, dir } = await sample('older');
-  await dump(db, dir, dbPath);
-  // As if a later migration had added this column: the database does not have it yet.
-  db.$client.run('alter table works drop column blurb');
-  markSynced(db, dbPath);
-  closeDb(db);
-  await restore(dbPath, dir);
 });

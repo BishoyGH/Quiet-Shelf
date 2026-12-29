@@ -27,12 +27,12 @@ This file is in every session, so it holds only what every session needs. Read t
 The user gives a task, and approving its plan is the only checkpoint. After that, work through to the merge without asking to continue, commit, open the pull request or merge. A small task given without a plan goes the same way. Do the tasks the user named, then stop and report.
 
 1. **Plan.** Research first, and ask every question here. An owner decision (P0 in `TASKS.md`) works the same way: find the facts, show the sources, what is uncertain and a recommendation, and decide with the user. The verdict goes in the plan; after approval, record it where the task says. If a task depends on an open P0 decision, settle that in the same plan.
-2. **Work** on a new branch from an up-to-date `main`, one pull request per task. If another Claude session is working in this folder (`ListAgents`), use a git worktree of your own: a branch switch or a database change would reach that session too. For a small open choice, take the sensible option and note it in the pull request.
+2. **Work** on a new branch from an up-to-date `main`, one pull request per task. If another Claude session is working in this folder (`ListAgents`), use a git worktree of your own: a branch switch would reach that session too. The database is shared by every session and worktree: never work on a work that another session has. For a small open choice, take the sensible option and note it in the pull request.
 3. **Check:** `bun run check`, `bun run build`, `bun run check:links`. Fix and repeat until they pass.
-4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the standing approval ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or the database and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
-5. **Commit, push and open the pull request.** Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
+4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the standing approval ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or in that work, and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After every finished verification or audit, also a failed one, take the snapshot (step 5) and commit it: until then git, and so the site, does not show the new state. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
+5. **Commit, push and open the pull request.** After a change to text, `bun run qs snapshot` and commit `data/dump/`. Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
 6. **Wait for every check** (`gh pr checks <n> --watch`), including the Cloudflare build. If one fails, fix it and push again.
-7. **Merge** with `gh pr merge <n> --merge --match-head-commit <sha>` when all checks are green and the checklist is complete. Then update local `main`, and run `bun run db:reset` only if `bun run qs dump --check` finds a difference. If the database file is busy, another program has it open: find out which, and never stop one that you did not start.
+7. **Merge** with `gh pr merge <n> --merge --match-head-commit <sha>` when all checks are green and the checklist is complete. Then update local `main`.
 
 Leave the pull request open, with the reason in it, only if:
 
@@ -42,9 +42,9 @@ Leave the pull request open, with the reason in it, only if:
 - the same check still fails after 3 real attempts
 - a chapter failed verification 3 times, or its source has changed
 
-Then commit everything, switch back to `main`, do the same check of the database (it still holds the unmerged work), go on with the other named tasks, and report it at the end. Never use `--admin`, skip hooks, weaken a check, force-push `main`, or tick something that was not done.
+Then commit everything, switch back to `main`, go on with the other named tasks, and report it at the end. Never use `--admin`, skip hooks, weaken a check, force-push `main`, or tick something that was not done.
 
-A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch holds unfinished work. A session started by `bun run session` does only its stage: it commits, and does not push, open a pull request or merge.
+A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch holds unfinished work. A session started by `bun run session` does only its stage: it records in the database, commits only the files it changed, and does not push, open a pull request or merge.
 
 ## Commands
 
@@ -57,12 +57,11 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run covers [slug ...] [--force]`: draw the missing covers into `public/images/covers/` (tall and wide, committed)
 - `bun run check:published <commit>`: fails if a work published in that commit no longer is (CI runs it on pull requests)
 - `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
-- `bun run qs dump`: write database changes to `data/dump/`, which is committed. The pre-commit hook refuses a commit while they differ
-- `bun run db:reset`: rebuild the database from the dump, for example after a pull
+- `bun run qs snapshot`: write the text of the database to `data/dump/`, which is committed
 
 Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
 
-The database (`data/quiet-shelf.sqlite`, git-ignored) is the source of truth, and the site is built from it. Change it only with `qs`. Pass Arabic text with `--file <utf-8 file>` from Git Bash: Windows PowerShell 5.1 damages it.
+The database (Cloudflare D1, shared by all sessions; `bunx wrangler login` once) is the source of truth, and the site is built from it. Change it only with `qs`. Pass Arabic text with `--file <utf-8 file>` from Git Bash: Windows PowerShell 5.1 damages it.
 
 ## Translation work
 

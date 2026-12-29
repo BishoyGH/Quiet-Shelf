@@ -7,7 +7,7 @@ import { eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { withDb } from '../commands/shared';
-import { restore } from '../db/dump';
+import { build, readDump } from '../db/dump';
 import { DUMP } from '../db/paths';
 import { loadRecords, type Records, type State, stateOf } from './state';
 
@@ -85,7 +85,7 @@ export async function withDump<T>(run: (db: Db) => T | Promise<T>): Promise<T> {
   const dir = mkdtempSync(join(tmpdir(), 'qs-published-'));
   try {
     const path = join(dir, 'dump.sqlite');
-    await restore(path, DUMP);
+    await build(path, readDump(DUMP));
     return await withDb(path, run);
   } finally {
     rmSync(dir, { recursive: true, force: true });

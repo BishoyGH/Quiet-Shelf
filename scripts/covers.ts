@@ -51,7 +51,7 @@ if (import.meta.main) {
   const all = dumpedWorks();
   const unknown = slugs.filter((s) => !all.some((w) => w.slug === s));
   if (unknown.length) {
-    console.error(`Not in data/dump/works/: ${unknown.join(', ')} (run "bun run qs dump" after adding a work).`);
+    console.error(`Not in data/dump/works/: ${unknown.join(', ')} (run "bun run qs snapshot" after adding a work).`);
     process.exit(1);
   }
   mkdirSync(`${OUT}/images/covers`, { recursive: true });

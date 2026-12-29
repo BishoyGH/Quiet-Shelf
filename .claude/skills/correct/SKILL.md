@@ -15,7 +15,7 @@ The owner noticed something in a text. The remark is also the approval of its co
 
 ## 1. Remarks
 
-1. Work on a new branch `text/correct-<slug>` from an up-to-date `main`. If the work waits unpublished on an open `text/` branch, go on there. `git status` must be clean. The database does not follow a branch: once on the right one, and before any change, run `bun run db:reset` if `bun run qs dump --check` finds a difference.
+1. Work on a new branch `text/correct-<slug>` from an up-to-date `main`. If the work waits unpublished on an open `text/` branch, go on there. Use a worktree of your own if another session works in this folder. `git status` must be clean.
 2. For each remark, find the paragraph (`qs chapter show`) and its original (`qs source show`; `qs source fetch <slug>` if it is not there). Rewrite the sentence from its meaning, at the level in `tools/translate/prompts.ts`, and do not only exchange a word.
 3. Look for the same fault in the rest of the work, and in the works published with it, and correct it there.
 4. If a remark is a rule for every translation, and not about one sentence, add it to `tools/translate/prompts.ts` in one short line, so that later batches have it from the start.
@@ -30,6 +30,6 @@ The owner noticed something in a text. The remark is also the approval of its co
 
 ## 3. Publish
 
-`bun run qs dump`, commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the owner's remark stands in place of the review and the verification. Tick a batch in `TASKS.md` only when its last work is approved.
+`bun run qs snapshot`, commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the owner's remark stands in place of the review and the verification. Tick a batch in `TASKS.md` only when its last work is approved.
 
 End with each changed sentence, before and after, the other places that were corrected, and the rule that was added (if any).

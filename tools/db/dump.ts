@@ -1,6 +1,3 @@
-// The database as text files, and back. data/dump/ is what git holds; the .sqlite file is
-// rebuilt from it.
-import { createHash } from 'node:crypto';
 import {
   existsSync,
   mkdirSync,
@@ -163,33 +160,7 @@ function differing(want: Map<string, string>, have: Map<string, string>): string
   return [...new Set([...want.keys(), ...have.keys()])].filter((p) => want.get(p) !== have.get(p)).sort();
 }
 
-// A digest of the database as it was when it last agreed with the dump, kept beside it.
-const marker = (dbPath: string) => `${dbPath}.synced`;
-// The digest reads the tables as they are, not through schema.ts, so that it still works on a
-// database that is older than the latest migration.
-function contents(db: Db): string {
-  const query = (sql: string) => db.$client.query(sql).all() as Row[];
-  const tables = query(
-    "select name from sqlite_master where type = 'table' and name not like 'sqlite~_%' escape '~' and name <> '__drizzle_migrations' order by name",
-  );
-  const all = tables.map(({ name }) => [
-    name,
-    query(`select * from "${name}"`)
-      .map((r) => JSON.stringify(r))
-      .sort(),
-  ]);
-  return createHash('sha256').update(JSON.stringify(all)).digest('hex');
-}
-export const isSynced = (db: Db, dbPath: string) =>
-  existsSync(marker(dbPath)) && readFileSync(marker(dbPath), 'utf8') === contents(db);
-export const markSynced = (db: Db, dbPath: string) => writeFileSync(marker(dbPath), contents(db));
-
-const digest = (files: Map<string, string>) =>
-  createHash('sha256')
-    .update(JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : 1))))
-    .digest('hex');
-
-export async function dump(db: Db, dir: string, dbPath?: string): Promise<string[]> {
+export async function dump(db: Db, dir: string): Promise<string[]> {
   // Read once: another session may write between two reads.
   const files = await render(db);
   const changed = differing(files, readDump(dir));
@@ -204,22 +175,7 @@ export async function dump(db: Db, dir: string, dbPath?: string): Promise<string
       writeFileSync(full, content);
     }
   }
-  if (dbPath) markSynced(db, dbPath);
   return changed;
-}
-
-// True when the database holds changes that neither the last dump nor the files have.
-export async function hasUnsavedChanges(dbPath: string, dir: string): Promise<boolean> {
-  if (!existsSync(dbPath)) return false;
-  const db = openDb(dbPath);
-  try {
-    if (isSynced(db, dbPath)) return false;
-    return digest(await render(db, { verify: false })) !== digest(readDump(dir));
-  } catch {
-    return true; // unreadable, so assume there is something to lose
-  } finally {
-    closeDb(db);
-  }
 }
 
 // D1 takes a limited body in one request.
@@ -289,8 +245,9 @@ export async function importDump(db: Db, dir: string) {
   }
 }
 
-// Makes the database file from the files of a dump, replacing what was there.
-export async function build(dbPath: string, files: Map<string, string>, synced = false) {
+// Makes a database file from the files of a dump, replacing what was there. Builds beside it first, so that a
+// broken dump leaves the existing file as it was.
+export async function build(dbPath: string, files: Map<string, string>) {
   mkdirSync(dirname(dbPath), { recursive: true });
   const next = `${dbPath}.new`;
   rmSync(next, { force: true });
@@ -304,19 +261,7 @@ export async function build(dbPath: string, files: Map<string, string>, synced =
     rmSync(next, { force: true });
     throw e;
   }
-  if (synced) markSynced(db, next);
   closeDb(db);
   rmSync(dbPath, { force: true });
   renameSync(next, dbPath);
-  if (synced) renameSync(marker(next), marker(dbPath));
-}
-
-// Rebuilds the database file from the dump. Builds beside it first, so that a broken dump
-// leaves the existing database as it was.
-export async function restore(dbPath: string, dir: string, { force = false } = {}) {
-  if (!force && (await hasUnsavedChanges(dbPath, dir)))
-    throw new Error(
-      `${dbPath} holds changes that were never dumped. Run \`qs dump\` first, or add --force to lose them.`,
-    );
-  await build(dbPath, readDump(dir), true);
 }
