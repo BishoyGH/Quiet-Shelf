@@ -473,7 +473,7 @@ For every batch: one work per pull request for long works, several short stories
 - [ ] **P6.12 Batch B09, Mark Twain.** 8 works, about 12,000 words.
   - Needs: P6.2, P6.3
   - Done when: every chapter is approved.
-- [ ] **P6.13 Batch B10, Chekhov: very short stories (old batches 01 to 03).** 19 works, about 15,000 words.
+- [x] **P6.13 Batch B10, Chekhov: very short stories (old batches 01 to 03).** 19 works, about 15,000 words.
   - Needs: P6.2, P6.3, P4.5
   - Done when: every chapter is approved against the original language.
 - [ ] **P6.14 Batch B11, Chekhov: short stories (old batches 04 to 07).** 24 works, about 29,000 words.
