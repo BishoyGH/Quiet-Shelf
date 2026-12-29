@@ -55,13 +55,14 @@ const compare = (keys: readonly string[]) => (a: Row, b: Row) => {
   }
   return 0;
 };
-const rows = async (db: Db, table: unknown, keys: readonly string[]) =>
-  (
-    (await db
-      .select()
-      .from(table as typeof s.authors)
-      .all()) as Row[]
-  ).sort(compare(keys));
+// Every table in one batch: one request, and no write of another session can fall between two of them.
+async function tables(db: Db): Promise<(table: unknown, keys: readonly string[]) => Row[]> {
+  const all = [...SHARED, ...PER_WORK].map(([, table]) => table as unknown).concat(s.findings, s.works);
+  const found = (await db.batch(
+    all.map((table) => db.select().from(table as typeof s.authors)) as unknown as [Write, ...Write[]],
+  )) as unknown as Row[][];
+  return (table, keys) => [...found[all.indexOf(table)]!].sort(compare(keys));
+}
 const without = (row: Row, ...keys: string[]) =>
   Object.fromEntries(Object.entries(row).filter(([k]) => !keys.includes(k)));
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
@@ -110,13 +111,14 @@ const chapterFile = (number: unknown) => `chapter-${String(number).padStart(2, '
 // Every dump file as path (relative to the dump folder) → content.
 export async function render(db: Db, { verify = true } = {}): Promise<Map<string, string>> {
   const files = new Map<string, string>();
-  for (const [name, table, keys] of SHARED) files.set(`${name}.json`, json(await rows(db, table, keys)));
+  const rows = await tables(db);
+  for (const [name, table, keys] of SHARED) files.set(`${name}.json`, json(rows(table, keys)));
 
   const lists: (readonly [string, Row[]])[] = [];
-  for (const [name, table, keys] of PER_WORK) lists.push([name, await rows(db, table, keys)]);
-  const findings = await rows(db, s.findings, ['id']);
+  for (const [name, table, keys] of PER_WORK) lists.push([name, rows(table, keys)]);
+  const findings = rows(s.findings, ['id']);
   const stale: string[] = [];
-  for (const work of await rows(db, s.works, ['slug'])) {
+  for (const work of rows(s.works, ['slug'])) {
     const slug = work.slug as string;
     const own: Record<string, Row[]> = {};
     for (const [name, all] of lists) own[name] = all.filter((r) => r.work === slug);
@@ -156,9 +158,8 @@ export function readDump(dir: string): Map<string, string> {
 }
 
 // Paths that differ between the database and the files.
-export async function difference(db: Db, dir: string): Promise<string[]> {
-  const want = await render(db);
-  const have = readDump(dir);
+export const difference = async (db: Db, dir: string) => differing(await render(db), readDump(dir));
+function differing(want: Map<string, string>, have: Map<string, string>): string[] {
   return [...new Set([...want.keys(), ...have.keys()])].filter((p) => want.get(p) !== have.get(p)).sort();
 }
 
@@ -189,8 +190,9 @@ const digest = (files: Map<string, string>) =>
     .digest('hex');
 
 export async function dump(db: Db, dir: string, dbPath?: string): Promise<string[]> {
-  const changed = await difference(db, dir);
+  // Read once: another session may write between two reads.
   const files = await render(db);
+  const changed = differing(files, readDump(dir));
   for (const path of changed) {
     const full = join(dir, path);
     const content = files.get(path);
@@ -220,6 +222,24 @@ export async function hasUnsavedChanges(dbPath: string, dir: string): Promise<bo
   }
 }
 
+// D1 takes a limited body in one request.
+function* parts(db: Db, writes: Write[]) {
+  let part: Write[] = [];
+  let size = 0;
+  for (const w of writes) {
+    const length = JSON.stringify((w as unknown as { toSQL(): unknown }).toSQL()).length;
+    if (part.length && !db.$client && (part.length === 100 || size + length > 500_000)) {
+      yield part;
+      part = [];
+      size = 0;
+    }
+    part.push(w);
+    size += length;
+  }
+  if (part.length) yield part;
+}
+
+// Into an empty database. A file gets all or nothing; D1 gets the rows in parts, parents first.
 async function load(db: Db, files: Map<string, string>) {
   const parse = (path: string) => JSON.parse(files.get(path) ?? '[]');
   const writes: Write[] = [];
@@ -253,20 +273,27 @@ async function load(db: Db, files: Map<string, string>) {
     }
     for (const row of data.findings ?? []) insert(s.findings, row);
   }
-  await write(db, writes);
+  for (const part of parts(db, writes)) await write(db, part);
 }
 
-// Rebuilds the database file from the dump. Builds beside it first, so that a broken dump
-// leaves the existing database as it was.
-export async function restore(dbPath: string, dir: string, { force = false } = {}) {
-  if (!force && (await hasUnsavedChanges(dbPath, dir)))
-    throw new Error(
-      `${dbPath} holds changes that were never dumped. Run \`qs dump\` first, or add --force to lose them.`,
-    );
+// Fills an empty D1 database from the dump: for a new database, or to get the snapshot back.
+export async function importDump(db: Db, dir: string) {
+  if ((await db.select().from(s.works).all()).length)
+    throw new Error('D1 holds works already. The dump is imported only into an empty database.');
+  try {
+    await load(db, readDump(dir));
+  } catch (e) {
+    throw new Error('The import stopped part way. Delete the database, create it again, and run this once more.', {
+      cause: e,
+    });
+  }
+}
+
+// Makes the database file from the files of a dump, replacing what was there.
+export async function build(dbPath: string, files: Map<string, string>, synced = false) {
   mkdirSync(dirname(dbPath), { recursive: true });
   const next = `${dbPath}.new`;
   rmSync(next, { force: true });
-  const files = readDump(dir);
   const db = openDb(next);
   try {
     migrateDb(db);
@@ -277,9 +304,19 @@ export async function restore(dbPath: string, dir: string, { force = false } = {
     rmSync(next, { force: true });
     throw e;
   }
-  markSynced(db, next);
+  if (synced) markSynced(db, next);
   closeDb(db);
   rmSync(dbPath, { force: true });
   renameSync(next, dbPath);
-  renameSync(marker(next), marker(dbPath));
+  if (synced) renameSync(marker(next), marker(dbPath));
+}
+
+// Rebuilds the database file from the dump. Builds beside it first, so that a broken dump
+// leaves the existing database as it was.
+export async function restore(dbPath: string, dir: string, { force = false } = {}) {
+  if (!force && (await hasUnsavedChanges(dbPath, dir)))
+    throw new Error(
+      `${dbPath} holds changes that were never dumped. Run \`qs dump\` first, or add --force to lose them.`,
+    );
+  await build(dbPath, readDump(dir), true);
 }

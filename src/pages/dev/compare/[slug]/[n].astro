@@ -1,13 +1,13 @@
 ---
 // Development only: the production build has no paths for this page.
-import { DB } from '../../../../../tools/db/paths';
+import { DB, LOCAL } from '../../../../../tools/db/paths';
 import { closeDb, openDb } from '../../../../db/client';
 import { chapters } from '../../../../db/schema';
 import { compare } from '../../../../data/compare';
 
 export async function getStaticPaths() {
   if (!import.meta.env.DEV) return [];
-  const db = openDb(DB);
+  const db = openDb(LOCAL);
   try {
     return (await db.select().from(chapters).all()).map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
   } finally {

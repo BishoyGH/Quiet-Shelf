@@ -11,7 +11,7 @@
     "preview": "bun --bun astro preview",
     "icons": "bun scripts/make-icons.ts",
     "covers": "bun scripts/covers.ts",
-    "typecheck": "bun --bun astro check",
+    "typecheck": "QS_SNAPSHOT=1 bun --bun astro check",
     "lint": "biome check",
     "test": "bun test",
     "check": "bun run typecheck && bun run lint && bun run test",
@@ -22,7 +22,6 @@
     "session": "bun scripts/session.ts",
     "db:generate": "bun --bun drizzle-kit generate",
     "db:migrate": "bun tools/db/migrate.ts",
-    "db:reset": "bun tools/qs.ts restore",
     "db:studio": "bun tools/db/studio.ts",
     "db:check": "bun tools/db/check.ts"
   },

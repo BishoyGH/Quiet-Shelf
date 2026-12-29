@@ -1,7 +1,8 @@
 // Claude Code runs this when Claude is about to end its turn (`Stop` in .claude/settings.json). If the branch
 // holds unfinished work, it sends Claude back once ("Unattended workflow" in CLAUDE.md).
-import { Database } from 'bun:sqlite';
-import { existsSync } from 'node:fs';
+import { eq } from 'drizzle-orm';
+import { closeDb, openDb } from '../src/db/client';
+import { reviews } from '../src/db/schema';
 import { DB } from '../tools/db/paths';
 
 type Task = { type?: string; status?: string; command?: string };
@@ -38,16 +39,16 @@ function git(...args: string[]): string {
 
 // A session that reviews or verifies does only that stage. `bun run session` marks the ones it starts; one that the
 // user started with /review-work or /verify-work has a record in the database.
-function isStage(session: string | undefined): boolean {
+async function isStage(session: string | undefined): Promise<boolean> {
   if (process.env.QS_STAGE) return true;
-  if (!session || !existsSync(DB)) return false;
-  const db = new Database(DB, { readonly: true });
+  if (!session) return false;
+  const db = openDb(DB);
   try {
-    return db.query('select 1 from reviews where session = ?').get(session) !== null;
+    return (await db.select().from(reviews).where(eq(reviews.session, session)).all()).length > 0;
   } catch {
-    return false; // a database without the table
+    return false; // Cloudflare cannot be reached: better to send a session back once than to say nothing
   } finally {
-    db.close();
+    closeDb(db);
   }
 }
 
@@ -58,6 +59,8 @@ if (import.meta.main) {
     changes: git('status', '--porcelain').split('\n').filter(Boolean).length,
     unmerged: Number(git('rev-list', '--count', 'origin/main..HEAD')),
   };
-  const reason = reasonToContinue(input, repo, isStage(input.session_id));
+  // D1 is asked only if there would be something to say.
+  let reason = reasonToContinue(input, repo, Boolean(process.env.QS_STAGE));
+  if (reason && (await isStage(input.session_id))) reason = undefined;
   if (reason) console.log(JSON.stringify({ decision: 'block', reason }));
 }

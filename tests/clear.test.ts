@@ -214,6 +214,7 @@ test('the queue keeps its order, and calculates where each work stands', async (
   expect(await rows()).toEqual(['1 dogs published', '2 cats waiting']);
   await queue(['remove', 'dogs', ...opt]);
   await queue(['start', 'cats', ...opt]);
+  await expect(queue(['start', 'cats', ...opt])).rejects.toThrow('Already started: cats');
   expect(await rows()).toEqual(['1 cats being translated']);
   await queue(['stop', 'cats', ...opt]);
   expect(await rows()).toEqual(['1 cats waiting']);

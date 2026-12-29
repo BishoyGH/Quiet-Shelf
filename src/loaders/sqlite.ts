@@ -1,8 +1,8 @@
-// Content loaders that read the catalogue database, built from data/dump/ first.
+// Content loaders that read the catalogue: a local copy of the database in D1, or of the snapshot in git, made first.
 import type { Loader, LoaderContext } from 'astro/loaders';
-import { hasUnsavedChanges, restore } from '../../tools/db/dump';
-import { DB, DUMP } from '../../tools/db/paths';
-import { publishedWorks } from '../../tools/review/published';
+import { build, render, restore } from '../../tools/db/dump';
+import { DB, DUMP, LOCAL } from '../../tools/db/paths';
+import { lostWorks, publishedWorks, withDump } from '../../tools/review/published';
 import { closeDb, type Db, openDb } from '../db/client';
 import * as s from '../db/schema';
 
@@ -13,15 +13,27 @@ const withDrafts = import.meta.env.DEV || process.env.QS_DRAFTS === '1';
 let preparing: Promise<void> | undefined;
 
 async function prepare() {
-  // Edits not yet dumped are the newest text, so they are built as they are.
-  if (await hasUnsavedChanges(DB, DUMP)) console.warn(`Building from ${DB}, which has changes not yet in ${DUMP}/.`);
-  else await restore(DB, DUMP);
+  // CI has no sign-in to Cloudflare: it builds what git holds.
+  if (process.env.CI || process.env.QS_SNAPSHOT) return restore(LOCAL, DUMP, { force: true });
+  const remote = openDb(DB);
+  await build(LOCAL, await render(remote));
+  if (import.meta.env.DEV) return;
+  // A work that was published must not leave the site by mistake, for example through an edit in Studio.
+  const before = await withDump(publishedWorks);
+  const copy = openDb(LOCAL);
+  try {
+    const lost = await lostWorks([...before], copy);
+    if (lost.length)
+      throw new Error(`These works are published in ${DUMP}/ and would leave the site: ${lost.join(', ')}.`);
+  } finally {
+    closeDb(copy);
+  }
 }
 
 async function read<T>(run: (db: Db) => Promise<T>): Promise<T> {
   preparing ??= prepare();
   await preparing;
-  const db = openDb(DB);
+  const db = openDb(LOCAL);
   try {
     return await run(db);
   } finally {

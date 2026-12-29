@@ -1,8 +1,8 @@
-// `bun run db:migrate`: apply new migrations to the database, keeping its rows.
+// `bun run db:migrate`: apply new migrations to D1. They may only add (see migrateD1).
 // Drizzle's own migrator, because drizzle-kit does not use bun:sqlite.
 import { copyFileSync, existsSync, mkdirSync, renameSync, rmSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { closeDb, migrateDb, openDb } from '../../src/db/client';
+import { closeDb, migrateD1, migrateDb, openDb } from '../../src/db/client';
 import { isSynced, markSynced } from './dump';
 import { DB } from './paths';
 
@@ -40,6 +40,7 @@ export function migrateFile(dbPath: string, migrationsFolder?: string) {
 }
 
 if (import.meta.main) {
-  migrateFile(DB);
-  console.log(`${DB} is up to date.`);
+  const db = openDb(DB);
+  await migrateD1(db);
+  console.log('D1 is up to date.');
 }

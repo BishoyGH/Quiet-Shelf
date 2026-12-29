@@ -3,7 +3,7 @@
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { eq } from 'drizzle-orm';
+import { and, eq, isNull } from 'drizzle-orm';
 import { messageOf } from '../../src/db/client';
 import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
@@ -91,7 +91,11 @@ export async function draft(
       );
       if (values.plan) return planOf(values.db, slug, inputs);
       await withDb(values.db, (db) =>
-        db.update(works).set({ translatingSince: new Date().toISOString() }).where(eq(works.slug, slug)).run(),
+        db
+          .update(works)
+          .set({ translatingSince: new Date().toISOString() })
+          .where(and(eq(works.slug, slug), isNull(works.translatingSince)))
+          .run(),
       );
       let cost = 0;
       for (const input of inputs) {

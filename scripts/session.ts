@@ -5,8 +5,7 @@
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { messageOf } from '../src/db/client';
 import { withDb } from '../tools/commands/shared';
-import { difference } from '../tools/db/dump';
-import { DB, DUMP } from '../tools/db/paths';
+import { DB } from '../tools/db/paths';
 import { recordsFor, STATES, type State, stateOf } from '../tools/review/state';
 
 const USAGE = 'Use: bun run session review|verify|audit <slug> <chapter>';
@@ -39,16 +38,14 @@ export const claudeArgs = (stage: Stage, slug: string, chapter: number) => [
   'none',
 ];
 
-// `changes` are uncommitted files, `undumped` the files of the dump that differ from the database.
+// `changes` are uncommitted files.
 // `audits` counts the finished audits of the chapter.
-export type Situation = { state: State; branch: string; changes: string; undumped: string[]; audits: number };
+export type Situation = { state: State; branch: string; changes: string; audits: number };
 
 // Why the stage cannot start, or undefined.
-export function refusal(stage: Stage, { state, branch, changes, undumped }: Situation): string | undefined {
+export function refusal(stage: Stage, { state, branch, changes }: Situation): string | undefined {
   if (!branch || branch === 'main') return 'Switch to the branch of the revision first (revise/<slug>).';
   if (changes) return `Commit these changes first:\n${changes}`;
-  if (undumped.length)
-    return `The database and ${DUMP}/ differ. Run \`bun run qs dump\` to keep the database, or \`bun run db:reset\` to keep the files:\n${undumped.join('\n')}`;
   if (!(STAGES[stage].before as State[]).includes(state))
     return `The chapter is "${state}"; ${stage} starts from ${STAGES[stage].before.join(' or ')}.`;
 }
@@ -60,7 +57,6 @@ export function problems(stage: Stage, before: Situation, now: Situation): strin
     stage === 'audit' && now.audits <= before.audits ? 'The session finished no audit.' : '',
     now.branch === before.branch ? '' : `The session moved from branch ${before.branch} to ${now.branch || '(none)'}.`,
     now.changes && `Left uncommitted:\n${now.changes}`,
-    now.undumped.length ? `Not written to ${DUMP}/ (\`bun run qs dump\`):\n${now.undumped.join('\n')}` : '',
   ].filter(Boolean);
 }
 
@@ -109,7 +105,6 @@ async function main(argv: string[]): Promise<number> {
         state: stateOf(records),
         branch: git('branch', '--show-current'),
         changes: git('status', '--porcelain'),
-        undumped: await difference(db, DUMP),
         audits: records.reviews.filter((x) => x.stage === 'audit' && x.verdict !== null).length,
       };
     });
