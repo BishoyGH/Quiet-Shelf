@@ -1,7 +1,6 @@
 // The `qs` command: `bun run qs <command>`.
-import { existsSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { closeDb, messageOf, openDb } from '../src/db/client';
+import { messageOf } from '../src/db/client';
 import { allow } from './commands/allow';
 import { approve } from './commands/approve';
 import { candidate } from './commands/candidate';
@@ -18,13 +17,13 @@ import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
 import { translate } from './commands/translate';
 import { work } from './commands/work';
-import { difference, dump, importDump, restore } from './db/dump';
+import { build, difference, dump, importDump, readDump } from './db/dump';
 
 import { DB, DUMP } from './db/paths';
 
 const USAGE = `Usage: bun run qs <command>
   snapshot [--check]              write the text of the database to ${DUMP}/, or only compare the two
-  restore [--force]               fill an empty D1 database, or rebuild a --db file, from ${DUMP}/
+  restore                         fill an empty D1 database, or make a --db file (replacing it), from ${DUMP}/
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language
                                   --source-edition --source-rights --batch]
@@ -93,23 +92,6 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   audit: async (argv) => (/^[a-z]/.test(argv[0] ?? '') ? await auditStage(argv) : await audit(argv)),
 };
 
-// The commit takes what is staged, so a dump that was written but not added would be left behind.
-function assertStaged(dir: string) {
-  const git = Bun.spawnSync([
-    'git',
-    'ls-files',
-    '--modified',
-    '--deleted',
-    '--others',
-    '--exclude-standard',
-    '--',
-    dir,
-  ]);
-  if (git.exitCode !== 0) throw new Error(git.stderr.toString());
-  const left = git.stdout.toString().trim();
-  if (left) throw new Error(`Not staged, run \`git add ${dir}\`:\n${left}`);
-}
-
 async function main(argv: string[]) {
   const run = COMMANDS[argv[0] ?? ''];
   if (run) {
@@ -125,39 +107,22 @@ async function main(argv: string[]) {
       db: { type: 'string', default: DB },
       dir: { type: 'string', default: DUMP },
       check: { type: 'boolean' },
-      force: { type: 'boolean' },
-      'if-present': { type: 'boolean' },
-      staged: { type: 'boolean' },
     },
   });
   const [command] = positionals;
 
   if (command === 'restore') {
     if (values.db === DB) await withDb(DB, (db) => importDump(db, values.dir));
-    else await restore(values.db, values.dir, { force: values.force });
+    else await build(values.db, readDump(values.dir));
     console.log(`Restored ${values.db} from ${values.dir}/.`);
-  } else if (command === 'snapshot' || command === 'dump') {
-    if (values.staged) assertStaged(values.dir);
-    // The pre-commit hook asks only about a local file: D1 is ahead of the snapshot until it is taken.
-    if (values['if-present'] && !existsSync(values.db)) return;
-    if (values.db !== DB && !existsSync(values.db)) throw new Error(`No database at ${values.db}.`);
-    const db = openDb(values.db);
-    try {
-      if (values.check) {
+  } else if (command === 'snapshot') {
+    await withDb(values.db, async (db) => {
+      if (!values.check) console.log(`Wrote ${(await dump(db, values.dir)).length} changed files to ${values.dir}/.`);
+      else {
         const changed = await difference(db, values.dir);
-        if (changed.length)
-          throw new Error(
-            `The database and ${values.dir}/ differ:\n  ${changed.join('\n  ')}\n` +
-              'Run `bun run qs snapshot` to take the database into the files.',
-          );
-      } else {
-        console.log(
-          `Wrote ${(await dump(db, values.dir, values.db === DB ? undefined : values.db)).length} changed files to ${values.dir}/.`,
-        );
+        if (changed.length) throw new Error(`The database and ${values.dir}/ differ:\n  ${changed.join('\n  ')}`);
       }
-    } finally {
-      closeDb(db);
-    }
+    });
   } else {
     throw new Error(USAGE);
   }

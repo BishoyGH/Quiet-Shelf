@@ -1,6 +1,6 @@
 // Content loaders that read the catalogue: a local copy of the database in D1, or of the snapshot in git, made first.
 import type { Loader, LoaderContext } from 'astro/loaders';
-import { build, render, restore } from '../../tools/db/dump';
+import { build, readDump, render } from '../../tools/db/dump';
 import { DB, DUMP, LOCAL } from '../../tools/db/paths';
 import { lostWorks, publishedWorks, withDump } from '../../tools/review/published';
 import { closeDb, type Db, openDb } from '../db/client';
@@ -14,7 +14,7 @@ let preparing: Promise<void> | undefined;
 
 async function prepare() {
   // CI has no sign-in to Cloudflare: it builds what git holds.
-  if (process.env.CI || process.env.QS_SNAPSHOT) return restore(LOCAL, DUMP, { force: true });
+  if (process.env.CI || process.env.QS_SNAPSHOT) return build(LOCAL, readDump(DUMP));
   const remote = openDb(DB);
   await build(LOCAL, await render(remote));
   if (import.meta.env.DEV) return;

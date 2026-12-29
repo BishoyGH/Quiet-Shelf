@@ -1,9 +1,8 @@
 import { afterAll, expect, test } from 'bun:test';
-import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { closeDb, migrateDb, openDb } from '../src/db/client';
-import { migrateFile } from '../tools/db/migrate';
 
 const dir = mkdtempSync(join(tmpdir(), 'qs-migrate-'));
 afterAll(() => rmSync(dir, { recursive: true, force: true }));
@@ -40,20 +39,15 @@ test('a migration may rebuild a table that other rows point to', () => {
   closeDb(db);
 });
 
-test('a migration that leaves orphan rows does not touch the database', () => {
-  const path = join(dir, 'kept.sqlite');
+test('a migration that leaves orphan rows is refused', () => {
   const first = [
     'create table parent (id text primary key)',
     'create table child (p text references parent(id))',
     "insert into parent values ('a')",
     "insert into child values ('a')",
   ];
-  migrateFile(path, migrations(first));
-  const bad = migrations(first, ['delete from parent']);
-  expect(() => migrateFile(path, bad)).toThrow(/pointing to nothing/);
-  const db = openDb(path);
-  expect(db.$client.query('select count(*) as n from parent').get()).toEqual({ n: 1 });
-  expect(db.$client.query('select count(*) as n from __drizzle_migrations').get()).toEqual({ n: 1 });
+  const db = openDb(':memory:');
+  migrateDb(db, migrations(first));
+  expect(() => migrateDb(db, migrations(first, ['delete from parent']))).toThrow(/pointing to nothing/);
   closeDb(db);
-  expect(existsSync(`${path}.new`)).toBe(false);
 });

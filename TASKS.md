@@ -24,8 +24,8 @@ These have no unfinished dependencies, in suggested order:
 | Area | Decision |
 |---|---|
 | Runtime | Bun everywhere (local, CI, Cloudflare build). |
-| Source of truth | One SQLite database, `data/quiet-shelf.sqlite`, git-ignored and rebuilt from a text dump in `data/dump/`, which is committed. |
-| Database access | Drizzle ORM (`drizzle-orm/bun-sqlite`), with the schema in `src/db/schema.ts` and generated migrations. Drizzle Studio for viewing. |
+| Source of truth | One database, `quiet-shelf` in Cloudflare D1, shared by all sessions. Git holds a snapshot of its text in `data/dump/` (`qs snapshot`), for history and recovery (owner decision, 2026-12-29). |
+| Database access | Drizzle ORM (`drizzle-orm/sqlite-proxy`): D1 over its REST API, and `bun:sqlite` for tests and the build's copy. Schema in `src/db/schema.ts`, generated migrations that only add. Drizzle Studio for viewing. |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
 | Android | First a Bubblewrap TWA of the PWA on Google Play (own domain, $25 fee accepted). Later a native Kotlin app under the same listing. |
 | Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child or uneducated speech uses simpler MSA. Broken speech is written in correct, simple MSA without deliberate mistakes, and a short phrase of the narrator («بإنجليزيته المكسّرة») tells the reader, once per chapter and above what the character writes (owner decision, 2026-12-28). Egyptian month names (يناير، مايو، أغسطس). |
@@ -209,8 +209,8 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 
 | When | What must pass |
 |---|---|
-| Pre-commit | Formatting, lint, and the dump matches the database |
-| CI on every pull request | Types, tests, migrations, dump/restore round trip, content checks on changed works, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
+| Pre-commit | Formatting and lint |
+| CI on every pull request | Types, tests, migrations, content checks on changed works, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
 | Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
 | Production build | Works whose chapters are all approved, and no others (P5.5) |
 | Weekly | The audit above |
@@ -285,9 +285,10 @@ Design:
   - Needs: P2.8, and no other session working in this project
   - Done when: `qs snapshot` equals the old dump byte for byte, the built site has the same pages, two sessions write different works at once, two `queue start` of one work give one success, and Studio stays open while `qs` writes.
   - Result (2026-12-29): the database is `quiet-shelf` in D1 (`tools/db/paths.ts`). After the import `qs snapshot` changed no file, and the build from D1 and the one from the snapshot had the same pages. Two `queue start` of one work at once gave one success, two of different works both succeeded, and Studio showed a write of `qs` while open. A `qs` command takes 5 to 8 seconds. `db:migrate` applies migrations to D1, which may only add. Studio keeps the sign-in it started with, under an hour: for longer, put `CLOUDFLARE_API_TOKEN` in `.env`.
-- [ ] **P2.10 Remove the old machinery and update the rules.** `db:reset`, the `.synced` marker, the dump check of the pre-commit hook and of CI, the undumped checks of `scripts/session.ts`; adapt `scripts/stop-hook.ts`, `CLAUDE.md`, `docs/qs.md`, the skills and "Decisions" above.
+- [x] **P2.10 Remove the old machinery and update the rules.** `db:reset`, the `.synced` marker, the dump check of the pre-commit hook and of CI, the undumped checks of `scripts/session.ts`; adapt `scripts/stop-hook.ts`, `CLAUDE.md`, `docs/qs.md`, the skills and "Decisions" above.
   - Needs: P2.9
   - Done when: no document or script tells anyone to dump or restore in normal work.
+  - Result (2026-12-29): the local database, its `.synced` marker, `db:reset`, `qs dump`, the dump check of the hook and the round trip of CI are gone. A review or verification records in D1 and takes no snapshot; the session that started it does.
 
 ## P3 Import from Markdown
 
