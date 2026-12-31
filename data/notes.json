@@ -105,6 +105,13 @@
     "text": "Verification of agafya chapter 1 by claude-opus-5-5, against the Russian original (Nauka 1974–83, vol. 5; source paragraphs 8–109, aligned 1:1, no hand decisions).\n\n- Paragraphs tested: 102 of 102, first as Arabic alone, then against the original. Title checked; there is no reader note.\n- Paragraphs with a remark in the blind reading: 13 (1, 2, 3, 6, 9, 20, 26, 43, 44, 64, 69, 84, 96).\n- Became findings: 4. One major (p. 69, an idiom translated word for word) and three minor (p. 20, 43, 84). The other nine remarks were cleared by the original: the strangeness is the author's (p. 26 «ржавые»; p. 9 «собака» said with respect; p. 96 the green strip), or the wording is acceptable Arabic.\n- Earlier findings: one major (dialect, p. 1) and seven minor, all marked fixed; the major fix is correct in the current text. A search of the chapter for the same kind of colloquialism found none.\n- No omission or addition found; names follow the glossary.\n- Verdict: failed, because the major finding is open. Scores: accuracy 5, completeness 5, MSA 5, readability 4, glossary 5.\n"
   },
   {
+    "id": "01a2cb60-b8d6-74f0-aa5a-2aadfe25ec06",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-31",
+    "text": "Independent check of chapter 1 against the Russian original (Nauka 30-vol. edition, vol. 5, source paragraphs 8–109; 1–7 are Wikisource metadata). All 102 Arabic paragraphs were read alone first, then compared sentence by sentence.\n\n- Paragraphs tested: 102 of 102.\n- Paragraphs with a reader's remark: 11 (1, 3, 13, 15, 26, 31, 37, 57, 59, 94, 100). After comparison with the original, none was a finding: each phrase follows the author's own image (e.g. «очные ставки», «не умевшего стоять») or renders the sense naturally (e.g. «деревенских дульциней» → «أميرات القرية»).\n- New findings: none.\n- Earlier findings: 2 major (dialect in 1, calque in 69) and 10 minor, all fixed correctly in the current text. A search for the same dialect and calque patterns elsewhere in the chapter found none.\n- Title «أغافيا» correct; no reader note. Alignment is one-to-one and covers the whole story.\n\nVerdict: passed (accuracy 5, completeness 5, msa 5, readability 4, glossary 5). The chapter is approved.\n"
+  },
+  {
     "id": "glossary.md#001",
     "kind": "style",
     "origin": "glossary.md",
