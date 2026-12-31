@@ -15,7 +15,7 @@ The only task list for this project: platform, quality, revision, launch and And
 
 These have no unfinished dependencies, in suggested order:
 
-1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate`). A work is published under the standing approval (P6.41); the owner's later remarks go in with `/correct`.
+1. **P6.5 to P6.30** Translate the works in the order of the queue, a few at a time (`/translate`). A work is published after one independent check (P5.10); the owner's later remarks go in with `/correct`.
 2. **P7** The tasks that wait only for the launch set.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -36,7 +36,7 @@ These have no unfinished dependencies, in suggested order:
 | Original editions | Public-domain text is enough, including from a later academic edition (for example Chekhov 1974–83, or Dal's Andersen). Only the author's text is used, never notes, variants or commentary, and the edition is recorded. |
 | Scope | Every work is translated again from its original with `qs translate`. The 20 works of the launch set are done. The old texts of the other 195 were removed on 2026-12-24, so that they cannot influence the new ones (owner decision); they are in git, commit `afbcc89`. |
 | Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). The scene of a theme may appear around a work, such as at its end, never beside or between its text (owner decision, 2026-12-27). |
-| Review depth | A line-by-line review, then verification of every paragraph by a second fresh session. Both judge the meaning in context, not the words (owner decision, 2026-12-23). |
+| Review depth | One check of every paragraph against the original by a session that had no part in the text. It judges the meaning in context, not the words. A line-by-line review before it only when the owner asks (owner decision, 2026-12-31; replaces the two stages of 2026-12-23 and the standing approval of 2026-12-29 for new texts). |
 | Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
 | Growth | A target of 1,000 works, 700 stories, 150 novels and 150 non-fiction books, split by first genre (`qs candidate targets`). It is reached in stages of 50, 100, 250, 500 and 1,000 works, each with all three forms; after each one, the cost and what the owner liked decide the next. Non-fiction whose science or history is outdated gets a short note for the reader. New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
 | Licence | Translations CC0, code MIT. |
@@ -81,8 +81,8 @@ Each chapter moves through these states. The state is always calculated from sto
 |---|---|
 | draft | Translated; automatic checks not yet passing |
 | checked | Automatic checks pass for the current text |
-| reviewed | Session A compared every paragraph and no critical or major finding is open |
-| approved | Session B verified exactly this text against exactly this source |
+| reviewed | Only when the owner asked for a full review: a session compared and corrected every paragraph, and no critical or major finding is open |
+| approved | A session that had no part in the text verified every paragraph of exactly this text against exactly this source, or the owner approved it |
 
 ### Natural Arabic
 
@@ -121,7 +121,7 @@ Every work has one `original` source. A work translated through another language
 
 Arabic paragraphs are matched to the original, and to the relay if there is one. Splits and merges are allowed. A paragraph with no match needs a written reason.
 
-### 3. Review (session A)
+### 3. Review, only when the owner asks for it (session A)
 
 A fresh session that did not draft the text:
 
@@ -152,26 +152,25 @@ Part of every review, for every work:
 
 A fault in the site code goes to [Known bugs](#known-bugs). A mistake likely to repeat becomes an automatic check (P4), and the whole catalogue is searched for it.
 
-### 5. Verification (session B)
+### 5. The independent check: verification (session B)
 
-A second fresh session, neither drafter nor reviewer:
+Every new text gets it, also without a review (owner decision, 2026-12-31). A fresh session that did not draft, change, align or review the text, nor answer a finding about it:
 
-1. **First**, without opening session A's findings, does a blind comprehension test of the whole chapter: reads only the Arabic and writes down for each paragraph what an Arabic reader understands, and every word whose purpose is unclear. Only then reads the original and compares **every** paragraph with those notes, sentence by sentence. Each difference and each unclear place is a finding.
+1. **First**, without opening any earlier finding, report or remark, does a blind comprehension test of the whole chapter: reads only the Arabic and writes down for each paragraph what an Arabic reader understands, and every word whose purpose is unclear. Only then reads the original and compares **every** paragraph with those notes, sentence by sentence. Each difference and each unclear place is a finding.
 2. Then checks every critical and major finding and its fix.
 3. Approves, or records new findings.
 
-The chapter goes back to review if session B finds a new critical or major problem, or changes the text. B never approves its own edits. Minor points that B finds stay open and do not cancel the approval: they are fixed when the chapter is next reopened for another reason (owner decision, 2026-12-23).
+If session B finds a critical or major problem, the check has failed. The session that translated the work corrects the text, or keeps it with a reason, and answers each finding (`qs fix`). Then a **new** session compares the whole chapter again and judges the answers. After 3 failures the work stays unpublished and the owner is told. B never edits the text. Minor points that B finds stay open and do not cancel the approval: they are fixed when the chapter is next reopened for another reason (owner decision, 2026-12-23).
 
 ### 6. Approval
 
 A chapter is approved only if all of these are true for the **current** Arabic hash and original-source hash:
 
 - The automatic checks pass.
-- The review covers 100% of paragraphs.
 - No critical or major finding is open.
-- A verification passed, from a different session than the draft and the review.
+- A verification of 100% of the paragraphs passed, by a session that had no part in the text or in the answers to its findings, and that started after the last failure.
 
-For a text translated again with `qs translate`, the owner's approval can stand in for the review and the verification (owner decision, 2026-12-24, for the launch set): `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word, or under the standing approval of 2026-12-29 for new translations made with `qs draft` (P6.41). The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval.
+The owner's own approval of a text can take the place of the verification: `qs approve <slug> --title <its Arabic title> --reason <text>`, only on the owner's word about this text. The checks must still pass, no critical or major finding may be open, and a failed audit takes it back like any other approval. What was approved under the standing approval of 2026-12-29 stays approved for exactly its text.
 
 Changing one word of the Arabic, or the source, cancels the approval. Scores from 1 to 5 (accuracy, completeness, MSA, readability, glossary) are kept to show trends. They do not decide anything.
 
@@ -211,7 +210,7 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 |---|---|
 | Pre-commit | Formatting, lint, and valid files in `data/` |
 | CI on every pull request | Valid files in `data/` with nothing unrecorded, types, tests, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
-| Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
+| Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. A new text needs a passed verification, or the owner's own word, unless the work stays unpublished. |
 | Production build | Works whose chapters are all approved, and no others (P5.5) |
 | Weekly | The audit above |
 
@@ -392,12 +391,15 @@ Design:
 - [x] **P5.9 Check every sentence for its meaning in context.** "أشدّ الخبث اليسوعي" in `vanka` (for "the most Jesuitical malice", said of a dog) passed two reviews, a verification and an audit under P5.8. One review had even changed the noun beside it to match the Russian. Every step asked whether the words match; the verification's sample left the paragraph out.
   - Needs: P5.8
   - Done when: the review judges each sentence by its meaning in the scene, the verification tests the comprehension of every paragraph, and a fresh session finds such phrases without a hint.
+- [ ] **P5.10 One independent check of every new text.** Owner decision, 2026-12-31: a new translation is compared with its original, every paragraph, by a fresh session before it is published. It replaces the standing approval for new texts and the review that a verification needed.
+  - Needs: P2.11
+  - Done when: tests show that the drafter cannot check its own text, a partial comparison cannot pass, and a changed word or source cancels the approval; `/translate` runs the check; and one short work went through it, with its time and cost written here.
 
 ## P6 Catalogue revision
 
 Every work belongs to exactly one batch, B01 to B27 (`qs status B01` lists its works). The catalogue is about 1.47 million Arabic words in 537 chapters. At roughly 6,500 Arabic words (8,000 to 10,000 English) per session, that is about 230 review sessions, plus verification.
 
-Since 2026-12-24 a batch is translated again, not revised: its old texts are gone (P6.37). "Approved" in its task means as in P6.36, by the owner after reading some of the works, or by a review and a verification, and since 2026-12-29 also by the standing approval (P6.41). The word counts are those of the old texts. The order of work is the queue (`qs queue`), not the number of the batch: tick a batch when its last work is approved.
+Since 2026-12-24 a batch is translated again, not revised: its old texts are gone (P6.37). "Approved" in its task means as in P6.36, by the owner after reading some of the works, or by the independent check (P5.10); from 2026-12-29 to 2026-12-31 also by the standing approval (P6.41). The word counts are those of the old texts. The order of work is the queue (`qs queue`), not the number of the batch: tick a batch when its last work is approved.
 
 For every batch: one work per pull request for long works, several short stories together otherwise. Commit as `translate: <slug>`.
 

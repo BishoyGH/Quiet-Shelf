@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 # Translate and publish: $ARGUMENTS
 
-One command, without a question in between. `qs draft` translates, in calls of its own: do not translate a chapter yourself. The owner does not read the texts before they are published, so what you change yourself needs the same care.
+One command, without a question in between. `qs draft` translates, in calls of its own: do not translate a chapter yourself. The owner does not read the texts before they are published. A separate session checks each one, and what you change yourself needs the same care.
 
 **Do not end your turn before the merge.** The model set above lasts for one turn: after it, the session's own model goes on. Wait for a long command inside the turn, as step 3 shows, also for `gh pr checks --watch`.
 
@@ -54,25 +54,31 @@ To change a text: `qs chapter get <slug> <n>` into a file in the scratchpad, edi
 
 **A critical or major remark that is still open:** read the paragraph and its original. Correct it when the original makes the right meaning clear. If the remark is wrong, leave the text and give the reason in the result. If you cannot tell, or a whole passage must be written again, do not publish the work.
 
-## 5. Approve
+## 5. The independent check
 
-The owner gave a standing approval on 2026-12-29 for new translations made with `qs draft`. It counts for a work only if all of this is true:
+Every chapter is compared with its original, paragraph by paragraph, by a session that had no part in it (owner decision, 2026-12-31). Only its pass approves the text. There is no standing approval for new texts any more: do not use `qs approve`, unless the owner says so about this very text.
 
-- `bun run qs check <slug>`, this time with its links, passes, and `bun run qs status <slug>` says `checked` for every chapter.
-- Every point of the report is settled, and no critical or major remark is open.
+1. `bun run qs check <slug>`, this time with its links, passes; `bun run qs status <slug>` says `checked` for every chapter; every point of the report is settled.
+2. Commit everything as `translate: <slugs>`. Do not name remarks or doubts in the message: the checking session must judge the text without them.
+3. For each chapter, one after the other, in the background with a log and the same waiting as in step 3: `bun run session verify <slug> <n>`. It takes 1 to 5 minutes for a short story. Until it ends, change nothing in this folder. It commits its own records, and prints its cost.
+4. **Passed** (exit 0): the chapter is approved. Leave its text alone: a change of one word cancels the approval. Minor remarks stay open.
+5. **Failed:** `bun run qs fix <slug> <n>` lists the findings. For each one, read the paragraph and its original. Correct the text from its meaning, or keep it if the finding is wrong. Look for the same fault in the rest of the work. Save, align and check as in step 4 of this skill, then answer each critical and major finding, and the minor ones that you corrected:
+   - corrected: `bun run qs fix <slug> <n> --id <id> --after "<the words now in the text>"`
+   - the finding is wrong: `bun run qs fix <slug> <n> --id <id> --status rejected --reason "<why, from the original>"`
 
-Then: `bun run qs approve <slug> --title <its Arabic title> --reason "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner."` Never write that the owner read it.
+   Commit, and start the check again. A new session compares the whole chapter and judges your answers.
+6. After 3 failed checks of a chapter, the work stays unpublished in the same pull request and is reported. If a session ended without a verdict (a limit of the plan, for example), that is not a failure: start it again.
 
-A work that does not meet this stays unpublished in the same pull request. Never add an exception (`qs allow add`) only to get a work through.
+Never add an exception (`qs allow add`) or reject a finding only to get a work through.
 
 ## 6. Publish
 
 1. If a quotation in `src/data/quotes.ts` comes from one of these works, copy its new wording. At most one new line for the whole batch.
 2. Tick a batch in `TASKS.md` only when its last work is approved.
-3. Commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the standing approval stands in place of the review and the verification. Look at one page of the batch at phone width before the merge.
+3. Commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). Look at one page of the batch at phone width before the merge.
 
 If no work was approved, leave the pull request open and say why.
 
 ## 7. Result
 
-In the owner's language and in a few lines: the titles that are published, the cost, and each work that is not, with the reason and the passage concerned. Then: `/correct <remarks>` for anything that they notice later, and a new session with `/translate` for the next works.
+In the owner's language and in a few lines: the titles that are published, the cost of the translation and of the checks, what the checks found and what was corrected for it, and each work that is not, with the reason and the passage concerned. Then: `/correct <remarks>` for anything that they notice later, and a new session with `/translate` for the next works.

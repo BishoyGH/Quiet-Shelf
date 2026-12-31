@@ -46,27 +46,21 @@ export async function lostWorks(before: string[], db: Db): Promise<string[]> {
   const cleared = new Set((await db.select().from(s.works).all()).filter((w) => w.clearedReason).map((w) => w.slug));
   const reopened = (work: string) => {
     const lost = [...(records.get(work)?.values() ?? [])].filter((r) => stateOf(r) !== 'approved');
-    // The last verification failed, or a failed audit of the batch is later than the review or the verification that
-    // the approval rested on, or than the owner's. A chapter that never had either, such as one added since, had no
+    // The last verification failed, or a failed audit of the batch is later than the start of the verification that
+    // the approval rested on, or than the owner's approval. A chapter that never had either, such as one added since, had no
     // approval to lose.
     const onPurpose = (r: (typeof lost)[number]) => {
-      const last = (stage: 'review' | 'verify') =>
-        r.reviews
-          .filter((x) => x.stage === stage && x.finishedAt !== null && (stage === 'verify' || x.verdict === 'passed'))
-          .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
-          .at(-1);
-      const verified = last('verify');
+      const verified = r.reviews
+        .filter((x) => x.stage === 'verify' && x.finishedAt !== null)
+        .sort((a, b) => ((a.finishedAt as string) < (b.finishedAt as string) ? -1 : 1))
+        .at(-1);
       const owner =
         r.ownerApprovals
           .map((a) => a.at)
           .sort()
           .at(-1) ?? '';
       if (verified?.verdict === 'failed' && (verified.finishedAt as string) > owner) return true;
-      const [reviewed] =
-        verified?.verdict === 'passed'
-          ? [last('review')?.finishedAt ?? '', verified.finishedAt as string].sort()
-          : [''];
-      const since = [reviewed, owner].sort().at(-1);
+      const since = [verified?.verdict === 'passed' ? verified.startedAt : '', owner].sort().at(-1);
       if (!since) return false;
       return r.failedAudits.some((x) => (x.finishedAt as string) > since);
     };

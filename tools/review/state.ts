@@ -115,6 +115,25 @@ export async function recordsFor(db: Db, work: string, number: number): Promise<
   return records;
 }
 
+// The sessions that made the text what it is, or answered a finding about it. None of them can verify it.
+export const involvedIn = (r: Records) =>
+  new Set([
+    ...r.editors,
+    ...r.reviews.filter((x) => x.stage === 'review').map((x) => x.session),
+    ...r.alignmentEdits.map((e) => e.session),
+    ...r.findings.flatMap((f) => f.settledBy ?? []),
+  ]);
+
+// How often the chapter failed a verification since it was last approved.
+export const failuresOf = (r: Records) => {
+  const approved = [
+    ...r.ownerApprovals.map((a) => a.at),
+    ...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'passed').map((x) => x.finishedAt ?? ''),
+  ].reduce((last, at) => (at > last ? at : last), '');
+  return r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed' && (x.finishedAt ?? '') > approved)
+    .length;
+};
+
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';
 
 // The findings that keep the chapter from approval. Those of an unfinished audit do not count: it may never end.
@@ -168,20 +187,21 @@ export function stateOf(r: Records): State {
       x.textHashAfter === r.contentHash &&
       x.sourceHash === r.sourceHash,
   );
-  const reviewed = current.filter(
-    (x) => x.stage === 'review' && x.coverage === 1 && (x.finishedAt as string) >= alignedAt,
-  );
-  if (!reviewed.length) return 'checked';
-  const reviewers = r.reviews.filter((x) => x.stage === 'review').map((x) => x.session);
-  const involved = new Set([...r.editors, ...reviewers, ...r.alignmentEdits.map((e) => e.session)]);
+  // One verification by a session that had no part in the text is enough (owner decision, 2026-12-31). It started after
+  // the last failure, so it saw every finding of that and its answer.
   const verified = current.some(
     (v) =>
       v.stage === 'verify' &&
+      v.coverage === 1 &&
       v.sampleDoneAt !== null &&
       v.textHashBefore === v.textHashAfter &&
-      !involved.has(v.session) &&
-      v.startedAt >= alignedAt &&
-      reviewed.some((a) => (a.finishedAt as string) <= v.startedAt),
+      !involvedIn(r).has(v.session) &&
+      v.startedAt > failed &&
+      v.startedAt >= alignedAt,
   );
-  return verified ? 'approved' : 'reviewed';
+  if (verified) return 'approved';
+  const reviewed = current.some(
+    (x) => x.stage === 'review' && x.coverage === 1 && (x.finishedAt as string) >= alignedAt,
+  );
+  return reviewed ? 'reviewed' : 'checked';
 }

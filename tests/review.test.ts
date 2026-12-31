@@ -10,7 +10,7 @@ import { completeness } from '../tools/checks/completeness';
 import { contextsFor, runOne, store } from '../tools/checks/run';
 import { approve } from '../tools/commands/approve';
 import { chapter } from '../tools/commands/chapter';
-import { auditStage, parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
+import { auditStage, fix, parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
 import { alignCommand, source } from '../tools/commands/source';
 import { work } from '../tools/commands/work';
 import { lostWorks, publishedWorks } from '../tools/review/published';
@@ -565,11 +565,56 @@ test('a verifier cannot settle a critical or major finding of its own', async ()
   expect(await as('B', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
 });
 
-test('a verification needs a finished review of the same text', async () => {
-  await expect(start('B', verify)).rejects.toThrow('not ready');
-  await start('A', review);
-  await as('A', review, 'finish', '--verdict', 'failed', '--paragraphs', 'all');
-  await expect(start('B', verify)).rejects.toThrow('not ready');
+test('one verification of every paragraph approves a text that nobody reviewed', async () => {
+  await expect(start('drafter', verify)).rejects.toThrow('drafted or changed');
+  await start('B', verify);
+  await expect(as('B', verify, 'sample', '--paragraphs', '1-59')).rejects.toThrow('60');
+  await expect(as('B', verify, 'finish', '--verdict', 'passed')).rejects.toThrow('sample');
+  await as('B', verify, 'sample', '--paragraphs', 'all');
+  expect(await as('B', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
+  expect(await withDb(async (db) => [...(await publishedWorks(db))])).toEqual([WORK]);
+  // A record that does not cover everything approves nothing.
+  await withDb((db) => db.update(s.reviews).set({ coverage: 0.9 }).run());
+  expect(await state()).toBe('checked');
+});
+
+test('a failed verification is answered by another session, and a new one judges the answer', async () => {
+  const settle = (session: string, ...options: string[]) => {
+    process.env.CLAUDE_CODE_SESSION_ID = session;
+    return fix([WORK, '1', ...options, '--data', path]);
+  };
+  await start('B', verify);
+  await as('B', verify, 'sample', '--paragraphs', 'all');
+  const add = ['--category', 'meaning', '--severity', 'major'];
+  const one = idOf(await as('B', verify, 'finding', ...add, '--paragraph', '7', '--reason', 'Wrong word.'));
+  const two = idOf(await as('B', verify, 'finding', ...add, '--paragraph', '8', '--reason', 'Unclear.'));
+  await as('B', verify, 'finish', '--verdict', 'failed');
+  await expect(start('C', verify)).rejects.toThrow('not ready');
+
+  expect(await settle('drafter')).toContain('Wrong word.');
+  await expect(settle('B', '--id', one, '--reason', 'x')).rejects.toThrow('made the finding');
+  await expect(settle('drafter', '--id', one)).rejects.toThrow('--after');
+  await expect(settle('drafter', '--id', one, '--after', 'جملة رقم 7')).rejects.toThrow('not in the chapter');
+  await put('drafter', edited);
+  await runChecks();
+  await settle('drafter', '--id', one, '--after', 'جملة رقم 7');
+  await expect(settle('X', '--id', two, '--status', 'rejected')).rejects.toThrow('--reason');
+  expect(await settle('X', '--id', two, '--status', 'rejected', '--reason', 'It is clear.')).toContain('No critical');
+  expect(await state()).toBe('checked');
+
+  for (const session of ['drafter', 'X', 'B']) await expect(start(session, verify)).rejects.toThrow('fresh session');
+  await start('C', verify);
+  const seen = await as('C', verify, 'sample', '--paragraphs', 'all');
+  expect(seen).toContain('Unclear.\nAnswer: It is clear.');
+  expect(seen).toContain('after: جملة رقم 7');
+  expect(await as('C', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
+});
+
+test('the standing approval does not cover a text that was never approved', async () => {
+  process.env.CLAUDE_CODE_SESSION_ID = 'owner';
+  const run = (reason: string) => approve([WORK, '--title', 'قطط', '--reason', reason, '--data', path]);
+  await expect(run('Standing approval of the owner, 2026-12-29.')).rejects.toThrow('session verify');
+  expect(await run('The owner said on 2026-12-31: publish it.')).toContain('1 of 1');
 });
 
 test('the earlier findings stay hidden until the sample is done', async () => {
@@ -856,7 +901,7 @@ test('an unfinished audit has no effect, and one that was disturbed cannot fail'
   await expect(as('D', auditStage, 'finish', '--verdict', 'failed')).rejects.toThrow('of its own');
   await expect(as('D', auditStage, 'finish', '--verdict', 'passed')).rejects.toThrow('are open');
   await expect(as('D', auditStage, 'finding', '--id', id, '--status', 'fixed', '--reason', 'x')).rejects.toThrow(
-    'Only a review',
+    'Only another session',
   );
   await as('D', auditStage, 'finding', '--id', id, '--status', 'rejected', '--reason', 'right as it is');
   expect(await as('D', auditStage, 'finish', '--verdict', 'passed')).toContain('now: approved');
@@ -891,16 +936,16 @@ test('an audit finding made after a passed review does not count before the audi
   expect(await state()).toBe('approved');
 });
 
-test('an audit that failed between a review and its verification took the work down on purpose', async () => {
+test('an audit that failed while a verification ran took the work down on purpose', async () => {
   await passReview('A');
   await passVerify('B');
   await copyWork('same-batch', null);
   await failAudit('C');
   const at = await withDb(async (db) => {
     const own = await db.select().from(s.reviews).where(eq(s.reviews.work, 'same-batch')).all();
-    return own.find((x) => x.stage === 'review')!.finishedAt as string;
+    return own.find((x) => x.stage === 'verify')!.startedAt;
   });
-  // As if the audit, on another branch, had finished just after the review of the other work.
+  // As if the audit, on another branch, had finished just after the verification of the other work started.
   await withDb(async (db) => {
     await db
       .update(s.reviews)

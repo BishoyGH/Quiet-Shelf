@@ -32,6 +32,12 @@ export async function approve(argv: string[]): Promise<string> {
     ]);
     if (problems.length) throw new Error(`${work.slug} cannot be approved yet:\n${problems.join('\n')}`);
     const open = records.filter((r) => stateOf(r) !== 'approved');
+    const isNew = (r: (typeof records)[number]) =>
+      !r.ownerApprovals.length && !r.reviews.some((x) => x.stage === 'verify' && x.verdict === 'passed');
+    if (/standing approval/i.test(reason) && open.some(isNew))
+      throw new Error(
+        `The standing approval ended for new texts (owner decision, 2026-12-31). Have each chapter checked: bun run session verify ${work.slug} <chapter>. This command is for the owner's own word about this text.`,
+      );
     const at = new Date().toISOString();
     await write(db, [
       ...open.map((r) =>

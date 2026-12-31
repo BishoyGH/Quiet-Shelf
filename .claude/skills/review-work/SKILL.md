@@ -1,13 +1,13 @@
 ---
 name: review-work
-description: Review a translated work line by line against its original (session A of the revision mechanism).
+description: Review a translated work line by line against its original and correct it, when the owner asks for a full review (the check that approves it comes after).
 argument-hint: <slug> [chapter]
 disable-model-invocation: true
 ---
 
 # Review a work: $ARGUMENTS
 
-You are session A of the "Revision mechanism" in `TASKS.md`. Compare every paragraph of the chapter with the original, record each problem, fix it, and finish the review. A later session verifies it; you never do.
+The owner asked for a full review ("Revision mechanism" in `TASKS.md`). Compare every paragraph of the chapter with the original, record each problem, fix it, and finish the review. A later session verifies it; you never do.
 
 Do the work yourself in this session. A subagent has the same session ID as its parent, so the records cannot tell them apart.
 

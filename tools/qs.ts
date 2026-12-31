@@ -10,7 +10,7 @@ import { draft } from './commands/draft';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { queue } from './commands/queue';
-import { auditStage, review, verify } from './commands/review';
+import { auditStage, fix, review, verify } from './commands/review';
 import { save } from './commands/save';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
@@ -53,16 +53,18 @@ const USAGE = `Usage: bun run qs <command>
                                   accepted; add takes --check --value --reason [--chapter]
   status [<slug> | <batch>]       chapters in each state, by batch, by work or by chapter
   audit [--count 5]               pick random published works to read again (audit start, below, records one)
-  review start|finding|finish <slug> <n>          one session reads the whole chapter
-  verify start|sample|finding|finish <slug> <n>   another session checks every paragraph, then the findings
+  review start|finding|finish <slug> <n>          one session reads the whole chapter and corrects it
+  verify start|sample|finding|finish <slug> <n>   a session that had no part in the text compares every
+                                  paragraph, then judges the earlier findings; passed: the chapter is approved
   audit start|sample|finding|finish <slug> <n>    the same for approved text; one that fails reopens the whole batch
                                   start: --model; sample, review finish: --paragraphs 1-40|all
                                   finding: --category --severity [--paragraph --source-quote --before --after
                                   --status open|fixed|rejected --reason], or --id <finding> to change one
                                   finish: --verdict passed|failed [--score accuracy=4]...
-  approve <slug> --title <its title> --reason <text>  record that the owner approved every chapter of a new translation as it is now,
-                                  in place of a review and a verification; only on the owner's word,
-                                  or under the standing approval (CLAUDE.md)
+  fix <slug> <n>                  the open findings of a chapter; --id <finding> with --after <new wording> (or --reason),
+                                  or --status rejected --reason, answers one after the text was corrected
+  approve <slug> --title <its title> --reason <text>  record that the owner approved every chapter as it is now, in place
+                                  of a verification; only on the owner's word about this text
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
 --api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
 For every command: --data <folder> instead of ${DATA}/`;
@@ -81,6 +83,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   clear,
   draft: (argv) => draft(argv),
   queue,
+  fix,
   review,
   save: (argv) => save(argv),
   verify,
