@@ -1,0 +1,51 @@
+{
+  "slug": "ibid",
+  "kind": "story",
+  "title": "إيبيد",
+  "original": "Ibid",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "محاكاة ساخرة لدراسات أكاديمية عن شخصية مزعومة اسمها «إيبيد».",
+  "color": "#3a3f4a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "position": 140,
+  "batch": "B06",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "0d460d3aef1e2e90",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_O-Wash-Ta-Nong/Volume_3/Number_1/Ibid",
+      "edition": null,
+      "rights": null,
+      "textHash": "e3a39dd03a1ba96ed75a6f408486c3a7310786eb9ae01918d96c359a29186c8d"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إيبيد",
+      "note": null,
+      "sourceFrom": 11,
+      "sourceTo": 23,
+      "sourceHash": "e3a39dd03a1ba96ed75a6f408486c3a7310786eb9ae01918d96c359a29186c8d",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

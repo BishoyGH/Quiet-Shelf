@@ -1,22 +1,16 @@
 ---
 // Development only: the production build has no paths for this page.
-import { DB, LOCAL } from '../../../../../tools/db/paths';
-import { closeDb, openDb } from '../../../../db/client';
+import { DATA, withDb } from '../../../../../tools/store/files';
 import { chapters } from '../../../../db/schema';
 import { compare } from '../../../../data/compare';
 
 export async function getStaticPaths() {
   if (!import.meta.env.DEV) return [];
-  const db = openDb(LOCAL);
-  try {
-    return (await db.select().from(chapters).all()).map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
-  } finally {
-    closeDb(db);
-  }
+  const all = await withDb(DATA, (db) => db.select().from(chapters).all());
+  return all.map((c) => ({ params: { slug: c.work, n: String(c.number) } }));
 }
 const { slug, n } = Astro.params;
-const db = openDb(DB);
-const data = await (async () => { try { return await compare(db, slug!, Number(n)); } finally { closeDb(db); } })();
+const data = await withDb(DATA, (db) => compare(db, slug!, Number(n)));
 const lang = (role: string) => data?.sides.find((x) => x.role === role);
 const show = (side: 'original' | 'relay', nums: number[]) =>
   nums.map((i) => lang(side)?.paragraphs[i - 1] ?? '');

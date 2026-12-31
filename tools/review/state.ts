@@ -4,8 +4,8 @@ import type { AnySQLiteColumn } from 'drizzle-orm/sqlite-core';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { CHECKS } from '../checks';
-import { hashText, normalise } from '../db/hash';
 import { alignedSource } from '../source/align';
+import { contentHash } from '../store/hash';
 
 export const STATES = ['draft', 'checked', 'reviewed', 'approved'] as const;
 export type State = (typeof STATES)[number];
@@ -26,12 +26,7 @@ export type Records = {
   alignmentEdits: (typeof s.alignmentEdits.$inferSelect)[]; // of that alignment
 };
 
-// What a review approves: everything of the chapter that a reader sees.
-export const contentHash = (c: { title: string; note: string | null; body: string }) =>
-  hashText(JSON.stringify([c.title, c.note ?? '', normalise(c.body)]));
-
-// The records of every chapter of one work, or of all works, read in one batch: a query per chapter is too slow
-// over a network.
+// The records of every chapter of one work, or of all works, read in one batch.
 export async function loadRecords(db: Db, only?: string): Promise<Map<string, Map<number, Records>>> {
   const own = (column: AnySQLiteColumn) => (only === undefined ? undefined : eq(column, only));
   const [chapters, sources, alignments, alignmentEdits, checks, reviews, works, audits, findings, edits, approvals] =
@@ -137,11 +132,14 @@ export const blocking = (r: Records) => {
 };
 
 // The checks that failed, or were not run, on the current text with the current rules.
-export const checkProblems = ({ chapter, checks }: Records): string[] =>
-  CHECKS.flatMap((c) => {
+export const checkProblems = ({ chapter, checks }: Records): string[] => {
+  // Whoever changed the text is not known, and its records are about the text before.
+  if (chapter.editedSince !== null) return [`edited by hand (run \`qs save ${chapter.work}\`)`];
+  return CHECKS.flatMap((c) => {
     const row = checks.find((r) => r.name === c.name && r.version === c.version && r.chapterHash === chapter.bodyHash);
     return !row ? [`${c.name} (not run on this text)`] : row.result === 'fail' ? [`${c.name} (failed)`] : [];
   });
+};
 
 export function stateOf(r: Records): State {
   if (checkProblems(r).length) return 'draft';

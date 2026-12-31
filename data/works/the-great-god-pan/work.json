@@ -1,0 +1,132 @@
+{
+  "slug": "the-great-god-pan",
+  "kind": "novel",
+  "title": "الإله العظيم بان",
+  "original": "The Great God Pan",
+  "byline": "آرثر ماكن",
+  "bylineOriginal": "Arthur Machen",
+  "year": "1894",
+  "blurb": "طبيب يجري عملية على دماغ فتاة ليريها الإله بان، فتنتهي التجربة بكارثة. وبعد سنوات تظهر في لندن امرأة فاتنة غامضة، ويموت في أثرها رجال من أرفع المجتمع بأيديهم، فيبدأ صديقان في تتبّع خيوط سرّ قديم.",
+  "color": "#2a3a2c",
+  "addedAt": "2026-12-17T01:41:43.000Z",
+  "position": 107,
+  "batch": "B22",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "آرثر ماكن",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "5bdd43d876a73d08",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/389",
+      "edition": null,
+      "rights": null,
+      "textHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "التجربة",
+      "note": "warning: hints of sexual violence, and suicide",
+      "sourceFrom": 6,
+      "sourceTo": 44,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "مذكرات السيد كلارك",
+      "note": null,
+      "sourceFrom": 46,
+      "sourceTo": 62,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "مدينة البعث",
+      "note": null,
+      "sourceFrom": 64,
+      "sourceTo": 101,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الاكتشاف في شارع بول",
+      "note": null,
+      "sourceFrom": 103,
+      "sourceTo": 136,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "رسالة النصح",
+      "note": null,
+      "sourceFrom": 138,
+      "sourceTo": 207,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "المنتحرون",
+      "note": null,
+      "sourceFrom": 209,
+      "sourceTo": 262,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "اللقاء في سوهو",
+      "note": null,
+      "sourceFrom": 264,
+      "sourceTo": 311,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الشذرات",
+      "note": null,
+      "sourceFrom": 313,
+      "sourceTo": 332,
+      "sourceHash": "69c19c1ce88311b1b888382c6df84fe37f36e0f5dd5bb20bd0b14a43ddc19535",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

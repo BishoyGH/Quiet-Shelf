@@ -3,7 +3,7 @@ import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import { write } from '../../src/db/client';
 import { glossary as table } from '../../src/db/schema';
-import { assertArabic, assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
+import { assertArabic, assertReadable, clearChecks, dataOption, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -11,11 +11,11 @@ export async function glossary(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, english: text, arabic: text, 'original-form': text, notes: text, work: text },
+    options: { ...dataOption, english: text, arabic: text, 'original-form': text, notes: text, work: text },
   });
   const [action, term] = positionals;
 
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     if (action === 'find') {
       if (!term) throw new Error('Use: qs glossary find <text> [--work <slug>]');
       const needle = term.toLowerCase();

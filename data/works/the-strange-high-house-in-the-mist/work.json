@@ -1,0 +1,55 @@
+{
+  "slug": "the-strange-high-house-in-the-mist",
+  "kind": "story",
+  "title": "البيت العالي الغريب في الضباب",
+  "original": "The Strange High House in the Mist",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1931",
+  "blurb": "فيلسوف صيفي يتسلق الجرف الذي يعلو كينغزبورت ليزور البيت الغامض المعلّق في السماء، فلا يعود منه كما صعد.",
+  "color": "#5a6a7a",
+  "addedAt": "2026-12-17T06:43:11.000Z",
+  "position": 127,
+  "batch": "B05",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "504ce21ca2222ad6",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Strange_High_House_in_the_Mist",
+      "edition": null,
+      "rights": null,
+      "textHash": "b92f4aca41d501bddf72ce3ff383239e944b1e6b24d3aa898a4bf58fa3f032d4"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "البيت العالي الغريب في الضباب",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 30,
+      "sourceHash": "b92f4aca41d501bddf72ce3ff383239e944b1e6b24d3aa898a4bf58fa3f032d4",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,14 +1,9 @@
 // Which works are published: those with chapters, all of them approved ("Decisions" in TASKS.md).
-// Run as a script, it prints those of the dump in this folder (for scripts/check-published.ts).
-import { mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+// Run as a script, it prints those in this folder (for scripts/check-published.ts).
 import { eq } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { withDb } from '../commands/shared';
-import { build, readDump } from '../db/dump';
-import { DUMP } from '../db/paths';
+import { DATA, withDb } from '../store/files';
 import { loadRecords, type Records, type State, stateOf } from './state';
 
 export const allApproved = (states: State[]) => states.length > 0 && states.every((state) => state === 'approved');
@@ -80,16 +75,4 @@ export async function lostWorks(before: string[], db: Db): Promise<string[]> {
   return before.filter((work) => !current.has(work) && !cleared.has(work) && !reopened(work)).sort();
 }
 
-// Reads the dump, not the database of the project, which another program may be using.
-export async function withDump<T>(run: (db: Db) => T | Promise<T>): Promise<T> {
-  const dir = mkdtempSync(join(tmpdir(), 'qs-published-'));
-  try {
-    const path = join(dir, 'dump.sqlite');
-    await build(path, readDump(DUMP));
-    return await withDb(path, run);
-  } finally {
-    rmSync(dir, { recursive: true, force: true });
-  }
-}
-
-if (import.meta.main) console.log(JSON.stringify([...(await withDump(publishedWorks))]));
+if (import.meta.main) console.log(JSON.stringify([...(await withDb(DATA, publishedWorks))]));

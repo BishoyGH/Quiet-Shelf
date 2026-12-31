@@ -1,0 +1,110 @@
+{
+  "slug": "a-christmas-carol",
+  "kind": "novel",
+  "title": "ترنيمة عيد الميلاد",
+  "original": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "byline": "تشارلز ديكنز",
+  "bylineOriginal": "Charles Dickens",
+  "year": "1843",
+  "blurb": "في عشية الميلاد يزور شبحُ شريكه الميت العجوزَ البخيل إبنيزر سكروج ويُنذره بثلاثة أرواح: ماضٍ يوجعه، وحاضرٍ يُريه ما فاته، ومستقبلٍ يُريه قبره.",
+  "color": "#5a3a3a",
+  "addedAt": "2026-12-16T20:51:49.000Z",
+  "position": 40,
+  "batch": "B22",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "تشارلز ديكنز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "قوطي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "12cd1ef6fc860b58",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "edition": null,
+      "rights": null,
+      "textHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "كلمة المؤلف",
+      "note": null,
+      "sourceFrom": 5,
+      "sourceTo": 7,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الأول: شبح مارلي",
+      "note": null,
+      "sourceFrom": 10,
+      "sourceTo": 182,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثاني: أول الأرواح الثلاثة",
+      "note": null,
+      "sourceFrom": 184,
+      "sourceTo": 334,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الثالث: ثاني الأرواح الثلاثة",
+      "note": null,
+      "sourceFrom": 336,
+      "sourceTo": 483,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الرابع: آخر الأرواح",
+      "note": null,
+      "sourceFrom": 485,
+      "sourceTo": 650,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الخامس: الخاتمة",
+      "note": null,
+      "sourceFrom": 652,
+      "sourceTo": 722,
+      "sourceHash": "deb58313be9dfd2dcf2603229e85b9e7569830d31aedfd7b978d0b6567594054",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

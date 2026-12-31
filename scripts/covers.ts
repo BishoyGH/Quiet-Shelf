@@ -1,5 +1,5 @@
 // Draws the covers of the works: bun run covers [slug ...] [--force]
-// Writes public/images/covers/<slug>.webp (tall) and <slug>-wide.webp for every work in data/dump/ that has none
+// Writes public/images/covers/<slug>.webp (tall) and <slug>-wide.webp for every work in data/works/ that has none
 // yet. With slugs or --force it draws again. The files are committed; after a change to src/covers/ or
 // src/data/scenes.ts, run it with --force and look at the result.
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -14,9 +14,9 @@ import { type Book, isRussian } from '../src/data/site';
 
 const OUT = 'public';
 
-export function dumpedWorks(): CoverPlan[] {
-  return readdirSync('data/dump/works').map((slug) => {
-    const row = JSON.parse(readFileSync(`data/dump/works/${slug}/work.json`, 'utf8'));
+export function allWorks(): CoverPlan[] {
+  return readdirSync('data/works').map((slug) => {
+    const row = JSON.parse(readFileSync(`data/works/${slug}/work.json`, 'utf8'));
     const genres = row.genres.map((g: { genre: string }) => g.genre);
     const book = { ...row, author: row.byline, authors: row.authors.map((a: { author: string }) => a.author), genres };
     return planOf({ slug, genres, russian: isRussian(book as Book) });
@@ -48,10 +48,10 @@ if (import.meta.main) {
   const args = process.argv.slice(2);
   const force = args.includes('--force');
   const slugs = args.filter((a) => !a.startsWith('--'));
-  const all = dumpedWorks();
+  const all = allWorks();
   const unknown = slugs.filter((s) => !all.some((w) => w.slug === s));
   if (unknown.length) {
-    console.error(`Not in data/dump/works/: ${unknown.join(', ')} (run "bun run qs snapshot" after adding a work).`);
+    console.error(`Not in data/works/: ${unknown.join(', ')}.`);
     process.exit(1);
   }
   mkdirSync(`${OUT}/images/covers`, { recursive: true });

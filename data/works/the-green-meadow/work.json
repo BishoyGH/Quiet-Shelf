@@ -1,0 +1,59 @@
+{
+  "slug": "the-green-meadow",
+  "kind": "story",
+  "title": "المرج الأخضر",
+  "original": "The Green Meadow",
+  "byline": "هـ. ف. لافكرافت ووينيفريد ف. جاكسون",
+  "bylineOriginal": "H. P. Lovecraft and Winifred V. Jackson",
+  "year": "1927",
+  "blurb": "دفتر إغريقي غريب يُعثر عليه في كتلة نيزكية، يروي فيه كاتبه أنه يطفو على قطعة من اليابسة نحو مرجٍ أخضر يعلو منه غناء مألوف مخيف.",
+  "color": "#2f4a35",
+  "addedAt": "2026-12-17T06:47:40.000Z",
+  "position": 91,
+  "batch": "B08",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    },
+    {
+      "author": "وينيفريد ف. جاكسون",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "c0cb1ac35ae376f0",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Green_Meadow",
+      "edition": null,
+      "rights": null,
+      "textHash": "d21d1f9a1979808992dd2a95200a84e0d66bc1f7a52438dff55e90efe97a510c"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المرج الأخضر",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 25,
+      "sourceHash": "d21d1f9a1979808992dd2a95200a84e0d66bc1f7a52438dff55e90efe97a510c",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "in-an-hotel",
+  "kind": "story",
+  "title": "في الفندق",
+  "original": "In an Hotel",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "زوجة عقيد تثور على جار بذيء اللسان وتطالب بطرده، حتى تعلم أنه شاب وسيم أعزب.",
+  "color": "#4f4a2a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 173,
+  "batch": "B10",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-83c0-7043-a4ae-47ccd4c35844",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%92_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%B0%D1%85_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 3, pp. 229—231",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "c32da4423344a1df86f4d4046ad8b42df2bbb8f52e1b1b928cb59420f99d7c29"
+    },
+    {
+      "id": "b71d1e7ee2424452",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في الفندق",
+      "note": null,
+      "sourceFrom": 6,
+      "sourceTo": 27,
+      "sourceHash": "c32da4423344a1df86f4d4046ad8b42df2bbb8f52e1b1b928cb59420f99d7c29",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

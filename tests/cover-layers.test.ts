@@ -1,14 +1,14 @@
 // The moving covers: few layers, and the motions that the scenes are about are kept.
 import { expect, test } from 'bun:test';
 import { createCanvas } from '@napi-rs/canvas';
-import { dumpedWorks } from '../scripts/covers';
+import { allWorks } from '../scripts/covers';
 import { draw } from '../src/covers/draw';
 import { readPlan, writePlan } from '../src/covers/plan';
 import { type Canvas2D, join, type Layer, layered } from '../src/covers/stack';
 import { KINDS } from '../src/data/scenes';
 
 // Every work, and the scenes that no work has yet
-const works = dumpedWorks();
+const works = allWorks();
 for (const kind of KINDS)
   if (!works.some((w) => w.kind === kind)) works.push({ slug: kind, kind, colours: 'ice', russian: false });
 const canvases = (layers: Layer[]) => layers.flatMap((l) => [l.c, l.light]).filter(Boolean).length;

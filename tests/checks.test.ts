@@ -1,6 +1,5 @@
 import { afterAll, expect, test } from 'bun:test';
 import { join } from 'node:path';
-import { closeDb, openDb } from '../src/db/client';
 import { checks } from '../src/db/schema';
 import { bible } from '../tools/checks/bible';
 import { completeness } from '../tools/checks/completeness';
@@ -12,6 +11,7 @@ import { metadata } from '../tools/checks/metadata';
 import type { Check, Context } from '../tools/checks/types';
 import { check } from '../tools/commands/check';
 import { AUTO_REASON } from '../tools/source/align';
+import { closeData, openData } from './helpers/data';
 import { addCats, sandbox } from './helpers/qs';
 
 const hash = 'a'.repeat(64);
@@ -316,7 +316,7 @@ afterAll(box.remove);
 test('qs check runs every check, stores results by text hash, and fails on a failure', async () => {
   box.qs(addCats);
   box.qs(['chapter', 'put', 'the-cats-of-ulthar', '1', '--title', 'قطط'], 'ذهب الرجل إلى البيت.\n');
-  const args = ['the-cats-of-ulthar', '--db', join(box.dir, 'test.sqlite'), '--dir', join(box.dir, 'none')];
+  const args = ['the-cats-of-ulthar', '--data', join(box.dir, 'data'), '--dir', join(box.dir, 'none')];
   const out = await check([...args, '--no-links']);
   expect(out).toContain('1 chapters, 7 checks');
   box.qs(['chapter', 'put', 'the-cats-of-ulthar', '1', '--title', 'قطط'], 'أنا مش عايز كده.\n');
@@ -326,9 +326,9 @@ test('qs check runs every check, stores results by text hash, and fails on a fai
 });
 
 test('results are stored once per chapter and check, under the current hash', async () => {
-  const db = openDb(join(box.dir, 'test.sqlite'));
+  const db = await openData(join(box.dir, 'data'));
   const rows = await db.select().from(checks).all();
-  closeDb(db);
+  await closeData(db);
   expect(rows.length).toBe(7);
   const dialectRow = rows.find((r) => r.name === 'dialect');
   expect(dialectRow?.result).toBe('fail');

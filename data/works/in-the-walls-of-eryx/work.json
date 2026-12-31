@@ -1,0 +1,88 @@
+{
+  "slug": "in-the-walls-of-eryx",
+  "kind": "story",
+  "title": "في جدران إيريكس",
+  "original": "In the Walls of Eryx",
+  "byline": "كينيث ستيرلنغ وهـ. ف. لافكرافت",
+  "bylineOriginal": "Kenneth Sterling and H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "منقّب عن البلّور على الزهرة يصطدم بجدار لا يُرى في سهل موحل، ويكتشف أنه داخل متاهة نُصبت لأمثاله.",
+  "color": "#3a3a1f",
+  "addedAt": "2026-12-17T11:51:10.000Z",
+  "position": 153,
+  "batch": "B07",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "كينيث ستيرلنغ",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "de640b5e34e269ca",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/In_the_Walls_of_Eryx",
+      "edition": null,
+      "rights": null,
+      "textHash": "b39d6d4a0cd51182acdca02d0837a391eb17286005b9365744bece81c0dd0e72"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في جدران إيريكس",
+      "note": "warning: the narrator is a coloniser who speaks of the native people with contempt",
+      "sourceFrom": 6,
+      "sourceTo": 122,
+      "sourceHash": "b39d6d4a0cd51182acdca02d0837a391eb17286005b9365744bece81c0dd0e72",
+      "marks": [
+        {
+          "after": 56,
+          "text": "**لاحقًا، العصر: اليوم 13 من الشهر السادس**"
+        },
+        {
+          "after": 71,
+          "text": "**الليل: اليوم 13 من الشهر السادس**"
+        },
+        {
+          "after": 88,
+          "text": "**الليل: اليوم 14 من الشهر السادس**"
+        },
+        {
+          "after": 92,
+          "text": "**أواخر العصر: اليوم 15 من الشهر السادس**"
+        },
+        {
+          "after": 98,
+          "text": "**قُبيل الليل: اليوم 15 من الشهر السادس**"
+        },
+        {
+          "after": 111,
+          "text": "**تقرير ويزلي ب. ميلر، مشرف المجموعة «أ»، شركة بلّور الزهرة**"
+        },
+        {
+          "after": 112,
+          "text": "**(تيرا نوفا على الزهرة، اليوم 16 من الشهر السادس)**"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

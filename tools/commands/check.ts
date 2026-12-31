@@ -5,7 +5,7 @@ import { type Write, write } from '../../src/db/client';
 import { sources, works } from '../../src/db/schema';
 import { CHECKS } from '../checks';
 import { type ChapterResult, contextsFor, fetchLinker, type Linker, linkStatuses, runOne, store } from '../checks/run';
-import { dbOption, requireWork, withDb } from './shared';
+import { dataOption, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
 export async function check(argv: string[], linker: Linker = fetchLinker): Promise<string> {
@@ -13,7 +13,7 @@ export async function check(argv: string[], linker: Linker = fetchLinker): Promi
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       all: { type: 'boolean' },
       only: { type: 'string' },
       'no-links': { type: 'boolean' },
@@ -27,13 +27,13 @@ export async function check(argv: string[], linker: Linker = fetchLinker): Promi
   const checks = values.only ? CHECKS.filter((c) => c.name === values.only) : CHECKS;
   if (!checks.length) throw new Error(`No check "${values.only}". Checks: ${CHECKS.map((c) => c.name).join(', ')}.`);
 
-  const slugs = await withDb(values.db, async (db) => {
+  const slugs = await withDb(values.data, async (db) => {
     if (!values.all) return [(await requireWork(db, slug)).slug];
     return (await db.select({ slug: works.slug }).from(works).orderBy(asc(works.position), asc(works.slug)).all()).map(
       (w) => w.slug,
     );
   });
-  const urls = await withDb(values.db, async (db) =>
+  const urls = await withDb(values.data, async (db) =>
     (await db.select({ url: sources.url }).from(sources).all()).map((r) => r.url),
   );
   const links = await linkStatuses(slugs.length ? urls : [], values['no-links'] ? null : linker);
@@ -41,7 +41,7 @@ export async function check(argv: string[], linker: Linker = fetchLinker): Promi
   const lines: string[] = [];
   const tally = { pass: 0, warn: 0, fail: 0 };
   let chapterCount = 0;
-  await withDb(values.db, async (db) => {
+  await withDb(values.data, async (db) => {
     for (const s of slugs) {
       const results: Write[] = [];
       for (const ctx of await contextsFor(db, s, { sourcesDir: values.dir ?? SOURCES, links })) {

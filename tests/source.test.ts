@@ -122,9 +122,9 @@ test('fetch stores the text and hash, reports a changed source, and align saves'
     ['chapter', 'put', 'the-cats-of-ulthar', '1', '--title', 'قطط'],
     'فقرة أولى طويلة نوعا ما هنا.\n\nفقرة ثانية.\n',
   );
-  const dbPath = join(box.dir, 'test.sqlite');
+  const dbPath = join(box.dir, 'data');
   const dir = join(box.dir, 'sources');
-  const opts = ['--db', dbPath, '--dir', dir];
+  const opts = ['--data', dbPath, '--dir', dir];
   const get = (body: string) => async () => ({ body, type: 'text/plain' });
   const v1 = 'A fairly long first paragraph here.\n\nSecond one.\n';
   const msg = await source(['fetch', 'the-cats-of-ulthar', ...opts], get(v1));

@@ -1,17 +1,14 @@
-// Runs `qs` as a real process against a temporary database.
-import { mkdtempSync, rmSync } from 'node:fs';
+// Runs `qs` as a real process against a temporary data folder.
+import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { closeDb, migrateDb, openDb } from '../../src/db/client';
 
 export function sandbox() {
   const dir = mkdtempSync(join(tmpdir(), 'qs-cli-'));
-  const dbPath = join(dir, 'test.sqlite');
-  const db = openDb(dbPath);
-  migrateDb(db);
-  closeDb(db);
+  const data = join(dir, 'data');
+  mkdirSync(data);
   const qs = (args: string[], stdin?: string | Uint8Array, session = 'test-session') => {
-    const run = Bun.spawnSync([process.execPath, 'tools/qs.ts', ...args, '--db', dbPath], {
+    const run = Bun.spawnSync([process.execPath, 'tools/qs.ts', ...args, '--data', data], {
       stdin: typeof stdin === 'string' ? Buffer.from(stdin) : (stdin ?? 'ignore'),
       env: { ...process.env, CLAUDE_CODE_SESSION_ID: session },
     });

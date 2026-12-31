@@ -1,0 +1,88 @@
+{
+  "slug": "the-temple",
+  "kind": "story",
+  "title": "المعبد",
+  "original": "The Temple",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "ضابط غواصة ألماني متغطرس يوثّق في مخطوطة داخل زجاجة انجراف غواصته إلى قاع الأطلسي بعد إغراق سفينة شحن، ودلافين تلاحقه، وتمثالًا من العاج، ومعبدًا غارقًا يضيء في الظلام.",
+  "color": "#1f3b4a",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "position": 18,
+  "batch": "B02",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "2f35b1dd5bbf9549",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79842",
+      "edition": null,
+      "rights": null,
+      "textHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المعبد",
+      "note": "the narrator is a fanatical German officer, and his insults are part of his character",
+      "sourceFrom": 5,
+      "sourceTo": 49,
+      "sourceHash": "1edd386b49c67b49e876779e222188f2a273acd97703fecf9412d26112686df5",
+      "marks": [
+        {
+          "after": 10,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 13,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 19,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 24,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 30,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 42,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 46,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

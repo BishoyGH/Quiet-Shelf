@@ -1,0 +1,55 @@
+{
+  "slug": "the-book",
+  "kind": "story",
+  "title": "الكتاب",
+  "original": "The Book",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1938",
+  "blurb": "مخطوطة ممزقة عن كتاب قديم عُثر عليه في دكان عتيق وما كشفه لقارئه. نص غير مكتمل.",
+  "color": "#2f3a3a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "position": 142,
+  "batch": "B06",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "fdc3be43e49f400a",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Book_(Lovecraft)",
+      "edition": null,
+      "rights": null,
+      "textHash": "68f76f234300c456297e284e2a31a1a07b0c0ea4a64bbc8dc014ae3a50262d46"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكتاب",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 14,
+      "sourceHash": "68f76f234300c456297e284e2a31a1a07b0c0ea4a64bbc8dc014ae3a50262d46",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "dagon",
+  "kind": "story",
+  "title": "داغون",
+  "original": "Dagon",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "ناجٍ من سفينة أسرها العدو يتيه في بحر ساكن، ويستيقظ على أرض سوداء خرجت من القاع، وعلى شيء ضخم يتحرك في الظلام.",
+  "color": "#2f3d3a",
+  "addedAt": "2026-12-09T11:40:09.000Z",
+  "position": 46,
+  "batch": "B01",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "7526f33da64a2f2e",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_2/Issue_3/Dagon",
+      "edition": "Weird Tales, vol. 2, no. 3 (October 1923)",
+      "rights": "Public domain: published in the United States before 1931; Lovecraft died in 1937.",
+      "textHash": "550f0966db800165188f704208188e6693b2ab85b9a83caa9706a2361a66db7a"
+    }
+  ]
+}

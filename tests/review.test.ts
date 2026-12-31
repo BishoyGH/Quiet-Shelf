@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { eq } from 'drizzle-orm';
-import { closeDb, type Db, migrateDb, openDb, write } from '../src/db/client';
+import { type Db, write } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
 import { completeness } from '../tools/checks/completeness';
@@ -13,9 +13,10 @@ import { chapter } from '../tools/commands/chapter';
 import { auditStage, parseParagraphs, pickSample, review, verify } from '../tools/commands/review';
 import { alignCommand, source } from '../tools/commands/source';
 import { work } from '../tools/commands/work';
-import { hashText } from '../tools/db/hash';
 import { lostWorks, publishedWorks } from '../tools/review/published';
 import { recordsFor, stateOf } from '../tools/review/state';
+import { hashText } from '../tools/store/hash';
+import { closeData, openData } from './helpers/data';
 
 const WORK = 'cats';
 const body = `${Array.from({ length: 60 }, (_, i) => `فقرة رقم ${i + 1}`).join('\n\n')}\n`;
@@ -25,11 +26,11 @@ let dir: string;
 let path: string;
 
 async function withDb<T>(run: (db: Db) => T | Promise<T>): Promise<T> {
-  const db = openDb(path);
+  const db = await openData(path);
   try {
     return await run(db);
   } finally {
-    closeDb(db);
+    await closeData(db);
   }
 }
 const state = () => withDb(async (db) => stateOf(await recordsFor(db, WORK, 1)));
@@ -50,7 +51,7 @@ async function runChecks(result: 'pass' | 'warn' | 'fail' = 'pass') {
 type Command = (argv: string[]) => Promise<string>;
 const as = (session: string, command: Command, action: string, ...options: string[]) => {
   process.env.CLAUDE_CODE_SESSION_ID = session;
-  return command([action, WORK, '1', ...options, '--db', path]);
+  return command([action, WORK, '1', ...options, '--data', path]);
 };
 const start = (session: string, command: Command) => as(session, command, 'start', '--model', 'test', '--dir', dir);
 const put = async (session: string, text: string, ...options: string[]) => {
@@ -72,11 +73,10 @@ async function passVerify(session: string) {
 
 beforeEach(async () => {
   dir = mkdtempSync(join(tmpdir(), 'qs-review-'));
-  path = join(dir, 'test.sqlite');
+  path = join(dir, 'data');
   mkdirSync(join(dir, WORK));
   writeFileSync(join(dir, WORK, 'original.txt'), 'source');
   await withDb(async (db) => {
-    migrateDb(db);
     await db
       .insert(s.works)
       .values({
@@ -306,7 +306,7 @@ test('closing a finding takes a new explanation', async () => {
 });
 
 test('a changed source text cancels the check results; an unchanged one keeps them', async () => {
-  const record = (...options: string[]) => source(['record', WORK, '--dir', dir, '--db', path, ...options]);
+  const record = (...options: string[]) => source(['record', WORK, '--dir', dir, '--data', path, ...options]);
   await record();
   expect(await state()).toBe('checked');
   writeFileSync(join(dir, WORK, 'original.txt'), 'a longer source');
@@ -317,7 +317,7 @@ test('a changed source text cancels the check results; an unchanged one keeps th
 
 test('a source saved by hand can be recorded and reviewed', async () => {
   await withDb((db) => db.update(s.sources).set({ textHash: null }).run());
-  await source(['record', WORK, '--dir', dir, '--db', path]);
+  await source(['record', WORK, '--dir', dir, '--data', path]);
   await runChecks();
   expect(await passReview('A')).toContain('now: reviewed');
 });
@@ -325,17 +325,17 @@ test('a source saved by hand can be recorded and reviewed', async () => {
 test('a source saved by hand with a byte order mark can be reviewed', async () => {
   await withDb((db) => db.update(s.sources).set({ textHash: null }).run());
   writeFileSync(join(dir, WORK, 'original.txt'), '\uFEFFsource\r\n');
-  await source(['record', WORK, '--dir', dir, '--db', path]);
-  expect(await source(['status', WORK, '--dir', dir, '--db', path])).toContain('ok');
+  await source(['record', WORK, '--dir', dir, '--data', path]);
+  expect(await source(['status', WORK, '--dir', dir, '--data', path])).toContain('ok');
   expect(await start('A', review)).toContain('started');
 });
 
 test('a gap takes a reason, which survives a new alignment while its paragraph is the same', async () => {
   const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
   writeFileSync(join(dir, WORK, 'original.txt'), [...paragraphs, 'Note. '.repeat(100)].join('\n\n'));
-  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  await source(['record', WORK, '--accept', '--dir', dir, '--data', path]);
   process.env.CLAUDE_CODE_SESSION_ID = 'A';
-  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--data', path, ...options]);
   const check = () =>
     withDb(async (db) => completeness.run((await contextsFor(db, WORK, { sourcesDir: dir, links: new Map() }))[0]));
   const explain = () => align('--source', '61', '--reason', 'A note by the transcriber.');
@@ -359,7 +359,7 @@ test('a gap takes a reason, which survives a new alignment while its paragraph i
 
   // A changed source may have another paragraph 61.
   writeFileSync(join(dir, WORK, 'original.txt'), [...paragraphs, 'Text. '.repeat(100)].join('\n\n'));
-  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  await source(['record', WORK, '--accept', '--dir', dir, '--data', path]);
   expect(await align('--save')).toContain('not kept');
   expect((await check())[0].message).toContain('Source paragraph 61');
 });
@@ -368,8 +368,8 @@ test('a short chapter with an extra source paragraph passes once the reason is r
   const lines = (word: string) => Array.from({ length: 10 }, (_, i) => `${word} ${i + 1}`);
   await put('X', lines('فقرة رقم').join('\n\n'));
   writeFileSync(join(dir, WORK, 'original.txt'), [...lines('Paragraph'), 'Note. '.repeat(100)].join('\n\n'));
-  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
-  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+  await source(['record', WORK, '--accept', '--dir', dir, '--data', path]);
+  const align = (...options: string[]) => alignCommand([WORK, '1', '--dir', dir, '--data', path, ...options]);
   const check = async () => {
     await runChecks();
     await withDb(async (db) => {
@@ -390,10 +390,10 @@ test('a short chapter with an extra source paragraph passes once the reason is r
 // Aligns the chapter with a source that has one paragraph more, and gives the function that settles its gap.
 async function gapped(text = [...Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`), 'LOST. '.repeat(100)]) {
   writeFileSync(join(dir, WORK, 'original.txt'), text.join('\n\n'));
-  await source(['record', WORK, '--accept', '--dir', dir, '--db', path]);
+  await source(['record', WORK, '--accept', '--dir', dir, '--data', path]);
   const align = async (session: string, ...options: string[]) => {
     process.env.CLAUDE_CODE_SESSION_ID = session;
-    const out = await alignCommand([WORK, '1', '--dir', dir, '--db', path, ...options]);
+    const out = await alignCommand([WORK, '1', '--dir', dir, '--data', path, ...options]);
     await runChecks();
     return out;
   };
@@ -476,7 +476,7 @@ test('decisions are shown with the text of the source they belong to, and withou
   );
   const paragraphs = Array.from({ length: 60 }, (_, i) => `Paragraph ${i + 1}`);
   writeFileSync(join(dir, WORK, 'relay.txt'), [...paragraphs, 'RELAY. '.repeat(100)].join('\n\n'));
-  const options = ['--role', 'relay', '--dir', dir, '--db', path];
+  const options = ['--role', 'relay', '--dir', dir, '--data', path];
   await source(['record', WORK, ...options]);
   process.env.CLAUDE_CODE_SESSION_ID = 'X';
   await alignCommand([WORK, '1', '--save', ...options]);
@@ -544,7 +544,7 @@ test('a change to one alignment cancels the length results of the whole work', a
         .values({ work: WORK, chapter: 2, chapterHash: hashText(body), name, version: 1, result: 'pass' })
         .run();
   });
-  await alignCommand([WORK, '1', '--dir', dir, '--db', path, '--source', '61', '--reason', 'A note.']);
+  await alignCommand([WORK, '1', '--dir', dir, '--data', path, '--source', '61', '--reason', 'A note.']);
   expect((await withDb((db) => db.select().from(s.checks).all())).map((c) => [c.chapter, c.name])).toEqual([
     [2, 'dialect'],
   ]);
@@ -931,7 +931,7 @@ test('a work cannot leave or join a batch after a failed audit there', async () 
   await copyWork('same-batch', 'B01');
   await copyWork('other-batch', 'B02');
   await failAudit('C');
-  const move = (slug: string, batch: string) => work(['set', slug, '--batch', batch, '--db', path]);
+  const move = (slug: string, batch: string) => work(['set', slug, '--batch', batch, '--data', path]);
   await expect(move('same-batch', 'B02')).rejects.toThrow('B01');
   await expect(move('other-batch', 'B01')).rejects.toThrow('B01');
   await move('other-batch', 'B03');
@@ -962,7 +962,7 @@ test("the owner's approval counts for exactly this text, and only while the chec
   const byOwner = () => as('owner', approve as Command, WORK, '--reason', 'The owner read it.');
   const approveWork = () => {
     process.env.CLAUDE_CODE_SESSION_ID = 'owner';
-    return approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+    return approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--data', path]);
   };
   await expect(byOwner()).rejects.toThrow('Use: qs approve');
   await withDb((db) => db.delete(s.checks).run());
@@ -981,7 +981,7 @@ test("the owner's approval counts for exactly this text, and only while the chec
 test("a failed audit takes back the owner's approval", async () => {
   await runChecks();
   process.env.CLAUDE_CODE_SESSION_ID = 'owner';
-  await approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+  await approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--data', path]);
   await start('auditor', auditStage);
   await as('auditor', auditStage, 'finding', '--category', 'meaning', '--severity', 'major', '--paragraph', '1');
   await as('auditor', auditStage, 'sample', '--paragraphs', 'all');
@@ -990,7 +990,7 @@ test("a failed audit takes back the owner's approval", async () => {
   expect(await withDb((db) => lostWorks([WORK], db))).toEqual([]);
   // The finding is settled and the owner approves again; then an edit by mistake: the audit is no longer the reason.
   await withDb((db) => db.update(s.findings).set({ status: 'fixed' }).run());
-  await approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--db', path]);
+  await approve([WORK, '--title', 'قطط', '--reason', 'The owner read it.', '--data', path]);
   await put('drafter', edited);
   expect(await withDb((db) => lostWorks([WORK], db))).toEqual([WORK]);
 });
@@ -998,7 +998,7 @@ test("a failed audit takes back the owner's approval", async () => {
 test("a wrong title stops the owner's approval, and a later change to the alignment cancels it", async () => {
   await runChecks();
   process.env.CLAUDE_CODE_SESSION_ID = 'owner';
-  const run = (title: string) => approve([WORK, '--title', title, '--reason', 'The owner read it.', '--db', path]);
+  const run = (title: string) => approve([WORK, '--title', title, '--reason', 'The owner read it.', '--data', path]);
   await expect(run('كلاب')).rejects.toThrow('«قطط»');
   await run('قطط');
   expect(await state()).toBe('approved');

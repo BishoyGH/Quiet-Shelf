@@ -1,11 +1,14 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { and, eq } from 'drizzle-orm';
-import { closeDb, type Db, openDb } from '../../src/db/client';
+import type { Db } from '../../src/db/client';
 import { chapterOutlines, checks, works } from '../../src/db/schema';
-import { normalise } from '../db/hash';
-import { DB } from '../db/paths';
+import { DATA } from '../store/files';
+import { normalise } from '../store/hash';
 
-export const dbOption = { db: { type: 'string', default: DB } } as const;
+export { withDb } from '../store/files';
+
+// The folder of the catalogue.
+export const dataOption = { data: { type: 'string', default: DATA } } as const;
 
 // Claude Code gives every process it runs the ID of its session (P5.1 in TASKS.md).
 export const currentSession = () => process.env.CLAUDE_CODE_SESSION_ID?.trim() || undefined;
@@ -16,16 +19,6 @@ export function requireSession(given: string | undefined): string {
   const session = own ?? given?.trim();
   if (!session) throw new Error('CLAUDE_CODE_SESSION_ID is not set. Pass --session <id>.');
   return session;
-}
-
-export async function withDb<T>(path: string, run: (db: Db) => T | Promise<T>): Promise<T> {
-  if (path !== DB && !existsSync(path)) throw new Error(`No database at ${path}.`);
-  const db = openDb(path);
-  try {
-    return await run(db);
-  } finally {
-    closeDb(db);
-  }
 }
 
 export async function requireWork(db: Db, slug: string | undefined) {

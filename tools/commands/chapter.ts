@@ -1,14 +1,14 @@
 // qs chapter get|show|outline|put
 import { parseArgs } from 'node:util';
-import { and, eq, sql } from 'drizzle-orm';
-import { type Db, guard, type Write, write } from '../../src/db/client';
-import { chapterEdits, chapterOutlines, chapters, works } from '../../src/db/schema';
-import { hashText } from '../db/hash';
+import { and, eq } from 'drizzle-orm';
+import { type Db, type Write, write } from '../../src/db/client';
+import { chapterEdits, chapterOutlines, chapters } from '../../src/db/schema';
 import { toParagraphs } from '../source/fetch';
+import { hashText } from '../store/hash';
 import {
   assertReadable,
   clearChecks,
-  dbOption,
+  dataOption,
   numbered,
   readText,
   requireSession,
@@ -22,7 +22,16 @@ export async function chapter(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, file: text, title: text, note: text, position: text, session: text, from: text, to: text },
+    options: {
+      ...dataOption,
+      file: text,
+      title: text,
+      note: text,
+      position: text,
+      session: text,
+      from: text,
+      to: text,
+    },
   });
   const [action, slug, n] = positionals;
   const number = Number(n);
@@ -68,24 +77,21 @@ export async function chapter(argv: string[]): Promise<string> {
       if (!old) throw new Error(`${work.slug} has no chapter ${number}.`);
       return action === 'get' ? old.body : numbered(toParagraphs(old.body), values);
     }
+    if (old && old.editedSince !== null && old.bodyHash !== bodyHash)
+      throw new Error(
+        `${work.slug} chapter ${number} was edited by hand, and this would undo it. Run \`qs save ${work.slug}\` first.`,
+      );
     const changed =
       !old ||
+      old.editedSince !== null ||
       old.bodyHash !== bodyHash ||
       (title !== undefined && old.title !== title) ||
       (note !== undefined && old.note !== note);
     // A change must say whose it is: that session can no longer review or verify the chapter.
     const session = changed || values.session !== undefined ? requireSession(values.session) : undefined;
-    // The text that is replaced must still be the one that was compared.
-    const writes: Write[] = [
-      guard(
-        db,
-        old
-          ? sql`exists (select 1 from chapters where work = ${work.slug} and number = ${number} and body_hash = ${old.bodyHash} and title = ${old.title} and note is ${old.note})`
-          : sql`not exists (select 1 from chapters where work = ${work.slug} and number = ${number})`,
-      ),
-    ];
+    const writes: Write[] = [];
     if (old) {
-      writes.push(db.update(chapters).set({ body, bodyHash, title, note, position }).where(here));
+      writes.push(db.update(chapters).set({ body, bodyHash, title, note, position, editedSince: null }).where(here));
       // The checks look at the title too, but their results are stored by the hash of the body.
       if (changed) writes.push(clearChecks(db, work.slug, number));
     } else {
@@ -108,18 +114,6 @@ export async function chapter(argv: string[]): Promise<string> {
       writes.push(
         db.insert(chapterEdits).values({ id: Bun.randomUUIDv7(), work: work.slug, chapter: number, session }),
       );
-    // With its last chapter saved, the work is no longer being translated.
-    writes.push(
-      db
-        .update(works)
-        .set({ translatingSince: null })
-        .where(
-          and(
-            eq(works.slug, work.slug),
-            sql`not exists (select 1 from chapter_outlines o where o.work = ${work.slug} and not exists (select 1 from chapters c where c.work = o.work and c.number = o.number))`,
-          ),
-        ),
-    );
     await write(db, writes);
     const due =
       !old && note === undefined && outline?.note
@@ -127,5 +121,5 @@ export async function chapter(argv: string[]): Promise<string> {
         : '';
     return `Saved ${work.slug} chapter ${number} (${bodyHash.slice(0, 12)}).${due}`;
   };
-  return withDb(values.db, run);
+  return withDb(values.data, run);
 }

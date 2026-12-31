@@ -2,8 +2,8 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { eq, sql } from 'drizzle-orm';
-import { type Db, guard, type Write, write } from '../../src/db/client';
+import { eq } from 'drizzle-orm';
+import { type Db, type Write, write } from '../../src/db/client';
 import {
   alignments,
   CATEGORIES,
@@ -14,12 +14,12 @@ import {
   SEVERITIES,
   VERDICTS,
 } from '../../src/db/schema';
-import { hashText } from '../db/hash';
 import { endClear, publishedWorks } from '../review/published';
 import { blocks, checkProblems, loadRecords, type Records, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
-import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
+import { hashText } from '../store/hash';
+import { assertReadable, dataOption, requireSession, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
 type Stage = (typeof REVIEW_STAGES)[number];
@@ -33,7 +33,7 @@ const giveUp = (stage: Stage) =>
 const SCORES = ['accuracy', 'completeness', 'msa', 'readability', 'glossary'];
 const text = { type: 'string' } as const;
 const options = {
-  ...dbOption,
+  ...dataOption,
   session: text,
   dir: text,
   model: text,
@@ -430,10 +430,10 @@ async function run(stage: Stage, argv: string[]): Promise<string> {
   const number = Number(n);
   if (!actions.includes(action) || !Number.isInteger(number) || number < 1)
     throw new Error(`Use: qs ${stage} ${actions.join('|')} <slug> <chapter>`);
-  const extra = Object.keys(values).filter((k) => !['db', 'session', ...ALLOWED[action]].includes(k));
+  const extra = Object.keys(values).filter((k) => !['data', 'session', ...ALLOWED[action]].includes(k));
   if (extra.length) throw new Error(`\`${stage} ${action}\` does not take --${extra.join(', --')}.`);
   const session = requireSession(values.session);
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     const work = (await requireWork(db, slug)).slug;
     const all = [...((await loadRecords(db, work)).get(work)?.values() ?? [])];
     const r = all.find((x) => x.chapter.number === number);
@@ -448,20 +448,7 @@ async function run(stage: Stage, argv: string[]): Promise<string> {
     };
     const result = await act();
     if (typeof result === 'string') return result;
-    const { chapter } = r;
-    if (result.writes.length)
-      await write(db, [
-        // What the session judged must still be there, and its review still open.
-        guard(
-          db,
-          sql`exists (select 1 from chapters where work = ${work} and number = ${number} and body_hash = ${chapter.bodyHash} and title = ${chapter.title} and note is ${chapter.note})`,
-        ),
-        ...(action !== 'start' && own
-          ? [guard(db, sql`exists (select 1 from reviews where id = ${own.id} and verdict is null)`)]
-          : []),
-        ...result.writes,
-      ]);
-    // Read again after the write: another session may have finished the last other chapter meanwhile.
+    await write(db, result.writes);
     if (action === 'finish' && (await publishedWorks(db)).has(work)) await endClear(db, work);
     return result.out;
   });

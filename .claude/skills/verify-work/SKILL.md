@@ -15,7 +15,7 @@ Work without asking questions: nobody may be there to answer. Stay on the curren
 
 ## Blind until every paragraph is compared
 
-Until step 2 is finished, do not open the findings or the review's report. That means no `data/dump/works/<slug>/work.json`, no `qs note list` without `--kind style`, no database queries on `findings`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
+Until step 2 is finished, do not open the findings or the review's report. That means no `data/works/<slug>/records.json`, no `data/notes.json`, no search through `data/` that could print them, no `qs note list` without `--kind style`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
 
 ## 1. Prepare
 
@@ -71,5 +71,5 @@ Look for a pattern too: if one error was fixed in one place, search the chapter 
 Then:
 
 1. Add a short report, with the number of paragraphs tested, the number with a remark, and what became of the remarks: `bun run qs note add --kind report --work <slug> --heading "Verification of chapter <n>, <date>" --file <file>`.
-2. Your records are in the database: take no snapshot, and leave nothing uncommitted. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
-3. End with the result: the state that `finish` printed, what you found, and what comes next. Say that `bun run qs snapshot` and a commit of `data/dump/` are due, also after a failure.
+2. Commit your records (`data/`) as `verify: <slug>`, also after a failure, and leave nothing uncommitted. Keep the findings out of the commit message. Do not push, open a pull request, merge or tick tasks: the session that started you does that.
+3. End with the result: the state that `finish` printed, what you found, and what comes next.

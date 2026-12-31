@@ -1,0 +1,42 @@
+{
+  "slug": "carmilla",
+  "kind": "novel",
+  "title": "كارميلا",
+  "original": "Carmilla",
+  "byline": "جوزيف شريدان لو فانو",
+  "bylineOriginal": "Joseph Sheridan Le Fanu",
+  "year": "1872",
+  "blurb": "في قلعة منعزلة وسط غابات ستيريا، تنزل فتاة غامضة ضيفةً على أسرة لورا، فتنشأ بين الاثنتين صداقة غريبة، وتبدأ في الأرجاء أمراض لا يفسّرها أحد.",
+  "color": "#2f4a3f",
+  "addedAt": "2026-12-08T13:29:25.000Z",
+  "position": 34,
+  "batch": "B01",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "جوزيف شريدان لو فانو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "98f69f8a3f348f46",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/10007",
+      "edition": null,
+      "rights": null,
+      "textHash": "93b1ca951a97f7151f1ec1121d5d7e77c2bc7b9ff83777ff813834f69b253892"
+    }
+  ]
+}

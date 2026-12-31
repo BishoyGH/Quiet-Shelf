@@ -1,0 +1,101 @@
+{
+  "slug": "master-and-man",
+  "kind": "story",
+  "title": "السيّد والخادم",
+  "original": "Хозяин и работник / Master and Man",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1895",
+  "blurb": "تاجر طمّاع وأجيره الفقير يضلّان الطريق في عاصفة ثلجية وهما في طريقهما إلى صفقة غابة، وتكشف ليلة في العراء ما تساويه الحياة حقًّا.",
+  "color": "#4a5560",
+  "addedAt": "2026-12-17T06:20:04.000Z",
+  "position": 103,
+  "batch": "B14",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-c0c8-7635-8439-ff34789a248c",
+      "role": "original",
+      "language": "ru",
+      "url": "https://rvb.ru/tolstoy/01text/vol_12/01text/0292.htm",
+      "edition": "L. N. Tolstoy, Collected Works in 22 volumes (Moscow: Khudozhestvennaya Literatura, 1978–1985), vol. 12",
+      "rights": "Public domain: Tolstoy died in 1910. Text only; the edition's notes and commentary are not used.",
+      "textHash": "cdae7f3f6d15ae13178358719076fa9e83759b2f0c2b5737f375694c210be5df"
+    },
+    {
+      "id": "0756fa12b9d4d517",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/986",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السيّد والخادم",
+      "note": null,
+      "sourceFrom": 28,
+      "sourceTo": 441,
+      "sourceHash": "cdae7f3f6d15ae13178358719076fa9e83759b2f0c2b5737f375694c210be5df",
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 78,
+          "text": "## ٢"
+        },
+        {
+          "after": 142,
+          "text": "## ٣"
+        },
+        {
+          "after": 232,
+          "text": "## ٤"
+        },
+        {
+          "after": 285,
+          "text": "## ٥"
+        },
+        {
+          "after": 353,
+          "text": "## ٦"
+        },
+        {
+          "after": 390,
+          "text": "## ٧"
+        },
+        {
+          "after": 398,
+          "text": "## ٨"
+        },
+        {
+          "after": 407,
+          "text": "## ٩"
+        },
+        {
+          "after": 431,
+          "text": "## ١٠"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

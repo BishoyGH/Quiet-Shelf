@@ -1,0 +1,124 @@
+{
+  "slug": "medusas-coil",
+  "kind": "story",
+  "title": "لفائف ميدوسا",
+  "original": "Medusa's Coil",
+  "byline": "زيليا ب. بيشوب وهـ. ف. لافكرافت",
+  "bylineOriginal": "Zealia B. Bishop and H. P. Lovecraft",
+  "year": "1939",
+  "blurb": "مسافر تحاصره العاصفة يلجأ إلى قصر متهدّم في ميزوري، فيروي له صاحبه العجوز قصة زوجة ابنه الغامضة ولوحة رسمها فنان منحطّ، لا يجوز لأحد أن ينظر إليها.",
+  "color": "#3a2a2a",
+  "addedAt": "2026-12-16T16:13:10.000Z",
+  "position": 90,
+  "batch": "B07",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "زيليا براون ريد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "18031746c1b746bd",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/70899",
+      "edition": null,
+      "rights": null,
+      "textHash": "209dc4906640001c02285b6bc0c9d5fa3dd0c1b8aeb339b1a257f2613effeaab"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "لفائف ميدوسا",
+      "note": "warning: racism against Black people, on which the ending depends",
+      "sourceFrom": 5,
+      "sourceTo": 217,
+      "sourceHash": "209dc4906640001c02285b6bc0c9d5fa3dd0c1b8aeb339b1a257f2613effeaab",
+      "marks": [
+        {
+          "after": 12,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 31,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 39,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 46,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 57,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 67,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 82,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 102,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 111,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 121,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 133,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 146,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 156,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 168,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 174,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 188,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 202,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

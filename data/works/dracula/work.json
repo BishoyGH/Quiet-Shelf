@@ -1,0 +1,963 @@
+{
+  "slug": "dracula",
+  "kind": "novel",
+  "title": "دراكولا",
+  "original": "Dracula",
+  "byline": "برام ستوكر",
+  "bylineOriginal": "Bram Stoker",
+  "year": "1897",
+  "blurb": "محامٍ إنجليزي شاب يسافر إلى قلعة في جبال الكاربات ليتم صفقة عقارية، فيجد نفسه في قبضة كونت غامض. رواية رسائل ويوميات من أشهر روايات الرعب.",
+  "color": "#5a2a30",
+  "addedAt": "2026-12-08T10:18:42.000Z",
+  "position": 42,
+  "batch": "B18",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "برام ستوكر",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "8b873b09f8c9ea40",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/345",
+      "edition": null,
+      "rights": null,
+      "textHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الفصل الأول: يوميات جوناثان هاركر",
+      "note": null,
+      "sourceFrom": 16,
+      "sourceTo": 59,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الفصل الثاني: يوميات جوناثان هاركر (تابع)",
+      "note": null,
+      "sourceFrom": 62,
+      "sourceTo": 121,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 86,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 114,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الفصل الثالث: يوميات جوناثان هاركر (تابع)",
+      "note": null,
+      "sourceFrom": 124,
+      "sourceTo": 168,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 125,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 129,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 145,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 150,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 152,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الفصل الرابع: يوميات جوناثان هاركر (تابع)",
+      "note": "warning: demeaning description of Roma people",
+      "sourceFrom": 171,
+      "sourceTo": 254,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 171,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 173,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 177,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 180,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 182,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 184,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 190,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 194,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 197,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 211,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 216,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 220,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 240,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الخامس: رسائل لوسي ومينا",
+      "note": "warning: a racist remark about Othello in a letter",
+      "sourceFrom": 256,
+      "sourceTo": 303,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل السادس: يوميات مينا موراي",
+      "note": null,
+      "sourceFrom": 307,
+      "sourceTo": 368,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 313,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 331,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 335,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 337,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 339,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 341,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 345,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 347,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 349,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 351,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 358,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 360,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل السابع: قصاصة من «الدايلي غراف»، 8 أغسطس",
+      "note": null,
+      "sourceFrom": 370,
+      "sourceTo": 435,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 385,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 390,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 392,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 394,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 396,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 398,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 400,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 402,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 404,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 406,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 408,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 410,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 412,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 414,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 416,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 418,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 420,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 422,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 424,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 426,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 432,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الثامن: يوميات مينا موراي",
+      "note": null,
+      "sourceFrom": 438,
+      "sourceTo": 509,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 438,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 442,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 444,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 446,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 448,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 450,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 455,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 457,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 480,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 501,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل التاسع: يوميات مينا موراي",
+      "note": null,
+      "sourceFrom": 511,
+      "sourceTo": 591,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 535,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 537,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 539,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 544,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 577,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 582,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل العاشر: يوميات مينا موراي",
+      "note": null,
+      "sourceFrom": 593,
+      "sourceTo": 695,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": 651,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 677,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل 11: يوميات لوسي وستنرا",
+      "note": null,
+      "sourceFrom": 696,
+      "sourceTo": 773,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الحادي عشر"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل 12: يوميات الدكتور سيوارد",
+      "note": null,
+      "sourceFrom": 774,
+      "sourceTo": 884,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الثاني عشر"
+        },
+        {
+          "after": 821,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل 13: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "sourceFrom": 885,
+      "sourceTo": 994,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الثالث عشر"
+        },
+        {
+          "after": 909,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 964,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل 14: يوميات مينا هاركر",
+      "note": null,
+      "sourceFrom": 995,
+      "sourceTo": 1107,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الرابع عشر"
+        },
+        {
+          "after": 1010,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1047,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل 15: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "sourceFrom": 1108,
+      "sourceTo": 1213,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الخامس عشر"
+        },
+        {
+          "after": 1148,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1175,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل 16: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "sourceFrom": 1214,
+      "sourceTo": 1275,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل السادس عشر"
+        },
+        {
+          "after": 1246,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل 17: يوميات الدكتور سيوارد (تابع)",
+      "note": null,
+      "sourceFrom": 1276,
+      "sourceTo": 1355,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل السابع عشر"
+        },
+        {
+          "after": 1322,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1328,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1335,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1339,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل 18: يوميات الدكتور سيوارد",
+      "note": null,
+      "sourceFrom": 1356,
+      "sourceTo": 1439,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الثامن عشر"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل 19: يوميات جوناثان هاركر",
+      "note": null,
+      "sourceFrom": 1440,
+      "sourceTo": 1485,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل التاسع عشر"
+        },
+        {
+          "after": 1465,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1483,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل 20: يوميات جوناثان هاركر",
+      "note": null,
+      "sourceFrom": 1486,
+      "sourceTo": 1594,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل العشرون"
+        },
+        {
+          "after": 1492,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1574,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1590,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1592,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل 21: يوميات الدكتور سيوارد",
+      "note": null,
+      "sourceFrom": 1595,
+      "sourceTo": 1663,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الحادي والعشرون"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل 22: يوميات جوناثان هاركر",
+      "note": null,
+      "sourceFrom": 1664,
+      "sourceTo": 1728,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الثاني والعشرون"
+        },
+        {
+          "after": 1720,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل 23: يوميات الدكتور سيوارد",
+      "note": null,
+      "sourceFrom": 1730,
+      "sourceTo": 1812,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الثالث والعشرون"
+        },
+        {
+          "after": 1730,
+          "text": "## يوميات الدكتور سيوارد"
+        },
+        {
+          "after": 1769,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1776,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل 24: يوميات الدكتور سيوارد الفونوغرافية بصوت فان هيلسينغ",
+      "note": null,
+      "sourceFrom": 1814,
+      "sourceTo": 1888,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الرابع والعشرون"
+        },
+        {
+          "after": 1814,
+          "text": "## يوميات الدكتور سيوارد الفونوغرافية، بصوت فان هيلسينغ"
+        },
+        {
+          "after": 1833,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1840,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1847,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1857,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1865,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1867,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1884,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل 25: يوميات الدكتور سيوارد",
+      "note": null,
+      "sourceFrom": 1890,
+      "sourceTo": 1976,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل الخامس والعشرون"
+        },
+        {
+          "after": 1890,
+          "text": "## يوميات الدكتور سيوارد"
+        },
+        {
+          "after": 1915,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1922,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1924,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1926,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1934,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1937,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1939,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1941,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1944,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل 26: يوميات الدكتور سيوارد",
+      "note": "warning: antisemitic description of the merchant Hildesheim",
+      "sourceFrom": 1978,
+      "sourceTo": 2082,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل السادس والعشرون"
+        },
+        {
+          "after": 1978,
+          "text": "## يوميات الدكتور سيوارد"
+        },
+        {
+          "after": 1987,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 1990,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2000,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2018,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2020,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2057,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2059,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2064,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2066,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2068,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2072,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2074,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2078,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2080,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل 27: يوميات مينا هاركر",
+      "note": null,
+      "sourceFrom": 2084,
+      "sourceTo": 2163,
+      "sourceHash": "ab5676beb04dc202f393bedf06a6f407163d70ee1fb33786a5a906fdbdf7b318",
+      "marks": [
+        {
+          "after": null,
+          "text": "# الفصل السابع والعشرون"
+        },
+        {
+          "after": 2084,
+          "text": "## يوميات مينا هاركر"
+        },
+        {
+          "after": 2085,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2087,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2099,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 2157,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

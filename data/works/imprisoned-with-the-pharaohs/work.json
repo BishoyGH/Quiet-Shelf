@@ -1,0 +1,68 @@
+{
+  "slug": "imprisoned-with-the-pharaohs",
+  "kind": "story",
+  "title": "أسير الفراعنة",
+  "original": "Imprisoned with the Pharaohs",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "رحلة هاري هوديني في مصر تنتهي بسقوطه في سراديب تحت أبي الهول.",
+  "color": "#4a402f",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "position": 144,
+  "batch": "B06",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هاري هوديني",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "a74e19c9f373ab9f",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_4/Issue_2/Imprisoned_with_the_Pharaohs",
+      "edition": null,
+      "rights": null,
+      "textHash": "d975e832bb19b38d8f9369d59da2a076126e536da5856df26eb05cc4011b6f75"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أسير الفراعنة",
+      "note": "first published under the name of the magician Houdini, who is the narrator; warning: contempt for Arabs and Bedouins",
+      "sourceFrom": 10,
+      "sourceTo": 86,
+      "sourceHash": "d975e832bb19b38d8f9369d59da2a076126e536da5856df26eb05cc4011b6f75",
+      "marks": [
+        {
+          "after": null,
+          "text": "**١**"
+        },
+        {
+          "after": 46,
+          "text": "**٢**"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

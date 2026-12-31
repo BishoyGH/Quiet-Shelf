@@ -1,6 +1,6 @@
 # Quiet Shelf tasks
 
-The only task list for this project: platform, quality, revision, launch and Android. Per-work notes are in the database (`bun run qs note list <slug>`); the history of the finished PWA work is in [docs/app-pwa-plan.md](docs/app-pwa-plan.md).
+The only task list for this project: platform, quality, revision, launch and Android. Per-work notes are in `data/notes.json` (`bun run qs note list <slug>`); the history of the finished PWA work is in [docs/app-pwa-plan.md](docs/app-pwa-plan.md).
 
 **Contents:** [How to use this file](#how-to-use-this-file) · [Start here](#start-here) · [Decisions](#decisions) · [P0 Owner decisions](#p0-owner-decisions) · [Revision mechanism](#revision-mechanism) · [Data model](#data-model) · [Quality gates](#quality-gates) · [P1 Tooling](#p1-tooling-base) · [P2 Database](#p2-database-and-developer-tools) · [P3 Import](#p3-import-from-markdown) · [P4 Sources and checks](#p4-sources-and-checks) · [P5 Enforcement](#p5-enforcement) · [P6 Catalogue revision](#p6-catalogue-revision) · [P7 Launch](#p7-launch) · [P8 Later](#p8-later) · [Known bugs](#known-bugs)
 
@@ -24,8 +24,8 @@ These have no unfinished dependencies, in suggested order:
 | Area | Decision |
 |---|---|
 | Runtime | Bun everywhere (local, CI, Cloudflare build). |
-| Source of truth | One database, `quiet-shelf` in Cloudflare D1, shared by all sessions. Git holds a snapshot of its text in `data/dump/` (`qs snapshot`), for history and recovery (owner decision, 2026-12-29). |
-| Database access | Drizzle ORM (`drizzle-orm/sqlite-proxy`): D1 over its REST API, and `bun:sqlite` for tests and the build's copy. Schema in `src/db/schema.ts`, generated migrations that only add. Viewing in the Cloudflare dashboard; Drizzle Studio was removed (owner decision, 2026-12-29). |
+| Source of truth | The files in `data/`, with each chapter as Markdown, and git as their history. No stored database (owner decision, 2026-12-31; replaces D1, 2026-12-29). The D1 database `quiet-shelf` stays untouched as a backup until the owner asks for its removal. |
+| Access to the files | `qs` and the build load them into SQLite in memory (Drizzle ORM), so that the schema refuses invalid records, and write back only what changed. Schema in `src/db/schema.ts`. |
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
 | Android | First a Bubblewrap TWA of the PWA on Google Play (own domain, $25 fee accepted). Later a native Kotlin app under the same listing. |
 | Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child or uneducated speech uses simpler MSA. Broken speech is written in correct, simple MSA without deliberate mistakes, and a short phrase of the narrator («بإنجليزيته المكسّرة») tells the reader, once per chapter and above what the character writes (owner decision, 2026-12-28). Egyptian month names (يناير، مايو، أغسطس). |
@@ -203,14 +203,14 @@ The exact columns live in `src/db/schema.ts` once P2.2 is done. Hashes are SHA-2
 | `notes`, `note_works` | Reports, open points and style decisions; a note with no work applies everywhere |
 | `bible_quotes`, `allowlist` | Quoted verses with references; accepted exceptions with reasons |
 
-**Dump format.** `data/dump/works/<slug>/work.json` holds metadata, sources, reviews and findings. Each chapter is written as its own `chapter-NN.md`, because a chapter stored inside JSON would show in git as one changed line and could not be reviewed. Shared tables get one JSON file each. The alignment of a chapter is one entry with all its matches in one string (`1:1 2+3:2 :4` is Arabic:source), because there are tens of thousands of them. Key order is stable. These Markdown files are generated; the database is the source of truth. Full source texts are not committed. They are fetched again from their URL and compared with the recorded hash.
+**Files.** The layout is in `docs/qs.md`. The alignment of a chapter is one entry with all its matches in one string (`1:1 2+3:2 :4` is Arabic:source), because there are tens of thousands of them. Key order is stable. Full source texts are not committed. They are fetched again from their URL and compared with the recorded hash.
 
 ## Quality gates
 
 | When | What must pass |
 |---|---|
-| Pre-commit | Formatting and lint |
-| CI on every pull request | Types, tests, migrations, content checks on changed works, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
+| Pre-commit | Formatting, lint, and valid files in `data/` |
+| CI on every pull request | Valid files in `data/` with nothing unrecorded, types, tests, site build and internal links (published works, and the whole catalogue), file limits, and no published work lost by mistake |
 | Merge to `main` | Every check is green, and the checklist of the pull request is complete. Claude then merges without asking. Code needs a code review. Changed chapters need review and verification records, unless the work stays unpublished. |
 | Production build | Works whose chapters are all approved, and no others (P5.5) |
 | Weekly | The audit above |
@@ -289,6 +289,13 @@ Design:
   - Needs: P2.9
   - Done when: no document or script tells anyone to dump or restore in normal work.
   - Result (2026-12-29): the local database, its `.synced` marker, `db:reset`, `qs dump`, the dump check of the hook and the round trip of CI are gone. A review or verification records in D1 and takes no snapshot; the session that started it does.
+
+### Back to files
+
+- [x] **P2.11 Move the texts to files.** Owner decision, 2026-12-31: Markdown files in place of D1. It takes back P2.7 to P2.10.
+  - Needs: P2.10, and no other session working on texts
+  - Done when: the hash, title and note of every chapter and the number of records are the same before and after, the built site is the same, a chapter edited by hand leaves the published works until it is recorded and approved, two sessions cannot overwrite each other, and no document or script needs D1.
+  - Result (2026-12-31): D1 and git held the same texts. After the conversion every value of the 215 works and 162 chapters was equal, and so were all 411 files of the built site. A command takes about a second. Two sessions that claim or change the same work at once: one succeeds, and the other writes nothing and says so, also from two worktrees.
 
 ## P3 Import from Markdown
 

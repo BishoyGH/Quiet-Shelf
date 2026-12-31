@@ -1,0 +1,60 @@
+{
+  "slug": "the-man-in-a-case",
+  "kind": "story",
+  "title": "الرجل في الغلاف",
+  "original": "The Man in a Case",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "معلّم يونانية لا يخرج إلا بحذاء مطاطي ومظلّة، ويحكم بخوفه مدينة كاملة، ثم يكاد يتزوج. الأولى من ثلاث قصص يرويها صيّادان تحت المطر.",
+  "color": "#4a5560",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "position": 66,
+  "batch": "B13",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-ba76-76aa-a246-bd24c3a4ead5",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D0%B2_%D1%84%D1%83%D1%82%D0%BB%D1%8F%D1%80%D0%B5_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 10, pp. 42—54",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "5d142e4f65a2d0c082546269881d2ad79f30d68314cf638eac40fa2c6c42a094"
+    },
+    {
+      "id": "362f4637da7b7291",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرجل في الغلاف",
+      "note": null,
+      "sourceFrom": 10,
+      "sourceTo": 102,
+      "sourceHash": "5d142e4f65a2d0c082546269881d2ad79f30d68314cf638eac40fa2c6c42a094",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

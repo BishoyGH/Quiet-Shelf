@@ -2,10 +2,10 @@
 import { expect, test } from 'bun:test';
 import { existsSync, readdirSync } from 'node:fs';
 import sharp from 'sharp';
-import { drawCover, dumpedWorks } from '../scripts/covers';
+import { allWorks, drawCover } from '../scripts/covers';
 import { COVERS, coverPath } from '../src/data/covers';
 
-const works = dumpedWorks();
+const works = allWorks();
 const expected = works.flatMap((w) => COVERS.map((c) => coverPath(w.slug, c.name)));
 
 test('every work has a tall and a wide cover (bun run covers)', () => {

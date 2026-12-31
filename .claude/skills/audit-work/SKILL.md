@@ -19,4 +19,5 @@ Read `.claude/skills/verify-work/SKILL.md` and follow it from start to end, with
 - Do not change earlier findings: `qs audit` refuses it. If an old one was not really fixed, add a finding of your own.
 - After the sample you may see an open finding of an audit that never finished. Check it: if it is right, record it as a finding of your own too; if it is a mistake, reject it with a reason. While it is open, your audit cannot pass.
 - If the text, the source or the alignment changes while you work, leave the audit unfinished and say so. That is not a failed audit.
+- Commit your records as `audit: <slug>`.
 - The report's heading is "Audit of chapter <n>, <date>".

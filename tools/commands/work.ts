@@ -4,7 +4,7 @@ import { and, eq, sql } from 'drizzle-orm';
 import { GENRES, WORK_KINDS, type WorkKind } from '../../src/data/site';
 import { type Db, type Write, write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { assertArabic, assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
+import { assertArabic, assertReadable, clearChecks, dataOption, requireWork, withDb } from './shared';
 
 // Option name → column, all required by `add`.
 const FIELDS = {
@@ -41,7 +41,7 @@ export async function work(argv: string[]): Promise<string> {
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       kind: text,
       title: text,
       original: text,
@@ -146,7 +146,7 @@ export async function work(argv: string[]): Promise<string> {
     return writes;
   };
 
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     if (action === 'add') {
       if (!slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug))
         throw new Error('Give a slug of lowercase letters, digits and hyphens.');

@@ -1,0 +1,60 @@
+{
+  "slug": "three-questions",
+  "kind": "story",
+  "title": "ثلاثة أسئلة",
+  "original": "Три вопроса / Three Questions",
+  "byline": "ليف تولستوي",
+  "bylineOriginal": "Leo Tolstoy",
+  "year": "1903",
+  "blurb": "ملك يريد أن يعرف أنسب وقت لكل عمل، وأحقّ الناس بعنايته، وأهمّ ما ينبغي أن يفعل، فيقصد ناسكًا يعزق الأرض أمام كوخه.",
+  "color": "#3d5245",
+  "addedAt": "2026-12-19T08:36:21.000Z",
+  "position": 105,
+  "batch": "B14",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "ليف تولستوي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-ce91-767c-8e1d-d0cea34996f0",
+      "role": "original",
+      "language": "ru",
+      "url": "https://tolstoy.ru/upload/iblock/77a/77ac58eb90c8028c70840390acfddcc4.pdf",
+      "edition": "L. N. Tolstoy, Complete Works in 90 volumes (Moscow: Goslitizdat), vol. 34, 1952",
+      "rights": "Public domain: Tolstoy died in 1910. Text only; the edition's notes and commentary are not used.",
+      "textHash": "4af9b4751beefffb65082beeefa8fd9ce96649f9f52d533038509913de7e867c"
+    },
+    {
+      "id": "6a4ca227db74584f",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6157",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ثلاثة أسئلة",
+      "note": null,
+      "sourceFrom": 1,
+      "sourceTo": 21,
+      "sourceHash": "4af9b4751beefffb65082beeefa8fd9ce96649f9f52d533038509913de7e867c",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "the-invisible-man",
+  "kind": "novel",
+  "title": "الرجل الخفي",
+  "original": "The Invisible Man",
+  "byline": "هـ. ج. ويلز",
+  "bylineOriginal": "H. G. Wells",
+  "year": "1897",
+  "blurb": "غريب ملفوف بالعصابات ونظارة زرقاء يصل إلى قرية إيبينغ في عاصفة ثلج، ويخفي تحت لفائفه سرًّا لا يخطر ببال أحد؛ ثم تتحول عزلة عالم غاضب إلى مطاردة تمتد من القرية إلى المدينة.",
+  "color": "#3a4a5c",
+  "addedAt": "2026-12-17T01:53:40.000Z",
+  "position": 38,
+  "batch": "B21",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ج. ويلز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "52edb69a9b61df99",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/5230",
+      "edition": null,
+      "rights": null,
+      "textHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "وصول الغريب",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 42,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "أول انطباعات السيد تيدي هنفري",
+      "note": null,
+      "sourceFrom": 44,
+      "sourceTo": 88,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الزجاجات الألف وواحدة",
+      "note": null,
+      "sourceFrom": 90,
+      "sourceTo": 131,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "السيد كَس يحاور الغريب",
+      "note": null,
+      "sourceFrom": 133,
+      "sourceTo": 162,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "السطو على بيت القسّ",
+      "note": null,
+      "sourceFrom": 164,
+      "sourceTo": 177,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الأثاث الذي جنّ",
+      "note": null,
+      "sourceFrom": 179,
+      "sourceTo": 202,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "كشف الغريب عن نفسه",
+      "note": null,
+      "sourceFrom": 204,
+      "sourceTo": 274,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "في العبور",
+      "note": null,
+      "sourceFrom": 276,
+      "sourceTo": 276,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "السيد توماس مارفل",
+      "note": null,
+      "sourceFrom": 278,
+      "sourceTo": 348,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "زيارة السيد مارفل إلى إيبينغ",
+      "note": null,
+      "sourceFrom": 350,
+      "sourceTo": 356,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "في «العربة والجياد»",
+      "note": null,
+      "sourceFrom": 358,
+      "sourceTo": 391,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الرجل الخفي يفقد أعصابه",
+      "note": null,
+      "sourceFrom": 393,
+      "sourceTo": 443,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "السيد مارفل يناقش استقالته",
+      "note": null,
+      "sourceFrom": 445,
+      "sourceTo": 483,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "في بورت ستو",
+      "note": null,
+      "sourceFrom": 485,
+      "sourceTo": 552,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الرجل الذي كان يجري",
+      "note": null,
+      "sourceFrom": 554,
+      "sourceTo": 564,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "في «لاعبي الكريكيت المرحين»",
+      "note": null,
+      "sourceFrom": 566,
+      "sourceTo": 600,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "زائر الدكتور كمب",
+      "note": null,
+      "sourceFrom": 602,
+      "sourceTo": 700,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الرجل الخفي ينام",
+      "note": null,
+      "sourceFrom": 702,
+      "sourceTo": 733,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "بعض المبادئ الأولى",
+      "note": null,
+      "sourceFrom": 735,
+      "sourceTo": 777,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "في البيت بشارع غريت بورتلاند",
+      "note": null,
+      "sourceFrom": 779,
+      "sourceTo": 833,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "في شارع أكسفورد",
+      "note": null,
+      "sourceFrom": 835,
+      "sourceTo": 853,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "في المتجر الكبير",
+      "note": null,
+      "sourceFrom": 855,
+      "sourceTo": 873,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "في دروري لين",
+      "note": null,
+      "sourceFrom": 875,
+      "sourceTo": 936,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الخطة التي فشلت",
+      "note": null,
+      "sourceFrom": 938,
+      "sourceTo": 980,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "مطاردة الرجل الخفي",
+      "note": null,
+      "sourceFrom": 982,
+      "sourceTo": 999,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "مقتل ويكستيد",
+      "note": null,
+      "sourceFrom": 1001,
+      "sourceTo": 1012,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "حصار بيت كمب",
+      "note": null,
+      "sourceFrom": 1014,
+      "sourceTo": 1103,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "الصياد المطارد",
+      "note": null,
+      "sourceFrom": 1105,
+      "sourceTo": 1133,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 29,
+      "position": 29,
+      "title": "الخاتمة",
+      "note": null,
+      "sourceFrom": 1135,
+      "sourceTo": 1145,
+      "sourceHash": "3f607a4a5019056407dcb7b38323359482e306201c81530bdd30a16399f26062",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

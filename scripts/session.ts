@@ -4,9 +4,8 @@
 // It is told only the work and the chapter: a verifier or auditor must not hear about the findings from here.
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { messageOf } from '../src/db/client';
-import { withDb } from '../tools/commands/shared';
-import { DB } from '../tools/db/paths';
 import { recordsFor, STATES, type State, stateOf } from '../tools/review/state';
+import { DATA, withDb } from '../tools/store/files';
 
 const USAGE = 'Use: bun run session review|verify|audit <slug> <chapter>';
 const STAGES = {
@@ -75,7 +74,7 @@ function running(pid: number): boolean {
   }
 }
 
-// Stages share one working folder and one database, so only one runs at a time. The lock holds the IDs of this
+// Stages share one working folder, so only one runs at a time. The lock holds the IDs of this
 // process and of the Claude session it started, which can outlive it.
 function lock() {
   const file = git('rev-parse', '--git-path', 'qs-session.lock');
@@ -99,7 +98,7 @@ async function main(argv: string[]): Promise<number> {
   const claude = Bun.which('claude');
   if (!claude) throw new Error('The `claude` command is not on the PATH.');
   const look = (): Promise<Situation> =>
-    withDb(DB, async (db) => {
+    withDb(DATA, async (db) => {
       const records = await recordsFor(db, slug, chapter);
       return {
         state: stateOf(records),
@@ -123,7 +122,7 @@ async function main(argv: string[]): Promise<number> {
     held.add(child.pid);
     for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => child.kill());
     const code = await child.exited;
-    // What the database says counts, not what the session said.
+    // What the records say counts, not what the session said.
     const now = await look();
     const wrong = problems(stage, before, now);
     console.log(`\n${slug} chapter ${chapter} after ${stage}: ${now.state} (claude exit code ${code}).`);

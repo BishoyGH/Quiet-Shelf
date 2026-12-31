@@ -1,0 +1,77 @@
+{
+  "slug": "the-ghost-eater",
+  "kind": "story",
+  "title": "آكل الأشباح",
+  "original": "The Ghost-Eater",
+  "byline": "سي. إم. إيدي الابن وهـ. ف. لافكرافت",
+  "bylineOriginal": "C. M. Eddy Jr. and H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "مسافر وحيد يأوي من العاصفة إلى بيت في غابة مسكونة، فيرى في ضوء القمر الكامل ما لا تحتمله العيون.",
+  "color": "#2f2f3f",
+  "addedAt": "2026-12-17T07:01:14.000Z",
+  "position": 148,
+  "batch": "B08",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "سي. إم. إيدي الابن",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "b1ea3f8496e1515c",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_4/The_Ghost-Eater",
+      "edition": null,
+      "rights": null,
+      "textHash": "2eb5051b1b298b48bf5afc09adacf144b2a748037ced6a7dccf5afbfa5fb753e"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "آكل الأشباح",
+      "note": null,
+      "sourceFrom": 6,
+      "sourceTo": 68,
+      "sourceHash": "2eb5051b1b298b48bf5afc09adacf144b2a748037ced6a7dccf5afbfa5fb753e",
+      "marks": [
+        {
+          "after": 6,
+          "text": "**I.**"
+        },
+        {
+          "after": 15,
+          "text": "**II.**"
+        },
+        {
+          "after": 38,
+          "text": "**III.**"
+        },
+        {
+          "after": 49,
+          "text": "**IV.**"
+        }
+      ],
+      "skips": [
+        {
+          "paragraph": 8,
+          "reason": "Not text: the author's line, which the site prints above the blurb."
+        }
+      ]
+    }
+  ]
+}

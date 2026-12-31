@@ -1,5 +1,5 @@
 # Licence of the translations
 
-The Arabic translations in `data/dump/works/` are released under **CC0 1.0** (public domain dedication), unless a file says otherwise.
+The Arabic translations in `data/works/` are released under **CC0 1.0** (public domain dedication), unless a file says otherwise.
 
 The original texts are in the public domain (author's death + 50 years; see the project's rights checks). The code is under the MIT licence (see `LICENSE`).

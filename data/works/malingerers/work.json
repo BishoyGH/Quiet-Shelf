@@ -1,0 +1,60 @@
+{
+  "slug": "malingerers",
+  "kind": "story",
+  "title": "المتمارضون",
+  "original": "Malingerers",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "أرملة جنرال تعالج الفلاحين بالطب التجانسي، وهم يبالغون في حمد شفائهم قبل أن يبسطوا حاجاتهم.",
+  "color": "#4b5a3a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 180,
+  "batch": "B10",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-89e4-7238-b679-a9e6bcd4272f",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D0%BD%D1%82%D1%8B_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 4, pp. 40—44",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "f9cd5f76e8187b2adebd014624418fd99f4d45d983c58b09e119c0335a322c87"
+    },
+    {
+      "id": "59fb80aa0c6a43f8",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المتمارضون",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 27,
+      "sourceHash": "f9cd5f76e8187b2adebd014624418fd99f4d45d983c58b09e119c0335a322c87",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

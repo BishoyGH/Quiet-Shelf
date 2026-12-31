@@ -1,0 +1,42 @@
+{
+  "slug": "the-cask-of-amontillado",
+  "kind": "story",
+  "title": "برميل الأمونتيّادو",
+  "original": "The Cask of Amontillado",
+  "byline": "إدغار آلان بو",
+  "bylineOriginal": "Edgar Allan Poe",
+  "year": "1846",
+  "blurb": "في ليلة كرنفال يستدرج رجلٌ خصمه المخمور إلى سراديب أسرته بحجة تذوّق نبيذ نادر، لينتقم منه.",
+  "color": "#4a3a2e",
+  "addedAt": "2026-12-17T01:45:52.000Z",
+  "position": 97,
+  "batch": "B01",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "إدغار آلان بو",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "8d60a7eb5b5c9142",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "edition": "The Works of Edgar Allan Poe, The Raven Edition, vol. 2, Project Gutenberg #2148",
+      "rights": "Public domain: Poe died in 1849.",
+      "textHash": "57ba1bb1676562fd9abbf3982b9987b67e4f8a7843cd05faf57f82f6322ba3ee"
+    }
+  ]
+}

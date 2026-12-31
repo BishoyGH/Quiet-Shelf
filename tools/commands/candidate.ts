@@ -4,7 +4,7 @@ import { and, eq, inArray } from 'drizzle-orm';
 import { GENRES, WORK_KINDS, type WorkKind } from '../../src/data/site';
 import { type Db, write } from '../../src/db/client';
 import { candidates, genres, TARGET_FORMS, targets, workGenres, works } from '../../src/db/schema';
-import { assertArabic, assertReadable, dbOption, withDb } from './shared';
+import { assertArabic, assertReadable, dataOption, withDb } from './shared';
 import { table } from './status';
 import { syncGenres } from './work';
 
@@ -77,7 +77,7 @@ export async function candidate(argv: string[]): Promise<string> {
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       kind: text,
       title: text,
       original: text,
@@ -93,7 +93,7 @@ export async function candidate(argv: string[]): Promise<string> {
     },
   });
   const [action, ...rest] = positionals;
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     if (!action) {
       if (values.genre !== undefined && !(GENRES as readonly string[]).includes(values.genre))
         throw new Error(`Unknown genre: ${values.genre}. Use one of: ${GENRES.join(', ')}.`);

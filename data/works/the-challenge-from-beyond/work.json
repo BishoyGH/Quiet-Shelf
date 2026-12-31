@@ -1,0 +1,115 @@
+{
+  "slug": "the-challenge-from-beyond",
+  "kind": "novel",
+  "title": "التحدّي من وراء الكون",
+  "original": "The Challenge from Beyond",
+  "byline": "سي. إل. مور، وأبراهام ميريت، وهـ. ف. لافكرافت، وروبرت إ. هاوارد، وفرانك بيلكناب لونغ",
+  "bylineOriginal": "C. L. Moore, A. Merritt, H. P. Lovecraft, Robert E. Howard and Frank Belknap Long",
+  "year": "1935",
+  "blurb": "قصة كتبها خمسة كتّاب بالتناوب: أستاذ جيولوجيا يعثر في غابات كندا على مكعّب بلّوري قديم، فيُسحب عقله عبر الفضاء ويستيقظ في جسد دودة عملاقة على كوكب بعيد.",
+  "color": "#1f3a4a",
+  "addedAt": "2026-12-17T08:33:55.000Z",
+  "position": 151,
+  "batch": "B08",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "سي. إل. مور",
+      "position": 0
+    },
+    {
+      "author": "أبراهام ميريت",
+      "position": 1
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 2
+    },
+    {
+      "author": "روبرت إ. هاوارد",
+      "position": 3
+    },
+    {
+      "author": "فرانك بيلكناب لونغ",
+      "position": 4
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "رعب",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "2503079522139bf3",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Challenge_from_Beyond_(Moore,_Merritt,_Lovecraft,_Howard,_and_Long)",
+      "edition": null,
+      "rights": null,
+      "textHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "سي. إل. مور",
+      "note": "five authors wrote it in turns, one part each",
+      "sourceFrom": 17,
+      "sourceTo": 27,
+      "sourceHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "أبراهام ميريت",
+      "note": null,
+      "sourceFrom": 30,
+      "sourceTo": 42,
+      "sourceHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "هـ. ف. لافكرافت",
+      "note": null,
+      "sourceFrom": 45,
+      "sourceTo": 70,
+      "sourceHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "روبرت إ. هاوارد",
+      "note": "warning: bloody violence",
+      "sourceFrom": 73,
+      "sourceTo": 86,
+      "sourceHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "فرانك بيلكناب لونغ",
+      "note": null,
+      "sourceFrom": 89,
+      "sourceTo": 102,
+      "sourceHash": "e62c69bd04773066a43468306398e6e229e28108ae6df5fb0f4f16de903aade7",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

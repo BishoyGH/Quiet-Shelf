@@ -1,0 +1,60 @@
+{
+  "slug": "frost",
+  "kind": "story",
+  "title": "الصقيع",
+  "original": "Frost",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "في مهرجان على النهر المتجمد يشكو رئيس البلدية العجوز من البرد، ويتذكر طفولة كان الصقيع فيها عذابًا.",
+  "color": "#5d7f95",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "position": 210,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-9cf4-7448-9bdf-f3f04aad82d4",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%80%D0%BE%D0%B7_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 6, pp. 18—23",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "da3451076a73be64262f1a35a6b9603a7282f1edf8dea9a66bf7fa70944a37ae"
+    },
+    {
+      "id": "207ee0b50768586d",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الصقيع",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 54,
+      "sourceHash": "da3451076a73be64262f1a35a6b9603a7282f1edf8dea9a66bf7fa70944a37ae",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

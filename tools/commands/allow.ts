@@ -4,7 +4,7 @@ import { eq } from 'drizzle-orm';
 import { type Db, write } from '../../src/db/client';
 import { allowlist } from '../../src/db/schema';
 import { contextsFor, fetchLinker, type Linker, linkStatuses, runOne } from '../checks/run';
-import { assertReadable, clearChecks, dbOption, requireWork, withDb } from './shared';
+import { assertReadable, clearChecks, dataOption, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
 const text = { type: 'string' } as const;
@@ -24,7 +24,7 @@ export async function allow(argv: string[], linker: Linker = fetchLinker): Promi
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, check: text, value: text, reason: text, chapter: text, dir: text },
+    options: { ...dataOption, check: text, value: text, reason: text, chapter: text, dir: text },
   });
   const [action, slug] = positionals;
   const dir = values.dir ?? SOURCES;
@@ -34,7 +34,7 @@ export async function allow(argv: string[], linker: Linker = fetchLinker): Promi
   const here = (n: number) => chapter === undefined || n === chapter;
 
   if (action === 'list')
-    return withDb(values.db, async (db) => {
+    return withDb(values.data, async (db) => {
       const work = (await requireWork(db, slug)).slug;
       const accepted = (await db.select().from(allowlist).all()).filter(
         (a) => (a.work === null || a.work === work) && (a.chapter === null || here(a.chapter)),
@@ -58,7 +58,7 @@ export async function allow(argv: string[], linker: Linker = fetchLinker): Promi
     // Only a link that is dead now can be accepted. `list` tries none, so it does not show them.
     const links = await linkStatuses(check === 'metadata' ? [value] : [], linker);
     const reason = assertReadable(values.reason, 'reason').trim();
-    return withDb(values.db, async (db) => {
+    return withDb(values.data, async (db) => {
       const work = (await requireWork(db, slug)).slug;
       // An exception that matches nothing is a typing mistake, and would do nothing without a word.
       if (!(await open(db, work, dir, links)).some((f) => f.check === check && f.value === value && here(f.chapter)))
@@ -74,7 +74,7 @@ export async function allow(argv: string[], linker: Linker = fetchLinker): Promi
   }
 
   if (action === 'remove')
-    return withDb(values.db, async (db) => {
+    return withDb(values.data, async (db) => {
       const row = await db
         .select()
         .from(allowlist)

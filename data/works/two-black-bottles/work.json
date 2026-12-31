@@ -1,0 +1,55 @@
+{
+  "slug": "two-black-bottles",
+  "kind": "story",
+  "title": "القارورتان السوداوان",
+  "original": "Two Black Bottles",
+  "byline": "ويلفريد بلانش تالمان وهـ. ف. لافكرافت",
+  "bylineOriginal": "Wilfred Blanch Talman and H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "شاب يزور قرية جبلية ليرث خاله القس، فيجد حارس الكنيسة الساحر قد احتجز روحه في قارورة سوداء.",
+  "color": "#262626",
+  "addedAt": "2026-12-17T06:47:40.000Z",
+  "position": 94,
+  "batch": "B08",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "ويلفريد ب. تالمان",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "261da524388e7cbc",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_10/Issue_2/Two_Black_Bottles",
+      "edition": null,
+      "rights": null,
+      "textHash": "fdda946497200081dd11aebbeab5869a0671436b296cbabfac122c4a8a104658"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "القارورتان السوداوان",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 73,
+      "sourceHash": "fdda946497200081dd11aebbeab5869a0671436b296cbabfac122c4a8a104658",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

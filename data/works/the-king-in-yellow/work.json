@@ -1,0 +1,359 @@
+{
+  "slug": "the-king-in-yellow",
+  "kind": "collection",
+  "title": "الملك في الأصفر",
+  "original": "The King in Yellow",
+  "byline": "روبرت و. تشامبرز",
+  "bylineOriginal": "Robert W. Chambers",
+  "year": "1895",
+  "blurb": "مسرحية ملعونة تدفع كل من يقرؤها إلى الجنون، وعلامة صفراء تطارد فنانين وجنودًا وعشّاقًا في باريس ونيويورك، وعشر حكايات تتسلّل منها مدينة كاركوزا وكتلة الظلّ التي تقف خلفها.",
+  "color": "#8a6d1f",
+  "addedAt": "2026-12-08T20:52:58.000Z",
+  "position": 39,
+  "batch": "B20",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "روبرت و. تشامبرز",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    },
+    {
+      "genre": "خيال",
+      "position": 2
+    },
+    {
+      "genre": "رومانسي",
+      "position": 3
+    }
+  ],
+  "sources": [
+    {
+      "id": "818b499d8aa2f716",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8492",
+      "edition": null,
+      "rights": null,
+      "textHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الإهداء وأغنية كاسيلدا",
+      "note": null,
+      "sourceFrom": 4,
+      "sourceTo": 20,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "مصلح السمعات",
+      "note": "warning: the unreliable narrator praises an America that shuts out Jews and separates Black people",
+      "sourceFrom": 23,
+      "sourceTo": 285,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": null,
+          "text": "## الأول"
+        },
+        {
+          "after": 66,
+          "text": "## الثاني"
+        },
+        {
+          "after": 178,
+          "text": "## الثالث"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "القناع",
+      "note": null,
+      "sourceFrom": 287,
+      "sourceTo": 405,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 292,
+          "text": "## الأول"
+        },
+        {
+          "after": 336,
+          "text": "## الثاني"
+        },
+        {
+          "after": 361,
+          "text": "## الثالث"
+        },
+        {
+          "after": 388,
+          "text": "## الرابع"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "في ساحة التنين",
+      "note": null,
+      "sourceFrom": 407,
+      "sourceTo": 460,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 451,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "العلامة الصفراء",
+      "note": null,
+      "sourceFrom": 462,
+      "sourceTo": 634,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 462,
+          "text": "## الأول"
+        },
+        {
+          "after": 522,
+          "text": "## الثاني"
+        },
+        {
+          "after": 617,
+          "text": "## الثالث"
+        },
+        {
+          "after": 626,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 632,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الآنسة إيس",
+      "note": null,
+      "sourceFrom": 636,
+      "sourceTo": 769,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 638,
+          "text": "## الأول"
+        },
+        {
+          "after": 689,
+          "text": "## الثاني"
+        },
+        {
+          "after": 764,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "فردوس الأنبياء",
+      "note": null,
+      "sourceFrom": 771,
+      "sourceTo": 830,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 771,
+          "text": "## المرسم"
+        },
+        {
+          "after": 782,
+          "text": "## الشبح"
+        },
+        {
+          "after": 788,
+          "text": "## القربان"
+        },
+        {
+          "after": 793,
+          "text": "## القدر"
+        },
+        {
+          "after": 799,
+          "text": "## الزحام"
+        },
+        {
+          "after": 810,
+          "text": "## المهرّج"
+        },
+        {
+          "after": 820,
+          "text": "## الغرفة الخضراء"
+        },
+        {
+          "after": 826,
+          "text": "## اختبار الحب"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "شارع الرياح الأربع",
+      "note": null,
+      "sourceFrom": 832,
+      "sourceTo": 876,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 832,
+          "text": "## الأول"
+        },
+        {
+          "after": 855,
+          "text": "## الثاني"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "شارع القذيفة الأولى",
+      "note": "set in the siege of Paris in 1870; warning: war and hunger",
+      "sourceFrom": 878,
+      "sourceTo": 1260,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 878,
+          "text": "## الأول"
+        },
+        {
+          "after": 974,
+          "text": "## الثاني"
+        },
+        {
+          "after": 1153,
+          "text": "## الثالث"
+        },
+        {
+          "after": 1206,
+          "text": "## الرابع"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "شارع سيدتنا الحقول",
+      "note": null,
+      "sourceFrom": 1262,
+      "sourceTo": 1773,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 1262,
+          "text": "## الأول"
+        },
+        {
+          "after": 1289,
+          "text": "## الثاني"
+        },
+        {
+          "after": 1325,
+          "text": "## الثالث"
+        },
+        {
+          "after": 1462,
+          "text": "## الرابع"
+        },
+        {
+          "after": 1507,
+          "text": "**فوكسهول كليفورد**"
+        },
+        {
+          "after": 1508,
+          "text": "**ريتشارد أزبورن إليوت**"
+        },
+        {
+          "after": 1651,
+          "text": "## الخامس"
+        },
+        {
+          "after": 1686,
+          "text": "## السادس"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "شارع بارّيه",
+      "note": null,
+      "sourceFrom": 1775,
+      "sourceTo": 1974,
+      "sourceHash": "39715f7b72c4ed43509049c84b6eda94baa262c8e1c1614adccd6e83e790b250",
+      "marks": [
+        {
+          "after": 1778,
+          "text": "## الأول"
+        },
+        {
+          "after": 1820,
+          "text": "## الثاني"
+        },
+        {
+          "after": 1859,
+          "text": "## الثالث"
+        },
+        {
+          "after": 1898,
+          "text": "## الرابع"
+        },
+        {
+          "after": 1949,
+          "text": "* * * * *"
+        },
+        {
+          "after": 1962,
+          "text": "## الخامس"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

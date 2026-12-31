@@ -1,9 +1,9 @@
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { WORK_KINDS } from './data/site';
-import { textLoader, workLoader } from './loaders/sqlite';
+import { textLoader, workLoader } from './loaders/files';
 
-// All three are read from the database (see src/loaders/sqlite.ts).
+// All three are read from the files in data/ (see src/loaders/files.ts).
 const text = {
   title: z.string(),
   note: z.string().optional(), // short reader note (e.g. offensive passages)

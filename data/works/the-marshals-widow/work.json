@@ -1,0 +1,60 @@
+{
+  "slug": "the-marshals-widow",
+  "kind": "story",
+  "title": "أرملة رئيس النبلاء",
+  "original": "The Marshal's Widow",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "أرملة تقيم وليمة سنوية لذكرى زوجها وقد أقسمت ألا يُقدَّم فيها خمر، والمدعوون يتدبرون أمرهم.",
+  "color": "#2f3b2c",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "position": 214,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-a144-70d1-b4d3-8ae45a425156",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A3_%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%88%D0%B8_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 3, pp. 169—172",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "055836584317d46cc6388a408acb414aebba88a55b9fa07e9d9e5914adff191b"
+    },
+    {
+      "id": "8026276ab767f472",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13412",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "أرملة العميد",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 28,
+      "sourceHash": "055836584317d46cc6388a408acb414aebba88a55b9fa07e9d9e5914adff191b",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "misery",
+  "kind": "story",
+  "title": "الكرب",
+  "original": "Misery",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "سائق مزلجة في بطرسبورغ مات ابنه هذا الأسبوع، ويبحث في ليلة ثلجية عن إنسان واحد يصغي إليه، فلا يجد إلا فرسه.",
+  "color": "#3d4a5c",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "position": 70,
+  "batch": "B12",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-a37e-75b1-9462-f0d2dd781d46",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A2%D0%BE%D1%81%D0%BA%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 4, pp. 326—330",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "f36f0c9272ffa1b0b4dbaa3a4f48a1784c3ea1cc1ee4da1d2ad4a52d0b6e98db"
+    },
+    {
+      "id": "6403a7ebe0cfa3e5",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الكرب",
+      "note": null,
+      "sourceFrom": 10,
+      "sourceTo": 71,
+      "sourceHash": "f36f0c9272ffa1b0b4dbaa3a4f48a1784c3ea1cc1ee4da1d2ad4a52d0b6e98db",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,6 +1,5 @@
-// The database behind the catalogue. Primary keys are natural or stored text IDs, never
-// auto-increment numbers, so that a database filled from data/dump/ has the same rows.
-// After a change here, run `bun run db:generate` and commit the new migration.
+// The shape and rules of the catalogue in data/, as tables of the database in memory (client.ts).
+// After a change here, run `bun run schema` and commit schema.sql.
 import { type SQL, sql } from 'drizzle-orm';
 import {
   type AnySQLiteColumn,
@@ -33,9 +32,6 @@ export const CATEGORIES = [
   'bug',
 ] as const;
 export const NOTE_KINDS = ['report', 'open-point', 'style'] as const;
-// What the reports from before the review commands supported. Those reports and their texts are gone (P6.37), so no
-// work has a value any more.
-export const EVIDENCE = ['line by line', 'partial', 'structural', 'draft only', 'no report'] as const;
 // A collection counts as a novel.
 export const TARGET_FORMS = ['story', 'novel', 'book'] as const;
 export const CHECK_RESULTS = ['pass', 'warn', 'fail'] as const;
@@ -64,17 +60,12 @@ export const works = sqliteTable(
     color: text('color').notNull(),
     addedAt: text('added_at').notNull(),
     position: integer('position').notNull().default(0), // catalogue order
-    batch: text('batch'), // of the revision, B01 to B27 (P6 in TASKS.md)
-    evidence: text('evidence', { enum: EVIDENCE }), // null for a work added after the review commands
-    priority: integer('priority').unique(), // place in the translation queue (`qs queue`); null: not in it
-    translatingSince: text('translating_since'), // set by `qs queue start`, until the text is saved
+    batch: text('batch'), // B01 to B27 (P6 in TASKS.md)
+    priority: integer('priority').unique(), // place in the queue (data/queue.json); null: not in it
+    translatingSince: text('translating_since'), // a claim, shared by the worktrees (tools/store/claims.ts); not in data/
     clearedReason: text('cleared_reason'), // why its text was removed on purpose (`qs clear`); null again once it is published
   },
-  (t) => [
-    check('works_kind', oneOf(t.kind, WORK_KINDS)),
-    check('works_batch', sql`${t.batch} glob 'B[0-9][0-9]'`),
-    check('works_evidence', oneOf(t.evidence, EVIDENCE)),
-  ],
+  (t) => [check('works_kind', oneOf(t.kind, WORK_KINDS)), check('works_batch', sql`${t.batch} glob 'B[0-9][0-9]'`)],
 );
 
 const workRef = () =>
@@ -173,6 +164,9 @@ export const chapters = sqliteTable(
     body: text('body').notNull(),
     bodyHash: text('body_hash').notNull(),
     draftSession: text('draft_session'),
+    // The content hash that was recorded last, when the file was edited after it ('' if it was never recorded).
+    // null: the file is as it was saved. `qs save` records an edit.
+    editedSince: text('edited_since'),
   },
   (t) => [
     primaryKey({ columns: [t.work, t.number] }),

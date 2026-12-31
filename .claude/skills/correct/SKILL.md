@@ -30,6 +30,6 @@ The owner noticed something in a text. The remark is also the approval of its co
 
 ## 3. Publish
 
-`bun run qs snapshot`, commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the owner's remark stands in place of the review and the verification. Tick a batch in `TASKS.md` only when its last work is approved.
+Commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). In the checklist of the pull request, the owner's remark stands in place of the review and the verification. Tick a batch in `TASKS.md` only when its last work is approved.
 
 End with each changed sentence, before and after, the other places that were corrected, and the rule that was added (if any).

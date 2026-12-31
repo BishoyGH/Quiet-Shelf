@@ -41,12 +41,12 @@ test('an exception is accepted for one chapter, listed, and removed', () => {
 }, 20_000); // starts `qs` many times, which is slow on a busy computer
 
 test('a new exception cancels the stored results of its check only', async () => {
-  const { closeDb, openDb } = await import('../src/db/client');
+  const { closeData, openData } = await import('./helpers/data');
   const { checks } = await import('../src/db/schema');
   const stored = async () => {
-    const db = openDb(join(dir, 'test.sqlite'));
+    const db = await openData(join(dir, 'data'));
     const rows = await db.select().from(checks).all();
-    closeDb(db);
+    await closeData(db);
     return rows.map((r) => `${r.chapter} ${r.name}`);
   };
   expect(failures()).toContain(`${WORK} 1 leftovers: fail`);
@@ -60,7 +60,7 @@ test('a source link can be accepted only when it is dead', async () => {
   const url = 'https://example.org/cats';
   const add = (status: 'ok' | 'dead') =>
     allow(
-      ['add', WORK, '--check', 'metadata', '--value', url, '--reason', 'Gone.', '--db', join(dir, 'test.sqlite')],
+      ['add', WORK, '--check', 'metadata', '--value', url, '--reason', 'Gone.', '--data', join(dir, 'data')],
       async () => status,
     );
   await expect(add('ok')).rejects.toThrow('does not report exactly');
