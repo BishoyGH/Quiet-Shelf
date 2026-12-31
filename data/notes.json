@@ -98,6 +98,13 @@
     "text": "Independent verification of chapter 1 (claude-opus-5-5): failed.\n\n- All 102 Arabic paragraphs were read alone first, then compared sentence by sentence with the Russian original (source paragraphs 8–109; 1–7 are Wikisource metadata). Nothing is omitted or added, the names match the glossary, and speakers and tenses are right. The title is right; the chapter has no reader note.\n- About 20 paragraphs drew a remark in the blind reading; after comparison with the source, 8 findings remained in 6 paragraphs (1, 18, 69, 72, 93, 99): 1 major, 7 minor.\n- Major (open, blocks approval): paragraph 1, the colloquial idiom «على الحديدة» for «гол как сокол».\n- Minor (open, to fix when the chapter is reopened): «الصيد» where the source says fishing (p. 1); «العجائز» for an old men's job (p. 1); «نهضت نصف نهضة» (p. 18); «يلعب دورًا» (p. 72); «منكوش» (p. 93); «من أين راجعة» for «от кого» (p. 99); «في الآخر» (p. 69).\n- Other blind remarks were dropped after the comparison because they keep the author's own images or idioms (the glass that \"cannot stand\", \"bald dog\", \"the train isn't coming tomorrow\", «شقيّات» for шкодливы).\n- There were no earlier critical or major findings to check.\n"
   },
   {
+    "id": "01a2cb5a-b8ef-778c-963e-6dd1c67e1eca",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-31",
+    "text": "Verification of agafya chapter 1 by claude-opus-5-5, against the Russian original (Nauka 1974–83, vol. 5; source paragraphs 8–109, aligned 1:1, no hand decisions).\n\n- Paragraphs tested: 102 of 102, first as Arabic alone, then against the original. Title checked; there is no reader note.\n- Paragraphs with a remark in the blind reading: 13 (1, 2, 3, 6, 9, 20, 26, 43, 44, 64, 69, 84, 96).\n- Became findings: 4. One major (p. 69, an idiom translated word for word) and three minor (p. 20, 43, 84). The other nine remarks were cleared by the original: the strangeness is the author's (p. 26 «ржавые»; p. 9 «собака» said with respect; p. 96 the green strip), or the wording is acceptable Arabic.\n- Earlier findings: one major (dialect, p. 1) and seven minor, all marked fixed; the major fix is correct in the current text. A search of the chapter for the same kind of colloquialism found none.\n- No omission or addition found; names follow the glossary.\n- Verdict: failed, because the major finding is open. Scores: accuracy 5, completeness 5, MSA 5, readability 4, glossary 5.\n"
+  },
+  {
     "id": "glossary.md#001",
     "kind": "style",
     "origin": "glossary.md",
