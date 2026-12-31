@@ -17,7 +17,7 @@ One command, without a question in between. `qs draft` translates, in calls of i
 
 - **Slugs above:** the owner has chosen. Take them all, whatever they cost.
 - **A number above:** run `bun run --silent qs queue` and take that many of the first works that are `waiting`, whatever they cost.
-- **Nothing above:** take the first 10 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. Its last line is the total, with one check of each chapter; it may be about $40 at list price (a failed check has to be repeated and comes on top). Leave out works from the end until it fits. If one work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`.
+- **Nothing above:** take the first 10 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. Its last line is the total, with one check of each chapter (if it says `NOT COUNTED`, run it again first, and leave out a work that stops again); it may be about $40 at list price (a failed check has to be repeated and comes on top). Leave out works from the end until it fits. If one work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`.
 
 This list is fixed for the whole run. Divide it, in its order, into groups of up to 5 works; a work with more than 5 chapters is a group of its own. Do steps 2 to 6 for one group, up to its merge, and then for the next one, so that a stop in the middle leaves only one group unfinished (owner decision, 2026-12-31). Start without asking, and do not ask between groups.
 
@@ -27,7 +27,7 @@ Keep the list with its groups in a file in the scratchpad, and write there, for 
 
 `<slugs>` is from here on the works of this group.
 
-1. `git status` must be clean. Update `main` and make the branch `text/<first slug of the group>` (if an unmerged one from an earlier run holds these works, go on there), in a worktree of your own if another session works in this folder. Claim the works: `bun run --silent qs queue start <slugs>`. If it says that one is already started, another session may have it: leave it out and name it in the result. When this group is one that you go on with, leave out this command. `qs queue stop <slug>` for a work that you give up before its text is saved.
+1. `git status` must be clean. Update `main` and make the branch `text/<first slug of the group>` (if an unmerged one from an earlier run holds these works, go on there), in a worktree of your own if another session works in this folder. Claim the works: `bun run --silent qs queue start <slugs>`. If it says that one is already started, another session may have it: leave it out and name it in the result. When you go on with an earlier run, claim only the works that are still `waiting`: the others are its own. `qs queue stop <slug>` for a work that you give up before its text is saved.
 2. `bun run --silent qs draft <slugs> --plan`. The translator uses these names exactly as they are, and they come from the old translations. Correct a name only if it is wrong, hard to read, or spelled in two ways, with `bun run qs glossary set <id> --arabic <name>`; use the usual Arabic form of a well-known name. A work with several chapters: translate chapter 1 first (`--chapter 1`), and add its new names with `qs glossary add` before the rest.
 3. Commit a change to the glossary.
 
@@ -41,7 +41,7 @@ Then wait in the foreground (`timeout` of the Bash tool: 600000), and repeat thi
 
 `timeout 580 sh -c 'until grep -q "^draft ended" <log>; do sleep 5; done'`
 
-Do not look at the log before that. If the draft stopped (a busy website), run it again: nothing that was paid for is lost. At a plan limit, commit what is saved, tell the owner to type `/translate <slugs>` when the limit is over, with the slugs of every work of the run that is not merged yet, this group first (without slugs it would start other works), and stop. A run for works that are translated already answers "nothing to translate" and shows the report.
+Do not look at the log before that. If the draft stopped (a busy website), run it again: nothing that was paid for is lost. At a plan limit, commit what is saved, tell the owner to type `/translate <slugs>` when the limit is over, with the slugs of every work of the run that is not merged yet, this group first, but without those that you gave up as unpublished (without slugs it would start other works), and stop. A run for works that are translated already answers "nothing to translate" and shows the report.
 
 ## 4. Settle the report
 

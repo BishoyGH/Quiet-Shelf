@@ -223,23 +223,30 @@ async function verifyAll(claude: string, held: Held, slugs: string[]): Promise<b
       lines.push({ name, result: missing ? 'not started: it is not translated yet' : 'not started' });
       continue;
     }
-    const before = await look('verify', slug, chapter);
-    if (before.state === 'approved') {
-      lines.push({ name, result: 'approved before' });
-      continue;
-    }
-    const problem = refusal('verify', before);
-    if (problem) {
+    try {
+      const before = await look('verify', slug, chapter);
+      if (before.state === 'approved') {
+        lines.push({ name, result: 'approved before' });
+        continue;
+      }
+      const problem = refusal('verify', before);
+      if (problem) {
+        ok = false;
+        lines.push({ name, result: `not started: ${problem}` });
+        // These two are true for every other chapter too.
+        stopped = Boolean(before.changes) || !before.branch || before.branch === 'main';
+        continue;
+      }
+      const { outcome, cost } = await runStage(claude, held, 'verify', slug, chapter, before);
+      lines.push({ name, result: outcome === 'stopped' ? 'STOPPED, see above' : outcome, cost });
+      if (outcome !== 'passed') ok = false;
+      stopped = outcome === 'stopped';
+    } catch (error) {
+      // What was checked and paid for before still has to be in the summary.
       ok = false;
-      lines.push({ name, result: `not started: ${problem}` });
-      // These two are true for every other chapter too.
-      stopped = Boolean(before.changes) || !before.branch || before.branch === 'main';
-      continue;
+      stopped = true;
+      lines.push({ name, result: `STOPPED: ${messageOf(error)}` });
     }
-    const { outcome, cost } = await runStage(claude, held, 'verify', slug, chapter, before);
-    lines.push({ name, result: outcome === 'stopped' ? 'STOPPED, see above' : outcome, cost });
-    if (outcome !== 'passed') ok = false;
-    stopped = outcome === 'stopped';
   }
   console.log(`\n${summary(lines)}`);
   return ok;

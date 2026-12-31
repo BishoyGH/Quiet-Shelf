@@ -56,6 +56,7 @@ export async function draft(
   const dir = ['--dir', values.dir];
   let stopped = '';
   const planned: number[] = []; // the words of each work in the plan
+  let failed = 0;
 
   const fetched = async (slug: string) => {
     const status = await source(['status', slug, ...dir, ...at]);
@@ -133,6 +134,7 @@ export async function draft(
       ].join('\n');
     } catch (error) {
       const why = messageOf(error);
+      failed++;
       // A limit of the plan or a lost sign-in stops the other works too.
       if (why.startsWith('claude failed')) stopped = 'not started, because Claude failed in another chapter.';
       process.exitCode = 1;
@@ -147,10 +149,10 @@ export async function draft(
       for (let next = waiting.shift(); next; next = waiting.shift()) reports[next.i] = await one(next.slug);
     }),
   );
-  if (values.plan && planned.length > 1) {
+  if (values.plan && slugs.length > 1) {
     const total = planned.reduce((sum, n) => sum + n, 0);
     reports.push(
-      `Total: ${planned.length} works, ${total.toLocaleString('en-US')} words, about ${dollars(total, RATE + CHECK_RATE)} at list price.`,
+      `Total: ${planned.length} works, ${total.toLocaleString('en-US')} words, about ${dollars(total, RATE + CHECK_RATE)} at list price.${failed ? ` NOT COUNTED: ${failed} works that stopped, see above.` : ''}`,
     );
   }
   return reports.join('\n');

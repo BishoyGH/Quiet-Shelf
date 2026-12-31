@@ -1,6 +1,6 @@
 // qs draft, with a translator that costs nothing.
 import { afterEach, expect, test } from 'bun:test';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import * as s from '../src/db/schema';
@@ -88,6 +88,14 @@ test('the plan shows words and names, and changes nothing', async () => {
   expect(out).not.toContain('Total');
   const both = await draft(['cats', 'dogs', '--plan', ...args], () => translator(steps));
   expect(both).toEndWith('Total: 2 works, 108 words, about $0.12 at list price.');
+  rmSync(join(args[3], 'dogs'), { recursive: true });
+  const offline = async () => {
+    throw new Error('busy');
+  };
+  const partly = await draft(['cats', 'dogs', '--plan', ...args], () => translator(steps), offline);
+  expect(partly).toEndWith(
+    'Total: 1 works, 54 words, about $0.06 at list price. NOT COUNTED: 1 works that stopped, see above.',
+  );
   expect(steps).toEqual([]);
   expect((await read()).rows).toEqual([]);
 });
