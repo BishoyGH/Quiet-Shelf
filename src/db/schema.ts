@@ -338,7 +338,7 @@ export const reviews = sqliteTable(
   ],
 );
 
-// The owner's own approval of a new translation, in place of the review and the verification. Like theirs, it counts
+// The owner's own approval, in place of the verification. Like it, it counts
 // only for exactly this text and this source, and only while the automatic checks pass.
 export const ownerApprovals = sqliteTable(
   'owner_approvals',
@@ -374,6 +374,8 @@ export const findings = sqliteTable(
     severity: text('severity', { enum: SEVERITIES }).notNull(),
     status: text('status', { enum: FINDING_STATUSES }).notNull(),
     reason: text('reason'),
+    // The sessions that answered it with `qs fix`, also before it was reopened: none of them can check the chapter.
+    settledBy: text('settled_by', { mode: 'json' }).$type<string[]>(),
   },
   (t) => [
     check('findings_category', oneOf(t.category, CATEGORIES)),

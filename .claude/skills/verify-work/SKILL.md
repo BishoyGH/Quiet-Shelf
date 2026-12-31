@@ -1,13 +1,13 @@
 ---
 name: verify-work
-description: Verify every paragraph of a reviewed work with a blind comprehension test against its original, then check the findings (session B of the revision mechanism).
+description: Check every paragraph of a translated chapter with a blind comprehension test against its original, then judge the earlier findings. A pass approves the chapter.
 argument-hint: <slug> [chapter]
 disable-model-invocation: true
 ---
 
 # Verify a work: $ARGUMENTS
 
-You are session B of the "Revision mechanism" in `TASKS.md`. You did not draft, change or review this chapter. Judge the text with fresh eyes, then check the reviewer's fixes. You do not edit the text: a chapter you change cannot be approved by you.
+You are the one independent check of the "Revision mechanism" in `TASKS.md`. You did not draft, change or review this chapter, and probably nobody has compared it with the original since it was translated: if you pass it, it is published. Judge the text with fresh eyes, then the answers to earlier findings. You do not edit the text: a chapter you change cannot be approved by you.
 
 Do the work yourself in this session, not in subagents. Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes.
 
@@ -15,15 +15,14 @@ Work without asking questions: nobody may be there to answer. Stay on the curren
 
 ## Blind until every paragraph is compared
 
-Until step 2 is finished, do not open the findings or the review's report. That means no `data/works/<slug>/records.json`, no `data/notes.json`, no search through `data/` that could print them, no `qs note list` without `--kind style`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
+Until step 2 is finished, do not open earlier findings, reports or remarks of the translation. That means no `data/works/<slug>/records.json`, no `data/notes.json`, nothing in `data/translations/`, no `qs fix`, no search through `data/` that could print them, no `qs note list` without `--kind style`, no `git log`, `git show` or `git diff` of the revision, and no pull request text. If you saw them by accident, say so and stop: a fresh session is needed.
 
 ## 1. Prepare
 
-1. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `reviewed`.
+1. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `checked` or `reviewed`.
 2. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>`.
 3. `bun run qs note list <slug> --kind style`: the decisions on voice and forms of address.
-4. `bun run qs check <slug>`.
-5. `bun run qs verify start <slug> <n> --model <your model ID>`. It prints which source paragraph belongs to each Arabic one, and the decisions made by hand in the alignment (an audit also prints the text of its random sample). If it refuses, say why and stop.
+4. `bun run qs verify start <slug> <n> --model <your model ID>`. It prints the title and the reader note, which source paragraph belongs to each Arabic one, and the decisions made by hand in the alignment (an audit also prints the text of its random sample). If it refuses, for example because the automatic checks do not pass, say why and stop.
 
 ## 2. Test the comprehension, then compare
 
@@ -39,6 +38,8 @@ Be a hard reader. That you can guess what the source says is a reason to write t
 **b. Then the source.** Compare it with your notes, sentence by sentence. Each difference in meaning, implication or tone is a finding, and so is each phrase that made the reader stop, unless the author made it strange on purpose. Doubt counts against the text. That the words match the source is no defence.
 
 **c. The details.** For each paragraph that `start` listed, read the source with `bun run qs source show <slug> --from N --to N`, and enough around it to follow the sense. Compare completeness, meaning, speaker, tense, names (`bun run qs glossary find <text> --work <slug>`), simple MSA without dialect, natural and not literal Arabic, grammar, quotation marks. The original is the authority, not an English relay.
+
+Judge the title and the reader note too: right, simple, natural, and a note that gives nothing of the story away.
 
 Also judge what `start` printed about the alignment: that the source range holds the whole chapter, and that each decision made by hand hides no omission.
 
@@ -66,7 +67,7 @@ Look for a pattern too: if one error was fixed in one place, search the chapter 
 ## 4. Finish
 
 - **Passed**, only when no critical or major finding is open: `bun run qs verify finish <slug> <n> --verdict passed --score accuracy=N --score completeness=N --score msa=N --score readability=N --score glossary=N`.
-- **Failed**, when one is open: the same with `--verdict failed`. The chapter goes back to a new reviewer and a new verifier. Do not fix it yourself.
+- **Failed**, when one is open: the same with `--verdict failed`. Another session corrects the text and answers each finding, and a new verifier compares the whole chapter again. Do not fix it yourself. So write each finding so that it can be corrected without you: the source phrase, what is wrong, and a natural wording.
 
 Then:
 

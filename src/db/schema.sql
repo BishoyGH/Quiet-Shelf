@@ -138,6 +138,7 @@ CREATE TABLE `findings` (
 	`severity` text NOT NULL,
 	`status` text NOT NULL,
 	`reason` text,
+	`settled_by` text,
 	FOREIGN KEY (`review`) REFERENCES `reviews`(`id`) ON UPDATE no action ON DELETE no action,
 	CONSTRAINT "findings_category" CHECK("findings"."category" in ('omission', 'addition', 'meaning', 'name', 'register', 'dialect', 'grammar', 'readability', 'bug')),
 	CONSTRAINT "findings_severity" CHECK("findings"."severity" in ('critical', 'major', 'minor')),

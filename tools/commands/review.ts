@@ -1,4 +1,4 @@
-// qs review start|finding|finish, qs verify start|sample|finding|finish, qs audit start|sample|finding|finish
+// qs review start|finding|finish, qs verify start|sample|finding|finish, qs audit start|sample|finding|finish, qs fix
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -15,7 +15,7 @@ import {
   VERDICTS,
 } from '../../src/db/schema';
 import { endClear, publishedWorks } from '../review/published';
-import { blocks, checkProblems, loadRecords, type Records, stateOf } from '../review/state';
+import { blocks, checkProblems, involvedIn, loadRecords, type Records, stateOf } from '../review/state';
 import { isGap, isJudged } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
 import { hashText } from '../store/hash';
@@ -173,7 +173,10 @@ async function start(db: Db, stage: Stage, r: Records, session: string, v: Value
   const instructions = async (sample: number[]) =>
     [
       `${NAMES[stage]} of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
-      `Do not open the earlier findings or work.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
+      `Do not open the earlier findings or records.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
+      '',
+      `Title: ${chapter.title}`,
+      chapter.note === null ? 'No reader note.' : `Reader note, shown before the text: ${chapter.note}`,
       '',
       await sampleText(db, r, sample, stage !== 'verify'),
       alignmentText(r, dir),
@@ -191,6 +194,8 @@ async function start(db: Db, stage: Stage, r: Records, session: string, v: Value
     throw new Error(`This session drafted or changed ${name}, so it cannot ${stage} it. Use a fresh session.`);
   if (stage !== 'review' && r.alignmentEdits.some((e) => e.session === session))
     throw new Error(`This session changed the alignment of ${name}, so it cannot ${stage} it. Use a fresh session.`);
+  if (stage !== 'review' && involvedIn(r).has(session))
+    throw new Error(`This session answered a finding about ${name}, so it cannot ${stage} it. Use a fresh session.`);
   if (!r.sourceHash)
     throw new Error(
       `The original source has no recorded text. Run \`qs source fetch ${chapter.work}\` first, or \`qs source record\` for a text saved by hand.`,
@@ -204,11 +209,10 @@ async function start(db: Db, stage: Stage, r: Records, session: string, v: Value
     throw new Error(`${name} is not approved. Only approved text is audited.`);
   if (stage === 'verify') {
     assertChecked(r);
-    const state = stateOf(r);
+    if (stateOf(r) === 'approved') throw new Error(`${name} is already approved.`);
     // Says nothing about which findings are open: this session must not know yet.
-    if (state === 'checked')
-      throw new Error(`${name} is not ready: its current text and source need a finished review.`);
-    if (state === 'approved') throw new Error(`${name} is already approved.`);
+    if (r.findings.some(blocks))
+      throw new Error(`${name} is not ready: another session has to answer the open findings first (\`qs fix\`).`);
   }
   if (!v.model?.trim()) throw new Error('Say which model this session runs: --model <name>.');
   // A verification compares every paragraph: a literal phrase once passed because the sample left it out.
@@ -268,6 +272,21 @@ function sampleDone(db: Db, r: Records, own: Records['reviews'][number], v: Valu
   return { out, writes };
 }
 
+// A closed finding says what became of it, and a new wording is really in the text.
+function assertAnswered(
+  r: Records,
+  f: Pick<Finding, 'status' | 'arabicBefore' | 'arabicAfter' | 'reason'>,
+  isNew: boolean,
+) {
+  if (f.status === 'rejected' && !f.reason) throw new Error('A rejected finding needs --reason.');
+  if (f.status !== 'fixed') return;
+  if (!f.arabicAfter && !f.reason)
+    throw new Error('A fixed finding needs --after, or --reason if the fix is not in the text (or removed some).');
+  const flat = (t: string) => t.replace(/\s+/g, ' ').trim();
+  if (isNew && f.arabicAfter && !flat(r.chapter.body).includes(flat(f.arabicAfter)))
+    throw new Error('The --after text is not in the chapter. Save the fix with `qs chapter put` first.');
+}
+
 function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values): Outcome {
   const read = (key: 'source-quote' | 'before' | 'after' | 'reason') =>
     v[key] === undefined ? undefined : assertReadable(v[key], `--${key}`);
@@ -308,28 +327,21 @@ function finding(db: Db, r: Records, own: Records['reviews'][number], v: Values)
     (row.status !== 'open' || row.severity !== old.severity)
   )
     throw new Error(
-      'Only a review closes or regrades a finding of an earlier session. This session can only reopen a finding (--status open).',
+      'Only a review, or `qs fix`, closes a finding of an earlier session. This session can only reopen a finding (--status open).',
     );
-  // A critical or major problem found by a verification or an audit sends the chapter back to review, so its finder cannot settle it.
+  // A critical or major problem found by a verification or an audit sends the chapter back, so its finder cannot settle it.
   // Only a mistaken finding can be withdrawn, by rejecting it.
   if (own.stage !== 'review' && (!old || old.review === own.id || abandoned)) {
     if (row.severity !== 'minor' && row.status === 'fixed')
       throw new Error(
-        'Only a review can mark a critical or major finding as fixed. Finish with --verdict failed, or reject the finding with a reason if it was a mistake.',
+        'Only another session can mark a critical or major finding as fixed. Finish with --verdict failed, or reject the finding with a reason if it was a mistake.',
       );
     if (old && old.severity !== 'minor' && row.severity === 'minor')
       throw new Error(
         'A critical or major finding cannot be lowered to minor here. If it was a mistake, reject it with a reason.',
       );
   }
-  if (row.status === 'rejected' && !row.reason) throw new Error('A rejected finding needs --reason.');
-  if (row.status === 'fixed') {
-    if (!row.arabicAfter && !row.reason)
-      throw new Error('A fixed finding needs --after, or --reason if the fix is not in the text (or removed some).');
-    const flat = (t: string) => t.replace(/\s+/g, ' ').trim();
-    if ((closing || v.after !== undefined) && row.arabicAfter && !flat(r.chapter.body).includes(flat(row.arabicAfter)))
-      throw new Error('The --after text is not in the chapter. Save the fix with `qs chapter put` first.');
-  }
+  assertAnswered(r, row, closing || v.after !== undefined);
   if (old) {
     return {
       out: `Changed finding ${old.id} (${row.severity}, ${row.status}).`,
@@ -413,7 +425,7 @@ function finish(db: Db, r: Records, own: Records['reviews'][number], v: Values):
   // For example, another verification failed and the chapter was reviewed again in the meantime.
   if (own.stage === 'verify' && verdict === 'passed' && state !== 'approved')
     throw new Error(
-      'The review that this verification started from no longer counts. Leave it unfinished and use a fresh session.',
+      'Another verification or audit failed after this one started, so this one no longer counts. Leave it unfinished and use a fresh session.',
     );
   const batch = own.stage === 'audit' && verdict === 'failed' ? ' Every work of its batch is reopened.' : '';
   const writes: Write[] = [db.update(reviews).set(done).where(eq(reviews.id, own.id))];
@@ -451,6 +463,46 @@ async function run(stage: Stage, argv: string[]): Promise<string> {
     await write(db, result.writes);
     if (action === 'finish' && (await publishedWorks(db)).has(work)) await endClear(db, work);
     return result.out;
+  });
+}
+
+// qs fix <slug> <n>: the open findings of a chapter, and the answer of the session that corrects the text. A new
+// verification, by a session that had no part in either, then judges the answer.
+export async function fix(argv: string[]): Promise<string> {
+  const { values: v, positionals } = parse(argv);
+  const [slug, n] = positionals;
+  const extra = Object.keys(v).filter((k) => !['data', 'session', 'id', 'status', 'after', 'reason'].includes(k));
+  if (positionals.length !== 2 || !/^[1-9]\d*$/.test(n) || extra.length)
+    throw new Error('Use: qs fix <slug> <chapter> [--id <finding> --after <new wording> | --status rejected --reason]');
+  return withDb(v.data, async (db) => {
+    const work = (await requireWork(db, slug)).slug;
+    const r = (await loadRecords(db, work)).get(work)?.get(Number(n));
+    if (!r) throw new Error(`${work} has no chapter ${n}.`);
+    const session = requireSession(v.session);
+    // An answer would end the approval that rests on such a session, and show it what it must not see yet.
+    if (r.reviews.some((x) => x.stage !== 'review' && x.session === session))
+      throw new Error('This session checks or checked the chapter, so another one has to answer its findings.');
+    const open = r.findings.filter((f) => f.status === 'open');
+    if (v.id === undefined) return list('Open findings:', open) || 'No finding is open.';
+    const old = open.find((f) => f.id === v.id);
+    if (!old) throw new Error(`No open finding ${v.id} in ${work} chapter ${n}.`);
+    const status = choice(v.status ?? 'fixed', ['fixed', 'rejected'] as const, '--status');
+    const answer = {
+      status,
+      arabicAfter: v.after === undefined ? null : assertReadable(v.after, '--after'),
+      reason: v.reason === undefined ? null : assertReadable(v.reason, '--reason'),
+    };
+    assertAnswered(r, { ...old, ...answer }, true);
+    // The remark stays beside the answer: the next verification reads both.
+    const reason = [old.reason, answer.reason && `Answer: ${answer.reason}`].filter(Boolean).join('\n') || null;
+    await write(db, [
+      db
+        .update(findings)
+        .set({ ...answer, reason, settledBy: [...new Set([...(old.settledBy ?? []), session])] })
+        .where(eq(findings.id, old.id)),
+    ]);
+    const left = open.filter((f) => f.id !== old.id && blocks(f)).length;
+    return `Finding ${old.id} is ${status}. ${left ? `${left} critical or major findings are still open.` : 'No critical or major finding is open.'}`;
   });
 }
 

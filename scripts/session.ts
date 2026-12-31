@@ -4,13 +4,13 @@
 // It is told only the work and the chapter: a verifier or auditor must not hear about the findings from here.
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { messageOf } from '../src/db/client';
-import { recordsFor, STATES, type State, stateOf } from '../tools/review/state';
+import { blocks, failuresOf, recordsFor, STATES, type State, stateOf } from '../tools/review/state';
 import { DATA, withDb } from '../tools/store/files';
 
 const USAGE = 'Use: bun run session review|verify|audit <slug> <chapter>';
 const STAGES = {
   review: { before: ['checked', 'draft'], after: ['reviewed'] },
-  verify: { before: ['reviewed'], after: ['approved'] },
+  verify: { before: ['checked', 'reviewed'], after: ['approved'] },
   audit: { before: ['approved'], after: STATES }, // it can reopen the chapter: its record shows that it was done
 } satisfies Record<string, { before: State[]; after: readonly State[] }>;
 export type Stage = keyof typeof STAGES;
@@ -35,28 +35,55 @@ export const claudeArgs = (stage: Stage, slug: string, chapter: number) => [
   'auto',
   '--permission-prompts',
   'none',
+  '--output-format',
+  'json', // it also gives the cost
 ];
 
 // `changes` are uncommitted files.
-// `audits` counts the finished audits of the chapter.
-export type Situation = { state: State; branch: string; changes: string; audits: number };
+// `done` counts the finished records of this stage, `failures` the verifications that failed since the last approval,
+// and `open` the critical and major findings that nobody answered.
+export type Situation = {
+  state: State;
+  branch: string;
+  changes: string;
+  done: number;
+  failures: number;
+  open: number;
+};
+const MOST_FAILURES = 3; // then something else is wrong ("Unattended workflow" in CLAUDE.md)
 
 // Why the stage cannot start, or undefined.
-export function refusal(stage: Stage, { state, branch, changes }: Situation): string | undefined {
+export function refusal(stage: Stage, { state, branch, changes, failures, open }: Situation): string | undefined {
   if (!branch || branch === 'main') return 'Switch to the branch of the revision first (revise/<slug>).';
   if (changes) return `Commit these changes first:\n${changes}`;
   if (!(STAGES[stage].before as State[]).includes(state))
     return `The chapter is "${state}"; ${stage} starts from ${STAGES[stage].before.join(' or ')}.`;
+  if (stage !== 'verify') return;
+  if (open) return `Answer the ${open} open critical or major findings first: bun run qs fix <slug> <chapter>.`;
+  if (failures >= MOST_FAILURES)
+    return `The chapter failed ${failures} verifications. Leave the work unpublished and report it to the owner.`;
 }
 
 // What is wrong after the stage. The stage commits what it changed in the folder, on the caller's branch.
 export function problems(stage: Stage, before: Situation, now: Situation): string[] {
   return [
     (STAGES[stage].after as State[]).includes(now.state) ? '' : `The chapter did not reach ${STAGES[stage].after}.`,
-    stage === 'audit' && now.audits <= before.audits ? 'The session finished no audit.' : '',
+    stage !== 'review' && now.done <= before.done ? `The session finished no ${stage}. This is not a failed one.` : '',
     now.branch === before.branch ? '' : `The session moved from branch ${before.branch} to ${now.branch || '(none)'}.`,
     now.changes && `Left uncommitted:\n${now.changes}`,
   ].filter(Boolean);
+}
+
+// What the session said at its end, its cost and its time.
+export function reportOf(output: string): string {
+  try {
+    const { result, total_cost_usd: cost, duration_ms: ms } = JSON.parse(output);
+    // An error has another form: show all of it.
+    if (typeof result !== 'string' || typeof cost !== 'number' || typeof ms !== 'number') return output;
+    return `${result}\n\nCost: $${Number(cost).toFixed(2)} at list price, ${Math.round(ms / 6000) / 10} minutes.`;
+  } catch {
+    return output;
+  }
 }
 
 function git(...args: string[]): string {
@@ -104,7 +131,9 @@ async function main(argv: string[]): Promise<number> {
         state: stateOf(records),
         branch: git('branch', '--show-current'),
         changes: git('status', '--porcelain'),
-        audits: records.reviews.filter((x) => x.stage === 'audit' && x.verdict !== null).length,
+        done: records.reviews.filter((x) => x.stage === stage && x.verdict !== null).length,
+        failures: failuresOf(records),
+        open: records.findings.filter(blocks).length,
       };
     });
   const held = lock();
@@ -116,12 +145,14 @@ async function main(argv: string[]): Promise<number> {
     const child = Bun.spawn([claude, ...claudeArgs(stage, slug, chapter)], {
       env: { ...process.env, QS_STAGE: stage },
       stdin: 'ignore',
-      stdout: 'inherit',
+      stdout: 'pipe',
       stderr: 'inherit',
     });
     held.add(child.pid);
     for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => child.kill());
+    const output = await new Response(child.stdout).text();
     const code = await child.exited;
+    console.log(reportOf(output));
     // What the records say counts, not what the session said.
     const now = await look();
     const wrong = problems(stage, before, now);
