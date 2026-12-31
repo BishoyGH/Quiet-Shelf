@@ -81,7 +81,9 @@ test('the plan shows words and names, and changes nothing', async () => {
   const { args, read } = await sample();
   const steps: string[] = [];
   const out = await draft(['cats', '--plan', ...args], () => translator(steps));
-  expect(out).toContain('cats: 2 chapters, 54 words');
+  expect(out).toContain(
+    'cats: 2 chapters, 54 words, about $0.06 at list price: $0.03 for the translation and $0.03 for one check.',
+  );
   expect(out).toContain('name: Mr Smith = السيد سميث (g1)');
   expect(steps).toEqual([]);
   expect((await read()).rows).toEqual([]);
