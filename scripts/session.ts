@@ -1,13 +1,16 @@
 // Runs one stage of the revision mechanism in a Claude Code session of its own:
 //   bun run session review|verify|audit <slug> <chapter>
+//   bun run session verify <slug>...    every chapter of these works that is not approved, one after the other
 // The new session has its own ID, so `qs review`, `qs verify` and `qs audit` can tell the stages apart (docs/revision.md).
 // It is told only the work and the chapter: a verifier or auditor must not hear about the findings from here.
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { messageOf } from '../src/db/client';
-import { blocks, failuresOf, recordsFor, STATES, type State, stateOf } from '../tools/review/state';
+import { requireWork } from '../tools/commands/shared';
+import { missingChapters } from '../tools/review/published';
+import { blocks, failuresOf, loadRecords, recordsFor, STATES, type State, stateOf } from '../tools/review/state';
 import { DATA, withDb } from '../tools/store/files';
 
-const USAGE = 'Use: bun run session review|verify|audit <slug> <chapter>';
+const USAGE = 'Use: bun run session review|verify|audit <slug> <chapter>, or bun run session verify <slug>...';
 const STAGES = {
   review: { before: ['checked', 'draft'], after: ['reviewed'] },
   verify: { before: ['checked', 'reviewed'], after: ['approved'] },
@@ -15,12 +18,22 @@ const STAGES = {
 } satisfies Record<string, { before: State[]; after: readonly State[] }>;
 export type Stage = keyof typeof STAGES;
 
-export function parse(argv: string[]): { stage: Stage; slug: string; chapter: number } {
-  const [stage, slug, chapter] = argv;
-  if (argv.length !== 3 || !Object.hasOwn(STAGES, stage)) throw new Error(USAGE);
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) throw new Error(`"${slug}" is not a slug. ${USAGE}`);
-  if (!/^[1-9]\d*$/.test(chapter)) throw new Error(`"${chapter}" is not a chapter number. ${USAGE}`);
-  return { stage: stage as Stage, slug, chapter: Number(chapter) };
+// Without a chapter: every chapter of the works.
+export type Request = { stage: Stage; slugs: string[]; chapter?: number };
+
+export function parse(argv: string[]): Request {
+  const [stage, ...rest] = argv;
+  if (!stage || !Object.hasOwn(STAGES, stage)) throw new Error(USAGE);
+  const last = rest.at(-1) ?? '';
+  const one = rest.length === 2 && /^\d+$/.test(last);
+  if (one && !/^[1-9]/.test(last)) throw new Error(`"${last}" is not a chapter number. ${USAGE}`);
+  const slugs = one ? rest.slice(0, 1) : rest;
+  if (!slugs.length || (!one && stage !== 'verify')) throw new Error(USAGE);
+  // A number among several works is a chapter in the wrong place.
+  for (const slug of slugs)
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || /^\d+$/.test(slug))
+      throw new Error(`"${slug}" is not a slug. ${USAGE}`);
+  return { stage: stage as Stage, slugs: [...new Set(slugs)], ...(one && { chapter: Number(last) }) };
 }
 
 export const claudeArgs = (stage: Stage, slug: string, chapter: number) => [
@@ -74,6 +87,32 @@ export function problems(stage: Stage, before: Situation, now: Situation): strin
   ].filter(Boolean);
 }
 
+export type Outcome = 'passed' | 'failed' | 'stopped';
+
+// How one check of several ended. After `stopped` no other starts: the usage limit of the plan would stop it too, and a
+// folder or a branch that is not as it was needs a look first.
+export function outcomeOf(before: Situation, now: Situation, code: number): Outcome {
+  if (code !== 0 || now.done <= before.done || now.changes || now.branch !== before.branch) return 'stopped';
+  return now.state === 'approved' ? 'passed' : 'failed';
+}
+
+// The end of a run over several works: a line for each chapter, and what all of it cost.
+export type Line = { name: string; result: string; cost?: number };
+export const summary = (lines: Line[]) =>
+  [
+    ...lines.map((l) => `${l.name}: ${l.result}${l.cost === undefined ? '' : ` ($${l.cost.toFixed(2)})`}`),
+    `Checks: $${lines.reduce((sum, l) => sum + (l.cost ?? 0), 0).toFixed(2)} at list price.`,
+  ].join('\n');
+
+export function costOf(output: string): number | undefined {
+  try {
+    const { total_cost_usd: cost } = JSON.parse(output);
+    return typeof cost === 'number' ? cost : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 // What the session said at its end, its cost and its time.
 export function reportOf(output: string): string {
   try {
@@ -120,45 +159,111 @@ function lock() {
   };
 }
 
+const look = (stage: Stage, slug: string, chapter: number): Promise<Situation> =>
+  withDb(DATA, async (db) => {
+    const records = await recordsFor(db, slug, chapter);
+    return {
+      state: stateOf(records),
+      branch: git('branch', '--show-current'),
+      changes: git('status', '--porcelain'),
+      done: records.reviews.filter((x) => x.stage === stage && x.verdict !== null).length,
+      failures: failuresOf(records),
+      open: records.findings.filter(blocks).length,
+    };
+  });
+
+type Held = ReturnType<typeof lock>;
+
+async function runStage(claude: string, held: Held, stage: Stage, slug: string, chapter: number, before: Situation) {
+  // QS_STAGE tells scripts/stop-hook.ts that this session does one stage and does not merge.
+  const child = Bun.spawn([claude, ...claudeArgs(stage, slug, chapter)], {
+    env: { ...process.env, QS_STAGE: stage },
+    stdin: 'ignore',
+    stdout: 'pipe',
+    stderr: 'inherit',
+  });
+  held.add(child.pid);
+  const kill = () => child.kill();
+  for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, kill);
+  const output = await new Response(child.stdout).text();
+  const code = await child.exited;
+  for (const signal of ['SIGINT', 'SIGTERM'] as const) process.off(signal, kill);
+  console.log(reportOf(output));
+  // What the records say counts, not what the session said.
+  const now = await look(stage, slug, chapter);
+  const wrong = problems(stage, before, now);
+  console.log(`\n${slug} chapter ${chapter} after ${stage}: ${now.state} (claude exit code ${code}).`);
+  if (wrong.length) console.log(wrong.join('\n'));
+  return { ok: code === 0 && !wrong.length, outcome: outcomeOf(before, now, code), cost: costOf(output) };
+}
+
+// Checks every chapter of the works that is not approved yet. A failed one does not stop the others.
+async function verifyAll(claude: string, held: Held, slugs: string[]): Promise<boolean> {
+  // A typing error in the last work stops all of it, before anything is paid for.
+  const chapters = await withDb(DATA, async (db) => {
+    for (const slug of slugs) await requireWork(db, slug);
+    const missing = await missingChapters(db);
+    const found: { slug: string; chapter: number; missing: boolean }[] = [];
+    for (const slug of slugs) {
+      const saved = [...((await loadRecords(db, slug)).get(slug)?.keys() ?? [])];
+      const absent = missing.get(slug) ?? [];
+      if (!saved.length && !absent.length) throw new Error(`${slug} has no chapters.`);
+      for (const chapter of [...saved, ...absent].sort((a, b) => a - b))
+        found.push({ slug, chapter, missing: absent.includes(chapter) });
+    }
+    return found;
+  });
+  const lines: Line[] = [];
+  let ok = true;
+  let stopped = false;
+  for (const { slug, chapter, missing } of chapters) {
+    const name = `${slug} ${chapter}`;
+    if (stopped || missing) {
+      ok = false;
+      lines.push({ name, result: missing ? 'not started: it is not translated yet' : 'not started' });
+      continue;
+    }
+    try {
+      const before = await look('verify', slug, chapter);
+      if (before.state === 'approved') {
+        lines.push({ name, result: 'approved before' });
+        continue;
+      }
+      const problem = refusal('verify', before);
+      if (problem) {
+        ok = false;
+        lines.push({ name, result: `not started: ${problem}` });
+        // These two are true for every other chapter too.
+        stopped = Boolean(before.changes) || !before.branch || before.branch === 'main';
+        continue;
+      }
+      const { outcome, cost } = await runStage(claude, held, 'verify', slug, chapter, before);
+      lines.push({ name, result: outcome === 'stopped' ? 'STOPPED, see above' : outcome, cost });
+      if (outcome !== 'passed') ok = false;
+      stopped = outcome === 'stopped';
+    } catch (error) {
+      // What was checked and paid for before still has to be in the summary.
+      ok = false;
+      stopped = true;
+      lines.push({ name, result: `STOPPED: ${messageOf(error)}` });
+    }
+  }
+  console.log(`\n${summary(lines)}`);
+  return ok;
+}
+
 async function main(argv: string[]): Promise<number> {
-  const { stage, slug, chapter } = parse(argv);
+  const { stage, slugs, chapter } = parse(argv);
   const claude = Bun.which('claude');
   if (!claude) throw new Error('The `claude` command is not on the PATH.');
-  const look = (): Promise<Situation> =>
-    withDb(DATA, async (db) => {
-      const records = await recordsFor(db, slug, chapter);
-      return {
-        state: stateOf(records),
-        branch: git('branch', '--show-current'),
-        changes: git('status', '--porcelain'),
-        done: records.reviews.filter((x) => x.stage === stage && x.verdict !== null).length,
-        failures: failuresOf(records),
-        open: records.findings.filter(blocks).length,
-      };
-    });
   const held = lock();
   try {
-    const before = await look();
+    if (chapter === undefined) return (await verifyAll(claude, held, slugs)) ? 0 : 1;
+    const [slug] = slugs;
+    const before = await look(stage, slug, chapter);
     const problem = refusal(stage, before);
     if (problem) throw new Error(problem);
-    // QS_STAGE tells scripts/stop-hook.ts that this session does one stage and does not merge.
-    const child = Bun.spawn([claude, ...claudeArgs(stage, slug, chapter)], {
-      env: { ...process.env, QS_STAGE: stage },
-      stdin: 'ignore',
-      stdout: 'pipe',
-      stderr: 'inherit',
-    });
-    held.add(child.pid);
-    for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => child.kill());
-    const output = await new Response(child.stdout).text();
-    const code = await child.exited;
-    console.log(reportOf(output));
-    // What the records say counts, not what the session said.
-    const now = await look();
-    const wrong = problems(stage, before, now);
-    console.log(`\n${slug} chapter ${chapter} after ${stage}: ${now.state} (claude exit code ${code}).`);
-    if (wrong.length) console.log(wrong.join('\n'));
-    return code === 0 && !wrong.length ? 0 : 1;
+    return (await runStage(claude, held, stage, slug, chapter, before)).ok ? 0 : 1;
   } finally {
     held.release();
   }

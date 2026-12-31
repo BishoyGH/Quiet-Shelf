@@ -1,8 +1,18 @@
 import { expect, test } from 'bun:test';
-import { claudeArgs, parse, problems, refusal, reportOf, type Situation } from '../scripts/session';
+import {
+  claudeArgs,
+  costOf,
+  outcomeOf,
+  parse,
+  problems,
+  refusal,
+  reportOf,
+  type Situation,
+  summary,
+} from '../scripts/session';
 
 test('only the three stages, a slug and a chapter number are accepted', () => {
-  expect(parse(['review', 'vanka', '1'])).toEqual({ stage: 'review', slug: 'vanka', chapter: 1 });
+  expect(parse(['review', 'vanka', '1'])).toEqual({ stage: 'review', slugs: ['vanka'], chapter: 1 });
   for (const argv of [
     [],
     ['review', 'vanka'],
@@ -12,6 +22,21 @@ test('only the three stages, a slug and a chapter number are accepted', () => {
     ['review', 'vanka; rm', '1'],
     ['verify', 'vanka', '0'],
     ['verify', 'vanka', '1', 'the reviewer changed paragraph 3'],
+  ])
+    expect(() => parse(argv)).toThrow();
+});
+
+test('only the check takes several works, without chapter numbers', () => {
+  expect(parse(['verify', 'vanka'])).toEqual({ stage: 'verify', slugs: ['vanka'] });
+  expect(parse(['verify', 'vanka', 'misery', 'vanka'])).toEqual({ stage: 'verify', slugs: ['vanka', 'misery'] });
+  for (const argv of [
+    ['verify'],
+    ['verify', '1'],
+    ['verify', 'vanka', '1', 'misery'],
+    ['verify', 'vanka', 'misery', '1'],
+    ['verify', 'vanka', 'Misery'],
+    ['review', 'vanka', 'misery'],
+    ['audit', 'vanka', 'misery'],
   ])
     expect(() => parse(argv)).toThrow();
 });
@@ -71,4 +96,27 @@ test('the cost of a session is shown, and an answer in another form is not lost'
   });
   expect(reportOf(failed)).toBe(failed);
   expect(reportOf('Error: no sign-in')).toBe('Error: no sign-in');
+});
+
+test('in a run over several works a failed check goes on, and a disturbed one stops', () => {
+  const failed: Situation = { ...ready, done: 1, failures: 1, open: 1 };
+  expect(outcomeOf(ready, { ...ready, state: 'approved', done: 1 }, 0)).toBe('passed');
+  expect(outcomeOf(ready, failed, 0)).toBe('failed');
+  expect(outcomeOf(ready, ready, 0)).toBe('stopped'); // no verdict, as at a usage limit
+  expect(outcomeOf(ready, failed, 1)).toBe('stopped');
+  expect(outcomeOf(ready, { ...failed, changes: '?? x' }, 0)).toBe('stopped');
+  expect(outcomeOf(ready, { ...failed, branch: 'main' }, 0)).toBe('stopped');
+});
+
+test('the summary has each chapter and the total cost', () => {
+  expect(costOf(JSON.stringify({ total_cost_usd: 0.5 }))).toBe(0.5);
+  expect(costOf('Error: no sign-in')).toBeUndefined();
+  const lines = [
+    { name: 'vanka 1', result: 'approved before' },
+    { name: 'misery 1', result: 'passed', cost: 0.5 },
+    { name: 'the-bet 1', result: 'failed', cost: 1 },
+  ];
+  expect(summary(lines)).toBe(
+    'vanka 1: approved before\nmisery 1: passed ($0.50)\nthe-bet 1: failed ($1.00)\nChecks: $1.50 at list price.',
+  );
 });

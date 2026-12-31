@@ -9,11 +9,11 @@ What is still to do: owner decisions, translations, launch and Android. It is th
 - Take a task whose **Needs** are all done: a task that is not in this file any more is finished. One task is one pull request, unless the task says otherwise.
 - Work on a task only as it is described. One that turns out wrong or too big is edited here first.
 - The pull request that finishes a task removes it from this file, and only when everything under **Done when** is true. A lesson that lasts goes to the document where it is needed, and a decision to the table below.
-- New work goes into the right part with the next free number. Numbers are never reused: the next ones are P0.10, P1.7, P2.12, P3.4, P4.9, P5.12, P6.42, P7.19, P8.6 and BUG.13.
+- New work goes into the right part with the next free number. Numbers are never reused: the next ones are P0.10, P1.7, P2.12, P3.4, P4.9, P5.13, P6.42, P7.19, P8.6 and BUG.13.
 
 ## Start here
 
-1. **P6** Translate the works in the order of the queue, a few at a time (`/translate`). A work is published after one independent check; the owner's later remarks go in with `/correct`.
+1. **P6** Translate the works in the order of the queue, 10 at a time (`/translate`). A work is published after one independent check; the owner's later remarks go in with `/correct`.
 2. **P7** The first deployment, once its owner decisions are made.
 3. **P0** Owner decisions, at any time. Only launch waits for them.
 
@@ -35,6 +35,7 @@ What is still to do: owner decisions, translations, launch and Android. It is th
 | Scope | Every work is translated again from its original with `qs draft`. The old texts of the 195 works outside the launch set were removed on 2026-12-24, so that they cannot influence the new ones (owner decision); they are in git, commit `afbcc89`. |
 | Illustrations | None inside the works; the drawn covers stay (owner decision, 2026-12-24). The scene of a theme may appear around a work, such as at its end, never beside or between its text (owner decision, 2026-12-27). |
 | Review depth | One check of every paragraph against the original by a session that had no part in the text. It judges the meaning in context, not the words. A line-by-line review before it only when the owner asks (owner decision, 2026-12-31; replaces the two stages of 2026-12-23 and the standing approval of 2026-12-29 for new texts). |
+| Size of a run | `/translate` takes 10 works, up to about $40 at list price with one check of each chapter, or the number or works that the owner types. They are merged in groups of up to 5, each with its own pull request (owner decision, 2026-12-31). |
 | Publishing | Only approved chapters. A work appears when all its chapters are translated and approved. |
 | Growth | A target of 1,000 works, 700 stories, 150 novels and 150 non-fiction books, split by first genre (`qs candidate targets`). It is reached in stages of 50, 100, 250, 500 and 1,000 works, each with all three forms; after each one, the cost and what the owner liked decide the next. Non-fiction whose science or history is outdated gets a short note for the reader. New works wait in a separate list of candidates and enter the library only when their group is to be translated (owner decision, 2026-12-24). |
 | Licence | Translations CC0, code MIT. |

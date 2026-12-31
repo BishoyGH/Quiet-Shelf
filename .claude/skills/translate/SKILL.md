@@ -1,7 +1,7 @@
 ---
 name: translate
 description: Translate the next works of the queue with `qs draft`, or the works named, and publish them, from the queue to the merge.
-argument-hint: "[slug ...]"
+argument-hint: "[number | slug ...]"
 model: opus
 effort: medium
 disable-model-invocation: true
@@ -11,17 +11,23 @@ disable-model-invocation: true
 
 One command, without a question in between. `qs draft` translates, in calls of its own: do not translate a chapter yourself. The owner does not read the texts before they are published. A separate session checks each one, and what you change yourself needs the same care.
 
-**Do not end your turn before the merge.** The model set above lasts for one turn: after it, the session's own model goes on. Wait for a long command inside the turn, as step 3 shows, also for `gh pr checks --watch`.
+**Do not end your turn before the last group is merged.** The model set above lasts for one turn: after it, the session's own model goes on. Wait for a long command inside the turn, as step 3 shows, also for `gh pr checks --watch`.
 
 ## 1. Choose
 
-With slugs above, the owner has chosen: take them all, whatever they cost.
+- **Slugs above:** the owner has chosen. Take them all, whatever they cost.
+- **A number above:** run `bun run --silent qs queue` and take that many of the first works that are `waiting`, whatever they cost.
+- **Nothing above:** take the first 10 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. Its last line is the total, with one check of each chapter (if it says `NOT COUNTED`, run it again first, and leave out a work that stops again); it may be about $40 at list price (a failed check has to be repeated and comes on top). Leave out works from the end until it fits. If one work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`.
 
-Without slugs: run `bun run --silent qs queue`, take the first 5 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. The total, which includes one check of each chapter, may be about $10 at list price (a failed check has to be repeated and comes on top): leave out works from the end until it fits. If the first work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`. Start without asking.
+This list is fixed for the whole run. Divide it, in its order, into groups of up to 5 works; a work with more than 5 chapters is a group of its own. Do steps 2 to 6 for one group, up to its merge, and then for the next one, so that a stop in the middle leaves only one group unfinished (owner decision, 2026-12-31). Start without asking, and do not ask between groups.
 
-## 2. Prepare
+Keep the list with its groups in a file in the scratchpad, and write there, for each work, its state, what the translation and each check cost, and what was corrected: the result needs it, and a long run may lose it from the conversation.
 
-1. `git status` must be clean. Update `main` and make the branch `text/<first slug>` (if an unmerged one from an earlier run holds these works, go on there), in a worktree of your own if another session works in this folder. Claim the works: `bun run --silent qs queue start <slugs>`. If it says that one is already started, another session may have it: take the next one instead. When this batch is one that you go on with, leave out this command. `qs queue stop <slug>` for a work that you give up before its text is saved.
+## 2. Prepare the group
+
+`<slugs>` is from here on the works of this group.
+
+1. `git status` must be clean. Update `main` and make the branch `text/<first slug of the group>` (if an unmerged one from an earlier run holds these works, go on there), in a worktree of your own if another session works in this folder. Claim the works: `bun run --silent qs queue start <slugs>`. If it says that one is already started, another session may have it: leave it out and name it in the result. When you go on with an earlier run, claim only the works that are still `waiting`: the others are its own. `qs queue stop <slug>` for a work that you give up before its text is saved.
 2. `bun run --silent qs draft <slugs> --plan`. The translator uses these names exactly as they are, and they come from the old translations. Correct a name only if it is wrong, hard to read, or spelled in two ways, with `bun run qs glossary set <id> --arabic <name>`; use the usual Arabic form of a well-known name. A work with several chapters: translate chapter 1 first (`--chapter 1`), and add its new names with `qs glossary add` before the rest.
 3. Commit a change to the glossary.
 
@@ -35,7 +41,7 @@ Then wait in the foreground (`timeout` of the Bash tool: 600000), and repeat thi
 
 `timeout 580 sh -c 'until grep -q "^draft ended" <log>; do sleep 5; done'`
 
-Do not look at the log before that. If the draft stopped (a busy website), run it again: nothing that was paid for is lost. At a plan limit, commit what is saved, tell the owner to type `/translate <slugs>` with all the slugs of this batch when the limit is over (without slugs it would start other works), and stop. A run for works that are translated already answers "nothing to translate" and shows the report.
+Do not look at the log before that. If the draft stopped (a busy website), run it again: nothing that was paid for is lost. At a plan limit, commit what is saved, tell the owner to type `/translate <slugs>` when the limit is over, with the slugs of every work of the run that is not merged yet, this group first, but without those that you gave up as unpublished (without slugs it would start other works), and stop. A run for works that are translated already answers "nothing to translate" and shows the report.
 
 ## 4. Settle the report
 
@@ -61,25 +67,25 @@ Every chapter is compared with its original, paragraph by paragraph, by a sessio
 
 1. `bun run qs check <slug>`, this time with its links, passes; `bun run qs status <slug>` says `checked` for every chapter; every point of the report is settled.
 2. Commit everything as `translate: <slugs>`. Do not name remarks or doubts in the message: the checking session must judge the text without them.
-3. For each chapter, one after the other, in the background with a log and the same waiting as in step 3: `bun run session verify <slug> <n>`. It takes 1 to 5 minutes for a short story. Until it ends, change nothing in this folder. It commits its own records, and prints its cost.
-4. **Passed** (exit 0): the chapter is approved. Leave its text alone: a change of one word cancels the approval. Minor remarks stay open.
-5. **Failed:** `bun run qs fix <slug> <n>` lists the findings. For each one, read the paragraph and its original. Correct the text from its meaning, or keep it if the finding is wrong. Look for the same fault in the rest of the work. Save, align and check as in step 4 of this skill, then answer each critical and major finding, and the minor ones that you corrected:
+3. One command for the whole group, in the background with a log and the same waiting as in step 3: `bun run session verify <slugs>`. It checks every chapter that is not approved yet, each in a new session, one after the other, about 5 minutes for a short story. A failed chapter does not stop the others. Until it ends, change nothing in this folder. The sessions commit their own records. Read only the end of the log: a line for each chapter, and the cost.
+4. **Passed:** the chapter is approved. Leave its text alone: a change of one word cancels the approval. Minor remarks stay open.
+5. **Failed:** answer the findings of all failed chapters before you start again. `bun run qs fix <slug> <n>` lists them. For each one, read the paragraph and its original. Correct the text from its meaning, or keep it if the finding is wrong. Look for the same fault in the rest of the work. Save, align and check as in step 4 of this skill, then answer each critical and major finding, and the minor ones that you corrected:
    - corrected: `bun run qs fix <slug> <n> --id <id> --after "<the words now in the text>"`
    - the finding is wrong: `bun run qs fix <slug> <n> --id <id> --status rejected --reason "<why, from the original>"`
 
-   Commit, and start the check again. A new session compares the whole chapter and judges your answers.
-6. After 3 failed checks of a chapter, the work stays unpublished in the same pull request and is reported. If a session ended without a verdict (a limit of the plan, for example), that is not a failure: start it again.
+   Commit, and run the same command again: it passes by the approved chapters. A new session compares each of the others whole and judges your answers.
+6. After 3 failed checks of a chapter, the work stays unpublished in the same pull request and is reported; the other works of the group are published. `STOPPED` means that a session ended without a verdict or left the folder in disorder. That is not a failure: look at the log, put the folder in order, and start the command again. At a plan limit, do as in step 3.
 
 Never add an exception (`qs allow add`) or reject a finding only to get a work through.
 
-## 6. Publish
+## 6. Publish the group
 
-1. If a quotation in `src/data/quotes.ts` comes from one of these works, copy its new wording. At most one new line for the whole batch.
-2. When the last work of a batch is approved, remove its row from `TASKS.md`.
-3. Commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). Look at one page of the batch at phone width before the merge.
+1. If a quotation in `src/data/quotes.ts` comes from one of these works, copy its new wording. At most one new line for the whole run.
+2. When the last work of a batch in `TASKS.md` (`qs status <batch>`) is approved, remove its row from `TASKS.md`.
+3. Commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). Look at one page of the group at phone width before the merge.
 
-If no work was approved, leave the pull request open and say why.
+If no work of the group was approved, leave its pull request open with the reason. In both cases go on with the next group, from step 2.
 
 ## 7. Result
 
-In the owner's language and in a few lines: the titles that are published, the cost of the translation and of the checks, what the checks found and what was corrected for it, and each work that is not, with the reason and the passage concerned. Then: `/correct <remarks>` for anything that they notice later, and a new session with `/translate` for the next works.
+Once, after the last group, in the owner's language: a table with a row for each work (title, published or not, cost of the translation, number and cost of the checks) and the total. Below it, in a few lines, what the checks found and what was corrected for it, and each work that is not published, with the reason and the passage concerned. Then: `/correct <remarks>` for anything that they notice later, and a new session with `/translate` for the next works.
