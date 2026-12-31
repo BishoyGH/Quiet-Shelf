@@ -85,6 +85,9 @@ test('the plan shows words and names, and changes nothing', async () => {
     'cats: 2 chapters, 54 words, about $0.06 at list price: $0.03 for the translation and $0.03 for one check.',
   );
   expect(out).toContain('name: Mr Smith = السيد سميث (g1)');
+  expect(out).not.toContain('Total');
+  const both = await draft(['cats', 'dogs', '--plan', ...args], () => translator(steps));
+  expect(both).toEndWith('Total: 2 works, 108 words, about $0.12 at list price.');
   expect(steps).toEqual([]);
   expect((await read()).rows).toEqual([]);
 });
