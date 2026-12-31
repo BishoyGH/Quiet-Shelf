@@ -1,0 +1,219 @@
+{
+  "slug": "alices-adventures-in-wonderland",
+  "kind": "novel",
+  "title": "مغامرات أليس في بلاد العجائب",
+  "original": "Alice's Adventures in Wonderland",
+  "byline": "لويس كارول",
+  "bylineOriginal": "Lewis Carroll",
+  "year": "1865",
+  "blurb": "تتبع طفلة أرنبًا أبيض يحمل ساعة إلى جُحر عميق، فتجد نفسها في عالم تتبدّل فيه الأحجام والمنطق، وتلتقي صانع قبعات مجنونًا وقطًّا يختفي وملكة لا تكفّ عن الأمر بقطع الرؤوس.",
+  "color": "#3a4a5c",
+  "addedAt": "2026-12-17T11:44:57.000Z",
+  "position": 162,
+  "batch": "B23",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "لويس كارول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    },
+    {
+      "genre": "حكايات شعبية",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "61941fbddcd8a49f",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "edition": null,
+      "rights": null,
+      "textHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السقوط في جُحر الأرنب",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 34,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [
+        {
+          "after": 24,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 25,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 26,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 34,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 34,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 34,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "بِركة الدموع",
+      "note": null,
+      "sourceFrom": 39,
+      "sourceTo": 64,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "سباق الدوران وحكاية طويلة الذيل",
+      "note": null,
+      "sourceFrom": 66,
+      "sourceTo": 113,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الأرنب يُرسل بيل الصغير",
+      "note": null,
+      "sourceFrom": 115,
+      "sourceTo": 156,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "نصيحة من يرقة",
+      "note": null,
+      "sourceFrom": 158,
+      "sourceTo": 235,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [
+        {
+          "after": 210,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 211,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 212,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "خنزير وفلفل",
+      "note": null,
+      "sourceFrom": 237,
+      "sourceTo": 316,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [
+        {
+          "after": 276,
+          "text": "**الجوقة**"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "حفلة شاي مجنونة",
+      "note": null,
+      "sourceFrom": 318,
+      "sourceTo": 422,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "ساحة الكروكيه عند الملكة",
+      "note": null,
+      "sourceFrom": 424,
+      "sourceTo": 494,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "حكاية السلحفاة المزيّفة",
+      "note": null,
+      "sourceFrom": 496,
+      "sourceTo": 587,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "رقصة الكركند",
+      "note": null,
+      "sourceFrom": 589,
+      "sourceTo": 669,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "من سرق الفطائر؟",
+      "note": null,
+      "sourceFrom": 671,
+      "sourceTo": 744,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "شهادة أليس",
+      "note": null,
+      "sourceFrom": 746,
+      "sourceTo": 816,
+      "sourceHash": "a9d45c3aab3f50f7d1188e77ad976aaacc3df77a108fedd24f0f5c4e6ad31ad6",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

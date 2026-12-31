@@ -1,0 +1,60 @@
+{
+  "slug": "the-death-of-a-government-clerk",
+  "kind": "story",
+  "title": "موت موظف",
+  "original": "The Death of a Government Clerk",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1883",
+  "blurb": "يعطس موظف صغير في المسرح فيصيب رذاذه صلعة جنرال، ثم لا يكفّ عن الاعتذار حتى يقضي اعتذاره عليه.",
+  "color": "#4f3f56",
+  "addedAt": "2026-12-19T08:35:32.000Z",
+  "position": 82,
+  "batch": "B12",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-af69-7594-bb40-a839571f8362",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D1%87%D0%B8%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 2, pp. 164—166",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "deeee84747d615def34ff01c8e715ca8dab0ed836c061c9ddb29f5d7ca877565"
+    },
+    {
+      "id": "e6999138e7f8bf91",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "موت موظف",
+      "note": null,
+      "sourceFrom": 10,
+      "sourceTo": 39,
+      "sourceHash": "deeee84747d615def34ff01c8e715ca8dab0ed836c061c9ddb29f5d7ca877565",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

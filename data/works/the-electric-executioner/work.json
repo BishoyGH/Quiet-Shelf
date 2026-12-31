@@ -1,0 +1,55 @@
+{
+  "slug": "the-electric-executioner",
+  "kind": "story",
+  "title": "المُعدِم الكهربائي",
+  "original": "The Electric Executioner",
+  "byline": "أدولف دي كاسترو، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Adolphe de Castro, revised by H. P. Lovecraft",
+  "year": "1930",
+  "blurb": "مدقّق حسابات يطارد موظفًا هاربًا في المكسيك عام ١٨٨٩، فيجد نفسه ليلة كاملة في مقصورة قطار مع مخترع مجنون يريد أن يجرّب عليه كرسيه الكهربائي.",
+  "color": "#4a3f2a",
+  "addedAt": "2026-12-17T06:58:34.000Z",
+  "position": 149,
+  "batch": "B07",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "أدولف دي كاسترو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "0dffaa28e50f5d58",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Electric_Executioner",
+      "edition": null,
+      "rights": null,
+      "textHash": "8ea69c928f4a3b1438d258ba054736c29c0571f69bcc5f2363459d8c75fa5528"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المُعدِم الكهربائي",
+      "note": "warning: contempt for Mexicans and Native Americans",
+      "sourceFrom": 5,
+      "sourceTo": 77,
+      "sourceHash": "8ea69c928f4a3b1438d258ba054736c29c0571f69bcc5f2363459d8c75fa5528",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

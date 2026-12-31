@@ -1,0 +1,72 @@
+{
+  "slug": "the-horror-in-the-burying-ground",
+  "kind": "story",
+  "title": "الرعب في المقبرة",
+  "original": "The Horror in the Burying-Ground",
+  "byline": "هيزل هيلد، بتنقيح هـ. ف. لافكرافت",
+  "bylineOriginal": "Hazel Heald, revised by H. P. Lovecraft",
+  "year": "1937",
+  "blurb": "في قرية نصف مهجورة يروي المتسكعون همسًا حكاية جنازتين في يوم واحد: متعهد دفن يحقن نفسه بسائل تحنيط جديد، وسكير مات فجأة، وأخت صامتة.",
+  "color": "#2f3b2c",
+  "addedAt": "2026-12-16T20:46:46.000Z",
+  "position": 6,
+  "batch": "B07",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هيزل هيلد",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "47029cf12ee9d3f9",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/76113",
+      "edition": null,
+      "rights": null,
+      "textHash": "56b844cc0b52c35a16d39de4caf9ec9b4bdf1227a673d3c0f83ccc3190437ee9"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرعب في المقبرة",
+      "note": null,
+      "sourceFrom": 5,
+      "sourceTo": 68,
+      "sourceHash": "56b844cc0b52c35a16d39de4caf9ec9b4bdf1227a673d3c0f83ccc3190437ee9",
+      "marks": [
+        {
+          "after": 12,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 27,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 34,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 53,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "saved": "b8fc8550884472c8d98f8c14ee31c7ccdd661ba9b0f4d25b5d0c2cd75cdec871",
+      "draftSession": null
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2a363-ace7-718c-9b02-ece757449fb3",
+      "chapter": 1,
+      "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8"
+    },
+    {
+      "id": "01a2a6cf-8d62-767b-a718-86aef77dd29a",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    },
+    {
+      "id": "01a2a6d1-5229-7519-afe3-1121036462ef",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049"
+    }
+  ],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
+      "matches": "1: 2:8 3:9 4:10 5:11 6:12 7:13 8:14 9:15 10:16 11:17 12:18 13:19 14:20 15:21 16:22 17:23 18:24 19:25 20:26 21:27 22:28 23:29 24:30 25:31 26:32 27:33 28:34 29:35 30:36 31:37 32:38 33:39 34:40 35:41 36:42 37:43",
+      "reasons": {
+        "1:": "Not text: the author's line that this site adds."
+      }
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a29df5-4fc9-70c8-b7dc-c6277587bf7a",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T13:33:49.385Z"
+    },
+    {
+      "id": "01a29e50-8fc3-745d-9ead-68aed59dc45f",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "d93ebeff-581f-4aed-829d-67f7bfe54aaf",
+      "at": "2026-12-22T15:13:29.539Z"
+    },
+    {
+      "id": "01a2a363-d9e7-7797-9820-d5769f5f2bca",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "ac9ef228-e5bd-44b6-a492-9fd6086dbae8",
+      "at": "2026-12-23T14:52:39.783Z"
+    },
+    {
+      "id": "01a2a6cf-8e73-7356-9677-2aac1ba5acfa",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:49:10.003Z"
+    },
+    {
+      "id": "01a2a6d1-531a-7407-aa79-853778745fb3",
+      "chapter": 1,
+      "sourceId": "b1db450624536922",
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "at": "2026-12-24T06:51:05.887Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "dialect",
+      "version": 3,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "36d95078fe746ec646dbe3319d236a592e23d81a492bfe6ab7cbfb3160d625ea",
+      "name": "metadata",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    }
+  ],
+  "ownerApprovals": [
+    {
+      "id": "01a2a6e1-f396-745a-b156-201bcaaec91d",
+      "chapter": 1,
+      "session": "027b545a-f34b-5a76-aaf0-a94ca7a02049",
+      "sourceHash": "5d679a2ab8d31f4ffa38a3f7f0c82b7479ba07326c6b085a29e009bb6c1aa4a7",
+      "textHash": "b8fc8550884472c8d98f8c14ee31c7ccdd661ba9b0f4d25b5d0c2cd75cdec871",
+      "reason": "The owner chose on 2026-12-24 to approve the launch set on their own reading plus the automatic checks. They read some of the works, not all; each chapter was compared with its original by a separate call of qs translate.",
+      "at": "2026-12-24T07:09:15.541Z"
+    }
+  ]
+}

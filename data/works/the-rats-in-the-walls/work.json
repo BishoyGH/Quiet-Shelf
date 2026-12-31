@@ -1,0 +1,42 @@
+{
+  "slug": "the-rats-in-the-walls",
+  "kind": "story",
+  "title": "الجرذان في الجدران",
+  "original": "The Rats in the Walls",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1924",
+  "blurb": "وارث يرمّم دير أجداده القديم في إنجلترا، فتبدأ الجرذان تركض في جدرانه وتقوده إلى ما تحت الدير.",
+  "color": "#4a4a3a",
+  "addedAt": "2026-12-09T11:22:55.000Z",
+  "position": 52,
+  "batch": "B01",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "950311e7470e7e0b",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Weird_Tales/Volume_3/Issue_3/The_Rats_in_the_Walls",
+      "edition": null,
+      "rights": null,
+      "textHash": "c6bbcf019a81a86fbdc7d0da455ac3af68fe019dbaaa7380d703d73b263bd357"
+    }
+  ]
+}

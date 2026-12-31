@@ -1,9 +1,10 @@
 // Fails when a change takes a published work off the site by mistake, for example by editing an approved chapter:
-//   bun run check:published <commit>    (compares data/dump/ with the one in that commit)
-// What was published then is asked of the code of that commit, because the checks and the dump format can change.
+//   bun run check:published <commit>    (compares data/ with the one in that commit)
+// What was published then is asked of the code of that commit, because the checks and the files can change.
 import { existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { lostWorks, withDump } from '../tools/review/published';
+import { lostWorks } from '../tools/review/published';
+import { DATA, withDb } from '../tools/store/files';
 
 const RULE = 'tools/review/published.ts';
 
@@ -28,7 +29,7 @@ try {
   if (!existsSync(join(dir, RULE))) console.log(`${commit} is older than the publishing gate: nothing to compare.`);
   else {
     const before: string[] = JSON.parse(run([process.execPath, RULE], { cwd: dir }).toString());
-    const lost = await withDump((db) => lostWorks(before, db));
+    const lost = await withDb(DATA, (db) => lostWorks(before, db));
     console.log(`Works published in ${commit}: ${before.length}. Lost since: ${lost.length}.`);
     if (lost.length) {
       console.error(`${lost.join('\n')}\nReview and verify them again before merging (\`bun run qs status <slug>\`).`);

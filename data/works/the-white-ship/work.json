@@ -1,0 +1,55 @@
+{
+  "slug": "the-white-ship",
+  "kind": "story",
+  "title": "السفينة البيضاء",
+  "original": "The White Ship",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1919",
+  "blurb": "حارس منارة يتبع سفينة بيضاء تأتي من الجنوب كلما اكتمل القمر، فيمرّ بأراضي الحلم والخيال والأمل، ويدفعه شوقه إلى كاثوريا الغامضة إلى ما وراء أعمدة البازلت.",
+  "color": "#3a5a6a",
+  "addedAt": "2026-12-17T06:36:10.000Z",
+  "position": 111,
+  "batch": "B05",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "غموض",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "927c5f0c03eb53e7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/30637",
+      "edition": null,
+      "rights": null,
+      "textHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "السفينة البيضاء",
+      "note": null,
+      "sourceFrom": 915,
+      "sourceTo": 933,
+      "sourceHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -8,7 +8,7 @@ This file is in every session, so it holds only what every session needs. Read t
 |---|---|
 | Translate the next works and publish them | `/translate`, typed by the owner |
 | Correct what the owner noticed in a text | `/correct <remarks>`, typed by the owner |
-| The database, `qs`, sources, alignment, checks, reviews | `docs/qs.md`; `bun run qs` lists the options |
+| The files in `data/`, `qs`, sources, alignment, checks, reviews | `docs/qs.md`; `bun run qs` lists the options |
 | Pages, styles, scripts, service worker | `.claude/rules/site.md` (loads by itself with files in `src/`) |
 | Tasks and owner decisions | `TASKS.md` |
 
@@ -18,7 +18,7 @@ This file is in every session, so it holds only what every session needs. Read t
 
 - One kind of work per session. After a batch or a task, tell the owner to start a new session.
 - Translate only with `qs draft`. Never translate a chapter in the session itself, and do not read a whole chapter or source when a few paragraphs answer the question (`--from`, `--to`).
-- Do not read `data/dump/`: ask `qs` for the one thing you need.
+- Do not read whole files of `data/`: ask `qs` for the one thing you need.
 - Run long commands in the background and wait for the end, without looking at them in between.
 - No subagents for translation work.
 
@@ -27,10 +27,10 @@ This file is in every session, so it holds only what every session needs. Read t
 The user gives a task, and approving its plan is the only checkpoint. After that, work through to the merge without asking to continue, commit, open the pull request or merge. A small task given without a plan goes the same way. Do the tasks the user named, then stop and report.
 
 1. **Plan.** Research first, and ask every question here. An owner decision (P0 in `TASKS.md`) works the same way: find the facts, show the sources, what is uncertain and a recommendation, and decide with the user. The verdict goes in the plan; after approval, record it where the task says. If a task depends on an open P0 decision, settle that in the same plan.
-2. **Work** on a new branch from an up-to-date `main`, one pull request per task. If another Claude session is working in this folder (`ListAgents`), use a git worktree of your own: a branch switch would reach that session too. The database is shared by every session and worktree: never work on a work that another session has. For a small open choice, take the sensible option and note it in the pull request.
+2. **Work** on a new branch from an up-to-date `main`, one pull request per task. If another Claude session is working in this folder (`ListAgents`), use a git worktree of your own: a branch switch would reach that session too. Every worktree has its own copy of the texts, so never work on a work that another session has: `qs queue` shows the works that are being translated on this computer. For a small open choice, take the sensible option and note it in the pull request.
 3. **Check:** `bun run check`, `bun run build`, `bun run check:links`. Fix and repeat until they pass.
-4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the standing approval ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or in that work, and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. After every finished verification or audit, also a failed one, take the snapshot (step 5) and commit it: until then git, and so the site, does not show the new state. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
-5. **Commit, push and open the pull request.** After a change to text, `bun run qs snapshot` and commit `data/dump/`. Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
+4. **Review.** Code: the `code-review` skill, then fix the real problems. Text made with `qs draft`: the standing approval ("Translation work" below). Only when the owner asks for a full review of a text: `bun run session review <slug> <n>`, then `bun run session verify <slug> <n>`, on the branch `revise/<slug>`. Each runs one stage in a new Claude session, takes long (run it in the background), and exits 0 only if the chapter reached `reviewed` or `approved`. Until it ends, change nothing in this folder or in that work, and do not switch branches: the session shares them. Never do a stage in a subagent, and do not edit a chapter between its stages. The stage commits its own records, also when it failed. After a failed verification, start again with a new review. If a review says that the page was not seen, look at it yourself.
+5. **Commit, push and open the pull request.** Commit the changes in `data/` with the rest. If `main` changed the same list (such as `data/glossary.json`), merge it, keep the entries of both sides, and run `bun run check:texts`. Tick the task in the same pull request, only if its "Done when" is true, and a checklist item only if it was done. Keep review findings out of commit messages and the pull request text until the chapter is verified.
 6. **Wait for every check** (`gh pr checks <n> --watch`), including the Cloudflare build. If one fails, fix it and push again.
 7. **Merge** with `gh pr merge <n> --merge --match-head-commit <sha>` when all checks are green and the checklist is complete. Then update local `main`.
 
@@ -44,7 +44,7 @@ Leave the pull request open, with the reason in it, only if:
 
 Then commit everything, switch back to `main`, go on with the other named tasks, and report it at the end. Never use `--admin`, skip hooks, weaken a check, force-push `main`, or tick something that was not done.
 
-A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch holds unfinished work. A session started by `bun run session` does only its stage: it records in the database, commits only the files it changed, and does not push, open a pull request or merge.
+A `Stop` hook (`scripts/stop-hook.ts`) sends Claude back once when a branch holds unfinished work. A session started by `bun run session` does only its stage: it commits only its records and the files it changed, and does not push, open a pull request or merge.
 
 ## Commands
 
@@ -56,12 +56,12 @@ Bun is the runtime and package manager (version in `packageManager`). Install wi
 - `bun run icons`: regenerate `public/icons/`
 - `bun run covers [slug ...] [--force]`: draw the missing covers into `public/images/covers/` (tall and wide, committed)
 - `bun run check:published <commit>`: fails if a work published in that commit no longer is (CI runs it on pull requests)
-- `bun run check`: `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
-- `bun run qs snapshot`: write the text of the database to `data/dump/`, which is committed
+- `bun run check`: `check:texts`, `astro check`, Biome (TS, JS, JSON, CSS; `bun run lint`) and `bun test` (`tests/`)
+- `bun run check:texts`: fails if a file in `data/` is invalid, or a chapter was edited by hand and not recorded (`bun run qs save <slug>`)
 
-Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files.
+Verify changes with `bun run check` and `bun run build`. A lefthook pre-commit hook (`lefthook.yml`, installed by `bun install`) runs Biome on staged files, and `check:texts` after a change in `data/`.
 
-The database (Cloudflare D1, shared by all sessions; `bunx wrangler login` once) is the source of truth, and the site is built from it. Change it only with `qs`. Pass Arabic text with `--file <utf-8 file>` from Git Bash: Windows PowerShell 5.1 damages it.
+The files in `data/` are the source of truth, and the site is built from them: `data/works/<slug>/` has the chapters as Markdown, `work.json` and `records.json`. A chapter may be edited in its file, then `bun run qs save <slug>` records it. Change everything else with `qs`, and never write in `records.json` by hand. Pass Arabic text with `--file <utf-8 file>` from Git Bash: Windows PowerShell 5.1 damages it.
 
 ## Translation work
 

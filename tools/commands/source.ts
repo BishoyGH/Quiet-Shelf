@@ -2,18 +2,18 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { and, eq, isNull, or, sql } from 'drizzle-orm';
-import { type Db, guard, type Write, write } from '../../src/db/client';
+import { and, eq, isNull, or } from 'drizzle-orm';
+import { type Db, type Write, write } from '../../src/db/client';
 import { alignmentEdits, alignments, chapters, glossary, sources } from '../../src/db/schema';
 import { nameSigns } from '../checks/terms';
-import { hashText } from '../db/hash';
 import { AUTO_REASON, align, furniture, gaps, isFurniture, isGap, isJudged } from '../source/align';
 import { type Fetcher, fetchSource, fetchUrl, readSource, toParagraphs } from '../source/fetch';
+import { hashText } from '../store/hash';
 import {
   assertReadable,
   clearAlignmentChecks,
   clearChecks,
-  dbOption,
+  dataOption,
   numbered,
   outlineFor,
   paragraphRange,
@@ -42,7 +42,7 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, role: text, accept: { type: 'boolean' }, dir: text, from: text, to: text },
+    options: { ...dataOption, role: text, accept: { type: 'boolean' }, dir: text, from: text, to: text },
   });
   const [action, slug] = positionals;
   const role = values.role ?? 'original';
@@ -52,7 +52,7 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
     );
   const dir = values.dir ?? SOURCES;
   const file = join(dir, slug ?? '', `${role}.txt`);
-  const { row } = await withDb(values.db, (db) => findSource(db, slug, role));
+  const { row } = await withDb(values.data, (db) => findSource(db, slug, role));
 
   if (action === 'status') {
     if (!existsSync(file)) return `${slug} ${role}: not fetched (${row.url}).`;
@@ -86,7 +86,7 @@ export async function source(argv: string[], get: Fetcher = fetchUrl): Promise<s
     writeFileSync(file, body);
   }
   if (row.textHash !== hash)
-    await withDb(values.db, (db) =>
+    await withDb(values.data, (db) =>
       write(db, [
         db.update(sources).set({ textHash: hash }).where(eq(sources.id, row.id)),
         clearChecks(db, row.work), // they looked at the old source
@@ -110,24 +110,6 @@ function recordEdit(db: Db, work: string, chapter: number, sourceId: string, ses
   ];
 }
 
-// The saved alignment must still be the one that was read: a change builds on it.
-function sameRows(db: Db, work: string, chapter: number, sourceId: string, rows: Alignment[]) {
-  const seen = rows
-    .toSorted((a, b) => (a.id < b.id ? -1 : 1))
-    .map((a) =>
-      [a.id, JSON.stringify(a.arabicParagraphs), JSON.stringify(a.sourceParagraphs), a.reason ?? ''].join(' '),
-    )
-    .join('\n');
-  return guard(
-    db,
-    sql`(select coalesce(group_concat(id || ' ' || arabic_paragraphs || ' ' || source_paragraphs || ' ' || coalesce(reason, ''), char(10)), '') from (select * from alignments where work = ${work} and chapter = ${chapter} and source_id = ${sourceId} order by id)) = ${seen}`,
-  );
-}
-
-// The text of the chapter that the alignment is about must still be there.
-const sameText = (db: Db, work: string, chapter: number, hash: string) =>
-  guard(db, sql`exists (select 1 from chapters where work = ${work} and number = ${chapter} and body_hash = ${hash})`);
-
 // Settles a gap of the saved alignment by hand: --reason says why the paragraph has no partner, and --with
 // joins it to its real partner, a paragraph on the other side that the aligner did not match it with.
 async function settleGap(
@@ -150,11 +132,7 @@ async function settleGap(
   const name = given.source === undefined ? `arabic ${Number(given.arabic)}` : `source ${Number(given.source)}`;
   const gap = saved.find((a) => isGap(a) && gapName(a) === name);
   if (!gap) throw new Error(`The saved alignment has no gap at ${name}.`);
-  const writes = [
-    sameText(db, gap.work, gap.chapter, current.chapterHash),
-    sameRows(db, gap.work, gap.chapter, gap.sourceId, saved),
-    ...recordEdit(db, gap.work, gap.chapter, gap.sourceId, session),
-  ];
+  const writes = recordEdit(db, gap.work, gap.chapter, gap.sourceId, session);
   const next = `Run \`qs check ${gap.work}\` again.`;
 
   if (given.reason !== undefined) {
@@ -188,7 +166,7 @@ export async function alignCommand(argv: string[]): Promise<string> {
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       role: text,
       from: text,
       to: text,
@@ -309,8 +287,6 @@ export async function alignCommand(argv: string[]): Promise<string> {
     if (values.save && !same) {
       const session = requireSession(values.session);
       await write(db, [
-        sameText(db, work.slug, number, chapter.bodyHash),
-        sameRows(db, work.slug, number, row.id, saved),
         db.delete(alignments).where(ofChapter),
         ...next.map((a) =>
           db
@@ -343,5 +319,5 @@ export async function alignCommand(argv: string[]): Promise<string> {
       .filter(Boolean)
       .join('\n');
   };
-  return withDb(values.db, run);
+  return withDb(values.data, run);
 }

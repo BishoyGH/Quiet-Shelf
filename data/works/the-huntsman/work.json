@@ -1,0 +1,60 @@
+{
+  "slug": "the-huntsman",
+  "kind": "story",
+  "title": "الصيّاد",
+  "original": "The Huntsman",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "في ظهيرة حارّة تلقى فلاحة زوجها الصيّاد الذي زُوّج بها وهو سكران، فتسأله أن يعود إليها، ويشرح لها لماذا لن يفعل.",
+  "color": "#5c5a3e",
+  "addedAt": "2026-12-17T08:50:31.000Z",
+  "position": 72,
+  "batch": "B12",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-a5a2-70c5-930d-c3e70f4368fe",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%95%D0%B3%D0%B5%D1%80%D1%8C_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 4, pp. 79—83",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "47046b8741a0d2a5679b5316aac9fa1ef1cdb26ed042693c208f181bdfdca726"
+    },
+    {
+      "id": "4db25323620ad89e",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1944",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الصيّاد",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 53,
+      "sourceHash": "47046b8741a0d2a5679b5316aac9fa1ef1cdb26ed042693c208f181bdfdca726",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

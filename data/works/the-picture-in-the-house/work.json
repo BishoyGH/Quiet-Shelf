@@ -1,0 +1,38 @@
+{
+  "slug": "the-picture-in-the-house",
+  "kind": "story",
+  "title": "الصورة في البيت",
+  "original": "The Picture in the House",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1921",
+  "blurb": "مطر غزير يدفع مسافرًا إلى بيت ريفي معزول، وكتاب قديم يفتح على صورة لا يحب أحد النظر إليها.",
+  "color": "#4b3b2e",
+  "addedAt": "2026-12-08T09:04:33.000Z",
+  "position": 7,
+  "batch": "B01",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "d93c6d211a67766a",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79405",
+      "edition": null,
+      "rights": null,
+      "textHash": "d41e28403f6bcb1f60104866894d5a9e5a681cc7056fa8a7e2c32f7bff44cabf"
+    }
+  ]
+}

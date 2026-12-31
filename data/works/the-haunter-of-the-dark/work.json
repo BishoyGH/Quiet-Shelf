@@ -1,0 +1,104 @@
+{
+  "slug": "the-haunter-of-the-dark",
+  "kind": "story",
+  "title": "مطارد الظلام",
+  "original": "The Haunter of the Dark",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1936",
+  "blurb": "كاتب شاب في بروفيدنس يتسلل إلى كنيسة مهجورة على التل المقابل لنافذته، فيجد فيها حجرًا غريبًا وشيئًا لا يحتمل النور. ويوميات تنتهي في ليلة عاصفة.",
+  "color": "#2a2f3d",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "position": 24,
+  "batch": "B02",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "ed85ebdcade53b14",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/73233",
+      "edition": null,
+      "rights": null,
+      "textHash": "3559aa1b6fbfd2e5ed975638142645ff027935eed1109eb623e4211652467162"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مطارد الظلام",
+      "note": null,
+      "sourceFrom": 5,
+      "sourceTo": 112,
+      "sourceHash": "3559aa1b6fbfd2e5ed975638142645ff027935eed1109eb623e4211652467162",
+      "marks": [
+        {
+          "after": 11,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 18,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 25,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 33,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 40,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 62,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 71,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 80,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 88,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 96,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 100,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 112,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

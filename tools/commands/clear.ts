@@ -1,11 +1,11 @@
 // qs clear <slug>... --reason <text>
 import { parseArgs } from 'node:util';
-import { and, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
-import { type Db, guard, type Write, write } from '../../src/db/client';
+import { and, eq, inArray, isNotNull, notInArray } from 'drizzle-orm';
+import { type Db, type Write, write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { AUTO_REASON, isFurniture, SCENE_BREAK } from '../source/align';
 import { toParagraphs } from '../source/fetch';
-import { assertReadable, dbOption, requireWork, withDb } from './shared';
+import { assertReadable, dataOption, requireWork, withDb } from './shared';
 
 type Alignment = Pick<typeof s.alignments.$inferSelect, 'arabicParagraphs' | 'sourceParagraphs' | 'reason'>;
 type Chapter = typeof s.chapters.$inferSelect;
@@ -86,24 +86,13 @@ async function clearWork(
     .where(and(eq(s.sources.work, slug), eq(s.sources.role, 'original')))
     .get();
   const rows = await db.select().from(s.alignments).where(eq(s.alignments.work, slug)).all();
-  // Nothing may have been added since: it would go without an outline.
-  const count = (table: string) => sql`(select count(*) from ${sql.raw(table)} where work = ${slug})`;
   const writes: Write[] = [];
-  for (const table of ['chapters', 'reviews', 'alignments', 'owner_approvals']) {
-    const [row] = await db.all<[number]>(sql`select ${count(table)}`);
-    writes.push(guard(db, sql`${count(table)} = ${row![0]}`));
-  }
   for (const c of chapters) {
     const own = rows.filter((a) => a.chapter === c.number && a.sourceId === original?.id);
     if (own.some((a) => a.chapterHash !== c.bodyHash || a.sourceHash !== original?.textHash))
       throw new Error(`${slug} chapter ${c.number}: align it again first, its alignment is out of date.`);
     const outline = outlineOf(c, own, original?.textHash ?? '');
     writes.push(
-      // The outline is of this text.
-      guard(
-        db,
-        sql`exists (select 1 from chapters where work = ${slug} and number = ${c.number} and body_hash = ${c.bodyHash} and title = ${c.title} and note is ${c.note})`,
-      ),
       db
         .insert(s.chapterOutlines)
         .values(outline)
@@ -125,12 +114,7 @@ async function clearWork(
     s.chapters,
   ])
     writes.push(db.delete(table).where(eq(table.work, slug)));
-  writes.push(
-    db
-      .update(s.works)
-      .set({ clearedReason: reason, evidence: null, translatingSince: null })
-      .where(eq(s.works.slug, slug)),
-  );
+  writes.push(db.update(s.works).set({ clearedReason: reason, translatingSince: null }).where(eq(s.works.slug, slug)));
   return { writes, chapters: chapters.length };
 }
 
@@ -138,11 +122,11 @@ export async function clear(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, reason: { type: 'string' } },
+    options: { ...dataOption, reason: { type: 'string' } },
   });
   if (!positionals.length || values.reason === undefined) throw new Error('Use: qs clear <slug>... --reason <text>');
   const reason = assertReadable(values.reason, '--reason').trim();
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     const slugs: string[] = [];
     for (const slug of new Set(positionals)) slugs.push((await requireWork(db, slug)).slug);
     const noted = (

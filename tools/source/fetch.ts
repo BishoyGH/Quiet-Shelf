@@ -1,6 +1,6 @@
 // Downloads a source text and cleans it into paragraphs separated by one blank line.
 import { readFileSync } from 'node:fs';
-import { normalise } from '../db/hash';
+import { normalise } from '../store/hash';
 
 export type Fetcher = (url: string) => Promise<{ body: string; type: string }>;
 

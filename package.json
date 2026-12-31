@@ -11,18 +11,17 @@
     "preview": "bun --bun astro preview",
     "icons": "bun scripts/make-icons.ts",
     "covers": "bun scripts/covers.ts",
-    "typecheck": "QS_SNAPSHOT=1 bun --bun astro check",
+    "typecheck": "bun --bun astro check",
     "lint": "biome check",
     "test": "bun test",
-    "check": "bun run typecheck && bun run lint && bun run test",
+    "check": "bun run check:texts && bun run typecheck && bun run lint && bun run test",
     "prepare": "lefthook install",
     "qs": "bun tools/qs.ts",
     "check:links": "bun scripts/check-links.ts",
     "check:published": "bun scripts/check-published.ts",
     "session": "bun scripts/session.ts",
-    "db:generate": "bun --bun drizzle-kit generate",
-    "db:migrate": "bun tools/db/migrate.ts",
-    "db:check": "bun tools/db/check.ts"
+    "check:texts": "bun tools/store/check.ts",
+    "schema": "bun --bun drizzle-kit export > src/db/schema.sql"
   },
   "dependencies": {
     "astro": "^7.4.14",

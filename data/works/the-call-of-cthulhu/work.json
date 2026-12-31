@@ -1,0 +1,104 @@
+{
+  "slug": "the-call-of-cthulhu",
+  "kind": "story",
+  "title": "نداء كثولهو",
+  "original": "The Call of Cthulhu",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1928",
+  "blurb": "وريث أستاذ مات في ظروف غامضة يجمع من أوراقه حلم نحّات وتمثالًا من مستنقع وخبرًا عن سفينة مهجورة، فتتصل خيوطها بكائن نائم تحت البحر.",
+  "color": "#1f4a4a",
+  "addedAt": "2026-12-09T07:25:26.000Z",
+  "position": 17,
+  "batch": "B02",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "خيال علمي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "86e636706706f7dd",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/68283",
+      "edition": null,
+      "rights": null,
+      "textHash": "833878c8168aac10b4e93a984e91ca11c2b61b641b12871b038d2a0b87310c33"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نداء كثولهو",
+      "note": null,
+      "sourceFrom": 4,
+      "sourceTo": 125,
+      "sourceHash": "833878c8168aac10b4e93a984e91ca11c2b61b641b12871b038d2a0b87310c33",
+      "marks": [
+        {
+          "after": 7,
+          "text": "## ١. الرعب في الطين"
+        },
+        {
+          "after": 15,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 22,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 26,
+          "text": "## ٢. حكاية المفتش لوغراس"
+        },
+        {
+          "after": 40,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 54,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 62,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 72,
+          "text": "## ٣. الجنون من البحر"
+        },
+        {
+          "after": 92,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 95,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 105,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 120,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

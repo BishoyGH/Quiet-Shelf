@@ -3,7 +3,7 @@ import { expect, test } from 'bun:test';
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { closeDb, type Db, migrateDb, openDb } from '../src/db/client';
+import type { Db } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { CHECKS } from '../tools/checks';
 import { approve } from '../tools/commands/approve';
@@ -12,9 +12,9 @@ import { clear, outlineOf } from '../tools/commands/clear';
 import { queue } from '../tools/commands/queue';
 import { alignCommand } from '../tools/commands/source';
 import { status } from '../tools/commands/status';
-import { hashText } from '../tools/db/hash';
 import { lostWorks, publishedWorks } from '../tools/review/published';
-import { contentHash } from '../tools/review/state';
+import { contentHash, hashText } from '../tools/store/hash';
+import { closeData, openData } from './helpers/data';
 
 const source = Array.from({ length: 8 }, (_, i) => `Sentence number ${i + 1} of the old book.`).join('\n\n');
 const text = (n: number) => `جملة من الكتاب القديم رقمها ${n}.\n`;
@@ -23,9 +23,8 @@ const NOTE = 'ملاحظة للقارئ';
 // Two works of two chapters, approved by the owner. Chapter n is paragraphs 3n to 3n + 1 of the source.
 async function sample() {
   const dir = mkdtempSync(join(tmpdir(), 'qs-clear-'));
-  const path = join(dir, 'test.sqlite');
-  const db = openDb(path);
-  migrateDb(db);
+  const path = join(dir, 'data');
+  const db = await openData(path);
   const sourceHash = hashText(source);
   const at = '2026-12-24T00:00:00.000Z';
   for (const [i, slug] of ['cats', 'dogs'].entries()) {
@@ -34,7 +33,6 @@ async function sample() {
       .values({
         ...{ slug, kind: 'book', title: 'قطط', original: 'Cats', byline: 'فلان', bylineOriginal: 'Someone' },
         ...{ year: '1900', blurb: 'نبذة', color: '#111111', addedAt: at, position: i, batch: 'B02' },
-        evidence: 'partial',
       })
       .run();
     await db
@@ -67,13 +65,13 @@ async function sample() {
         .run();
     }
   }
-  closeDb(db);
+  await closeData(db);
   const read = async <T>(run: (db: Db) => T | Promise<T>): Promise<T> => {
-    const open = openDb(path);
+    const open = await openData(path);
     try {
       return await run(open);
     } finally {
-      closeDb(open);
+      await closeData(open);
     }
   };
   const file = join(dir, 'new.md');
@@ -82,7 +80,7 @@ async function sample() {
     mkdirSync(join(dir, slug));
     writeFileSync(join(dir, slug, 'original.txt'), source);
   }
-  return { dir, file, read, opt: ['--db', path] };
+  return { dir, file, read, opt: ['--data', path] };
 }
 
 async function pass(db: Db, work: string, number: number) {
@@ -108,7 +106,6 @@ test('clear removes the text and all records about it, and keeps an outline of e
         ...{ sourceFrom: 3 * number, sourceTo: 3 * number + 1, sourceHash: hashText(source), marks: [], skips: [] },
       })),
     );
-    expect((await db.select().from(s.works).all())[0]!.evidence).toBeNull();
     expect([...(await publishedWorks(db))]).toEqual(['dogs']);
     // Taken down on purpose, with the reason recorded. Without it, the same state is a loss.
     expect(await lostWorks(['cats', 'dogs'], db)).toEqual([]);
@@ -140,7 +137,17 @@ test('headings, breaks between scenes, footnotes and paragraphs to leave out kee
     ...{ arabicParagraphs, sourceParagraphs, reason },
   });
   const outline = outlineOf(
-    { work: 'cats', number: 1, position: 1, title: 'ق', note: null, body, bodyHash: '', draftSession: null },
+    {
+      work: 'cats',
+      number: 1,
+      position: 1,
+      title: 'ق',
+      note: null,
+      body,
+      bodyHash: '',
+      draftSession: null,
+      editedSince: null,
+    },
     [
       row([1, 2], [], 'Not text: a heading.'),
       row([3], [4, 5]),

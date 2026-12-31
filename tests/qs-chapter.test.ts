@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, expect, test } from 'bun:test';
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { hashText } from '../tools/db/hash';
+import { hashText } from '../tools/store/hash';
 import { addCats, sandbox } from './helpers/qs';
 
 const box = sandbox();

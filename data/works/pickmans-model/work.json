@@ -1,0 +1,72 @@
+{
+  "slug": "pickmans-model",
+  "kind": "story",
+  "title": "نموذج بيكمان",
+  "original": "Pickman's Model",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1927",
+  "blurb": "رجل مرتعب يروي لصديقه لماذا هجر ريتشارد بيكمان، أعظم رسّام للرعب في بوسطن، بعد أن رأى مرسمه السري في قبو عتيق في الطرف الشمالي وما وجده في جيبه صباح اليوم التالي.",
+  "color": "#4a2e2e",
+  "addedAt": "2026-12-09T10:36:13.000Z",
+  "position": 21,
+  "batch": "B02",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "0a1c25847d252af7",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/79401",
+      "edition": null,
+      "rights": null,
+      "textHash": "f66d00ce904f4b42ec46deb9bcdb26691982c5dd455e53ba7bce3dc19b9bbafa"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نموذج بيكمان",
+      "note": "warning: a slur against Italian immigrants",
+      "sourceFrom": 4,
+      "sourceTo": 54,
+      "sourceHash": "f66d00ce904f4b42ec46deb9bcdb26691982c5dd455e53ba7bce3dc19b9bbafa",
+      "marks": [
+        {
+          "after": 12,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 22,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 37,
+          "text": "\\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 47,
+          "text": "\\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

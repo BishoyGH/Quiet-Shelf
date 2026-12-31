@@ -1,0 +1,352 @@
+{
+  "slug": "frankenstein",
+  "kind": "novel",
+  "title": "فرانكنشتاين، أو بروميثيوس الحديث",
+  "original": "Frankenstein; or, The Modern Prometheus",
+  "byline": "ماري شيلي",
+  "bylineOriginal": "Mary Wollstonecraft Shelley",
+  "year": "1818",
+  "blurb": "عالم شاب يبعث الحياة في جسد صنعه بيديه، ثم يهرب منه، فيطارده مخلوقه وحيدًا غاضبًا من جبال الألب إلى جليد القطب.",
+  "color": "#6b3a2e",
+  "addedAt": "2026-12-08T11:05:41.000Z",
+  "position": 33,
+  "batch": "B17",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "ماري شيلي",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال علمي",
+      "position": 0
+    },
+    {
+      "genre": "قوطي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "1cac039159cabc0b",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/84",
+      "edition": null,
+      "rights": null,
+      "textHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الرسالة الأولى",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 19,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "الرسالة الثانية",
+      "note": null,
+      "sourceFrom": 21,
+      "sourceTo": 30,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "الرسالة الثالثة",
+      "note": null,
+      "sourceFrom": 32,
+      "sourceTo": 40,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "الرسالة الرابعة",
+      "note": null,
+      "sourceFrom": 42,
+      "sourceTo": 80,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "الفصل الأول",
+      "note": null,
+      "sourceFrom": 82,
+      "sourceTo": 92,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "الفصل الثاني",
+      "note": null,
+      "sourceFrom": 94,
+      "sourceTo": 109,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "الفصل الثالث",
+      "note": null,
+      "sourceFrom": 111,
+      "sourceTo": 131,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الفصل الرابع",
+      "note": null,
+      "sourceFrom": 133,
+      "sourceTo": 146,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "الفصل الخامس",
+      "note": null,
+      "sourceFrom": 148,
+      "sourceTo": 175,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الفصل السادس",
+      "note": null,
+      "sourceFrom": 177,
+      "sourceTo": 199,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الفصل السابع",
+      "note": null,
+      "sourceFrom": 201,
+      "sourceTo": 251,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الفصل الثامن",
+      "note": null,
+      "sourceFrom": 253,
+      "sourceTo": 285,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "الفصل التاسع",
+      "note": null,
+      "sourceFrom": 287,
+      "sourceTo": 302,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 14,
+      "position": 14,
+      "title": "الفصل العاشر",
+      "note": null,
+      "sourceFrom": 304,
+      "sourceTo": 320,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 15,
+      "position": 15,
+      "title": "الفصل الحادي عشر",
+      "note": null,
+      "sourceFrom": 322,
+      "sourceTo": 339,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 16,
+      "position": 16,
+      "title": "الفصل الثاني عشر",
+      "note": null,
+      "sourceFrom": 341,
+      "sourceTo": 359,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 17,
+      "position": 17,
+      "title": "الفصل الثالث عشر",
+      "note": null,
+      "sourceFrom": 361,
+      "sourceTo": 382,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 18,
+      "position": 18,
+      "title": "الفصل الرابع عشر",
+      "note": null,
+      "sourceFrom": 384,
+      "sourceTo": 403,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 19,
+      "position": 19,
+      "title": "الفصل الخامس عشر",
+      "note": null,
+      "sourceFrom": 405,
+      "sourceTo": 442,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 20,
+      "position": 20,
+      "title": "الفصل السادس عشر",
+      "note": null,
+      "sourceFrom": 444,
+      "sourceTo": 480,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 21,
+      "position": 21,
+      "title": "الفصل السابع عشر",
+      "note": null,
+      "sourceFrom": 482,
+      "sourceTo": 502,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 22,
+      "position": 22,
+      "title": "الفصل الثامن عشر",
+      "note": null,
+      "sourceFrom": 504,
+      "sourceTo": 529,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 23,
+      "position": 23,
+      "title": "الفصل التاسع عشر",
+      "note": null,
+      "sourceFrom": 531,
+      "sourceTo": 553,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 24,
+      "position": 24,
+      "title": "الفصل العشرون",
+      "note": null,
+      "sourceFrom": 555,
+      "sourceTo": 591,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 25,
+      "position": 25,
+      "title": "الفصل الحادي والعشرون",
+      "note": null,
+      "sourceFrom": 593,
+      "sourceTo": 641,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 26,
+      "position": 26,
+      "title": "الفصل الثاني والعشرون",
+      "note": null,
+      "sourceFrom": 643,
+      "sourceTo": 683,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 27,
+      "position": 27,
+      "title": "الفصل الثالث والعشرون",
+      "note": null,
+      "sourceFrom": 685,
+      "sourceTo": 714,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 28,
+      "position": 28,
+      "title": "الفصل الرابع والعشرون",
+      "note": null,
+      "sourceFrom": 716,
+      "sourceTo": 797,
+      "sourceHash": "b392e06fbf95ec499e3662923ca9313a7b411677aed7f3c61a8be316c0ceec8b",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

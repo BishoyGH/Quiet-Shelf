@@ -1,0 +1,51 @@
+{
+  "slug": "in-the-vault",
+  "kind": "story",
+  "title": "في القبو",
+  "original": "In the Vault",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1925",
+  "blurb": "حانوتي قرية مهمل ينحبس في مقبرة الاستقبال عشية الجمعة العظيمة، فيبني من توابيت موتاه سلّمًا للنجاة.",
+  "color": "#3a3a2e",
+  "addedAt": "2026-12-17T06:38:46.000Z",
+  "position": 8,
+  "batch": "B06",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "f334618e26f54ef0",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/In_the_Vault",
+      "edition": null,
+      "rights": null,
+      "textHash": "66025d7c94936588c4d8816cab1cf0641c1ce4f52cf1364472b229856fbb151e"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "في القبو",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 30,
+      "sourceHash": "66025d7c94936588c4d8816cab1cf0641c1ce4f52cf1364472b229856fbb151e",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

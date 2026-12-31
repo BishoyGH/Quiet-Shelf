@@ -1,9 +1,9 @@
 // Claude Code runs this when Claude is about to end its turn (`Stop` in .claude/settings.json). If the branch
 // holds unfinished work, it sends Claude back once ("Unattended workflow" in CLAUDE.md).
+import { join } from 'node:path';
 import { eq } from 'drizzle-orm';
-import { closeDb, openDb } from '../src/db/client';
 import { reviews } from '../src/db/schema';
-import { DB } from '../tools/db/paths';
+import { DATA, withDb } from '../tools/store/files';
 
 type Task = { type?: string; status?: string; command?: string };
 export type StopInput = {
@@ -38,17 +38,18 @@ function git(...args: string[]): string {
 }
 
 // A session that reviews or verifies does only that stage. `bun run session` marks the ones it starts; one that the
-// user started with /review-work or /verify-work has a record in the database.
+// user started with /review-work or /verify-work has a record in data/.
 async function isStage(session: string | undefined): Promise<boolean> {
   if (process.env.QS_STAGE) return true;
   if (!session) return false;
-  const db = openDb(DB);
   try {
-    return (await db.select().from(reviews).where(eq(reviews.session, session)).all()).length > 0;
+    // The session may be in any folder of the project.
+    const own = await withDb(join(git('rev-parse', '--show-toplevel'), DATA), (db) =>
+      db.select().from(reviews).where(eq(reviews.session, session)).all(),
+    );
+    return own.length > 0;
   } catch {
-    return false; // Cloudflare cannot be reached: better to send a session back once than to say nothing
-  } finally {
-    closeDb(db);
+    return false; // a file cannot be read: better to send a session back once than to say nothing
   }
 }
 
@@ -59,7 +60,7 @@ if (import.meta.main) {
     changes: git('status', '--porcelain').split('\n').filter(Boolean).length,
     unmerged: Number(git('rev-list', '--count', 'origin/main..HEAD')),
   };
-  // D1 is asked only if there would be something to say.
+  // The files are read only if there would be something to say.
   let reason = reasonToContinue(input, repo, Boolean(process.env.QS_STAGE));
   if (reason && (await isStage(input.session_id))) reason = undefined;
   if (reason) console.log(JSON.stringify({ decision: 'block', reason }));

@@ -2,7 +2,7 @@
 import { parseArgs } from 'node:util';
 import { write } from '../../src/db/client';
 import { NOTE_KINDS, notes, noteWorks } from '../../src/db/schema';
-import { assertReadable, dbOption, readUtf8, requireWork, withDb } from './shared';
+import { assertReadable, dataOption, readUtf8, requireWork, withDb } from './shared';
 
 const text = { type: 'string' } as const;
 
@@ -10,14 +10,14 @@ export async function note(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, kind: text, heading: text, text, file: text, work: { type: 'string', multiple: true } },
+    options: { ...dataOption, kind: text, heading: text, text, file: text, work: { type: 'string', multiple: true } },
   });
   const [action, slug] = positionals;
 
   const kind = NOTE_KINDS.find((k) => k === values.kind);
   if (values.kind !== undefined && !kind) throw new Error(`--kind must be one of: ${NOTE_KINDS.join(', ')}`);
 
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     if (action === 'list') {
       if (slug) await requireWork(db, slug);
       const links = await db.select().from(noteWorks).all();

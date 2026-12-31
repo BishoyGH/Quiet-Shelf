@@ -1,0 +1,55 @@
+{
+  "slug": "the-doom-that-came-to-sarnath",
+  "kind": "story",
+  "title": "اللعنة التي حلّت بسارناث",
+  "original": "The Doom That Came to Sarnath",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "مدينة سارناث العظيمة التي بناها البشر على بحيرة ساكنة بعد أن أبادوا سكان مدينة إيب الغريبة، تحتفل بذكرى الإبادة ألف سنة حتى تحلّ بها اللعنة.",
+  "color": "#2f4a3a",
+  "addedAt": "2026-12-17T06:40:18.000Z",
+  "position": 125,
+  "batch": "B05",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    },
+    {
+      "genre": "أساطير",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "50c483162c28de83",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Doom_That_Came_to_Sarnath",
+      "edition": null,
+      "rights": null,
+      "textHash": "82e2eb02f497e5ca3ef70c86eeac52083384352cf98acc786b43775eceb2eba6"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "اللعنة التي حلّت بسارناث",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 24,
+      "sourceHash": "82e2eb02f497e5ca3ef70c86eeac52083384352cf98acc786b43775eceb2eba6",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

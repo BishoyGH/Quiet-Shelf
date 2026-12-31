@@ -1,0 +1,60 @@
+{
+  "slug": "the-looking-glass",
+  "kind": "story",
+  "title": "المرآة",
+  "original": "The Looking-Glass",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "في ليلة رأس السنة تحدق فتاة في المرآة بحثًا عن زوج المستقبل، فترى حياتها معه كلها.",
+  "color": "#34495e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 189,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-9138-76fa-8a03-087ac95b892b",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%97%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 4, pp. 271—275",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86"
+    },
+    {
+      "id": "551cbe526b243c66",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المرآة",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 57,
+      "sourceHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

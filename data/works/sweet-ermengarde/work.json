@@ -1,0 +1,80 @@
+{
+  "slug": "sweet-ermengarde",
+  "kind": "story",
+  "title": "إرمنغارد الحلوة",
+  "original": "Sweet Ermengarde",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1943",
+  "blurb": "محاكاة ساخرة للرواية الميلودرامية عن فتاة ريفية وحبٍّ ومكائد.",
+  "color": "#4a2f3a",
+  "addedAt": "2026-12-17T07:08:42.000Z",
+  "position": 141,
+  "batch": "B06",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رومانسي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "d90487625c33f281",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Sweet_Ermengarde_(Beyond_the_Wall_of_Sleep)",
+      "edition": null,
+      "rights": null,
+      "textHash": "4d33d253e2b9cf27b1ad9ef3bf548772924901646fae081e8dd35fed5772d8c8"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "إرمنغارد الحلوة",
+      "note": "a parody of popular melodramas, with jokes about the ban on alcohol in America; a joke about a Jewish name",
+      "sourceFrom": 8,
+      "sourceTo": 70,
+      "sourceHash": "4d33d253e2b9cf27b1ad9ef3bf548772924901646fae081e8dd35fed5772d8c8",
+      "marks": [
+        {
+          "after": null,
+          "text": "**١. فتاة ريفية بسيطة**"
+        },
+        {
+          "after": 20,
+          "text": "**٢. وظلّ الوغد يطاردها**"
+        },
+        {
+          "after": 37,
+          "text": "**٣. عمل خسيس**"
+        },
+        {
+          "after": 44,
+          "text": "**٤. دناءة محكمة**"
+        },
+        {
+          "after": 50,
+          "text": "**٥. فتى المدينة**"
+        },
+        {
+          "after": 55,
+          "text": "**٦. وحيدة في المدينة الكبيرة**"
+        },
+        {
+          "after": 59,
+          "text": "**٧. وعاشوا في هناء**"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

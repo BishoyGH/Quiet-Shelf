@@ -1,0 +1,64 @@
+{
+  "slug": "small-fry",
+  "kind": "story",
+  "title": "صغار الموظفين",
+  "original": "Small Fry",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1885",
+  "blurb": "كاتب صغير مناوب في ليلة عيد الفصح يحلم بحياة أخرى، ولا يجد من ينفّس فيه غيظه إلا صرصارًا.",
+  "color": "#3a3f52",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 182,
+  "batch": "B10",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    },
+    {
+      "genre": "فلسفي",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-8c12-770f-a9af-a7fc3de98f56",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9C%D0%B5%D0%BB%D1%8E%D0%B7%D0%B3%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 3, pp. 209—212",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "5829f67b1f0e4d2a6668073e362564e5824bf411cac3a0e2557664e168137cb7"
+    },
+    {
+      "id": "a272e7eca2196f65",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "صغار الموظفين",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 35,
+      "sourceHash": "5829f67b1f0e4d2a6668073e362564e5824bf411cac3a0e2557664e168137cb7",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

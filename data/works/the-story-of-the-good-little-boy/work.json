@@ -1,0 +1,51 @@
+{
+  "slug": "the-story-of-the-good-little-boy",
+  "kind": "story",
+  "title": "قصة الولد الصالح",
+  "original": "The Story of the Good Little Boy",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1870",
+  "blurb": "ولد يطمح إلى أن يكون بطلًا في كتب مدارس الأحد، لكن الأمور لا تجري معه كما تقول الكتب.",
+  "color": "#2f4a5a",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 198,
+  "batch": "B09",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "168e60b150392c10",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/3189",
+      "edition": null,
+      "rights": null,
+      "textHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "قصة الولد الصالح",
+      "note": null,
+      "sourceFrom": 162,
+      "sourceTo": 173,
+      "sourceHash": "145e09a1d2005e704a1bc4d890ef5767456f14b09f3d67c4421057b960906e57",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

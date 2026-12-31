@@ -1,0 +1,55 @@
+{
+  "slug": "the-night-ocean",
+  "kind": "story",
+  "title": "المحيط الليلي",
+  "original": "The Night Ocean",
+  "byline": "ر. هـ. بارلو وهـ. ف. لافكرافت",
+  "bylineOriginal": "R. H. Barlow and H. P. Lovecraft",
+  "year": "1936",
+  "blurb": "رسّام منهك يستأجر كوخًا منعزلًا على شاطئ، فيتسلل إليه من البحر قلق لا اسم له، ويرى ذات ليلة سابحًا يخرج من الماء.",
+  "color": "#1f3040",
+  "addedAt": "2026-12-17T11:47:02.000Z",
+  "position": 145,
+  "batch": "B07",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "روبرت هـ. بارلو",
+      "position": 0
+    },
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 1
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "f024d79807f51e24",
+      "role": "original",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Night_Ocean",
+      "edition": null,
+      "rights": null,
+      "textHash": "e45da9d9362448f9e2246b9e979fe33834892a6cf1adc5713d02503861a90511"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المحيط الليلي",
+      "note": null,
+      "sourceFrom": 8,
+      "sourceTo": 55,
+      "sourceHash": "e45da9d9362448f9e2246b9e979fe33834892a6cf1adc5713d02503861a90511",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

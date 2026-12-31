@@ -1,0 +1,60 @@
+{
+  "slug": "gooseberries",
+  "kind": "story",
+  "title": "عنب الثعلب",
+  "original": "Gooseberries",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1898",
+  "blurb": "يروي طبيب بيطري كيف حقّق أخوه حلمه بضيعة صغيرة وعنب ثعلب، وكيف جعلته سعادة الأخ الراضية لا يطيق سلام الأحياء الهانئين. الثانية من ثلاث قصص.",
+  "color": "#5f6a4a",
+  "addedAt": "2026-12-17T08:02:29.000Z",
+  "position": 67,
+  "batch": "B13",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-bbb5-70c9-9a2d-96dba60c8033",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9A%D1%80%D1%8B%D0%B6%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 10",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "9d1ed09a6b76fb73322922158b3d7194051673ebc48f13e4357bcd699b7aaa2e"
+    },
+    {
+      "id": "b716940ef18b4863",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1883",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "عنب الثعلب",
+      "note": null,
+      "sourceFrom": 10,
+      "sourceTo": 65,
+      "sourceHash": "9d1ed09a6b76fb73322922158b3d7194051673ebc48f13e4357bcd699b7aaa2e",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

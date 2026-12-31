@@ -3,11 +3,11 @@ import { afterEach, expect, test } from 'bun:test';
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { closeDb, migrateDb, openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
 import { draft } from '../tools/commands/draft';
-import { hashText } from '../tools/db/hash';
+import { hashText } from '../tools/store/hash';
 import type { Ask } from '../tools/translate/run';
+import { closeData, openData } from './helpers/data';
 
 const source = Array.from({ length: 6 }, (_, i) => `Mr Smith wrote sentence number ${i + 1} of the book.`).join('\n\n');
 
@@ -17,9 +17,8 @@ afterEach(() => {
 
 async function sample() {
   const dir = mkdtempSync(join(tmpdir(), 'qs-draft-'));
-  const path = join(dir, 'test.sqlite');
-  const db = openDb(path);
-  migrateDb(db);
+  const path = join(dir, 'data');
+  const db = await openData(path);
   for (const [position, slug] of ['cats', 'dogs'].entries()) {
     const at = '2026-12-24T00:00:00.000Z';
     await db
@@ -55,13 +54,13 @@ async function sample() {
     writeFileSync(join(dir, 'sources', slug, 'original.txt'), source);
   }
   await db.insert(s.glossary).values({ id: 'g1', english: 'Mr Smith', arabic: 'السيد سميث' }).run();
-  closeDb(db);
-  const args = ['--db', path, '--dir', join(dir, 'sources'), '--out', join(dir, 'out')];
+  await closeData(db);
+  const args = ['--data', path, '--dir', join(dir, 'sources'), '--out', join(dir, 'out')];
   const read = async () => {
-    const now = openDb(path);
+    const now = await openData(path);
     const rows = await now.select().from(s.chapters).all();
     const aligned = (await now.select().from(s.alignments).all()).length;
-    closeDb(now);
+    await closeData(now);
     return { rows, aligned };
   };
   return { args, read };
@@ -131,9 +130,9 @@ test('an unknown work stops the command before anything is paid for', async () =
 test('a chapter that was saved but not matched is matched by the next run, without a new translation', async () => {
   const { args, read } = await sample();
   await draft(['cats', ...args], () => translator([]));
-  const db = openDb(args[1]);
+  const db = await openData(args[1]);
   await db.delete(s.alignments).run();
-  closeDb(db);
+  await closeData(db);
   const steps: string[] = [];
   expect(await draft(['cats', ...args], () => translator(steps))).toStartWith('cats: nothing to translate.');
   expect(steps).toEqual([]);

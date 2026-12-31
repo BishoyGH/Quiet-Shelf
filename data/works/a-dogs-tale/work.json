@@ -1,0 +1,64 @@
+{
+  "slug": "a-dogs-tale",
+  "kind": "story",
+  "title": "حكاية كلبة",
+  "original": "A Dog's Tale",
+  "byline": "مارك توين",
+  "bylineOriginal": "Mark Twain",
+  "year": "1903",
+  "blurb": "كلبة تروي حياتها في بيت عالم أحبّها، وما جرى لها ولجروها بعد أن أنقذت طفله.",
+  "color": "#5a4030",
+  "addedAt": "2026-12-19T15:00:15.000Z",
+  "position": 206,
+  "batch": "B09",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "مارك توين",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "969c67b556e97a17",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/142",
+      "edition": null,
+      "rights": null,
+      "textHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "حكاية كلبة",
+      "note": null,
+      "sourceFrom": 305,
+      "sourceTo": 340,
+      "sourceHash": "f6517f577769b926ff15a6a8fa5df6f09ad950ce0d2cfeef99a6b2a518a93fd0",
+      "marks": [
+        {
+          "after": null,
+          "text": "## ١"
+        },
+        {
+          "after": 307,
+          "text": "## ٢"
+        },
+        {
+          "after": 311,
+          "text": "## ٣"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

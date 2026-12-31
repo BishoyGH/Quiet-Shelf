@@ -1,0 +1,60 @@
+{
+  "slug": "the-lion-and-the-sun",
+  "kind": "story",
+  "title": "الأسد والشمس",
+  "original": "The Lion and the Sun",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "رئيس بلدية مولع بالأوسمة يلاطف وجيهًا فارسيًّا عابرًا طمعًا في وسام الأسد والشمس.",
+  "color": "#8c6b12",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 188,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-cda9-7668-85f9-5122cad7d178",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D0%B2_%D0%B8_%D0%A1%D0%BE%D0%BB%D0%BD%D1%86%D0%B5_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 6, pp. 395—399",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "040e5ad005c8095a78b96ba17f4d563437135f023e990bc31fce39dee46d2801"
+    },
+    {
+      "id": "128da429320eb0a6",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13414",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "الأسد والشمس",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 48,
+      "sourceHash": "040e5ad005c8095a78b96ba17f4d563437135f023e990bc31fce39dee46d2801",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

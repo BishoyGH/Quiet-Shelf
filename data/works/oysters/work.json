@@ -1,0 +1,60 @@
+{
+  "slug": "oysters",
+  "kind": "story",
+  "title": "المحار",
+  "original": "Oysters",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1884",
+  "blurb": "يقف صبيّ جائع مع أبيه المتسوّل أمام مطعم في موسكو، ويقرأ على لافتة كلمة لا يعرفها، فيتخيّل شيئًا يأكله ولو كان مقزّزًا.",
+  "color": "#4a5a66",
+  "addedAt": "2026-12-17T11:43:13.000Z",
+  "position": 78,
+  "batch": "B12",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-ab7a-747e-8cc0-527327816513",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A3%D1%81%D1%82%D1%80%D0%B8%D1%86%D1%8B_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 3, pp. 131—134",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "1937b564256728dedbc91d74fb4b417e7b465ef559cc7560deb9e2811ab1e991"
+    },
+    {
+      "id": "2699a6878cc60c01",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13417",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "المحار",
+      "note": null,
+      "sourceFrom": 9,
+      "sourceTo": 43,
+      "sourceHash": "1937b564256728dedbc91d74fb4b417e7b465ef559cc7560deb9e2811ab1e991",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

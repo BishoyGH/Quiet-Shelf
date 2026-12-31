@@ -1,0 +1,60 @@
+{
+  "slug": "the-first-class-passenger",
+  "kind": "story",
+  "title": "راكب الدرجة الأولى",
+  "original": "The First-Class Passenger",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1886",
+  "blurb": "مهندس بنى عشرات الجسور يشكو لرفيق السفر أن أحدًا لا يعرف اسمه، بينما يعرف الناس كل مغنية ومحتال.",
+  "color": "#4e2e3e",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 203,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فكاهي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-99aa-77be-958b-fddb55e89fbc",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%9F%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80_1-%D0%B3%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 5, pp. 270—276",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "c3af6e3cdc43dc9e962f1c43e97af4450447e89009a419506ba187a82f2e4a20"
+    },
+    {
+      "id": "1974f68afe1b679a",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1732",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مسافر الدرجة الأولى",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 49,
+      "sourceHash": "c3af6e3cdc43dc9e962f1c43e97af4450447e89009a419506ba187a82f2e4a20",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "saved": "c52837fbd0dcad31749347c3c62b9d1af8f3c5b7ee3ca2c0ec29f814ceb3043d",
+      "draftSession": "60ca5313-1797-4592-b15c-4c1189d54bd3"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2c181-5894-75e4-baee-a1a9728e616c",
+      "chapter": 1,
+      "session": "60ca5313-1797-4592-b15c-4c1189d54bd3"
+    }
+  ],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "sourceHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86",
+      "matches": "1:8 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54 48:55 49:56 50:57"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2c17d-3593-7262-b7a7-7f195379cd2f",
+      "chapter": 1,
+      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
+      "session": "60ca5313-1797-4592-b15c-4c1189d54bd3",
+      "at": "2026-12-29T11:08:58.131Z"
+    },
+    {
+      "id": "01a2c181-7538-72af-9861-b159b507d5a0",
+      "chapter": 1,
+      "sourceId": "01a2939f-9138-76fa-8a03-087ac95b892b",
+      "session": "60ca5313-1797-4592-b15c-4c1189d54bd3",
+      "at": "2026-12-29T11:13:36.568Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "dialect",
+      "version": 3,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "8f02d615d7e94e1c1e6756f9ccaca66f06853e1f5165a99083ca352f2c62d86d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ],
+  "ownerApprovals": [
+    {
+      "id": "01a2c182-839e-720a-809f-3d35e2457306",
+      "chapter": 1,
+      "session": "60ca5313-1797-4592-b15c-4c1189d54bd3",
+      "sourceHash": "07246509968ee9bd8e4dc4dd76f0f9c5fc8e3d05b1ec99f5930b84e1e0c63a86",
+      "textHash": "c52837fbd0dcad31749347c3c62b9d1af8f3c5b7ee3ca2c0ec29f814ceb3043d",
+      "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
+      "at": "2026-12-29T11:14:45.790Z"
+    }
+  ]
+}

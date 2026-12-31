@@ -1,0 +1,69 @@
+{
+  "slug": "bezhin-meadow",
+  "kind": "story",
+  "title": "مرج بيجين",
+  "original": "Byezhin Prairie (Bezhin Meadow)",
+  "byline": "إيفان تورغينيف",
+  "bylineOriginal": "Ivan Turgenev",
+  "year": "1851",
+  "blurb": "صيّاد يضلّ طريقه في ليلة تموز، فيبيت قرب نارَي صبيةٍ يرعون الخيل في المرج، ويصغي إلى حكاياتهم عن عفاريت الطاحونة والروسالكات والموتى والعلامات.",
+  "color": "#3f5a45",
+  "addedAt": "2026-12-16T21:20:07.000Z",
+  "position": 101,
+  "batch": "B16",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "إيفان تورغينيف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "أساطير",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-cb94-702e-a65a-e113d09428c3",
+      "role": "original",
+      "language": "ru",
+      "url": "https://rvb.ru/turgenev/01text/vol_03/01text/0130.htm",
+      "edition": "I. S. Turgenev, Complete Works and Letters in 30 volumes (Moscow: Nauka), vol. 3, Notes of a Hunter",
+      "rights": "Public domain: Turgenev died in 1883. Text only; the edition's notes and commentary are not used.",
+      "textHash": "831f754346c498e026147e54b62f54e84bb70820be44b2ab5ec6ea3b66d6d95d"
+    },
+    {
+      "id": "8f5ae2f4b6d559f3",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8597",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مرج بيجين",
+      "note": null,
+      "sourceFrom": 12,
+      "sourceTo": 185,
+      "sourceHash": "831f754346c498e026147e54b62f54e84bb70820be44b2ab5ec6ea3b66d6d95d",
+      "marks": [],
+      "skips": [
+        {
+          "paragraph": 127,
+          "reason": "The author's footnote on a dialect word of the boys' speech; the Arabic has plain words that need no note."
+        }
+      ]
+    }
+  ]
+}

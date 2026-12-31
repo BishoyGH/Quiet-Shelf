@@ -1,0 +1,273 @@
+{
+  "slug": "through-the-looking-glass",
+  "kind": "novel",
+  "title": "عبر المرآة",
+  "original": "Through the Looking-Glass, and What Alice Found There",
+  "byline": "لويس كارول",
+  "bylineOriginal": "Lewis Carroll",
+  "year": "1871",
+  "blurb": "تعبر أليس المرآة المعلّقة فوق المدفأة، فتجد عالمًا تُلعب فيه لعبة شطرنج هائلة: أزهار تتكلم، وملكة تركض لتبقى في مكانها، وبيضة تُدعى همتي دمتي، وطريق طويل إلى المربع الثامن لتصير ملكة.",
+  "color": "#5a3a3a",
+  "addedAt": "2026-12-17T12:49:00.000Z",
+  "position": 163,
+  "batch": "B23",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "لويس كارول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "خيال",
+      "position": 0
+    },
+    {
+      "genre": "حكايات شعبية",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "de346cebb8ef20f2",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/12",
+      "edition": null,
+      "rights": null,
+      "textHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "هديّة حكاية خرافية",
+      "note": null,
+      "sourceFrom": 13,
+      "sourceTo": 18,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 2,
+      "position": 2,
+      "title": "بيت المرآة",
+      "note": null,
+      "sourceFrom": 22,
+      "sourceTo": 72,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 62,
+          "text": "**الجَبَرْوَقيّة**"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 3,
+      "position": 3,
+      "title": "حديقة الأزهار الحيّة",
+      "note": null,
+      "sourceFrom": 74,
+      "sourceTo": 158,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 4,
+      "position": 4,
+      "title": "حشرات المرآة",
+      "note": null,
+      "sourceFrom": 160,
+      "sourceTo": 244,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 163,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 164,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 165,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 189,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 190,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 191,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 5,
+      "position": 5,
+      "title": "تويدلدَم وتويدلدي",
+      "note": null,
+      "sourceFrom": 246,
+      "sourceTo": 354,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 6,
+      "position": 6,
+      "title": "صوف وماء",
+      "note": null,
+      "sourceFrom": 356,
+      "sourceTo": 464,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 413,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 414,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 415,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 460,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 461,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 462,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 7,
+      "position": 7,
+      "title": "همتي دمتي",
+      "note": null,
+      "sourceFrom": 466,
+      "sourceTo": 605,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 8,
+      "position": 8,
+      "title": "الأسد والوحيد القرن",
+      "note": null,
+      "sourceFrom": 607,
+      "sourceTo": 703,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 698,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 699,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 700,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 9,
+      "position": 9,
+      "title": "«هذا اختراعي أنا»",
+      "note": null,
+      "sourceFrom": 705,
+      "sourceTo": 818,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 812,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 813,
+          "text": "\\* \\* \\* \\* \\* \\*"
+        },
+        {
+          "after": 814,
+          "text": "\\* \\* \\* \\* \\* \\* \\*"
+        }
+      ],
+      "skips": []
+    },
+    {
+      "number": 10,
+      "position": 10,
+      "title": "الملكة أليس",
+      "note": null,
+      "sourceFrom": 820,
+      "sourceTo": 962,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 11,
+      "position": 11,
+      "title": "الهزّ",
+      "note": null,
+      "sourceFrom": 964,
+      "sourceTo": 965,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 12,
+      "position": 12,
+      "title": "الاستيقاظ",
+      "note": null,
+      "sourceFrom": 967,
+      "sourceTo": 967,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [],
+      "skips": []
+    },
+    {
+      "number": 13,
+      "position": 13,
+      "title": "من الذي حلم بها؟",
+      "note": null,
+      "sourceFrom": 969,
+      "sourceTo": 986,
+      "sourceHash": "67eec2f4d870de4e8086d326524198424c4f6cc78ec502773475efdaa01ba998",
+      "marks": [
+        {
+          "after": 986,
+          "text": "**النهاية**"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

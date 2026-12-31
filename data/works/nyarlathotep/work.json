@@ -1,0 +1,51 @@
+{
+  "slug": "nyarlathotep",
+  "kind": "story",
+  "title": "نيارلاثوتب",
+  "original": "Nyarlathotep",
+  "byline": "هـ. ف. لافكرافت",
+  "bylineOriginal": "H. P. Lovecraft",
+  "year": "1920",
+  "blurb": "في زمن اضطراب وخوف مبهم يأتي من مصر رجل غامض يعرض على الجموع آلاته وظلاله، ويقود من يتبعه في ليلة حارّة إلى ما وراء المدينة والعالم.",
+  "color": "#33283d",
+  "addedAt": "2026-12-17T06:40:11.000Z",
+  "position": 48,
+  "batch": "B05",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "هـ. ف. لافكرافت",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "رعب",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "362882abe8689338",
+      "role": "original",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/30637",
+      "edition": null,
+      "rights": null,
+      "textHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe"
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "نيارلاثوتب",
+      "note": null,
+      "sourceFrom": 1081,
+      "sourceTo": 1087,
+      "sourceHash": "7a7dedcfdfdcc161a3cd7352af76d8afdf0d2f1313d60b604fe07ab2d54fd0fe",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

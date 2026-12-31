@@ -1,5 +1,4 @@
 // The `qs` command: `bun run qs <command>`.
-import { parseArgs } from 'node:util';
 import { messageOf } from '../src/db/client';
 import { allow } from './commands/allow';
 import { approve } from './commands/approve';
@@ -12,18 +11,16 @@ import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { queue } from './commands/queue';
 import { auditStage, review, verify } from './commands/review';
-import { withDb } from './commands/shared';
+import { save } from './commands/save';
 import { alignCommand, source } from './commands/source';
 import { audit, status } from './commands/status';
 import { translate } from './commands/translate';
 import { work } from './commands/work';
-import { build, difference, dump, importDump, readDump } from './db/dump';
-
-import { DB, DUMP } from './db/paths';
+import { DATA } from './store/files';
 
 const USAGE = `Usage: bun run qs <command>
-  snapshot [--check]              write the text of the database to ${DUMP}/, or only compare the two
-  restore                         fill an empty D1 database, or make a --db file (replacing it), from ${DUMP}/
+  save [<slug>...]                record chapters that were edited by hand in ${DATA}/works/, match them with the original
+                                  and check them; without a slug, every work with such a chapter
   work add|set|show <slug>        --kind --title --original --byline --byline-original --year --blurb
                                   --color [--author]... [--genre]... [--source --source-role --source-language
                                   --source-edition --source-rights --batch]
@@ -50,7 +47,7 @@ const USAGE = `Usage: bun run qs <command>
   draft <slug>...                 translate the missing chapters of these works, save, align and check them [--chapter N];
                                   --plan only shows the words, the cost and the names that the translator is given
   translate <slug> <n>            translate a chapter from its original into data/translations/ [--from --to --model --out --api-key];
-                                  the database does not change
+                                  the text of the work does not change
   check <slug> | --all            run the automatic checks [--only <name> --no-links --verbose]; results are stored by text hash
   allow list|add <slug> | remove <id>  exceptions to the checks: list shows the exact values that can be
                                   accepted; add takes --check --value --reason [--chapter]
@@ -68,8 +65,7 @@ const USAGE = `Usage: bun run qs <command>
                                   or under the standing approval (CLAUDE.md)
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
 --api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
-Options for every command: --db <file> instead of D1; snapshot and restore also take
- --dir <folder> (default ${DUMP})`;
+For every command: --data <folder> instead of ${DATA}/`;
 
 const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   work,
@@ -86,6 +82,7 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   draft: (argv) => draft(argv),
   queue,
   review,
+  save: (argv) => save(argv),
   verify,
   translate,
   status,
@@ -94,38 +91,10 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
 
 async function main(argv: string[]) {
   const run = COMMANDS[argv[0] ?? ''];
-  if (run) {
-    const out = await run(argv.slice(1));
-    // A chapter comes out exactly as stored, so that get and put round-trip.
-    process.stdout.write(argv[0] === 'chapter' && argv[1] === 'get' ? out : `${out}\n`);
-    return;
-  }
-  const { values, positionals } = parseArgs({
-    args: argv,
-    allowPositionals: true,
-    options: {
-      db: { type: 'string', default: DB },
-      dir: { type: 'string', default: DUMP },
-      check: { type: 'boolean' },
-    },
-  });
-  const [command] = positionals;
-
-  if (command === 'restore') {
-    if (values.db === DB) await withDb(DB, (db) => importDump(db, values.dir));
-    else await build(values.db, readDump(values.dir));
-    console.log(`Restored ${values.db} from ${values.dir}/.`);
-  } else if (command === 'snapshot') {
-    await withDb(values.db, async (db) => {
-      if (!values.check) console.log(`Wrote ${(await dump(db, values.dir)).length} changed files to ${values.dir}/.`);
-      else {
-        const changed = await difference(db, values.dir);
-        if (changed.length) throw new Error(`The database and ${values.dir}/ differ:\n  ${changed.join('\n  ')}`);
-      }
-    });
-  } else {
-    throw new Error(USAGE);
-  }
+  if (!run) throw new Error(USAGE);
+  const out = await run(argv.slice(1));
+  // A chapter comes out exactly as stored, so that get and put round-trip.
+  process.stdout.write(argv[0] === 'chapter' && argv[1] === 'get' ? out : `${out}\n`);
 }
 
 try {

@@ -1,6 +1,6 @@
 import { afterAll, expect, test } from 'bun:test';
 import { join } from 'node:path';
-import { closeDb, openDb } from '../src/db/client';
+import { closeData, openData } from './helpers/data';
 import { addCats, sandbox } from './helpers/qs';
 
 const box = sandbox();
@@ -53,13 +53,13 @@ test('a new address drops the old edition and rights', () => {
   expect(details()).toEqual(['Weird Tales, 1926', null]);
 });
 
-test('genres take the order of GENRES even if the table has another', () => {
-  const db = openDb(join(box.dir, 'test.sqlite'));
+test('genres take the order of GENRES even if the table has another', async () => {
+  const db = await openData(join(box.dir, 'data'));
   // As after a reorder of GENRES: another genre sits where this one belongs.
   db.$client.run('delete from work_genres');
   db.$client.run('delete from genres');
   db.$client.run("insert into genres (name, position) values ('خيال', 0)");
-  closeDb(db);
+  await closeData(db);
   expect(box.qs(['work', 'set', 'the-cats-of-ulthar', '--genre', 'رعب']).err).toBe('');
   expect(show().genres).toEqual(['رعب']);
 });

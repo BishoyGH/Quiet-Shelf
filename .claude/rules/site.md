@@ -10,9 +10,9 @@ paths:
 
 ## Adding or changing a work
 
-A work is a row in the database with its authors, genres, sources and chapters. Add or change it with `qs`, then `bun run qs snapshot` and commit `data/dump/`.
+A work is a folder in `data/works/`: `work.json` has its authors, genres and sources, and each chapter is a Markdown file. Add or change it with `qs` and commit `data/`.
 
-- `qs work add <slug>` and `work set`: metadata. Genres must come from `GENRES` in `src/data/site.ts` (add new genres there first). Draw its covers with `bun run covers` after the snapshot, and look at them: the scene is chosen from the slug and genres in `src/data/scenes.ts`, and a slug can be added there. A source is required: `--source` is the URL of the exact original text, shown on the work's page. A work translated through an English version has that too (`--source-role relay`), shown under its own label.
+- `qs work add <slug>` and `work set`: metadata. Genres must come from `GENRES` in `src/data/site.ts` (add new genres there first). Draw its covers with `bun run covers`, and look at them: the scene is chosen from the slug and genres in `src/data/scenes.ts`, and a slug can be added there. A source is required: `--source` is the URL of the exact original text, shown on the work's page. A work translated through an English version has that too (`--source-role relay`), shown under its own label.
 - `qs chapter put <slug> <n> --file <file> --title <title>`: text. A story is chapter 1.
 - `kind: 'story'` is served at `/stories/<slug>/`. `kind: 'novel'` (multi-chapter fiction), `'collection'` (linked or framed story collection) and `'book'` (non-fiction) are served at `/books/<slug>/chapter-NN/`; only the library label and filter differ. Use `isMultiChapter()` from `site.ts`, not `kind === 'book'`.
 
@@ -22,7 +22,7 @@ The library's added date is the work's `added_at`, set by `work add`. Pages get 
 
 Shelves (curated collections shown on `/shelves/` and the home page) are defined in `shelves` in `src/data/site.ts` and filled by author or genre, so new works usually join automatically; when adding a new author, check whether a shelf's `match.authors` should include them. A shelf with fewer than two works is hidden. Per-work data is built in `src/data/works.ts`.
 
-Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). A work is published when it has chapters, none is still to translate, and all are approved (`tools/review/published.ts`); every other work is left out of the production build, so a list or shelf can be short or empty. The `shelves` and `genres` tables are not read by the site; `site.ts` defines both.
+Content schemas are in `src/content.config.ts` (`note` is an optional reader warning). A work is published when it has chapters, none is still to translate, and all are approved (`tools/review/published.ts`); every other work is left out of the production build, so a list or shelf can be short or empty. `data/shelves.json` and `data/genres.json` are not read by the site; `site.ts` defines both.
 
 ## Client side
 

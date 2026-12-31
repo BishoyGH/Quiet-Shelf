@@ -1,0 +1,169 @@
+{
+  "slug": "diary-of-a-madman",
+  "kind": "story",
+  "title": "مذكرات مجنون",
+  "original": "Diary of a Madman",
+  "byline": "نيقولاي غوغول",
+  "bylineOriginal": "Nikolai Gogol",
+  "year": "1835",
+  "blurb": "موظف صغير في بطرسبرغ يبري أقلام المدير ويحلم بابنته، ثم يسمع الكلاب تتكلم، فيكتشف في دفتر يومياته أنه ملك إسبانيا.",
+  "color": "#4e5462",
+  "addedAt": "2026-12-17T06:16:59.000Z",
+  "position": 61,
+  "batch": "B15",
+  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "authors": [
+    {
+      "author": "نيقولاي غوغول",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    },
+    {
+      "genre": "غموض",
+      "position": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-c88d-75f2-9a00-993332a71b59",
+      "role": "original",
+      "language": "ru",
+      "url": "http://feb-web.ru/feb/gogol/texts/ps0/ps3/ps3-191-.htm",
+      "edition": "N. V. Gogol, Complete Works (USSR Academy of Sciences, 1937–1952), vol. 3 (1938)",
+      "rights": "Public domain: Gogol died in 1852. Text only; the edition's notes and commentary are not used.",
+      "textHash": "ed45ddc3a855cc49703dd91d9c852ded88a1e4bb0915a3559556265d2476f3a4"
+    },
+    {
+      "id": "fb54f66bc667ca7a",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/36238",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "مذكرات مجنون",
+      "note": null,
+      "sourceFrom": 3,
+      "sourceTo": 78,
+      "sourceHash": "ed45ddc3a855cc49703dd91d9c852ded88a1e4bb0915a3559556265d2476f3a4",
+      "marks": [
+        {
+          "after": 8,
+          "text": "* * *"
+        },
+        {
+          "after": 10,
+          "text": "* * *"
+        },
+        {
+          "after": 16,
+          "text": "* * *"
+        },
+        {
+          "after": 16,
+          "text": "* * *"
+        },
+        {
+          "after": 16,
+          "text": "* * *"
+        },
+        {
+          "after": 19,
+          "text": "* * *"
+        },
+        {
+          "after": 19,
+          "text": "* * *"
+        },
+        {
+          "after": 21,
+          "text": "* * *"
+        },
+        {
+          "after": 34,
+          "text": "* * *"
+        },
+        {
+          "after": 37,
+          "text": "* * *"
+        },
+        {
+          "after": 38,
+          "text": "* * *"
+        },
+        {
+          "after": 48,
+          "text": "* * *"
+        },
+        {
+          "after": 49,
+          "text": "* * *"
+        },
+        {
+          "after": 50,
+          "text": "* * *"
+        },
+        {
+          "after": 52,
+          "text": "* * *"
+        },
+        {
+          "after": 54,
+          "text": "* * *"
+        },
+        {
+          "after": 56,
+          "text": "* * *"
+        },
+        {
+          "after": 59,
+          "text": "* * *"
+        },
+        {
+          "after": 59,
+          "text": "* * *"
+        },
+        {
+          "after": 61,
+          "text": "* * *"
+        },
+        {
+          "after": 66,
+          "text": "* * *"
+        },
+        {
+          "after": 67,
+          "text": "* * *"
+        },
+        {
+          "after": 70,
+          "text": "* * *"
+        },
+        {
+          "after": 71,
+          "text": "* * *"
+        },
+        {
+          "after": 75,
+          "text": "* * *"
+        },
+        {
+          "after": 77,
+          "text": "* * *"
+        }
+      ],
+      "skips": []
+    }
+  ]
+}

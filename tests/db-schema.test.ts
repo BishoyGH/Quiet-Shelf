@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { migrateDb, openDb } from '../src/db/client';
+import { openDb } from '../src/db/client';
 import * as s from '../src/db/schema';
 
 const hash = 'a'.repeat(64);
@@ -37,19 +37,24 @@ const finding = {
 };
 
 async function seeded() {
-  const db = openDb(':memory:');
-  migrateDb(db);
+  const db = openDb();
   await db.insert(s.works).values(work).run();
   await db.insert(s.chapters).values(chapter).run();
   await db.insert(s.reviews).values(review).run();
   return db;
 }
 
-test('migrating an empty database works, and again changes nothing', async () => {
+test('schema.sql is what the schema says', async () => {
+  const run = Bun.spawnSync([process.execPath, '--bun', 'drizzle-kit', 'export']);
+  const now = await Bun.file('src/db/schema.sql').text();
+  // After a change of the schema: bun run schema
+  expect(run.stdout.toString().replace(/\r/g, '').trim()).toBe(now.trim());
+}, 30_000);
+
+test('a row that keeps the rules is taken', async () => {
   const db = await seeded();
-  migrateDb(db);
   expect(await db.select().from(s.works).all()).toEqual([
-    { ...work, batch: null, evidence: null, priority: null, translatingSince: null, clearedReason: null },
+    { ...work, batch: null, priority: null, translatingSince: null, clearedReason: null },
   ]);
   await db.insert(s.findings).values(finding).run();
 });
@@ -66,15 +71,6 @@ const invalid: [string, (db: Awaited<ReturnType<typeof seeded>>) => unknown, Reg
     /CHECK/,
   ],
   ['batch that is not B01 to B99', (db) => db.update(s.works).set({ batch: 'one' }).run(), /CHECK/],
-  [
-    'unknown evidence',
-    (db) =>
-      db
-        .update(s.works)
-        .set({ evidence: 'approved' as never })
-        .run(),
-    /CHECK/,
-  ],
   ['second work with a slug', (db) => db.insert(s.works).values(work).run(), /UNIQUE/],
   [
     'chapter of no work',

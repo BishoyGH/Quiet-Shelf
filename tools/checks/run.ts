@@ -4,8 +4,8 @@ import { join } from 'node:path';
 import { and, asc, eq } from 'drizzle-orm';
 import type { Db, Write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
-import { hashText } from '../db/hash';
 import { readSource, toParagraphs } from '../source/fetch';
+import { hashText } from '../store/hash';
 import { CHECKS } from './index';
 import type { Check, Context, Finding, Result } from './types';
 

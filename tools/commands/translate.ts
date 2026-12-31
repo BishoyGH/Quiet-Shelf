@@ -1,14 +1,14 @@
 // qs translate: translates a chapter from its original with the steps in tools/translate/. It writes to a folder,
-// never to the database, and gives the translator nothing of the text that is there now.
+// never to the text of the work, and gives the translator nothing of the text that is there now.
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { and, eq, isNull, or } from 'drizzle-orm';
 import type { Db } from '../../src/db/client';
 import { alignments, glossary, sources } from '../../src/db/schema';
-import { hashText } from '../db/hash';
 import { furniture, SCENE_BREAK } from '../source/align';
 import { readSource, toParagraphs } from '../source/fetch';
+import { hashText } from '../store/hash';
 import {
   type Ask,
   claude,
@@ -19,7 +19,7 @@ import {
   withMarks,
   words,
 } from '../translate/run';
-import { dbOption, outlineFor, paragraphRange, requireWork, withDb } from './shared';
+import { dataOption, outlineFor, paragraphRange, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
 
 const text = { type: 'string' } as const;
@@ -171,7 +171,7 @@ export async function translate(argv: string[]): Promise<string> {
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       from: text,
       to: text,
       model: { ...text, default: 'opus' },
@@ -182,7 +182,7 @@ export async function translate(argv: string[]): Promise<string> {
   const [slug, n] = positionals;
   const number = Number(n);
   if (!Number.isInteger(number) || number < 1) throw new Error('Use: qs translate <slug> <chapter>');
-  const input = await withDb(values.db, (db) => prepare(db, slug, number, values));
+  const input = await withDb(values.data, (db) => prepare(db, slug, number, values));
   const done = await translateTo(values.out, input, (usage) => claude(values.model, usage, values['api-key']));
   done.forget();
   return [

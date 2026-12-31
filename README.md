@@ -5,9 +5,8 @@ Free Arabic translations of public-domain works, made with Claude. Astro static 
 **نسيت الأوامر؟ [GUIDE.md](GUIDE.md)** (the owner's guide, in Arabic: set-up, the steps of a batch, and what to do when something stops)
 
 - `bun install && bun run dev`: local site
-- The database is in Cloudflare D1: `bunx wrangler login` once, and view it in the Cloudflare dashboard (see `docs/qs.md`)
 - `bun run build`: builds `dist/` and checks the file count (warns at 15,000; limit 20,000)
-- Works, texts, names and terms: in the database, committed as text in `data/dump/`; add and edit them with `bun run qs` (see `docs/qs.md`)
+- Works, texts, names and terms: files in `data/`, with the chapters as Markdown in `data/works/`; add and edit them with `bun run qs`, or edit a chapter file and run `bun run qs save <slug>` (see `docs/qs.md`)
 - Licences: code MIT (`LICENSE`), translations CC0 (`LICENSE-TRANSLATIONS.md`)
 - Not deployed yet; see `TASKS.md` for all planned work
 - Images: only the drawn covers (`bun run covers`); the works have no illustrations

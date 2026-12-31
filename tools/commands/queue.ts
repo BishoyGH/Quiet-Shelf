@@ -1,9 +1,10 @@
 // qs queue [add|remove|start|stop]: the order in which works are translated
 import { parseArgs } from 'node:util';
-import { eq, inArray, sql } from 'drizzle-orm';
-import { type Db, guard, write } from '../../src/db/client';
+import { eq } from 'drizzle-orm';
+import { type Db, write } from '../../src/db/client';
 import { sources, works } from '../../src/db/schema';
-import { dbOption, requireWork, withDb } from './shared';
+import { newClaim } from '../store/claims';
+import { dataOption, requireWork, withDb } from './shared';
 import { approvedWorks, statusOf, table } from './status';
 
 type Work = typeof works.$inferSelect;
@@ -13,14 +14,9 @@ const queued = async (db: Db) =>
     .filter((w) => w.priority !== null)
     .sort((a, b) => (a.priority as number) - (b.priority as number));
 
-// The places as they are, to tell whether another session changed them.
-const places = sql`(select coalesce(group_concat(slug || ':' || priority, ','), '') from (select slug, priority from works where priority is not null order by priority))`;
-
 // Places are 1, 2, 3… without holes. They are unique, so all are emptied first.
-function save(db: Db, before: Work[], order: string[]) {
-  const seen = before.map((w) => `${w.slug}:${w.priority}`).join(',');
+function save(db: Db, order: string[]) {
   return write(db, [
-    guard(db, sql`${places} = ${seen}`),
     db.update(works).set({ priority: null }),
     ...order.map((slug, i) =>
       db
@@ -42,7 +38,7 @@ export async function queue(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, at: { type: 'string' } },
+    options: { ...dataOption, at: { type: 'string' } },
   });
   const [action, ...slugs] = positionals;
   const use =
@@ -83,18 +79,16 @@ export async function queue(argv: string[]): Promise<string> {
           `Already started: ${taken.map((w) => `${w.slug} (${w.translatingSince})`).join(', ')}. ` +
             'Another session may have it; if not, `qs queue stop <slug>` first.',
         );
-      const at = start ? new Date().toISOString() : null;
-      const free = sql`not exists (select 1 from works where ${inArray(works.slug, names)} and translating_since is not null)`;
+      const at = start ? newClaim(values.data) : null;
       await write(db, [
-        ...(start ? [guard(db, free)] : []),
         ...names.map((slug) => db.update(works).set({ translatingSince: at }).where(eq(works.slug, slug))),
       ]);
       return `${action === 'start' ? 'Started' : 'Stopped'}: ${names.join(', ')}.`;
     }
     const rest = order.filter((slug) => !names.includes(slug));
     if (action === 'add') rest.splice(values.at === undefined ? rest.length : Number(values.at) - 1, 0, ...names);
-    await save(db, before, rest);
+    await save(db, rest);
     return `The queue has ${rest.length} works.`;
   };
-  return withDb(values.db, run);
+  return withDb(values.data, run);
 }

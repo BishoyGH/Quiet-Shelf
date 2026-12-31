@@ -1,0 +1,60 @@
+{
+  "slug": "darkness",
+  "kind": "story",
+  "title": "ظلام",
+  "original": "Darkness",
+  "byline": "أنطون تشيخوف",
+  "bylineOriginal": "Anton Chekhov",
+  "year": "1887",
+  "blurb": "فلاح شاب يطرق كل باب ليخلّص أخاه السجين، وكل من يلقاه يقول إن الأمر ليس من شأنه.",
+  "color": "#2b2b2b",
+  "addedAt": "2026-12-19T14:54:43.000Z",
+  "position": 190,
+  "batch": "B11",
+  "clearedReason": null,
+  "authors": [
+    {
+      "author": "أنطون تشيخوف",
+      "position": 0
+    }
+  ],
+  "genres": [
+    {
+      "genre": "فلسفي",
+      "position": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "01a2939f-921e-7569-bd5b-f64e4a719e17",
+      "role": "original",
+      "language": "ru",
+      "url": "https://ru.wikisource.org/wiki/%D0%A2%D0%B5%D0%BC%D0%BD%D0%BE%D1%82%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+      "edition": "A. P. Chekhov, Complete Works and Letters in 30 volumes (Moscow: Nauka, 1974–1983), vol. 6, pp. 48—51",
+      "rights": "Public domain: Chekhov died in 1904. Text only; the edition's notes and commentary are not used.",
+      "textHash": "cafe06a3373ca68b32b663198f342284e32ac217e5ddcf0d57460d52f42568c3"
+    },
+    {
+      "id": "f30d185ff2b41dfd",
+      "role": "relay",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/13409",
+      "edition": null,
+      "rights": null,
+      "textHash": null
+    }
+  ],
+  "outlines": [
+    {
+      "number": 1,
+      "position": 1,
+      "title": "ظلام",
+      "note": null,
+      "sourceFrom": 7,
+      "sourceTo": 55,
+      "sourceHash": "cafe06a3373ca68b32b663198f342284e32ac217e5ddcf0d57460d52f42568c3",
+      "marks": [],
+      "skips": []
+    }
+  ]
+}

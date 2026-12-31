@@ -3,15 +3,16 @@
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { and, eq, isNull } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import { messageOf } from '../../src/db/client';
 import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
 import { type Fetcher, fetchUrl } from '../source/fetch';
+import { isElsewhere, newClaim } from '../store/claims';
 import { type Ask, claude, type Usage } from '../translate/run';
 import { chapter } from './chapter';
 import { check } from './check';
-import { currentSession, dbOption, requireWork, withDb } from './shared';
+import { currentSession, dataOption, requireWork, withDb } from './shared';
 import { alignCommand, SOURCES, source } from './source';
 import { FOLDER, type Prepared, prepare, translateTo, wordsOf } from './translate';
 
@@ -28,7 +29,7 @@ export async function draft(
     args: argv,
     allowPositionals: true,
     options: {
-      ...dbOption,
+      ...dataOption,
       plan: { type: 'boolean' },
       chapter: { type: 'string' },
       model: { type: 'string', default: 'opus' },
@@ -44,12 +45,12 @@ export async function draft(
   // The owner may run this in a terminal, outside a Claude session. That text has an ID of its own.
   const session = ['--session', currentSession() ?? `terminal-${Bun.randomUUIDv7()}`];
   // A typing error in the last work stops all of it, before anything is paid for.
-  const missing = await withDb(values.db, async (db) => {
+  const missing = await withDb(values.data, async (db) => {
     for (const slug of slugs) await requireWork(db, slug);
     return missingChapters(db);
   });
   const ask = makeAsk ?? ((usage: Usage[]) => claude(values.model, usage, values['api-key']));
-  const at = ['--db', values.db];
+  const at = ['--data', values.data];
   const dir = ['--dir', values.dir];
   let stopped = '';
 
@@ -69,7 +70,7 @@ export async function draft(
   };
   // Chapters that a run saved, and then stopped before they were matched with the source.
   const unmatched = (slug: string) =>
-    withDb(values.db, async (db) => {
+    withDb(values.data, async (db) => {
       const matched = await db.select().from(alignments).where(eq(alignments.work, slug)).all();
       const outlines = await db.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
       const saved = await db.select().from(chapters).where(eq(chapters.work, slug)).all();
@@ -86,17 +87,21 @@ export async function draft(
       if (numbers.length || late.length) await fetched(slug);
       for (const n of late) lines.push(...(await match(slug, `${n}`)));
       if (!numbers.length) return [`${slug}: nothing to translate.`, ...lines, ...lastReport(slug)].join('\n');
-      const inputs = await withDb(values.db, (db) =>
+      const inputs = await withDb(values.data, (db) =>
         Promise.all(numbers.map((n) => prepare(db, slug, n, { dir: values.dir }))),
       );
-      if (values.plan) return planOf(values.db, slug, inputs);
-      await withDb(values.db, (db) =>
-        db
-          .update(works)
-          .set({ translatingSince: new Date().toISOString() })
-          .where(and(eq(works.slug, slug), isNull(works.translatingSince)))
-          .run(),
-      );
+      if (values.plan) return planOf(values.data, slug, inputs);
+      await withDb(values.data, async (db) => {
+        const { translatingSince: claim } = await requireWork(db, slug);
+        if (claim && isElsewhere(claim, values.data))
+          throw new Error(`Another worktree is translating it (${claim}). If not, \`qs queue stop ${slug}\` first.`);
+        if (!claim)
+          await db
+            .update(works)
+            .set({ translatingSince: newClaim(values.data) })
+            .where(eq(works.slug, slug))
+            .run();
+      });
       let cost = 0;
       for (const input of inputs) {
         if (stopped) throw new Error(stopped);
@@ -140,8 +145,8 @@ export async function draft(
 }
 
 // What a session has to settle before the translation, because the translator uses it as it is.
-async function planOf(db: string, slug: string, inputs: Prepared[]): Promise<string> {
-  return withDb(db, async (d) => {
+async function planOf(data: string, slug: string, inputs: Prepared[]): Promise<string> {
+  return withDb(data, async (d) => {
     const total = inputs.reduce((sum, i) => sum + wordsOf(i), 0);
     const outlines = await d.select().from(chapterOutlines).where(eq(chapterOutlines.work, slug)).all();
     const used = new Set(inputs.flatMap((i) => i.names.split('\n').filter(Boolean)));

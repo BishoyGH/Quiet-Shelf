@@ -4,7 +4,7 @@ import type { Db } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { allApproved, missingChapters } from '../review/published';
 import { checkProblems, loadRecords, STATES, type State, stateOf } from '../review/state';
-import { dbOption, requireWork, withDb } from './shared';
+import { dataOption, requireWork, withDb } from './shared';
 
 type Work = typeof s.works.$inferSelect;
 type ChapterStatus = { number: number; title: string; words: number; state: State; problems: string[] };
@@ -67,10 +67,10 @@ const counts = (works: WorkStatus[]) => {
 };
 
 export async function status(argv: string[]): Promise<string> {
-  const { values, positionals } = parseArgs({ args: argv, allowPositionals: true, options: dbOption });
+  const { values, positionals } = parseArgs({ args: argv, allowPositionals: true, options: dataOption });
   const [which] = positionals;
   if (positionals.length > 1) throw new Error('Use: qs status [<slug> | <batch>]');
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     const works = await db.select().from(s.works).all();
     if (which && !/^B\d\d$/.test(which) && which !== NO_BATCH) {
       const [{ work, chapters, missing }] = await statusOf(db, [await requireWork(db, which)]);
@@ -114,10 +114,10 @@ export async function status(argv: string[]): Promise<string> {
 }
 
 export async function audit(argv: string[]): Promise<string> {
-  const { values } = parseArgs({ args: argv, options: { ...dbOption, count: { type: 'string', default: '5' } } });
+  const { values } = parseArgs({ args: argv, options: { ...dataOption, count: { type: 'string', default: '5' } } });
   const count = Number(values.count);
   if (!Number.isInteger(count) || count < 1) throw new Error('--count must be a whole number from 1.');
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     const published = approvedWorks(await statusOf(db, await db.select().from(s.works).all()));
     if (!published.length) return 'Nothing to audit: no work has all its chapters approved.';
     const chosen = pick(published, count);

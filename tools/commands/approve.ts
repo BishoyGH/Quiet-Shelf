@@ -1,24 +1,23 @@
 // qs approve <slug> --title <title> --reason <text>
 import { parseArgs } from 'node:util';
-import { sql } from 'drizzle-orm';
-import { guard, write } from '../../src/db/client';
+import { write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { endClear, missingChapters } from '../review/published';
 import { blocking, checkProblems, loadRecords, stateOf } from '../review/state';
-import { assertReadable, dbOption, requireSession, requireWork, withDb } from './shared';
+import { assertReadable, dataOption, requireSession, requireWork, withDb } from './shared';
 
 // Records the owner's approval of a whole work. All of its chapters, or none.
 export async function approve(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dbOption, title: { type: 'string' }, reason: { type: 'string' }, session: { type: 'string' } },
+    options: { ...dataOption, title: { type: 'string' }, reason: { type: 'string' }, session: { type: 'string' } },
   });
   if (positionals.length !== 1 || values.reason === undefined || values.title === undefined)
     throw new Error('Use: qs approve <slug> --title <its Arabic title> --reason <what the owner read and decided>');
   const reason = assertReadable(values.reason, '--reason').trim();
   const session = requireSession(values.session);
-  return withDb(values.db, async (db) => {
+  return withDb(values.data, async (db) => {
     const work = await requireWork(db, positionals[0]);
     // A wrong slug would publish a text that nobody approved.
     if (values.title !== work.title) throw new Error(`The title of ${work.slug} is «${work.title}».`);
@@ -35,13 +34,6 @@ export async function approve(argv: string[]): Promise<string> {
     const open = records.filter((r) => stateOf(r) !== 'approved');
     const at = new Date().toISOString();
     await write(db, [
-      // What was judged must still be there.
-      ...records.map((r) =>
-        guard(
-          db,
-          sql`exists (select 1 from chapters where work = ${work.slug} and number = ${r.chapter.number} and body_hash = ${r.chapter.bodyHash} and title = ${r.chapter.title} and note is ${r.chapter.note})`,
-        ),
-      ),
       ...open.map((r) =>
         db.insert(s.ownerApprovals).values({
           id: Bun.randomUUIDv7(),
