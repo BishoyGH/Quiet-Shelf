@@ -11,7 +11,7 @@
   "addedAt": "2026-12-17T11:43:13.000Z",
   "position": 81,
   "batch": "B12",
-  "clearedReason": "The owner decided on 2026-12-24 to remove every translation made before P6.35 and to translate these works again. The old texts are in git, commit afbcc89.",
+  "clearedReason": null,
   "authors": [
     {
       "author": "أنطون تشيخوف",
