@@ -14,7 +14,7 @@ import { auditStage, fix, parseParagraphs, pickSample, review, verify } from '..
 import { alignCommand, source } from '../tools/commands/source';
 import { work } from '../tools/commands/work';
 import { lostWorks, publishedWorks } from '../tools/review/published';
-import { recordsFor, stateOf } from '../tools/review/state';
+import { failuresOf, recordsFor, stateOf } from '../tools/review/state';
 import { hashText } from '../tools/store/hash';
 import { closeData, openData } from './helpers/data';
 
@@ -592,7 +592,7 @@ test('a failed verification is answered by another session, and a new one judges
   await expect(start('C', verify)).rejects.toThrow('not ready');
 
   expect(await settle('drafter')).toContain('Wrong word.');
-  await expect(settle('B', '--id', one, '--reason', 'x')).rejects.toThrow('made the finding');
+  await expect(settle('B', '--id', one, '--reason', 'x')).rejects.toThrow('another one has to answer');
   await expect(settle('drafter', '--id', one)).rejects.toThrow('--after');
   await expect(settle('drafter', '--id', one, '--after', 'جملة رقم 7')).rejects.toThrow('not in the chapter');
   await put('drafter', edited);
@@ -607,7 +607,57 @@ test('a failed verification is answered by another session, and a new one judges
   const seen = await as('C', verify, 'sample', '--paragraphs', 'all');
   expect(seen).toContain('Unclear.\nAnswer: It is clear.');
   expect(seen).toContain('after: جملة رقم 7');
-  expect(await as('C', verify, 'finish', '--verdict', 'passed')).toContain('now: approved');
+  // Not convinced: another session answers, and the first one that did still cannot check the chapter.
+  await as('C', verify, 'finding', '--id', two, '--status', 'open');
+  await as('C', verify, 'finish', '--verdict', 'failed');
+  await settle('Y', '--id', two, '--status', 'rejected', '--reason', 'The original is as vague.');
+  await expect(start('X', verify)).rejects.toThrow('fresh session');
+  expect(await passVerify('D')).toContain('now: approved');
+  await expect(settle('D')).rejects.toThrow('another one has to answer');
+});
+
+test('only failures on the text count, and a passed review starts again from none', async () => {
+  const failures = () => withDb(async (db) => failuresOf(await recordsFor(db, WORK, 1)));
+  await start('B', verify);
+  const id = idOf(await as('B', verify, 'finding', '--category', 'meaning', '--severity', 'major'));
+  await as('B', verify, 'finish', '--verdict', 'failed');
+  expect(await failures()).toBe(1);
+  process.env.CLAUDE_CODE_SESSION_ID = 'X';
+  await fix([WORK, '1', '--id', id, '--status', 'rejected', '--reason', 'right', '--data', path]);
+  await start('C', verify);
+  await put('X', edited);
+  await runChecks();
+  await as('C', verify, 'finish', '--verdict', 'failed'); // the text changed under it
+  expect(await failures()).toBe(1);
+  await passReview('R');
+  expect(await failures()).toBe(0);
+});
+
+test('a finding of an unfinished audit blocks once a verification confirmed it', async () => {
+  await passVerify('B');
+  await start('C', auditStage);
+  const id = idOf(await as('C', auditStage, 'finding', '--paragraph', '1', ...major));
+  await put('X', edited);
+  await runChecks();
+  await expect(start('D', verify)).rejects.toThrow('not ready');
+  process.env.CLAUDE_CODE_SESSION_ID = 'X';
+  await fix([WORK, '1', '--id', id, '--status', 'rejected', '--reason', 'right', '--data', path]);
+  await start('D', verify);
+  await as('D', verify, 'sample', '--paragraphs', 'all');
+  await as('D', verify, 'finding', '--id', id, '--status', 'open');
+  await as('D', verify, 'finish', '--verdict', 'failed');
+  process.env.CLAUDE_CODE_SESSION_ID = 'owner';
+  await expect(approve([WORK, '--title', 'قطط', '--reason', 'Publish it.', '--data', path])).rejects.toThrow(
+    'open findings',
+  );
+});
+
+test('a verification is shown the title and the reader note', async () => {
+  await put('X', body, '--note', 'تنبيه للقارئ');
+  await runChecks();
+  const out = await start('B', verify);
+  expect(out).toContain('Title: قطط');
+  expect(out).toContain('تنبيه للقارئ');
 });
 
 test('the standing approval does not cover a text that was never approved', async () => {

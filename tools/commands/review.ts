@@ -175,6 +175,9 @@ async function start(db: Db, stage: Stage, r: Records, session: string, v: Value
       `${NAMES[stage]} of ${name}. Compare these ${sample.length} of ${count} paragraphs with the original (data/sources/${chapter.work}/original.txt).`,
       `Do not open the earlier findings or records.json. Then run: qs ${stage} sample ${chapter.work} ${chapter.number} --paragraphs ${sample.join(',')}`,
       '',
+      `Title: ${chapter.title}`,
+      chapter.note === null ? 'No reader note.' : `Reader note, shown before the text: ${chapter.note}`,
+      '',
       await sampleText(db, r, sample, stage !== 'verify'),
       alignmentText(r, dir),
     ].join('\n');
@@ -475,13 +478,14 @@ export async function fix(argv: string[]): Promise<string> {
     const work = (await requireWork(db, slug)).slug;
     const r = (await loadRecords(db, work)).get(work)?.get(Number(n));
     if (!r) throw new Error(`${work} has no chapter ${n}.`);
+    const session = requireSession(v.session);
+    // An answer would end the approval that rests on such a session, and show it what it must not see yet.
+    if (r.reviews.some((x) => x.stage !== 'review' && x.session === session))
+      throw new Error('This session checks or checked the chapter, so another one has to answer its findings.');
     const open = r.findings.filter((f) => f.status === 'open');
     if (v.id === undefined) return list('Open findings:', open) || 'No finding is open.';
     const old = open.find((f) => f.id === v.id);
     if (!old) throw new Error(`No open finding ${v.id} in ${work} chapter ${n}.`);
-    const session = requireSession(v.session);
-    if (r.reviews.some((x) => x.id === old.review && x.session === session))
-      throw new Error('This session made the finding, so another one has to answer it.');
     const status = choice(v.status ?? 'fixed', ['fixed', 'rejected'] as const, '--status');
     const answer = {
       status,
@@ -494,7 +498,7 @@ export async function fix(argv: string[]): Promise<string> {
     await write(db, [
       db
         .update(findings)
-        .set({ ...answer, reason, settledBy: session })
+        .set({ ...answer, reason, settledBy: [...new Set([...(old.settledBy ?? []), session])] })
         .where(eq(findings.id, old.id)),
     ]);
     const left = open.filter((f) => f.id !== old.id && blocks(f)).length;

@@ -374,7 +374,8 @@ export const findings = sqliteTable(
     severity: text('severity', { enum: SEVERITIES }).notNull(),
     status: text('status', { enum: FINDING_STATUSES }).notNull(),
     reason: text('reason'),
-    settledBy: text('settled_by'), // the session that answered it with `qs fix`: it cannot check the chapter
+    // The sessions that answered it with `qs fix`, also before it was reopened: none of them can check the chapter.
+    settledBy: text('settled_by', { mode: 'json' }).$type<string[]>(),
   },
   (t) => [
     check('findings_category', oneOf(t.category, CATEGORIES)),
