@@ -17,7 +17,7 @@ One command, without a question in between. `qs draft` translates, in calls of i
 
 With slugs above, the owner has chosen: take them all, whatever they cost.
 
-Without slugs: run `bun run --silent qs queue`, take the first 5 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. The total may be about $10 at list price: leave out works from the end until it fits. If the first work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`. Start without asking.
+Without slugs: run `bun run --silent qs queue`, take the first 5 that are `waiting`, and run `bun run --silent qs draft <slugs> --plan`. The total, which includes one check of each chapter, may be about $10 at list price (a failed check has to be repeated and comes on top): leave out works from the end until it fits. If the first work alone costs more, leave it out, take the next ones that fit, and name it in the result, with its cost and `/translate <slug>`. Start without asking.
 
 ## 2. Prepare
 
