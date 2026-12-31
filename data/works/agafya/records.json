@@ -1,0 +1,85 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "saved": "4e050f9f3060277a74c1af979903375b69a9906056b4c63bdae3c611d0f1946c",
+      "draftSession": "996d46db-e7da-46d6-b350-447d77329270"
+    }
+  ],
+  "alignments": [
+    {
+      "chapter": 1,
+      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "sourceHash": "fbf66d801bbedcd01f46de893842011b6bdefa5c190ab8bceafadeffa0cf3290",
+      "matches": "1:8 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54 48:55 49:56 50:57 51:58 52:59 53:60 54:61 55:62 56:63 57:64 58:65 59:66 60:67 61:68 62:69 63:70 64:71 65:72 66:73 67:74 68:75 69:76 70:77 71:78 72:79 73:80 74:81 75:82 76:83 77:84 78:85 79:86 80:87 81:88 82:89 83:90 84:91 85:92 86:93 87:94 88:95 89:96 90:97 91:98 92:99 93:100 94:101 95:102 96:103 97:104 98:105 99:106 100:107 101:108 102:109"
+    }
+  ],
+  "alignmentEdits": [
+    {
+      "id": "01a2cb4e-60d1-73e7-8016-a4b653a2db1f",
+      "chapter": 1,
+      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
+      "session": "996d46db-e7da-46d6-b350-447d77329270",
+      "at": "2026-12-31T08:54:01.169Z"
+    }
+  ],
+  "checks": [
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "bible",
+      "version": 1,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "completeness",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "dialect",
+      "version": 3,
+      "result": "warn",
+      "details": "warn: Word that may be colloquial «حاجة» (1×).\nwarn: Word that may be colloquial «يعني» (1×)."
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "glossary",
+      "version": 4,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "leftovers",
+      "version": 7,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "length",
+      "version": 2,
+      "result": "pass",
+      "details": null
+    },
+    {
+      "chapter": 1,
+      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "name": "metadata",
+      "version": 1,
+      "result": "warn",
+      "details": "warn: The relay source has no edition or rights note."
+    }
+  ]
+}
