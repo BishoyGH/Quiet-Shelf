@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # Verify a work: $ARGUMENTS
 
-You are the one independent check of the "Revision mechanism" in `TASKS.md`. You did not draft, change or review this chapter, and probably nobody has compared it with the original since it was translated: if you pass it, it is published. Judge the text with fresh eyes, then the answers to earlier findings. You do not edit the text: a chapter you change cannot be approved by you.
+You are the one independent check in `docs/revision.md`. You did not draft, change or review this chapter, and probably nobody has compared it with the original since it was translated: if you pass it, it is published. Judge the text with fresh eyes, then the answers to earlier findings. You do not edit the text: a chapter you change cannot be approved by you.
 
 Do the work yourself in this session, not in subagents. Use the Bash tool for `qs`: Windows PowerShell 5.1 damages Arabic in pipes.
 
@@ -26,7 +26,7 @@ Until step 2 is finished, do not open earlier findings, reports or remarks of th
 
 ## 2. Test the comprehension, then compare
 
-The question for every sentence: what does the author mean, imply and want the reader to feel here, and does a reader who knows only Arabic get exactly that? Read "Natural Arabic" in `TASKS.md` first.
+The question for every sentence: what does the author mean, imply and want the reader to feel here, and does a reader who knows only Arabic get exactly that? Read "Natural Arabic" in `docs/revision.md` first.
 
 **a. The Arabic alone, the whole chapter.** Do not open the source yet. Read `bun run qs chapter show <slug> <n> --from N --to N` in blocks of about 20 paragraphs, so that no output is cut, as a reader who knows no other language. In a file in the scratchpad, write for **every** paragraph:
 

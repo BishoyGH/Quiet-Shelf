@@ -42,6 +42,6 @@ Then look for the same fault in all published works (search in `data/works/*/cha
 
 ## 4. Publish
 
-Commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). The pull request lists each reported mistake with its outcome from step 2, and the other places where the same fault was found. Tick a batch in `TASKS.md` only when its last work is approved.
+Commit as `correct: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). The pull request lists each reported mistake with its outcome from step 2, and the other places where the same fault was found. When the last work of a batch is approved, remove its row from `TASKS.md`.
 
 End with each changed sentence, before and after, the other places that were corrected, and the outcome of each mistake from step 2.

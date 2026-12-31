@@ -17,7 +17,7 @@ import { alignCommand, SOURCES, source } from './source';
 import { FOLDER, type Prepared, prepare, translateTo, wordsOf } from './translate';
 
 const USE = 'Use: qs draft <slug>... [--plan] [--chapter N] [--api-key]';
-const RATE = 0.4; // dollars at list price for 1,000 words of the original (P6.38 in TASKS.md)
+const RATE = 0.4; // dollars at list price for 1,000 words of the original
 const AT_ONCE = 3; // works
 
 export async function draft(

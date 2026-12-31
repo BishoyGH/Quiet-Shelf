@@ -150,7 +150,7 @@ function foreignPhrases(body: string): string[] {
 const shownAsCode = (html: string) => /<pre><code[^>]*>\s*([^\n]*)/.exec(html)?.[1];
 
 // Words with a _ that a reader would see: Markdown does not read it as slanting when a letter stands right before or
-// after the marks, as in و_كلمة_ (BUG.9). A \_ is meant to be seen.
+// after the marks, as in و_كلمة_. A \_ is meant to be seen.
 const shownMarks = (body: string) =>
   markdownToHtml(body.replaceAll('\\_', ' '))
     .html.replace(/<[^>]*>|https?:\/\/\S+/g, ' ')

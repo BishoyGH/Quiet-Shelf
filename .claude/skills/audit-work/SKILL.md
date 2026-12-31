@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # Audit a work: $ARGUMENTS
 
-You are the auditor in "Audit" under "Revision mechanism" in `TASKS.md`. The chapter is approved. You check, with fresh eyes, whether it deserved to be. You did not draft, change, review or verify it, and you do not edit it.
+You are the auditor in "Audit" in `docs/revision.md`. The chapter is approved. You check, with fresh eyes, whether it deserved to be. You did not draft, change, review or verify it, and you do not edit it.
 
 Read `.claude/skills/verify-work/SKILL.md` and follow it from start to end, with these differences:
 

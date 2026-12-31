@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # Review a work: $ARGUMENTS
 
-The owner asked for a full review ("Revision mechanism" in `TASKS.md`). Compare every paragraph of the chapter with the original, record each problem, fix it, and finish the review. A later session verifies it; you never do.
+The owner asked for a full review (`docs/revision.md`). Compare every paragraph of the chapter with the original, record each problem, fix it, and finish the review. A later session verifies it; you never do.
 
 Do the work yourself in this session. A subagent has the same session ID as its parent, so the records cannot tell them apart.
 
@@ -42,7 +42,7 @@ The original is the authority. If the work was translated through English, expec
 - **Complete:** is every sentence there, and nothing added? The aligner compares whole paragraphs, so a sentence missing inside one is yours to find.
 - **Meaning:** who speaks, negation, tense, numbers, pronouns, idioms and irony. Judge each sentence in its context: who speaks, to whom, in what mood, and what came before.
 - **Names and terms:** the glossary form (`bun run qs glossary find <text> --work <slug>`). Add new ones with `qs glossary add`.
-- **Language:** simple Modern Standard Arabic, also in speech. No dialect or garbled sentences, and no literal translation ("Natural Arabic" in `TASKS.md`).
+- **Language:** simple Modern Standard Arabic, also in speech. No dialect or garbled sentences, and no literal translation ("Natural Arabic" in `docs/revision.md`).
 - **Bible quotations:** word for word from Van Dyck. A paraphrase stays in simple MSA.
 - **Text:** typos, doubled words, agreement, punctuation, nested quotation marks.
 

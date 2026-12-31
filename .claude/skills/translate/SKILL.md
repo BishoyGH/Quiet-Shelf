@@ -75,7 +75,7 @@ Never add an exception (`qs allow add`) or reject a finding only to get a work t
 ## 6. Publish
 
 1. If a quotation in `src/data/quotes.ts` comes from one of these works, copy its new wording. At most one new line for the whole batch.
-2. Tick a batch in `TASKS.md` only when its last work is approved.
+2. When the last work of a batch is approved, remove its row from `TASKS.md`.
 3. Commit as `publish: <slugs>`, then steps 3 and 5 to 7 of the "Unattended workflow" in `CLAUDE.md` (check, pull request, wait, merge). Look at one page of the batch at phone width before the merge.
 
 If no work was approved, leave the pull request open and say why.
