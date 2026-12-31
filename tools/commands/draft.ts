@@ -3,11 +3,12 @@
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { and, eq, isNull } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import { messageOf } from '../../src/db/client';
 import { alignments, chapterOutlines, chapters, glossary, works } from '../../src/db/schema';
 import { missingChapters } from '../review/published';
 import { type Fetcher, fetchUrl } from '../source/fetch';
+import { isElsewhere, newClaim } from '../store/claims';
 import { type Ask, claude, type Usage } from '../translate/run';
 import { chapter } from './chapter';
 import { check } from './check';
@@ -90,13 +91,17 @@ export async function draft(
         Promise.all(numbers.map((n) => prepare(db, slug, n, { dir: values.dir }))),
       );
       if (values.plan) return planOf(values.data, slug, inputs);
-      await withDb(values.data, (db) =>
-        db
-          .update(works)
-          .set({ translatingSince: new Date().toISOString() })
-          .where(and(eq(works.slug, slug), isNull(works.translatingSince)))
-          .run(),
-      );
+      await withDb(values.data, async (db) => {
+        const { translatingSince: claim } = await requireWork(db, slug);
+        if (claim && isElsewhere(claim, values.data))
+          throw new Error(`Another worktree is translating it (${claim}). If not, \`qs queue stop ${slug}\` first.`);
+        if (!claim)
+          await db
+            .update(works)
+            .set({ translatingSince: newClaim(values.data) })
+            .where(eq(works.slug, slug))
+            .run();
+      });
       let cost = 0;
       for (const input of inputs) {
         if (stopped) throw new Error(stopped);

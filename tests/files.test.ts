@@ -1,8 +1,8 @@
 // The files of data/: read, written back, edited by hand, and by two sessions at once.
 import { afterAll, expect, test } from 'bun:test';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { eq } from 'drizzle-orm';
 import { closeDb, type Db } from '../src/db/client';
 import * as s from '../src/db/schema';
@@ -11,8 +11,10 @@ import { queue } from '../tools/commands/queue';
 import { save } from '../tools/commands/save';
 import { chapterText, parseChapter } from '../tools/store/chapter';
 import { problems } from '../tools/store/check';
+import { claimsOf, isElsewhere, newClaim } from '../tools/store/claims';
 import { load, readFiles, render, withDb } from '../tools/store/files';
 import { hashText } from '../tools/store/hash';
+import { locked } from '../tools/store/lock';
 import { closeData, openData } from './helpers/data';
 
 const root = mkdtempSync(join(tmpdir(), 'qs-files-'));
@@ -155,9 +157,13 @@ test('titles and notes with any character come back the same', () => {
     "'",
     '# عنوان',
     '«قطط»',
+    'سطر\u2028وسطر\u2029آخر',
+    'سطر\rوسطر',
+    '\u0085',
   ]) {
     const one = { title: text, position: 3, note: text, body };
     expect(parseChapter(chapterText(one))).toEqual(one);
+    expect(chapterText(one).split(/[\n\r\u0085\u2028\u2029]/)).toHaveLength(10);
   }
 });
 
@@ -199,14 +205,63 @@ test('an edit by hand makes a draft until it is saved, and is never undone by a 
   await expect(put).rejects.toThrow('edited by hand');
 
   const options = ['--data', dir, '--dir', join(root, 'sources')];
-  expect(await save([WORK, ...options], async () => ({ status: 404, body: '' }) as never)).toContain(
-    'the edit is saved',
-  );
+  const gone = async () => ({ status: 404, body: '' }) as never;
+  expect(await save([WORK, ...options], gone)).toContain('is saved, but the rest is not done');
+  // The rest is not forgotten.
+  expect(await save([WORK, ...options], gone)).toContain('is saved, but the rest is not done');
   process.exitCode = 0;
   expect(await problems(dir)).toEqual([]);
   const edits = await withDb(dir, (db) => db.select().from(s.chapterEdits).all());
   expect(edits).toHaveLength(1);
-  expect(await save(options)).toBe('Nothing was edited by hand.');
+  expect(await save(options)).toBe('No edit is left to record.');
+});
+
+test('a file that an editor wrote in another form is put right by `qs save`', async () => {
+  const dir = await sample('form');
+  const path = file(dir, 'chapter-01.md');
+  const good = readFileSync(path, 'utf8');
+  for (const other of [`\uFEFF${good}`, good.replace('title: قطط', 'title: "قطط"'), good.replace('---\n\n', '---\n')]) {
+    writeFileSync(path, other);
+    expect((await problems(dir))[0]).toContain(`Run: bun run qs save ${WORK}`);
+    await save(['--data', dir]);
+    expect(readFileSync(path, 'utf8')).toBe(good);
+    expect(await problems(dir)).toEqual([]);
+  }
+});
+
+test('a list that is missing is reported', async () => {
+  const dir = await sample('missing');
+  rmSync(join(dir, 'glossary.json'));
+  expect(await problems(dir)).toEqual(['glossary.json is missing. Take it back from git.']);
+});
+
+test('a save that cannot finish puts back what it had written', async () => {
+  const dir = await sample('half');
+  const before = readFiles(dir);
+  // A folder in the place of the temporary file stops the second write.
+  mkdirSync(file(dir, 'work.json.new'));
+  const run = withDb(dir, async (db) => {
+    await db.update(s.chapters).set({ title: 'عنوان' }).run();
+    await blurb(WORK, 'نبذة أخرى')(db);
+  });
+  await expect(run).rejects.toThrow();
+  expect(readFiles(dir)).toEqual(before);
+});
+
+test('a lock that a stopped process left is taken by one process at a time', async () => {
+  const dir = await sample('lock');
+  const name = join(tmpdir(), 'qs-locks', Bun.hash(resolve(dir).toLowerCase()).toString(36));
+  const ended = Bun.spawnSync([process.execPath, '-e', 'console.log(process.pid)']).stdout.toString().trim();
+  mkdirSync(dirname(name), { recursive: true });
+  writeFileSync(name, ended);
+  let inside = 0;
+  const enter = () => {
+    expect(++inside).toBe(1);
+    Bun.sleepSync(5);
+    inside--;
+  };
+  await Promise.all([locked(dir, enter), locked(dir, enter), locked(dir, enter)]);
+  expect(existsSync(name)).toBe(false);
 });
 
 const other = 'dogs';
@@ -259,4 +314,25 @@ test('of two sessions that claim one work at once, one gets it', async () => {
   await claim(WORK);
   await queue(['stop', other, '--data', dir]);
   await claim(other);
+});
+
+test('worktrees share their claims, and a copy of the data for a trial does not', async () => {
+  const repo = join(root, 'repo');
+  const git = (...args: string[]) => {
+    const run = Bun.spawnSync(['git', '-C', repo, '-c', 'user.name=t', '-c', 'user.email=t@example.com', ...args]);
+    if (!run.success) throw new Error(run.stderr.toString());
+  };
+  mkdirSync(join(repo, 'data'), { recursive: true });
+  writeFileSync(join(repo, 'data', 'queue.json'), '[]');
+  git('init', '-q');
+  git('add', '.');
+  git('-c', 'core.hooksPath=none', 'commit', '-qm', 'x');
+  git('worktree', 'add', '-q', join(root, 'tree'));
+  mkdirSync(join(repo, 'trial'));
+  const claim = newClaim(join(repo, 'data'));
+  claimsOf(join(repo, 'data')).add(new Map([[WORK, claim]]));
+  expect(claimsOf(join(root, 'tree', 'data')).all.get(WORK)).toBe(claim);
+  expect(claimsOf(join(repo, 'trial')).all.size).toBe(0);
+  expect(isElsewhere(claim, join(repo, 'data'))).toBe(false);
+  expect(isElsewhere(claim, join(root, 'tree', 'data'))).toBe(true);
 });

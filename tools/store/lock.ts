@@ -12,6 +12,24 @@ const running = (pid: number) => {
   }
 };
 
+// Of several processes that find the lock of a stopped one, only one may remove it, and only while it is still that
+// lock: otherwise the slower one would delete the new lock of the faster one.
+function removeLeft(file: string, holder: number) {
+  const turn = `${file}.left`;
+  try {
+    writeFileSync(turn, `${process.pid}`, { flag: 'wx' });
+  } catch {
+    return; // another process is doing it
+  }
+  try {
+    if (Number(readFileSync(file, 'utf8')) === holder) rmSync(file, { force: true });
+  } catch {
+    // gone already
+  } finally {
+    rmSync(turn, { force: true });
+  }
+}
+
 export async function locked(dir: string, run: () => void) {
   const folder = join(tmpdir(), 'qs-locks');
   mkdirSync(folder, { recursive: true });
@@ -29,9 +47,9 @@ export async function locked(dir: string, run: () => void) {
       holder = Number(readFileSync(file, 'utf8'));
     } catch {} // released in the meantime
     // Left by a process that was stopped.
-    if (holder && !running(holder)) rmSync(file, { force: true });
-    else if (waited > 15_000)
-      throw new Error(`Another qs has been writing for 15 seconds. If none runs, delete ${file}.`);
+    if (holder && !running(holder)) removeLeft(file, holder);
+    if (waited > 15_000)
+      throw new Error(`Another qs has been writing for 15 seconds. If none runs, delete ${file} and ${file}.left.`);
     await Bun.sleep(50);
   }
   try {

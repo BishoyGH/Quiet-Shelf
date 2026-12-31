@@ -1,5 +1,6 @@
 // Claude Code runs this when Claude is about to end its turn (`Stop` in .claude/settings.json). If the branch
 // holds unfinished work, it sends Claude back once ("Unattended workflow" in CLAUDE.md).
+import { join } from 'node:path';
 import { eq } from 'drizzle-orm';
 import { reviews } from '../src/db/schema';
 import { DATA, withDb } from '../tools/store/files';
@@ -42,7 +43,10 @@ async function isStage(session: string | undefined): Promise<boolean> {
   if (process.env.QS_STAGE) return true;
   if (!session) return false;
   try {
-    const own = await withDb(DATA, (db) => db.select().from(reviews).where(eq(reviews.session, session)).all());
+    // The session may be in any folder of the project.
+    const own = await withDb(join(git('rev-parse', '--show-toplevel'), DATA), (db) =>
+      db.select().from(reviews).where(eq(reviews.session, session)).all(),
+    );
     return own.length > 0;
   } catch {
     return false; // a file cannot be read: better to send a session back once than to say nothing

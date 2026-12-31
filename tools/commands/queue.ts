@@ -3,6 +3,7 @@ import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
 import { type Db, write } from '../../src/db/client';
 import { sources, works } from '../../src/db/schema';
+import { newClaim } from '../store/claims';
 import { dataOption, requireWork, withDb } from './shared';
 import { approvedWorks, statusOf, table } from './status';
 
@@ -78,7 +79,7 @@ export async function queue(argv: string[]): Promise<string> {
           `Already started: ${taken.map((w) => `${w.slug} (${w.translatingSince})`).join(', ')}. ` +
             'Another session may have it; if not, `qs queue stop <slug>` first.',
         );
-      const at = start ? new Date().toISOString() : null;
+      const at = start ? newClaim(values.data) : null;
       await write(db, [
         ...names.map((slug) => db.update(works).set({ translatingSince: at }).where(eq(works.slug, slug))),
       ]);

@@ -249,32 +249,44 @@ export async function load(files: Files, claims: Claims = new Map()): Promise<Db
   }
 }
 
-const differing = (a: Files, b: Files) =>
+export const differing = (a: Files, b: Files) =>
   [...new Set([...a.keys(), ...b.keys()])].filter((path) => a.get(path) !== b.get(path)).sort();
 const workOf = (path: string) => path.match(/^works\/[^/]+\//)?.[0];
 
-// A file is replaced whole. Windows refuses that for a moment while another program reads it.
-function replace(path: string, content: string) {
-  mkdirSync(dirname(path), { recursive: true });
-  const next = `${path}.new`;
-  writeFileSync(next, content);
+// Windows refuses to replace or delete a file for a moment while another program reads it.
+function patiently(run: () => void) {
   for (let attempt = 1; ; attempt++) {
     try {
-      return renameSync(next, path);
+      return run();
     } catch (e) {
-      if (attempt === 10) {
-        rmSync(next, { force: true });
-        throw e;
-      }
+      if (attempt === 10) throw e;
       Bun.sleepSync(20 * attempt);
     }
   }
 }
 
-// Writes what `run` changed. `read` is what it started from: if another session changed one of these files or works
-// since, nothing is written.
-async function save(dir: string, read: Files, before: Files, after: Files) {
-  const changed = differing(before, after);
+// A file is replaced whole, or deleted if there is no content.
+function put(path: string, content: string | undefined) {
+  if (content === undefined) {
+    patiently(() => rmSync(path, { force: true }));
+    const folder = dirname(path);
+    if (existsSync(folder) && !readdirSync(folder).length) rmdirSync(folder);
+    return;
+  }
+  mkdirSync(dirname(path), { recursive: true });
+  const next = `${path}.new`;
+  writeFileSync(next, content);
+  try {
+    patiently(() => renameSync(next, path));
+  } catch (e) {
+    rmSync(next, { force: true });
+    throw e;
+  }
+}
+
+// Writes the changed files. `read` is what the change started from: if another session changed one of these files or
+// works since, nothing is written.
+async function save(dir: string, read: Files, after: Files, changed: string[]) {
   if (!changed.length) return;
   const touched = new Set(changed.map((path) => workOf(path) ?? path));
   await locked(dir, () => {
@@ -283,16 +295,34 @@ async function save(dir: string, read: Files, before: Files, after: Files) {
       throw new Error(
         `Another session changed ${moved.join(', ')} while this ran, so nothing was written. Run the command again.`,
       );
-    // The texts first: if this is interrupted, a text without its record counts as not saved.
-    for (const path of changed.sort((a, b) => Number(b.endsWith('.md')) - Number(a.endsWith('.md')))) {
-      const content = after.get(path);
-      if (content !== undefined) replace(join(dir, path), content);
-      else {
-        rmSync(join(dir, path));
-        if (workOf(path) && !readdirSync(dirname(join(dir, path))).length) rmdirSync(dirname(join(dir, path)));
+    // In an order that leaves readable files if this is interrupted: a text without its record counts as not saved,
+    // but a record without its text is an error.
+    const step = (path: string) => (after.has(path) ? (path.endsWith('.md') ? 0 : 1) : 2);
+    const done: string[] = [];
+    try {
+      for (const path of changed.sort((a, b) => step(a) - step(b))) {
+        put(join(dir, path), after.get(path)); // leaves the file as it was if it fails
+        done.unshift(path);
       }
+    } catch (e) {
+      for (const path of done) put(join(dir, path), read.get(path));
+      throw e;
     }
   });
+}
+
+// Writes the chapter files of these works (all, if none is named) as `qs` writes them, without a change to what they
+// say: an editor may have added a byte order mark or quotation marks. Gives the files that were not in that form.
+export async function tidy(dir: string, slugs: string[]): Promise<string[]> {
+  const read = readFiles(dir);
+  const db = await load(read);
+  const after = await render(db);
+  closeDb(db);
+  const changed = differing(read, after).filter(
+    (path) => path.endsWith('.md') && (!slugs.length || slugs.includes(path.split('/')[1]!)),
+  );
+  await save(dir, read, after, changed);
+  return changed;
 }
 
 // Runs something on the catalogue and saves what it changed. An error saves nothing.
@@ -314,7 +344,7 @@ export async function withDb<T>(dir: string, run: (db: Db) => T | Promise<T>): P
     const now = new Map(rows.flatMap((w) => (w.since ? [[w.slug, w.since] as const] : [])));
     const undo = claims.add(now);
     try {
-      await save(dir, read, before, after);
+      await save(dir, read, after, differing(before, after));
     } catch (e) {
       undo();
       throw e;
