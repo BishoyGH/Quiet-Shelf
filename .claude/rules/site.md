@@ -53,3 +53,9 @@ Do not add Astro's client router: it breaks the inline scripts (page transitions
 `src/sw.template.js` is the source; `scripts/build-sw.ts` reads it by path (nothing imports it, so dead-code tools flag it) and fills in a content hash and precache list. Navigations are network-first; fonts, icons and images are cache-first and survive deploys. It deliberately does not call `skipWaiting()` on install, so text never changes mid-chapter; the update bar in `Pwa.astro` triggers it. The optional reading fonts (Scheherazade, Noto Naskh) are excluded from precache.
 
 `trailingSlash: 'always'` is set, so internal URLs need the trailing slash (cache keys depend on it).
+
+Justified text has no kerning: Chrome puts some of the space of a justified line inside words where Amiri kerns across a word space, so letters that belong together come apart.
+
+## Service worker
+
+`src/sw.template.js` becomes `dist/sw.js`. If a faulty worker ever reaches readers, publish one that unregisters itself (`self.registration.unregister()` when it activates, after deleting its caches): old pages stay on their phones otherwise. `sw.js` is served with `no-cache` (`public/_headers`), so that they get it. Astro's client router is not used: it would break the inline scripts. An app installed on an iPhone has a storage of its own, so what was saved in Safari does not appear in it.

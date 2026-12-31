@@ -60,7 +60,7 @@ export const works = sqliteTable(
     color: text('color').notNull(),
     addedAt: text('added_at').notNull(),
     position: integer('position').notNull().default(0), // catalogue order
-    batch: text('batch'), // B01 to B27 (P6 in TASKS.md)
+    batch: text('batch'), // B01 to B27 (TASKS.md)
     priority: integer('priority').unique(), // place in the queue (data/queue.json); null: not in it
     translatingSince: text('translating_since'), // a claim, shared by the worktrees (tools/store/claims.ts); not in data/
     clearedReason: text('cleared_reason'), // why its text was removed on purpose (`qs clear`); null again once it is published

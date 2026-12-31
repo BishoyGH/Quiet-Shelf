@@ -17,6 +17,6 @@ gh api -X PUT repos/BishoyGH/Quiet-Shelf/branches/main/protection --input - <<'J
 JSON
 ```
 
-Then confirm that `git push` to `main` is refused, and that a pull request with failing CI cannot be merged. Tick P1.5 in `TASKS.md`.
+Then confirm that `git push` to `main` is refused, and that a pull request with failing CI cannot be merged.
 
 To undo: `gh api -X DELETE repos/BishoyGH/Quiet-Shelf/branches/main/protection`.

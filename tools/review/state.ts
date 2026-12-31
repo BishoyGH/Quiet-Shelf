@@ -1,4 +1,4 @@
-// The state of a chapter, always calculated from the stored records ("Revision mechanism" in TASKS.md).
+// The state of a chapter, always calculated from the stored records (docs/revision.md).
 import { and, eq } from 'drizzle-orm';
 import type { AnySQLiteColumn } from 'drizzle-orm/sqlite-core';
 import type { Db } from '../../src/db/client';

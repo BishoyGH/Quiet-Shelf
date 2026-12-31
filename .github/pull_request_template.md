@@ -1,6 +1,6 @@
 ## What and why
 
-<!-- One or two sentences. Name the task in TASKS.md, and tick it here if its "Done when" is true. -->
+<!-- One or two sentences. Name the task in TASKS.md, and remove it there if its "Done when" is true. -->
 
 Keep the checklist that applies and delete the other.
 

@@ -10,7 +10,7 @@ export { withDb } from '../store/files';
 // The folder of the catalogue.
 export const dataOption = { data: { type: 'string', default: DATA } } as const;
 
-// Claude Code gives every process it runs the ID of its session (P5.1 in TASKS.md).
+// Claude Code gives every process it runs the ID of its session (docs/revision.md).
 export const currentSession = () => process.env.CLAUDE_CODE_SESSION_ID?.trim() || undefined;
 
 export function requireSession(given: string | undefined): string {

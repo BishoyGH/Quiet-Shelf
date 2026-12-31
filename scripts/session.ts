@@ -1,6 +1,6 @@
 // Runs one stage of the revision mechanism in a Claude Code session of its own:
 //   bun run session review|verify|audit <slug> <chapter>
-// The new session has its own ID, so `qs review`, `qs verify` and `qs audit` can tell the stages apart (P5.1 in TASKS.md).
+// The new session has its own ID, so `qs review`, `qs verify` and `qs audit` can tell the stages apart (docs/revision.md).
 // It is told only the work and the chapter: a verifier or auditor must not hear about the findings from here.
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { messageOf } from '../src/db/client';
@@ -26,7 +26,7 @@ export function parse(argv: string[]): { stage: Stage; slug: string; chapter: nu
 export const claudeArgs = (stage: Stage, slug: string, chapter: number) => [
   '-p',
   `/${stage}-work ${slug} ${chapter}`,
-  // Not the user's defaults: a weaker model misses errors (P6.38 in TASKS.md).
+  // Not the user's defaults: a weaker model misses errors (docs/revision.md).
   '--model',
   'opus',
   '--effort',
