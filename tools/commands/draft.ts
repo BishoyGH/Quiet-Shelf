@@ -17,7 +17,9 @@ import { alignCommand, SOURCES, source } from './source';
 import { FOLDER, type Prepared, prepare, translateTo, wordsOf } from './translate';
 
 const USE = 'Use: qs draft <slug>... [--plan] [--chapter N] [--api-key]';
-const RATE = 0.4; // dollars at list price for 1,000 words of the original (P6.38 in TASKS.md)
+// Dollars at list price for 1,000 words of the original, measured on agafya (3,107 words, 2026-12-31).
+const RATE = 0.55;
+const CHECK_RATE = 0.6; // one independent check of every paragraph (`bun run session verify`)
 const AT_ONCE = 3; // works
 
 export async function draft(
@@ -155,8 +157,9 @@ async function planOf(data: string, slug: string, inputs: Prepared[]): Promise<s
         .filter((g) => !g.work || g.work === slug)
         .flatMap((g) => [g.english, g.originalForm].filter(Boolean).map((form) => [`${form} = ${g.arabic}`, g.id])),
     );
+    const dollars = (rate: number) => `$${((total / 1000) * rate).toFixed(2)}`;
     return [
-      `${slug}: ${inputs.length} chapters, ${total.toLocaleString('en-US')} words, about $${((total / 1000) * RATE).toFixed(2)} at list price.`,
+      `${slug}: ${inputs.length} chapters, ${total.toLocaleString('en-US')} words, about ${dollars(RATE + CHECK_RATE)} at list price: ${dollars(RATE)} for the translation and ${dollars(CHECK_RATE)} for one check.`,
       ...outlines
         .filter((o) => inputs.some((i) => i.number === o.number))
         .map((o) => `  title ${o.number}: ${o.title}`),

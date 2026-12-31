@@ -72,7 +72,7 @@
       "chapter": 1,
       "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -104,7 +104,7 @@
       "chapter": 1,
       "chapterHash": "0b95f0275575bb920ea67a8b0c809e040ebd593bfb8fa4d856b10b58bb257198",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «ويطول ويطول».\nwarn: Doubled word «اثنين اثنين».\nwarn: Doubled word «سينغ سينغ».\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «أن كل حال في هذه الحياة له فوائده ومتعه، بشرط أن نضحك حين ت"
     },

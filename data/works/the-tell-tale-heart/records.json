@@ -70,7 +70,7 @@
       "chapter": 1,
       "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -102,7 +102,7 @@
       "chapter": 1,
       "chapterHash": "592a8b5f504d9d338b1a7de9205ed56bc54eafaf348a85ece68ffc4e33228e2c",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «شديد شديد».\nwarn: Doubled word «وأعلى وأعلى»."
     },

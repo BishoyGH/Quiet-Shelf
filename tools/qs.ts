@@ -6,10 +6,12 @@ import { candidate } from './commands/candidate';
 import { chapter } from './commands/chapter';
 import { check } from './commands/check';
 import { clear } from './commands/clear';
+import { correction } from './commands/correction';
 import { draft } from './commands/draft';
 import { glossary } from './commands/glossary';
 import { note } from './commands/note';
 import { queue } from './commands/queue';
+import { quote } from './commands/quote';
 import { auditStage, fix, review, verify } from './commands/review';
 import { save } from './commands/save';
 import { alignCommand, source } from './commands/source';
@@ -64,7 +66,12 @@ const USAGE = `Usage: bun run qs <command>
   fix <slug> <n>                  the open findings of a chapter; --id <finding> with --after <new wording> (or --reason),
                                   or --status rejected --reason, answers one after the text was corrected
   approve <slug> --title <its title> --reason <text>  record that the owner approved every chapter as it is now, in place
-                                  of a verification; only on the owner's word about this text
+                                  of a verification; only on the owner's word about this text;
+                                  --correction: only the paragraphs that passed the comparison below changed
+  correction <slug> <n>           what changed in an approved text, before and after; compares only these paragraphs with
+                                  the original, in calls without tools [--since <commit with the approved text>, or main]
+  quote list [<slug>] | add <slug> <n> | remove <id>  Bible quotations that the text must have word for word:
+                                  --reference "Luke 22:62" --text <words of Van Dyck>
   note list [<slug>] [--kind] | add  --kind (--text | --file) [--heading] [--work]...
 --api-key (draft, translate) bills ANTHROPIC_API_KEY; without it the plan is used, even if the key is set.
 For every command: --data <folder> instead of ${DATA}/`;
@@ -83,7 +90,9 @@ const COMMANDS: Record<string, (argv: string[]) => string | Promise<string>> = {
   clear,
   draft: (argv) => draft(argv),
   queue,
+  correction,
   fix,
+  quote,
   review,
   save: (argv) => save(argv),
   verify,

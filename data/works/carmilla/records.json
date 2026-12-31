@@ -819,7 +819,7 @@
       "chapter": 1,
       "chapterHash": "e385d333af87c3574813dab6df081977c03fc76c937a028b2f9544854c13c798",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -851,7 +851,7 @@
       "chapter": 1,
       "chapterHash": "e385d333af87c3574813dab6df081977c03fc76c937a028b2f9544854c13c798",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -875,7 +875,7 @@
       "chapter": 2,
       "chapterHash": "e4635c47a5803ab00c1d3974b8f49b400377d4a78d4d4773563cfce6d76679c0",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -907,7 +907,7 @@
       "chapter": 2,
       "chapterHash": "e4635c47a5803ab00c1d3974b8f49b400377d4a78d4d4773563cfce6d76679c0",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -931,7 +931,7 @@
       "chapter": 3,
       "chapterHash": "7fb67fae69c1e2ea6ec538f73bc3ee3ca4d094a959708e2044caf18ead998f72",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -963,7 +963,7 @@
       "chapter": 3,
       "chapterHash": "7fb67fae69c1e2ea6ec538f73bc3ee3ca4d094a959708e2044caf18ead998f72",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: كانت الرسالة تقول: «فقدت ابنتي الحبيبة. أقول ابنتي لأنني كنت\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «“حقًا لا أدري لماذا أنا حزين هكذا. هذا الحزن يتعبني، وتقولو"
     },
@@ -987,7 +987,7 @@
       "chapter": 4,
       "chapterHash": "2d4103891388e4ff12441fdf30434eab6f8c3b573cbba1edae9249d3c7e4c74f",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1019,7 +1019,7 @@
       "chapter": 4,
       "chapterHash": "2d4103891388e4ff12441fdf30434eab6f8c3b573cbba1edae9249d3c7e4c74f",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «يجب أن أحكي لكِ الحلم الذي رأيتكِ فيه. غريب جدًا أن تحلم كل"
     },
@@ -1043,7 +1043,7 @@
       "chapter": 5,
       "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1075,7 +1075,7 @@
       "chapter": 5,
       "chapterHash": "4d0514a3ffd7e92f5b68f5afda52f6d4083b88bbb6252ba2a39369f9497d24d5",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «اثنين اثنين».\nwarn: Doubled word «ها ها».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «لكن أن نموت كما يموت العشاق... أن نموت معًا، لنحيا معًا."
     },
@@ -1099,7 +1099,7 @@
       "chapter": 6,
       "chapterHash": "0e65ee0bd08bb5934ad65961092bc08f6dc2ae140d47bbbf2f9657049fd1edfc",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1131,7 +1131,7 @@
       "chapter": 6,
       "chapterHash": "0e65ee0bd08bb5934ad65961092bc08f6dc2ae140d47bbbf2f9657049fd1edfc",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال مبتسمًا: «بالتأكيد يا عزيزتي. يسعدني جدًا أنك ترين الشبه\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: قلت: «والآن يمكنكِ أن تقرئي الاسم المكتوب في الزاوية بوضوح.\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قالت بصوت يكاد يكون همسًا: «إذن كنتِ تفكرين في الليلة التي ج\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: أجابت كارميلا ونحن نقترب من الباب: «نعم، سأشرب. أنا أحسن الآ\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «أنا متأكدة أنه ماهر. وأعرف كم أنتم طيبون جميعًا. لكنني يا ص"
     },
@@ -1155,7 +1155,7 @@
       "chapter": 7,
       "chapterHash": "ce95ea0ddcda29e65abb222d0612196c02d50d5aabfa11e4667321640cd18bbe",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1187,7 +1187,7 @@
       "chapter": 7,
       "chapterHash": "ce95ea0ddcda29e65abb222d0612196c02d50d5aabfa11e4667321640cd18bbe",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «بل من حقك أن تسأليني هذا السؤال وأي سؤال آخر. أنت لا تعرفين"
     },
@@ -1211,7 +1211,7 @@
       "chapter": 8,
       "chapterHash": "5badd0c6c0c1ac9e19b2384014decf78510d95e821ef49caec4f1f430e76cc60",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1243,7 +1243,7 @@
       "chapter": 8,
       "chapterHash": "5badd0c6c0c1ac9e19b2384014decf78510d95e821ef49caec4f1f430e76cc60",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1267,7 +1267,7 @@
       "chapter": 9,
       "chapterHash": "b858793e390d1fb6258dbb7d743222817be43b23077135650429c202856f053b",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1299,7 +1299,7 @@
       "chapter": 9,
       "chapterHash": "b858793e390d1fb6258dbb7d743222817be43b23077135650429c202856f053b",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1323,7 +1323,7 @@
       "chapter": 10,
       "chapterHash": "2bee0d709d6c3f6578e7d1552e69ab7713e46293c2b50da892bfca7b9f23056e",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1355,7 +1355,7 @@
       "chapter": 10,
       "chapterHash": "2bee0d709d6c3f6578e7d1552e69ab7713e46293c2b50da892bfca7b9f23056e",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1379,7 +1379,7 @@
       "chapter": 11,
       "chapterHash": "e1aa6c7cc90c950821056aaa50a3daaaffbb75a374f4a9b7ac14142e18cdc44b",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1411,7 +1411,7 @@
       "chapter": 11,
       "chapterHash": "e1aa6c7cc90c950821056aaa50a3daaaffbb75a374f4a9b7ac14142e18cdc44b",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال أبي: «جرّبني، فأنا لست متمسكًا برأيي كما تظن."
     },
@@ -1435,7 +1435,7 @@
       "chapter": 12,
       "chapterHash": "0e95cfae9112b41a61adbd15bb4ba8cef2000270659930eebe20b8edf431d770",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1467,7 +1467,7 @@
       "chapter": 12,
       "chapterHash": "0e95cfae9112b41a61adbd15bb4ba8cef2000270659930eebe20b8edf431d770",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 33 paragraphs, or a » is missing in it: «كانت حفلات أمراء! بل إن ضيافته ضيافة ملوك. هذا الرجل عنده م"
     },
@@ -1491,7 +1491,7 @@
       "chapter": 13,
       "chapterHash": "0724d60a1b415694cc099801ded3869c7477bb15740af6e01e6ff7b9c21ae084",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1523,7 +1523,7 @@
       "chapter": 13,
       "chapterHash": "0724d60a1b415694cc099801ded3869c7477bb15740af6e01e6ff7b9c21ae084",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1547,7 +1547,7 @@
       "chapter": 14,
       "chapterHash": "8ff8e39c7f6768cc6b042a8c9327166f951c10fb2c3b02b10a4c0a28cc9ca2fd",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1579,7 +1579,7 @@
       "chapter": 14,
       "chapterHash": "8ff8e39c7f6768cc6b042a8c9327166f951c10fb2c3b02b10a4c0a28cc9ca2fd",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «لكن سرعان ما ظهرت بعض المتاعب. أولًا، كانت ميلاركا تشكو من \nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: ثم تابع: «تم كل هذا وفقًا للقانون. فُتحت قبور كثيرة، وقُضي ع"
     },
@@ -1603,7 +1603,7 @@
       "chapter": 15,
       "chapterHash": "e21e77620feef8245263f142a3a48f3619b3dd17ffb7d55a9d134877cbfa5469",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1635,7 +1635,7 @@
       "chapter": 15,
       "chapterHash": "e21e77620feef8245263f142a3a48f3619b3dd17ffb7d55a9d134877cbfa5469",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 18 paragraphs, or a » is missing in it: وتابع الجنرال: «كانت حالة طفلتي الحبيبة تسوء بسرعة. ولم ينجح"
     },
@@ -1659,7 +1659,7 @@
       "chapter": 16,
       "chapterHash": "a6f335a382563e4f4a27b91feeb4dd167b4dc969bcd813c028746a17c336a8fa",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1691,7 +1691,7 @@
       "chapter": 16,
       "chapterHash": "a6f335a382563e4f4a27b91feeb4dd167b4dc969bcd813c028746a17c336a8fa",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1715,7 +1715,7 @@
       "chapter": 17,
       "chapterHash": "a869366514db021b5ceb67d2626761633d446d7e364e4c7365137737dea686d3",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -1747,7 +1747,7 @@
       "chapter": 17,
       "chapterHash": "a869366514db021b5ceb67d2626761633d446d7e364e4c7365137737dea686d3",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «خطوة خطوة».\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «عندي يوميات كثيرة وأوراق أخرى كتبها ذلك الرجل الاستثنائي. و"
     },

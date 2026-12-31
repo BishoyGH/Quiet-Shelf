@@ -29,7 +29,7 @@
       "chapter": 1,
       "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -61,7 +61,7 @@
       "chapter": 1,
       "chapterHash": "4af15c5eff6d3ef15c24dd6989b885cd9776afe3e6ac357717f3829914a8409d",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },

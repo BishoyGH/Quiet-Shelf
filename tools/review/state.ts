@@ -140,6 +140,19 @@ export const failuresOf = (r: Records) => {
   ).length;
 };
 
+// A failed verification sends the chapter back, and a failed audit every chapter of the batch: only later records
+// count. Sessions can overlap, so it is the time of finishing that counts.
+export const lastFailure = (r: Records) =>
+  [...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed'), ...r.failedAudits].reduce(
+    (last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last),
+    '',
+  );
+export const lastAligned = (r: Records) =>
+  r.alignmentEdits
+    .map((e) => e.at)
+    .sort()
+    .at(-1) ?? '';
+
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';
 
 // The findings that keep the chapter from approval. Those of an unfinished audit do not count: it may never end.
@@ -169,18 +182,9 @@ export const checkProblems = ({ chapter, checks }: Records): string[] => {
 export function stateOf(r: Records): State {
   if (checkProblems(r).length) return 'draft';
   if (blocking(r).length) return 'checked';
-  // A failed verification sends the chapter back, and a failed audit every chapter of the batch: only later records
-  // count. Sessions can overlap, so it is the time of finishing that counts.
-  const failed = [...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed'), ...r.failedAudits].reduce(
-    (last, x) => ((x.finishedAt ?? '') > last ? (x.finishedAt as string) : last),
-    '',
-  );
+  const failed = lastFailure(r);
   // Sessions, or an approval of the owner, before the last change to the alignment did not see it.
-  const alignedAt =
-    r.alignmentEdits
-      .map((e) => e.at)
-      .sort()
-      .at(-1) ?? '';
+  const alignedAt = lastAligned(r);
   const byOwner = r.ownerApprovals.some(
     (a) => a.at > failed && a.at >= alignedAt && a.textHash === r.contentHash && a.sourceHash === r.sourceHash,
   );

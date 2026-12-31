@@ -291,9 +291,23 @@ test('leftovers: Latin and Cyrillic text, doubled words, broken Markdown, unmatc
   expect(results(leftovers, 'رابط [نص](http://x')).toContain('fail');
 });
 
+test('leftovers: a slanting mark that the page would show fails', () => {
+  for (const text of ['قال و_كلمة_ ثم مضى', 'أخذ لـ_كلمة_', 'قال _كلمة_ها'])
+    expect(results(leftovers, text)).toEqual(['fail']);
+  for (const text of [
+    'قال _وكلمة_ ثم',
+    '«_كلمة_»، ثم (_كلمة_)',
+    '_3 مايو._ وصلت',
+    'اسم \\_ وحده',
+    '[رابط](https://x.org/a_b_c)',
+  ])
+    expect(results(leftovers, text)).toEqual([]);
+});
+
 test('bible: a recorded verse must be in the chapter word for word', () => {
   const q = [{ reference: 'يوحنا 3: 16', text: 'لأنه هكذا أحب الله العالم' }];
   expect(results(bible, 'قال: لأنه هكذا   أحب الله العالم حتى', { bibleQuotes: q })).toEqual([]);
+  expect(results(bible, '> لأنه هكذا\\\n> أحب _الله_ العالم', { bibleQuotes: q })).toEqual([]);
   expect(results(bible, 'قال: لأنه هكذا أحب الله الدنيا', { bibleQuotes: q })).toEqual(['fail']);
   expect(results(bible, 'لا شيء')).toEqual([]);
 });

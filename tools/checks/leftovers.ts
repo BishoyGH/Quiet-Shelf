@@ -147,11 +147,18 @@ function foreignPhrases(body: string): string[] {
 
 // The first line that a reader would see as a block of code: indented by four spaces or a tab, in most places.
 // The site's own Markdown library decides, because the exceptions (footnotes, lists, verse) are many.
-const shownAsCode = (body: string) => /<pre><code[^>]*>\s*([^\n]*)/.exec(markdownToHtml(body).html)?.[1];
+const shownAsCode = (html: string) => /<pre><code[^>]*>\s*([^\n]*)/.exec(html)?.[1];
+
+// Words with a _ that a reader would see: Markdown does not read it as slanting when a letter stands right before or
+// after the marks, as in و_كلمة_ (BUG.9). A \_ is meant to be seen.
+const shownMarks = (body: string) =>
+  markdownToHtml(body.replaceAll('\\_', ' '))
+    .html.replace(/<[^>]*>|https?:\/\/\S+/g, ' ')
+    .match(/\S*_\S*/g) ?? [];
 
 export const leftovers: Check = {
   name: 'leftovers',
-  version: 7,
+  version: 8,
   run({ chapter, allow }) {
     const out: Finding[] = [];
     const fail = (message: string, value?: string) => out.push({ result: 'fail', message, ...(value && { value }) });
@@ -191,10 +198,13 @@ export const leftovers: Check = {
     if (/\]\([^)\n]*$/m.test(body)) fail('A Markdown link is not closed.');
     const { bad, doubts } = quotes(body);
     const start = (p: string) => p.replace(/\s+/g, ' ').slice(0, 60);
-    const code = shownAsCode(body);
+    const code = shownAsCode(markdownToHtml(body).html);
     if (code !== undefined) fail(`Shown as code, because of the spaces before it: ${start(code)}`);
     if (bad) fail(`Unmatched « » quotation marks in the paragraph that starts: ${start(bad)}`);
     for (const d of doubts) out.push({ result: 'warn', message: `A quotation ${d.what}: ${start(d.start)}` });
+    for (const m of new Set(shownMarks(body)))
+      if (!allow('leftovers', m))
+        fail(`A _ is shown on the page in «${m.slice(0, 40)}». Put the whole word inside the marks: _وكلمة_.`, m);
     if (unmatched(body, '(', ')')) fail('Unmatched parentheses.');
     if ((body.match(/"/g) ?? []).length % 2) fail('Unmatched " quotation mark.');
 

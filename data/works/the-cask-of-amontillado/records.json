@@ -89,7 +89,7 @@
       "chapter": 1,
       "chapterHash": "d8f56ae027cbd981f928021f6667edd2e2408f15b57bd1656c91492999112b68",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -121,7 +121,7 @@
       "chapter": 1,
       "chapterHash": "d8f56ae027cbd981f928021f6667edd2e2408f15b57bd1656c91492999112b68",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «ها ها».\nwarn: Doubled word «ها ها».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي».\nwarn: Doubled word «هي هي»."
     },
