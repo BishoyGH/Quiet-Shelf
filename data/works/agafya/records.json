@@ -2,15 +2,22 @@
   "chapters": [
     {
       "number": 1,
-      "saved": "4e050f9f3060277a74c1af979903375b69a9906056b4c63bdae3c611d0f1946c",
+      "saved": "e9a8a31d080f732492195652c55493b43770f8c5efe602ef82d4afe3aa7ab4ad",
       "draftSession": "996d46db-e7da-46d6-b350-447d77329270"
+    }
+  ],
+  "edits": [
+    {
+      "id": "01a2cb55-2c5f-7450-a5f1-e8bebae04f82",
+      "chapter": 1,
+      "session": "996d46db-e7da-46d6-b350-447d77329270"
     }
   ],
   "alignments": [
     {
       "chapter": 1,
       "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "sourceHash": "fbf66d801bbedcd01f46de893842011b6bdefa5c190ab8bceafadeffa0cf3290",
       "matches": "1:8 2:9 3:10 4:11 5:12 6:13 7:14 8:15 9:16 10:17 11:18 12:19 13:20 14:21 15:22 16:23 17:24 18:25 19:26 20:27 21:28 22:29 23:30 24:31 25:32 26:33 27:34 28:35 29:36 30:37 31:38 32:39 33:40 34:41 35:42 36:43 37:44 38:45 39:46 40:47 41:48 42:49 43:50 44:51 45:52 46:53 47:54 48:55 49:56 50:57 51:58 52:59 53:60 54:61 55:62 56:63 57:64 58:65 59:66 60:67 61:68 62:69 63:70 64:71 65:72 66:73 67:74 68:75 69:76 70:77 71:78 72:79 73:80 74:81 75:82 76:83 77:84 78:85 79:86 80:87 81:88 82:89 83:90 84:91 85:92 86:93 87:94 88:95 89:96 90:97 91:98 92:99 93:100 94:101 95:102 96:103 97:104 98:105 99:106 100:107 101:108 102:109"
     }
@@ -22,12 +29,19 @@
       "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
       "session": "996d46db-e7da-46d6-b350-447d77329270",
       "at": "2026-12-31T08:54:01.169Z"
+    },
+    {
+      "id": "01a2cb55-31f4-74a6-963a-bea5680a73ee",
+      "chapter": 1,
+      "sourceId": "01a2939f-ae6a-70f0-9596-90e0adacfd5e",
+      "session": "996d46db-e7da-46d6-b350-447d77329270",
+      "at": "2026-12-31T09:01:27.924Z"
     }
   ],
   "checks": [
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "bible",
       "version": 1,
       "result": "pass",
@@ -35,7 +49,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "completeness",
       "version": 2,
       "result": "pass",
@@ -43,7 +57,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "dialect",
       "version": 3,
       "result": "warn",
@@ -51,7 +65,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "glossary",
       "version": 4,
       "result": "pass",
@@ -59,7 +73,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "leftovers",
       "version": 7,
       "result": "pass",
@@ -67,7 +81,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "length",
       "version": 2,
       "result": "pass",
@@ -75,7 +89,7 @@
     },
     {
       "chapter": 1,
-      "chapterHash": "1de5ec9a155d8e040740564b53990710bbd1af4ebbfbfe3bf47d01e39a1a4e7d",
+      "chapterHash": "e6a6b279316bc2b57fbb6561c8e965aade8fa1f50a6a319af314586cc94ab8e7",
       "name": "metadata",
       "version": 1,
       "result": "warn",
@@ -217,12 +231,14 @@
       "paragraph": 1,
       "sourceQuote": "Савка был гол как сокол и жил хуже всякого бобыля",
       "arabicBefore": "على الحديدة، يعيش أسوأ من أفقر المعدمين",
-      "arabicAfter": null,
+      "arabicAfter": "فقيرًا لا يملك شيئًا، يعيش أسوأ من أفقر الناس",
       "category": "dialect",
       "severity": "major",
-      "status": "open",
+      "status": "fixed",
       "reason": "«على الحديدة» is a colloquial (Egyptian/Levantine) idiom for 'penniless', not MSA; the glossary rule forbids dialect anywhere. Natural MSA: «وطبيعي أن يكون سافكا، وهو بهذا البخل في الحركة، معدمًا لا يملك شيئًا، يعيش أسوأ من أفقر المعدمين» (or «صفر اليدين»).",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb52-de8d-74e6-98f7-d2ba7924709b",
@@ -230,12 +246,14 @@
       "paragraph": 1,
       "sourceQuote": "для так называемой «генеральной» рыбной ловли ... меня не так занимала рыбная ловля",
       "arabicBefore": "لما يسمّى الصيد «الشامل» ... والحقيقة أن الصيد نفسه",
-      "arabicAfter": null,
+      "arabicAfter": "والحقيقة أن صيد السمك نفسه لم يكن يهمّني",
       "category": "readability",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "The original says fishing (рыбная ловля) twice; «الصيد» alone first reads as hunting, and the reader learns only in paragraph 3 (the rods) that it is fishing. Write «صيد السمك «الشامل»» and «والحقيقة أن صيد السمك نفسه».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb52-e6c7-743e-9313-9be3e4e24bc9",
@@ -243,12 +261,14 @@
       "paragraph": 1,
       "sourceQuote": "был послан миром на стариковское место",
       "arabicBefore": "إلى عمل لا يُعطى إلا للعجائز",
-      "arabicAfter": null,
+      "arabicAfter": "إلى عمل لا يُعطى إلا لكبار السن",
       "category": "meaning",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«стариковское» is an old men's job; «العجائز» is usually read as old women, which adds a feminine jibe the original does not make. Write «إلى عمل لا يُعطى إلا للشيوخ» (or «لكبار السن»).",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb52-ef5c-7036-bbfc-9d99bde4e2a8",
@@ -256,12 +276,14 @@
       "paragraph": 18,
       "sourceQuote": "я же привскочил от удивления",
       "arabicBefore": "أما أنا فنهضت نصف نهضة من الدهشة",
-      "arabicAfter": null,
+      "arabicAfter": "أما أنا فاعتدلت فجأة من الدهشة",
       "category": "readability",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«نهضت نصف نهضة» is a calque of при-скочил and sounds translated. Natural: «أما أنا فهببت من رقدتي دهشةً» or «فاعتدلت من الدهشة».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb52-f7e8-77f9-a3cc-22d8c3b14ef2",
@@ -269,12 +291,14 @@
       "paragraph": 72,
       "sourceQuote": "трогательная роль Савки как всеми признанного неудачника и несчастного изгнанника из родной избы в огороды",
       "arabicBefore": "فقد كان سافكا يلعب دورًا يحرّك القلوب: الجميع يعدّونه فاشلًا",
-      "arabicAfter": null,
+      "arabicAfter": "ولعل حاله أيضًا كانت تحرّك قلوبهن",
       "category": "readability",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«يلعب دورًا» suggests Savka acts a part on purpose; the original means the touching position he is in. Natural: «ولا بد أن النساء تأثرن أيضًا بحاله التي تحرّك القلوب: فاشل باعتراف الجميع، ومنفيّ مسكين طُرد من بيت أهله إلى البساتين».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb53-0054-73c1-a145-91818c9b7497",
@@ -282,12 +306,14 @@
       "paragraph": 93,
       "sourceQuote": "растрёпанная",
       "arabicBefore": "وشعرها منكوش",
-      "arabicAfter": null,
+      "arabicAfter": "وشعرها غير مرتب",
       "category": "dialect",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«منكوش» for hair is colloquial. MSA: «شعثاء الشعر» or «وشعرها أشعث».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb53-088f-7399-8693-977e7b0d27cc",
@@ -295,12 +321,14 @@
       "paragraph": 99,
       "sourceQuote": "Он и без того знает, от кого это Агашка идёт",
       "arabicBefore": "هو يعرف من دون ذلك من أين راجعة أغاشا",
-      "arabicAfter": null,
+      "arabicAfter": "من عند مَن ترجع أغاشا",
       "category": "grammar",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«من أين راجعة» without a verb or subject is a colloquial construction, and the original says from whom (от кого), not from where. Write «هو يعرف من دون ذلك من عند مَن ترجع أغاشا».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     },
     {
       "id": "01a2cb53-5fd1-7487-a799-fad5a2ee9896",
@@ -308,12 +336,14 @@
       "paragraph": 69,
       "sourceQuote": "Ждал, ждал, покеда опять запоёт, да так и плюнул",
       "arabicBefore": "انتظرت وانتظرت حتى يغني من جديد، وفي الآخر بصقت وتركته",
-      "arabicAfter": null,
+      "arabicAfter": "ثم بصقت وتركته",
       "category": "dialect",
       "severity": "minor",
-      "status": "open",
+      "status": "fixed",
       "reason": "«في الآخر» for 'in the end' is colloquial. MSA: «وفي النهاية بصقت وتركته» or «ثم بصقت وتركته».",
-      "settledBy": null
+      "settledBy": [
+        "996d46db-e7da-46d6-b350-447d77329270"
+      ]
     }
   ]
 }
