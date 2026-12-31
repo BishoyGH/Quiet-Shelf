@@ -91,6 +91,13 @@
     "text": "Paragraph 11, «тайна сия велика есть»: Ephesians 5:32, «هذا السر عظيم», in the words of Van Dyck (1865)."
   },
   {
+    "id": "01a2cb53-c2e1-7476-a73a-c2ba22938899",
+    "kind": "report",
+    "origin": "qs",
+    "heading": "Verification of chapter 1, 2026-12-31",
+    "text": "Independent verification of chapter 1 (claude-opus-5-5): failed.\n\n- All 102 Arabic paragraphs were read alone first, then compared sentence by sentence with the Russian original (source paragraphs 8–109; 1–7 are Wikisource metadata). Nothing is omitted or added, the names match the glossary, and speakers and tenses are right. The title is right; the chapter has no reader note.\n- About 20 paragraphs drew a remark in the blind reading; after comparison with the source, 8 findings remained in 6 paragraphs (1, 18, 69, 72, 93, 99): 1 major, 7 minor.\n- Major (open, blocks approval): paragraph 1, the colloquial idiom «على الحديدة» for «гол как сокол».\n- Minor (open, to fix when the chapter is reopened): «الصيد» where the source says fishing (p. 1); «العجائز» for an old men's job (p. 1); «نهضت نصف نهضة» (p. 18); «يلعب دورًا» (p. 72); «منكوش» (p. 93); «من أين راجعة» for «от кого» (p. 99); «في الآخر» (p. 69).\n- Other blind remarks were dropped after the comparison because they keep the author's own images or idioms (the glass that \"cannot stand\", \"bald dog\", \"the train isn't coming tomorrow\", «شقيّات» for шкодливы).\n- There were no earlier critical or major findings to check.\n"
+  },
+  {
     "id": "glossary.md#001",
     "kind": "style",
     "origin": "glossary.md",
