@@ -29,7 +29,7 @@
       "chapter": 1,
       "chapterHash": "3e25013893c30ca980f1a6e858ecac24f48386fc8f205b92ff03e3f43a5dc173",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -61,7 +61,7 @@
       "chapter": 1,
       "chapterHash": "3e25013893c30ca980f1a6e858ecac24f48386fc8f205b92ff03e3f43a5dc173",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -91,6 +91,14 @@
       "textHash": "d1d2140beec18fe06638bd1d50a7168ba09829aded9b43fd676aae271071c76f",
       "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
       "at": "2026-12-29T15:43:44.656Z"
+    }
+  ],
+  "bibleQuotes": [
+    {
+      "id": "01a2cb4f-75ba-7554-b488-7f0f12c8b17e",
+      "chapter": 1,
+      "reference": "Ephesians 5:32",
+      "text": "هذا السر عظيم"
     }
   ]
 }

@@ -110,6 +110,7 @@ async function clearWork(
     s.alignmentEdits,
     s.chapterEdits,
     s.bibleQuotes,
+    s.corrections,
     s.allowlist, // exceptions for wordings of the removed text
     s.chapters,
   ])

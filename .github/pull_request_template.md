@@ -15,7 +15,8 @@ Keep the checklist that applies and delete the other.
 ## Text
 
 - [ ] Compared with the source recorded for the work
-- [ ] Every chapter passed `bun run session verify`, by a session that had no part in the text, or the owner approved exactly this text (`qs approve`), or the work stays unpublished
+- [ ] Every chapter passed `bun run session verify`, by a session that had no part in the text, or the owner approved exactly this text (`qs approve`), or it is a correction (below), or the work stays unpublished
 - [ ] Simple Modern Standard Arabic throughout, no dialect
 - [ ] Names and terms follow the glossary (`qs glossary find`); new ones are added with `qs glossary add`
-- [ ] Bible quotations match Van Dyck and have their reference
+- [ ] Bible quotations match Van Dyck and are recorded (`qs quote add`)
+- [ ] A correction: each changed paragraph passed `qs correction`, and each reported mistake has its outcome here (check, prompt, glossary, or only this sentence and why), with the other places where it was found

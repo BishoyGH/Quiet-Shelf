@@ -52,6 +52,7 @@ const IN_RECORDS = [
   ['checks', s.checks, ['chapter', 'name', 'version', 'chapterHash']],
   ['reviews', s.reviews, ['id']],
   ['ownerApprovals', s.ownerApprovals, ['id']],
+  ['corrections', s.corrections, ['id']],
   ['bibleQuotes', s.bibleQuotes, ['id']],
 ] as const;
 

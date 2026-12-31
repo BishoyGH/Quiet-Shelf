@@ -29,7 +29,7 @@ These have no unfinished dependencies, in suggested order:
 | Website | Astro on Cloudflare static assets, as today. URLs, `qs-*` localStorage keys, service worker and offline manifest do not change. |
 | Android | First a Bubblewrap TWA of the PWA on Google Play (own domain, $25 fee accepted). Later a native Kotlin app under the same listing. |
 | Language | Simple Modern Standard Arabic (MSA) for narration and all speech: common words and short, connected sentences that are clear at the first reading, even where the author's style is heavy (owner decision, 2026-12-24). No dialect. Rural, child or uneducated speech uses simpler MSA. Broken speech is written in correct, simple MSA without deliberate mistakes, and a short phrase of the narrator («بإنجليزيته المكسّرة») tells the reader, once per chapter and above what the character writes (owner decision, 2026-12-28). Egyptian month names (يناير، مايو، أغسطس). |
-| Bible quotations | Word for word from Van Dyck (1865), with the reference recorded. Paraphrases and allusions stay in simple MSA. |
+| Bible quotations | Word for word from Van Dyck (1865), recorded with `qs quote add`. Paraphrases and allusions stay in simple MSA. |
 | Names and terms | The glossary form only. |
 | Natural Arabic | Natural but faithful: every idea, image and the author's tone stay, and the sentences are built as an Arabic author would build them. Literal translation always blocks approval (owner decision, 2026-12-23). |
 | Authority | The original language wins. An English translation is only a helper. |
@@ -395,6 +395,9 @@ Design:
   - Needs: P2.11
   - Done when: tests show that the drafter cannot check its own text, a partial comparison cannot pass, and a changed word or source cancels the approval; `/translate` runs the check; and one short work went through it, with its time and cost written here.
   - Result (2026-12-31): `agafya` (Russian, 3,107 words, one chapter) went through it. The translation took 8.3 minutes and $1.70 at list price, and nothing of its own report was open. The first two checks failed: each found one major fault that the translation and the automatic checks had missed (a dialect idiom, and a Russian exclamation translated word for word), with 10 minor ones. After the corrections the third check passed. Each check took under 6 minutes and cost $1.86, $1.68 and $1.40, so the checks of this work cost about three times its translation. `qs draft --plan` counts one check.
+- [x] **P5.11 Rules that stop repeated mistakes.** Owner decision, 2026-12-31. A correction was approved with nothing but the correcting session's word, and nothing made sure that the same fault was looked for elsewhere.
+  - Needs: P5.10
+  - Done when: only the changed paragraphs of a correction are compared with the original, by calls that did not make them, and a serious remark blocks publishing; `/correct` gives every reported mistake one outcome and searches all published works; the quotations of published works that the report notes name are recorded, so that the Bible check has something to compare; and BUG.9 has its check.
 
 ## P6 Catalogue revision
 
@@ -449,7 +452,7 @@ For every batch: one work per pull request for long works, several short stories
   - Done when: none of the five uses it as a figure of speech.
 - [ ] **P6.40 Broken speech in published works.** Find every character in a published work whose speech has deliberate mistakes (`cool-air` is known) and write it in correct, simple Arabic, with a short phrase of the narrator once per chapter that says the language is broken (owner decision, 2026-12-28, under "Language").
   - Needs: nothing; best after Dracula is published, which shows the owner's judgement of the result.
-  - Done when: no published work has deliberate mistakes in speech, and the changed passages are published. The standing approval (P6.41) covers them: the owner does not read them first (owner decision, 2026-12-29).
+  - Done when: no published work has deliberate mistakes in speech, and the changed passages are published. The standing approval (P6.41) covers them: the owner does not read them first (owner decision, 2026-12-29). Each changed paragraph passes `qs correction` first (P5.11).
 - [x] **P6.41 One command for a batch.** Translate and publish with one command, on a fixed model, without the owner's reading (owner decision, 2026-12-29: the owner saw samples, trusts the quality and no longer reads every text).
   - Needs: P6.38
   - Done when: `/translate` takes works from the queue to the merge, `/correct` applies later remarks, and the rules on approval say the same everywhere.
@@ -660,10 +663,11 @@ Faults found outside a review session. Anyone can add one.
 - [x] **BUG.8 English heading over footnotes.** Under a chapter with footnotes, the heading is the English word "Footnotes", and the link back has an English label. Seen on `jekyll-and-hyde` chapter 2; it is the same in the other 16 chapters that have footnotes.
   - Needs: nothing
   - Done when: both are Arabic.
-- [ ] **BUG.9 Slanted words after a joined prefix.** Markdown does not read `_` as slanting when a letter stands right before it, so a form such as `و_كلمة_` or `لـ_كلمة_` shows its `_` marks on the page. A search on 2026-12-23 found about 95 places in 25 works, most in `the-dunwich-horror`, `the-haunter-of-the-dark`, `the-turn-of-the-screw`, `myths-of-greece-and-rome`, `dracula` and `at-the-mountains-of-madness`.
+- [x] **BUG.9 Slanted words after a joined prefix.** Markdown does not read `_` as slanting when a letter stands right before it, so a form such as `و_كلمة_` or `لـ_كلمة_` shows its `_` marks on the page. A search on 2026-12-23 found about 95 places in 25 works, most in `the-dunwich-horror`, `the-haunter-of-the-dark`, `the-turn-of-the-screw`, `myths-of-greece-and-rome`, `dracula` and `at-the-mountains-of-madness`.
   - Needs: nothing
   - Done when: an automatic check fails on such a form, and each place is fixed (put the prefix inside the marks: `_وكلمة_`). The text can be fixed in each work's batch.
   - Note (2026-12-24): the old texts with these places are gone (P6.37), and `qs translate` now puts the prefix inside the marks. The automatic check is still missing.
+  - Result (2026-12-31): the check "leftovers" fails on every `_` that the page would show. None of the 162 chapters has one.
 - [x] **BUG.10 Short name of the installed app.** Phones showed only «الرف» under the icon, the `short_name` of the manifest (on iPhone, `apple-mobile-web-app-title`).
   - Needs: nothing
   - Done when: both are the full name, «الرف الهادئ».

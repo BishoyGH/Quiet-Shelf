@@ -47,6 +47,7 @@ Only what the report names. Look at the paragraphs concerned (`qs chapter show <
 - **A footnote:** the outline (`qs chapter outline <slug> <n>`) keeps only its place. Translate it from the original with the work, in the same simple Arabic.
 - **A reader note:** the report says in English what it could be about. Write one or two short sentences from the new text, only when the reader needs them (`qs chapter put ... --note <text>`).
 - **A title:** simple and natural, the same on the work and on a story's only chapter (`qs work set <slug> --title`, `--title` of `chapter put`).
+- **A quotation from the Bible:** look for one in the original (a verse, a reference, a character who prays or preaches). The text has it word for word from Van Dyck (1865), with the diacritics left off. Record it: `bun run qs quote add <slug> <n> --reference "Luke 22:62" --text "<the words>"`. From then on, a check fails if a word of it changes. An allusion or a paraphrase stays in simple Arabic and is not recorded.
 - **Not part of the work:** a magazine's teaser line or the author's line at the top. Remove it.
 - **An exception** (`qs allow add`), only when the text is right as it is.
 
