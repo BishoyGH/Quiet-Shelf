@@ -391,9 +391,10 @@ Design:
 - [x] **P5.9 Check every sentence for its meaning in context.** "أشدّ الخبث اليسوعي" in `vanka` (for "the most Jesuitical malice", said of a dog) passed two reviews, a verification and an audit under P5.8. One review had even changed the noun beside it to match the Russian. Every step asked whether the words match; the verification's sample left the paragraph out.
   - Needs: P5.8
   - Done when: the review judges each sentence by its meaning in the scene, the verification tests the comprehension of every paragraph, and a fresh session finds such phrases without a hint.
-- [ ] **P5.10 One independent check of every new text.** Owner decision, 2026-12-31: a new translation is compared with its original, every paragraph, by a fresh session before it is published. It replaces the standing approval for new texts and the review that a verification needed.
+- [x] **P5.10 One independent check of every new text.** Owner decision, 2026-12-31: a new translation is compared with its original, every paragraph, by a fresh session before it is published. It replaces the standing approval for new texts and the review that a verification needed.
   - Needs: P2.11
   - Done when: tests show that the drafter cannot check its own text, a partial comparison cannot pass, and a changed word or source cancels the approval; `/translate` runs the check; and one short work went through it, with its time and cost written here.
+  - Result (2026-12-31): `agafya` (Russian, 3,107 words, one chapter) went through it. The translation took 8.3 minutes and $1.70 at list price, and nothing of its own report was open. The first two checks failed: each found one major fault that the translation and the automatic checks had missed (a dialect idiom, and a Russian exclamation translated word for word), with 10 minor ones. After the corrections the third check passed. Each check took under 6 minutes and cost $1.86, $1.68 and $1.40, so the checks of this work cost about three times its translation. `qs draft --plan` counts one check.
 
 ## P6 Catalogue revision
 
