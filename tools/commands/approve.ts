@@ -1,5 +1,6 @@
-// qs approve <slug> --title <title> --reason <text>
+// qs approve <slug> --title <title> --reason <text> [--correction]
 import { parseArgs } from 'node:util';
+import { eq } from 'drizzle-orm';
 import { write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { endClear, missingChapters } from '../review/published';
@@ -11,7 +12,13 @@ export async function approve(argv: string[]): Promise<string> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { ...dataOption, title: { type: 'string' }, reason: { type: 'string' }, session: { type: 'string' } },
+    options: {
+      ...dataOption,
+      title: { type: 'string' },
+      reason: { type: 'string' },
+      session: { type: 'string' },
+      correction: { type: 'boolean' },
+    },
   });
   if (positionals.length !== 1 || values.reason === undefined || values.title === undefined)
     throw new Error('Use: qs approve <slug> --title <its Arabic title> --reason <what the owner read and decided>');
@@ -32,9 +39,21 @@ export async function approve(argv: string[]): Promise<string> {
     ]);
     if (problems.length) throw new Error(`${work.slug} cannot be approved yet:\n${problems.join('\n')}`);
     const open = records.filter((r) => stateOf(r) !== 'approved');
-    const isNew = (r: (typeof records)[number]) =>
-      !r.ownerApprovals.length && !r.reviews.some((x) => x.stage === 'verify' && x.verdict === 'passed');
-    if (/standing approval/i.test(reason) && open.some(isNew))
+    if (values.correction) {
+      // The last comparison of exactly this text counts, and it started from a text that was approved.
+      const made = await db.select().from(s.corrections).where(eq(s.corrections.work, work.slug)).all();
+      const failed = open.filter((r) => {
+        const last = made
+          .filter((c) => c.chapter === r.chapter.number && c.textHashAfter === r.contentHash)
+          .sort((a, b) => (a.at < b.at ? -1 : 1))
+          .at(-1);
+        return last?.verdict !== 'passed' || last.sourceHash !== r.sourceHash;
+      });
+      if (failed.length)
+        throw new Error(
+          `The changed paragraphs have not passed the comparison with the original: ${failed.map((r) => `qs correction ${work.slug} ${r.chapter.number}`).join(', ')}.`,
+        );
+    } else if (/standing approval/i.test(reason) && open.length)
       throw new Error(
         `The standing approval ended for new texts (owner decision, 2026-12-31). Have each chapter checked: bun run session verify ${work.slug} <chapter>. This command is for the owner's own word about this text.`,
       );

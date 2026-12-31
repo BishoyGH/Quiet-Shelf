@@ -141,7 +141,7 @@
       "chapter": 1,
       "chapterHash": "293974a395a451a797d4b437bb826d0c9fad29c863ca43d768847cff37a2bec4",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «كثير كثير»."
     },

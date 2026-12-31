@@ -359,6 +359,30 @@ export const ownerApprovals = sqliteTable(
   ],
 );
 
+// A correction of an approved text: only its changed paragraphs were compared with the original (`qs correction`).
+export const corrections = sqliteTable(
+  'corrections',
+  {
+    id: id(),
+    ...chapterColumns(),
+    session: text('session').notNull(), // that made it
+    sourceHash: text('source_hash').notNull(),
+    textHashBefore: text('text_hash_before').notNull(), // contentHash of the approved text
+    textHashAfter: text('text_hash_after').notNull(),
+    paragraphs: text('paragraphs', { mode: 'json' }).$type<number[]>().notNull(),
+    remarks: text('remarks', { mode: 'json' }).$type<string[]>().notNull(),
+    verdict: text('verdict', { enum: VERDICTS }).notNull(),
+    at: text('at').notNull(),
+  },
+  (t) => [
+    toChapter(t),
+    check('corrections_verdict', oneOf(t.verdict, VERDICTS)),
+    check('corrections_source_hash', isHash(t.sourceHash)),
+    check('corrections_text_hash_before', isHash(t.textHashBefore)),
+    check('corrections_text_hash_after', isHash(t.textHashAfter)),
+  ],
+);
+
 export const findings = sqliteTable(
   'findings',
   {

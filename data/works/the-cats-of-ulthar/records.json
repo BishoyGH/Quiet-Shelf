@@ -109,7 +109,7 @@
       "chapter": 1,
       "chapterHash": "f3834f08eb67a66e625b09f9e757ff79a1f9048ae68e0cd3b3974ba258ec4785",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «اثنين اثنين»."
     },

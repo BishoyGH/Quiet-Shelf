@@ -75,7 +75,7 @@
       "chapter": 1,
       "chapterHash": "6733c1544dcb44db063d1adbca68a018b3c19e52914b3be13aaa2fa3967b8f56",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «ها ها»."
     },

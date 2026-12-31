@@ -75,7 +75,7 @@
       "chapter": 1,
       "chapterHash": "5e7b360d4769915e87a7a189facb801464869d45f199f51b6d0f4d465eaa133a",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «هادئ هادئ».\nwarn: Doubled word «مظلم مظلم»."
     },
@@ -105,6 +105,26 @@
       "textHash": "089c1787f9c7c8ccc9accfb62f0f703cafaa1edf1d518b5c3c512d8334a6da0c",
       "reason": "Standing approval of the owner, 2026-12-29: checks passed, no serious remark open. Not read by the owner.",
       "at": "2026-12-29T10:25:26.130Z"
+    }
+  ],
+  "bibleQuotes": [
+    {
+      "id": "01a2cb4f-5c26-7338-85f0-bb2a4ae49009",
+      "chapter": 1,
+      "reference": "Luke 22:33",
+      "text": "إني مستعد أن أمضي معك حتى إلى السجن وإلى الموت"
+    },
+    {
+      "id": "01a2cb4f-641a-7735-a782-753c50a073e3",
+      "chapter": 1,
+      "reference": "Luke 22:34",
+      "text": "أقول لك يا بطرس: لا يصيح الديك اليوم قبل أن تنكر ثلاث مرات أنك تعرفني"
+    },
+    {
+      "id": "01a2cb4f-6d58-7121-bd4a-19633c5f3eb2",
+      "chapter": 1,
+      "reference": "Luke 22:62",
+      "text": "فخرج بطرس إلى خارج وبكى بكاءً مرًّا"
     }
   ]
 }

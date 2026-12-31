@@ -1350,7 +1350,7 @@
       "chapter": 1,
       "chapterHash": "612fad6500d42a5e99710ef2a7b6973b666e38198e956eb5751bad026f14564b",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 3 paragraphs, or a » is missing in it: «صديقي، أهلًا بك في جبال الكاربات. أنتظرك بشوق كبير. نم جيدً"
     },
@@ -1406,7 +1406,7 @@
       "chapter": 2,
       "chapterHash": "9c11c19190b8cf16c805366e197ecb29a92270420b9e144fc026cac2f488f170",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «في بيرفليت، على طريق جانبي، عثرت على مكان يبدو أنه المطلوب "
     },
@@ -1462,7 +1462,7 @@
       "chapter": 3,
       "chapterHash": "8b87156c7b2eb9e5998b07d9091fefd3915021acbb6c91df4296ad2035e28d34",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1518,7 +1518,7 @@
       "chapter": 4,
       "chapterHash": "f2037d28fbc0217a826b92cb8c0f3a76451a9f022246ddd6511b6da00e160f75",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1574,7 +1574,7 @@
       "chapter": 5,
       "chapterHash": "ded9a98da1ea29763b711a5bd0d84f0189d9e06700814bd81c2a82af10d1dd70",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1630,7 +1630,7 @@
       "chapter": 6,
       "chapterHash": "401cf5be0346c5ba07dc9e254afbbef3fff9b04e5432176f4d95e12aa909043e",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1686,7 +1686,7 @@
       "chapter": 7,
       "chapterHash": "4354cdd36c2de74928562bd4603d0556e0ff53e4e57fb64f1d80954aa462dbe8",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1742,7 +1742,7 @@
       "chapter": 8,
       "chapterHash": "711dd08be9e57ce9ac5ac8050e188e34d8b494edecc3aab87eea61fd79d5e660",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_17 أغسطس._\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_21 أغسطس._\nwarn: A quotation opens again over 8 paragraphs, or a » is missing in it: «_12 أغسطس._"
     },
@@ -1798,7 +1798,7 @@
       "chapter": 9,
       "chapterHash": "964b7dcbf2a8cbff989d4d6e7baa5ef2dc47001889399609caaa5a5d04a461c0",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1854,7 +1854,7 @@
       "chapter": 10,
       "chapterHash": "433e0731ca9b0255f05bbb5086ce11368ab46998cd88a38eab3a1315718ba544",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -1910,7 +1910,7 @@
       "chapter": 11,
       "chapterHash": "dc8989a3225467403fde77977d58dd0cb9630b7de8a0120e00df389385bba8b7",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 8 paragraphs, or a » is missing in it: «المهم يا سيدي، بعد ساعتين تقريبًا من إطعام الحيوانات أمس، س"
     },
@@ -1966,7 +1966,7 @@
       "chapter": 12,
       "chapterHash": "f8dfaa9b9e00a63125e99f45d781cb3fe25e83585f6bad8ad5f6c149ee36f59c",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2022,7 +2022,7 @@
       "chapter": 13,
       "chapterHash": "9927009614ac2cc391ae301eaacd0176386cb3d6eea4ce7e1117bd832919e481",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «صديقي جون، إني أشفق على قلبك المسكين الذي ينزف، وأحبك أكثر "
     },
@@ -2078,7 +2078,7 @@
       "chapter": 14,
       "chapterHash": "29f4d739056dabc33b1625b7469422e027101ac08803f968fb639f651b68b4ef",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_24 سبتمبر_\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «_25 سبتمبر_. تعال اليوم بقطار العاشرة والربع إن استطعت اللح\nwarn: A quotation opens again over 5 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة 6_\nwarn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_25 سبتمبر، الساعة 6:30 مساءً_"
     },
@@ -2134,7 +2134,7 @@
       "chapter": 15,
       "chapterHash": "237c77c9e69de4ee692dfc62ba1573e6285c17a719f729e363cc2f509bd00181",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_27 سبتمبر_"
     },
@@ -2190,7 +2190,7 @@
       "chapter": 16,
       "chapterHash": "6c38c2a8e0390f7818b8de3b3fc5c1de957d4df723c5170c338d7daeb8c9fca2",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2246,7 +2246,7 @@
       "chapter": 17,
       "chapterHash": "f7a3cf39e6e568a6a0ad3c2a975b6e744036a9661ca559533a3d3fb9e0e533cf",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2302,7 +2302,7 @@
       "chapter": 18,
       "chapterHash": "8c8ba66b512f5a057793ba71ffc8978be8828044d215c5c941b6c56c7d2b6c65",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «إذن أظن أن من المفيد أن أخبركم بشيء عن نوع العدو الذي علينا\nwarn: A quotation opens again over 4 paragraphs, or a » is missing in it: «حسنًا، أنتم تعرفون ما الذي علينا أن نحاربه. لكننا نحن أيضًا\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: «علينا أن نتتبع كل صندوق من هذه الصناديق. وحين نكون مستعدين،"
     },
@@ -2358,7 +2358,7 @@
       "chapter": 19,
       "chapterHash": "33cd39ddf9b37c55a612668fd7f3363d33098ec6dbf23d6eb7d9382e682536c6",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2414,7 +2414,7 @@
       "chapter": 20,
       "chapterHash": "69e9835bc93f20da07ca783ae2c0b7292464b70cd40fd33ac4b30c6c245ca206",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 6 paragraphs, or a » is missing in it: «_1 أكتوبر_"
     },
@@ -2470,7 +2470,7 @@
       "chapter": 21,
       "chapterHash": "4b8cefb310ab51d48b638a7701c5800a10eef087128aa1c381f4e3903acec4fd",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «شربت الدواء المنوّم الذي تكرّمت بإعطائي إياه، لكنه لم يؤثر "
     },
@@ -2526,7 +2526,7 @@
       "chapter": 22,
       "chapterHash": "4d04470108960d247486c6de2899460140407a7564ea674f8a71b2761f9c532c",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2582,7 +2582,7 @@
       "chapter": 23,
       "chapterHash": "ee19cbe6bed78c7847c96e1f6268bd7f232843012fa6e4191d74f8129d680a4a",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2638,7 +2638,7 @@
       "chapter": 24,
       "chapterHash": "66804d641836add14b384b85db963ce03ed26ab4606b24c23776aa2b6d8641e7",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 4 paragraphs, or a » is missing in it: «كنت أعرف أنه يريد الرجوع إلى ترانسيلفانيا، فكنت متأكدًا أنه"
     },
@@ -2694,7 +2694,7 @@
       "chapter": 25,
       "chapterHash": "0140f7b2f99250e2e0f51525d67904bc216b52d4002f9ad702425956055c065a",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: A quotation opens again over 2 paragraphs, or a » is missing in it: «معك جزء من الحق، يا صديقي جون، لكن جزء فقط. أريد أن أقول لك\nwarn: A quotation opens again over 3 paragraphs, or a » is missing in it: «يا صديقي جون، أنت عندك خبرة كثيرة، وأنتِ أيضًا، يا عزيزتي م"
     },
@@ -2750,7 +2750,7 @@
       "chapter": 26,
       "chapterHash": "18c25b5edcd74f79b8ca1f77910d7a31a880bb453c136b81884e054cd251f263",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },
@@ -2806,7 +2806,7 @@
       "chapter": 27,
       "chapterHash": "055c4663cdf8b5fc6789e92361e8d89440691db2e6b6af0cdf26f1a69ca4cb85",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "pass",
       "details": null
     },

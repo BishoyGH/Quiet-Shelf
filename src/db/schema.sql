@@ -127,6 +127,25 @@ CREATE TABLE `checks` (
 	CONSTRAINT "checks_chapter_hash" CHECK(length("checks"."chapter_hash") = 64 and "checks"."chapter_hash" not glob '*[^0-9a-f]*')
 );
 
+CREATE TABLE `corrections` (
+	`id` text PRIMARY KEY NOT NULL,
+	`work` text NOT NULL,
+	`chapter` integer NOT NULL,
+	`session` text NOT NULL,
+	`source_hash` text NOT NULL,
+	`text_hash_before` text NOT NULL,
+	`text_hash_after` text NOT NULL,
+	`paragraphs` text NOT NULL,
+	`remarks` text NOT NULL,
+	`verdict` text NOT NULL,
+	`at` text NOT NULL,
+	FOREIGN KEY (`work`,`chapter`) REFERENCES `chapters`(`work`,`number`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "corrections_verdict" CHECK("corrections"."verdict" in ('passed', 'failed')),
+	CONSTRAINT "corrections_source_hash" CHECK(length("corrections"."source_hash") = 64 and "corrections"."source_hash" not glob '*[^0-9a-f]*'),
+	CONSTRAINT "corrections_text_hash_before" CHECK(length("corrections"."text_hash_before") = 64 and "corrections"."text_hash_before" not glob '*[^0-9a-f]*'),
+	CONSTRAINT "corrections_text_hash_after" CHECK(length("corrections"."text_hash_after") = 64 and "corrections"."text_hash_after" not glob '*[^0-9a-f]*')
+);
+
 CREATE TABLE `findings` (
 	`id` text PRIMARY KEY NOT NULL,
 	`review` text NOT NULL,

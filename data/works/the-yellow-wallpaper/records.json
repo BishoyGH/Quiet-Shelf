@@ -104,7 +104,7 @@
       "chapter": 1,
       "chapterHash": "75f913731e9f545b7ad1c456b44bfb05c21c147138dab1fda73522477012cb59",
       "name": "leftovers",
-      "version": 7,
+      "version": 8,
       "result": "warn",
       "details": "warn: Doubled word «ويدور ويدور».\nwarn: Doubled word «ويدور ويدور».\nwarn: Doubled word «ويدور ويدور».\nwarn: A quotation opens again over 2 paragraphs, or a » is missing in it: قال: «لكن يا حبيبتي، عقد الإيجار ينتهي بعد ثلاثة أسابيع، ولا"
     },
