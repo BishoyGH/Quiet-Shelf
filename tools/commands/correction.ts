@@ -6,14 +6,21 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { write } from '../../src/db/client';
 import { corrections } from '../../src/db/schema';
-import { recordsFor } from '../review/state';
+import { lastFailure, recordsFor } from '../review/state';
 import { readSource, toParagraphs } from '../source/fetch';
 import { parseChapter } from '../store/chapter';
-import { contentHash, hashText } from '../store/hash';
+import { contentHash, hashText, normalise } from '../store/hash';
 import { meaning, reader } from '../translate/prompts';
 import { type Ask, claude, type Issue, parseIssues, toXml, type Usage } from '../translate/run';
-import { dataOption, requireSession, requireWork, withDb } from './shared';
+import { dataOption, outlineFor, requireSession, requireWork, withDb } from './shared';
 import { SOURCES } from './source';
+
+// As toParagraphs counts them, but with their line breaks: a lost one breaks a poem.
+const withBreaks = (text: string) =>
+  normalise(text)
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .filter(Boolean);
 
 type Change = { before: string[]; after: number[]; at: number };
 
@@ -76,18 +83,17 @@ export async function correction(
   const old = textIn(values.data, values.since, chapter.work, chapter.number);
   if (!old) throw new Error(`${name} is not in ${values.since}. Name the commit with the approved text: --since.`);
   const before = contentHash(old);
-  // An audit or a verification that failed later took the approval back.
-  const failed = [...r.failedAudits, ...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed')].map(
-    (x) => x.finishedAt ?? '',
-  );
+  // For this source, and not taken back by an audit or a verification that failed later.
   const approvals = [
-    ...r.ownerApprovals.map((a) => ({ hash: a.textHash, at: a.at })),
+    ...r.ownerApprovals.map((a) => ({ hash: a.textHash, source: a.sourceHash, at: a.at })),
     ...r.reviews
       .filter((x) => x.stage === 'verify' && x.verdict === 'passed')
-      .map((x) => ({ hash: x.textHashAfter, at: x.startedAt })),
+      .map((x) => ({ hash: x.textHashAfter, source: x.sourceHash, at: x.startedAt })),
   ];
-  if (!approvals.some((a) => a.hash === before && failed.every((at) => at < a.at)))
-    throw new Error(`The text of ${name} in ${values.since} was not approved, so the whole chapter needs a check.`);
+  if (!approvals.some((a) => a.hash === before && a.source === r.sourceHash && a.at > lastFailure(r)))
+    throw new Error(
+      `The text of ${name} in ${values.since} is not approved for this source, so the whole chapter needs a check.`,
+    );
   if (before === r.contentHash) return `${name} is the same as in ${values.since}.`;
 
   const file = join(values.dir, chapter.work, 'original.txt');
@@ -99,8 +105,8 @@ export async function correction(
     throw new Error(`The alignment is out of date. Run: qs align ${chapter.work} ${n} --save`);
 
   const source = toParagraphs(raw);
-  const arabic = toParagraphs(chapter.body);
-  const changes = changesOf(toParagraphs(old.body), arabic);
+  const arabic = withBreaks(chapter.body);
+  const changes = changesOf(withBreaks(old.body), arabic);
   const lines = [
     ...(old.title === chapter.title ? [] : [`Title before: ${old.title}`, `Title after:  ${chapter.title}`]),
     ...(old.note === chapter.note ? [] : [`Note before: ${old.note ?? '-'}`, `Note after:  ${chapter.note ?? '-'}`]),
@@ -115,16 +121,47 @@ export async function correction(
   // Of a removed paragraph, the ones beside it: what was lost must be missing there.
   const touched = new Set(changes.flatMap((c) => (c.after.length ? c.after : [c.at, c.at + 1])));
   const rows = r.alignment.filter((a) => a.arabicParagraphs.some((i) => touched.has(i)));
+  const isAlone = (p: number) => rows.some((a) => a.arabicParagraphs.includes(p) && !a.sourceParagraphs.length);
   const list = rows.map((a) => ({
     n: a.arabicParagraphs[0]!,
-    source: a.sourceParagraphs.map((i) => source[i - 1]).join('\n'),
+    from: [...a.sourceParagraphs],
     text: a.arabicParagraphs.map((i) => arabic[i - 1]).join('\n'),
   }));
+  // Where text was removed, its original may be left without a partner: it goes to the paragraph beside it, so that the
+  // comparison sees that it is missing.
+  const shrunk = new Set(
+    changes.filter((c) => c.before.length > c.after.length).flatMap((c) => [c.at, c.at + 1, ...c.after]),
+  );
+  const outline = await withDb(values.data, (db) => outlineFor(db, chapter.work, chapter.number, r.sourceHash));
+  const skipped = new Set(outline?.skips.map((x) => x.paragraph));
+  for (const [i, a] of r.alignment.entries()) {
+    if (a.arabicParagraphs.length || a.sourceParagraphs.every((p) => skipped.has(p))) continue;
+    const beside = [r.alignment.slice(0, i).reverse(), r.alignment.slice(i + 1)].flatMap(
+      (part) => part.find((x) => x.arabicParagraphs.length)?.arabicParagraphs ?? [],
+    );
+    if (!beside.some((p) => shrunk.has(p))) continue;
+    const to = list.find((p) =>
+      rows.some((x) => x.arabicParagraphs[0] === p.n && x.arabicParagraphs.some((k) => beside.includes(k))),
+    );
+    to?.from.push(...a.sourceParagraphs);
+  }
+  const added: Issue[] = changes
+    .filter((c) => c.after.length > c.before.length)
+    .flatMap((c) => c.after.filter(isAlone))
+    .map((p) => ({ n: p, severity: 'major', note: 'A new paragraph that has no partner in the original.' }));
   // A heading in the outline or a note of ours has no partner, and the title and the note are read as Arabic only.
   const extra = [chapter.title !== old.title && chapter.title, chapter.note !== old.note && chapter.note].filter(
     (t): t is string => Boolean(t),
   );
-  const withSource = list.filter((p) => p.source);
+  const withSource = list
+    .filter((p) => p.from.length)
+    .map((p) => ({
+      ...p,
+      source: p.from
+        .sort((a, b) => a - b)
+        .map((i) => source[i - 1])
+        .join('\n'),
+    }));
   const usage: Usage[] = [];
   const ask = makeAsk(usage);
   const known = list.map((p) => p.n);
@@ -134,11 +171,13 @@ export async function correction(
           (a) => parseIssues(a, known, 'meaning'),
         )
       : [],
-    ask('reader', reader(toXml([...extra.map((t) => ({ n: 0, text: t })), ...list]))).then((a) =>
-      parseIssues(a, [0, ...known], 'reader'),
-    ),
+    extra.length || list.length
+      ? ask('reader', reader(toXml([...extra.map((t) => ({ n: 0, text: t })), ...list]))).then((a) =>
+          parseIssues(a, [0, ...known], 'reader'),
+        )
+      : [],
   ]);
-  const remarks: Issue[] = [...wrong, ...unclear];
+  const remarks: Issue[] = [...added, ...wrong, ...unclear];
   const passed = !remarks.some((i) => i.severity === 'critical' || i.severity === 'major');
   await withDb(values.data, async (db) => {
     const now = await recordsFor(db, chapter.work, chapter.number);

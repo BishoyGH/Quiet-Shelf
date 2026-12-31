@@ -307,6 +307,7 @@ test('leftovers: a slanting mark that the page would show fails', () => {
 test('bible: a recorded verse must be in the chapter word for word', () => {
   const q = [{ reference: 'يوحنا 3: 16', text: 'لأنه هكذا أحب الله العالم' }];
   expect(results(bible, 'قال: لأنه هكذا   أحب الله العالم حتى', { bibleQuotes: q })).toEqual([]);
+  expect(results(bible, '> لأنه هكذا\\\n> أحب _الله_ العالم', { bibleQuotes: q })).toEqual([]);
   expect(results(bible, 'قال: لأنه هكذا أحب الله الدنيا', { bibleQuotes: q })).toEqual(['fail']);
   expect(results(bible, 'لا شيء')).toEqual([]);
 });

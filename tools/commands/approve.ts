@@ -4,7 +4,7 @@ import { eq } from 'drizzle-orm';
 import { write } from '../../src/db/client';
 import * as s from '../../src/db/schema';
 import { endClear, missingChapters } from '../review/published';
-import { blocking, checkProblems, loadRecords, stateOf } from '../review/state';
+import { blocking, checkProblems, lastAligned, lastFailure, loadRecords, stateOf } from '../review/state';
 import { assertReadable, dataOption, requireSession, requireWork, withDb } from './shared';
 
 // Records the owner's approval of a whole work. All of its chapters, or none.
@@ -47,7 +47,10 @@ export async function approve(argv: string[]): Promise<string> {
           .filter((c) => c.chapter === r.chapter.number && c.textHashAfter === r.contentHash)
           .sort((a, b) => (a.at < b.at ? -1 : 1))
           .at(-1);
-        return last?.verdict !== 'passed' || last.sourceHash !== r.sourceHash;
+        // One before a failed audit or a new alignment did not know of it.
+        const current =
+          last && last.at > lastFailure(r) && last.at >= lastAligned(r) && last.sourceHash === r.sourceHash;
+        return !current || last.verdict !== 'passed';
       });
       if (failed.length)
         throw new Error(

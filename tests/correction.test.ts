@@ -138,10 +138,65 @@ test('a removed paragraph, the title and the note are part of the comparison', a
   expect(seen.reader).toContain('تنبيه جديد');
 });
 
+test('the original of a removed paragraph is compared, also when the gap has a reason', async () => {
+  await put(body.replace('هذه فقرة رقم 3\n\n', ''));
+  await run(async (db) => {
+    // As if the aligner had left source paragraph 3 alone, and the session had explained it away.
+    const [one] = await db.select().from(s.alignments).all();
+    const sides = (arabicParagraphs: number[], sourceParagraphs: number[], id: string) => ({
+      ...one!,
+      id,
+      arabicParagraphs,
+      sourceParagraphs,
+      reason: arabicParagraphs.length ? null : 'Not needed.',
+    });
+    await db.delete(s.alignments).run();
+    for (const row of [
+      sides([1], [1], 'a'),
+      sides([2], [2], 'b'),
+      sides([], [3], 'c'),
+      sides([3], [4], 'd'),
+      sides([4], [5], 'e'),
+      sides([5], [6], 'f'),
+    ])
+      await db.insert(s.alignments).values(row).run();
+  });
+  const { seen, compare } = asking();
+  await compare();
+  expect(seen.meaning).toContain('This is paragraph 3');
+  expect(seen.meaning).not.toContain('This is paragraph 6');
+});
+
+test('a lost line break is a change', async () => {
+  const verse = body.replace('هذه فقرة رقم 3', '> سطر أول\n> سطر ثان');
+  await put(verse);
+  await asking().compare();
+  await yes('x', '--correction');
+  git('add', 'data');
+  git('-c', 'core.hooksPath=none', 'commit', '-qm', 'verse');
+  await put(verse.replace('أول\n> ', 'أول > '));
+  expect(await asking().compare()).toContain('Before: > سطر أول\n> سطر ثان\nAfter [3]: > سطر أول > سطر ثان');
+});
+
+test('a comparison made before a failed audit or for another source counts no more', async () => {
+  await put(body.replace('رقم 3', 'أخرى 3'));
+  await asking().compare();
+  await run((db) => db.update(s.corrections).set({ at: '2000-01-01T00:00:00.000Z' }).run());
+  await expect(yes('x', '--correction')).rejects.toThrow('have not passed'); // older than the alignment
+  await asking().compare();
+  await run((db) =>
+    db
+      .update(s.ownerApprovals)
+      .set({ sourceHash: hashText('another') })
+      .run(),
+  );
+  await expect(asking().compare()).rejects.toThrow('not approved for this source');
+});
+
 test('a text that was never approved needs a check of the whole chapter', async () => {
   await run((db) => db.delete(s.ownerApprovals).run());
   await put(body.replace('رقم 3', 'أخرى 3'));
-  await expect(asking().compare()).rejects.toThrow('was not approved');
+  await expect(asking().compare()).rejects.toThrow('not approved for this source');
 });
 
 test('changes are found in their places', () => {

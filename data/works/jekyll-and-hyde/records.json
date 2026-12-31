@@ -469,7 +469,7 @@
       "chapter": 1,
       "chapterHash": "5ecfb8c4a87db05b946a87adc67e1285be45ff9e0322b7fa84f6cba40dd9d3ae",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -525,7 +525,7 @@
       "chapter": 2,
       "chapterHash": "ad97b2a87b1c526ab2173ac780016152acee03e7f7db8552eff4f2f534b28d98",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -581,7 +581,7 @@
       "chapter": 3,
       "chapterHash": "0ede1509e0736b6de096713de7dbc7b7ba67360691ec9a0f3c35532fbc6456d0",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -637,7 +637,7 @@
       "chapter": 4,
       "chapterHash": "4fad37f8d7ee1d2ec78a286867b72b0bdd3693905bd9b6f1faa20873535bb7e5",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -693,7 +693,7 @@
       "chapter": 5,
       "chapterHash": "96b7c5c1c32a629f2739b7ff2bad889dfcab15419575058da486f27066e7310e",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -749,7 +749,7 @@
       "chapter": 6,
       "chapterHash": "bd40ded21d54fd1d1ad8c70585a10539c31d135e68c3e67ed2b2d1f48414c67d",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -805,7 +805,7 @@
       "chapter": 7,
       "chapterHash": "89715a2c6d54b7340dd721d638c85e1965545df988861023ad8bbf8cf149aae5",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -861,7 +861,7 @@
       "chapter": 8,
       "chapterHash": "010be4c9280ac76c646747533fee3bb475347b403fe5367a441794c47e465fc2",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -917,7 +917,7 @@
       "chapter": 9,
       "chapterHash": "00947947c8516b18eb805f6b6eedc6b5cca8bf08b510f324f4fdf5625e822541",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
@@ -973,7 +973,7 @@
       "chapter": 10,
       "chapterHash": "1a549f239b4068df9ddbd483c5e0d9c773e7d328525bea30a2e26cb65a6acb43",
       "name": "bible",
-      "version": 1,
+      "version": 2,
       "result": "pass",
       "details": null
     },
