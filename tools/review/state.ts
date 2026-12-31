@@ -124,29 +124,35 @@ export const involvedIn = (r: Records) =>
     ...r.findings.flatMap((f) => f.settledBy ?? []),
   ]);
 
-// How often the chapter failed a verification since it was last approved.
+// How often the chapter failed a verification since it was last approved, or passed a full review. One that was only
+// disturbed, for example by a change of the text, has no serious finding of its own and does not count.
 export const failuresOf = (r: Records) => {
   const approved = [
     ...r.ownerApprovals.map((a) => a.at),
-    ...r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'passed').map((x) => x.finishedAt ?? ''),
+    ...r.reviews.filter((x) => x.stage !== 'audit' && x.verdict === 'passed').map((x) => x.finishedAt ?? ''),
   ].reduce((last, at) => (at > last ? at : last), '');
-  return r.reviews.filter((x) => x.stage === 'verify' && x.verdict === 'failed' && (x.finishedAt ?? '') > approved)
-    .length;
+  return r.reviews.filter(
+    (x) =>
+      x.stage === 'verify' &&
+      x.verdict === 'failed' &&
+      (x.finishedAt ?? '') > approved &&
+      r.findings.some((f) => f.review === x.id && f.severity !== 'minor'),
+  ).length;
 };
 
 export const blocks = (f: { severity: string; status: string }) => f.status === 'open' && f.severity !== 'minor';
 
 // The findings that keep the chapter from approval. Those of an unfinished audit do not count: it may never end.
-// They do once a review has passed after them, because that review had to settle them.
+// They do once a review has passed or a verification has ended after them, or a session has answered them: those saw them.
 export const blocking = (r: Records) => {
   const unfinished = new Set(r.reviews.filter((x) => x.stage === 'audit' && !x.verdict).map((x) => x.id));
   const reviewed = r.reviews
-    .filter((x) => x.stage === 'review' && x.verdict === 'passed')
+    .filter((x) => (x.stage === 'review' && x.verdict === 'passed') || (x.stage === 'verify' && x.verdict !== null))
     .map((x) => Date.parse(x.finishedAt as string));
   // A UUIDv7 starts with the time it was made.
   const madeAt = (id: string) => Number.parseInt(id.replaceAll('-', '').slice(0, 12), 16);
   return r.findings.filter(
-    (f) => blocks(f) && (!unfinished.has(f.review) || reviewed.some((at) => at >= madeAt(f.id))),
+    (f) => blocks(f) && (!unfinished.has(f.review) || f.settledBy?.length || reviewed.some((at) => at >= madeAt(f.id))),
   );
 };
 

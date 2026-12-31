@@ -63,5 +63,12 @@ test('an audit starts from approved text, and counts only if it was recorded', (
 test('the cost of a session is shown, and an answer in another form is not lost', () => {
   const out = reportOf(JSON.stringify({ result: 'Passed.', total_cost_usd: 0.456, duration_ms: 90_000 }));
   expect(out).toBe('Passed.\n\nCost: $0.46 at list price, 1.5 minutes.');
+  const failed = JSON.stringify({
+    subtype: 'error_during_execution',
+    errors: ['x'],
+    total_cost_usd: 1,
+    duration_ms: 1,
+  });
+  expect(reportOf(failed)).toBe(failed);
   expect(reportOf('Error: no sign-in')).toBe('Error: no sign-in');
 });

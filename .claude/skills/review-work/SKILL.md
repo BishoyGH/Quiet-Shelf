@@ -17,7 +17,7 @@ Work without asking questions: nobody may be there to answer. If you have to sto
 
 ## 1. Prepare
 
-1. `git status` must be clean. Stay on the current branch if it is a `revise/` branch; otherwise work on `revise/<slug>`.
+1. `git status` must be clean. Stay on the current branch; only from `main`, make `revise/<slug>`.
 2. `bun run qs work show <slug>`: the metadata and sources. `bun run qs status <slug>`: the chapters and their state. Without a chapter argument, take the first one that is `draft` or `checked`. A session covers about 6,500 Arabic words; for a long work, do whole chapters and stop there.
 3. `bun run qs source status <slug>`. If the text is missing, `bun run qs source fetch <slug>` (and `--role relay` if there is a relay). If the source changed, stop and say so.
 4. `bun run qs note list <slug>`: style decisions, open points and old reports. An old report is a list of weak points, never an approval.

@@ -78,6 +78,8 @@ export function problems(stage: Stage, before: Situation, now: Situation): strin
 export function reportOf(output: string): string {
   try {
     const { result, total_cost_usd: cost, duration_ms: ms } = JSON.parse(output);
+    // An error has another form: show all of it.
+    if (typeof result !== 'string' || typeof cost !== 'number' || typeof ms !== 'number') return output;
     return `${result}\n\nCost: $${Number(cost).toFixed(2)} at list price, ${Math.round(ms / 6000) / 10} minutes.`;
   } catch {
     return output;
